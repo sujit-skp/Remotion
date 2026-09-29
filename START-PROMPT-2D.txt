@@ -1,0 +1,22 @@
+Copy everything below into Claude Code (started in the exp_vids folder), after filling in the <...> parts.
+-----------------------------------------------------------------------------------------------------------
+
+New story video. Files are in - exp_vids/out/<NN><StoryName>/
+(Story Script.txt, <timestamp file name>.txt)
+Audio is here - exp_vids/out/<NN><StoryName>/Audio/ (<file names, in order>)
+
+Follow CLAUDE.md. First, don't build anything:
+1. Read the script and timestamps and give me a plan: parts, cast
+   (reuse or new characters), background mood per section, and a
+   storyboard for the first part.
+2. List only the sound effects this story needs that are NOT already in
+   public/sfx (reuse existing ones wherever possible), with file names,
+   so I can add them.
+3. Tell me anything else you need from me.
+Wait for my approval before building.
+
+-----------------------------------------------------------------------------------------------------------
+After approval, useful follow-ups:
+- "Build Part 1 and show me in the Studio."
+- "Looks good - build all remaining parts, render each in 4K, then join them into one full video."
+- "Add more SFX to part N" / "At 01:23 the scene changes too fast - make it continuous."

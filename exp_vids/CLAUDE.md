@@ -1,7 +1,8 @@
 # exp_vids — stick-figure explainer videos (Remotion)
 
 2D hand-drawn stick-figure explainer videos for YouTube, built from a voiceover. **2D only** — no 3D in this project.
-Finished stories: `src/ExtremeWealth/` (01) and `src/WhenYouDie/` (02, the reference for the current style).
+Finished stories: `src/WhenYouDie/` (02) and `src/ExtremeWealthV2/` (01, rebuilt) — the references for the current style. `src/ExtremeWealth/` is the old fast-cut version of 01 (its `lib/` is still the shared library).
+Start a new story with the prompt in `../START-PROMPT-2D.txt`.
 
 ## Inputs for a story (one folder per story)
 `out/<NN><StoryName>/` contains:
@@ -33,7 +34,7 @@ Finished stories: `src/ExtremeWealth/` (01) and `src/WhenYouDie/` (02, the refer
 - Per story: `src/<Story>/voice.ts`, `partN/` (scene files + `index.tsx` with `PARTN_START/END`, `PARTN_SCENES` in absolute seconds, `PARTN_SFX`), `Full.tsx` (all parts, for the audio mix). Register `<ID>-PartN` and `<ID>-Full` in `src/Root.tsx`.
 
 ## Timing
-- The SRT only times whole lines. Get per-word times by spreading each line over its words, then snapping to pauses from `ffmpeg -af silencedetect=noise=-40dB:d=0.2` (punctuation-ended words win). Where the SRT puts punctuation in the wrong place, check the loudness envelope and fix by hand.
+- The SRT only times whole lines. Run `node scripts/align-words.cjs <file.srt> <voice.wav> <tmpDir>` → `words.txt` (start time per word) and `sentences.txt` (start–end per sentence). It spreads each line over its words and snaps to real pauses (`silencedetect`); accuracy is about ±0.3 s. Where the SRT puts punctuation in the wrong place, check the loudness envelope and fix by hand.
 - Sequence and part boundaries go in the pauses between sentences.
 
 ## Sound effects
@@ -46,10 +47,14 @@ Finished stories: `src/ExtremeWealth/` (01) and `src/WhenYouDie/` (02, the refer
 ## Workflow
 1. Read script + timestamps, compute word times, plan (see "Before building").
 2. Build part by part. For each part: `npx tsc --noEmit` (ignore old `src/WealthBuilder` errors), `npx eslint src/<Story>`, then render **stills across every sequence** (several per sequence, including mid-transition frames), tile them into contact sheets, fix overlaps/cut-offs/black edges, re-check.
-   - Fast stills: `npx remotion bundle --out-dir=<tmp>/bundle` once, then a Node script calling `@remotion/renderer` `renderStill` for many frames (remember part compositions start at frame 0 = `PARTN_START`).
+   - Fast stills: `npx remotion bundle --out-dir=<tmp>/bundle` once, then `OFFSET=<PARTN_START> node scripts/stills.cjs <tmp>/bundle <CompId> <outDir> t1 t2 …` (absolute seconds), then `bash scripts/sheets.sh <outDir> <CompId>` to tile them into contact sheets and view those images. To check one part before it is in `Root.tsx`, bundle a small `partN/entry.tsx` that calls `registerRoot` with just that composition.
 3. Render each finished part **directly in 4K** (no 1080p previews), one render at a time (building the next part meanwhile is fine). A ~2-min part takes ~20–30 min.
 4. Final compile: render the full audio (`npx remotion render <ID>-Full <story>/renders/full-audio.wav --codec=wav`), then join the part MP4s with ffmpeg concat (`-c:v copy`) and mux the full audio (`-c:a aac -b:a 320k`).
 5. SFX-only changes: re-render the full audio and re-mux (~5 min); no picture re-render needed.
+
+## Large jobs
+- Parts are independent, so several parts can be built in parallel (e.g. one sub-agent per 2 parts, each in its own `partN/` folder, not touching `Root.tsx`); then review, register and render them.
+- Queue 4K renders one after another in a background script; join at the end.
 
 ## 4K render command (top quality)
 ```

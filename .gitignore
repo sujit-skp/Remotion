@@ -38,3 +38,9 @@ media/
 *.obj
 *.hdr
 *.exr
+
+# ...except the sound-effect library, which every video needs (small, ~2 MB)
+!exp_vids/public/sfx/
+!exp_vids/public/sfx/*.mp3
+# the grouped duplicates are not needed
+exp_vids/public/sfx/category/
