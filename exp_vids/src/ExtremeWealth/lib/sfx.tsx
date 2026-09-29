@@ -1,0 +1,63 @@
+import React from "react";
+import { Audio, Sequence, interpolate, staticFile } from "remotion";
+import { FPS } from "./theme";
+
+export type SfxName =
+  | "pop" | "pop-small" | "click" | "swipe" | "marker" | "typing"
+  | "whoosh" | "whoosh-soft" | "ding"
+  | "boing" | "bonk" | "record-scratch" | "buzzer-wrong" | "slam" | "angry-grumble"
+  | "gasp" | "crickets" | "sad-trombone" | "heartbeat" | "tension-riser" | "boom"
+  | "cash-register" | "coins" | "money-count" | "jackpot" | "forklift" | "ship-horn"
+  | "clock-tick" | "car-horn" | "car-zoom" | "helicopter" | "plane"
+  | "phone-hold" | "dice" | "candy-jar" | "camera-shutter" | "treadmill" | "thermostat"
+  | "neuron-zap" | "power-down" | "glitch" | "beep-monitor" | "baboon" | "savanna"
+  | "flatline" | "tunnel-wind" | "glass-shatter" | "heavenly-shimmer" | "heavenly-shimmer1" | "heavenly-shimmer2" | "footsteps" | "door-light";
+
+// The sound files themselves are pre-mixed (about -25 to -30 dB), so they play at
+// full file volume. Use `gain` on a cue to adjust a single moment.
+
+// Long files get cut short (seconds) so they never run over the next moment
+const MAX_LENGTH: Partial<Record<SfxName, number>> = {
+  boom: 2.5, crickets: 2.5, heartbeat: 4, "tension-riser": 3, "clock-tick": 3, forklift: 3,
+  helicopter: 3, plane: 3, "phone-hold": 3, thermostat: 3, treadmill: 3, savanna: 6, baboon: 4,
+  "cash-register": 1.8, ding: 1.8, "whoosh-soft": 1.5, typing: 2, "beep-monitor": 2.5, flatline: 2,
+  "tunnel-wind": 2.5, "heavenly-shimmer": 2.4, footsteps: 1.8,
+};
+
+// A few files arrive un-mixed (much louder than the rest); this brings them to the level of their siblings.
+// heavenly-shimmer1/2 are matched to heavenly-shimmer (mean −52.5 dB) — remove an entry once the file is re-mixed.
+const FILE_LEVEL: Partial<Record<SfxName, number>> = { "heavenly-shimmer1": 0.019, "heavenly-shimmer2": 0.032 };
+
+// The user's files use this exact spelling
+const FILE: Partial<Record<SfxName, string>> = { savanna: "Savanna" };
+
+export interface SfxCue {
+  // Absolute time in the voice track (seconds)
+  readonly at: number;
+  readonly name: SfxName;
+  // Volume multiplier on the file's own level (1 = as the file is)
+  readonly gain?: number;
+  // Override the maximum length (seconds)
+  readonly len?: number;
+}
+
+// Plays a list of cues; `offset` is the absolute time where this composition starts
+export const SfxTrack: React.FC<{ readonly cues: readonly SfxCue[]; readonly offset: number }> = ({ cues, offset }) => (
+  <>
+    {cues
+      .filter((c) => c.at >= offset)
+      .map((c, i) => {
+        const len = c.len ?? MAX_LENGTH[c.name] ?? 2.2;
+        const frames = Math.round(len * FPS);
+        const level = (c.gain ?? 1) * (FILE_LEVEL[c.name] ?? 1);
+        return (
+          <Sequence key={`${c.name}-${i}`} from={Math.round((c.at - offset) * FPS)} durationInFrames={frames} layout="none" name={`sfx ${c.name}`}>
+            <Audio
+              src={staticFile(`sfx/${FILE[c.name] ?? c.name}.mp3`)}
+              volume={(f) => level * interpolate(f, [frames - 8, frames], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })}
+            />
+          </Sequence>
+        );
+      })}
+  </>
+);

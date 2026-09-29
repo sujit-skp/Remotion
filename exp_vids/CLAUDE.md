@@ -1,0 +1,58 @@
+# exp_vids — stick-figure explainer videos (Remotion)
+
+2D hand-drawn stick-figure explainer videos for YouTube, built from a voiceover. **2D only** — no 3D in this project.
+Finished stories: `src/ExtremeWealth/` (01) and `src/WhenYouDie/` (02, the reference for the current style).
+
+## Inputs for a story (one folder per story)
+`out/<NN><StoryName>/` contains:
+- The voiceover — one WAV, or several numbered WAVs in `Audio/` (join them losslessly with ffmpeg concat, check the seam, save to `public/audio/<story>-voice.wav`)
+- `Story Script.txt` — the script (sections may only be separated by blank lines; take all wording from here)
+- A timestamp file (SRT from speech-to-text) — use it for timing only; its wording has errors
+
+## Before building (always, and wait for approval)
+1. Plan: parts (~1.5–2.5 min each, cut in a pause between sentences), cast (reuse vs new), background mood per section, storyboard for Part 1.
+2. SFX: build the cue plan from the files **already in `public/sfx`**; ask for a new file only when nothing existing works (1–2 at most). The user dislikes long shopping lists.
+3. List open questions with a recommended default for each (tone, sensitive labels/numbers, real people, title).
+
+## Style rules (agreed with the user)
+- **Continuous sequences, not cuts.** One set per sequence (~8–25 s), about 6–8 hard cuts per minute at most. Move between beats with the `Shot` keyframe camera (zoom/pan), walk-ins, crossfades and zoom-throughs (e.g. into a lamp → white flash → tunnel). Frequent cuts "tire the eye" — the user rejected a 23-scene, 89-second part.
+- **Big characters**: leads at Figure scale ~1.5–1.9, never cut off at the frame edge.
+- New visual beats land on the exact spoken words (labels pop, props enter, expressions change).
+- Colourful backgrounds that change mood per section (never plain white).
+- **No subtitles, no background music.** Short labels only: chapter banners, names, key terms. Speech bubbles for short quoted lines are fine.
+- Keep the camera inside the set: at zoom `z`, the focus x must stay within `[W/2/z − 80, W − W/2/z + 80]` (same for y) or a black strip shows.
+- Labels must not cover faces; check every still for overlaps.
+- Serious stories: calm, awed tone with gentle humour; no comedy stings.
+- Recurring cast (`ExtremeWealth/lib/Figure.tsx`): Everyman (blue cap), Billionaire, Yes-men, Scientist (lab coat), Brain mascot. `Figure` also supports `hair` (short/long/bun), `outfit` gown/scrubs, `hat="surgical"`, `mask`, `ghost` (soul tail), expressions `asleep`/`blissful`.
+- Real people appear as plain stick figures with a name tag — no likenesses.
+
+## Code layout
+- `src/ExtremeWealth/lib/` — shared library: `theme.ts`, `draw.tsx` (Stage, Cam, Title, Bubble, Stamp, ChapterTag, Sparkle…), `Figure.tsx`, `Brain.tsx`, `backgrounds*.tsx`, `props*.tsx`, `sfx.tsx`. Keep changes backward compatible (optional props only).
+- `src/ExtremeWealth/Timeline.tsx` — plays scenes + voice + SFX for a time window; pass `voice="audio/<file>.wav"` per story.
+- `src/WhenYouDie/lib/` — reusable pieces from story 02: `camera.tsx` (`Shot`, `camAt`, `ease`), `hospital.tsx` (ER room, bed, `Patient`, `HeartMonitor`, `Medic`, OR table), `spirit.tsx` (`Soul`, `Glow`, `BeingOfLight`, `Tunnel`, `LightRealm`, `StarSky`, `GlowDoor`), `icons.tsx`, `props*.tsx`.
+- Per story: `src/<Story>/voice.ts`, `partN/` (scene files + `index.tsx` with `PARTN_START/END`, `PARTN_SCENES` in absolute seconds, `PARTN_SFX`), `Full.tsx` (all parts, for the audio mix). Register `<ID>-PartN` and `<ID>-Full` in `src/Root.tsx`.
+
+## Timing
+- The SRT only times whole lines. Get per-word times by spreading each line over its words, then snapping to pauses from `ffmpeg -af silencedetect=noise=-40dB:d=0.2` (punctuation-ended words win). Where the SRT puts punctuation in the wrong place, check the loudness envelope and fix by hand.
+- Sequence and part boundaries go in the pauses between sentences.
+
+## Sound effects
+- Files in `public/sfx/*.mp3` (copies grouped in `public/sfx/category/`, keep new files copied there too). The user pre-mixes them; **no volume presets** — play at file level. Use a cue's `gain` only for a single moment, e.g. when a new file is much louder than the voice (check with `volumedetect`; the voice averages about −24 dB). Use `len` to stop long files before the next beat.
+- Density: the user wants plenty of sound — roughly one cue every 1.5–2 s, each on an on-screen event (pop-in → pop/pop-small, slides → swipe, impacts/stamps → slam, reveals → ding/heavenly-shimmer, camera moves → whoosh/whoosh-soft, writing → marker). Too few cues felt empty; confirm with the user if unsure.
+- **Variants**: when a sound has variants (`name`, `name1`, `name2` — e.g. `heavenly-shimmer*`), rotate them in time order across the whole story so the same file never plays twice in a row.
+- Un-mixed files that arrive much louder than their siblings get a per-file level in `FILE_LEVEL` (sfx.tsx) matched to the sibling's mean; remove the entry once the user re-mixes the file.
+- New SFX names must be added to `SfxName` (and `MAX_LENGTH` if long) in `ExtremeWealth/lib/sfx.tsx`.
+
+## Workflow
+1. Read script + timestamps, compute word times, plan (see "Before building").
+2. Build part by part. For each part: `npx tsc --noEmit` (ignore old `src/WealthBuilder` errors), `npx eslint src/<Story>`, then render **stills across every sequence** (several per sequence, including mid-transition frames), tile them into contact sheets, fix overlaps/cut-offs/black edges, re-check.
+   - Fast stills: `npx remotion bundle --out-dir=<tmp>/bundle` once, then a Node script calling `@remotion/renderer` `renderStill` for many frames (remember part compositions start at frame 0 = `PARTN_START`).
+3. Render each finished part **directly in 4K** (no 1080p previews), one render at a time (building the next part meanwhile is fine). A ~2-min part takes ~20–30 min.
+4. Final compile: render the full audio (`npx remotion render <ID>-Full <story>/renders/full-audio.wav --codec=wav`), then join the part MP4s with ffmpeg concat (`-c:v copy`) and mux the full audio (`-c:a aac -b:a 320k`).
+5. SFX-only changes: re-render the full audio and re-mux (~5 min); no picture re-render needed.
+
+## 4K render command (top quality)
+```
+npx remotion render <CompId> out/<Story>/renders/<Name>-4K.mp4 --scale=2 --image-format=png --crf=12 --x264-preset=slow --color-space=bt709 --audio-bitrate=320k
+```
+The MP4 only appears when the render finishes. System ffmpeg (WinGet) has the full filter set; Remotion's bundled ffmpeg does not. ffmpeg `drawtext` needs `fontfile='C\:/Windows/Fonts/arial.ttf'` on this machine.

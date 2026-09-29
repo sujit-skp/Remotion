@@ -1,0 +1,40 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+.DS_Store
+.env
+*.log
+
+# Local Claude Code session files
+.claude/
+
+# Rendered videos and story inputs (voiceovers, scripts' audio, renders)
+out/
+**/out/
+
+# Media — code only in this repo
+media/
+**/media/
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.ogg
+*.flac
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.psd
+*.glb
+*.gltf
+*.fbx
+*.obj
+*.hdr
+*.exr

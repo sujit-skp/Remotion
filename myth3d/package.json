@@ -1,0 +1,30 @@
+{
+  "name": "myth3d",
+  "version": "1.0.0",
+  "description": "3D Hindu mythology story videos",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "lint": "eslint src && tsc"
+  },
+  "sideEffects": [
+    "*.css"
+  ],
+  "dependencies": {
+    "@react-three/fiber": "9.8.1",
+    "@remotion/cli": "4.0.529",
+    "@remotion/google-fonts": "4.0.529",
+    "@remotion/three": "4.0.529",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.529",
+    "three": "0.186.1"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.529",
+    "@types/react": "19.2.7",
+    "@types/three": "0.186.0",
+    "eslint": "9.19.0",
+    "typescript": "5.9.3"
+  }
+}
