@@ -27,6 +27,7 @@ import { PART4_FRAMES as WYD_PART4_FRAMES, WhenYouDiePart4 } from "./WhenYouDie/
 import { PART5_FRAMES as WYD_PART5_FRAMES, WhenYouDiePart5 } from "./WhenYouDie/part5";
 import { PART6_FRAMES as WYD_PART6_FRAMES, WhenYouDiePart6 } from "./WhenYouDie/part6";
 import { WYD_FULL_FRAMES, WhenYouDieFull } from "./WhenYouDie/Full";
+import { Thumb1, Thumb2, Thumb3, Thumb4 } from "./WhenYouDie/thumbnails";
 // EW2-IMPORTS
 import { PART1_FRAMES as EW2_P1, ExtremeWealthV2Part1 } from "./ExtremeWealthV2/part1";
 import { PART2_FRAMES as EW2_P2, ExtremeWealthV2Part2 } from "./ExtremeWealthV2/part2";
@@ -242,6 +243,11 @@ export const RemotionRoot: React.FC = () => {
         width={1920}
         height={1080}
       />
+      {/* When You Die — YouTube thumbnails */}
+      <Composition id="WYD-Thumb1" component={Thumb1} durationInFrames={30} fps={30} width={1920} height={1080} />
+      <Composition id="WYD-Thumb2" component={Thumb2} durationInFrames={30} fps={30} width={1920} height={1080} />
+      <Composition id="WYD-Thumb3" component={Thumb3} durationInFrames={30} fps={30} width={1920} height={1080} />
+      <Composition id="WYD-Thumb4" component={Thumb4} durationInFrames={30} fps={30} width={1920} height={1080} />
       {/* The Dark Psychology of Extreme Wealth — v2 (continuous style) */}
       {/* EW2-COMPS */}
       <Composition id="EW2-Part1" component={ExtremeWealthV2Part1} durationInFrames={EW2_P1} fps={30} width={1920} height={1080} />
