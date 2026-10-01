@@ -1,0 +1,11 @@
+{
+  "name": "remotion-videos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "All video projects share one node_modules here (npm workspaces)",
+  "workspaces": [
+    "exp_vids",
+    "myth3d",
+    "tools"
+  ]
+}

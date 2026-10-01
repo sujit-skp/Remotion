@@ -1,0 +1,436 @@
+"""Shared procedural sound-effect generator for all Remotion projects (numpy + ffmpeg, no licences).
+
+    python tools/synth.py --list
+    python tools/synth.py whoosh --variants 3 --to exp_vids          -> exp_vids/public/sfx/whoosh-synth.mp3, -synth1, -synth2
+    python tools/synth.py ding --name soft-ding --length 2 --to myth3d
+    python tools/synth.py riser --length 4 --match tension-riser --to exp_vids
+    python tools/synth.py bell --to "C:/some/folder"
+
+Options
+    --to       exp_vids | myth3d | <folder>   (projects go to <project>/public/sfx; exp_vids also copies into category/)
+    --name     base file name (default <sound>-synth)
+    --variants N files: name, name1, name2 ... each with its own random seed
+    --length   seconds, for sounds that have a length (whoosh, riser, wind, drone, heartbeat, tick ...)
+    --peak     peak level in dBFS (default: the sound's library level, see SOUNDS)
+    --match    use the peak level of an existing file in the target sfx folder (e.g. --match whoosh)
+    --seed     base random seed (default 1)
+
+Levels: the exp_vids library is pre-mixed quietly (peaks about -24 to -45 dB), and the code applies no
+volume presets, so every file is written at its sound's library peak to sit correctly under the voice.
+After adding files to exp_vids, add the new names to SfxName in src/ExtremeWealth/lib/sfx.tsx.
+"""
+
+import argparse
+import os
+import shutil
+import subprocess
+import sys
+import wave
+
+import numpy as np
+
+SR = 48000
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+rng = np.random.default_rng(1)
+
+
+# ---------- building blocks ----------
+
+def t(sec):
+    return np.arange(int(sec * SR)) / SR
+
+
+def env_ad(n, attack, decay):
+    """Fast attack, exponential decay envelope over n samples."""
+    tt = np.arange(n) / SR
+    return np.minimum(1, tt / max(attack, 1e-4)) * np.exp(-tt / decay)
+
+
+def noise(n):
+    return rng.standard_normal(n)
+
+
+def shaped_noise(sec, slope):
+    """Coloured noise: slope 0 = white, 1 = pink-ish, 2 = brown-ish."""
+    n = int(sec * SR)
+    spec = np.fft.rfft(noise(n))
+    f = np.fft.rfftfreq(n, 1 / SR)
+    spec *= 1 / np.maximum(f, 20) ** (slope / 2)
+    x = np.fft.irfft(spec, n)
+    return x / (np.abs(x).max() + 1e-9)
+
+
+def moving_band(x, centers, width_oct=1.0):
+    """Time-varying band-pass via STFT: centers[i] is the band centre (Hz) for each frame."""
+    win, hop = 2048, 512
+    w = np.hanning(win)
+    pad = np.concatenate([np.zeros(win), x, np.zeros(win)])
+    frames = (len(pad) - win) // hop
+    out = np.zeros(len(pad))
+    norm = np.zeros(len(pad))
+    f = np.fft.rfftfreq(win, 1 / SR)
+    lf = np.log2(np.maximum(f, 1))
+    cs = np.interp(np.linspace(0, 1, frames), np.linspace(0, 1, len(centers)), centers)
+    for i in range(frames):
+        s = i * hop
+        spec = np.fft.rfft(pad[s : s + win] * w)
+        spec *= np.exp(-0.5 * ((lf - np.log2(cs[i])) / (width_oct / 2)) ** 2)
+        out[s : s + win] += np.fft.irfft(spec, win) * w
+        norm[s : s + win] += w**2
+    out = out / np.maximum(norm, 1e-6)
+    return out[win : win + len(x)]
+
+
+def reverb(x, seconds=1.5, mix=0.25):
+    """Stereo hall from decaying noise. x is mono or stereo; returns stereo."""
+    if x.ndim == 1:
+        x = np.stack([x, x], 1)
+    n = int(seconds * SR)
+    env = np.exp(-np.arange(n) / SR * (6.9 / seconds))
+    tail = np.zeros((len(x) + n, 2))
+    for ch in range(2):
+        ir = noise(n) * env
+        ir[: int(0.01 * SR)] = 0
+        ir /= np.sqrt((ir**2).sum())
+        size = len(x) + n
+        nfft = 1 << (size - 1).bit_length()
+        wet = np.fft.irfft(np.fft.rfft(x[:, ch], nfft) * np.fft.rfft(ir, nfft), nfft)[:size]
+        dry = np.concatenate([x[:, ch], np.zeros(n)])
+        tail[:, ch] = dry * (1 - mix) + wet * mix * 3
+    return tail
+
+
+def pan(m, p):
+    """Mono -> stereo; p is -1..1 constant or an array over time."""
+    p = np.asarray(p, dtype=float)
+    return np.stack([m * np.sqrt((1 - p) / 2), m * np.sqrt((1 + p) / 2)], 1)
+
+
+def bell_partials(f, dur, ratios):
+    tt = t(dur)
+    s = np.zeros_like(tt)
+    for r, a, d in ratios:
+        s += a * np.exp(-tt / d) * np.sin(2 * np.pi * f * r * tt + rng.uniform(0, 6.28))
+    return s
+
+
+# ---------- sounds ----------
+# Each returns stereo float audio. `L` is the requested length (seconds) or None.
+
+def s_pop(L, small=False):
+    d = 0.09 if small else 0.14
+    tt = t(d)
+    f0, f1 = (1500, 600) if small else (900, 280)
+    f = f1 + (f0 - f1) * np.exp(-tt / 0.02)
+    body = np.sin(2 * np.pi * np.cumsum(f) / SR) * env_ad(len(tt), 0.001, d / 3.5)
+    click = noise(len(tt)) * env_ad(len(tt), 0.0002, 0.002) * 0.3
+    return reverb(pan(body + click, rng.uniform(-0.2, 0.2)), 0.4, 0.12)
+
+
+def s_click(L):
+    tt = t(0.05)
+    tick = np.sin(2 * np.pi * rng.uniform(2200, 3200) * tt) * env_ad(len(tt), 0.0002, 0.004)
+    tick += noise(len(tt)) * env_ad(len(tt), 0.0001, 0.0015) * 0.5
+    return pan(tick, 0)
+
+
+def s_whoosh(L, soft=False):
+    L = L or (1.6 if soft else 0.7)
+    x = shaped_noise(L, 1.0)
+    lo, hi = (300, 1800) if soft else (400, 4500)
+    peak_at = rng.uniform(0.45, 0.6)
+    u = np.linspace(0, 1, 64)
+    centers = lo * (hi / lo) ** np.exp(-((u - peak_at) / 0.22) ** 2)
+    x = moving_band(x, centers, 1.4 if soft else 1.1)
+    tt = np.linspace(0, 1, len(x))
+    e = np.exp(-((tt - peak_at) / (0.28 if soft else 0.2)) ** 2)
+    pos = np.clip((tt - peak_at) * 2.5, -1, 1) * 0.7 * rng.choice([-1, 1])
+    return reverb(pan(x * e, pos), 0.8, 0.15)
+
+
+def s_swipe(L):
+    L = L or 0.18
+    x = moving_band(shaped_noise(L, 0.5), np.geomspace(1500, 7000, 16), 0.9)
+    tt = np.linspace(0, 1, len(x))
+    return pan(x * np.sin(np.pi * tt) ** 1.5, np.linspace(-0.6, 0.6, len(x)) * rng.choice([-1, 1]))
+
+
+def s_ding(L):
+    f = rng.uniform(1100, 1500)
+    s = bell_partials(f, L or 2.5, [(1, 1, 0.9), (2.0, 0.3, 0.5), (2.76, 0.25, 0.35), (5.4, 0.08, 0.15)])
+    s *= env_ad(len(s), 0.001, 99)
+    return reverb(pan(s, 0), 1.4, 0.25)
+
+
+def s_bell(L):
+    f = rng.uniform(300, 360)
+    s = bell_partials(f, L or 8, [(0.5, 1, 7), (1, 0.8, 5), (1.183, 0.5, 4), (1.506, 0.45, 3.2), (2, 0.4, 2.6), (2.514, 0.3, 2), (3.011, 0.2, 1.4), (4.166, 0.12, 0.9)])
+    s += noise(len(s)) * env_ad(len(s), 0.0001, 0.004) * 0.4
+    return reverb(pan(s, 0), 4, 0.4)
+
+
+def s_bowl(L):
+    L = L or 10
+    f = rng.uniform(200, 240)
+    tt = t(L)
+    s = sum(a * (np.sin(2 * np.pi * f * r * tt) + np.sin(2 * np.pi * (f * r + 1.3 * r) * tt)) / 2 for r, a in [(1, 1), (2.71, 0.45), (5.15, 0.2), (8.4, 0.08)])
+    s *= np.minimum(1, tt / 0.5) * np.exp(-tt / (L / 2.2))
+    return reverb(pan(s, 0), 3.5, 0.35)
+
+
+def s_shimmer(L):
+    L = L or 2.4
+    tt = t(L)
+    s = np.zeros_like(tt)
+    for _ in range(26):
+        f = rng.uniform(1800, 6500)
+        on = rng.uniform(0, L * 0.6)
+        e = np.clip((tt - on) / 0.05, 0, 1) * np.exp(-np.maximum(tt - on, 0) / rng.uniform(0.3, 0.9))
+        s += np.sin(2 * np.pi * f * tt) * e * (1 + 0.3 * np.sin(2 * np.pi * 9 * tt))
+    swell = np.sin(np.pi * np.clip(tt / L, 0, 1)) ** 0.7
+    return reverb(pan(s * swell, np.sin(2 * np.pi * tt / L) * 0.5), 2, 0.4)
+
+
+def s_sparkle(L):
+    L = L or 1.2
+    out = np.zeros(int(L * SR))
+    for _ in range(9):
+        p = s_click(None)[:, 0] * 0.4
+        tt = t(0.4)
+        ping = np.sin(2 * np.pi * rng.uniform(3000, 7000) * tt) * env_ad(len(tt), 0.001, 0.08)
+        i = int(rng.uniform(0, L - 0.4) * SR)
+        out[i : i + len(ping)] += ping
+        out[i : i + len(p)] += p
+    return reverb(pan(out, rng.uniform(-0.3, 0.3)), 1.2, 0.35)
+
+
+def s_riser(L):
+    L = L or 3
+    tt = t(L)
+    u = tt / L
+    f = 120 * (8 ** u)
+    tone = np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.5 + np.sin(2 * np.pi * np.cumsum(f * 1.5) / SR) * 0.25
+    air = moving_band(shaped_noise(L, 1.0), np.geomspace(300, 6000, 32), 1.2)
+    s = (tone + air) * u**2.2
+    s *= np.minimum(1, (L - tt) / 0.03)
+    return reverb(pan(s, 0), 1.2, 0.25)
+
+
+def s_boom(L):
+    L = L or 4
+    tt = t(L)
+    f = 32 + 45 * np.exp(-tt / 0.25)
+    sub = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-tt / (L / 3))
+    thump = shaped_noise(L, 2.0) * np.exp(-tt / 0.12)
+    return reverb(pan(sub + 0.5 * thump, 0), 3, 0.35)
+
+
+def s_slam(L):
+    L = L or 1.6
+    tt = t(L)
+    body = np.sin(2 * np.pi * np.cumsum(55 + 90 * np.exp(-tt / 0.04)) / SR) * np.exp(-tt / 0.18)
+    crack = moving_band(shaped_noise(L, 0.6), [2500], 1.5) * np.exp(-tt / 0.03)
+    return reverb(pan(body + 0.8 * crack, 0), 1.2, 0.3)
+
+
+def s_thud(L):
+    tt = t(L or 0.6)
+    s = np.sin(2 * np.pi * np.cumsum(45 + 60 * np.exp(-tt / 0.03)) / SR) * np.exp(-tt / 0.12)
+    s += shaped_noise(len(tt) / SR, 2.0) * np.exp(-tt / 0.02) * 0.4
+    return pan(s, 0)
+
+
+def s_bonk(L):
+    tt = t(L or 0.5)
+    f = 260 + 220 * np.exp(-tt / 0.015)
+    s = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-tt / 0.09)
+    s += 0.4 * np.sin(2 * np.pi * np.cumsum(f * 2.3) / SR) * np.exp(-tt / 0.04)
+    return reverb(pan(s, 0), 0.5, 0.15)
+
+
+def s_heartbeat(L, bpm=64):
+    L = L or 3.5
+    out = np.zeros(int(L * SR))
+    beat = 60 / bpm
+    for k in np.arange(0.05, L - 0.4, beat):
+        for off, g in ((0, 1), (0.16, 0.7)):  # lub-dub
+            th = s_thud(0.35)[:, 0] * g
+            i = int((k + off) * SR)
+            j = min(len(out), i + len(th))
+            out[i:j] += th[: j - i]
+    return reverb(pan(out, 0), 0.6, 0.15)
+
+
+def s_tick(L):
+    L = L or 2
+    out = np.zeros(int(L * SR))
+    for k, tock in zip(np.arange(0.02, L - 0.05, 0.5), range(999)):
+        tt = t(0.06)
+        f = 2600 if tock % 2 else 2100
+        c = np.sin(2 * np.pi * f * tt) * env_ad(len(tt), 0.0002, 0.006) + noise(len(tt)) * env_ad(len(tt), 0.0001, 0.001) * 0.3
+        i = int(k * SR)
+        out[i : i + len(c)] += c
+    return reverb(pan(out, 0), 0.4, 0.1)
+
+
+def s_beep(L):
+    L = L or 3
+    out = np.zeros(int(L * SR))
+    for k in np.arange(0.05, L - 0.2, 1.0):
+        tt = t(0.14)
+        b = np.sin(2 * np.pi * 1000 * tt) * np.minimum(1, np.minimum(tt / 0.005, (0.14 - tt) / 0.01))
+        i = int(k * SR)
+        out[i : i + len(b)] += b
+    return pan(out, 0)
+
+
+def s_wind(L):
+    L = L or 20
+    tt = t(L)
+    gust = 0.5 + 0.5 * np.sin(2 * np.pi * tt / 7.3) * np.sin(2 * np.pi * tt / 3.1 + 1)
+    l = shaped_noise(L, 2.0) * (0.35 + 0.65 * gust)
+    r = shaped_noise(L, 2.0) * (0.35 + 0.65 * np.roll(gust, SR))
+    fade = np.minimum(1, np.minimum(tt / 2, (L - tt) / 2))
+    return np.stack([l, r], 1) * fade[:, None]
+
+
+def s_drone(L, tonic=138.59):
+    """Tanpura-style Sa-Pa drone with a warm pad (for devotional beds)."""
+    L = L or 30
+    bed = np.zeros((int(L * SR), 2))
+
+    def pluck(f, dur=4.5):
+        tt = t(dur)
+        s = np.zeros_like(tt)
+        for n in range(1, 32):
+            swell = 1 + (2.5 if 5 <= n <= 14 else 0) * np.sin(np.pi * np.clip(tt / 1.4, 0, 1)) ** 2
+            s += (1 / n**0.85) * swell * np.exp(-tt / (dur / (1 + 0.12 * n))) * np.sin(2 * np.pi * f * n * tt)
+        return s / np.abs(s).max()
+
+    cycle = [(tonic * 0.75, -0.3), (tonic, 0.15), (tonic, 0.25), (tonic / 2, -0.1)]
+    for k, start in enumerate(np.arange(0, L, 0.62)):
+        f, p = cycle[k % 4]
+        clip = pan(pluck(f) * 0.32, p)
+        i = int(start * SR)
+        j = min(len(bed), i + len(clip))
+        bed[i:j] += clip[: j - i]
+    tt = t(L)
+    pad = sum(np.sin(2 * np.pi * tonic / 2 * h * tt + h) / h**1.5 for h in range(1, 6)) * 0.12
+    bed += pan(pad * (0.8 + 0.2 * np.sin(2 * np.pi * tt / 9)), 0)
+    bed *= np.minimum(1, np.minimum(tt / 3, (L - tt) / 3))[:, None]
+    return reverb(bed, 4, 0.4)
+
+
+def s_rumble(L):
+    L = L or 6
+    tt = t(L)
+    x = moving_band(shaped_noise(L, 2.0), [60, 90, 50], 1.5)
+    return pan(x * np.minimum(1, np.minimum(tt / 1, (L - tt) / 1.5)), 0)
+
+
+# name: (function, category folder in exp_vids, library peak dBFS, description)
+SOUNDS = {
+    "pop": (lambda L: s_pop(L), "01-ui-motion", -30.5, "bubbly pop for pop-ins"),
+    "pop-small": (lambda L: s_pop(L, small=True), "01-ui-motion", -30.0, "small, higher pop"),
+    "click": (s_click, "01-ui-motion", -35.0, "short UI click"),
+    "whoosh": (lambda L: s_whoosh(L), "01-ui-motion", -23.5, "camera move / fast slide (length)"),
+    "whoosh-soft": (lambda L: s_whoosh(L, soft=True), "01-ui-motion", -30.0, "gentle long whoosh (length)"),
+    "swipe": (s_swipe, "01-ui-motion", -24.5, "very short swipe for slides"),
+    "ding": (s_ding, "01-ui-motion", -36.0, "bright reveal ding"),
+    "sparkle": (s_sparkle, "09-spiritual", -36.0, "twinkling pings (length)"),
+    "shimmer": (s_shimmer, "09-spiritual", -38.0, "heavenly shimmer swell (length)"),
+    "bell": (s_bell, "09-spiritual", -32.0, "temple bell with long tail"),
+    "bowl": (s_bowl, "09-spiritual", -34.0, "singing bowl (length)"),
+    "drone": (s_drone, "09-spiritual", -30.0, "tanpura Sa-Pa drone bed (length)"),
+    "riser": (s_riser, "03-impacts-tension", -29.5, "tension riser ending on the cut (length)"),
+    "boom": (s_boom, "03-impacts-tension", -20.5, "cinematic low hit (length)"),
+    "slam": (s_slam, "03-impacts-tension", -30.0, "stamp / impact"),
+    "thud": (s_thud, "03-impacts-tension", -28.0, "soft body thud"),
+    "bonk": (s_bonk, "02-reactions-comedy", -16.0, "wooden bonk"),
+    "heartbeat": (s_heartbeat, "03-impacts-tension", -30.5, "lub-dub heartbeat (length)"),
+    "tick": (s_tick, "06-everyday-objects", -42.0, "clock tick-tock (length)"),
+    "beep": (s_beep, "07-science-tech", -28.0, "monitor beep every second (length)"),
+    "wind": (s_wind, "08-nature-animals", -32.0, "gusting wind ambience (length)"),
+    "rumble": (s_rumble, "03-impacts-tension", -30.0, "low earth rumble (length)"),
+}
+
+
+# ---------- output ----------
+
+def peak_db_of(path):
+    r = subprocess.run(["ffmpeg", "-i", path, "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True)
+    for line in r.stderr.splitlines():
+        if "max_volume" in line:
+            return float(line.split(":")[1].replace("dB", ""))
+    raise RuntimeError(f"could not measure {path}")
+
+
+def trim_silence(x, floor_db=-70):
+    a = np.abs(x).max(1)
+    idx = np.where(a > a.max() * 10 ** (floor_db / 20))[0]
+    if not len(idx):
+        return x
+    end = min(len(x), idx[-1] + int(0.05 * SR))
+    return x[max(0, idx[0] - int(0.002 * SR)) : end]
+
+
+def write(x, path_mp3, peak_db):
+    x = trim_silence(x)
+    fade = min(len(x), int(0.01 * SR))
+    x[-fade:] *= np.linspace(1, 0, fade)[:, None]
+    x = x / (np.abs(x).max() + 1e-12) * 10 ** (peak_db / 20)
+    wav = path_mp3[:-4] + ".tmp.wav"
+    with wave.open(wav, "wb") as w:
+        w.setnchannels(2)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes(np.clip(x * 32767, -32768, 32767).astype("<i2").tobytes())
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-b:a", "192k", path_mp3], check=True)
+    os.remove(wav)
+    return len(x) / SR
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Procedural SFX for Remotion projects")
+    ap.add_argument("sound", nargs="?")
+    ap.add_argument("--list", action="store_true")
+    ap.add_argument("--to", default="exp_vids")
+    ap.add_argument("--name")
+    ap.add_argument("--variants", type=int, default=1)
+    ap.add_argument("--length", type=float)
+    ap.add_argument("--peak", type=float)
+    ap.add_argument("--match")
+    ap.add_argument("--seed", type=int, default=1)
+    a = ap.parse_args()
+
+    if a.list or not a.sound:
+        for k, (_, cat, pk, desc) in SOUNDS.items():
+            print(f"{k:12} {pk:6.1f} dB  {cat:20} {desc}")
+        return
+    if a.sound not in SOUNDS:
+        sys.exit(f"unknown sound '{a.sound}' — run with --list")
+
+    project = a.to if a.to in ("exp_vids", "myth3d") else None
+    out_dir = os.path.join(REPO, a.to, "public", "sfx") if project else os.path.abspath(a.to)
+    os.makedirs(out_dir, exist_ok=True)
+    fn, cat, lib_peak, _ = SOUNDS[a.sound]
+    peak = a.peak if a.peak is not None else lib_peak
+    if a.match:
+        peak = peak_db_of(os.path.join(out_dir, f"{a.match}.mp3"))
+
+    base = a.name or f"{a.sound}-synth"
+    global rng
+    for v in range(a.variants):
+        rng = np.random.default_rng(a.seed + v)
+        name = base if v == 0 else f"{base}{v}"
+        path = os.path.join(out_dir, f"{name}.mp3")
+        dur = write(fn(a.length), path, peak)
+        if project == "exp_vids":
+            cdir = os.path.join(out_dir, "category", cat)
+            os.makedirs(cdir, exist_ok=True)
+            shutil.copy(path, cdir)
+        print(f"{os.path.relpath(path, REPO)}  {dur:.2f}s  peak {peak:.1f} dB")
+
+
+if __name__ == "__main__":
+    main()

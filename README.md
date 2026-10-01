@@ -19,8 +19,17 @@ Videos, voiceovers and images are **not** in the repo — only code and the smal
 5. Clone and install:
    ```
    git clone https://github.com/sujit-skp/Remotion.git
-   cd Remotion/exp_vids
+   cd Remotion
    npm install
+   ```
+   Run `npm install` **at the repo root only** — all projects share one `node_modules` there (npm workspaces).
+   Add a package to one project with `npm install <pkg> -w exp_vids` (or `-w myth3d`).
+5b. For the shared voice and sound tools: install **Python 3** and run `python -m pip install numpy`,
+   then create `Remotion/.env` with your own keys (this file is git-ignored):
+   ```
+   AZURE_SPEECH_KEY=...
+   AZURE_SPEECH_REGION=eastus
+   ELEVENLABS_API_KEY=...        (optional)
    ```
 6. Check it runs: `npx remotion studio` → opens http://localhost:3000 with all compositions.
    (Existing stories need their voiceover in `exp_vids/public/audio/` to play sound — those files aren't in git.)
@@ -46,6 +55,18 @@ Everything Claude needs to know about the style (continuous camera-driven scenes
 | Type-check | `npx tsc --noEmit` |
 | Word timings from SRT + voice | `node scripts/align-words.cjs <file.srt> <voice.wav> <outDir>` |
 | Render one part in top-quality 4K | `npx remotion render <CompId> out/<Story>/renders/<Name>-4K.mp4 --scale=2 --image-format=png --crf=12 --x264-preset=slow --color-space=bt709 --audio-bitrate=320k` |
+
+## Shared tools (`tools/`)
+
+| Task | Command (run from a project folder) |
+|---|---|
+| Voiceover from a tagged script (`[calm wonder] line…`) | `node ../tools/tts.mjs --file script.txt --voice en-US-Andrew:DragonHDLatestNeural --wav --out <folder>/vo` |
+| List voices | `node ../tools/tts.mjs --voices --locale en-US` |
+| Hindi story → one voiceover WAV | `node ../tools/voiceover.mjs "Stories/story1/<story>.txt"` |
+| List synthetic sound effects | `python ../tools/synth.py --list` |
+| Generate a sound effect into a project | `python ../tools/synth.py whoosh --variants 3 --to exp_vids` |
+
+`tts.mjs` writes the audio plus a `.json` with exact word timings and an `.srt`. `synth.py` writes files at the same quiet level as the existing library (and copies them into `exp_vids/public/sfx/category/`).
 
 ## Adding sound effects
 

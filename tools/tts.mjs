@@ -1,0 +1,203 @@
+// Shared voiceover tool for all Remotion projects. Keys live in Remotion/.env (git-ignored).
+// Every run writes <out>.mp3 (or .wav) + <out>.json (word timings) + <out>.srt
+//
+//   node ../tools/tts.mjs --text "ॐ नमः शिवाय" --out public/vo/test                 Azure (default engine)
+//   node ../tools/tts.mjs --file media/s8/script.txt --out media/s8/vo --voice hi-IN-SwaraNeural
+//   node ../tools/tts.mjs --engine eleven --text "..." --out public/vo/test         ElevenLabs
+//   node ../tools/tts.mjs --voices [--locale hi-IN]                             list voices for the engine
+//
+// Azure options:  --voice (default hi-IN-MadhurNeural)  --rate "-5%"  --pitch "+0%"  --style <mstts style>
+//                 --ssml <file>  (send your own SSML instead of --text/--file)
+//                 --wav          48 kHz 16-bit uncompressed WAV instead of MP3
+// Delivery tags:  lines may start with [quiet intensity], [calm wonder], ... (see TAGS); each line is
+//                 spoken with that delivery and the tag itself is not read.
+// --out, --file and --ssml are relative to the folder you run from (or absolute); --out has no extension.
+// Eleven options: --voice <id>  --model (default eleven_multilingual_v2)  --format (default mp3_44100_128)
+//                 --stability 0-1 (0.5)  --style 0-1 (0.3)  --speed 0.7-1.2 (1)
+
+import fs from "node:fs";
+import path from "node:path";
+
+const root = path.resolve(import.meta.dirname, ".."); // the Remotion repo
+// keys live in Remotion/.env (git-ignored); myth3d/.env is the old location
+const envFile = [path.join(root, ".env"), path.join(root, "myth3d", ".env")].find((f) => fs.existsSync(f));
+if (envFile) process.loadEnvFile(envFile);
+
+const args = process.argv.slice(2);
+const opt = (name, def) => {
+  const i = args.indexOf(`--${name}`);
+  return i >= 0 ? args[i + 1] : def;
+};
+const engine = opt("engine", "azure");
+const env = (k) => {
+  if (!process.env[k] || process.env[k].startsWith("PASTE")) throw new Error(`${k} missing in myth3d/.env`);
+  return process.env[k];
+};
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+// [tag] -> prosody offsets on top of --rate/--pitch (percent). Unknown tags are spoken neutrally.
+const TAGS = {
+  "quiet intensity": { rate: -8, pitch: -3, volume: -12 },
+  "tense curiosity": { rate: 3, pitch: 1, volume: 0 },
+  "calm wonder": { rate: -10, pitch: -1, volume: -6 },
+  "thoughtful reflection": { rate: -8, pitch: -3, volume: -4 },
+  urgent: { rate: 8, pitch: 2, volume: 6 },
+  dramatic: { rate: -6, pitch: -4, volume: 6 },
+  whisper: { rate: -10, pitch: -2, volume: -20 },
+  excited: { rate: 8, pitch: 4, volume: 4 },
+  sad: { rate: -12, pitch: -4, volume: -8 },
+};
+const num = (v) => Number(String(v).replace("%", ""));
+const pct = (n) => `${n >= 0 ? "+" : ""}${n}%`;
+const taggedSsml = (text) =>
+  text
+    .split(/\r?\n/)
+    .map((l) => l.trim())
+    .filter(Boolean)
+    .map((l) => {
+      const m = l.match(/^\[([^\]]+)\]\s*(.*)$/);
+      const t = TAGS[m?.[1].toLowerCase().trim()] ?? {};
+      const line = m ? m[2] : l;
+      return `<prosody rate="${pct(num(opt("rate", 0)) + (t.rate ?? 0))}" pitch="${pct(num(opt("pitch", 0)) + (t.pitch ?? 0))}" volume="${pct(t.volume ?? 0)}">${esc(line)}</prosody>`;
+    })
+    .join('<break time="700ms"/>');
+
+// ---------- Azure ----------
+
+const azure = async (text) => {
+  const sdk = (await import("microsoft-cognitiveservices-speech-sdk")).default;
+  const config = sdk.SpeechConfig.fromSubscription(env("AZURE_SPEECH_KEY"), env("AZURE_SPEECH_REGION"));
+  config.speechSynthesisOutputFormat = args.includes("--wav")
+    ? sdk.SpeechSynthesisOutputFormat.Riff48Khz16BitMonoPcm
+    : sdk.SpeechSynthesisOutputFormat.Audio48Khz192KBitRateMonoMp3;
+  const synth = new sdk.SpeechSynthesizer(config, null);
+
+  if (args.includes("--voices")) {
+    const res = await synth.getVoicesAsync(opt("locale", "hi-IN"));
+    for (const v of res.voices) {
+      console.log(`${v.shortName.padEnd(36)} ${v.gender === 1 ? "female" : v.gender === 2 ? "male" : "?"}  styles: ${(v.styleList ?? []).join(", ") || "-"}`);
+    }
+    synth.close();
+    process.exit(0);
+  }
+
+  const voice = opt("voice", "hi-IN-MadhurNeural");
+  const lang = voice.split("-").slice(0, 2).join("-");
+  let inner = /^\s*\[[^\]]+\]/m.test(text)
+    ? taggedSsml(text)
+    : `<prosody rate="${opt("rate", "+0%")}" pitch="${opt("pitch", "+0%")}">${esc(text)}</prosody>`;
+  if (opt("style")) inner = `<mstts:express-as style="${opt("style")}">${inner}</mstts:express-as>`;
+  const ssml = opt("ssml")
+    ? fs.readFileSync(path.resolve(opt("ssml")), "utf8")
+    : `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="${lang}"><voice name="${voice}">${inner}</voice></speak>`;
+
+  const words = [];
+  synth.wordBoundary = (_, e) => {
+    const start = e.audioOffset / 1e7;
+    const end = start + e.duration / 1e7;
+    if (e.boundaryType === sdk.SpeechSynthesisBoundaryType.Punctuation) {
+      if (words.length) words.at(-1).word += e.text; // keep । , . on the word so SRT can split sentences
+      return;
+    }
+    if (e.boundaryType === sdk.SpeechSynthesisBoundaryType.Word) words.push({ word: e.text, start, end });
+  };
+
+  const result = await new Promise((resolve, reject) => synth.speakSsmlAsync(ssml, resolve, reject));
+  synth.close();
+  if (result.reason !== sdk.ResultReason.SynthesizingAudioCompleted) {
+    throw new Error(`Azure: ${sdk.CancellationDetails.fromResult(result).errorDetails}`);
+  }
+  return { audio: Buffer.from(result.audioData), words };
+};
+
+// ---------- ElevenLabs ----------
+
+const eleven = async (text) => {
+  const api = async (url, init = {}) => {
+    const res = await fetch(`https://api.elevenlabs.io${url}`, {
+      ...init,
+      headers: { "xi-api-key": env("ELEVENLABS_API_KEY"), "content-type": "application/json", ...init.headers },
+    });
+    if (!res.ok) throw new Error(`${res.status} ${await res.text()}`);
+    return res.json();
+  };
+
+  if (args.includes("--voices")) {
+    const { voices } = await api("/v1/voices");
+    for (const v of voices) {
+      const l = v.labels ?? {};
+      console.log(`${v.voice_id}  ${v.name.padEnd(28)} ${[l.gender, l.age, l.accent, l.language, l.description].filter(Boolean).join(", ")}`);
+    }
+    process.exit(0);
+  }
+
+  const data = await api(`/v1/text-to-speech/${opt("voice", "JBFqnCBsd6RMkjVDRZzb")}/with-timestamps?output_format=${opt("format", "mp3_44100_128")}`, {
+    method: "POST",
+    body: JSON.stringify({
+      text,
+      model_id: opt("model", "eleven_multilingual_v2"),
+      voice_settings: {
+        stability: Number(opt("stability", 0.5)),
+        similarity_boost: 0.8,
+        style: Number(opt("style", 0.3)),
+        use_speaker_boost: true,
+        speed: Number(opt("speed", 1)),
+      },
+    }),
+  });
+
+  // word timings from the character alignment
+  const a = data.alignment;
+  const words = [];
+  let cur = null;
+  a.characters.forEach((ch, i) => {
+    if (/\s/.test(ch)) {
+      if (cur) words.push(cur);
+      cur = null;
+      return;
+    }
+    if (!cur) cur = { word: "", start: a.character_start_times_seconds[i], end: 0 };
+    cur.word += ch;
+    cur.end = a.character_end_times_seconds[i];
+  });
+  if (cur) words.push(cur);
+  return { audio: Buffer.from(data.audio_base64, "base64"), words };
+};
+
+// ---------- run ----------
+
+const text = opt("text") ?? (opt("file") ? fs.readFileSync(path.resolve(opt("file")), "utf8").trim() : "");
+const out = opt("out");
+if (!args.includes("--voices") && ((!text && !opt("ssml")) || !out)) throw new Error("need --text, --file or --ssml, and --out");
+
+const { audio, words } = await (engine === "eleven" ? eleven(text) : azure(text));
+
+const base = path.resolve(out);
+fs.mkdirSync(path.dirname(base), { recursive: true });
+const ext = engine === "azure" && args.includes("--wav") ? "wav" : "mp3";
+fs.writeFileSync(`${base}.${ext}`, audio);
+fs.writeFileSync(`${base}.json`, JSON.stringify({ engine, text, words }, null, 1));
+
+// SRT: one cue per sentence (split on । . ! ?), long sentences cut at ~8 words
+const ts = (s) => {
+  const ms = Math.round(s * 1000);
+  const p = (n, w = 2) => String(n).padStart(w, "0");
+  return `${p(Math.floor(ms / 3600000))}:${p(Math.floor(ms / 60000) % 60)}:${p(Math.floor(ms / 1000) % 60)},${p(ms % 1000, 3)}`;
+};
+const cues = [];
+let group = [];
+for (const w of words) {
+  group.push(w);
+  if (/[।.!?|]$/.test(w.word) || group.length >= 8) {
+    cues.push(group);
+    group = [];
+  }
+}
+if (group.length) cues.push(group);
+fs.writeFileSync(
+  `${base}.srt`,
+  cues.map((g, i) => `${i + 1}\n${ts(g[0].start)} --> ${ts(g.at(-1).end)}\n${g.map((w) => w.word).join(" ")}\n`).join("\n"),
+);
+
+const dur = words.length ? words.at(-1).end : 0;
+console.log(`[${engine}] saved ${path.relative(process.cwd(), base)}.${ext} (${dur.toFixed(2)} s, ${words.length} words) + .json + .srt`);

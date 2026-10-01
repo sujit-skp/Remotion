@@ -10,9 +10,11 @@ Start a new story with the prompt in `../START-PROMPT-2D.txt`.
 - `Story Script.txt` — the script (sections may only be separated by blank lines; take all wording from here)
 - A timestamp file (SRT from speech-to-text) — use it for timing only; its wording has errors
 
+If the user gives only a script, generate the voiceover with Azure first: format the script into one beat per line with delivery tags (`[quiet intensity] …`), show it, ask which voice (the user's three: `en-US-Andrew:DragonHDLatestNeural`, `en-US-AndrewMultilingualNeural`, `en-US-Steffan:DragonHDLatestNeural`), then run `node ../tools/tts.mjs --file <script> --voice <id> --wav --out <story folder>/vo`. Its `.json` has exact word timings, so no SRT or `align-words` step is needed.
+
 ## Before building (always, and wait for approval)
 1. Plan: parts (~1.5–2.5 min each, cut in a pause between sentences), cast (reuse vs new), background mood per section, storyboard for Part 1.
-2. SFX: build the cue plan from the files **already in `public/sfx`**; ask for a new file only when nothing existing works (1–2 at most). The user dislikes long shopping lists.
+2. SFX: build the cue plan from the files **already in `public/sfx`**. When nothing existing works, first try `python ../tools/synth.py <sound> --to exp_vids` (`--list` shows the 22 types: pops, whooshes, dings, shimmers, risers, booms, heartbeat, ticks, wind…); it writes `<sound>-synth*.mp3` at library level. Tell the user which files you added. Ask the user for a file only for real-world sounds synthesis can't do (animals, vehicles, glass, crowds), 1–2 at most. The user dislikes long shopping lists.
 3. List open questions with a recommended default for each (tone, sensitive labels/numbers, real people, title).
 
 ## Style rules (agreed with the user)
@@ -34,7 +36,8 @@ Start a new story with the prompt in `../START-PROMPT-2D.txt`.
 - Per story: `src/<Story>/voice.ts`, `partN/` (scene files + `index.tsx` with `PARTN_START/END`, `PARTN_SCENES` in absolute seconds, `PARTN_SFX`), `Full.tsx` (all parts, for the audio mix). Register `<ID>-PartN` and `<ID>-Full` in `src/Root.tsx`.
 
 ## Timing
-- The SRT only times whole lines. Run `node scripts/align-words.cjs <file.srt> <voice.wav> <tmpDir>` → `words.txt` (start time per word) and `sentences.txt` (start–end per sentence). It spreads each line over its words and snaps to real pauses (`silencedetect`); accuracy is about ±0.3 s. Where the SRT puts punctuation in the wrong place, check the loudness envelope and fix by hand.
+- Azure voiceovers (`tools/tts.mjs`) come with a `.json` of exact word start/end times — use it directly.
+- For a user-supplied voiceover, the SRT only times whole lines. Run `node scripts/align-words.cjs <file.srt> <voice.wav> <tmpDir>` → `words.txt` (start time per word) and `sentences.txt` (start–end per sentence). It spreads each line over its words and snaps to real pauses (`silencedetect`); accuracy is about ±0.3 s. Where the SRT puts punctuation in the wrong place, check the loudness envelope and fix by hand.
 - Sequence and part boundaries go in the pauses between sentences.
 
 ## Sound effects
