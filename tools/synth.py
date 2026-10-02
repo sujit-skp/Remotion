@@ -328,6 +328,147 @@ def s_rumble(L):
     return pan(x * np.minimum(1, np.minimum(tt / 1, (L - tt) / 1.5)), 0)
 
 
+def s_buzz(L):
+    """Phone vibrating on a desk: two buzz pulses with a little table rattle."""
+    L = L or 1.2
+    out = np.zeros(int(L * SR))
+    for k in (0.02, 0.55):
+        if k + 0.38 > L:
+            break
+        tt = t(0.38)
+        f = 165 + 4 * np.sin(2 * np.pi * 7 * tt)
+        ph = 2 * np.pi * np.cumsum(f) / SR
+        b = sum(np.sin(h * ph) / h for h in (1, 3, 5, 7)) * (0.75 + 0.25 * np.sin(2 * np.pi * 31 * tt))
+        b *= np.minimum(1, np.minimum(tt / 0.01, (0.38 - tt) / 0.02))
+        i = int(k * SR)
+        out[i : i + len(b)] += b
+    return reverb(pan(out, 0), 0.3, 0.08)
+
+
+def s_notify(L):
+    """Two-note notification chime."""
+    out = np.zeros(int((L or 1.2) * SR))
+    for k, f in ((0.0, 1318.5), (0.11, 1760.0)):
+        tt = t(0.6)
+        c = (np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(2 * np.pi * 2 * f * tt)) * env_ad(len(tt), 0.002, 0.16)
+        i = int(k * SR)
+        out[i : i + len(c)] += c
+    return reverb(pan(out, 0), 0.7, 0.18)
+
+
+def s_fire(L):
+    """Fire catching: a breathy whoomph, then crackle over a low roar."""
+    L = L or 2.2
+    tt = t(L)
+    whoomph = moving_band(shaped_noise(L, 1.5), [200, 900, 500], 1.6) * np.exp(-((tt - 0.25) / 0.2) ** 2)
+    bed = shaped_noise(L, 2.0) * 0.35 * np.minimum(1, tt / 0.3)
+    crackle = np.zeros(len(tt))
+    for _ in range(int(L * 22)):
+        i = int(rng.uniform(0.15, L - 0.02) * SR)
+        n = int(0.004 * SR)
+        crackle[i : i + n] += noise(n) * np.exp(-np.arange(n) / (0.0008 * SR)) * rng.uniform(0.3, 1)
+    s = whoomph + bed + crackle * 0.8
+    s *= np.minimum(1, (L - tt) / 0.4)
+    return reverb(pan(s, 0), 0.6, 0.15)
+
+
+def s_snore(L):
+    """Cartoon snore: rattly inhale, soft whistling exhale, repeated."""
+    L = L or 3.2
+    out = np.zeros(int(L * SR))
+    for k in np.arange(0.0, L - 1.4, 1.6):
+        ti = t(0.8)
+        rattle = moving_band(shaped_noise(0.8, 1.0), [180, 260], 1.0) * (0.6 + 0.4 * np.sign(np.sin(2 * np.pi * 28 * ti)))
+        rattle *= np.sin(np.pi * ti / 0.8) ** 1.5
+        te = t(0.6)
+        whistle = np.sin(2 * np.pi * (900 - 300 * te / 0.6) * te) * np.sin(np.pi * te / 0.6) * 0.18
+        whistle += moving_band(shaped_noise(0.6, 0.5), [1200], 1.2) * np.sin(np.pi * te / 0.6) * 0.15
+        i = int(k * SR)
+        out[i : i + len(rattle)] += rattle
+        j = i + len(rattle) + int(0.05 * SR)
+        out[j : j + len(whistle)] += whistle[: len(out) - j]
+    return reverb(pan(out, 0), 0.4, 0.1)
+
+
+def s_roar(L):
+    """Big cartoon roar: growling sawtooth with noisy throat, pitch swelling then falling."""
+    L = L or 1.6
+    tt = t(L)
+    f = 85 + 45 * np.sin(np.pi * np.clip(tt / L, 0, 1)) * (1 + 0.15 * np.sin(2 * np.pi * 23 * tt))
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    saw = sum(np.sin(h * ph) / h for h in range(1, 14))
+    throat = moving_band(shaped_noise(L, 1.0), [500, 900, 400], 1.3)
+    s = np.tanh(2.2 * (saw * 0.6 + throat * 0.7)) * np.sin(np.pi * np.clip(tt / L, 0, 1)) ** 0.6
+    return reverb(pan(s, 0), 1.0, 0.2)
+
+
+def s_siren(L):
+    """Alarm siren wailing up and down."""
+    L = L or 2.4
+    tt = t(L)
+    f = 750 + 450 * (0.5 - 0.5 * np.cos(2 * np.pi * tt / 0.8))
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    s = (np.sin(ph) + 0.35 * np.sin(2 * ph) + 0.15 * np.sin(3 * ph)) * np.minimum(1, np.minimum(tt / 0.05, (L - tt) / 0.15))
+    return reverb(pan(s, 0), 0.5, 0.12)
+
+
+def s_flies(L):
+    """A couple of buzzing flies circling."""
+    L = L or 2.5
+    tt = t(L)
+    out = np.zeros((len(tt), 2))
+    for k in range(2):
+        f = rng.uniform(190, 240) * (1 + 0.06 * np.sin(2 * np.pi * rng.uniform(1.5, 3) * tt + k))
+        ph = 2 * np.pi * np.cumsum(f) / SR
+        b = sum(np.sin(h * ph) / h for h in range(1, 9)) * (0.6 + 0.4 * np.sin(2 * np.pi * rng.uniform(0.7, 1.4) * tt + k)) ** 2
+        out += pan(b, np.sin(2 * np.pi * tt / rng.uniform(1.2, 2) + k * 2) * 0.8) * 0.5
+    return out * np.minimum(1, np.minimum(tt / 0.2, (L - tt) / 0.3))[:, None]
+
+
+def s_meow(L):
+    """Kitten meow: harmonic voice gliding up then down, formants moving m-ee-ah-oo."""
+    L = L or rng.uniform(0.55, 0.8)
+    tt = t(L)
+    u = tt / L
+    f0 = rng.uniform(560, 680) * (1 + 0.45 * np.sin(np.pi * u**0.8) - 0.15 * u) * (1 + 0.012 * np.sin(2 * np.pi * 6 * tt))
+    ph = 2 * np.pi * np.cumsum(f0) / SR
+    F1 = np.interp(u, [0, 0.15, 0.5, 1], [450, 700, 1150, 600]) * 1.25
+    F2 = np.interp(u, [0, 0.15, 0.5, 1], [1800, 2700, 1800, 1100]) * 1.25
+    s = np.zeros(len(tt))
+    for h in range(1, 18):
+        fh = h * f0
+        g = np.exp(-0.5 * ((fh - F1) / 260) ** 2) + 0.7 * np.exp(-0.5 * ((fh - F2) / 380) ** 2) + 0.03
+        s += g * np.sin(h * ph) / h**0.3
+    s += moving_band(noise(len(tt)), [2500, 3500], 1.0) * 0.04
+    amp = np.minimum(1, u / 0.12) * np.minimum(1, (1 - u) / 0.3) ** 1.5
+    return reverb(pan(s * amp, 0), 0.35, 0.08)
+
+
+def s_purr(L):
+    """Cat purr: low rumbly pulses at ~25 Hz, alternating in and out breaths."""
+    L = L or 3
+    tt = t(L)
+    pulses = (0.5 + 0.5 * np.sin(2 * np.pi * 25 * tt)) ** 3
+    breath = 0.55 + 0.45 * np.abs(np.sin(np.pi * tt / 1.1))
+    s = moving_band(shaped_noise(L, 1.2), [160, 220], 1.2) * pulses * breath
+    return pan(s * np.minimum(1, np.minimum(tt / 0.3, (L - tt) / 0.5)), 0)
+
+
+def s_rain(L):
+    """Steady rain ambience: soft hiss bed plus random droplet ticks, stereo."""
+    L = L or 20
+    tt = t(L)
+    out = np.zeros((len(tt), 2))
+    for ch in range(2):
+        bed = moving_band(shaped_noise(L, 0.6), [2600], 2.2) * 0.5 + moving_band(shaped_noise(L, 1.5), [500], 2.0) * 0.25
+        drops = np.zeros(len(tt))
+        for i in rng.integers(0, len(tt) - 2000, int(L * 120)):
+            n = int(rng.uniform(0.002, 0.008) * SR)
+            drops[i : i + n] += np.sin(2 * np.pi * rng.uniform(2500, 6000) * np.arange(n) / SR) * np.exp(-np.arange(n) / (n / 4)) * rng.uniform(0.1, 0.5)
+        out[:, ch] = bed + drops
+    return out * np.minimum(1, np.minimum(tt / 1.5, (L - tt) / 1.5))[:, None]
+
+
 # name: (function, category folder in exp_vids, library peak dBFS, description)
 SOUNDS = {
     "pop": (lambda L: s_pop(L), "01-ui-motion", -30.5, "bubbly pop for pop-ins"),
@@ -351,7 +492,17 @@ SOUNDS = {
     "tick": (s_tick, "06-everyday-objects", -42.0, "clock tick-tock (length)"),
     "beep": (s_beep, "07-science-tech", -28.0, "monitor beep every second (length)"),
     "wind": (s_wind, "08-nature-animals", -32.0, "gusting wind ambience (length)"),
+    "buzz": (s_buzz, "07-science-tech", -30.0, "phone vibrating on a desk (length)"),
+    "notify": (s_notify, "07-science-tech", -34.0, "two-note phone notification"),
+    "fire": (s_fire, "03-impacts-tension", -30.0, "fire catching: whoomph + crackle (length)"),
+    "snore": (s_snore, "02-reactions-comedy", -32.0, "cartoon snore, repeats (length)"),
+    "roar": (s_roar, "08-nature-animals", -26.0, "big cartoon roar (length)"),
+    "siren": (s_siren, "03-impacts-tension", -32.0, "alarm siren wail (length)"),
+    "flies": (s_flies, "08-nature-animals", -36.0, "buzzing flies circling (length)"),
     "rumble": (s_rumble, "03-impacts-tension", -30.0, "low earth rumble (length)"),
+    "meow": (s_meow, "08-nature-animals", -30.0, "kitten meow, each variant different (length)"),
+    "purr": (s_purr, "08-nature-animals", -34.0, "contented cat purr (length)"),
+    "rain": (s_rain, "08-nature-animals", -34.0, "steady rain ambience (length)"),
 }
 
 

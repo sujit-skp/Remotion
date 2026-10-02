@@ -1,0 +1,17 @@
+@NARRATOR en-US-Andrew:DragonHDLatestNeural
+@RIYA     en-US-AnaNeural
+@MUM      en-US-Ava:DragonHDLatestNeural
+
+NARRATOR: [calm wonder] One rainy evening, the whole city was grey and wet.
+NARRATOR: [sad] By the balcony railing, a tiny kitten sat all alone, shivering in the cold.
+RIYA: [tense curiosity] Oh! Who's that? Hey, little one... are you cold?
+NARRATOR: [warm encouragement] Riya gently scooped the kitten up, and wrapped it in her soft pink towel.
+RIYA: [playful] You need a name. I'll call you... Meeku!
+MUM: [warm encouragement] Riya? Bring that kitten inside, quick, before you both catch a cold!
+
+NARRATOR: [calm wonder] At home, Riya gave Meeku a bowl of warm milk.
+RIYA: [excited] Look, Mum! She loves it!
+
+NARRATOR: [playful] The next morning, Meeku found an orange ball, and bounced all around the room!
+RIYA: [excited] Meeku, come back! That's my ball!
+NARRATOR: [warm encouragement] Riya smiled. One small act of kindness had given her a brand-new best friend.

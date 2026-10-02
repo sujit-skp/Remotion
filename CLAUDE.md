@@ -1,10 +1,30 @@
 # Remotion video projects
 
-- `exp_vids/` — 2D stick-figure explainer videos for YouTube (the main project). **Read `exp_vids/CLAUDE.md` before doing any work there** — it holds the full style contract and workflow.
-- `myth3d/` — a separate 3D (Three.js) project for Hindu mythology videos in Hindi. Keep 3D work there, never in `exp_vids`.
+- `exp_vids/` — 2D stick-figure explainer videos for the YouTube channel **Bazinga Reality** (the main project). **Read `exp_vids/CLAUDE.md` before doing any work there** — it holds the full style contract and workflow.
+- `myth3d/` — second channel: Hindu mythology videos in Hindi, now made in **flat 2D SVG vector** style (not 3D), plus kids'-story samples. **Read `myth3d/CLAUDE.md` before working there.** Never put this work in `exp_vids`.
 
-- `tools/` — shared by every project: `tts.mjs` (Azure / ElevenLabs voiceover → WAV/MP3 + word-timing JSON + SRT), `voiceover.mjs` (whole Hindi story → one expressive WAV), `synth.py` (procedural sound effects, `--list` shows them). Keys go in `Remotion/.env` (git-ignored); never print or commit them.
+- `tools/` — shared by every project. Keys go in `Remotion/.env` (git-ignored); never print or commit them.
+  - `tts.mjs` — Azure (default) / ElevenLabs voiceover → WAV/MP3 + word-timing JSON + SRT.
+  - `dialogue.mjs` — multi-voice dialogue: script lines `SPEAKER: [tag] text` with `@SPEAKER <voice>` cast lines → one WAV + per-line/word timings (for lip sync) + SRT.
+  - `voiceover.mjs` — whole Hindi story → one expressive WAV.
+  - `synth.py` — procedural sound effects (`--list` shows them; includes pops, whooshes, dings, shimmers, wind, roar, meow, purr, rain…).
 - **One shared `node_modules`** at the repo root (npm workspaces: `exp_vids`, `myth3d`, `tools`). Run `npm install` only at the root, never inside a project; to add a package use `npm install <pkg> -w <project>`. Keep the Remotion packages on the same version in every project.
 
 Media (voiceovers, renders, images) is not in git; each person keeps their own. Only `exp_vids/public/sfx/*.mp3` (the shared sound library) is committed.
-Run Claude Code from inside the project folder you're working on (e.g. `exp_vids/`), and start a new story with `START-PROMPT-2D.txt`.
+Run Claude Code from inside the project folder you're working on (e.g. `exp_vids/`), and start a new 2D explainer story with `START-PROMPT-2D.txt`.
+
+## How the user wants to work (all projects)
+- **No approval stops.** Decide from the style rules and sensible defaults, run the pipeline end to end (plan → voiceover → build → stills check → render), report decisions at the end. Only exceptions: ask which voice for a new English narrator, and ask when genuinely blocked (a missing input, a real-world sound that can't be synthesised).
+- **Be quick on samples/tests.** Build, do one stills check, render at 720p (`--scale=0.6667 --image-format=jpeg`) or 480p, deliver. 4K top-quality flags are for finals only. Don't do repeated review rounds for a short sample.
+- **Story media lives in the story's folder**: `<project>/Stories/<story>/` holds the script, voiceover WAV + JSON + SRT, generated SFX, plan and renders. When Remotion needs a file under `public/`, hard-link it (`ln -f` in Git Bash, or `New-Item -ItemType HardLink`) instead of copying.
+- **Re-render only what changed** after feedback.
+- **Fresh look per video**: each new story gets its own lead-character design; don't reuse the same lead every time.
+- **Git**: commit and push directly on `main` (solo repo, no feature branches). Stage only code, docs and package files — never media or keys. Commit only when the user asks.
+- The user watches their usage limit and may say "stop" mid-job; leave a short status note (e.g. in the story's `plan.md`) so work can resume.
+
+## Voiceovers
+- **English narrator**: format the script first (one beat per line, each with a delivery tag such as `[calm wonder]`, `[quiet intensity]`, `[playful]`, `[warm encouragement]`; tags are in `tools/tts.mjs` `TAGS`), show it, then ask which of the user's three approved voices: `en-US-Andrew:DragonHDLatestNeural` (andrew-hd, warm storyteller — the usual pick), `en-US-AndrewMultilingualNeural` (andrew-neural), `en-US-Steffan:DragonHDLatestNeural` (steffan-hd, crisp). Output uncompressed WAV (`--wav`).
+- Keep pauses short: the defaults (`--gap 350`, `--para-gap 600` ms). The user dislikes long pauses.
+- **Multi-voice stories** (`tools/dialogue.mjs`): narrator Andrew HD; a child girl = `en-US-AnaNeural`; an adult woman = `en-US-Ava:DragonHDLatestNeural`. `node ../tools/tts.mjs --voices --locale en-US` lists the rest.
+- **Hindi**: Azure `hi-IN-MadhurNeural` (default), `hi-IN-ArjunNeural`, `hi-IN-SwaraNeural` (female storyteller). Child voice trick: `hi-IN-AnanyaNeural --pitch "+18%" --rate "+8%"`. The MAI voices (Dhruv/Kavya/Priya) give no word timings.
+- ElevenLabs (`--engine eleven`) is a free plan (~10 min/month, non-commercial). Don't suggest rotating multiple free accounts (breaks their terms).

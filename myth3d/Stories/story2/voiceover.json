@@ -1,0 +1,684 @@
+{
+ "cast": {
+  "NARRATOR": {
+   "voice": "en-US-Andrew:DragonHDLatestNeural"
+  },
+  "RIYA": {
+   "voice": "en-US-AnaNeural"
+  },
+  "MUM": {
+   "voice": "en-US-Ava:DragonHDLatestNeural"
+  }
+ },
+ "duration": 54.184,
+ "lines": [
+  {
+   "speaker": "NARRATOR",
+   "text": "One rainy evening, the whole city was grey and wet.",
+   "start": 0,
+   "end": 3.981,
+   "words": [
+    {
+     "word": "One",
+     "start": 0.077,
+     "end": 0.343
+    },
+    {
+     "word": "rainy",
+     "start": 0.344,
+     "end": 0.699
+    },
+    {
+     "word": "evening,",
+     "start": 0.7,
+     "end": 1.411
+    },
+    {
+     "word": "the",
+     "start": 1.411,
+     "end": 1.633
+    },
+    {
+     "word": "whole",
+     "start": 1.633,
+     "end": 1.944
+    },
+    {
+     "word": "city",
+     "start": 1.944,
+     "end": 2.299
+    },
+    {
+     "word": "was",
+     "start": 2.3,
+     "end": 2.477
+    },
+    {
+     "word": "grey",
+     "start": 2.477,
+     "end": 3.142
+    },
+    {
+     "word": "and",
+     "start": 3.187,
+     "end": 3.41
+    },
+    {
+     "word": "wet.",
+     "start": 3.411,
+     "end": 3.988
+    }
+   ]
+  },
+  {
+   "speaker": "NARRATOR",
+   "text": "By the balcony railing, a tiny kitten sat all alone, shivering in the cold.",
+   "start": 4.331,
+   "end": 10.047,
+   "words": [
+    {
+     "word": "By",
+     "start": 4.41,
+     "end": 4.546
+    },
+    {
+     "word": "the",
+     "start": 4.546,
+     "end": 4.727
+    },
+    {
+     "word": "balcony",
+     "start": 4.728,
+     "end": 5.228
+    },
+    {
+     "word": "railing,",
+     "start": 5.228,
+     "end": 5.909
+    },
+    {
+     "word": "a",
+     "start": 6.001,
+     "end": 6.137
+    },
+    {
+     "word": "tiny",
+     "start": 6.137,
+     "end": 6.635
+    },
+    {
+     "word": "kitten",
+     "start": 6.636,
+     "end": 6.999
+    },
+    {
+     "word": "sat",
+     "start": 7,
+     "end": 7.364
+    },
+    {
+     "word": "all",
+     "start": 7.365,
+     "end": 7.636
+    },
+    {
+     "word": "alone,",
+     "start": 7.636,
+     "end": 8.364
+    },
+    {
+     "word": "shivering",
+     "start": 8.41,
+     "end": 9.182
+    },
+    {
+     "word": "in",
+     "start": 9.183,
+     "end": 9.273
+    },
+    {
+     "word": "the",
+     "start": 9.274,
+     "end": 9.41
+    },
+    {
+     "word": "cold.",
+     "start": 9.41,
+     "end": 10.046
+    }
+   ]
+  },
+  {
+   "speaker": "RIYA",
+   "text": "Oh! Who's that? Hey, little one... are you cold?",
+   "start": 10.547,
+   "end": 16.212,
+   "words": [
+    {
+     "word": "Oh!",
+     "start": 10.597,
+     "end": 10.924
+    },
+    {
+     "word": "Who's",
+     "start": 11.749,
+     "end": 12.016
+    },
+    {
+     "word": "that?",
+     "start": 12.028,
+     "end": 12.38
+    },
+    {
+     "word": "Hey,",
+     "start": 13.217,
+     "end": 13.508
+    },
+    {
+     "word": "little",
+     "start": 13.775,
+     "end": 14.055
+    },
+    {
+     "word": "one...",
+     "start": 14.067,
+     "end": 14.394
+    },
+    {
+     "word": "are",
+     "start": 14.649,
+     "end": 14.783
+    },
+    {
+     "word": "you",
+     "start": 14.795,
+     "end": 14.94
+    },
+    {
+     "word": "cold?",
+     "start": 14.953,
+     "end": 15.426
+    }
+   ]
+  },
+  {
+   "speaker": "NARRATOR",
+   "text": "Riya gently scooped the kitten up, and wrapped it in her soft pink towel.",
+   "start": 16.712,
+   "end": 21.125,
+   "words": [
+    {
+     "word": "Riya",
+     "start": 16.784,
+     "end": 17.117
+    },
+    {
+     "word": "gently",
+     "start": 17.118,
+     "end": 17.534
+    },
+    {
+     "word": "scooped",
+     "start": 17.534,
+     "end": 17.909
+    },
+    {
+     "word": "the",
+     "start": 17.909,
+     "end": 18.034
+    },
+    {
+     "word": "kitten",
+     "start": 18.034,
+     "end": 18.409
+    },
+    {
+     "word": "up,",
+     "start": 18.409,
+     "end": 18.784
+    },
+    {
+     "word": "and",
+     "start": 18.825,
+     "end": 19.076
+    },
+    {
+     "word": "wrapped",
+     "start": 19.076,
+     "end": 19.451
+    },
+    {
+     "word": "it",
+     "start": 19.451,
+     "end": 19.534
+    },
+    {
+     "word": "in",
+     "start": 19.534,
+     "end": 19.616
+    },
+    {
+     "word": "her",
+     "start": 19.617,
+     "end": 19.783
+    },
+    {
+     "word": "soft",
+     "start": 19.783,
+     "end": 20.241
+    },
+    {
+     "word": "pink",
+     "start": 20.242,
+     "end": 20.493
+    },
+    {
+     "word": "towel.",
+     "start": 20.493,
+     "end": 21.118
+    }
+   ]
+  },
+  {
+   "speaker": "RIYA",
+   "text": "You need a name. I'll call you... Meeku!",
+   "start": 21.625,
+   "end": 26.404,
+   "words": [
+    {
+     "word": "You",
+     "start": 21.674,
+     "end": 21.878
+    },
+    {
+     "word": "need",
+     "start": 21.89,
+     "end": 22.118
+    },
+    {
+     "word": "a",
+     "start": 22.13,
+     "end": 22.166
+    },
+    {
+     "word": "name.",
+     "start": 22.178,
+     "end": 22.635
+    },
+    {
+     "word": "I'll",
+     "start": 23.464,
+     "end": 23.681
+    },
+    {
+     "word": "call",
+     "start": 23.693,
+     "end": 23.969
+    },
+    {
+     "word": "you...",
+     "start": 23.981,
+     "end": 24.294
+    },
+    {
+     "word": "Meeku!",
+     "start": 25.123,
+     "end": 25.64
+    }
+   ]
+  },
+  {
+   "speaker": "MUM",
+   "text": "Riya? Bring that kitten inside, quick, before you both catch a cold!",
+   "start": 26.904,
+   "end": 31.153,
+   "words": [
+    {
+     "word": "Riya?",
+     "start": 26.976,
+     "end": 27.351
+    },
+    {
+     "word": "Bring",
+     "start": 27.768,
+     "end": 28.101
+    },
+    {
+     "word": "that",
+     "start": 28.143,
+     "end": 28.351
+    },
+    {
+     "word": "kitten",
+     "start": 28.351,
+     "end": 28.726
+    },
+    {
+     "word": "inside,",
+     "start": 28.726,
+     "end": 29.016
+    },
+    {
+     "word": "quick,",
+     "start": 29.017,
+     "end": 29.601
+    },
+    {
+     "word": "before",
+     "start": 29.643,
+     "end": 29.975
+    },
+    {
+     "word": "you",
+     "start": 29.975,
+     "end": 30.101
+    },
+    {
+     "word": "both",
+     "start": 30.101,
+     "end": 30.433
+    },
+    {
+     "word": "catch",
+     "start": 30.434,
+     "end": 30.685
+    },
+    {
+     "word": "a",
+     "start": 30.685,
+     "end": 30.726
+    },
+    {
+     "word": "cold!",
+     "start": 30.726,
+     "end": 31.184
+    }
+   ]
+  },
+  {
+   "speaker": "NARRATOR",
+   "text": "At home, Riya gave Meeku a bowl of warm milk.",
+   "start": 31.753,
+   "end": 35.182,
+   "words": [
+    {
+     "word": "At",
+     "start": 31.83,
+     "end": 32.007
+    },
+    {
+     "word": "home,",
+     "start": 32.008,
+     "end": 32.541
+    },
+    {
+     "word": "Riya",
+     "start": 32.541,
+     "end": 32.896
+    },
+    {
+     "word": "gave",
+     "start": 32.897,
+     "end": 33.252
+    },
+    {
+     "word": "Meeku",
+     "start": 33.253,
+     "end": 33.653
+    },
+    {
+     "word": "a",
+     "start": 33.653,
+     "end": 33.83
+    },
+    {
+     "word": "bowl",
+     "start": 33.83,
+     "end": 34.141
+    },
+    {
+     "word": "of",
+     "start": 34.141,
+     "end": 34.317
+    },
+    {
+     "word": "warm",
+     "start": 34.318,
+     "end": 34.63
+    },
+    {
+     "word": "milk.",
+     "start": 34.63,
+     "end": 35.207
+    }
+   ]
+  },
+  {
+   "speaker": "RIYA",
+   "text": "Look, Mum! She loves it!",
+   "start": 35.682,
+   "end": 39.234,
+   "words": [
+    {
+     "word": "Look,",
+     "start": 35.729,
+     "end": 36.076
+    },
+    {
+     "word": "Mum!",
+     "start": 36.296,
+     "end": 36.747
+    },
+    {
+     "word": "She",
+     "start": 37.557,
+     "end": 37.824
+    },
+    {
+     "word": "loves",
+     "start": 37.835,
+     "end": 38.217
+    },
+    {
+     "word": "it!",
+     "start": 38.229,
+     "end": 38.472
+    }
+   ]
+  },
+  {
+   "speaker": "NARRATOR",
+   "text": "The next morning, Meeku found an orange ball, and bounced all around the room!",
+   "start": 39.834,
+   "end": 43.99,
+   "words": [
+    {
+     "word": "The",
+     "start": 39.901,
+     "end": 40.016
+    },
+    {
+     "word": "next",
+     "start": 40.016,
+     "end": 40.208
+    },
+    {
+     "word": "morning,",
+     "start": 40.209,
+     "end": 40.709
+    },
+    {
+     "word": "Meeku",
+     "start": 40.709,
+     "end": 41.132
+    },
+    {
+     "word": "found",
+     "start": 41.132,
+     "end": 41.439
+    },
+    {
+     "word": "an",
+     "start": 41.439,
+     "end": 41.515
+    },
+    {
+     "word": "orange",
+     "start": 41.516,
+     "end": 41.862
+    },
+    {
+     "word": "ball,",
+     "start": 41.862,
+     "end": 42.285
+    },
+    {
+     "word": "and",
+     "start": 42.362,
+     "end": 42.63
+    },
+    {
+     "word": "bounced",
+     "start": 42.631,
+     "end": 43.015
+    },
+    {
+     "word": "all",
+     "start": 43.015,
+     "end": 43.285
+    },
+    {
+     "word": "around",
+     "start": 43.285,
+     "end": 43.514
+    },
+    {
+     "word": "the",
+     "start": 43.515,
+     "end": 43.63
+    },
+    {
+     "word": "room!",
+     "start": 43.631,
+     "end": 43.901
+    }
+   ]
+  },
+  {
+   "speaker": "RIYA",
+   "text": "Meeku, come back! That's my ball!",
+   "start": 44.49,
+   "end": 48.401,
+   "words": [
+    {
+     "word": "Meeku,",
+     "start": 44.537,
+     "end": 44.976
+    },
+    {
+     "word": "come",
+     "start": 45.243,
+     "end": 45.52
+    },
+    {
+     "word": "back!",
+     "start": 45.532,
+     "end": 45.914
+    },
+    {
+     "word": "That's",
+     "start": 46.712,
+     "end": 47.037
+    },
+    {
+     "word": "my",
+     "start": 47.048,
+     "end": 47.222
+    },
+    {
+     "word": "ball!",
+     "start": 47.233,
+     "end": 47.65
+    }
+   ]
+  },
+  {
+   "speaker": "NARRATOR",
+   "text": "Riya smiled. One small act of kindness had given her a brand-new best friend.",
+   "start": 48.901,
+   "end": 54.184,
+   "words": [
+    {
+     "word": "Riya",
+     "start": 48.973,
+     "end": 49.223
+    },
+    {
+     "word": "smiled.",
+     "start": 49.223,
+     "end": 49.848
+    },
+    {
+     "word": "One",
+     "start": 50.432,
+     "end": 50.848
+    },
+    {
+     "word": "small",
+     "start": 50.848,
+     "end": 51.181
+    },
+    {
+     "word": "act",
+     "start": 51.182,
+     "end": 51.472
+    },
+    {
+     "word": "of",
+     "start": 51.472,
+     "end": 51.556
+    },
+    {
+     "word": "kindness",
+     "start": 51.557,
+     "end": 52.098
+    },
+    {
+     "word": "had",
+     "start": 52.098,
+     "end": 52.264
+    },
+    {
+     "word": "given",
+     "start": 52.265,
+     "end": 52.556
+    },
+    {
+     "word": "her",
+     "start": 52.557,
+     "end": 52.682
+    },
+    {
+     "word": "a",
+     "start": 52.682,
+     "end": 52.807
+    },
+    {
+     "word": "brand-new",
+     "start": 52.807,
+     "end": 53.39
+    },
+    {
+     "word": "best",
+     "start": 53.39,
+     "end": 53.681
+    },
+    {
+     "word": "friend.",
+     "start": 53.682,
+     "end": 54.182
+    }
+   ]
+  }
+ ]
+}

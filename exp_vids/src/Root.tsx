@@ -39,9 +39,16 @@ import { PART4_FRAMES as EW2_P4, ExtremeWealthV2Part4 } from "./ExtremeWealthV2/
 import { PART5_FRAMES as EW2_P5, ExtremeWealthV2Part5 } from "./ExtremeWealthV2/part5";
 import { PART6_FRAMES as EW2_P6, ExtremeWealthV2Part6 } from "./ExtremeWealthV2/part6";
 
-// Each <Composition> is an entry in the sidebar!
 
-export const RemotionRoot: React.FC = () => {
+import { TB_FULL, TB_PARTS } from "./TrickBrain/compositions";
+import { Banner, LogoBrain, LogoBurst, Thumb1 as TBThumb1, Thumb2 as TBThumb2, Thumb3 as TBThumb3, Thumb4 as TBThumb4 } from "./TrickBrain/branding";
+
+// Finished stories stay in the code but are hidden from the Studio sidebar.
+// Set SHOW_ARCHIVE = true to see (or re-render) them again.
+const SHOW_ARCHIVE = false;
+
+// Each <Composition> is an entry in the sidebar!
+const ArchiveCompositions: React.FC = () => {
   return (
     <>
       <Composition
@@ -262,3 +269,23 @@ export const RemotionRoot: React.FC = () => {
     </>
   );
 };
+
+// The story currently being made
+export const RemotionRoot: React.FC = () => (
+  <>
+    {SHOW_ARCHIVE && <ArchiveCompositions />}
+    {/* Story 03 — How To Trick Your Brain */}
+    {TB_PARTS.map(({ C, frames }, i) => (
+      <Composition key={i} id={`TB-Part${i + 1}`} component={C} durationInFrames={frames} fps={30} width={1920} height={1080} />
+    ))}
+    <Composition id="TB-Full" component={TB_FULL.C} durationInFrames={TB_FULL.frames} fps={30} width={1920} height={1080} />
+    {/* Channel branding (Bazinga Reality) and this video's thumbnails — render as stills */}
+    <Composition id="BR-Logo-Burst" component={LogoBurst} durationInFrames={30} fps={30} width={1024} height={1024} />
+    <Composition id="BR-Logo-Brain" component={LogoBrain} durationInFrames={30} fps={30} width={1024} height={1024} />
+    <Composition id="BR-Banner" component={Banner} durationInFrames={30} fps={30} width={2560} height={1440} />
+    <Composition id="TB-Thumb1" component={TBThumb1} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="TB-Thumb2" component={TBThumb2} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="TB-Thumb3" component={TBThumb3} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="TB-Thumb4" component={TBThumb4} durationInFrames={30} fps={30} width={1920} height={1080} />
+  </>
+);

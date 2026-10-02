@@ -5,17 +5,19 @@
 //    Times are absolute seconds in the voiceover; OFFSET is the composition's start (PARTn_START).
 const path = require("path");
 const fs = require("fs");
-const R = require(path.join(__dirname, "..", "node_modules", "@remotion", "renderer"));
+const R = require("@remotion/renderer"); // resolves to the shared root node_modules
 
 const [bundleDir, comp, outDir, ...times] = process.argv.slice(2);
 const offset = parseFloat(process.env.OFFSET || "0");
+// SCALE=0.5 renders half-size stills (faster, lighter on memory)
+const scale = parseFloat(process.env.SCALE || "1");
 fs.mkdirSync(outDir, { recursive: true });
 (async () => {
   const composition = await R.selectComposition({ serveUrl: bundleDir, id: comp, inputProps: {} });
   for (const t of times) {
     const frame = Math.max(0, Math.min(composition.durationInFrames - 1, Math.round((parseFloat(t) - offset) * composition.fps)));
     const out = path.join(outDir, `${comp}-${String(t).replace(".", "_")}.png`);
-    await R.renderStill({ composition, serveUrl: bundleDir, frame, output: out, imageFormat: "png", chromiumOptions: { gl: "angle" } });
+    await R.renderStill({ composition, serveUrl: bundleDir, frame, output: out, imageFormat: "png", scale, chromiumOptions: { gl: "angle" } });
     console.log("ok", t);
   }
 })().catch((e) => {
