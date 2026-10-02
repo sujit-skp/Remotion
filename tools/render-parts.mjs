@@ -1,0 +1,106 @@
+// Render a long composition in parts (≤ 2.5 min each by default), then join them into one MP4.
+// Video parts are rendered muted and joined without re-encoding; the audio is rendered once for the
+// whole film and muxed in, so there are no clicks at the joins.
+//
+//   node ../tools/render-parts.mjs <CompId> <out.mp4> [options] [-- extra remotion render flags]   (run from the project folder)
+//
+//   --vo <voiceover.json>  cut on scene (section) boundaries from a cast.mjs / voiceover.mjs timing file
+//   --max <seconds>        longest part (default 150)
+//   --4k                   --scale=2 --crf=14 --x264-preset=medium (otherwise 1080p, crf 18)
+//   --720                  --scale=0.6667 --crf=23 (quick test render)
+//   --only 2,5             re-render just these parts (after a fix), then re-join
+//   --force                re-render every part even if it exists
+//   --list                 show the parts and exit
+//
+// Parts go to <out dir>/parts/<name>-NN.mp4 and are kept, so a fix only costs the parts it touches.
+// Example:  node ../tools/render-parts.mjs Little-Red-Hen-SelfOutline "Stories/1 THE LITTLE RED HEN/renders/Red-Hen-4K.mp4" --4k --vo "Stories/1 THE LITTLE RED HEN/voiceover.json"
+
+import { execFileSync, spawnSync } from "node:child_process";
+import fs from "node:fs";
+import path from "node:path";
+
+const argv = process.argv.slice(2);
+const dash = argv.indexOf("--");
+const args = dash >= 0 ? argv.slice(0, dash) : argv;
+const extra = dash >= 0 ? argv.slice(dash + 1) : [];
+const opt = (k, d) => {
+  const i = args.indexOf(`--${k}`);
+  return i >= 0 ? args[i + 1] : d;
+};
+const flag = (k) => args.includes(`--${k}`);
+const [comp, outArg] = args.filter((a, i) => !a.startsWith("--") && !args[i - 1]?.match(/^--(vo|max|only)$/));
+if (!comp || !outArg) {
+  console.log(fs.readFileSync(new URL(import.meta.url), "utf8").split("\n").filter((l) => l.startsWith("//")).map((l) => l.slice(3)).join("\n"));
+  process.exit(1);
+}
+
+const out = path.resolve(outArg);
+const name = path.basename(out, path.extname(out));
+const partsDir = path.join(path.dirname(out), "parts");
+fs.mkdirSync(partsDir, { recursive: true });
+const npx = process.platform === "win32" ? "npx.cmd" : "npx";
+const run = (cmdArgs) => {
+  console.log(`> npx ${cmdArgs.join(" ")}`);
+  const r = spawnSync(npx, cmdArgs, { stdio: "inherit", shell: process.platform === "win32" });
+  if (r.status !== 0) throw new Error(`failed: npx ${cmdArgs.join(" ")}`);
+};
+
+// ---------- composition length
+const listing = execFileSync(npx, ["remotion", "compositions"], { encoding: "utf8", shell: process.platform === "win32" });
+const row = listing.split(/\r?\n/).find((l) => l.trim().split(/\s+/)[0] === comp);
+if (!row) throw new Error(`composition ${comp} not found:\n${listing}`);
+const [, fpsStr, , framesStr] = row.trim().split(/\s+/);
+const fps = Number(fpsStr);
+const total = Number(framesStr);
+const maxF = Math.round(Number(opt("max", 150)) * fps);
+
+// ---------- cut points: scene starts if we have them, else even splits
+let cuts = [];
+if (opt("vo")) {
+  const vo = JSON.parse(fs.readFileSync(path.resolve(opt("vo")), "utf8"));
+  cuts = (vo.sections ?? vo.paragraphs ?? []).map((s) => Math.round(s.start * fps)).filter((f) => f > 0 && f < total);
+}
+const parts = [];
+let a = 0;
+while (a < total) {
+  // the furthest scene start that keeps this part ≤ max; otherwise a straight cut at max
+  const fits = cuts.filter((c) => c > a && c - a <= maxF);
+  let b = total - a <= maxF ? total : fits.length ? fits[fits.length - 1] : a + maxF;
+  if (b - a < fps * 20 && b < total) b = Math.min(total, a + maxF); // avoid tiny parts
+  parts.push([a, b - 1]);
+  a = b;
+}
+const file = (i) => path.join(partsDir, `${name}-${String(i + 1).padStart(2, "0")}.mp4`);
+const fmt = (f) => `${Math.floor(f / fps / 60)}:${String(Math.floor((f / fps) % 60)).padStart(2, "0")}`;
+parts.forEach(([s, e], i) => console.log(`part ${i + 1}: frames ${s}-${e}  (${fmt(s)}–${fmt(e + 1)}, ${((e - s + 1) / fps).toFixed(0)} s)${fs.existsSync(file(i)) ? "  [exists]" : ""}`));
+if (flag("list")) process.exit(0);
+
+// ---------- quality presets
+const quality = flag("4k")
+  ? ["--scale=2", "--crf=14", "--x264-preset=medium", "--color-space=bt709"]
+  : flag("720")
+    ? ["--scale=0.6666666667", "--crf=23"]
+    : ["--crf=18", "--color-space=bt709"];
+const only = opt("only") ? opt("only").split(",").map((n) => Number(n) - 1) : null;
+
+// ---------- render the video parts (muted)
+for (const [i, [s, e]] of parts.entries()) {
+  const want = only ? only.includes(i) : flag("force") || !fs.existsSync(file(i));
+  if (!want) continue;
+  console.log(`\n=== part ${i + 1}/${parts.length}  (${fmt(s)}–${fmt(e + 1)}) ===`);
+  run(["remotion", "render", comp, file(i), `--frames=${s}-${e}`, "--muted", ...quality, ...extra]);
+}
+const missing = parts.map((_, i) => i).filter((i) => !fs.existsSync(file(i)));
+if (missing.length) throw new Error(`missing parts: ${missing.map((i) => i + 1).join(", ")}`);
+
+// ---------- audio once, for the whole film (fast: no frames are screenshotted)
+const audio = path.join(partsDir, `${name}-audio.wav`);
+run(["remotion", "render", comp, audio, "--codec=wav", ...extra]);
+
+// ---------- join
+const list = path.join(partsDir, `${name}-list.txt`);
+fs.writeFileSync(list, parts.map((_, i) => `file '${file(i).replace(/\\/g, "/").replace(/'/g, "'\\''")}'`).join("\n"));
+console.log(`\n=== joining ${parts.length} parts → ${path.relative(process.cwd(), out)} ===`);
+execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", list, "-i", audio, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "320k", "-movflags", "+faststart", "-shortest", out], { stdio: "inherit" });
+const mb = (fs.statSync(out).size / 1e6).toFixed(0);
+console.log(`done: ${path.relative(process.cwd(), out)}  (${mb} MB, ${fmt(total)})`);

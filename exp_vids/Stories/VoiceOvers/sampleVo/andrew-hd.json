@@ -1,0 +1,571 @@
+{
+ "engine": "azure",
+ "text": "[quiet intensity] You're dead. Your heart has stopped, your eyes are shut, yet you're hovering over your own body watching doctors panic, more awake than ever.\n[tense curiosity] Why does everyone see the same tunnel, the same light, the same life review, and how did Maria spot a shoe no living eye could see? That shoe breaks science.\n[calm wonder] We're taught that death is a final, absolute end. A light that just switches off. But what if that moment isn't an ending at all?\n[thoughtful reflection] What if it's a different kind of experience altogether? From a car crash victim in Texas to a patient in a London hospital, the stories of those who return follow a startlingly similar pattern.",
+ "words": [
+  {
+   "word": "You're",
+   "start": 0.076,
+   "end": 0.336
+  },
+  {
+   "word": "dead.",
+   "start": 0.336,
+   "end": 0.64
+  },
+  {
+   "word": "Your",
+   "start": 1.032,
+   "end": 1.292
+  },
+  {
+   "word": "heart",
+   "start": 1.293,
+   "end": 1.553
+  },
+  {
+   "word": "has",
+   "start": 1.554,
+   "end": 1.6840000000000002
+  },
+  {
+   "word": "stopped,",
+   "start": 1.684,
+   "end": 2.2039999999999997
+  },
+  {
+   "word": "your",
+   "start": 2.553,
+   "end": 2.858
+  },
+  {
+   "word": "eyes",
+   "start": 2.858,
+   "end": 3.161
+  },
+  {
+   "word": "are",
+   "start": 3.161,
+   "end": 3.292
+  },
+  {
+   "word": "shut,",
+   "start": 3.293,
+   "end": 3.9010000000000002
+  },
+  {
+   "word": "yet",
+   "start": 4.161,
+   "end": 4.334
+  },
+  {
+   "word": "you're",
+   "start": 4.335,
+   "end": 4.596
+  },
+  {
+   "word": "hovering",
+   "start": 4.597,
+   "end": 5.031000000000001
+  },
+  {
+   "word": "over",
+   "start": 5.032,
+   "end": 5.249
+  },
+  {
+   "word": "your",
+   "start": 5.25,
+   "end": 5.467
+  },
+  {
+   "word": "own",
+   "start": 5.467,
+   "end": 5.771
+  },
+  {
+   "word": "body",
+   "start": 5.771,
+   "end": 6.162
+  },
+  {
+   "word": "watching",
+   "start": 6.163,
+   "end": 6.597
+  },
+  {
+   "word": "doctors",
+   "start": 6.597,
+   "end": 7.075
+  },
+  {
+   "word": "panic,",
+   "start": 7.076,
+   "end": 7.858
+  },
+  {
+   "word": "more",
+   "start": 7.902,
+   "end": 8.249
+  },
+  {
+   "word": "awake",
+   "start": 8.25,
+   "end": 8.597
+  },
+  {
+   "word": "than",
+   "start": 8.597,
+   "end": 8.812999999999999
+  },
+  {
+   "word": "ever.",
+   "start": 8.814,
+   "end": 9.379
+  },
+  {
+   "word": "Why",
+   "start": 10.352,
+   "end": 10.507
+  },
+  {
+   "word": "does",
+   "start": 10.508,
+   "end": 10.702
+  },
+  {
+   "word": "everyone",
+   "start": 10.702,
+   "end": 11.168
+  },
+  {
+   "word": "see",
+   "start": 11.168,
+   "end": 11.362
+  },
+  {
+   "word": "the",
+   "start": 11.362,
+   "end": 11.478
+  },
+  {
+   "word": "same",
+   "start": 11.479,
+   "end": 11.866999999999999
+  },
+  {
+   "word": "tunnel,",
+   "start": 11.867,
+   "end": 12.527000000000001
+  },
+  {
+   "word": "the",
+   "start": 12.527,
+   "end": 12.681999999999999
+  },
+  {
+   "word": "same",
+   "start": 12.683,
+   "end": 12.993
+  },
+  {
+   "word": "light,",
+   "start": 12.993,
+   "end": 13.419
+  },
+  {
+   "word": "the",
+   "start": 13.653,
+   "end": 13.807
+  },
+  {
+   "word": "same",
+   "start": 13.808,
+   "end": 14.158
+  },
+  {
+   "word": "life",
+   "start": 14.158,
+   "end": 14.468
+  },
+  {
+   "word": "review,",
+   "start": 14.469,
+   "end": 14.934999999999999
+  },
+  {
+   "word": "and",
+   "start": 15.168,
+   "end": 15.362
+  },
+  {
+   "word": "how",
+   "start": 15.362,
+   "end": 15.517
+  },
+  {
+   "word": "did",
+   "start": 15.518,
+   "end": 15.634
+  },
+  {
+   "word": "Maria",
+   "start": 15.634,
+   "end": 15.983
+  },
+  {
+   "word": "spot",
+   "start": 15.984,
+   "end": 16.294
+  },
+  {
+   "word": "a",
+   "start": 16.294,
+   "end": 16.332
+  },
+  {
+   "word": "shoe",
+   "start": 16.333,
+   "end": 16.642999999999997
+  },
+  {
+   "word": "no",
+   "start": 16.644,
+   "end": 16.877
+  },
+  {
+   "word": "living",
+   "start": 16.877,
+   "end": 17.226
+  },
+  {
+   "word": "eye",
+   "start": 17.226,
+   "end": 17.342
+  },
+  {
+   "word": "could",
+   "start": 17.343,
+   "end": 17.537
+  },
+  {
+   "word": "see?",
+   "start": 17.537,
+   "end": 18.04
+  },
+  {
+   "word": "That",
+   "start": 18.352,
+   "end": 18.624
+  },
+  {
+   "word": "shoe",
+   "start": 18.624,
+   "end": 19.089
+  },
+  {
+   "word": "breaks",
+   "start": 19.129,
+   "end": 19.517000000000003
+  },
+  {
+   "word": "science.",
+   "start": 19.518,
+   "end": 20.293
+  },
+  {
+   "word": "We're",
+   "start": 21.247,
+   "end": 21.512999999999998
+  },
+  {
+   "word": "taught",
+   "start": 21.514,
+   "end": 21.825
+  },
+  {
+   "word": "that",
+   "start": 21.825,
+   "end": 22.047
+  },
+  {
+   "word": "death",
+   "start": 22.047,
+   "end": 22.535
+  },
+  {
+   "word": "is",
+   "start": 22.536,
+   "end": 22.713
+  },
+  {
+   "word": "a",
+   "start": 22.714,
+   "end": 22.758
+  },
+  {
+   "word": "final,",
+   "start": 22.758,
+   "end": 23.555999999999997
+  },
+  {
+   "word": "absolute",
+   "start": 23.646,
+   "end": 24.402
+  },
+  {
+   "word": "end.",
+   "start": 24.403,
+   "end": 25.025
+  },
+  {
+   "word": "A",
+   "start": 25.246,
+   "end": 25.378999999999998
+  },
+  {
+   "word": "light",
+   "start": 25.379,
+   "end": 25.78
+  },
+  {
+   "word": "that",
+   "start": 25.78,
+   "end": 26.046
+  },
+  {
+   "word": "just",
+   "start": 26.047,
+   "end": 26.535
+  },
+  {
+   "word": "switches",
+   "start": 26.536,
+   "end": 27.069000000000003
+  },
+  {
+   "word": "off.",
+   "start": 27.069,
+   "end": 27.823999999999998
+  },
+  {
+   "word": "But",
+   "start": 28.092,
+   "end": 28.314
+  },
+  {
+   "word": "what",
+   "start": 28.314,
+   "end": 28.491
+  },
+  {
+   "word": "if",
+   "start": 28.492,
+   "end": 28.580000000000002
+  },
+  {
+   "word": "that",
+   "start": 28.58,
+   "end": 28.802
+  },
+  {
+   "word": "moment",
+   "start": 28.803,
+   "end": 29.291
+  },
+  {
+   "word": "isn't",
+   "start": 29.336,
+   "end": 29.779999999999998
+  },
+  {
+   "word": "an",
+   "start": 29.78,
+   "end": 30.001
+  },
+  {
+   "word": "ending",
+   "start": 30.046,
+   "end": 30.49
+  },
+  {
+   "word": "at",
+   "start": 30.49,
+   "end": 30.578
+  },
+  {
+   "word": "all?",
+   "start": 30.579,
+   "end": 31.113
+  },
+  {
+   "word": "What",
+   "start": 31.88,
+   "end": 32.053
+  },
+  {
+   "word": "if",
+   "start": 32.054,
+   "end": 32.14
+  },
+  {
+   "word": "it's",
+   "start": 32.14,
+   "end": 32.313
+  },
+  {
+   "word": "a",
+   "start": 32.314,
+   "end": 32.357
+  },
+  {
+   "word": "different",
+   "start": 32.358,
+   "end": 32.791999999999994
+  },
+  {
+   "word": "kind",
+   "start": 32.793,
+   "end": 32.966
+  },
+  {
+   "word": "of",
+   "start": 32.967,
+   "end": 33.053
+  },
+  {
+   "word": "experience",
+   "start": 33.054,
+   "end": 33.793
+  },
+  {
+   "word": "altogether?",
+   "start": 33.793,
+   "end": 34.662
+  },
+  {
+   "word": "From",
+   "start": 34.922,
+   "end": 35.183
+  },
+  {
+   "word": "a",
+   "start": 35.184,
+   "end": 35.269999999999996
+  },
+  {
+   "word": "car",
+   "start": 35.271,
+   "end": 35.53
+  },
+  {
+   "word": "crash",
+   "start": 35.531,
+   "end": 35.922
+  },
+  {
+   "word": "victim",
+   "start": 35.922,
+   "end": 36.227
+  },
+  {
+   "word": "in",
+   "start": 36.227,
+   "end": 36.312999999999995
+  },
+  {
+   "word": "Texas",
+   "start": 36.314,
+   "end": 37.14
+  },
+  {
+   "word": "to",
+   "start": 37.227,
+   "end": 37.443999999999996
+  },
+  {
+   "word": "a",
+   "start": 37.445,
+   "end": 37.488
+  },
+  {
+   "word": "patient",
+   "start": 37.488,
+   "end": 37.966
+  },
+  {
+   "word": "in",
+   "start": 37.967,
+   "end": 38.097
+  },
+  {
+   "word": "a",
+   "start": 38.097,
+   "end": 38.183
+  },
+  {
+   "word": "London",
+   "start": 38.184,
+   "end": 38.531
+  },
+  {
+   "word": "hospital,",
+   "start": 38.532,
+   "end": 39.44499999999999
+  },
+  {
+   "word": "the",
+   "start": 39.488,
+   "end": 39.661
+  },
+  {
+   "word": "stories",
+   "start": 39.662,
+   "end": 40.096
+  },
+  {
+   "word": "of",
+   "start": 40.097,
+   "end": 40.227000000000004
+  },
+  {
+   "word": "those",
+   "start": 40.227,
+   "end": 40.529999999999994
+  },
+  {
+   "word": "who",
+   "start": 40.531,
+   "end": 40.661
+  },
+  {
+   "word": "return",
+   "start": 40.661,
+   "end": 41.269
+  },
+  {
+   "word": "follow",
+   "start": 41.27,
+   "end": 41.661
+  },
+  {
+   "word": "a",
+   "start": 41.661,
+   "end": 41.747
+  },
+  {
+   "word": "startlingly",
+   "start": 41.748,
+   "end": 42.574999999999996
+  },
+  {
+   "word": "similar",
+   "start": 42.575,
+   "end": 43.095000000000006
+  },
+  {
+   "word": "pattern.",
+   "start": 43.096,
+   "end": 43.574999999999996
+  }
+ ]
+}

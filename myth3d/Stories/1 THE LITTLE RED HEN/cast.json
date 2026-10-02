@@ -1,0 +1,18 @@
+{
+  "lang": "en-US",
+  "gaps": { "line": 0.38, "sameSpeaker": 0.28, "section": 1.1, "lead": 0.6, "tail": 2.0 },
+  "voices": {
+    "NARRATOR": { "voice": "en-US-JennyNeural", "styles": true, "style": "friendly", "rate": -6, "pitch": 0 },
+    "RUBY": { "voice": "en-US-SaraNeural", "styles": true, "style": "cheerful", "rate": -2, "pitch": 6 },
+    "PIP": { "voice": "en-US-AnaNeural", "rate": 2, "pitch": 6 },
+    "POPPY": { "voice": "en-GB-MaisieNeural", "rate": 0, "pitch": 10 },
+    "BENNY": { "voice": "en-US-TonyNeural", "styles": true, "style": "friendly", "rate": -14, "pitch": -16 },
+    "DAISY": { "voice": "en-GB-SoniaNeural", "styles": true, "style": "cheerful", "rate": -4, "pitch": 8 },
+    "MILO": { "voice": "en-US-JasonNeural", "styles": true, "style": "excited", "rate": 6, "pitch": 14 },
+    "OWL": { "voice": "en-GB-RyanNeural", "styles": true, "style": "chat", "rate": -16, "pitch": -14 }
+  },
+  "groups": {
+    "ALL": ["RUBY", "BENNY", "DAISY", "MILO", "PIP", "POPPY"],
+    "PIP & POPPY": ["PIP", "POPPY"]
+  }
+}

@@ -13,6 +13,9 @@ build/
 out/
 **/out/
 
+# Voiceover caches (tools/cast.mjs) — local speed-up only
+**/vo-cache/
+
 # Media — code only in this repo
 media/
 **/media/

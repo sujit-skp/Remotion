@@ -11,7 +11,12 @@ export type SfxName =
   | "clock-tick" | "car-horn" | "car-zoom" | "helicopter" | "plane"
   | "phone-hold" | "dice" | "candy-jar" | "camera-shutter" | "treadmill" | "thermostat"
   | "neuron-zap" | "power-down" | "glitch" | "beep-monitor" | "baboon" | "savanna"
-  | "flatline" | "tunnel-wind" | "glass-shatter" | "heavenly-shimmer" | "heavenly-shimmer1" | "heavenly-shimmer2" | "footsteps" | "door-light";
+  | "flatline" | "tunnel-wind" | "glass-shatter" | "heavenly-shimmer" | "heavenly-shimmer1" | "heavenly-shimmer2" | "footsteps" | "door-light"
+  // generated with tools/synth.py
+  | "phone-buzz" | "notification" | "notification1"
+  | "fire-synth" | "snore-synth" | "roar-synth" | "roar-synth1" | "siren-synth" | "flies-synth"
+  // synthesised variants of the everyday sounds (tools/synth.py --match <original>), rotated with the original
+  | "pop-synth" | "pop-synth1" | "pop-synth2" | "pop-small-synth" | "pop-small-synth1" | "pop-small-synth2" | "click-synth" | "click-synth1" | "click-synth2" | "whoosh-synth" | "whoosh-synth1" | "whoosh-synth2" | "whoosh-soft-synth" | "whoosh-soft-synth1" | "whoosh-soft-synth2" | "swipe-synth" | "swipe-synth1" | "swipe-synth2" | "ding-synth" | "ding-synth1" | "ding-synth2" | "slam-synth" | "slam-synth1" | "slam-synth2";
 
 // The sound files themselves are pre-mixed (about -25 to -30 dB), so they play at
 // full file volume. Use `gain` on a cue to adjust a single moment.
@@ -40,6 +45,40 @@ export interface SfxCue {
   // Override the maximum length (seconds)
   readonly len?: number;
 }
+
+// Families of interchangeable files. rotateVariants() cycles each family in time order across a whole
+// story, so the same file never plays twice in a row (the user dislikes hearing the same sound over and over).
+// Cues can name any member (usually the original); the rotation picks the actual file.
+export const VARIANT_GROUPS: readonly (readonly SfxName[])[] = [
+  ["heavenly-shimmer", "heavenly-shimmer1", "heavenly-shimmer2"],
+  ["notification", "notification1"],
+  ["roar-synth", "roar-synth1"],
+  ["pop", "pop-synth", "pop-synth1", "pop-synth2"],
+  ["pop-small", "pop-small-synth", "pop-small-synth1", "pop-small-synth2"],
+  ["click", "click-synth", "click-synth1", "click-synth2"],
+  ["whoosh", "whoosh-synth", "whoosh-synth1", "whoosh-synth2"],
+  ["whoosh-soft", "whoosh-soft-synth", "whoosh-soft-synth1", "whoosh-soft-synth2"],
+  ["swipe", "swipe-synth", "swipe-synth1", "swipe-synth2"],
+  ["ding", "ding-synth", "ding-synth1", "ding-synth2"],
+  ["slam", "slam-synth", "slam-synth1", "slam-synth2"],
+];
+
+// Give it every cue of a story (all parts); any cue naming a family member gets the next file in that family.
+export const rotateVariants = (cues: readonly SfxCue[], groups: readonly (readonly SfxName[])[] = VARIANT_GROUPS): SfxCue[] => {
+  const next = new Map<number, number>();
+  return [...cues]
+    .sort((a, b) => a.at - b.at)
+    .map((c) => {
+      const g = groups.findIndex((fam) => fam.includes(c.name));
+      if (g < 0) {
+        return c;
+      }
+      const i = next.get(g) ?? 0;
+      next.set(g, i + 1);
+      // keep the original's length cap (e.g. ding 1.8 s) when a variant takes its place
+      return { ...c, name: groups[g][i % groups[g].length], len: c.len ?? MAX_LENGTH[c.name] };
+    });
+};
 
 // Plays a list of cues; `offset` is the absolute time where this composition starts
 export const SfxTrack: React.FC<{ readonly cues: readonly SfxCue[]; readonly offset: number }> = ({ cues, offset }) => (

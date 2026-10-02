@@ -1,0 +1,60 @@
+{
+ "text": "In the silence of Mount Kailash, Mahadev sits in deep meditation.",
+ "words": [
+  {
+   "word": "In",
+   "start": 0,
+   "end": 0.151
+  },
+  {
+   "word": "the",
+   "start": 0.197,
+   "end": 0.267
+  },
+  {
+   "word": "silence",
+   "start": 0.313,
+   "end": 0.766
+  },
+  {
+   "word": "of",
+   "start": 0.801,
+   "end": 0.848
+  },
+  {
+   "word": "Mount",
+   "start": 0.917,
+   "end": 1.126
+  },
+  {
+   "word": "Kailash,",
+   "start": 1.207,
+   "end": 1.834
+  },
+  {
+   "word": "Mahadev",
+   "start": 2.043,
+   "end": 2.531
+  },
+  {
+   "word": "sits",
+   "start": 2.612,
+   "end": 2.868
+  },
+  {
+   "word": "in",
+   "start": 2.914,
+   "end": 2.984
+  },
+  {
+   "word": "deep",
+   "start": 3.053,
+   "end": 3.262
+  },
+  {
+   "word": "meditation.",
+   "start": 3.332,
+   "end": 4.365
+  }
+ ]
+}

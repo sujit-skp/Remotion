@@ -5,17 +5,18 @@ Finished stories: `src/WhenYouDie/` (02) and `src/ExtremeWealthV2/` (01, rebuilt
 Start a new story with the prompt in `../START-PROMPT-2D.txt`.
 
 ## Inputs for a story (one folder per story)
-`out/<NN><StoryName>/` contains:
+New stories live in `Stories/<NN> <Story Name>/` and **all of that story's media stays in that folder** (script, voiceover WAV + JSON/SRT, timing tables, plan, renders). When Remotion needs a file under `public/` (e.g. the voice for `staticFile`), hard-link it there (`New-Item -ItemType HardLink`) instead of copying. Older stories used `out/<NN><StoryName>/`, which contains:
 - The voiceover — one WAV, or several numbered WAVs in `Audio/` (join them losslessly with ffmpeg concat, check the seam, save to `public/audio/<story>-voice.wav`)
 - `Story Script.txt` — the script (sections may only be separated by blank lines; take all wording from here)
 - A timestamp file (SRT from speech-to-text) — use it for timing only; its wording has errors
 
 If the user gives only a script, generate the voiceover with Azure first: format the script into one beat per line with delivery tags (`[quiet intensity] …`), show it, ask which voice (the user's three: `en-US-Andrew:DragonHDLatestNeural`, `en-US-AndrewMultilingualNeural`, `en-US-Steffan:DragonHDLatestNeural`), then run `node ../tools/tts.mjs --file <script> --voice <id> --wav --out <story folder>/vo`. Its `.json` has exact word timings, so no SRT or `align-words` step is needed.
 
-## Before building (always, and wait for approval)
+## Before building (decide, don't ask)
+The user does not want approval stops: make these decisions yourself from the style rules, record them in `Stories/<story>/plan.md`, build through to the finished render, and report at the end. (Still ask which voice for a new English voiceover, and ask only when genuinely blocked, e.g. a real-world sound that can't be synthesised.)
 1. Plan: parts (~1.5–2.5 min each, cut in a pause between sentences), cast (reuse vs new), background mood per section, storyboard for Part 1.
-2. SFX: build the cue plan from the files **already in `public/sfx`**. When nothing existing works, first try `python ../tools/synth.py <sound> --to exp_vids` (`--list` shows the 22 types: pops, whooshes, dings, shimmers, risers, booms, heartbeat, ticks, wind…); it writes `<sound>-synth*.mp3` at library level. Tell the user which files you added. Ask the user for a file only for real-world sounds synthesis can't do (animals, vehicles, glass, crowds), 1–2 at most. The user dislikes long shopping lists.
-3. List open questions with a recommended default for each (tone, sensitive labels/numbers, real people, title).
+2. SFX: build the cue plan from the files **already in `public/sfx`**. When nothing existing works, first try `python ../tools/synth.py <sound> --to exp_vids` (`--list` shows the types: pops, whooshes, dings, shimmers, risers, booms, heartbeat, ticks, wind, roar, meow, rain…); it writes `<sound>-synth*.mp3` at library level. Tell the user which files you added. Ask the user for a file only for real-world sounds synthesis can't do (animals, vehicles, glass, crowds), 1–2 at most. The user dislikes long shopping lists.
+3. Resolve open questions with sensible defaults (tone, sensitive labels/numbers, real people, title) and note them in plan.md.
 
 ## Style rules (agreed with the user)
 - **Continuous sequences, not cuts.** One set per sequence (~8–25 s), about 6–8 hard cuts per minute at most. Move between beats with the `Shot` keyframe camera (zoom/pan), walk-ins, crossfades and zoom-throughs (e.g. into a lamp → white flash → tunnel). Frequent cuts "tire the eye" — the user rejected a 23-scene, 89-second part.
@@ -28,12 +29,14 @@ If the user gives only a script, generate the voiceover with Azure first: format
 - Serious stories: calm, awed tone with gentle humour; no comedy stings.
 - Recurring cast (`ExtremeWealth/lib/Figure.tsx`): Everyman (blue cap), Billionaire, Yes-men, Scientist (lab coat), Brain mascot. `Figure` also supports `hair` (short/long/bun), `outfit` gown/scrubs, `hat="surgical"`, `mask`, `ghost` (soul tail), expressions `asleep`/`blissful`.
 - Real people appear as plain stick figures with a name tag — no likenesses.
+- **Fresh lead per story**: define the story's lead in `src/<Story>/lib/cast.tsx` as a `Figure` wrapper with its own shirt colour, hair and accessories (story 03 used `Hero`: teal shirt `#12a39a`, messy brown hair, round glasses). Don't reuse Everyman or a previous lead; the Brain mascot and Scientist may recur.
+- **Characters never talk**: no `talking` mouth animation on any Figure or Brain — the narrator is the only voice. Characters react with expressions and poses instead.
 
 ## Code layout
 - `src/ExtremeWealth/lib/` — shared library: `theme.ts`, `draw.tsx` (Stage, Cam, Title, Bubble, Stamp, ChapterTag, Sparkle…), `Figure.tsx`, `Brain.tsx`, `backgrounds*.tsx`, `props*.tsx`, `sfx.tsx`. Keep changes backward compatible (optional props only).
 - `src/ExtremeWealth/Timeline.tsx` — plays scenes + voice + SFX for a time window; pass `voice="audio/<file>.wav"` per story.
 - `src/WhenYouDie/lib/` — reusable pieces from story 02: `camera.tsx` (`Shot`, `camAt`, `ease`), `hospital.tsx` (ER room, bed, `Patient`, `HeartMonitor`, `Medic`, OR table), `spirit.tsx` (`Soul`, `Glow`, `BeingOfLight`, `Tunnel`, `LightRealm`, `StarSky`, `GlowDoor`), `icons.tsx`, `props*.tsx`.
-- Per story: `src/<Story>/voice.ts`, `partN/` (scene files + `index.tsx` with `PARTN_START/END`, `PARTN_SCENES` in absolute seconds, `PARTN_SFX`), `Full.tsx` (all parts, for the audio mix). Register `<ID>-PartN` and `<ID>-Full` in `src/Root.tsx`.
+- Per story: `src/<Story>/voice.ts`, `partN/` (scene files + `index.tsx` with `PARTN_START/END`, `PARTN_SCENES` in absolute seconds, `PARTN_SFX`), `Full.tsx` (all parts, for the audio mix). Register `<ID>-PartN` and `<ID>-Full` in `src/Root.tsx` inside `RemotionRoot` (the current story). Finished stories live in `ArchiveCompositions`, hidden from the Studio sidebar unless `SHOW_ARCHIVE = true`; when a story is finished, move its compositions there.
 
 ## Timing
 - Azure voiceovers (`tools/tts.mjs`) come with a `.json` of exact word start/end times — use it directly.
@@ -43,7 +46,7 @@ If the user gives only a script, generate the voiceover with Azure first: format
 ## Sound effects
 - Files in `public/sfx/*.mp3` (copies grouped in `public/sfx/category/`, keep new files copied there too). The user pre-mixes them; **no volume presets** — play at file level. Use a cue's `gain` only for a single moment, e.g. when a new file is much louder than the voice (check with `volumedetect`; the voice averages about −24 dB). Use `len` to stop long files before the next beat.
 - Density: the user wants plenty of sound — roughly one cue every 1.5–2 s, each on an on-screen event (pop-in → pop/pop-small, slides → swipe, impacts/stamps → slam, reveals → ding/heavenly-shimmer, camera moves → whoosh/whoosh-soft, writing → marker). Too few cues felt empty; confirm with the user if unsure.
-- **Variants**: when a sound has variants (`name`, `name1`, `name2` — e.g. `heavenly-shimmer*`), rotate them in time order across the whole story so the same file never plays twice in a row.
+- **Variants**: when a sound has variants (`name`, `name1`, `name2` — e.g. `heavenly-shimmer*`, `notification*`), rotate them across the whole story so the same file never plays twice in a row. Every everyday sound now has synthesised siblings (`pop`, `pop-small`, `click`, `whoosh`, `whoosh-soft`, `swipe`, `ding`, `slam` → `<name>-synth`, `-synth1`, `-synth2`, level-matched with `tools/synth.py --match`); cues just name the original and the rotation spreads them over the family. When a story leans on another sound a lot, generate siblings the same way (`python ../tools/synth.py <sound> --variants 3 --match <original> --to exp_vids`) and add the family. Do it in code: list the family in `VARIANT_GROUPS` (sfx.tsx) and pass all of the story's cues through `rotateVariants()` once (see `src/TrickBrain/compositions.tsx`), then give each part its window of the rotated list.
 - Un-mixed files that arrive much louder than their siblings get a per-file level in `FILE_LEVEL` (sfx.tsx) matched to the sibling's mean; remove the entry once the user re-mixes the file.
 - New SFX names must be added to `SfxName` (and `MAX_LENGTH` if long) in `ExtremeWealth/lib/sfx.tsx`.
 
@@ -51,7 +54,7 @@ If the user gives only a script, generate the voiceover with Azure first: format
 1. Read script + timestamps, compute word times, plan (see "Before building").
 2. Build part by part. For each part: `npx tsc --noEmit` (ignore old `src/WealthBuilder` errors), `npx eslint src/<Story>`, then render **stills across every sequence** (several per sequence, including mid-transition frames), tile them into contact sheets, fix overlaps/cut-offs/black edges, re-check.
    - Fast stills: `npx remotion bundle --out-dir=<tmp>/bundle` once, then `OFFSET=<PARTN_START> node scripts/stills.cjs <tmp>/bundle <CompId> <outDir> t1 t2 …` (absolute seconds), then `bash scripts/sheets.sh <outDir> <CompId>` to tile them into contact sheets and view those images. To check one part before it is in `Root.tsx`, bundle a small `partN/entry.tsx` that calls `registerRoot` with just that composition.
-3. Render each finished part **directly in 4K** (no 1080p previews), one render at a time (building the next part meanwhile is fine). A ~2-min part takes ~20–30 min.
+3. Render each finished part **directly in 4K** (no 1080p previews), one render at a time (building the next part meanwhile is fine). A ~2-min part takes ~20–30 min. Renders go to `Stories/<story>/renders/`.
 4. Final compile: render the full audio (`npx remotion render <ID>-Full <story>/renders/full-audio.wav --codec=wav`), then join the part MP4s with ffmpeg concat (`-c:v copy`) and mux the full audio (`-c:a aac -b:a 320k`).
 5. SFX-only changes: re-render the full audio and re-mux (~5 min); no picture re-render needed.
 
@@ -64,3 +67,12 @@ If the user gives only a script, generate the voiceover with Azure first: format
 npx remotion render <CompId> out/<Story>/renders/<Name>-4K.mp4 --scale=2 --image-format=png --crf=12 --x264-preset=slow --color-space=bt709 --audio-bitrate=320k
 ```
 The MP4 only appears when the render finishes. System ffmpeg (WinGet) has the full filter set; Remotion's bundled ffmpeg does not. ffmpeg `drawtext` needs `fontfile='C\:/Windows/Fonts/arial.ttf'` on this machine.
+
+## Channel: Bazinga Reality
+Tagline: "Real science. Ridiculous drawings." Logos and banner are Remotion stills in `src/TrickBrain/branding.tsx` (`BR-Logo-Burst`, `BR-Logo-Brain`, `BR-Banner`, banner title inside YouTube's 1546x423 safe area); exports are in `Stories/03 How To Trick Your Brain/branding/`.
+
+**Thumbnails per video** (in the story's `thumbnails/` folder): at least 4, designed at 1920x1080, rendered with `--scale=4 --frame=15` to 8K PNG (frame 0 catches characters mid-blink; still comps are 30 frames long), plus a 1280x720 JPG for upload (`ffmpeg -q:v 2`, YouTube's limit is 2 MB). Rules: one big emotion, 3–4 words, high contrast, nothing important bottom-right (timestamp).
+
+## Story status
+- 01 Extreme Wealth (`src/ExtremeWealthV2/`), 02 When You Die (`src/WhenYouDie/`): finished.
+- 03 How To Trick Your Brain (`src/TrickBrain/`): full 4K render done (`Stories/03 How To Trick Your Brain/renders/How To Trick Your Brain-FULL-4K.mp4`, 10:34); waiting for the user's change requests. To apply changes: edit scenes, delete only the affected part MP4s, rerun `renders/render-all.sh` (skips parts that exist), re-mux. SFX-only changes need only the full-audio render + mux. Check `render-log.txt` first. Story 03 keeps its own frozen `STORY03_GROUPS` for SFX rotation.

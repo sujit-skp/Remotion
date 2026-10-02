@@ -30,7 +30,7 @@ const opt = (name, def) => {
 };
 const engine = opt("engine", "azure");
 const env = (k) => {
-  if (!process.env[k] || process.env[k].startsWith("PASTE")) throw new Error(`${k} missing in myth3d/.env`);
+  if (!process.env[k] || process.env[k].startsWith("PASTE")) throw new Error(`${k} missing in Remotion/.env`);
   return process.env[k];
 };
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -46,6 +46,11 @@ const TAGS = {
   whisper: { rate: -10, pitch: -2, volume: -20 },
   excited: { rate: 8, pitch: 4, volume: 4 },
   sad: { rate: -12, pitch: -4, volume: -8 },
+  playful: { rate: 4, pitch: 3, volume: 2 },
+  "wry humor": { rate: -4, pitch: -2, volume: -2 },
+  confident: { rate: 0, pitch: -1, volume: 4 },
+  conspiratorial: { rate: -6, pitch: -2, volume: -10 },
+  "warm encouragement": { rate: -4, pitch: 1, volume: 0 },
 };
 const num = (v) => Number(String(v).replace("%", ""));
 const pct = (n) => `${n >= 0 ? "+" : ""}${n}%`;
@@ -60,7 +65,7 @@ const taggedSsml = (text) =>
       const line = m ? m[2] : l;
       return `<prosody rate="${pct(num(opt("rate", 0)) + (t.rate ?? 0))}" pitch="${pct(num(opt("pitch", 0)) + (t.pitch ?? 0))}" volume="${pct(t.volume ?? 0)}">${esc(line)}</prosody>`;
     })
-    .join('<break time="700ms"/>');
+    .join(`<break time="${opt("gap", 350)}ms"/>`);
 
 // ---------- Azure ----------
 
@@ -83,31 +88,81 @@ const azure = async (text) => {
 
   const voice = opt("voice", "hi-IN-MadhurNeural");
   const lang = voice.split("-").slice(0, 2).join("-");
-  let inner = /^\s*\[[^\]]+\]/m.test(text)
-    ? taggedSsml(text)
-    : `<prosody rate="${opt("rate", "+0%")}" pitch="${opt("pitch", "+0%")}">${esc(text)}</prosody>`;
-  if (opt("style")) inner = `<mstts:express-as style="${opt("style")}">${inner}</mstts:express-as>`;
-  const ssml = opt("ssml")
-    ? fs.readFileSync(path.resolve(opt("ssml")), "utf8")
-    : `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="${lang}"><voice name="${voice}">${inner}</voice></speak>`;
-
-  const words = [];
-  synth.wordBoundary = (_, e) => {
-    const start = e.audioOffset / 1e7;
-    const end = start + e.duration / 1e7;
-    if (e.boundaryType === sdk.SpeechSynthesisBoundaryType.Punctuation) {
-      if (words.length) words.at(-1).word += e.text; // keep । , . on the word so SRT can split sentences
-      return;
-    }
-    if (e.boundaryType === sdk.SpeechSynthesisBoundaryType.Word) words.push({ word: e.text, start, end });
+  const wrap = (inner) => {
+    if (opt("style")) inner = `<mstts:express-as style="${opt("style")}">${inner}</mstts:express-as>`;
+    return `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="${lang}"><voice name="${voice}">${inner}</voice></speak>`;
   };
 
-  const result = await new Promise((resolve, reject) => synth.speakSsmlAsync(ssml, resolve, reject));
-  synth.close();
-  if (result.reason !== sdk.ResultReason.SynthesizingAudioCompleted) {
-    throw new Error(`Azure: ${sdk.CancellationDetails.fromResult(result).errorDetails}`);
+  // Tagged scripts are synthesised one paragraph (blank-line block) at a time and joined:
+  // Azure caps a single request at 10 minutes. Pauses: --gap between lines (ms, default 350), --para-gap after a paragraph (600).
+  let docs;
+  if (opt("ssml")) docs = [fs.readFileSync(path.resolve(opt("ssml")), "utf8")];
+  else if (/^\s*\[[^\]]+\]/m.test(text)) {
+    const blocks = text.split(/\r?\n\s*\r?\n/).map((b) => b.trim()).filter(Boolean);
+    docs = blocks.map((b, i) => wrap(taggedSsml(b) + (i < blocks.length - 1 ? `<break time="${opt("para-gap", 600)}ms"/>` : "")));
+  } else docs = [wrap(`<prosody rate="${opt("rate", "+0%")}" pitch="${opt("pitch", "+0%")}">${esc(text)}</prosody>`)];
+
+  const pcmOf = (wav) => {
+    let o = 12;
+    while (o < wav.length) {
+      const id = wav.toString("ascii", o, o + 4);
+      const size = wav.readUInt32LE(o + 4);
+      if (id === "data") return wav.subarray(o + 8, o + 8 + size);
+      o += 8 + size + (size % 2);
+    }
+    throw new Error("no data chunk");
+  };
+
+  const words = [];
+  const parts = [];
+  let clock = 0;
+  for (const [i, ssml] of docs.entries()) {
+    if (docs.length > 1) process.stdout.write(`[${i + 1}/${docs.length}] `);
+    for (let attempt = 1; ; attempt++) {
+      const s = new sdk.SpeechSynthesizer(config, null);
+      const got = [];
+      s.wordBoundary = (_, e) => {
+        const start = clock + e.audioOffset / 1e7;
+        if (e.boundaryType === sdk.SpeechSynthesisBoundaryType.Punctuation) {
+          if (got.length) got.at(-1).word += e.text; // keep । , . on the word so SRT can split sentences
+        } else if (e.boundaryType === sdk.SpeechSynthesisBoundaryType.Word) {
+          got.push({ word: e.text, start, end: start + e.duration / 1e7 });
+        }
+      };
+      const result = await new Promise((resolve, reject) => s.speakSsmlAsync(ssml, resolve, reject));
+      s.close();
+      if (result.reason === sdk.ResultReason.SynthesizingAudioCompleted) {
+        const audio = Buffer.from(result.audioData);
+        const pcm = args.includes("--wav") ? pcmOf(audio) : audio;
+        parts.push(pcm);
+        words.push(...got);
+        clock += args.includes("--wav") ? pcm.length / 2 / 48000 : result.audioDuration / 1e7;
+        break;
+      }
+      const err = sdk.CancellationDetails.fromResult(result).errorDetails;
+      if (attempt >= 4) throw new Error(`Azure: ${err}`);
+      process.stdout.write(`(retry ${attempt}) `);
+      await new Promise((r) => setTimeout(r, 4000 * attempt));
+    }
   }
-  return { audio: Buffer.from(result.audioData), words };
+  if (docs.length > 1) console.log();
+
+  if (!args.includes("--wav")) return { audio: Buffer.concat(parts), words };
+  const pcm = Buffer.concat(parts);
+  const h = Buffer.alloc(44);
+  h.write("RIFF", 0);
+  h.writeUInt32LE(36 + pcm.length, 4);
+  h.write("WAVEfmt ", 8);
+  h.writeUInt32LE(16, 16);
+  h.writeUInt16LE(1, 20);
+  h.writeUInt16LE(1, 22);
+  h.writeUInt32LE(48000, 24);
+  h.writeUInt32LE(96000, 28);
+  h.writeUInt16LE(2, 32);
+  h.writeUInt16LE(16, 34);
+  h.write("data", 36);
+  h.writeUInt32LE(pcm.length, 40);
+  return { audio: Buffer.concat([h, pcm]), words };
 };
 
 // ---------- ElevenLabs ----------

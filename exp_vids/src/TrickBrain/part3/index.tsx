@@ -1,0 +1,150 @@
+// PART 3 — Trick #2: Temptation Bundling (4:14.5 – 5:47.65)
+import React from "react";
+import { SfxCue } from "../../ExtremeWealth/lib/sfx";
+import { SceneDef, Timeline, framesFor } from "../../ExtremeWealth/Timeline";
+import { VOICE } from "../voice";
+import { D_Bundles } from "./bundles";
+import { E_Hostage, F_Matchmaker } from "./hostage";
+import { A_Fiend, B_Delayed, C_Rule } from "./reward";
+
+export const PART3_START = 254.5;
+export const PART3_END = 347.65;
+
+// Six continuous sequences; D is one house cross-section the camera glides through
+export const PART3_SCENES: SceneDef[] = [
+  { from: 254.5, to: 266.67, C: A_Fiend },
+  { from: 266.67, to: 278.67, C: B_Delayed },
+  { from: 278.67, to: 293.87, C: C_Rule },
+  { from: 293.87, to: 314.02, C: D_Bundles },
+  { from: 314.02, to: 332.98, C: E_Hostage },
+  { from: 332.98, to: 347.65, C: F_Matchmaker },
+];
+
+// Each cue sits on an on-screen moment (pop-in, swipe, camera move, reveal)
+export const PART3_SFX: SfxCue[] = [
+  // A — dopamine fiend
+  { at: 254.6, name: "swipe" },
+  { at: 254.9, name: "pop" },
+  { at: 255.39, name: "click" },
+  { at: 255.5, name: "typing", len: 1.7 },
+  { at: 255.83, name: "pop-small" },
+  { at: 257.3, name: "ding" },
+  { at: 258.3, name: "whoosh-soft" },
+  { at: 259.15, name: "heavenly-shimmer" },
+  { at: 260.69, name: "pop" },
+  { at: 261.15, name: "boing" },
+  { at: 261.61, name: "candy-jar", len: 1.2 },
+  { at: 262.7, name: "boing" },
+  { at: 264.77, name: "pop-small" },
+  { at: 265.0, name: "pop-small" },
+  { at: 265.23, name: "pop" },
+  // B — delayed vs instant
+  { at: 266.7, name: "pop-small" },
+  { at: 267.1, name: "whoosh" },
+  { at: 267.4, name: "pop" },
+  { at: 267.6, name: "clock-tick", len: 1.0 },
+  { at: 268.06, name: "ding" },
+  { at: 268.65, name: "whoosh" },
+  { at: 269.0, name: "pop-small" },
+  { at: 269.9, name: "phone-buzz", len: 0.5 },
+  { at: 270.37, name: "notification" },
+  { at: 270.62, name: "notification1" },
+  { at: 270.89, name: "notification" },
+  { at: 271.8, name: "swipe" },
+  { at: 273.58, name: "pop" },
+  { at: 275.9, name: "swipe" },
+  { at: 277.0, name: "swipe" },
+  { at: 277.58, name: "click" },
+  { at: 277.62, name: "ding" },
+  // C — the rule
+  { at: 279.15, name: "marker", len: 0.6 },
+  { at: 280.45, name: "pop" },
+  { at: 281.93, name: "marker", len: 0.7 },
+  { at: 283.37, name: "pop" },
+  { at: 285.37, name: "pop" },
+  { at: 285.67, name: "coins", len: 0.8 },
+  { at: 287.3, name: "whoosh-soft" },
+  { at: 288.33, name: "marker", len: 0.6 },
+  { at: 289.84, name: "boing" },
+  { at: 290.61, name: "slam" },
+  { at: 290.75, name: "pop-small" },
+  { at: 291.45, name: "bonk" },
+  { at: 292.4, name: "whoosh-soft" },
+  // D — four bundles
+  { at: 294.52, name: "pop" },
+  { at: 295.0, name: "whoosh-soft" },
+  { at: 296.63, name: "gasp" },
+  { at: 296.7, name: "pop-small" },
+  { at: 297.44, name: "pop" },
+  { at: 298.06, name: "pop" },
+  { at: 298.3, name: "whoosh" },
+  { at: 298.9, name: "treadmill", len: 2.6 },
+  { at: 299.53, name: "click" },
+  { at: 299.95, name: "ding" },
+  { at: 300.8, name: "pop" },
+  { at: 302.22, name: "pop" },
+  { at: 302.8, name: "whoosh" },
+  { at: 303.9, name: "heavenly-shimmer1" },
+  { at: 304.29, name: "cash-register", len: 1.1 },
+  { at: 304.87, name: "pop" },
+  { at: 306.52, name: "typing", len: 1.4 },
+  { at: 307.0, name: "swipe" },
+  { at: 307.44, name: "pop" },
+  { at: 308.0, name: "ding" },
+  { at: 308.35, name: "whoosh" },
+  { at: 310.43, name: "pop" },
+  { at: 310.9, name: "clock-tick", len: 1.9 },
+  { at: 312.66, name: "pop" },
+  { at: 312.82, name: "click" },
+  { at: 312.86, name: "ding" },
+  { at: 313.05, name: "whoosh-soft" },
+  { at: 313.52, name: "notification1" },
+  { at: 313.77, name: "notification" },
+  // E — hostage, ticket, association
+  { at: 314.9, name: "whoosh-soft" },
+  { at: 316.19, name: "slam" },
+  { at: 316.4, name: "pop" },
+  { at: 316.8, name: "swipe" },
+  { at: 317.76, name: "ding" },
+  { at: 317.9, name: "click" },
+  { at: 318.3, name: "whoosh-soft" },
+  { at: 318.85, name: "pop-small" },
+  { at: 319.71, name: "pop" },
+  { at: 320.91, name: "pop-small" },
+  { at: 322.2, name: "whoosh-soft" },
+  { at: 322.5, name: "swipe" },
+  { at: 322.73, name: "heavenly-shimmer2" },
+  { at: 325.3, name: "whoosh-soft" },
+  { at: 328.08, name: "pop-small" },
+  { at: 328.79, name: "marker", len: 0.5 },
+  { at: 329.15, name: "pop" },
+  { at: 329.41, name: "pop-small" },
+  { at: 330.3, name: "whoosh-soft" },
+  { at: 330.66, name: "neuron-zap" },
+  { at: 330.72, name: "pop" },
+  // F — matchmaker
+  { at: 334.27, name: "pop" },
+  { at: 334.56, name: "pop" },
+  { at: 335.6, name: "whoosh-soft" },
+  { at: 336.69, name: "pop-small" },
+  { at: 336.98, name: "pop-small" },
+  { at: 337.31, name: "pop-small" },
+  { at: 338.3, name: "whoosh-soft" },
+  { at: 339.56, name: "pop-small" },
+  { at: 340.06, name: "pop-small" },
+  { at: 340.6, name: "pop-small" },
+  { at: 341.4, name: "whoosh-soft" },
+  { at: 342.6, name: "pop" },
+  { at: 342.91, name: "heavenly-shimmer" },
+  { at: 343.4, name: "swipe" },
+  { at: 343.85, name: "pop-small" },
+  { at: 344.6, name: "swipe" },
+  { at: 345.05, name: "pop-small" },
+  { at: 345.5, name: "swipe" },
+  { at: 345.95, name: "pop-small" },
+  { at: 347.0, name: "ding" },
+];
+
+export const PART3_FRAMES = framesFor(PART3_START, PART3_END);
+
+export const TrickBrainPart3: React.FC = () => <Timeline scenes={PART3_SCENES} sfx={PART3_SFX} start={PART3_START} end={PART3_END} voice={VOICE} />;

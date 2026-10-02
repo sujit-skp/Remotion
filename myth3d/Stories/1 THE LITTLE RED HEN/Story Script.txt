@@ -1,0 +1,179 @@
+# The Little Red Hen and the Golden Wheat
+For kids aged 3–8 · about 8 minutes · funny → adventurous → heartwarming
+Lesson: Helping matters, and good things taste sweeter when everyone pitches in.
+
+Cast: Ruby (the little red hen) · Pip & Poppy (her chicks) · Benny (sleepy pig) · Daisy (fancy duck) · Milo (playful cat) · Grandpa Owl
+Voices and timings: cast.json → voiceover.wav / voiceover.json (built by ../../../tools/cast.mjs)
+
+Format: SPEAKER (style): line.  [[1.2]] = a pause in seconds.  Lines starting with ">" are on-screen notes, not spoken.
+ALL = everyone together, PIP & POPPY = both chicks together.
+Time windows are filled in from the generated voiceover.
+
+What changed from the first draft (for YouTube)
+- A cold-open hook: the golden seed, the "Not me!" trio, and a question before the title.
+- A running "Not me!" gag the kids can shout along with, and three moments that talk to the viewer.
+- Fixed story logic: a handful of seeds (one seed can't fill a field), the friends grind the wheat themselves,
+  the bread is shared seven ways (everyone, plus Grandpa Owl), and the friends say sorry before sharing.
+- Shorter lines and more sounds (plop, bonk, whoosh, ah-choo, ding) to keep the pace up.
+
+
+## 1. The Hook
+> The golden seeds glow in the soil. Quick cuts to Benny, Daisy and Milo, each saying "Not me!". Title card.
+NARRATOR (excited): This tiny golden seed is about to become the most delicious bread in the whole wide world!
+NARRATOR (whispering): But there's just one teeny, tiny problem...
+BENNY: Not me!
+DAISY: Not me!
+MILO: Not me!
+NARRATOR (cheerful): Uh oh! Who will help the little red hen? Let's find out!
+NARRATOR (cheerful): The Little Red Hen... and the Golden Wheat!
+
+## 2. Good Morning, Farm
+> Wide farm: red barn, crooked fence, pond, apple tree, Grandpa Owl's tree. Ruby greets everything.
+NARRATOR (friendly): At the edge of a sunny green valley, there was a little farm. It had a big red barn, a crooked wooden fence, a sparkly blue pond... and the happiest little hen you ever did meet. Her name was Ruby!
+RUBY (cheerful): Good morning, sunshine! Good morning, flowers! Good morning, Pip! Good morning, Poppy!
+NARRATOR (friendly): Two fluffy yellow chicks came tumbling out of the barn.
+PIP (excited): Mommy! Mommy! We're hungry!
+POPPY (excited): Super-duper hungry!
+RUBY (cheerful): Then let's find some breakfast! Ready? Scratch, scratch, scratch!
+NARRATOR (cheerful): Can you scratch like a chicken too? Scratch, scratch, scratch! [[0.8]]
+NARRATOR (whispering): Then Ruby's foot hit something hard. Something... shiny.
+NARRATOR (friendly): Buried in the soil was a handful of tiny golden seeds!
+POPPY (excited): Ooh! Are they golden eggs?
+RUBY (cheerful): No, sweetheart. These are wheat seeds! And they just gave me a very big idea.
+
+## 3. Who Will Help?
+> Benny snoring under the apple tree, Daisy at the pond mirror, Milo and the butterfly. Dream bubble: a giant loaf.
+NARRATOR (friendly): Ruby hurried to tell her friends. Benny the pig was snoring under the apple tree.
+BENNY: Zzzzz... snort... zzzzz...
+NARRATOR (friendly): Daisy the duck was admiring herself in the pond.
+DAISY (cheerful): Oh, Daisy, darling. You look fabulous today!
+NARRATOR (friendly): And Milo the cat was chasing a butterfly.
+MILO (excited): Almost... got you!
+RUBY (excited): Friends! Look what I found! If we plant these seeds, they'll grow into wheat. We can turn the wheat into flour... and bake a big, warm, crispy loaf of bread!
+NARRATOR (friendly): Everyone imagined it. Golden. Crunchy. Steaming hot! Benny licked his lips.
+RUBY (cheerful): So... who will help me plant the seeds?
+BENNY: Not me. I'm busy.
+RUBY (friendly): Busy doing what?
+BENNY: Napping.
+DAISY: Not me! Dirt? On these feathers? Never!
+MILO (excited): Not me! This butterfly isn't going to catch itself!
+NARRATOR (friendly): Ruby looked at her tiny seeds... and smiled.
+RUBY (hopeful): Then I'll do it myself.
+
+## 4. The Seeds
+> Planting: plop, plop, plop. Day counter 1, 2, 3. Sprouts pop up. Grandpa Owl watches. Time-lapse to a golden field.
+NARRATOR (friendly): Ruby dug little holes. Plop, plop, plop went the seeds! Pip and Poppy carried water in tiny bottle caps.
+RUBY (hopeful): Grow, little seeds! Grow!
+NARRATOR (friendly): One day passed. Nothing. Two days. Nothing. Three days... still nothing!
+PIP (sad): Maybe they don't want to grow.
+RUBY (friendly): Some things just need time, my darlings.
+NARRATOR (whispering): Then, on the fourth morning...
+PIP (shouting): It's alive!
+NARRATOR (excited): Tiny green shoots were peeking out of the soil!
+POPPY (excited): They're growing! They're growing!
+NARRATOR (friendly): Ruby watered them, pulled out the weeds, and shooed away the hungry bugs. Up in his tree, Grandpa Owl was watching.
+OWL: Hoo, hoo. Those little seeds are going to become something special.
+NARRATOR (friendly): Weeks went by. The shoots grew taller... and taller... and taller... until one morning, the whole field was a sea of shimmering, golden wheat!
+
+## 5. Harvest Day
+> The asking gag again; Ruby works alone in the hot sun; the chicks cheer her on; sunset.
+RUBY (excited): Harvest time! Benny, will you help me cut the wheat?
+NARRATOR (friendly): Benny looked at the field. Then at his cozy blanket. Then back at the field.
+BENNY: Mmm... not me.
+RUBY (friendly): Daisy?
+DAISY: Not me, darling. Harvesting is terribly dusty.
+RUBY (friendly): Milo?
+MILO (excited): Not me! I'm working!
+RUBY (friendly): Working?
+MILO (excited): Yep! I'm practicing my pouncing! Hup!
+NARRATOR (cheerful): Hey, kids! What do you think Ruby said? [[1.0]] That's right!
+RUBY (hopeful): Then I'll do it myself.
+NARRATOR (friendly): All day long, under the hot, hot sun, Ruby worked. Snip! Pull! Gather! Tie! Her wings ached. Her feet were sore. But she didn't give up.
+POPPY (excited): You can do it, Mommy!
+PIP (cheerful): Here's some water!
+NARRATOR (friendly): And just as the sun went down, the very last bundle of wheat was ready.
+
+## 6. The Big Wind
+> Bundles by the barn; a gust; bundles roll everywhere; one bonks Benny; the friends finally help.
+NARRATOR (friendly): Ruby stacked the bundles beside the barn. Then suddenly...
+NARRATOR (shouting): Whoosh!
+NARRATOR (excited): A huge gust of wind roared across the farm! The bundles started rolling away!
+RUBY (terrified): Oh no! My wheat!
+NARRATOR (excited): One rolled toward the pond. One tumbled past the barn. And one big bundle bounced straight at... Benny! Bonk!
+BENNY: Hey! My nap!
+NARRATOR (friendly): Ruby ran this way and that way, but there were too many bundles. Then Grandpa Owl called down from his tree.
+OWL: Sometimes, the smallest help makes the biggest difference.
+NARRATOR (friendly): Daisy looked at Ruby. Then at the wheat. Then she flapped her wings.
+DAISY: Oh, all right... I'll catch one! Got it!
+MILO (excited): Ooh, pouncing practice! Got one!
+BENNY: Fine, fine. I'll get the big one.
+NARRATOR (friendly): And Benny rolled the biggest bundle all the way back to the barn.
+RUBY (cheerful): Thank you, friends!
+NARRATOR (friendly): It was the very first time her friends had helped. And somehow... the work felt lighter.
+
+## 7. To the Windmill
+> The heavy cart; everyone pushes on three; the road to the windmill; flour pours out.
+NARRATOR (friendly): Next, the wheat had to be ground into flour at the old windmill. Ruby piled it onto her little cart. She pulled. Nothing. She pulled harder. Still nothing!
+BENNY: Um... need a push?
+RUBY (excited): Yes, please!
+NARRATOR (friendly): Benny pushed. Milo pushed. Daisy pulled from the front.
+RUBY (excited): Everybody, on three! One... two... three!
+NARRATOR (excited): The cart rolled! Past the pond, past the apple tree, all the way to the windmill. Round and round went the big sails, and the wheat turned into soft, white flour.
+RUBY (cheerful): We're almost there!
+DAISY: But wait... who's going to bake the bread?
+NARRATOR (friendly): Everybody looked at Ruby.
+RUBY (cheerful): Leave that to me!
+
+## 8. Baking Time
+> Kitchen: bowl, dough, knead (thump x3), Benny's sneeze, flour cloud, laughter, oven, tummy rumble, ding.
+NARRATOR (friendly): Back home, Ruby poured the flour into a big bowl. A splash of water. A pinch of salt. A little bit of yeast. Squish, squish, squish!
+PIP (excited): Can I help?
+RUBY (cheerful): Of course!
+BENNY: Can I help knead the dough?
+RUBY (cheerful): Yes, you can!
+NARRATOR (cheerful): Thump went Benny! Thump went Milo! Thump went Daisy! Soon, everyone was covered in flour. Then Benny's nose began to twitch...
+BENNY: Ah... ah... ah... choo!
+NARRATOR (excited): Poof! A giant cloud of flour exploded everywhere! Everybody froze... and then they burst out laughing!
+NARRATOR (friendly): Ruby shaped the dough into a big round loaf and popped it into the oven. Soon, the most wonderful smell floated across the farm. And then... Benny's tummy rumbled. Grrrumble!
+MILO (cheerful): Was that you?
+BENNY: Wasn't me!
+NARRATOR (excited): Ding! The bread was ready! Golden, crispy, and steaming hot.
+
+## 9. The Big Question
+> The loaf on the table. "Who will help me eat it?" Ruby pauses, the friends feel sorry, then she shares it seven ways.
+NARRATOR (friendly): Ruby placed the bread on the table and asked...
+RUBY (cheerful): Now... who will help me eat it?
+BENNY: I will!
+DAISY: I will!
+MILO (excited): Me! Me! Me!
+NARRATOR (friendly): But Ruby didn't cut the bread. Not yet.
+RUBY (friendly): Do you remember when I asked for help planting the seeds? And cutting the wheat?
+NARRATOR (friendly): Benny looked down at his hooves. Daisy hid behind her wing. And Milo's ears drooped.
+DAISY (sad): We all said, not me.
+BENNY: We're sorry, Ruby.
+NARRATOR (friendly): Kids, what do you think? Should Ruby share the bread? [[1.0]]
+RUBY (friendly): You didn't help at the start. But when the wind came, you helped me when I needed it most. And that matters.
+NARRATOR (cheerful): So Ruby cut the bread. One piece for Benny. One for Daisy. One for Milo. One for Pip, one for Poppy, one for Grandpa Owl... and one for Ruby herself.
+NARRATOR (friendly): Everyone took a big bite.
+ALL: Mmmmm!
+BENNY: This is the best bread ever!
+DAISY (cheerful): And it tastes even better because we helped.
+
+## 10. A New Morning
+> Next day: everyone already working before Ruby wakes. Then the second harvest at sunset, all together.
+MILO (excited): Ruby... will you plant more seeds tomorrow?
+RUBY (cheerful): I will!
+MILO (excited): Can I help?
+DAISY (cheerful): Me too!
+BENNY: And me!
+PIP & POPPY (excited): Us too!
+NARRATOR (friendly): The very next morning, before Ruby even woke up... Benny was digging. Daisy was carrying water. Milo was pulling weeds. And Pip and Poppy were planting seeds.
+NARRATOR (friendly): Ruby stepped outside and couldn't believe her eyes.
+OWL: Hoo, hoo. Now that's a farm.
+NARRATOR (friendly): And when the wheat turned golden again, nobody on the farm said, not me. Instead, they all said...
+ALL: Let's do it together!
+
+## 11. The Lesson
+> Sunset, everyone together. Lesson card. End card with a thumbs up.
+NARRATOR (friendly): So remember, little ones. A seed may be small, and a job may seem big... but when friends work together, wonderful things can grow.
+NARRATOR (cheerful): If you loved this story, give it a big thumbs up, and tell us in the comments: how do you help at home? See you next time!
