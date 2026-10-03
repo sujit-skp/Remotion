@@ -163,7 +163,7 @@ export interface View {
   readonly safeTop: number; // px kept clear at the top for a title laid over the scene
 }
 export const LANDSCAPE: View = { w: 1920, h: 1080, zoom: 1, dy: 0, safeTop: 0 };
-export const VERTICAL: View = { w: 1080, h: 1920, zoom: 0.8, dy: -110, safeTop: 380 };
+export const VERTICAL: View = { w: 1080, h: 1920, zoom: 0.8, dy: -110, safeTop: 430 };
 export const ViewCtx = React.createContext<View>(LANDSCAPE);
 export const useView = () => React.useContext(ViewCtx);
 

@@ -2,6 +2,13 @@
 
 Second YouTube channel: Hindu mythology stories in **Hindi** (voiceover, script and SRT all Hindi), plus English kids' stories. Despite the folder name, the user switched from 3D to **flat 2D SVG vector art drawn in code** (2026-09-30). Don't build new Three.js scenes; the old 3D sample (`src/Shiva/`) is kept for reference only. 1920×1080 at 30 fps; render 4K with `--scale=2`.
 
+## Kids channel: "Cucu Adventures" — watermark on every kids video
+- Every kids video from The Little Red Hen onward (films, all aspect variants, shorts) carries the channel logo as a watermark, top-left. The older samples (Ganesh-Race, Ganesh-Race-V2, Meeku-Kitten) stay without it, as the user asked. In `src/Root.tsx`, wrap the component: `const MyFilmW = withWatermark(MyFilm)` from `src/brand/Watermark.tsx`, and use `MyFilmW` in the `<Composition>`. Never register a kids video without it.
+- Logo: `Stories/cucu transparent png.png` (original) → `Stories/cucu-logo-watermark.png` (trimmed) → hard link `public/brand/cucu-logo.png`. Size and opacity are set in `WATERMARK` (68 px of a 1080-px short side, 22 px margin, 90%; the user found 112 px too big), so 16:9 and 9:16 match.
+- Keep on-screen counters and badges out of the top-left corner. In 9:16, overlays start below `VERTICAL.safeTop`.
+- Videos rendered before the watermark existed: render `Cucu-Watermark-H` / `-V` as a transparent PNG at the video's scale and stamp it with ffmpeg `overlay=0:0` (audio copied).
+- Thumbnails and Pinterest pins are designed separately and don't get the watermark.
+
 ## House style for 2D stories
 `src/GaneshRace/` (composition `Ganesh-Race`, story `Stories/s8-ganesh-race/`) is the agreed style. Build new 2D stories from it:
 bright sky, meadow and lotus, a smiling sun, round chibi characters with a warm brown outline, springy pop-in motion (`pop`, `backOut`), and plenty of SFX.
