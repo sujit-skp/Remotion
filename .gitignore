@@ -47,3 +47,6 @@ media/
 !exp_vids/public/sfx/*.mp3
 # the grouped duplicates are not needed
 exp_vids/public/sfx/category/
+
+# ...and the Cucu Adventures channel logo used as the kids-video watermark (small, ~260 KB)
+!myth3d/Stories/cucu-logo-watermark.png
