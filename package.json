@@ -6,6 +6,10 @@
   "workspaces": [
     "exp_vids",
     "myth3d",
-    "tools"
-  ]
+    "tools",
+    "publisher"
+  ],
+  "scripts": {
+    "publisher": "npm run build -w publisher && npm run start -w publisher"
+  }
 }

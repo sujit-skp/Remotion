@@ -39,9 +39,11 @@ const name = path.basename(out, path.extname(out));
 const partsDir = path.join(path.dirname(out), "parts");
 fs.mkdirSync(partsDir, { recursive: true });
 const npx = process.platform === "win32" ? "npx.cmd" : "npx";
+// On Windows npx runs through the shell, so arguments with spaces (a user folder like "Sujit Prasad") must be quoted
+const q = (a) => (process.platform === "win32" && /[\s&()]/.test(a) && !/^".*"$/.test(a) ? `"${a}"` : a);
 const run = (cmdArgs) => {
   console.log(`> npx ${cmdArgs.join(" ")}`);
-  const r = spawnSync(npx, cmdArgs, { stdio: "inherit", shell: process.platform === "win32" });
+  const r = spawnSync(npx, cmdArgs.map(q), { stdio: "inherit", shell: process.platform === "win32" });
   if (r.status !== 0) throw new Error(`failed: npx ${cmdArgs.join(" ")}`);
 };
 

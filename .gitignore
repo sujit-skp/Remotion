@@ -50,3 +50,10 @@ exp_vids/public/sfx/category/
 
 # ...and the Cucu Adventures channel logo used as the kids-video watermark (small, ~260 KB)
 !myth3d/Stories/cucu-logo-watermark.png
+
+# Publisher: personal posting progress per story
+publish-log.json
+
+# Publisher: local state and build output
+publisher/data/
+publisher/dist/

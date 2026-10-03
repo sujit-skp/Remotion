@@ -1,0 +1,34 @@
+{
+  "name": "publisher",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local video publishing platform: library of rendered videos, YouTube upload with package metadata",
+  "scripts": {
+    "build": "vite build",
+    "start": "node --disable-warning=ExperimentalWarning server/index.ts",
+    "dev:server": "node --disable-warning=ExperimentalWarning --watch server/index.ts --no-open",
+    "dev:web": "vite",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.3",
+    "@types/node": "24.19.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "5.2.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "5.9.3",
+    "vite": "7.3.6"
+  },
+  "dependencies": {
+    "@fastify/static": "8.3.0",
+    "@fontsource-variable/ibm-plex-sans": "5.3.0",
+    "@fontsource/ibm-plex-mono": "5.3.0",
+    "clsx": "2.1.1",
+    "fastify": "5.6.1",
+    "lucide-react": "1.51.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  }
+}

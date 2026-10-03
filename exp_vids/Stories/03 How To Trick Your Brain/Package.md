@@ -1,13 +1,19 @@
-# PACKAGE - PRODUCTIVITY VIDEO
+# PACKAGE — How To Trick Your Brain
+channel: bazinga-reality
 
-## YouTube Titles-4 (Under 60 Characters)
+## YOUTUBE · Video
+file: renders/How To Trick Your Brain-FULL-4K.mp4
+thumbnail: thumbnails/thumb1.jpg
+made-for-kids: no
+
+## YOUTUBE · Titles (4, under 60 characters)
 1. How To Trick Your Brain Into Working
 2. Why You Procrastinate (And How To Stop)
 3. Stop Being Lazy: The 2-Minute Brain Hack
 4. The Neuroscience of Laziness Explained
 
 
-## YouTube Video Description (between 3500 to 4000 characters)
+## YOUTUBE · Description (3,500–4,000 characters)
 
 #Psychology #Productivity #Procrastination
 
@@ -55,13 +61,13 @@ If this made you rethink why you procrastinate, drop a like — and subscribe fo
 
 
 
-## YouTube Video Tags (Under 500 Characters)
+## YOUTUBE · Tags (under 500 characters)
 dopamine detox, how to focus, productivity hacks, how to stop being lazy, james clear atomic habits, psychology of procrastination, temptation bundling, 2 minute rule, emotional regulation, overcoming laziness, procrastination, stop being lazy, brain hacks, habit building, how to stop procrastinating, adhd motivation, work smarter not harder, stop procrastinating, time management tips, focus tips, self improvement
 
 
 
 
-## Comments (20 - 5 one-liners, 10 two-liners, 5 three-liners)
+## EXTRAS · Comments (20 - 5 one-liners, 10 two-liners, 5 three-liners)
 
 ### 5 ONE-LINERS
 1. holding my dopamine hostage is actually genius lol 🧠
@@ -124,7 +130,7 @@ one of the best videos I've seen this week, nice work 💯
 
 
 
-## Replies (20 replies - each exactly 2 liners)
+## EXTRAS · Replies (20 replies - each exactly 2 liners)
 
 1. I know right? That brain biology is wild 🤯
 the amygdala literally forces you to avoid it
@@ -185,3 +191,37 @@ glad the story kept you, means a lot 🙏
 
 20. Beautifully said, working smart is the point 💯
 thanks for watching, you made my week 🙏
+
+
+
+## YOUTUBE · Community Post (image post — 4 images, 1:1)
+
+### Images (upload in this order — folder: community-post/)
+1. post1.png — "YOU'RE NOT LAZY" (Hero + scared Brain, LAZY crossed out)
+2. post2.png — "THE 2-MINUTE RULE" (stopwatch at 2:00)
+3. post3.png — "LOCK THE TREAT" (temptation bundling: cake behind a padlock)
+4. post4.png — "REST IS A WEAPON" (Hero napping on the couch) + "Full video on the channel now"
+All 2160x2160 PNG (YouTube shows them as a swipeable 1:1 carousel).
+
+### Caption
+You're not lazy. Your brain is just dodging a bad feeling. 🧠
+
+Procrastination isn't a time problem, it's an emotion problem. Your amygdala flags the boring or scary task as a "threat" and pushes you toward anything that feels good right now.
+
+Swipe for the 3 tricks that get around it 👉
+⏱️ The 2-Minute Rule: shrink the task until it's too small to fear
+🍰 Lock the treat: only allow the fun thing WHILE doing the boring thing
+😴 Rest on purpose: planned breaks keep you working longer
+
+Which one are you trying first: 1, 2 or 3? Tell me in the comments 👇
+
+🎬 Full breakdown: "How To Trick Your Brain Into Working" is on the channel now.
+
+#Psychology #Productivity #Procrastination
+
+### Optional poll (post it a day or two later, as a separate post)
+Question: What makes you procrastinate the most?
+- The task feels too big 😩
+- It's boring 🥱
+- Fear of doing it badly 😬
+- My phone 📱

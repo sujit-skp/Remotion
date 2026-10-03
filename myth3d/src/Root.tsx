@@ -9,12 +9,15 @@ import { THUMBS, Thumb } from "./RedHen/Thumbnails";
 import { PIN_H, PIN_IDS, PIN_W, Pin } from "./RedHen/Pins";
 import { WatermarkOnly, withWatermark } from "./brand/Watermark";
 import { STYLE_SAMPLE_DURATION, StyleSample } from "./RedHenSample/StyleSample";
+import { COMMUNITY } from "./Community";
+import { GOLDEN_GOOSE_DURATION, GoldenGoose, partFrames } from "./GoldenGoose/GoldenGoose";
 
 // "Cucu Adventures" kids-channel watermark (src/brand/Watermark.tsx): The Little Red Hen and every new kids video from here on.
 // The older samples (Ganesh-Race, Ganesh-Race-V2, Meeku-Kitten) stay without it.
 const RedHenW = withWatermark(RedHen);
 const ShortW = withWatermark(Short);
 const StyleSampleW = withWatermark(StyleSample);
+const GoldenGooseW = withWatermark(GoldenGoose);
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -54,6 +57,14 @@ export const RemotionRoot: React.FC = () => (
     ))}
     {/* Style test: the thumbnail look (front-facing cast) animated, 30 s. Notes: Stories/1 THE LITTLE RED HEN/sample/ */}
     <Composition id="Red-Hen-Style-Sample" component={StyleSampleW} durationInFrames={STYLE_SAMPLE_DURATION} fps={30} width={1920} height={1080} />
+    {/* 2: The Goose with the Golden Eggs — ~17 min English kids story, multi-voice. Story + media: Stories/2 The Goose With The Golden Eggs/
+        Built in parts for review; Part 1 = scenes 1–3 (hook, Jack's farm, the first golden egg). */}
+    <Composition id="Golden-Goose" component={GoldenGooseW} durationInFrames={GOLDEN_GOOSE_DURATION} fps={30} width={1920} height={1080} />
+    <Composition id="Golden-Goose-Part1" component={GoldenGooseW} durationInFrames={partFrames(3)} fps={30} width={1920} height={1080} defaultProps={{ end: partFrames(3) / 30 }} />
+    {/* YouTube community-post carousels (4 × 1:1 per story): npx remotion still <Id> <out.png> --scale=2 --frame=15 */}
+    {Object.entries(COMMUNITY).map(([base, posts]) =>
+      posts.map((C, i) => <Composition key={`${base}${i + 1}`} id={`${base}${i + 1}`} component={C} durationInFrames={30} fps={30} width={1080} height={1080} />),
+    )}
     {/* The watermark alone on a transparent frame (stamp older renders with ffmpeg): render as PNG at the video's scale */}
     <Composition id="Cucu-Watermark-H" component={WatermarkOnly} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="Cucu-Watermark-V" component={WatermarkOnly} durationInFrames={1} fps={30} width={1080} height={1920} />

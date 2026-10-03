@@ -469,6 +469,121 @@ def s_rain(L):
     return out * np.minimum(1, np.minimum(tt / 1.5, (L - tt) / 1.5))[:, None]
 
 
+def voice(tt, f0, F, bw=(220, 300, 420), noise_amt=0.03, harm=24, rough=0.0):
+    """Harmonic voice: glottal-ish harmonics of f0 (array) shaped by formants F (list of arrays)."""
+    ph = 2 * np.pi * np.cumsum(f0) / SR
+    if rough:
+        ph += rough * np.sin(2 * np.pi * np.cumsum(f0 * 0.5) / SR)  # subharmonic grit
+    s = np.zeros(len(tt))
+    for h in range(1, harm):
+        fh = h * f0
+        g = 0.02
+        for k, Fk in enumerate(F):
+            g = g + (1.0 / (k + 1)) * np.exp(-0.5 * ((fh - Fk) / bw[min(k, len(bw) - 1)]) ** 2)
+        s += g * np.sin(h * ph) / h**0.2
+    s += moving_band(noise(len(tt)), [2200, 3200], 1.0) * noise_amt
+    return s
+
+
+def s_honk(L, mood="happy"):
+    """Cartoon goose honk: nasal buzzy 'a-onk' with a pitch kick. mood: happy / sad / ask / scared."""
+    cfg = {
+        "happy": dict(L=0.30, f=430, up=0.22, down=0.18, rough=0.5),
+        "sad": dict(L=0.55, f=300, up=0.05, down=0.35, rough=0.3),
+        "ask": dict(L=0.38, f=360, up=0.0, down=-0.45, rough=0.4),
+        "scared": dict(L=0.24, f=520, up=0.30, down=0.25, rough=0.9),
+    }[mood]
+    L = L or cfg["L"] * rng.uniform(0.9, 1.12)
+    tt = t(L)
+    u = tt / L
+    base = cfg["f"] * rng.uniform(0.93, 1.07)
+    if mood == "ask":
+        contour = 1 + 0.08 * np.sin(np.pi * np.minimum(u / 0.3, 1)) - cfg["down"] * np.maximum(0, u - 0.45) / 0.55 * -1
+        contour = 1 + 0.06 * np.sin(np.pi * np.minimum(u / 0.3, 1)) + 0.45 * np.maximum(0, u - 0.45) ** 1.5 / 0.55**1.5
+    else:
+        contour = 1 + cfg["up"] * np.sin(np.pi * np.minimum(u / 0.35, 1) * 0.5) - cfg["down"] * np.maximum(0, u - 0.35) / 0.65
+    f0 = base * contour * (1 + 0.015 * np.sin(2 * np.pi * 28 * tt))
+    F1 = np.interp(u, [0, 0.2, 0.7, 1], [650, 900, 800, 500])
+    F2 = np.interp(u, [0, 0.2, 0.7, 1], [1300, 1500, 1250, 1000])
+    F3 = np.full(len(tt), 2700.0)
+    s = voice(tt, f0, [F1, F2, F3], bw=(180, 240, 420), noise_amt=0.05, rough=cfg["rough"])
+    amp = np.minimum(1, u / 0.06) * np.minimum(1, (1 - u) / 0.25) ** 1.2
+    return reverb(pan(s * amp, 0), 0.3, 0.06)
+
+
+def s_rooster(L):
+    """Cock-a-doodle-doo: four voiced syllables, the last one long and rising-falling."""
+    sylls = [(0.13, 620, 680), (0.11, 700, 720), (0.16, 760, 820), (0.75, 880, 640)]
+    parts = []
+    for i, (d, fa, fb) in enumerate(sylls):
+        tt = t(d)
+        u = tt / d
+        f0 = (fa + (fb - fa) * np.sin(np.pi * u * (0.5 if i < 3 else 1)) if i == 3 else fa + (fb - fa) * u) * (1 + 0.02 * np.sin(2 * np.pi * 9 * tt))
+        F1 = np.full(len(tt), 900.0 if i != 1 else 600.0)
+        F2 = np.full(len(tt), 1700.0 if i != 1 else 1200.0)
+        s = voice(tt, f0, [F1, F2, np.full(len(tt), 3000.0)], bw=(260, 320, 450), noise_amt=0.06, rough=0.5)
+        s *= np.minimum(1, u / 0.1) * np.minimum(1, (1 - u) / 0.2)
+        parts += [s, np.zeros(int(0.04 * SR))]
+    return reverb(pan(np.concatenate(parts), 0), 1.2, 0.2)
+
+
+def s_cluck(L):
+    """Hen clucks: three short low 'buk' pulses and a higher 'bawk'."""
+    out = []
+    for i in range(4):
+        d = 0.07 if i < 3 else 0.2
+        tt = t(d)
+        u = tt / d
+        f0 = np.full(len(tt), rng.uniform(380, 440) if i < 3 else 560.0) * (1 + (0.25 * u if i == 3 else 0))
+        s = voice(tt, f0, [np.full(len(tt), 800.0), np.full(len(tt), 1500.0)], bw=(250, 350), noise_amt=0.08, rough=0.6)
+        out += [s * np.minimum(1, u / 0.1) * np.minimum(1, (1 - u) / 0.3), np.zeros(int(rng.uniform(0.06, 0.1) * SR))]
+    return reverb(pan(np.concatenate(out), 0), 0.4, 0.08)
+
+
+def s_bleat(L):
+    """Goat 'maa-aa': a wobbly nasal bleat."""
+    L = L or 0.8
+    tt = t(L)
+    u = tt / L
+    f0 = rng.uniform(330, 380) * (1 + 0.06 * u) * (1 + 0.07 * np.sin(2 * np.pi * 7.5 * tt))
+    F1 = np.interp(u, [0, 0.15, 1], [400, 850, 750])
+    F2 = np.interp(u, [0, 0.15, 1], [1000, 1350, 1250])
+    s = voice(tt, f0, [F1, F2, np.full(len(tt), 2600.0)], bw=(200, 260, 400), noise_amt=0.04, rough=0.3)
+    amp = np.minimum(1, u / 0.1) * np.minimum(1, (1 - u) / 0.35)
+    return reverb(pan(s * amp, 0), 0.5, 0.1)
+
+
+def s_clink(L):
+    """Bright metallic tap on gold: a few inharmonic high partials with fast decay."""
+    tt = t(L or 0.9)
+    f = rng.uniform(2300, 2600)
+    s = sum(a * np.sin(2 * np.pi * f * r * tt) * np.exp(-tt / d) for r, a, d in [(1, 1, 0.25), (2.76, 0.5, 0.12), (5.4, 0.3, 0.06), (8.9, 0.15, 0.03)])
+    s += noise(len(tt)) * np.exp(-tt / 0.004) * 0.3
+    return reverb(pan(s, 0), 0.8, 0.15)
+
+
+def s_tractor(L):
+    """Little tractor: chugging putt-putt engine with a rattle."""
+    L = L or 3
+    tt = t(L)
+    rate = 9 + 2 * np.sin(2 * np.pi * 0.3 * tt)
+    pulses = (0.5 + 0.5 * np.sin(2 * np.pi * np.cumsum(rate) / SR)) ** 6
+    s = moving_band(shaped_noise(L, 1.5), [120, 180], 1.4) * pulses * 1.2 + moving_band(noise(len(tt)), [1800], 1.5) * pulses * 0.08
+    s += np.sin(2 * np.pi * np.cumsum(rate * 4) / SR) * 0.15 * pulses
+    return pan(s * np.minimum(1, np.minimum(tt / 0.3, (L - tt) / 0.5)), 0)
+
+
+def s_creak(L):
+    """Wooden door creak: slow stick-slip squeal."""
+    L = L or 1.3
+    tt = t(L)
+    u = tt / L
+    f0 = np.interp(u, [0, 0.5, 1], [180, 320, 220]) * (1 + 0.1 * np.sin(2 * np.pi * 13 * tt))
+    s = voice(tt, f0, [np.full(len(tt), 900.0), np.full(len(tt), 2100.0)], bw=(300, 500), noise_amt=0.15, rough=1.2, harm=30)
+    s *= 0.6 + 0.4 * np.abs(np.sin(2 * np.pi * 6 * tt))
+    return reverb(pan(s * np.minimum(1, np.minimum(u / 0.1, (1 - u) / 0.2)), 0), 0.6, 0.12)
+
+
 # name: (function, category folder in exp_vids, library peak dBFS, description)
 SOUNDS = {
     "pop": (lambda L: s_pop(L), "01-ui-motion", -30.5, "bubbly pop for pop-ins"),
@@ -503,6 +618,16 @@ SOUNDS = {
     "meow": (s_meow, "08-nature-animals", -30.0, "kitten meow, each variant different (length)"),
     "purr": (s_purr, "08-nature-animals", -34.0, "contented cat purr (length)"),
     "rain": (s_rain, "08-nature-animals", -34.0, "steady rain ambience (length)"),
+    "honk": (lambda L: s_honk(L, "happy"), "08-nature-animals", -30.0, "cartoon goose honk, happy"),
+    "honk-sad": (lambda L: s_honk(L, "sad"), "08-nature-animals", -32.0, "goose honk, low and sad"),
+    "honk-ask": (lambda L: s_honk(L, "ask"), "08-nature-animals", -30.0, "goose honk, rising like a question"),
+    "honk-scared": (lambda L: s_honk(L, "scared"), "08-nature-animals", -28.0, "goose honk, high and frightened"),
+    "rooster": (s_rooster, "08-nature-animals", -30.0, "cock-a-doodle-doo"),
+    "cluck": (s_cluck, "08-nature-animals", -32.0, "hen clucks: buk-buk-bawk"),
+    "bleat": (s_bleat, "08-nature-animals", -32.0, "goat maa-aa (length)"),
+    "clink": (s_clink, "06-everyday-objects", -32.0, "bright metallic tap on gold"),
+    "tractor": (s_tractor, "06-everyday-objects", -32.0, "little tractor putt-putt engine (length)"),
+    "creak": (s_creak, "06-everyday-objects", -32.0, "wooden door creak (length)"),
 }
 
 

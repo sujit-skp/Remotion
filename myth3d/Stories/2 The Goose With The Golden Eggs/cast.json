@@ -1,0 +1,17 @@
+{
+  "lang": "en-US",
+  "gaps": { "line": 0.36, "sameSpeaker": 0.28, "section": 1.0, "lead": 0.6, "tail": 2.0 },
+  "voices": {
+    "NARRATOR": { "voice": "en-US-JennyNeural", "styles": true, "style": "friendly", "rate": -6, "pitch": 0 },
+    "JACK": { "voice": "en-US-DavisNeural", "styles": true, "style": "cheerful", "rate": -4, "pitch": 2 },
+    "HENRY": { "voice": "en-US-GuyNeural", "styles": true, "style": "friendly", "rate": -14, "pitch": -10 },
+    "GOLDSMITH": { "voice": "en-GB-RyanNeural", "styles": true, "style": "cheerful", "rate": -6, "pitch": -4 },
+    "EMMA": { "voice": "en-US-AnaNeural", "rate": 0, "pitch": 4 },
+    "LILY": { "voice": "en-GB-MaisieNeural", "rate": -2, "pitch": 8 },
+    "NOAH": { "voice": "en-US-JasonNeural", "styles": true, "style": "cheerful", "rate": 4, "pitch": 16 },
+    "GOLDIE": { "sfx": { "happy": "honk", "sad": "honk-sad", "ask": "honk-ask", "scared": "honk-scared" }, "default": "happy", "variants": 3, "gain": 0.75, "gap": 0.1 }
+  },
+  "groups": {
+    "KIDS": ["EMMA", "NOAH", "LILY"]
+  }
+}

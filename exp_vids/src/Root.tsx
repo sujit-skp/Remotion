@@ -41,6 +41,7 @@ import { PART6_FRAMES as EW2_P6, ExtremeWealthV2Part6 } from "./ExtremeWealthV2/
 
 
 import { TB_FULL, TB_PARTS } from "./TrickBrain/compositions";
+import { Post1 as TBPost1, Post2 as TBPost2, Post3 as TBPost3, Post4 as TBPost4 } from "./TrickBrain/community";
 import { Banner, LogoBrain, LogoBurst, Thumb1 as TBThumb1, Thumb2 as TBThumb2, Thumb3 as TBThumb3, Thumb4 as TBThumb4 } from "./TrickBrain/branding";
 
 // Finished stories stay in the code but are hidden from the Studio sidebar.
@@ -287,5 +288,10 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="TB-Thumb2" component={TBThumb2} durationInFrames={30} fps={30} width={1920} height={1080} />
     <Composition id="TB-Thumb3" component={TBThumb3} durationInFrames={30} fps={30} width={1920} height={1080} />
     <Composition id="TB-Thumb4" component={TBThumb4} durationInFrames={30} fps={30} width={1920} height={1080} />
+    {/* YouTube community-post carousel (1:1) */}
+    <Composition id="TB-Post1" component={TBPost1} durationInFrames={30} fps={30} width={1080} height={1080} />
+    <Composition id="TB-Post2" component={TBPost2} durationInFrames={30} fps={30} width={1080} height={1080} />
+    <Composition id="TB-Post3" component={TBPost3} durationInFrames={30} fps={30} width={1080} height={1080} />
+    <Composition id="TB-Post4" component={TBPost4} durationInFrames={30} fps={30} width={1080} height={1080} />
   </>
 );

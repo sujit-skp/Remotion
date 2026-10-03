@@ -1,4 +1,5 @@
 # 🐔🌾 PACKAGE — THE LITTLE RED HEN AND THE GOLDEN WHEAT
+channel: cucu-adventures
 
 > 🎬 **Kids' animated story** · ⏱️ 10:00 · 👧👦 ages 3–8 · 💛 lesson: helping others & teamwork
 > Main video: `renders/Little-Red-Hen-SelfOutline-4K.mp4` · Shorts: `renders/shorts/`
@@ -9,7 +10,11 @@
 
 ---
 
-## 🏷️ YouTube Titles — 4 (under 60 characters)
+## 🎬 YOUTUBE · Video
+file: renders/Little-Red-Hen-SelfOutline-4K.mp4
+made-for-kids: yes
+
+## 🏷️ YOUTUBE · Titles (4, under 60 characters)
 
 | # | Title | Chars |
 |---|---|---|
@@ -22,7 +27,7 @@
 
 ---
 
-## 📝 YouTube Video Description (3,500–4,000 characters)
+## 📝 YOUTUBE · Description (3,500–4,000 characters)
 
 ```text
 #TheLittleRedHen #BedtimeStories #KidsStories
@@ -77,7 +82,7 @@ If your little one loved Ruby and her friends, subscribe for a new animated bedt
 
 ---
 
-## 🔖 YouTube Video Tags (under 500 characters)
+## 🔖 YOUTUBE · Tags (under 500 characters)
 
 ```text
 the little red hen, little red hen story, bedtime stories for kids, kids stories, moral stories for kids, stories for kids in english, animated stories for kids, fairy tales for kids, story for toddlers, preschool stories, teamwork story, sharing story for kids, farm animals for kids, kindergarten story, short stories for kids, cartoon story, kids moral story, english stories
@@ -85,7 +90,7 @@ the little red hen, little red hen story, bedtime stories for kids, kids stories
 
 ---
 
-## 🔎 Keyword Map (SEO + GEO)
+## 🔎 EXTRAS · Keyword Map (SEO + GEO)
 
 ### 🎯 Main keywords (use in the title, the first two lines of the description, and the spoken intro)
 `the little red hen` · `little red hen story` · `bedtime stories for kids` · `moral stories for kids` · `animated stories for kids`
@@ -114,7 +119,7 @@ AI search tools (Google AI Overviews, ChatGPT, Gemini, Perplexity) quote clear q
 
 ---
 
-## 🖼️ Thumbnail Text Ideas
+## 🖼️ EXTRAS · Thumbnail Text Ideas
 1. **"NOT ME!"** — Benny, Daisy and Milo shouting, with Ruby holding the golden seeds
 2. **"WHO WILL HELP?"** — Ruby with a big glowing golden seed
 3. **"AH-CHOO!"** — the flour explosion in the kitchen
@@ -122,17 +127,59 @@ AI search tools (Google AI Overviews, ChatGPT, Gemini, Perplexity) quote clear q
 
 ---
 
-## 📱 SHORTS PACKAGE (YouTube Shorts · Instagram Reels · TikTok)
+## 📱 SHORT 1 · Red-Hen-Short-1-Nobody-Helps-4K-final
+### YouTube title
+Nobody Wants to Help Her! 😤🐔
+### YouTube description
+Ruby found golden seeds… but her friends all say "Not me!" 😱 Watch the full story of The Little Red Hen on our channel! #TheLittleRedHen #KidsStories #Shorts
+### Instagram caption
+Ruby found golden seeds… but her friends all say "Not me!" 😱 Watch the full story of The Little Red Hen on our channel! #TheLittleRedHen #KidsStories #Shorts
+### TikTok caption
+Ruby found golden seeds… but her friends all say "Not me!" 😱 Watch the full story of The Little Red Hen on our channel! #TheLittleRedHen #KidsStories #Shorts
 
+## 📱 SHORT 2 · Red-Hen-Short-2-Its-Alive-4K-final
+### YouTube title
+Will the Golden Seeds Grow? 🌱
+### YouTube description
+Day 1… nothing. Day 2… nothing. Day 3…? 👀 A magical moment from The Little Red Hen! #BedtimeStories #KidsCartoon #Shorts
+### Instagram caption
+Day 1… nothing. Day 2… nothing. Day 3…? 👀 A magical moment from The Little Red Hen! #BedtimeStories #KidsCartoon #Shorts
+### TikTok caption
+Day 1… nothing. Day 2… nothing. Day 3…? 👀 A magical moment from The Little Red Hen! #BedtimeStories #KidsCartoon #Shorts
+
+## 📱 SHORT 3 · Red-Hen-Short-3-Big-Wind-4K-final
+### YouTube title
+A HUGE Gust of Wind! 🌪️
+### YouTube description
+WHOOSH! The wheat is rolling away… and BONK! 😂 Poor Benny! #TheLittleRedHen #FunnyKidsVideo #Shorts
+### Instagram caption
+WHOOSH! The wheat is rolling away… and BONK! 😂 Poor Benny! #TheLittleRedHen #FunnyKidsVideo #Shorts
+### TikTok caption
+WHOOSH! The wheat is rolling away… and BONK! 😂 Poor Benny! #TheLittleRedHen #FunnyKidsVideo #Shorts
+
+## 📱 SHORT 4 · Red-Hen-Short-4-Sneeze-4K-final
+### YouTube title
+Wait for the Sneeze… 🤧
+### YouTube description
+Baking bread with friends goes VERY wrong! AH-CHOO! 😂🍞 #KidsStories #StoryTime #Shorts
+### Instagram caption
+Baking bread with friends goes VERY wrong! AH-CHOO! 😂🍞 #KidsStories #StoryTime #Shorts
+### TikTok caption
+Baking bread with friends goes VERY wrong! AH-CHOO! 😂🍞 #KidsStories #StoryTime #Shorts
+
+## 📱 SHORT 5 · Red-Hen-Short-5-Share-4K-final
+### YouTube title
+Should She Share? 🍞
+### YouTube description
+Ruby did all the work… should she share her bread? 🤔 Watch the ending on our channel! #MoralStories #TheLittleRedHen #Shorts
+### Instagram caption
+Ruby did all the work… should she share her bread? 🤔 Watch the ending on our channel! #MoralStories #TheLittleRedHen #Shorts
+### TikTok caption
+Ruby did all the work… should she share her bread? 🤔 Watch the ending on our channel! #MoralStories #TheLittleRedHen #Shorts
+
+## 📱 EXTRAS · Shorts notes
 > Mark every Short **Made for kids** on YouTube. On Instagram and Facebook, these captions go to parents.
 
-| # | File | 🏷️ Short title | 📝 Caption / description |
-|---|---|---|---|
-| 1 | `Red-Hen-Short-1-Nobody-Helps-4K-final.mp4` | Nobody Wants to Help Her! 😤🐔 | Ruby found golden seeds… but her friends all say "Not me!" 😱 Watch the full story of The Little Red Hen on our channel! #TheLittleRedHen #KidsStories #Shorts |
-| 2 | `Red-Hen-Short-2-Its-Alive-4K-final.mp4` | Will the Golden Seeds Grow? 🌱 | Day 1… nothing. Day 2… nothing. Day 3…? 👀 A magical moment from The Little Red Hen! #BedtimeStories #KidsCartoon #Shorts |
-| 3 | `Red-Hen-Short-3-Big-Wind-4K-final.mp4` | A HUGE Gust of Wind! 🌪️ | WHOOSH! The wheat is rolling away… and BONK! 😂 Poor Benny! #TheLittleRedHen #FunnyKidsVideo #Shorts |
-| 4 | `Red-Hen-Short-4-Sneeze-4K-final.mp4` | Wait for the Sneeze… 🤧 | Baking bread with friends goes VERY wrong! AH-CHOO! 😂🍞 #KidsStories #StoryTime #Shorts |
-| 5 | `Red-Hen-Short-5-Share-4K-final.mp4` | Should She Share? 🍞 | Ruby did all the work… should she share her bread? 🤔 Watch the ending on our channel! #MoralStories #TheLittleRedHen #Shorts |
 
 **Shorts hashtags (pick 3–5):** `#TheLittleRedHen` `#KidsStories` `#BedtimeStories` `#MoralStories` `#StoryTime` `#KidsCartoon` `#AnimatedStory` `#Shorts`
 
@@ -140,7 +187,7 @@ AI search tools (Google AI Overviews, ChatGPT, Gemini, Perplexity) quote clear q
 
 ---
 
-## 💬 Comments (20 — 5 one-liners, 10 two-liners, 5 three-liners)
+## 💬 EXTRAS · Comments (20 — 5 one-liners, 10 two-liners, 5 three-liners)
 *For Instagram Reels, Facebook and parent groups (YouTube comments are off on made-for-kids videos). Written in a parent or teacher voice.*
 
 ### 🟡 5 ONE-LINERS
@@ -204,7 +251,7 @@ simple, sweet and beautifully animated, great job 💯
 
 ---
 
-## ↩️ Replies (20 — each exactly 2 lines)
+## ↩️ EXTRAS · Replies (20 — each exactly 2 lines)
 
 1. Haha Benny would be proud of that shout 😂🐷
 thank you for watching with your little one!
@@ -268,7 +315,7 @@ thank you so much for watching 💯
 
 ---
 
-## 📌 PINTEREST — Vertical Visual Assets
+## 📌 EXTRAS · Pinterest — Vertical Visual Assets
 
 > 🎯 **Audience:** parents, teachers and homeschoolers searching for bedtime stories, moral lessons and story-time activities.
 > 🖼️ **Format:** static pins, 2:3 vertical, **1000 × 1500 px** · files in `pinterest/` · each pin has a bold moral or quote and the story's characters, and links to the YouTube video.
@@ -339,3 +386,40 @@ thank you so much for watching 💯
 - 🗣️ **Write descriptions like a parent searches:** "bedtime story about…", "kids story about…", "activities for…".
 - 🧩 **High-value terms to rotate:** kids moral stories · bedtime storytime · character building · social emotional learning · preschool activities · kindergarten activities · homeschool · classic fairy tales · farm animals for kids
 - ♻️ **Make fresh pins later from the same story:** new pin images from other moments (the golden seed, "AH-CHOO!", the windmill) count as fresh content to Pinterest. The thumbnails in `thumbnails/` can be reworked at 2:3 too.
+
+---
+
+## 🖼️ YOUTUBE · Community Post (image post — 4 images, 1:1)
+
+> 🧒 If the main video is set to **Made for kids**, the channel can still post to the Community tab, but comments on kids' content are off. The caption and poll below also work on Instagram and Facebook.
+
+### Images (upload in this order — folder: `community-post/`)
+1. `post1.png` — **"WHO WILL HELP?"** (Ruby holding the glowing golden seeds)
+2. `post2.png` — **"…NOT ME!"** (Benny, Daisy and Milo, each with a "NOT ME!" bubble)
+3. `post3.png` — **"THEN I'LL DO IT MYSELF!"** (determined Ruby, her chicks and a sheaf of wheat)
+4. `post4.png` — **"BETTER TOGETHER"** (everyone around the golden loaf) + "Full story on the channel now!"
+
+All 2160×2160 PNG (YouTube shows them as a swipeable 1:1 carousel).
+
+### Caption
+One little hen found a handful of golden seeds… 🐔🌾
+
+She asked her friends for help. Planting? "Not me!" Watering? "Not me!" Baking? "Not me!" 😤
+
+Swipe to see what Ruby did next 👉
+🌱 She did it herself, step by step
+💪 She never gave up, not even once
+🍞 And she found out that good things taste sweeter when everyone pitches in
+
+Would YOU have helped Ruby? Tell us below 👇
+
+🎬 Full story: "The Little Red Hen and the Golden Wheat" is on the channel now.
+
+#TheLittleRedHen #KidsStories #BedtimeStories
+
+### Optional poll (post it a day or two later, as a separate post)
+Question: Which friend should have helped Ruby first?
+- Benny the sleepy pig 🐷
+- Daisy the fancy duck 🦆
+- Milo the playful cat 🐱
+- All of them together! 🤝

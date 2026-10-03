@@ -1,0 +1,262 @@
+# The Goose With the Golden Eggs
+For kids aged 3–8 · about 15–16 minutes · cosy → funny → exciting → a little sad → heartwarming
+Lesson: Greed makes us want more and more; gratitude helps us love what we already have.
+
+Cast: Jack (a kind, hard-working young farmer) · Goldie (his white goose — speaks only in honks) · the Goldsmith ·
+Emma, Noah and Lily (village kids) · Henry (the old farmer next door)
+Voices and timings: cast.json → voiceover.wav / voiceover.json (built by ../../../tools/cast.mjs). The original draft is kept in "Story Script - original.txt".
+
+Format: SPEAKER (style): line.  [[1.2]] = a pause in seconds.  Lines starting with ">" are on-screen notes, not spoken.
+GOLDIE's lines are honk sound effects (style = happy / sad / ask / scared), not a voice. KIDS = Emma, Noah and Lily together.
+
+What changed from the first draft
+- A cold-open hook (the glowing nest + a question to the viewer) before the title.
+- Longer, livelier scenes: the morning chores, the goldsmith's comedy, the "rich farm" montage, the kids, Henry, the night in the barn.
+- Join-in moments for kids (honk like Goldie, count the eggs, spot the shiny thing, say thank you).
+- Kid-safe logic for the big mistake: Jack doesn't hurt Goldie. In the night he shakes her nest and shouts at her to lay ALL the eggs at once;
+  frightened, she flees into the dark. There were never hundreds of eggs inside, and a scared goose lays no eggs at all.
+  Jack's patient care wins back her trust, and the story ends with one golden egg again, which Jack shares.
+
+
+## 1. The Hook
+> Night-blue barn. A nest glows gold. Jack's silhouette peeks in. Quick zoom on the golden egg. Title card.
+NARRATOR (excited): Imagine you had a goose... that laid a real golden egg. Every single day!
+NARRATOR (whispering): What would you do with it? [[0.4]] Would you be happy with one egg a day... or would you want more?
+GOLDIE (ask): Honk?
+NARRATOR (cheerful): Let's find out what one farmer did! The Goose with the Golden Eggs!
+
+## 2. Jack's Little Farm
+> Dawn over green hills. The tiny wooden house, the barn, the chickens, two goats. Jack does his chores.
+NARRATOR (friendly): Once upon a time, in a peaceful little village surrounded by green hills and golden fields, there lived a farmer named Jack.
+NARRATOR (friendly): Jack was a hard-working man. Every morning, before the sun came up, he jumped out of bed.
+JACK (cheerful): Up we get! Lots to do today!
+NARRATOR (friendly): He fed the chickens. Cluck, cluck! He gave the two goats their breakfast. Maa! And he watered his crops, one plant at a time.
+NARRATOR (friendly): He had a small wooden house, a few chickens, two goats... and one beautiful white goose named Goldie.
+NARRATOR (friendly): Jack wasn't rich. In fact, some days he barely had enough money to buy food. His roof leaked when it rained, and his old boots had holes in them.
+JACK (cheerful): Oops! Another hole! Oh well. My toes like the fresh air!
+NARRATOR (friendly): But even though life was sometimes difficult, Jack loved his little farm. And most of all, he loved Goldie.
+NARRATOR (friendly): Every morning, Jack would walk over to her and say...
+JACK (cheerful): Good morning, Goldie! How are you today?
+GOLDIE (happy): Honk! Honk!
+JACK (cheerful): Ha-ha! You're always in such a good mood!
+NARRATOR (cheerful): Can you honk like Goldie? Ready? Honk! Honk! [[0.8]] Great honking!
+NARRATOR (whispering): But neither Jack nor anyone else in the village knew that Goldie had a very special secret. Until one morning...
+
+## 3. Something Shiny
+> The barn in the early light. Jack carries a basket of vegetables. A golden glow from Goldie's nest.
+NARRATOR (friendly): Jack woke up early and walked toward the barn, carrying a basket of carrots and cabbages.
+NARRATOR (whispering): Then he noticed something strange. Something inside Goldie's nest was... shining!
+NARRATOR (cheerful): Can you see it too? Look! There, in the straw!
+JACK (whispering): What's that?
+NARRATOR (friendly): He walked closer. And closer. Then his eyes grew as wide as dinner plates!
+NARRATOR (excited): Sitting in Goldie's nest was a beautiful, shiny, golden egg!
+JACK (whispering): Is this... gold?
+NARRATOR (friendly): He tapped it very gently against a wooden post. Clink!
+JACK (excited): It's real!
+NARRATOR (friendly): He looked at Goldie.
+JACK (excited): Goldie! Did you lay this?
+GOLDIE (happy): Honk! Honk!
+NARRATOR (cheerful): Goldie puffed up her feathers proudly. Jack started jumping up and down!
+JACK (excited): A golden egg! My goose laid a golden egg! Woo-hoo!
+NARRATOR (friendly): He couldn't wait to find out how much it was worth.
+
+## 4. The Goldsmith
+> The village street, the goldsmith's little shop with a bell over the door. Scales, magnifier, shelves of rings.
+NARRATOR (friendly): So Jack wrapped the egg in his scarf and hurried into the village, to the shop of the goldsmith.
+GOLDSMITH (cheerful): Good morning, Jack! What can I do for you?
+JACK (excited): I have something to show you!
+NARRATOR (friendly): The goldsmith examined the egg carefully. He turned it over. He tapped it. Tink, tink. He weighed it on his little scales.
+NARRATOR (friendly): He even looked at it through his big magnifying glass. Hmmm...
+NARRATOR (friendly): Jack held his breath. Finally, the goldsmith looked up.
+GOLDSMITH (chat): Jack... this is pure gold.
+JACK (excited): Pure gold?
+GOLDSMITH (chat): Pure gold.
+JACK (excited): Are you sure?
+GOLDSMITH (cheerful): I'm very sure.
+JACK (excited): Are you very, very sure?
+GOLDSMITH (cheerful): Jack, I am very, very, very sure!
+NARRATOR (cheerful): Jack nearly fell off his chair! The goldsmith bought the golden egg for a big bag of shiny coins.
+JACK (excited): Thank you! Thank you so much!
+NARRATOR (friendly): Jack hurried home with the biggest smile on his face. For the first time in many years, he had enough money to fix his leaky roof, buy plenty of food... and a brand new pair of boots. With no holes!
+
+## 5. Thank You, Goldie
+> Evening. Jack on his porch with new boots, the stars coming out. A happy honk from the barn.
+NARRATOR (friendly): That evening, Jack sat outside his little house and looked up at the stars. He smiled.
+JACK (friendly): Thank you, Goldie. You've changed my life.
+NARRATOR (friendly): From inside the barn came a happy sound.
+GOLDIE (happy): Honk!
+JACK (friendly): Good night, Goldie. Sweet dreams.
+
+## 6. Again and Again
+> The next morning; a counter of eggs; the farm getting better and better.
+NARRATOR (friendly): The next morning, Jack woke up before sunrise. He jumped out of bed.
+JACK (hopeful): I wonder...
+NARRATOR (friendly): He ran straight to the barn. And there it was. Another golden egg!
+JACK (shouting): It happened again!
+GOLDIE (happy): Honk! Honk!
+JACK (excited): You're amazing, Goldie!
+NARRATOR (friendly): The same thing happened the next morning. And the morning after that. Every single day, Goldie laid one golden egg. Just one.
+NARRATOR (cheerful): Let's count the eggs together! One... two... three... four... five! [[0.3]] One egg, every day!
+NARRATOR (friendly): And Jack's life began to change. He fixed up his old house and gave it a fresh coat of paint. He bought better farming tools.
+NARRATOR (friendly): He filled his kitchen with delicious food. He built a big new barn for all the animals. He even bought a shiny red tractor!
+JACK (excited): Beep beep! Ha-ha!
+NARRATOR (friendly): Soon, everyone in the village noticed that Jack was becoming rich.
+
+## 7. A Very Special Goose
+> Three village kids at the fence: Emma (red bow), Noah (cap), Lily (curly hair, little backpack).
+NARRATOR (friendly): One afternoon, three children named Emma, Noah and Lily were walking past Jack's farm.
+EMMA: Wow! Jack's farm looks completely different!
+NOAH (excited): Look at that tractor! It's so shiny!
+LILY: Do you think Jack found a treasure?
+NARRATOR (friendly): The children ran over to the fence.
+EMMA: Mister Jack! Hello!
+JACK (cheerful): Hello, kids!
+NOAH (excited): How did you get so rich?
+JACK (cheerful): Well... I have a little secret.
+KIDS: A secret?
+NARRATOR (friendly): The children leaned closer. Jack pointed toward the barn.
+JACK (whispering): I have a very special goose.
+NARRATOR (friendly): Just then, Goldie waddled out of the barn.
+GOLDIE (happy): Honk!
+LILY: A goose?
+JACK (cheerful): A very, very special goose.
+NARRATOR (cheerful): The children giggled. A goose? How could a goose make anyone rich? But Jack only smiled.
+
+## 8. More, More, More
+> Night in Jack's kitchen; a lamp, a table piled with coins; dream clouds of mansions and gold mountains.
+NARRATOR (friendly): At first, Jack was very happy. He had everything he needed. A comfortable house. Plenty of food. A beautiful farm. And his wonderful goose.
+NARRATOR (whispering): But slowly... something began to change.
+NARRATOR (friendly): One evening, Jack sat at his kitchen table, counting his coins.
+JACK (friendly): One hundred... two hundred... three hundred...
+NARRATOR (friendly): He smiled. Then he looked toward the barn.
+JACK (friendly): Goldie lays one golden egg every day. That's seven eggs every week.
+NARRATOR (friendly): He grabbed a pencil and a piece of paper.
+JACK (excited): About thirty eggs every month! More than three hundred eggs every year!
+NARRATOR (friendly): Jack leaned back in his chair. And then a new thought crept into his mind.
+JACK (whispering): What if I could get more?
+NARRATOR (friendly): He started imagining mountains of gold. A huge mansion with a hundred windows. A giant garden. A golden car. More land. More animals. More everything!
+JACK (friendly): But why should I wait for one egg every day?
+NARRATOR (friendly): He stood up.
+JACK (excited): What if there are hundreds of golden eggs inside Goldie right now? Just waiting!
+NARRATOR (whispering): The thought would not leave his mind.
+
+## 9. Under the Apple Tree
+> Henry's farm next door: an old apple tree, a bench, Henry with a white beard and a walking stick.
+NARRATOR (friendly): The next morning, Jack went to visit his neighbour, Henry. Henry was an old farmer who had always given Jack good advice.
+NARRATOR (friendly): Jack found him sitting on a bench beneath his apple tree.
+JACK (friendly): Good morning, Henry.
+HENRY (friendly): Good morning, Jack. Have a seat. Have an apple!
+JACK (friendly): Thank you. Henry, I need your advice.
+HENRY (friendly): Of course. What's troubling you?
+NARRATOR (friendly): So Jack told Henry all about Goldie and the golden eggs. Henry smiled.
+HENRY (cheerful): Why, that's wonderful, Jack. You must be very grateful.
+JACK (friendly): I am. But something is bothering me. Goldie only lays one golden egg each day.
+HENRY (friendly): Yes...
+JACK (excited): What if there are hundreds of golden eggs inside her already? If I could get them all at once, I'd never have to worry about money again!
+NARRATOR (friendly): Henry stopped smiling.
+HENRY (sad): Jack, don't make that mistake. Don't become so busy wanting more that you forget how lucky you already are.
+HENRY (sad): Sometimes, wanting everything at once can make you lose everything.
+NARRATOR (friendly): Jack was quiet. Then he stood up.
+JACK (friendly): Don't worry, Henry. I know what I'm doing.
+HENRY (sad): I hope you do, Jack. I really hope you do.
+NARRATOR (friendly): Jack walked home. But Henry's words stayed in his mind.
+
+## 10. The Night in the Barn
+> Moonlit bedroom; Jack tossing and turning; the dark barn; Goldie asleep; the shaken nest; Goldie flees into the night.
+NARRATOR (whispering): That night, Jack couldn't sleep. He tossed and turned in his bed.
+NARRATOR (whispering): He imagined gold coins. He imagined a giant house. He imagined being the richest man in the whole world.
+JACK (whispering): I can't wait anymore.
+NARRATOR (whispering): He got out of bed and tiptoed toward the barn. The moon was shining brightly. The farm was completely silent.
+NARRATOR (whispering): Jack opened the barn door. Creeeak. Goldie was sleeping peacefully in her nest.
+NARRATOR (friendly): For a moment, he remembered all the good things she had given him. The first golden egg. His new roof. The food in his kitchen. His new boots.
+JACK (sad): Maybe Henry was right...
+NARRATOR (whispering): He took a step backward. But then he imagined all that gold again. And his greed came back, bigger than ever.
+JACK (whispering): If I can have everything tonight... why should I wait?
+NARRATOR (sad): And Jack made a terrible decision.
+JACK (shouting): Wake up, Goldie! No more waiting! Give me all the golden eggs! All of them! Right now!
+NARRATOR (terrified): He shook the nest. He tossed the straw everywhere, looking for the treasure inside.
+GOLDIE (scared): Honk! Honk! Honk!
+NARRATOR (sad): Poor Goldie woke up terrified. She flapped her wings, squeezed through the open window, and ran away into the dark night.
+NARRATOR (sad): And in the empty nest, there were no golden eggs. Not one. Not two. Not hundreds. Nothing at all.
+JACK (sad): Where are the golden eggs?
+NARRATOR (sad): There were none. Goldie was just a goose, who could lay one egg a day. There had never been hundreds of eggs inside her.
+NARRATOR (sad): Jack's heart sank. He had been so busy wanting more, that he had forgotten the most important thing of all. Goldie herself.
+JACK (sad): Goldie! Goldie, come back!
+
+## 11. Empty Nests
+> Grey mornings; an empty nest; Jack searching the fields with a lantern; Goldie hiding by the pond, then coming home but too scared.
+NARRATOR (sad): Jack searched for Goldie all night long. He looked in the fields. He looked by the pond. At last, as the sun came up, he found her, shivering in the tall reeds.
+JACK (sad): Goldie... I'm so sorry. Please come home.
+NARRATOR (sad): Goldie came home. But she stayed in the corner of the barn and wouldn't look at him.
+NARRATOR (sad): The next morning, Jack ran to the barn. But there was no golden egg. He waited. Nothing.
+NARRATOR (sad): The next morning, there was still no golden egg. And the morning after that... nothing.
+NARRATOR (friendly): Do you know why? When a goose is frightened and sad, she can't lay any eggs at all.
+NARRATOR (sad): Jack sat beside the empty nest, his head hanging low.
+JACK (sad): What have I done? I had a home. I had food. I had more than enough.
+JACK (sad): But I wanted everything at once.
+GOLDIE (sad): Honk...
+JACK (sad): I'm sorry, Goldie. I'm so, so sorry.
+
+## 12. Henry's Lesson
+> Outside the barn, a cloudy day slowly clearing. Henry walks over with his stick.
+NARRATOR (friendly): A few days later, Henry came to visit. He found Jack sitting outside the barn.
+HENRY (friendly): Jack, what's wrong?
+JACK (sad): I made a terrible mistake, Henry.
+NARRATOR (friendly): Henry sat down beside him, and Jack told him everything. When he finished, Henry was quiet for a moment.
+HENRY (friendly): I'm sorry, Jack.
+JACK (sad): I should have listened to you.
+HENRY (friendly): We all make mistakes. What's important is that we learn from them.
+JACK (sad): What should I learn from this?
+NARRATOR (friendly): Henry pointed toward the farm.
+HENRY (friendly): You already had a wonderful life. You had food.
+NARRATOR (friendly): Jack nodded.
+HENRY (friendly): You had a home. You had friends. And you had Goldie.
+NARRATOR (friendly): Jack looked toward the goose.
+HENRY (cheerful): Being rich isn't only about how much gold you have. Sometimes, being rich means being thankful for what you already have.
+NARRATOR (friendly): Jack thought about those words for a long time. And finally, he understood. He never needed hundreds of golden eggs. He only needed to be thankful for the one he got each day.
+
+## 13. A Grateful Heart
+> Seasons montage: Jack caring for Goldie, fixing fences, watering the garden; the kids visit; Goldie slowly happy again.
+NARRATOR (friendly): From that day on, Jack changed. He stopped dreaming about endless gold. He stopped comparing himself to others.
+NARRATOR (friendly): Every morning, he took care of his animals. He watered his garden. He mended his fences.
+NARRATOR (friendly): And most of all, he took good care of Goldie. He gave her fresh water. He brought her healthy food. He kept her barn clean and warm.
+JACK (friendly): Good morning, Goldie. I'm so glad you're here.
+NARRATOR (cheerful): And little by little... Goldie began to smile again.
+GOLDIE (happy): Honk!
+NARRATOR (friendly): Emma, Noah and Lily often came to visit. One afternoon, Emma asked...
+EMMA: Mister Jack, why do you take such good care of Goldie?
+JACK (friendly): Because she taught me something very important.
+KIDS: What?
+JACK (friendly): She taught me that you shouldn't be so busy wanting more, that you forget to be thankful for what you already have.
+NOAH (cheerful): So it's okay to have dreams?
+JACK (cheerful): Of course!
+NOAH (cheerful): And it's okay to want nice things?
+JACK (cheerful): Of course!
+LILY: Then what's the problem?
+JACK (friendly): The problem is when wanting more makes you forget to say thank you.
+LILY: So we should be happy with what we have?
+JACK (cheerful): Exactly!
+EMMA: What about the golden eggs?
+JACK (cheerful): Ha-ha! Well... that's a story for another day.
+GOLDIE (happy): Honk! Honk!
+NARRATOR (cheerful): And everyone laughed even louder!
+
+## 14. The Greatest Treasure
+> Golden-hour hilltop above the farm; Jack and Goldie side by side; the next morning a golden egg glows in the nest; Jack shares it with the village.
+NARRATOR (friendly): As the years passed, Jack never forgot his lesson. He still worked hard. He still had dreams. But he never let greed take charge of him again.
+NARRATOR (friendly): He learned to enjoy simple things. A warm meal. A beautiful sunset. A good talk with a friend. Children laughing on his farm. And a happy goose waddling through the grass.
+NARRATOR (friendly): One evening, Jack sat on a hill above his farm. The sun was setting, and the sky was painted orange and pink. Goldie sat right beside him.
+JACK (friendly): You know, Goldie... I used to think the golden eggs were the greatest treasure in the world.
+GOLDIE (ask): Honk?
+JACK (friendly): But I was wrong. The greatest treasure was having a wonderful friend like you... and being thankful for it.
+GOLDIE (happy): Honk! Honk!
+NARRATOR (whispering): And the very next morning... guess what Jack found in Goldie's nest?
+NARRATOR (excited): One shiny golden egg!
+JACK (cheerful): Thank you, Goldie! And this time, I know just what to do with it.
+NARRATOR (cheerful): Jack shared it! He helped Henry fix his old fence, and he built a brand new swing for the village children!
+KIDS: Thank you, Mister Jack!
+NARRATOR (friendly): Because Jack had finally learned something that gold could never teach him. Greed makes us want more and more. But gratitude helps us love what we already have.
+NARRATOR (friendly): And from that day on, Jack lived happily ever after, with his wonderful goose, Goldie.
+NARRATOR (cheerful): What are you thankful for today? Tell us in the comments! And if you liked this story, give it a big thumbs up, and Goldie will give you a great big honk!
+GOLDIE (happy): Honk! Honk!
+NARRATOR (cheerful): The End!

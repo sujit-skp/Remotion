@@ -1,0 +1,134 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/ibm-plex-sans';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/500.css';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Design tokens. Palette: coral #DB8084, navy #23314A, slate #8FA1B1.
+   Components only use these names (bg-surface, text-muted, bg-coral…), never raw colours. */
+@theme {
+  --font-sans: 'IBM Plex Sans Variable', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace;
+
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-raised: var(--raised);
+  --color-sunken: var(--sunken);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+
+  --color-navy: #23314a;
+  --color-navy-2: #2f4263;
+  --color-navy-ink: var(--navy-ink);
+  --color-navy-soft: var(--navy-soft);
+  --color-coral: #db8084;
+  --color-coral-2: #e5989b;
+  --color-coral-ink: var(--coral-ink);
+  --color-coral-soft: var(--coral-soft);
+  --color-slate: #8fa1b1;
+  --color-slate-ink: var(--slate-ink);
+  --color-slate-soft: var(--slate-soft);
+
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --color-youtube: #ff0033;
+
+  --color-side: var(--side);
+  --color-side-2: var(--side-2);
+  --color-side-line: var(--side-line);
+
+  --shadow-card: 0 1px 2px rgb(35 49 74 / 0.06), 0 1px 1px rgb(35 49 74 / 0.03);
+  --shadow-pop: 0 2px 4px rgb(35 49 74 / 0.08), 0 12px 32px -8px rgb(35 49 74 / 0.28);
+  --shadow-drawer: -24px 0 70px -12px rgb(15 22 36 / 0.45);
+
+  --animate-fade-in: fade-in 0.18s ease-out;
+  --animate-slide-in: slide-in 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-pop-in: pop-in 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-toast: toast-in 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes fade-in { from { opacity: 0; } }
+@keyframes slide-in { from { transform: translateX(40px); opacity: 0; } }
+@keyframes pop-in { from { transform: translateY(6px) scale(0.98); opacity: 0; } }
+@keyframes toast-in { from { transform: translateY(12px); opacity: 0; } }
+
+:root {
+  --canvas: #f3f5f8;
+  --surface: #ffffff;
+  --raised: #ffffff;
+  --sunken: #edf0f4;
+  --line: #e0e5ec;
+  --line-strong: #c9d2dd;
+  --fg: #1b2639;
+  --muted: #4f5d70;
+  --faint: #738396;
+
+  --navy-ink: #23314a;
+  --navy-soft: #e6eaf1;
+  --coral-ink: #b04d53;
+  --coral-soft: #fbeced;
+  --slate-ink: #55687b;
+  --slate-soft: #edf1f5;
+
+  --ok: #1f8a63;
+  --ok-soft: #e4f4ec;
+  --warn: #b7770e;
+  --warn-soft: #fbf1df;
+  --bad: #c93b45;
+  --bad-soft: #fbe7e8;
+
+  --side: #23314a;
+  --side-2: #2b3b58;
+  --side-line: #34466a;
+  color-scheme: light;
+}
+
+.dark {
+  --canvas: #0f1624;
+  --surface: #151f31;
+  --raised: #1a263b;
+  --sunken: #111a2a;
+  --line: #233148;
+  --line-strong: #32435f;
+  --fg: #e8edf4;
+  --muted: #a3b1c1;
+  --faint: #74859a;
+
+  --navy-ink: #b7c6dc;
+  --navy-soft: #1f2d45;
+  --coral-ink: #eba0a3;
+  --coral-soft: #3a2630;
+  --slate-ink: #b3c1ce;
+  --slate-soft: #1c2739;
+
+  --ok: #4cc795;
+  --ok-soft: #14322a;
+  --warn: #f0b952;
+  --warn-soft: #362a14;
+  --bad: #f27a82;
+  --bad-soft: #3a1f26;
+
+  --side: #0b111c;
+  --side-2: #152034;
+  --side-line: #1e2a40;
+  color-scheme: dark;
+}
+
+html, body, #root { height: 100%; }
+body {
+  @apply bg-canvas font-sans text-fg antialiased;
+  font-size: 14px;
+  letter-spacing: -0.003em;
+}
+::selection { background: color-mix(in srgb, var(--color-coral) 35%, transparent); }
+* { scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
+:focus { outline: none; }
+:focus-visible { outline: 2px solid var(--color-coral); outline-offset: 2px; }

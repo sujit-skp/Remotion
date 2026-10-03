@@ -5,6 +5,9 @@
 // Script format:  ## Section title  ·  SPEAKER (style): line  ·  [[1.2]] = pause in seconds  ·  "> note" and other lines are ignored.
 // cast.json (same folder) maps each SPEAKER to { voice, styles, style, rate, pitch }; "groups" lists speakers
 // who say a line together (their takes are mixed).
+// A speaker can be a sound instead of a voice (an animal): { "sfx": { "<style>": "<library name>", ... }, "default": "<style>",
+// "variants": 3, "gain": 0.6 } plays one library sound (exp_vids/public/sfx/<name>.mp3, <name>1, <name>2 …, rotated) for every
+// word of the line, e.g.  GOLDIE (sad): Honk... Honk...  → two "honk-sad" sounds, each timed as a word for lip sync.
 //
 // Writes into the script's folder:
 //   voiceover.wav   48 kHz 16-bit mono
@@ -15,6 +18,7 @@
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
+import { spawnSync } from "node:child_process";
 import sdk from "microsoft-cognitiveservices-speech-sdk";
 
 const root = path.resolve(import.meta.dirname, "..");
@@ -134,8 +138,48 @@ const toFloat = (pcm) => {
 };
 const peakOf = (f) => f.reduce((m, x) => Math.max(m, Math.abs(x)), 1e-6);
 
+// An animal line: one library sound per word, rotating through the variants
+const SFX_DIR = path.join(root, "exp_vids", "public", "sfx");
+const sfxTurn = {};
+const decode = (file) => {
+  const r = spawnSync("ffmpeg", ["-loglevel", "error", "-i", file, "-f", "s16le", "-ac", "1", "-ar", String(SR), "-"], { maxBuffer: 1 << 28 });
+  if (r.status !== 0) throw new Error(`ffmpeg could not read ${file}: ${r.stderr}`);
+  return toFloat(r.stdout);
+};
+const renderSfx = (line, v) => {
+  const style = line.style ?? v.default ?? Object.keys(v.sfx)[0];
+  const base = v.sfx[style];
+  if (!base) throw new Error(`${line.speaker}: no sound for style "${style}"`);
+  const n = Math.max(1, (line.text.replace(/\[\[[\d.]+\]\]/g, "").match(/[A-Za-z']+/g) ?? []).length);
+  const tokens = line.text.replace(/\[\[[\d.]+\]\]/g, "").match(/[A-Za-z']+[^A-Za-z']*/g) ?? ["Honk"];
+  const chunks = [];
+  const words = [];
+  let at = 0;
+  for (let i = 0; i < n; i++) {
+    const k = (sfxTurn[base] = (sfxTurn[base] ?? -1) + 1) % (v.variants ?? 1);
+    const f = decode(path.join(SFX_DIR, `${base}${k ? k : ""}.mp3`));
+    words.push({ word: tokens[i]?.trim() ?? "Honk", start: at, end: at + f.length / SR });
+    chunks.push(f);
+    at += f.length / SR;
+    if (i < n - 1) {
+      const gap = new Float32Array(Math.round((v.gap ?? 0.1) * SR));
+      chunks.push(gap);
+      at += gap.length / SR;
+    }
+  }
+  const out = new Float32Array(chunks.reduce((a, c) => a + c.length, 0));
+  let o = 0;
+  for (const c of chunks) {
+    out.set(c, o);
+    o += c.length;
+  }
+  const g = (0.7 * (v.gain ?? 1)) / peakOf(out);
+  return { samples: out.map((x) => x * g), words };
+};
+
 // One line → float samples (groups: each member's take, slightly staggered, mixed)
 const render = async (line) => {
+  if (cast.voices[line.speaker]?.sfx) return renderSfx(line, cast.voices[line.speaker]);
   const members = cast.groups?.[line.speaker];
   if (!members) {
     const { pcm, words } = await speak(ssmlFor(line.speaker, line));
