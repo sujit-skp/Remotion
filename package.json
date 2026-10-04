@@ -5,7 +5,7 @@
   "description": "All video projects share one node_modules here (npm workspaces)",
   "workspaces": [
     "exp_vids",
-    "myth3d",
+    "CucuAdventures",
     "tools",
     "publisher"
   ],

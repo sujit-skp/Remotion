@@ -1,4 +1,4 @@
-# myth3d — 2D vector story videos (Remotion)
+# CucuAdventures — 2D vector story videos (Remotion)
 
 Second YouTube channel: Hindu mythology stories in **Hindi** (voiceover, script and SRT all Hindi), plus English kids' stories. Despite the folder name, the user switched from 3D to **flat 2D SVG vector art drawn in code** (2026-09-30). Don't build new Three.js scenes; the old 3D sample (`src/Shiva/`) is kept for reference only. 1920×1080 at 30 fps; render 4K with `--scale=2`.
 
@@ -47,10 +47,10 @@ In dialogue stories characters may lip-sync (the exp_vids "characters never talk
 - Story media (voiceover, music, story SFX, renders) lives in `Stories/<story>/`. `public/` is the folder `staticFile()` reads; put **hard links** there (e.g. `public/redhen/`), never copies, junctions or symlinks (Remotion's bundler can't copy those on Windows without Developer Mode).
 - **Every new sound effect goes into the shared library** (`python ../tools/synth.py <sound> --to exp_vids`, plain names, add them to `SfxName` in `exp_vids/src/ExtremeWealth/lib/sfx.tsx`), never into a story folder, so every project can use it.
 - `public/sfx/` holds hard links to the shared library in `exp_vids/public/sfx/`. After adding sounds to `exp_vids`, link the new ones too:
-  `New-Item -ItemType HardLink -Path public\sfx\<name>.mp3 -Target ..\exp_vids\public\sfx\<name>.mp3` (PowerShell, from `myth3d/`).
+  `New-Item -ItemType HardLink -Path public\sfx\<name>.mp3 -Target ..\exp_vids\public\sfx\<name>.mp3` (PowerShell, from `CucuAdventures/`).
 - Media files are git-ignored (so is `vo-cache/`); story scripts, `cast.json` and `voiceover.json` (the code imports it) are committed.
 
-## Commands (from `myth3d/`)
+## Commands (from `CucuAdventures/`)
 | Task | Command |
 |---|---|
 | Preview | `npx remotion studio` |
@@ -58,5 +58,5 @@ In dialogue stories characters may lip-sync (the exp_vids "characters never talk
 | Render long videos (always) | `node ../tools/render-parts.mjs <CompId> Stories/<id>/renders/<Name>-4K.mp4 --4k --vo Stories/<id>/voiceover.json` — parts of ≤ 2.5 min cut on scene boundaries, kept in `renders/parts/`; after a fix re-render only those with `--only 2,4`; `--720` for a quick test, `--list` to preview the cuts |
 | Render a short clip in 4K | `npx remotion render <CompId> Stories/<id>/renders/<Name>-4K.mp4 --scale=2 --crf=14 --x264-preset=medium --color-space=bt709 --audio-bitrate=320k` |
 
-Packages are installed only at the repo root: `npm install <pkg>@4.0.530 --save-exact -w myth3d`. Keep every `@remotion/*` package on the same version.
+Packages are installed only at the repo root: `npm install <pkg>@4.0.530 --save-exact -w CucuAdventures`. Keep every `@remotion/*` package on the same version.
 The Remotion agent skills (`npx remotion skills add`) live in `.agents/skills` and `.claude/skills`. Re-run that command after a fresh clone.

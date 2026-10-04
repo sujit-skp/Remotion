@@ -5,7 +5,7 @@ Code for AI-assisted YouTube videos made with [Remotion](https://www.remotion.de
 | Folder | What it is |
 |---|---|
 | `exp_vids/` | 2D hand-drawn stick-figure explainer videos built from a voiceover (e.g. *When You Die*, *The Dark Psychology of Extreme Wealth*) |
-| `myth3d/` | 3D mythology videos (Three.js) |
+| `CucuAdventures/` | Cucu Adventures channel: 2D vector stories (kids, Hindi mythology) |
 
 Videos, voiceovers and images are **not** in the repo — only code and the small sound-effect library (`exp_vids/public/sfx`).
 
@@ -23,7 +23,7 @@ Videos, voiceovers and images are **not** in the repo — only code and the smal
    npm install
    ```
    Run `npm install` **at the repo root only** — all projects share one `node_modules` there (npm workspaces).
-   Add a package to one project with `npm install <pkg> -w exp_vids` (or `-w myth3d`).
+   Add a package to one project with `npm install <pkg> -w exp_vids` (or `-w CucuAdventures`).
 5b. For the shared voice and sound tools: install **Python 3** and run `python -m pip install numpy`,
    then create `Remotion/.env` with your own keys (this file is git-ignored):
    ```

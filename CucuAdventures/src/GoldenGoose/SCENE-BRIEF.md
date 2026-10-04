@@ -54,7 +54,7 @@ your scene file. Never touch git.
   The scene change already gets a whoosh-soft from sfx.ts.
 
 ## Checking (required)
-1. From `myth3d/`: `npx tsc --noEmit` and `npx eslint src/GoldenGoose/scenes/<your files>` must be clean.
+1. From `CucuAdventures/`: `npx tsc --noEmit` and `npx eslint src/GoldenGoose/scenes/<your files>` must be clean.
 2. One stills pass of your scene(s): `node _goose-stills.mjs <your scratch dir> 0.3 <sec> <sec> ...` (8–14 times spread over your scene,
    absolute film seconds), then look at them (tile with ffmpeg: copy to seq%03d.jpg then `ffmpeg -i seq%03d.jpg -vf tile=3x4:padding=4 sheet.jpg`)
    and fix what looks wrong (characters off-screen, overlapping props, wrong facing, empty frames, text clipped). Keep rendering light:

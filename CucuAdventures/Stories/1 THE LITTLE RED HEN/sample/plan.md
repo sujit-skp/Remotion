@@ -1,7 +1,7 @@
 # Style sample — "Who Will Help?" (30 s)
 
 **Studio composition:** `Red-Hen-Style-Sample` (1920×1080, 30 fps, 900 frames), with the Cucu Adventures watermark.
-**Code:** `myth3d/src/RedHenSample/` — `cast.tsx` (front-facing hen, pig and cat) and `StyleSample.tsx` (scene, timing, sound).
+**Code:** `CucuAdventures/src/RedHenSample/` — `cast.tsx` (front-facing hen, pig and cat) and `StyleSample.tsx` (scene, timing, sound).
 **Status:** built in the Studio only; not rendered.
 
 ## What it tests

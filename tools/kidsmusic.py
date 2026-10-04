@@ -1,6 +1,6 @@
 """Cheerful procedural background music for kids' stories (ukulele strum + marimba tune + soft bass + shaker).
 
-    python tools/kidsmusic.py --seconds 610 --out "myth3d/Stories/<story>/music.mp3"
+    python tools/kidsmusic.py --seconds 610 --out "CucuAdventures/Stories/<story>/music.mp3"
     python tools/kidsmusic.py --bpm 104 --key 2 --seed 7 --out bed.mp3       (key = semitones above C)
 
 A 16-bar loop (two melody variations over I–V–vi–IV) is rendered once and tiled bar-aligned, so it loops cleanly.

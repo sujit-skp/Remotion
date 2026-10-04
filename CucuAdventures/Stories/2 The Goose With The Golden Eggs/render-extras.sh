@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Shorts in 4K (2160x3840) + thumbnails (8K PNG only). Run from myth3d/ after the film render.
+# Shorts in 4K (2160x3840) + thumbnails (8K PNG only). Run from CucuAdventures/ after the film render.
 set -e
 D="Stories/2 The Goose With The Golden Eggs"
 mkdir -p "$D/renders/shorts" "$D/thumbnails"

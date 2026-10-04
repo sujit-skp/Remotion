@@ -2,12 +2,12 @@
 
     python tools/synth.py --list
     python tools/synth.py whoosh --variants 3 --to exp_vids          -> exp_vids/public/sfx/whoosh-synth.mp3, -synth1, -synth2
-    python tools/synth.py ding --name soft-ding --length 2 --to myth3d
+    python tools/synth.py ding --name soft-ding --length 2 --to CucuAdventures
     python tools/synth.py riser --length 4 --match tension-riser --to exp_vids
     python tools/synth.py bell --to "C:/some/folder"
 
 Options
-    --to       exp_vids | myth3d | <folder>   (projects go to <project>/public/sfx; exp_vids also copies into category/)
+    --to       exp_vids | CucuAdventures | <folder>   (projects go to <project>/public/sfx; exp_vids also copies into category/)
     --name     base file name (default <sound>-synth)
     --variants N files: name, name1, name2 ... each with its own random seed
     --length   seconds, for sounds that have a length (whoosh, riser, wind, drone, heartbeat, tick ...)
@@ -686,7 +686,7 @@ def main():
     if a.sound not in SOUNDS:
         sys.exit(f"unknown sound '{a.sound}' — run with --list")
 
-    project = a.to if a.to in ("exp_vids", "myth3d") else None
+    project = a.to if a.to in ("exp_vids", "CucuAdventures") else None
     out_dir = os.path.join(REPO, a.to, "public", "sfx") if project else os.path.abspath(a.to)
     os.makedirs(out_dir, exist_ok=True)
     fn, cat, lib_peak, _ = SOUNDS[a.sound]

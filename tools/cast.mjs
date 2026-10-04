@@ -1,6 +1,6 @@
 // Multi-voice story voiceover (Azure): one voice per character, saved next to the script.
 //
-//   node ../tools/cast.mjs "Stories/1 THE LITTLE RED HEN/Story Script.txt"      (run from myth3d)
+//   node ../tools/cast.mjs "Stories/1 THE LITTLE RED HEN/Story Script.txt"      (run from CucuAdventures)
 //
 // Script format:  ## Section title  ·  SPEAKER (style): line  ·  [[1.2]] = pause in seconds  ·  "> note" and other lines are ignored.
 // cast.json (same folder) maps each SPEAKER to { voice, styles, style, rate, pitch }; "groups" lists speakers
@@ -22,7 +22,7 @@ import { spawnSync } from "node:child_process";
 import sdk from "microsoft-cognitiveservices-speech-sdk";
 
 const root = path.resolve(import.meta.dirname, "..");
-const envFile = [path.join(root, ".env"), path.join(root, "myth3d", ".env")].find((f) => fs.existsSync(f));
+const envFile = [path.join(root, ".env"), path.join(root, "CucuAdventures", ".env")].find((f) => fs.existsSync(f));
 if (envFile) process.loadEnvFile(envFile);
 
 const scriptPath = path.resolve(process.argv[2] ?? "");

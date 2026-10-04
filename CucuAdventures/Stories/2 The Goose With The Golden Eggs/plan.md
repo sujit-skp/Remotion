@@ -20,7 +20,7 @@ background chickens, rooster, two goats. Still to design: Goldsmith, Henry, Emma
   preview composition `Golden-Goose-Kit`. Brief for scene builders: `src/GoldenGoose/SCENE-BRIEF.md`.
 - Scenes 4–14: built (agents, then integrated); tsc + eslint clean; one stills pass over every scene looked right.
 - Film render started (4K, 9 parts in `renders/parts/`, log `renders-log.txt`). If interrupted, re-run the same render-parts command: finished parts are kept.
-- After the film: `bash "Stories/2 The Goose With The Golden Eggs/render-extras.sh"` (from myth3d/) renders the 5 shorts + thumbnails.
+- After the film: `bash "Stories/2 The Goose With The Golden Eggs/render-extras.sh"` (from CucuAdventures/) renders the 5 shorts + thumbnails.
 - Shorts: `Shorts.tsx` (5 × 9:16, `Golden-Goose-Short-*`), thumbnails `Thumbnails.tsx` (3 × H/V), `Package.md` — done, rendering after the film.
 - Compositions (Studio entry `src/goose.ts`): `Golden-Goose` (full), `Golden-Goose-Part1…6`, shorts, thumbs, kit.
 - Next: integrate + stills check all scenes → render `Golden-Goose` 4K with `node ../tools/render-parts.mjs Golden-Goose "Stories/2 The Goose With The Golden Eggs/renders/Golden-Goose-4K.mp4" --4k --vo "Stories/2 The Goose With The Golden Eggs/voiceover.json"`

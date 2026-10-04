@@ -19,8 +19,8 @@ import fs from "node:fs";
 import path from "node:path";
 
 const root = path.resolve(import.meta.dirname, ".."); // the Remotion repo
-// keys live in Remotion/.env (git-ignored); myth3d/.env is the old location
-const envFile = [path.join(root, ".env"), path.join(root, "myth3d", ".env")].find((f) => fs.existsSync(f));
+// keys live in Remotion/.env (git-ignored); CucuAdventures/.env is the old location
+const envFile = [path.join(root, ".env"), path.join(root, "CucuAdventures", ".env")].find((f) => fs.existsSync(f));
 if (envFile) process.loadEnvFile(envFile);
 
 const args = process.argv.slice(2);

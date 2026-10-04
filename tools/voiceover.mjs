@@ -1,6 +1,6 @@
 // Story .txt -> one expressive Azure voiceover, saved next to the story.
 //
-//   node ../tools/voiceover.mjs "Stories/story1/  (run from myth3d)  01 जब दो महा-देवता युद्ध में उतर गए.txt"
+//   node ../tools/voiceover.mjs "Stories/story1/  (run from CucuAdventures)  01 जब दो महा-देवता युद्ध में उतर गए.txt"
 //
 // Writes into the story's folder:
 //   voiceover.wav   48 kHz 16-bit PCM (uncompressed)
@@ -15,8 +15,8 @@ import path from "node:path";
 import sdk from "microsoft-cognitiveservices-speech-sdk";
 
 const root = path.resolve(import.meta.dirname, ".."); // the Remotion repo
-// keys live in Remotion/.env (git-ignored); myth3d/.env is the old location
-const envFile = [path.join(root, ".env"), path.join(root, "myth3d", ".env")].find((f) => fs.existsSync(f));
+// keys live in Remotion/.env (git-ignored); CucuAdventures/.env is the old location
+const envFile = [path.join(root, ".env"), path.join(root, "CucuAdventures", ".env")].find((f) => fs.existsSync(f));
 if (envFile) process.loadEnvFile(envFile);
 
 const VOICE = "hi-IN-MadhurNeural";

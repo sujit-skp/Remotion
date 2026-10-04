@@ -15,7 +15,7 @@ export type SfxName =
   // generated with tools/synth.py
   | "phone-buzz" | "notification" | "notification1"
   | "fire-synth" | "snore-synth" | "roar-synth" | "roar-synth1" | "siren-synth" | "flies-synth"
-  // farm / animal sounds (tools/synth.py, shared with myth3d)
+  // farm / animal sounds (tools/synth.py, shared with CucuAdventures)
   | "honk" | "honk1" | "honk2" | "honk-sad" | "honk-sad1" | "honk-sad2" | "honk-ask" | "honk-ask1" | "honk-ask2" | "honk-scared" | "honk-scared1" | "honk-scared2"
   | "rooster" | "rooster1" | "cluck" | "cluck1" | "bleat" | "bleat1" | "clink" | "clink1" | "creak" | "creak1" | "tractor" | "rain"
   // synthesised variants of the everyday sounds (tools/synth.py --match <original>), rotated with the original
