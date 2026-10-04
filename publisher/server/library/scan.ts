@@ -104,11 +104,21 @@ export async function buildStory(dir: string, source: SourceStatus, files: Found
   }
 
   const thumbnails = images(path.join(dir, 'thumbnails'), dir);
+  // "-V" / "-H" mark vertical and horizontal images: Thumb1-V.jpg, Thumb1-V-8K.png, cover_v.jpg…
+  const vertical = (t: FileRef) => /[-_ ]v(?:[-_ .])/i.test(t.name);
+  const horizontal = (t: FileRef) => /[-_ ]h(?:[-_ .])/i.test(t.name);
   const pickThumb = (rel?: string) =>
     (rel && thumbnails.find((t) => samePath(path.join(dir, t.rel), path.resolve(dir, rel)))) ||
-    thumbnails.find((t) => /-h\.jpe?g$/i.test(t.name)) ||
-    thumbnails.find((t) => /\.jpe?g$/i.test(t.name) && !/-v\./i.test(t.name)) ||
-    thumbnails.find((t) => !/-v\./i.test(t.name)) ||
+    thumbnails.find((t) => horizontal(t) && /\.jpe?g$/i.test(t.name)) ||
+    thumbnails.find(horizontal) ||
+    thumbnails.find((t) => !vertical(t)) ||
+    null;
+  // Shorts: vertical images first; default = the Short's own "thumbnail:" or the first vertical image (JPG preferred).
+  const shortThumbs = [...thumbnails].sort((a, b) => Number(vertical(b)) - Number(vertical(a)));
+  const pickShortThumb = (rel?: string) =>
+    (rel && thumbnails.find((t) => samePath(path.join(dir, t.rel), path.resolve(dir, rel)))) ||
+    thumbnails.find((t) => vertical(t) && /\.jpe?g$/i.test(t.name)) ||
+    thumbnails.find(vertical) ||
     null;
 
   // What the package says each file is.
@@ -171,12 +181,12 @@ export async function buildStory(dir: string, source: SourceStatus, files: Found
         title: short.short.youtube.title || prettyName(f.abs),
         description: short.short.youtube.description,
         tags: pkg?.tags || [],
-        thumbnail: null, // YouTube picks a Short's cover from its frames
-        thumbnails: [],
+        thumbnail: pickShortThumb(short.short.props.thumbnail),
+        thumbnails: shortThumbs,
         captions: null,
       };
     } else {
-      youtube = { ...base({}), titles: [], title: prettyName(f.abs), description: '', tags: [], thumbnail: kind === 'main' ? pickThumb() : null, thumbnails: kind === 'main' ? thumbnails : [], captions: null };
+      youtube = { ...base({}), titles: [], title: prettyName(f.abs), description: '', tags: [], thumbnail: kind === 'main' ? pickThumb() : kind === 'short' ? pickShortThumb() : null, thumbnails: kind === 'main' ? thumbnails : kind === 'short' ? shortThumbs : [], captions: null };
     }
 
     return {
@@ -189,6 +199,9 @@ export async function buildStory(dir: string, source: SourceStatus, files: Found
       title: youtube.title,
       hasMetadata,
       youtube,
+      instagram: short?.short.instagram.caption ? { caption: short.short.instagram.caption } : null,
+      facebook: short?.short.facebook.caption ? { caption: short.short.facebook.caption } : null,
+      tiktok: short?.short.tiktok.caption ? { caption: short.short.tiktok.caption } : null,
       checks: kind === 'part' ? [] : videoChecks(hasMetadata ? youtube : null, p, kind === 'short'),
     };
   });

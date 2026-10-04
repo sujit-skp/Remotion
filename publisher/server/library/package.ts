@@ -19,6 +19,7 @@ export interface PackageShort {
   youtube: { title: string; description: string };
   instagram: { caption: string };
   tiktok: { caption: string };
+  facebook: { caption: string };
 }
 
 export interface ParsedPackage {
@@ -162,6 +163,7 @@ export function parsePackage(text: string): ParsedPackage {
         youtube: { title: sub('youtube title'), description: sub('youtube description') },
         instagram: { caption: sub('instagram caption') },
         tiktok: { caption: sub('tiktok caption') },
+        facebook: { caption: sub('facebook caption') },
       });
     } else {
       pkg.extras.push({ heading: s.heading.replace(/^.*?\bextras\s*·\s*/i, ''), text: s.lines.join('\n').replace(/^\s*-{3,}\s*$/gm, '').trim() });

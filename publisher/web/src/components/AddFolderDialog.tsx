@@ -14,11 +14,20 @@ export function AddFolderDialog({ onClose, onSaved }: { onClose: () => void; onS
   const [inbox, setInbox] = useState(false);
   const [busy, setBusy] = useState(false);
 
+  const [browsing, setBrowsing] = useState(false);
   const browse = async () => {
-    const r = await api.pickFolder();
-    if (r.path) {
-      setPath(r.path);
-      if (!name) setName(r.path.split(/[\\/]/).filter(Boolean).pop() || '');
+    setBrowsing(true);
+    toast('Choose the folder in the Windows window that just opened');
+    try {
+      const r = await api.pickFolder();
+      if (r.path) {
+        setPath(r.path);
+        if (!name) setName(r.path.split(/[\\/]/).filter(Boolean).pop() || '');
+      }
+    } catch (e) {
+      toast((e as Error).message, 'error');
+    } finally {
+      setBrowsing(false);
     }
   };
 
@@ -69,8 +78,8 @@ export function AddFolderDialog({ onClose, onSaved }: { onClose: () => void; onS
         <Field label="Folder" hint="Pick an existing folder or type a new path; a new folder is created for you.">
           <div className="flex gap-2">
             <Input value={path} onChange={(e) => setPath(e.target.value)} placeholder="D:\Videos\My Channel" className="font-mono text-[13px]" />
-            <Button onClick={browse}>
-              <FolderOpen className="size-4" /> Browse
+            <Button onClick={browse} loading={browsing}>
+              {!browsing && <FolderOpen className="size-4" />} Browse
             </Button>
           </div>
         </Field>

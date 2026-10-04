@@ -6,6 +6,7 @@ import { Button, Card, Field, IconTile, Input, Select, Spinner, Switch, cn } fro
 import { api } from '../lib/api.ts';
 import { toast } from '../lib/toast.tsx';
 import { sourceColor } from '../lib/format.ts';
+import { PageHeader } from '../components/PageHeader.tsx';
 
 const blank = (): Source => ({ id: '', name: '', path: '', madeForKids: false, syntheticMedia: false, language: 'en' });
 
@@ -13,6 +14,7 @@ export function SettingsPage({ onSaved }: { onSaved: () => void }) {
   const [saved, setSaved] = useState<Settings | null>(null);
   const [draft, setDraft] = useState<Settings | null>(null);
   const [saving, setSaving] = useState(false);
+  const [browsing, setBrowsing] = useState<number | null>(null);
 
   useEffect(() => {
     api.settings().then((s) => (setSaved(s), setDraft(structuredClone(s))), (e) => toast(e.message, 'error'));
@@ -24,8 +26,16 @@ export function SettingsPage({ onSaved }: { onSaved: () => void }) {
   const update = (i: number, patch: Partial<Source>) => setDraft({ ...draft, sources: draft.sources.map((s, j) => (j === i ? { ...s, ...patch } : s)) });
 
   const browse = async (i: number) => {
-    const { path } = await api.pickFolder();
-    if (path) update(i, { path, name: draft.sources[i].name || path.split(/[\\/]/).filter(Boolean).pop() || '' });
+    setBrowsing(i);
+    toast('Choose the folder in the Windows window that just opened');
+    try {
+      const { path } = await api.pickFolder();
+      if (path) update(i, { path, name: draft.sources[i].name || path.split(/[\\/]/).filter(Boolean).pop() || '' });
+    } catch (e) {
+      toast((e as Error).message, 'error');
+    } finally {
+      setBrowsing(null);
+    }
   };
 
   const save = async () => {
@@ -45,14 +55,10 @@ export function SettingsPage({ onSaved }: { onSaved: () => void }) {
 
   return (
     <div className="mx-auto max-w-[920px] px-10 pb-28 pt-9">
-      <div className="mb-1.5 flex items-center gap-2 text-[12px] font-semibold uppercase tracking-[0.08em] text-coral-ink">
-        <Settings2 className="size-3.5" /> Preferences
-      </div>
-      <h1 className="text-[28px] font-semibold tracking-tight">Settings</h1>
-      <p className="mt-1 text-[14px] text-muted">Where Publisher finds your videos, where new ones go, and the defaults used when a package doesn’t say.</p>
+      <PageHeader eyebrow="Preferences" icon={<Settings2 className="size-3.5" />} title="Settings" subtitle="Where Publisher finds your videos, where new ones go, and the defaults used when a package doesn’t say." />
 
       {/* Where new videos go */}
-      <Card className="mt-8 flex items-center gap-4 p-5">
+      <Card className="flex items-center gap-4 border-l-4 border-l-coral bg-gradient-to-r from-coral-soft to-surface to-50% p-5">
         <IconTile tone="coral" size="lg">
           <Inbox className="size-5" />
         </IconTile>
@@ -60,14 +66,16 @@ export function SettingsPage({ onSaved }: { onSaved: () => void }) {
           <div className="text-[15px] font-semibold">New videos go to</div>
           <div className="text-[13px] text-muted">“Add a video” creates the story folder, its Package.md and thumbnails inside this library folder.</div>
         </div>
-        <Select value={draft.inbox} onChange={(e) => setDraft({ ...draft, inbox: e.target.value })} className="w-60" disabled={!draft.sources.length}>
-          {draft.sources.length === 0 && <option value="">Add a library folder first</option>}
-          {draft.sources.map((s, i) => (
-            <option key={i} value={s.id}>
-              {s.name || s.path || 'Unnamed folder'}
-            </option>
-          ))}
-        </Select>
+        <div className="w-64 shrink-0">
+          <Select value={draft.inbox} onChange={(e) => setDraft({ ...draft, inbox: e.target.value })} disabled={!draft.sources.length}>
+            {draft.sources.length === 0 && <option value="">Add a library folder first</option>}
+            {draft.sources.map((s, i) => (
+              <option key={i} value={s.id}>
+                {s.name || s.path || 'Unnamed folder'}
+              </option>
+            ))}
+          </Select>
+        </div>
       </Card>
 
       <div className="mb-3 mt-10 flex items-center justify-between">
@@ -106,8 +114,8 @@ export function SettingsPage({ onSaved }: { onSaved: () => void }) {
                 <Field label="Folder" hint="A full path, e.g. D:\Videos\Channel. A new folder is created when you save.">
                   <div className="flex gap-2">
                     <Input value={s.path} onChange={(e) => update(i, { path: e.target.value })} placeholder="D:\Videos\My Channel" className="font-mono text-[13px]" />
-                    <Button onClick={() => browse(i)}>
-                      <FolderOpen className="size-4" /> Browse
+                    <Button onClick={() => browse(i)} loading={browsing === i} disabled={browsing !== null && browsing !== i}>
+                      {browsing !== i && <FolderOpen className="size-4" />} Browse
                     </Button>
                   </div>
                 </Field>

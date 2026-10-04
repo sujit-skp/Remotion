@@ -54,7 +54,24 @@ export function reveal(abs: string) {
 
 const runDialog = (lines: string[]): Promise<string[]> =>
   new Promise((ok) => {
-    const ps = ['Add-Type -AssemblyName System.Windows.Forms', '$f = New-Object System.Windows.Forms.Form -Property @{TopMost=$true}', ...lines].join('; ');
+    // Windows won't bring a background process's window to the front, so the dialog gets a tiny, invisible,
+    // always-on-top owner window. A dialog owned by a top-most window opens above the browser.
+    const ps = [
+      'Add-Type -AssemblyName System.Windows.Forms',
+      '[System.Windows.Forms.Application]::EnableVisualStyles()',
+      '$f = New-Object System.Windows.Forms.Form',
+      '$f.TopMost = $true',
+      '$f.ShowInTaskbar = $false',
+      "$f.FormBorderStyle = 'None'",
+      '$f.Opacity = 0',
+      "$f.StartPosition = 'CenterScreen'",
+      '$f.Width = 1',
+      '$f.Height = 1',
+      '$f.Show()',
+      '$f.Activate()',
+      ...lines,
+      '$f.Close()',
+    ].join('; ');
     const p = spawn('powershell.exe', ['-NoProfile', '-STA', '-Command', ps], { windowsHide: true });
     let out = '';
     p.stdout.setEncoding('utf8');

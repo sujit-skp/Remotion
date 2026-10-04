@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { AlignLeft, Baby, CalendarClock, Captions, Check, Copy, FolderOpen, Globe, ImageIcon, ImagePlus, Languages, Link2, ListVideo, Lock, RotateCcw, Shapes, Sparkles, Tag, Type, Users, X } from 'lucide-react';
-import type { FileRef, Story, Video } from '../../../shared/types.ts';
+import type { Account, FileRef, Story, UploadJob, Video } from '../../../shared/types.ts';
 import { CATEGORIES, LANGUAGES, LIMITS, chars, descriptionChecks, tagChecks, tagsLength, titleChecks } from '../../../shared/youtube.ts';
 import { Badge, Button, CheckList, Field, IconButton, IconTile, Input, Select, Switch, Textarea, Tooltip, cn } from './ui.tsx';
 import { YouTubeIcon } from './brand.tsx';
@@ -10,7 +10,14 @@ import { api, fileUrl, posterUrl } from '../lib/api.ts';
 import { copyText, toast } from '../lib/toast.tsx';
 import { channelName, fmtBytes, fmtDuration, fmtResolution, storyName } from '../lib/format.ts';
 
-type Visibility = 'private' | 'unlisted' | 'public' | 'scheduled';
+type Visibility = 'private' | 'scheduled';
+
+/** A time as the value of an <input type="datetime-local"> (local time, minutes). */
+const localInput = (ms: number) => {
+  const d = new Date(ms);
+  d.setMinutes(d.getMinutes() - d.getTimezoneOffset());
+  return d.toISOString().slice(0, 16);
+};
 
 /** What will be sent to YouTube. Starts from the package every time the panel opens; edits are for this upload only. */
 interface Draft {
@@ -43,10 +50,29 @@ const fromVideo = (v: Video): Draft => ({
   publishAt: '',
 });
 
-export function YouTubePanel({ video, story, onClose }: { video: Video; story: Story; onClose: () => void }) {
+export function YouTubePanel({ video, story, previous, onClose }: { video: Video; story: Story; previous?: UploadJob; onClose: () => void }) {
+  const [starting, setStarting] = useState(false);
   const original = useMemo(() => fromVideo(video), [video]);
   const [d, setD] = useState<Draft>(original);
   const [extraThumbs, setExtraThumbs] = useState<FileRef[]>([]);
+  const [accounts, setAccounts] = useState<Account[] | null>(null);
+  const [channelId, setChannelId] = useState<string | null>(null);
+
+  // The package's "channel: cucu-adventures" picks the matching connected channel (by name or handle).
+  const squash = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+  const packageMatch = accounts?.find((a) => story.channel && [a.title, a.handle].some((n) => squash(n) === squash(story.channel))) ?? null;
+  useEffect(() => {
+    api.accounts().then(
+      (list) => {
+        list = list.filter((a) => a.platform === 'youtube');
+        setAccounts(list);
+        const match = list.find((a) => story.channel && [a.title, a.handle].some((n) => squash(n) === squash(story.channel)));
+        setChannelId((match ?? (list.length === 1 ? list[0] : null))?.id ?? null);
+      },
+      () => setAccounts([]),
+    );
+  }, [story.channel]);
+  const channel = accounts?.find((a) => a.id === channelId) ?? null;
   const [picking, setPicking] = useState(false);
   const set = <K extends keyof Draft>(k: K, v: Draft[K]) => setD((x) => ({ ...x, [k]: v }));
   const yt = video.youtube;
@@ -88,8 +114,54 @@ export function YouTubePanel({ video, story, onClose }: { video: Video; story: S
     tags: tagChecks(d.tags),
     file: video.checks.filter((c) => c.field === 'file' || c.field === 'format'),
     thumbnail: selectedThumb && selectedThumb.size > LIMITS.thumbnailBytes ? [{ level: 'error' as const, field: 'thumbnail' as const, text: 'Thumbnail is over 50 MB' }] : [],
+    channel: [
+      channel?.status === 'reconnect' ? { level: 'error' as const, field: 'channel' as const, text: `${channel.title} needs to sign in again (Connections page)` } : null,
+      channel && (video.probe?.duration ?? 0) > 15 * 60 && channel.longUploads !== 'allowed'
+        ? { level: 'error' as const, field: 'channel' as const, text: `This video is over 15 minutes; ${channel.title} must be phone-verified first (youtube.com/verify)` }
+        : null,
+    ].filter((c) => c !== null),
+    schedule:
+      d.visibility !== 'scheduled'
+        ? []
+        : !d.publishAt
+          ? [{ level: 'error' as const, field: 'channel' as const, text: 'Choose when YouTube should publish it' }]
+          : new Date(d.publishAt).getTime() < Date.now() + 15 * 60_000
+            ? [{ level: 'error' as const, field: 'channel' as const, text: 'Pick a time at least 15 minutes from now' }]
+            : [{ level: 'ok' as const, field: 'channel' as const, text: `Goes public ${new Date(d.publishAt).toLocaleString([], { dateStyle: 'full', timeStyle: 'short' })}` }],
   };
   const errors = Object.values(checks).flat().filter((c) => c.level === 'error');
+  const ready = !!channel && channel.status === 'ok' && errors.length === 0;
+  const alreadyUp = !!previous && ['queued', 'uploading', 'finishing', 'processing', 'done'].includes(previous.status) && previous.accountId === channelId;
+
+  const start = async () => {
+    if (!channel || !ready) return;
+    if (alreadyUp && !confirm(`This video is already on ${channel.title}. Upload a second copy?`)) return;
+    setStarting(true);
+    try {
+      await api.startUpload({
+        accountId: channel.id,
+        videoId: video.id,
+        storyId: story.id,
+        title: d.title.trim(),
+        description: d.description,
+        tags: d.tags,
+        categoryId: d.categoryId,
+        language: d.language,
+        madeForKids: d.madeForKids,
+        syntheticMedia: d.syntheticMedia,
+        publishAt: d.visibility === 'scheduled' && d.publishAt ? new Date(d.publishAt).toISOString() : null,
+        thumbnail: d.thumbnail,
+        captions: d.captions && yt?.captions ? yt.captions.token : null,
+        playlist: d.playlist.trim(),
+      });
+      toast(`Upload started to ${channel.title}. Follow it on the Uploads page.`);
+      onClose();
+    } catch (e) {
+      toast((e as Error).message, 'error');
+    } finally {
+      setStarting(false);
+    }
+  };
   const changed = (k: keyof Draft) => JSON.stringify(d[k]) !== JSON.stringify(original[k]);
   const reset = (k: keyof Draft) => (changed(k) ? <ResetButton onClick={() => set(k, original[k])} /> : null);
 
@@ -158,14 +230,14 @@ export function YouTubePanel({ video, story, onClose }: { video: Video; story: S
               </Section>
 
               {/* Thumbnail */}
-              <Section title="Thumbnail" icon={<ImageIcon className="size-4" />} aside={!isShort && <span className="text-[12px] text-faint">JPG or PNG · up to 50 MB</span>}>
-                {isShort ? (
-                  <p className="text-[13px] leading-relaxed text-muted">YouTube doesn’t accept an uploaded thumbnail for Shorts. After uploading, you choose a frame as the cover in the YouTube app.</p>
-                ) : (
-                  <>
+              <Section title="Thumbnail" icon={<ImageIcon className="size-4" />} aside={<span className="text-[12px] text-faint">{isShort ? 'Vertical images first · ' : ''}JPG or PNG</span>}>
+                <>
                     <div className="relative overflow-hidden rounded-xl bg-sunken ring-1 ring-line">
                       {selectedThumb ? (
-                        <img src={fileUrl(selectedThumb.token)} alt="" className="aspect-video w-full object-cover" />
+                        <div className="relative aspect-video w-full">
+                          <img src={fileUrl(selectedThumb.token)} alt="" className="absolute inset-0 size-full scale-110 object-cover opacity-60 blur-xl" />
+                          <img src={fileUrl(selectedThumb.token)} alt="" className="relative size-full object-contain" />
+                        </div>
                       ) : (
                         <div className="grid aspect-video place-items-center text-center text-[13px] text-muted">
                           <div>
@@ -189,7 +261,7 @@ export function YouTubePanel({ video, story, onClose }: { video: Video; story: S
                               onClick={() => set('thumbnail', t.token)}
                               className={cn('relative w-full overflow-hidden rounded-lg ring-2 transition-all', d.thumbnail === t.token ? 'ring-coral' : 'ring-transparent opacity-80 hover:opacity-100 hover:ring-line-strong')}
                             >
-                              <img src={fileUrl(t.token)} alt="" loading="lazy" className="aspect-video w-full bg-sunken object-cover" />
+                              <img src={fileUrl(t.token)} alt="" loading="lazy" className="aspect-video w-full bg-navy-soft object-contain" />
                               {d.thumbnail === t.token && (
                                 <span className="absolute right-1 top-1 grid size-4 place-items-center rounded-full bg-coral text-navy">
                                   <Check className="size-2.5" strokeWidth={3} />
@@ -211,8 +283,7 @@ export function YouTubePanel({ video, story, onClose }: { video: Video; story: S
                       )}
                     </div>
                     <CheckList className="mt-2" checks={checks.thumbnail} />
-                  </>
-                )}
+                </>
               </Section>
 
               {/* Audience + settings */}
@@ -227,27 +298,46 @@ export function YouTubePanel({ video, story, onClose }: { video: Video; story: S
 
             {/* Right column: channel, details, publishing */}
             <div className="space-y-5">
-              <Section>
-                <div className="flex items-center gap-4">
-                  <IconTile tone="slate" size="lg">
-                    <Users className="size-5" />
-                  </IconTile>
-                  <div className="min-w-0 flex-1">
-                    <div className="text-[14.5px] font-semibold">No YouTube channel connected</div>
-                    <div className="text-[13px] text-muted">
-                      {story.channel ? (
-                        <>
-                          This package is for <span className="font-semibold text-coral-ink">{channelName(story.channel)}</span>. Connecting channels comes in the next build.
-                        </>
-                      ) : (
-                        'Connecting channels comes in the next build.'
-                      )}
+              <Section title="Channel" icon={<Users className="size-4" />} aside={story.channel ? <Badge tone="coral">Package: {channelName(story.channel)}</Badge> : undefined}>
+                {accounts === null ? (
+                  <div className="h-14 animate-pulse rounded-xl bg-sunken" />
+                ) : accounts.length === 0 ? (
+                  <div className="flex items-center gap-4">
+                    <IconTile tone="slate" size="lg">
+                      <Users className="size-5" />
+                    </IconTile>
+                    <div className="min-w-0 flex-1">
+                      <div className="text-[14.5px] font-semibold">No YouTube channel connected</div>
+                      <div className="text-[13px] text-muted">Connect the channel once on the Connections page; it stays signed in.</div>
                     </div>
+                    <Button variant="youtube" onClick={() => (location.hash = '#/connections')}>
+                      <Link2 className="size-4" /> Connect a channel
+                    </Button>
                   </div>
-                  <Button disabled>
-                    <Link2 className="size-4" /> Connect channel
-                  </Button>
-                </div>
+                ) : (
+                  <div className="grid gap-2">
+                    {accounts.map((a) => (
+                      <button
+                        key={a.id}
+                        onClick={() => setChannelId(a.id)}
+                        className={cn('flex items-center gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-all', channelId === a.id ? 'border-coral bg-coral-soft shadow-card' : 'border-line bg-surface hover:border-line-strong')}
+                      >
+                        {a.avatar ? <img src={a.avatar} alt="" referrerPolicy="no-referrer" className="size-9 rounded-full" /> : <Users className="size-9 rounded-full bg-sunken p-2 text-slate" />}
+                        <span className="min-w-0 flex-1">
+                          <span className="block text-[14px] font-semibold">{a.title}</span>
+                          <span className="block text-[12.5px] text-muted">
+                            {a.handle || (/@pages\.plusgoogle\.com$/i.test(a.email) ? 'Brand account' : a.email)}
+                            {a.status === 'reconnect' && <span className="font-semibold text-bad"> · needs to sign in again</span>}
+                          </span>
+                        </span>
+                        {packageMatch?.id === a.id && <Badge tone="ok">Matches package</Badge>}
+                        <span className={cn('grid size-5 place-items-center rounded-full', channelId === a.id ? 'bg-coral text-navy' : 'ring-1 ring-line-strong')}>{channelId === a.id && <Check className="size-3" strokeWidth={3} />}</span>
+                      </button>
+                    ))}
+                    {story.channel && !packageMatch && <p className="text-[12.5px] text-warn">The package is for {channelName(story.channel)}, which isn’t connected. Check the channel before uploading.</p>}
+                    <CheckList checks={checks.channel} />
+                  </div>
+                )}
               </Section>
 
               <Section title="Details" icon={<Type className="size-4" />} aside={video.hasMetadata ? <Badge tone="ok">Filled from Package.md</Badge> : <Badge tone="warn">No package text for this video</Badge>}>
@@ -296,13 +386,11 @@ export function YouTubePanel({ video, story, onClose }: { video: Video; story: S
 
               <Section title="Publishing" icon={<Globe className="size-4" />}>
                 <div className="space-y-4">
-                  <div className="grid grid-cols-4 gap-2">
+                  <div className="grid grid-cols-2 gap-2">
                     {(
                       [
-                        { v: 'private', icon: Lock, label: 'Private', text: 'Only you' },
-                        { v: 'unlisted', icon: Link2, label: 'Unlisted', text: 'Anyone with the link' },
-                        { v: 'public', icon: Globe, label: 'Public', text: 'Everyone' },
-                        { v: 'scheduled', icon: CalendarClock, label: 'Scheduled', text: 'Public at a set time' },
+                        { v: 'private', icon: Lock, label: 'Private', text: 'Uploads private. You make it public in YouTube Studio when you’re ready.' },
+                        { v: 'scheduled', icon: CalendarClock, label: 'Scheduled', text: 'Uploads private, and YouTube makes it public at the time you set.' },
                       ] as const
                     ).map((o) => (
                       <button
@@ -317,16 +405,16 @@ export function YouTubePanel({ video, story, onClose }: { video: Video; story: S
                     ))}
                   </div>
                   {d.visibility === 'scheduled' && (
-                    <Field label="Publish at" icon={<CalendarClock className="size-3.5" />} hint="The video uploads as private and YouTube makes it public at this time.">
-                      <Input type="datetime-local" value={d.publishAt} onChange={(e) => set('publishAt', e.target.value)} className="w-64" />
+                    <Field label="Publish at" icon={<CalendarClock className="size-3.5" />} hint="Your computer’s time zone. At least 15 minutes from now." checks={checks.schedule}>
+                      <Input type="datetime-local" value={d.publishAt} min={localInput(Date.now() + 16 * 60_000)} onChange={(e) => set('publishAt', e.target.value)} className="w-64" />
                     </Field>
                   )}
-                  {d.visibility !== 'private' && (
-                    <div className="flex gap-2 rounded-xl bg-warn-soft px-3.5 py-3 text-[12.5px] leading-snug text-warn ring-1 ring-warn/25">
-                      <Lock className="mt-px size-3.5 shrink-0" />
-                      Until this app passes YouTube’s API audit, YouTube keeps uploads from it private. Your choice is kept and applies once the audit is done.
-                    </div>
-                  )}
+                  <div className="flex gap-2 rounded-xl bg-navy-soft px-3.5 py-3 text-[12.5px] leading-snug text-navy-ink ring-1 ring-navy/10">
+                    <Lock className="mt-px size-3.5 shrink-0" />
+                    <span>
+                      Publisher never makes a video public by itself. Until the app passes YouTube’s API audit, YouTube also locks API uploads as private, and schedules wait for the audit.
+                    </span>
+                  </div>
                   <div className="grid grid-cols-3 gap-3">
                     <Field label="Category" icon={<Shapes className="size-3.5" />}>
                       <Select value={d.categoryId} onChange={(e) => set('categoryId', e.target.value)}>
@@ -359,7 +447,12 @@ export function YouTubePanel({ video, story, onClose }: { video: Video; story: S
         {/* Footer */}
         <div className="flex items-center gap-3 border-t border-line bg-surface px-7 py-4">
           <div className="min-w-0 flex-1 text-[13.5px]">
-            {errors.length ? (
+            {alreadyUp && !errors.length ? (
+              <span className="flex items-center gap-2 font-semibold text-warn">
+                <span className="grid size-5 place-items-center rounded-full bg-warn-soft">!</span>
+                Already {previous!.status === 'done' || previous!.status === 'processing' ? 'uploaded' : 'in the queue'} for {previous!.channelTitle} ({new Date(previous!.createdAt).toLocaleDateString()}). Uploading again makes a second copy.
+              </span>
+            ) : errors.length ? (
               <span className="flex items-center gap-2 font-semibold text-bad">
                 <span className="grid size-5 place-items-center rounded-full bg-bad-soft text-[11px]">{errors.length}</span>
                 {errors.length === 1 ? 'problem' : 'problems'} to fix before uploading: {errors[0].text}
@@ -376,10 +469,10 @@ export function YouTubePanel({ video, story, onClose }: { video: Video; story: S
           <Button variant="ghost" onClick={onClose}>
             Cancel
           </Button>
-          <Tooltip text="Connect a YouTube channel first (next build)">
+          <Tooltip text={!channel ? 'Choose a connected channel first' : !ready ? 'Fix the problems first' : `Uploads to ${channel.title} as ${d.visibility === 'scheduled' ? 'scheduled' : 'private'}`}>
             <span>
-              <Button variant="youtube" size="lg" disabled>
-                <YouTubeIcon className="size-4 [&>path:first-child]:fill-white [&>path:last-child]:fill-youtube" /> Upload to YouTube
+              <Button variant="youtube" size="lg" disabled={!ready} loading={starting} onClick={start}>
+                <YouTubeIcon className="size-4 [&>path:first-child]:fill-white [&>path:last-child]:fill-youtube" /> {alreadyUp ? 'Upload again' : d.visibility === 'scheduled' ? 'Upload and schedule' : 'Upload as private'}
               </Button>
             </span>
           </Tooltip>

@@ -15,11 +15,13 @@ import {
   type TextareaHTMLAttributes,
 } from 'react';
 import { createPortal } from 'react-dom';
-import clsx from 'clsx';
+import clsx, { type ClassValue } from 'clsx';
+import { twMerge } from 'tailwind-merge';
 import { AlertTriangle, CheckCircle2, Info, Loader2, X, XCircle } from 'lucide-react';
 import type { Check } from '../../../shared/types.ts';
 
-export const cn = clsx;
+/** Joins class names; when two classes set the same thing (w-full vs w-60), the later one wins. */
+export const cn = (...classes: ClassValue[]) => twMerge(clsx(classes));
 
 // ---------- Buttons ----------
 type ButtonVariant = 'primary' | 'accent' | 'secondary' | 'ghost' | 'youtube' | 'danger';
@@ -76,7 +78,7 @@ export const TONE_SOFT: Record<Tone, string> = {
 };
 
 export const Badge = ({ tone = 'neutral', className, children }: { tone?: Tone; className?: string; children: ReactNode }) => (
-  <span className={cn('inline-flex h-[22px] items-center gap-1 whitespace-nowrap rounded-md px-1.5 text-[12px] font-medium ring-1 ring-inset', TONE_SOFT[tone], className)}>{children}</span>
+  <span className={cn('inline-flex h-[22px] shrink-0 items-center gap-1 whitespace-nowrap rounded-md px-1.5 text-[12px] font-medium ring-1 ring-inset', TONE_SOFT[tone], className)}>{children}</span>
 );
 
 const TILE: Record<Tone, string> = {

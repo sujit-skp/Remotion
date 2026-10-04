@@ -1,26 +1,36 @@
 import { useMemo, useState, type ReactNode } from 'react';
-import { AlertTriangle, CheckCircle2, Clapperboard, FileText, Film, FolderOpen, FolderPlus, Layers, MonitorPlay, Plus, Search, Smartphone, Timer, Upload, X } from 'lucide-react';
+import { AlertTriangle, CalendarRange, CheckCircle2, Clapperboard, FileText, Film, FolderOpen, FolderPlus, Layers, MonitorPlay, Plus, Search, Smartphone, Timer, Upload, X } from 'lucide-react';
 import type { SourceStatus, Story, Video, VideoKind } from '../../../shared/types.ts';
 import { worstLevel } from '../../../shared/youtube.ts';
 import { Badge, Button, Card, EmptyState, IconButton, IconTile, Input, Menu, Segmented, Spinner, Switch, Tooltip, cn, type Tone } from '../components/ui.tsx';
 import { VideoRow } from '../components/VideoRow.tsx';
+import { PageHeader } from '../components/PageHeader.tsx';
 import { YouTubePanel } from '../components/YouTubePanel.tsx';
 import { AddVideoDialog } from '../components/AddVideoDialog.tsx';
 import { AddFolderDialog } from '../components/AddFolderDialog.tsx';
 import { api } from '../lib/api.ts';
 import { channelName, fmtBytes, fmtDuration, sourceColor, storyName } from '../lib/format.ts';
 import type { useLibrary } from '../lib/useLibrary.ts';
+import { uploadKey, type Uploads } from '../lib/useUploads.ts';
+import { InstagramPanel } from '../components/InstagramPanel.tsx';
+import { ScheduleShortsDialog } from '../components/ScheduleShortsDialog.tsx';
+import { FacebookPanel } from '../components/FacebookPanel.tsx';
+import { TikTokPanel } from '../components/TikTokPanel.tsx';
 
 type KindFilter = 'all' | 'main' | 'short' | 'other';
 const isReady = (v: Video) => v.hasMetadata && worstLevel(v.checks) !== 'error';
 
-export function LibraryPage({ lib }: { lib: ReturnType<typeof useLibrary> }) {
+export function LibraryPage({ lib, uploads }: { lib: ReturnType<typeof useLibrary>; uploads: Uploads }) {
   const { library, scan, loadError, reload } = lib;
   const [query, setQuery] = useState('');
   const [kind, setKind] = useState<KindFilter>('all');
   const [source, setSource] = useState('all');
   const [showParts, setShowParts] = useState(false);
   const [uploading, setUploading] = useState<{ video: Video; story: Story } | null>(null);
+  const [instagramFor, setInstagramFor] = useState<{ video: Video; story: Story } | null>(null);
+  const [scheduling, setScheduling] = useState<Story | null>(null);
+  const [facebookFor, setFacebookFor] = useState<{ video: Video; story: Story } | null>(null);
+  const [tiktokFor, setTikTokFor] = useState<{ video: Video; story: Story } | null>(null);
   const [adding, setAdding] = useState<{ story?: Story } | null>(null);
   const [addingFolder, setAddingFolder] = useState(false);
 
@@ -66,16 +76,13 @@ export function LibraryPage({ lib }: { lib: ReturnType<typeof useLibrary> }) {
 
   return (
     <div className="mx-auto max-w-[1240px] px-10 pb-24 pt-9">
-      <header className="mb-7 flex items-end justify-between gap-6">
-        <div>
-          <div className="mb-1.5 flex items-center gap-2 text-[12px] font-semibold uppercase tracking-[0.08em] text-coral-ink">
-            <Clapperboard className="size-3.5" /> Workspace
-          </div>
-          <h1 className="text-[28px] font-semibold tracking-tight">Library</h1>
-          <p className="mt-1 text-[14px] text-muted">Every video in your library folders, matched with the metadata in its story’s Package.md.</p>
-        </div>
-        {library.sources.length > 0 && addMenu}
-      </header>
+      <PageHeader
+        eyebrow="Workspace"
+        icon={<Clapperboard className="size-3.5" />}
+        title="Library"
+        subtitle="Every video in your library folders, matched with the metadata in its story’s Package.md."
+        actions={library.sources.length > 0 ? addMenu : undefined}
+      />
 
       {library.sources.length === 0 ? (
         <EmptyState
@@ -134,7 +141,7 @@ export function LibraryPage({ lib }: { lib: ReturnType<typeof useLibrary> }) {
           </div>
 
           {/* Toolbar */}
-          <div className="sticky top-0 z-20 -mx-10 mb-6 flex flex-wrap items-center gap-3 border-y border-line bg-canvas/90 px-10 py-3 backdrop-blur-md">
+          <div className="sticky top-0 z-20 -mx-10 mb-6 flex flex-wrap items-center gap-3 border-y border-line bg-slate-soft/90 px-10 py-3 backdrop-blur-md">
             <div className="relative w-80">
               <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-slate" />
               <Input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search videos, stories, files…" className="pl-9 pr-8" />
@@ -186,7 +193,7 @@ export function LibraryPage({ lib }: { lib: ReturnType<typeof useLibrary> }) {
                     <SourceHeader source={src} color={sourceColor(i)} stories={groups.length} />
                     <div className="space-y-4">
                       {groups.map(({ story, videos }) => (
-                        <StoryCard key={story.id} story={story} videos={videos} color={sourceColor(srcIndex(story.sourceId))} onYouTube={(video) => setUploading({ video, story })} onAdd={() => setAdding({ story })} />
+                        <StoryCard key={story.id} story={story} videos={videos} color={sourceColor(srcIndex(story.sourceId))} onYouTube={(video) => setUploading({ video, story })} onInstagram={(video) => setInstagramFor({ video, story })} onFacebook={(video) => setFacebookFor({ video, story })} onTikTok={(video) => setTikTokFor({ video, story })} onAdd={() => setAdding({ story })} onScheduleShorts={() => setScheduling(story)} uploads={uploads} />
                       ))}
                     </div>
                   </section>
@@ -197,16 +204,27 @@ export function LibraryPage({ lib }: { lib: ReturnType<typeof useLibrary> }) {
         </>
       )}
 
-      {uploading && <YouTubePanel video={uploading.video} story={uploading.story} onClose={() => setUploading(null)} />}
+      {uploading && <YouTubePanel video={uploading.video} story={uploading.story} previous={uploads.byPath.get(uploadKey('youtube', uploading.video.file.path))} onClose={() => setUploading(null)} />}
+      {instagramFor && <InstagramPanel video={instagramFor.video} story={instagramFor.story} previous={uploads.byPath.get(uploadKey('instagram', instagramFor.video.file.path))} onClose={() => setInstagramFor(null)} />}
+      {tiktokFor && <TikTokPanel video={tiktokFor.video} story={tiktokFor.story} previous={uploads.byPath.get(uploadKey('tiktok', tiktokFor.video.file.path))} onClose={() => setTikTokFor(null)} />}
+      {facebookFor && <FacebookPanel video={facebookFor.video} story={facebookFor.story} previous={uploads.byPath.get(uploadKey('facebook', facebookFor.video.file.path))} onClose={() => setFacebookFor(null)} />}
+      {scheduling && <ScheduleShortsDialog story={scheduling} previous={(v) => uploads.byPath.get(uploadKey('instagram', v.file.path))} onClose={() => setScheduling(null)} />}
       {adding && <AddVideoDialog library={library} story={adding.story} onClose={() => setAdding(null)} />}
       {addingFolder && <AddFolderDialog onClose={() => setAddingFolder(false)} onSaved={reload} />}
     </div>
   );
 }
 
+const STAT_TINT: Partial<Record<Tone, string>> = {
+  navy: 'from-navy-soft border-t-navy dark:border-t-[#6f8cb8]',
+  ok: 'from-ok-soft border-t-ok',
+  coral: 'from-coral-soft border-t-coral',
+  slate: 'from-slate-soft border-t-slate',
+};
+
 function Stat({ icon, label, value, tone, children }: { icon: ReactNode; label: string; value: ReactNode; tone: Tone; children: ReactNode }) {
   return (
-    <Card className="p-5">
+    <Card className={cn('border-t-[3px] bg-gradient-to-b to-surface to-70% p-5', STAT_TINT[tone])}>
       <div className="flex items-start justify-between">
         <div>
           <div className="text-[13px] font-medium text-muted">{label}</div>
@@ -253,10 +271,10 @@ function SourceHeader({ source, color, stories }: { source: SourceStatus; color:
   );
 }
 
-function StoryCard({ story, videos, color, onYouTube, onAdd }: { story: Story; videos: Video[]; color: string; onYouTube: (v: Video) => void; onAdd: () => void }) {
+function StoryCard({ story, videos, color, onYouTube, onInstagram, onFacebook, onTikTok, onAdd, onScheduleShorts, uploads }: { story: Story; videos: Video[]; color: string; onYouTube: (v: Video) => void; onInstagram: (v: Video) => void; onFacebook: (v: Video) => void; onTikTok: (v: Video) => void; onAdd: () => void; onScheduleShorts: () => void; uploads: Uploads }) {
   return (
     <Card className="overflow-hidden">
-      <div className="flex items-center gap-4 border-b border-line bg-gradient-to-r from-sunken/70 to-transparent px-5 py-3.5" style={{ boxShadow: `inset 4px 0 0 ${color}` }}>
+      <div className="flex items-center gap-4 border-b border-line px-5 py-3.5" style={{ boxShadow: `inset 4px 0 0 ${color}`, background: `linear-gradient(90deg, ${color}26, ${color}0a 45%, transparent 75%)` }}>
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-2">
             <h3 className="truncate text-[16px] font-semibold tracking-tight">{storyName(story.name)}</h3>
@@ -287,6 +305,13 @@ function StoryCard({ story, videos, color, onYouTube, onAdd }: { story: Story; v
         <span className="text-[12.5px] tabular-nums text-faint">
           {videos.length} {videos.length === 1 ? 'video' : 'videos'}
         </span>
+        {story.videos.some((v) => v.kind === 'short') && (
+          <Tooltip text="Schedule all of this story's Shorts as Instagram Reels">
+            <Button size="sm" onClick={onScheduleShorts} className="border-0 bg-gradient-to-r from-[#f58529] via-[#dd2a7b] to-[#8134af] text-white hover:brightness-110">
+              <CalendarRange className="size-4" /> Schedule Shorts
+            </Button>
+          </Tooltip>
+        )}
         <Tooltip text="Add a video to this story">
           <Button size="sm" variant="ghost" onClick={onAdd}>
             <Plus className="size-4" /> Add video
@@ -298,7 +323,7 @@ function StoryCard({ story, videos, color, onYouTube, onAdd }: { story: Story; v
       </div>
       <div className="divide-y divide-line">
         {videos.map((v) => (
-          <VideoRow key={v.id} video={v} story={story} onYouTube={() => onYouTube(v)} />
+          <VideoRow key={v.id} video={v} story={story} upload={uploads.byPath.get(uploadKey('youtube', v.file.path))} igUpload={uploads.byPath.get(uploadKey('instagram', v.file.path))} fbUpload={uploads.byPath.get(uploadKey('facebook', v.file.path))} ttUpload={uploads.byPath.get(uploadKey('tiktok', v.file.path))} onInstagram={() => onInstagram(v)} onFacebook={() => onFacebook(v)} onTikTok={() => onTikTok(v)} onYouTube={() => onYouTube(v)} />
         ))}
       </div>
     </Card>

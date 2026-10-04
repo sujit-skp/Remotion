@@ -1,8 +1,8 @@
 import { useState, type ComponentType } from 'react';
 import { AlignLeft, Captions, Clock, Film, FolderOpen, HardDrive, ImageIcon, ImageOff, Layers, MonitorPlay, Smartphone, Tag, Type } from 'lucide-react';
-import type { Check, Story, Video } from '../../../shared/types.ts';
+import type { Check, Story, UploadJob, Video } from '../../../shared/types.ts';
 import { Badge, Button, IconButton, Tooltip, cn, type Tone } from './ui.tsx';
-import { InstagramIcon, TikTokIcon, YouTubeIcon } from './brand.tsx';
+import { FacebookIcon, InstagramIcon, TikTokIcon, YouTubeIcon } from './brand.tsx';
 import { api, fileUrl, posterUrl } from '../lib/api.ts';
 import { fmtBytes, fmtDuration, fmtResolution } from '../lib/format.ts';
 
@@ -61,7 +61,7 @@ function MetaIndicators({ video }: { video: Video }) {
     { icon: AlignLeft, label: 'Description', lvl: meta ? level('description', !!yt?.description.trim()) : 'none', detail: yt?.description ? `${[...yt.description].length.toLocaleString()} characters` : 'Missing' },
     { icon: Tag, label: 'Tags', lvl: meta ? level('tags', !!yt?.tags.length) : 'none', detail: yt?.tags.length ? `${yt.tags.length} tags` : 'Missing' },
   ];
-  if (video.kind !== 'short') items.push({ icon: ImageIcon, label: 'Thumbnail', lvl: level('thumbnail', !!yt?.thumbnail), detail: yt?.thumbnail?.name || 'No image in thumbnails/' });
+  items.push({ icon: ImageIcon, label: 'Thumbnail', lvl: level('thumbnail', !!yt?.thumbnail), detail: yt?.thumbnail?.name || 'No image in thumbnails/' });
   if (video.kind === 'main') items.push({ icon: Captions, label: 'Captions', lvl: yt?.captions ? 'ok' : 'none', detail: yt?.captions?.name || 'No voiceover.srt' });
 
   const done = items.filter((i) => i.lvl === 'ok').length;
@@ -91,6 +91,81 @@ function MetaIndicators({ video }: { video: Video }) {
   );
 }
 
+/** Where this video stands on YouTube: progress while uploading, then a link to it in Studio. */
+export function UploadPill({ job }: { job: UploadJob }) {
+  const pct = job.totalBytes ? Math.floor((job.bytesSent / job.totalBytes) * 100) : 0;
+  if (job.status === 'cancelled') return null;
+  const ig = job.platform === 'instagram';
+  const fb = job.platform === 'facebook';
+  const tt = job.platform === 'tiktok';
+  const where = ig ? 'Instagram' : fb ? 'Facebook' : tt ? 'TikTok' : 'YouTube';
+  if (job.status === 'queued') return <Badge tone="navy">Queued for {where}</Badge>;
+  if (job.status === 'scheduled') return <Badge tone="navy">{where} · posts {new Date(job.publishAt!).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })}</Badge>;
+  if (job.status === 'uploading')
+    return (
+      <span className="inline-flex h-[22px] shrink-0 items-center gap-2 whitespace-nowrap rounded-md bg-coral-soft px-2 text-[12px] font-semibold text-coral-ink ring-1 ring-inset ring-coral/25">
+        {ig ? 'Instagram' : fb ? 'Facebook' : tt ? 'TikTok' : 'Uploading'} {pct}%
+        <span className="h-1 w-14 overflow-hidden rounded-full bg-coral/20">
+          <span className="block h-full rounded-full bg-coral transition-all" style={{ width: `${pct}%` }} />
+        </span>
+      </span>
+    );
+  if (job.status === 'finishing') return <Badge tone="coral">{ig ? 'Publishing on Instagram…' : 'Adding thumbnail and extras…'}</Badge>;
+  if ((ig || fb || tt) && job.status === 'processing') return <Badge tone="slate">{where} is processing</Badge>;
+  if (job.status === 'failed' && /deleted on YouTube/i.test(job.error || '')) return <Badge tone="neutral">Deleted on YouTube</Badge>;
+  if (job.status === 'failed') return (
+    <Tooltip text={`${job.error || 'Something went wrong'} · ${new Date(job.finishedAt || job.updatedAt).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })} · Retry it on the Uploads page`}>
+      <Badge tone="bad">Last {where} {ig ? 'post' : 'upload'} failed</Badge>
+    </Tooltip>
+  );
+  if (tt) {
+    const step = job.steps.find((s) => s.name === 'publish')?.detail || '';
+    const label = /inbox/i.test(step) ? 'In TikTok app inbox' : /private/i.test(step) ? 'On TikTok · only me' : 'On TikTok';
+    return (
+      <Tooltip text={`${job.channelTitle} · ${step || 'TikTok'}`}>
+        <a href={job.link ?? 'https://www.tiktok.com/'} target="_blank" rel="noreferrer" className="inline-flex h-[22px] shrink-0 items-center gap-1 whitespace-nowrap rounded-md bg-fg/10 px-1.5 text-[12px] font-semibold text-fg ring-1 ring-inset ring-fg/20 hover:bg-fg/15">
+          <TikTokIcon className="size-3.5" /> {label}
+        </a>
+      </Tooltip>
+    );
+  }
+  if (fb) {
+    const step = job.steps.find((s) => s.name === 'publish')?.detail || '';
+    const label = /draft/i.test(step) ? 'Facebook draft' : /schedul/i.test(step) ? 'Scheduled on Facebook' : 'On Facebook';
+    return (
+      <Tooltip text={`${job.channelTitle} · ${step || 'open on Facebook'}`}>
+        <a href={label === 'Facebook draft' ? 'https://business.facebook.com/latest/content_management' : job.link ?? 'https://www.facebook.com/'} target="_blank" rel="noreferrer" className="inline-flex h-[22px] shrink-0 items-center gap-1 whitespace-nowrap rounded-md bg-[#1877F2]/10 px-1.5 text-[12px] font-semibold text-[#1877F2] ring-1 ring-inset ring-[#1877F2]/25 hover:bg-[#1877F2]/15 dark:text-[#6aa8ff]">
+          <FacebookIcon className="size-3.5" /> {label}
+        </a>
+      </Tooltip>
+    );
+  }
+  if (ig && job.publishAt && job.steps.some((s) => /by you/i.test(s.detail || '')))
+    return (
+      <Tooltip text={`${job.channelTitle} · you scheduled it on Instagram`}>
+        <span className="inline-flex h-[22px] shrink-0 items-center gap-1 whitespace-nowrap rounded-md bg-[#dd2a7b]/10 px-1.5 text-[12px] font-semibold text-[#c1307a] ring-1 ring-inset ring-[#dd2a7b]/25 dark:text-[#f07ab4]">
+          <InstagramIcon className="size-3.5" /> Scheduled on Instagram · {new Date(job.publishAt).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })}
+        </span>
+      </Tooltip>
+    );
+  if (ig)
+    return (
+      <Tooltip text={`${job.channelTitle} · open the post`}>
+        <a href={job.link ?? 'https://www.instagram.com/'} target="_blank" rel="noreferrer" className="inline-flex h-[22px] shrink-0 items-center gap-1 whitespace-nowrap rounded-md bg-[#dd2a7b]/10 px-1.5 text-[12px] font-semibold text-[#c1307a] ring-1 ring-inset ring-[#dd2a7b]/25 hover:bg-[#dd2a7b]/15 dark:text-[#f07ab4]">
+          <InstagramIcon className="size-3.5" /> On Instagram
+        </a>
+      </Tooltip>
+    );
+  const label = job.publishAt ? `Scheduled ${new Date(job.publishAt).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })}` : 'Private';
+  return (
+    <Tooltip text={`${job.channelTitle} · ${job.status === 'processing' ? 'YouTube is processing it' : 'Open in YouTube Studio'}`}>
+      <a href={`https://studio.youtube.com/video/${job.youtubeId}/edit`} target="_blank" rel="noreferrer" className="inline-flex h-[22px] shrink-0 items-center gap-1 whitespace-nowrap rounded-md bg-youtube/10 px-1.5 text-[12px] font-semibold text-youtube ring-1 ring-inset ring-youtube/20 hover:bg-youtube/15">
+        <YouTubeIcon className="size-3.5" /> On YouTube · {job.status === 'processing' ? 'processing' : label}
+      </a>
+    </Tooltip>
+  );
+}
+
 function StatusPill({ video }: { video: Video }) {
   if (video.kind === 'part') return null;
   const errors = video.checks.filter((c) => c.level === 'error');
@@ -99,7 +174,7 @@ function StatusPill({ video }: { video: Video }) {
   return <Badge tone="ok">Ready</Badge>;
 }
 
-export function VideoRow({ video, onYouTube }: { video: Video; story: Story; onYouTube: () => void }) {
+export function VideoRow({ video, upload, igUpload, fbUpload, ttUpload, onYouTube, onInstagram, onFacebook, onTikTok }: { video: Video; story: Story; upload?: UploadJob; igUpload?: UploadJob; fbUpload?: UploadJob; ttUpload?: UploadJob; onYouTube: () => void; onInstagram: () => void; onFacebook: () => void; onTikTok: () => void }) {
   const p = video.probe;
   const kind = KIND[video.kind];
   return (
@@ -111,6 +186,10 @@ export function VideoRow({ video, onYouTube }: { video: Video; story: Story; onY
             {video.title}
           </h4>
           <StatusPill video={video} />
+          {upload && <UploadPill job={upload} />}
+          {igUpload && <UploadPill job={igUpload} />}
+          {fbUpload && <UploadPill job={fbUpload} />}
+          {ttUpload && <UploadPill job={ttUpload} />}
         </div>
         <div className="mt-0.5 truncate font-mono text-[12px] text-faint" title={video.file.path}>
           {video.file.rel}
@@ -150,19 +229,15 @@ export function VideoRow({ video, onYouTube }: { video: Video; story: Story; onY
         <Button variant="youtube" size="sm" onClick={onYouTube} disabled={!p}>
           <YouTubeIcon className="size-4 [&>path:first-child]:fill-white [&>path:last-child]:fill-youtube" /> YouTube
         </Button>
-        {[
-          { name: 'Instagram', Icon: InstagramIcon },
-          { name: 'TikTok', Icon: TikTokIcon },
-        ].map(({ name, Icon }) => (
-          <Tooltip key={name} text={`${name} posting is coming soon`}>
-            <span>
-              <Button size="sm" disabled>
-                <Icon className="size-3.5" /> {name}
-                <span className="rounded bg-coral-soft px-1 text-[10px] font-bold uppercase tracking-wide text-coral-ink">Soon</span>
-              </Button>
-            </span>
-          </Tooltip>
-        ))}
+        <Button size="sm" onClick={onInstagram} disabled={!p} className="border-0 bg-gradient-to-r from-[#f58529] via-[#dd2a7b] to-[#8134af] text-white shadow-sm hover:brightness-110 hover:bg-transparent">
+          <InstagramIcon className="size-3.5" /> Instagram
+        </Button>
+        <Button size="sm" onClick={onFacebook} disabled={!p} className="border-0 bg-[#1877F2] text-white shadow-sm hover:bg-[#1877F2] hover:brightness-110">
+          <FacebookIcon className="size-3.5" /> Facebook
+        </Button>
+        <Button size="sm" onClick={onTikTok} disabled={!p} className="border-0 bg-[#111827] text-white shadow-sm hover:bg-[#111827] hover:brightness-150 dark:ring-1 dark:ring-white/20">
+          <TikTokIcon className="size-3.5" /> TikTok
+        </Button>
       </div>
     </div>
   );

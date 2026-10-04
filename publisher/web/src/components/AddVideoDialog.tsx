@@ -178,7 +178,7 @@ export function AddVideoDialog({ library, story, onClose }: { library: Library; 
             <Button size="sm" onClick={() => choose('image')} loading={busy === 'pick-image'}>
               <ImagePlus className="size-4" /> {thumbs.length ? 'Add more images' : 'Choose images'}
             </Button>
-            {kind === 'short' && <p className="mt-2 text-[12.5px] text-muted">YouTube picks a Short’s cover from its frames; images are kept with the story for other platforms.</p>}
+            {kind === 'short' && <p className="mt-2 text-[12.5px] text-muted">For Shorts, a vertical (9:16) image works best; name it with -V (e.g. Cover-V.jpg) so it is picked first.</p>}
           </Panel>
         </div>
 

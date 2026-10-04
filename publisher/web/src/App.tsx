@@ -4,6 +4,7 @@ import { Logo } from './components/brand.tsx';
 import { cn, Tooltip } from './components/ui.tsx';
 import { Toaster } from './lib/toast.tsx';
 import { useLibrary, type ScanState } from './lib/useLibrary.ts';
+import { useUploads } from './lib/useUploads.ts';
 import { useTheme, type Theme } from './lib/theme.ts';
 import { fmtAgo } from './lib/format.ts';
 import { LibraryPage } from './pages/Library.tsx';
@@ -14,19 +15,20 @@ import { UploadsPage } from './pages/Uploads.tsx';
 type Page = 'library' | 'uploads' | 'connections' | 'settings';
 const NAV: { id: Page; label: string; icon: ComponentType<{ className?: string }>; soon?: boolean }[] = [
   { id: 'library', label: 'Library', icon: Clapperboard },
-  { id: 'uploads', label: 'Uploads', icon: UploadCloud, soon: true },
+  { id: 'uploads', label: 'Uploads', icon: UploadCloud },
   { id: 'connections', label: 'Connections', icon: Plug },
   { id: 'settings', label: 'Settings', icon: Settings2 },
 ];
 
 const pageFromHash = (): Page => {
-  const p = location.hash.replace(/^#\/?/, '').split('/')[0] as Page;
+  const p = location.hash.replace(/^#\/?/, '').split(/[/?]/)[0] as Page;
   return NAV.some((n) => n.id === p) ? p : 'library';
 };
 
 export function App() {
   const [page, setPage] = useState<Page>(pageFromHash);
   const lib = useLibrary();
+  const ups = useUploads();
   const [theme, setTheme] = useTheme();
 
   useEffect(() => {
@@ -65,6 +67,12 @@ export function App() {
                 <n.icon className={cn('size-[18px]', active ? 'text-coral' : 'text-slate')} />
                 {n.label}
                 {n.id === 'library' && videoCount != null && <span className="ml-auto rounded-md bg-white/10 px-1.5 text-[11.5px] tabular-nums text-white/80">{videoCount}</span>}
+                {n.id === 'uploads' && ups.active > 0 && (
+                  <span className="ml-auto flex items-center gap-1 rounded-md bg-coral px-1.5 text-[11.5px] font-semibold tabular-nums text-navy">
+                    <span className="size-1.5 animate-pulse rounded-full bg-navy" />
+                    {ups.active}
+                  </span>
+                )}
                 {n.soon && <span className="ml-auto rounded-md border border-white/10 px-1.5 text-[10.5px] font-semibold uppercase tracking-wide text-slate">Soon</span>}
               </a>
             );
@@ -78,8 +86,8 @@ export function App() {
       </aside>
 
       <main className="min-w-0 flex-1 overflow-y-auto">
-        {page === 'library' && <LibraryPage lib={lib} />}
-        {page === 'uploads' && <UploadsPage />}
+        {page === 'library' && <LibraryPage lib={lib} uploads={ups} />}
+        {page === 'uploads' && <UploadsPage uploads={ups} />}
         {page === 'connections' && <ConnectionsPage />}
         {page === 'settings' && <SettingsPage onSaved={lib.reload} />}
       </main>
