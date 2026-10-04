@@ -12,7 +12,7 @@ channel: cucu-adventures
 
 ## 🎬 YOUTUBE · Video
 file: renders/Golden-Goose-4K.mp4
-thumbnail: thumbnails/Thumb1-H.jpg
+thumbnail: thumbnails/Thumb1-H-8K.png
 made-for-kids: yes
 
 ## 🏷️ YOUTUBE · Titles (4, under 60 characters)
@@ -112,14 +112,17 @@ English-speaking families in the US, UK, India, Canada, Australia and the Philip
 | File | Text | Use |
 |---|---|---|
 | `thumbnails/Thumb1-H` (16:9) / `-V` (9:16) | **GOLDEN EGG?!** · The Goose with the Golden Eggs | ⭐ main video thumbnail (Jack's huge eyes + the glowing egg) |
-| `thumbnails/Thumb2-H` / `-V` | **MORE, MORE, MORE!** · Greedy Jack… what will he do? | A/B test, Shorts 3–4 cover |
+| `thumbnails/Thumb2-H` / `-V` | **MORE, MORE, MORE!** · Greedy Jack… what will he do? | A/B test, Short 4 cover |
 | `thumbnails/Thumb3-H` / `-V` | **The Greatest Treasure** · A story about being thankful 💛 | Short 5 cover, community posts |
+| `thumbnails/Thumb4-H` / `-V` | **ARE YOU SURE?!** · Pure gold… or not? 😂 | Short 2 cover (the goldsmith and his magnifier) |
+| `thumbnails/Thumb5-H` / `-V` | **COUNT THE EGGS!** · 1… 2… 3… 4… 5! 🥚 | Short 3 cover (five golden eggs, counting numbers) |
 
-Each comes as an 8K PNG and a 1280×720 (or 720×1280) JPG under 2 MB for upload.
+Each is an 8K PNG (16:9 = 7680×4320, 9:16 = 4320×7680).
 
 ---
 
 ## 📱 SHORT 1 · Golden-Goose-Short-1-Real-Gold
+thumbnail: thumbnails/Thumb1-V-8K.png
 ### YouTube title
 Is it REAL gold?! 🥚✨ #Shorts #KidsStory
 ### YouTube description
@@ -130,6 +133,7 @@ Jack finds something shining in Goldie's nest… 🪿✨ Full story on our chann
 Jack finds something shining in Goldie's nest… 🪿✨ Full story on our channel! #goldengoose #kidsstories #bedtimestory
 
 ## 📱 SHORT 2 · Golden-Goose-Short-2-Are-You-Sure
+thumbnail: thumbnails/Thumb4-V-8K.png
 ### YouTube title
 "Are you SURE?!" 😂 #Shorts #KidsStory
 ### YouTube description
@@ -140,6 +144,7 @@ Pure gold? Pure gold. Are you very, very sure? 😂🥚 #funnykids #kidsstories 
 Pure gold? Pure gold. Are you very, very sure? 😂🥚 #funnykids #kidsstories #goldengoose
 
 ## 📱 SHORT 3 · Golden-Goose-Short-3-Count-The-Eggs
+thumbnail: thumbnails/Thumb5-V-8K.png
 ### YouTube title
 Count the golden eggs with me! 🥚 #Shorts
 ### YouTube description
@@ -150,6 +155,7 @@ One… two… three… four… five! Count along with your little one 🥚💛 #
 One… two… three… four… five! Count along with your little one 🥚💛 #countingforkids #kidslearning #goldengoose
 
 ## 📱 SHORT 4 · Golden-Goose-Short-4-Too-Greedy
+thumbnail: thumbnails/Thumb2-V-8K.png
 ### YouTube title
 Don't be TOO greedy… 😢 #Shorts #MoralStory
 ### YouTube description
@@ -160,6 +166,7 @@ Jack wanted ALL the golden eggs at once… 😢 What do you think happened next?
 Jack wanted ALL the golden eggs at once… 😢 What do you think happened next? #moralstory #aesop #kidsstories
 
 ## 📱 SHORT 5 · Golden-Goose-Short-5-Greatest-Treasure
+thumbnail: thumbnails/Thumb3-V-8K.png
 ### YouTube title
 The greatest treasure isn't gold 💛 #Shorts
 ### YouTube description

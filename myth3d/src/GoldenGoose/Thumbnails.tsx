@@ -1,15 +1,15 @@
 import React from "react";
 import { AbsoluteFill, useVideoConfig } from "remotion";
 import { Sparkle } from "../GaneshRace/shapes";
-import { GoldPile } from "./interiors";
+import { GoldPile, Magnifier, Scales, SCALES_AT, Shop } from "./interiors";
 import { GoldenEgg, Hearts } from "./props";
 import { Actors, LANDSCAPE, VERTICAL, ViewCtx, stage } from "./stage";
 import { FONT, G } from "./theme";
 import { BarnInside, Hilltop, HILL_TOP, NEST, SKY } from "./world";
 
-// Three thumbnails in 16:9 (1920×1080) and 9:16 (1080×1920), drawn from the film's own sets (no watermark).
+// Five thumbnails (one cover per Short) in 16:9 (1920×1080) and 9:16 (1080×1920), drawn from the film's own sets (no watermark).
 // 8K stills:  npx remotion still Golden-Goose-Thumb1-H <out.png> --scale=4 --frame=15   (entry src/goose.ts)
-export const THUMBS = [1, 2, 3] as const;
+export const THUMBS = [1, 2, 3, 4, 5] as const;
 const T = 0.2;
 
 const Title: React.FC<{ readonly top: string; readonly sub?: string; readonly tall: boolean; readonly color?: string; readonly at?: "top" | "bottom" }> = ({ top, sub, tall, color = "#fff8e6", at = "top" }) => (
@@ -94,6 +94,71 @@ export const Thumb: React.FC<{ readonly n: number }> = ({ n }) => {
           }
         />
         <Title top="MORE, MORE, MORE!" sub="Greedy Jack… what will he do?" tall={tall} color="#ffe7a0" />
+      </ViewCtx.Provider>
+    );
+  }
+  if (n === 4) {
+    // The goldsmith peering at the egg through his big magnifier; Jack holding his breath
+    const cast = stage(T, [
+      ["GOLDSMITH", 1520, 960, { s: 1.0, face: -1, wide: 0.8, brow: 1, expr: "o", lookAt: [-1, 0.2], armR: 95, elbowR: 30, holdR: <Magnifier s={1.1} rot={-20} inside={<g transform="translate(0 -110) scale(1.5)"><GoldenEgg glow={0.6} /></g>} />, auto: false }],
+      ["JACK", 960, 1000, { s: 1.0, big: 0.7, wide: 1, expr: "o", lookAt: { at: [1400, 640] }, auto: false }],
+    ]);
+    return (
+      <ViewCtx.Provider value={view}>
+        <Shop
+          t={T}
+          cam={tall ? { x: 1250, y: 600, z: 1.55 } : { x: 860, y: 560, z: 1.2 }}
+          behind={<Actors list={cast.filter((a) => a.name === "GOLDSMITH")} t={T} />}
+          onCounter={
+            <g transform={`translate(${SCALES_AT[0] + 80} ${SCALES_AT[1]})`}>
+              <Scales tip={0.3} left={<GoldenEgg s={0.6} glow={0.6} />} />
+            </g>
+          }
+          children={
+            <>
+              <Actors list={cast.filter((a) => a.name === "JACK")} t={T} />
+              {[0, 1, 2].map((i) => (
+                <Sparkle key={i} x={1380 + i * 70} y={520 + (i % 2) * 50} s={1.1} rot={i * 40} />
+              ))}
+            </>
+          }
+        />
+        <Title top="ARE YOU SURE?!" sub="Pure gold… or not? 😂" tall={tall} />
+      </ViewCtx.Provider>
+    );
+  }
+  if (n === 5) {
+    // Five golden eggs in a row with big counting numbers; Jack counting, Goldie proud
+    const cast = stage(T, [
+      ["JACK", 1540, 1040, { s: 1.0, face: -1, happy: true, lookAt: { at: [1200, 980] }, armR: 70, elbowR: 10, auto: false }],
+      ["GOLDIE", 1700, 1050, { s: 0.95, face: -1, puff: 0.8, happy: true, neck: 0.5 }],
+    ]);
+    const nums = ["#ff6b6b", "#ff9f43", "#ffd23f", "#5fb3e8", "#9b7bd8"];
+    return (
+      <ViewCtx.Provider value={view}>
+        <BarnInside
+          t={T}
+          cam={tall ? { x: 1360, y: 680, z: 1.5 } : { x: 920, y: 690, z: 1.25 }}
+          light={0.85}
+          glow={0.4}
+          front={
+            <>
+              <rect x={950} y={1062} width={500} height={22} rx={8} fill="#c08a55" />
+              {[0, 1, 2, 3, 4].map((i) => (
+                <g key={i}>
+                  <g transform={`translate(${1000 + i * 100} 1066)`}>
+                    <GoldenEgg s={1.05} glow={0.7} />
+                  </g>
+                  <text x={1000 + i * 100} y={940 - (i % 2) * 26} textAnchor="middle" fontFamily={FONT} fontWeight={800} fontSize={96} fill={nums[i]} stroke="#ffffff" strokeWidth={8} paintOrder="stroke">
+                    {i + 1}
+                  </text>
+                </g>
+              ))}
+              <Actors list={cast} t={T} />
+            </>
+          }
+        />
+        <Title top="COUNT THE EGGS!" sub="1… 2… 3… 4… 5! 🥚" tall={tall} />
       </ViewCtx.Provider>
     );
   }

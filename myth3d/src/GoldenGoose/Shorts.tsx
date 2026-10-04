@@ -19,8 +19,8 @@ export interface ShortDef {
 
 export const SHORTS: ShortDef[] = [
   { id: "Short-1-Real-Gold", thumb: 1, hook: "Is it REAL gold?! 🥚✨", sub: "Look what's in the nest…", segs: [[L(19, "NARRATOR").start - 0.3, L(31, "JACK").end + 0.3]] },
-  { id: "Short-2-Are-You-Sure", thumb: 1, hook: "Are you SURE?! 😂", sub: "The goldsmith's answer…", segs: [[L(36, "NARRATOR").start - 0.3, L(47, "JACK").end + 0.3]] },
-  { id: "Short-3-Count-The-Eggs", thumb: 2, hook: "Count the golden eggs! 🥚", sub: "1… 2… 3… 4… 5!", segs: [[L(56, "NARRATOR").start - 0.3, L(64, "JACK").end + 0.3]] },
+  { id: "Short-2-Are-You-Sure", thumb: 4, hook: "Are you SURE?! 😂", sub: "The goldsmith's answer…", segs: [[L(36, "NARRATOR").start - 0.3, L(47, "JACK").end + 0.3]] },
+  { id: "Short-3-Count-The-Eggs", thumb: 5, hook: "Count the golden eggs! 🥚", sub: "1… 2… 3… 4… 5!", segs: [[L(56, "NARRATOR").start - 0.3, L(64, "JACK").end + 0.3]] },
   {
     id: "Short-4-Too-Greedy",
     thumb: 2,

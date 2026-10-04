@@ -11,7 +11,7 @@ Jack (straw hat, ginger hair, mustard shirt, teal patched overalls, holey boots 
 background chickens, rooster, two goats. Still to design: Goldsmith, Henry, Emma, Noah, Lily.
 
 ## Status: COMPLETE (2026-10-03 22:36)
-- Film: `renders/Golden-Goose-4K.mp4` (3840×2160, 16:53, AAC audio, 1.3 GB). Shorts: `renders/shorts/` (5 × 1080×1920, 46–54 s). Thumbnails: `thumbnails/` (8K PNG + upload JPG, H and V). Package: `Package.md`.
+- Film: `renders/Golden-Goose-4K.mp4` (3840×2160, 16:53, AAC audio, 1.3 GB). Shorts: `renders/shorts/` (5 × 4K 2160×3840, 46–54 s). Thumbnails: `thumbnails/` (5 designs, one cover per Short; 8K PNG only, H and V). Package: `Package.md`.
 - To fix a scene later: edit it, then re-render only its part with render-parts `--only N` (parts are kept in `renders/parts/`).
 
 ## History (2026-10-03, full workflow approved by the user after Part 1)
@@ -24,7 +24,7 @@ background chickens, rooster, two goats. Still to design: Goldsmith, Henry, Emma
 - Shorts: `Shorts.tsx` (5 × 9:16, `Golden-Goose-Short-*`), thumbnails `Thumbnails.tsx` (3 × H/V), `Package.md` — done, rendering after the film.
 - Compositions (Studio entry `src/goose.ts`): `Golden-Goose` (full), `Golden-Goose-Part1…6`, shorts, thumbs, kit.
 - Next: integrate + stills check all scenes → render `Golden-Goose` 4K with `node ../tools/render-parts.mjs Golden-Goose "Stories/2 The Goose With The Golden Eggs/renders/Golden-Goose-4K.mp4" --4k --vo "Stories/2 The Goose With The Golden Eggs/voiceover.json"`
-  → render the 5 shorts (1080×1920) + thumbnails (8K PNG + JPG).
+  → render the 5 shorts (4K) + thumbnails (8K PNG only).
 
 ## Parts (review one at a time in the Studio, no render until approved)
 | Part | Scenes | Status |

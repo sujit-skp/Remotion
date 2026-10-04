@@ -8,7 +8,7 @@ Second YouTube channel: Hindu mythology stories in **Hindi** (voiceover, script 
 - Keep on-screen counters and badges out of the top-left corner. In 9:16, overlays start below `VERTICAL.safeTop`.
 - Videos rendered before the watermark existed: render `Cucu-Watermark-H` / `-V` as a transparent PNG at the video's scale and stamp it with ffmpeg `overlay=0:0` (audio copied).
 - Thumbnails and Pinterest pins are designed separately and don't get the watermark.
-- Each story's YouTube package is `Stories/<story>/Package.md` (`channel: cucu-adventures`, made for kids), written in the fixed headings of `publisher/PACKAGE-FORMAT.md` so the publisher app can read it: one `## SHORT n · <file name>` section per short (YouTube title + description, Instagram and TikTok captions), everything else (comments, replies, keyword map, Pinterest) under `## EXTRAS · …`. Template: `Stories/2 The Goose With The Golden Eggs/Package.md`.
+- Each story's YouTube package is `Stories/<story>/Package.md` (`channel: cucu-adventures`, made for kids), written in the fixed headings of `publisher/PACKAGE-FORMAT.md` so the publisher app can read it: one `## SHORT n · <file name>` section per short (YouTube title + description, Instagram and TikTok captions; **every Instagram caption is 1,900–2,100 characters**: hook line, the moment and the moral, questions for parents and kids, "full story on YouTube, link in bio", 20–30 hashtags — details in `publisher/PACKAGE-FORMAT.md`), everything else (comments, replies, keyword map, Pinterest) under `## EXTRAS · …`. Template: `Stories/2 The Goose With The Golden Eggs/Package.md`.
 
 ## House style for 2D stories
 `src/GaneshRace/` (composition `Ganesh-Race`, story `Stories/s8-ganesh-race/`) is the agreed style. Build new 2D stories from it:
