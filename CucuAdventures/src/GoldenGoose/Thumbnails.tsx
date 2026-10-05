@@ -4,6 +4,7 @@ import { Sparkle } from "../GaneshRace/shapes";
 import { GoldPile, Magnifier, Scales, SCALES_AT, Shop } from "./interiors";
 import { GoldenEgg, Hearts } from "./props";
 import { Actors, LANDSCAPE, VERTICAL, ViewCtx, stage } from "./stage";
+import { GRADE_FILTER } from "./grade";
 import { FONT, G } from "./theme";
 import { BarnInside, Hilltop, HILL_TOP, NEST, SKY } from "./world";
 
@@ -44,7 +45,14 @@ const Title: React.FC<{ readonly top: string; readonly sub?: string; readonly ta
   </AbsoluteFill>
 );
 
-export const Thumb: React.FC<{ readonly n: number }> = ({ n }) => {
+// Every thumbnail gets the film's brighter grade
+export const Thumb: React.FC<{ readonly n: number }> = ({ n }) => (
+  <AbsoluteFill style={{ filter: GRADE_FILTER }}>
+    <ThumbArt n={n} />
+  </AbsoluteFill>
+);
+
+const ThumbArt: React.FC<{ readonly n: number }> = ({ n }) => {
   const { width, height } = useVideoConfig();
   const tall = height > width;
   const view = tall ? VERTICAL : LANDSCAPE;

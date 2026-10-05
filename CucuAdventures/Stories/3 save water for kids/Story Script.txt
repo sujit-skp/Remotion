@@ -1,0 +1,439 @@
+# The Last Drop — a funny adventure about saving water
+For kids aged 3–10 · about 21–23 minutes · funny → mysterious → magical → exciting → heartwarming
+Lesson: Every drop counts. Turn off the tap, fix leaks, use only what you need, keep water clean.
+
+Cast: Max (10) and Emma (8), best friends who live next door to each other in Sunnyville · Mom and Dad · Wally Water Drop (a tiny,
+very important talking water drop) · Mr. Drip (a big purple creature who loves buckets) · the Bath Monster (green, furry,
+rubber-duck hat) · the Waste Monster (who becomes a tiny purple drop) · neighbours, a village girl, a little lost droplet,
+a sneezing flower, crowds of water drops.
+Voices and timings: cast.json → voiceover.wav / voiceover.json (built by ../../../tools/cast.mjs). The original story: "Save water for Kids Story.txt".
+
+Format: SPEAKER (style): line.  [[1.2]] = a pause in seconds.  Lines starting with ">" are on-screen notes, not spoken.
+Groups: KIDS = Max + Emma · VILLAGE = Max, Emma, Wally, the girl · CROWD = the arena of drops · EVERYONE / TOWN = the whole cast.
+
+What changed from the original
+- A cold-open hook (the last drop falling from a dry tap) before the title.
+- The long chains of one-word sentences are joined, so the narration flows at a natural pace.
+- Join-in moments for kids: count the footprints, say "one drop plus one drop", do the water cycle with your arms,
+  count down the race, name the flower colours, shout the answers in the Great Water Challenge.
+- A clear, kid-friendly water cycle scene, and a little more comedy in every chapter.
+- The ending asks viewers to subscribe (made for kids: no comment requests).
+
+
+## 1. The Hook
+> Close-up of a shiny tap in a dark bathroom. One last drop wobbles and falls: Plop. Max and Emma's faces pop in. Title card: THE LAST DROP.
+NARRATOR (excited): What if one morning you turned on the tap, and nothing came out? Not even one tiny drop!
+MAX (terrified): Uh-oh!
+EMMA: Where did all the water go?
+NARRATOR (cheerful): Come on an amazing adventure with Max, Emma, and a very important little water drop. This is... The Last Drop!
+
+## 2. Sunnyville
+> Bright morning over Sunnyville: rainbow houses, a smiling water tower, a park fountain, the river. Max and Emma, the hose, the mud river, the long shower, Mom at the door, Max brushing with the tap running.
+NARRATOR (friendly): Once upon a time, in a bright and cheerful little town called Sunnyville, there lived two best friends named Max and Emma.
+NARRATOR (friendly): Max was ten years old, and Emma was eight. And there was one thing they both loved more than anything else in the whole wide world...
+MAX (excited): Water!
+EMMA: Water!
+NARRATOR (cheerful): Not drinking water. Well, not exactly. They loved playing with it!
+NARRATOR (friendly): On hot summer mornings, Max would turn on the garden hose and make a giant muddy river, with mud pies, mud castles, and one very muddy puppy.
+MAX (excited): Look, Emma! The Mighty Mud River!
+NARRATOR (friendly): And Emma loved taking very, very long showers.
+EMMA: La la la! La la laaa!
+NARRATOR (cheerful): Sometimes she would sing one song, then another, and then another. And sometimes she would forget that she was even taking a shower at all!
+MOM: Emma! Are you still in there?
+EMMA: Yes, Mom!
+MOM: Why?
+EMMA: I'm thinking!
+MOM: About what?
+EMMA: I don't know!
+NARRATOR (cheerful): Max wasn't much better. When he brushed his teeth, he left the tap running the whole time.
+NARRATOR (friendly): The water rushed down the sink, gurgle, gurgle, gurgle, all the way down the drain.
+DAD: Max, turn off the tap while you're brushing.
+MAX (cheerful): I will!
+NARRATOR (cheerful): His dad had told him hundreds of times, and Max always answered, I will! But then... he would forget.
+NARRATOR (friendly): Do you ever forget to turn off the tap? Let's find out why every single drop matters.
+
+## 3. Nothing!
+> Monday morning. Sleepy Max in the bathroom; taps that give nothing. Emma runs in wearing bunny slippers. The last drop falls into the sink: Plop.
+NARRATOR (friendly): Then, one Monday morning, something very strange happened.
+NARRATOR (friendly): Max woke up, yawned a giant yawn, and shuffled to the bathroom. He turned on the tap.
+NARRATOR (whispering): Nothing.
+NARRATOR (friendly): He turned it again. Nothing. He turned it all the way. Still nothing!
+NARRATOR (friendly): Max stared at the tap.
+MAX (terrified): Uh-oh. Emma!
+NARRATOR (friendly): Emma came running in her fluffy bunny slippers.
+EMMA: What?
+MAX (excited): There's no water!
+NARRATOR (cheerful): Emma looked at the tap. Then she looked at Max. Then she looked at the tap again.
+EMMA: Maybe the water is sleeping.
+MAX: Water doesn't sleep.
+EMMA (whispering): Are you sure?
+NARRATOR (whispering): Suddenly, they heard something. Drip. [[0.5]] They froze. Drip. [[0.5]] And then... drip.
+NARRATOR (friendly): A tiny drop of water rolled to the end of the tap, wobbled, and fell into the sink. Plop!
+NARRATOR (friendly): Emma's eyes became huge.
+EMMA (whispering): Max...
+MAX: What?
+EMMA (whispering): I think the water is disappearing!
+
+## 4. The Empty Tank
+> The kitchen: Mom holding an empty glass; Dad rushes in with one sock on; dry taps; the big blue water tank behind the house, almost empty; neighbours running down the street.
+NARRATOR (friendly): Max and Emma ran downstairs. Their mother was standing in the kitchen, holding an empty glass.
+MAX (excited): Mom!
+NARRATOR (cheerful): Their father came rushing in, still wearing only one sock.
+DAD (excited): What happened?
+EMMA: There's no water!
+NARRATOR (friendly): Dad walked over to the kitchen tap and turned it on. Nothing. He checked the bathroom. Nothing. He checked the garden hose. Nothing at all!
+NARRATOR (friendly): Then he went outside, to the big blue water tank behind the house. He climbed the ladder and peeked inside.
+NARRATOR (whispering): The tank was almost empty. Only a tiny puddle was left at the very bottom.
+MOM: But yesterday the tank was full!
+DAD: That doesn't make sense.
+NARRATOR (excited): Just then, their neighbour came running down the street.
+LADY (excited): There's no water at my house either!
+GRANDPA (shouting): None at mine!
+BOY (excited): There's no water in the park!
+NARRATOR (friendly): Everyone began talking at once. Sunnyville had a problem. A big problem! And no one knew where the water had gone.
+
+## 5. The Tiny Blue Door
+> Wet round footprints lead from the tank to a bush. Behind it, a glowing blue door the size of a lunchbox with five glowing words. A blue wind pulls the kids into a spinning tunnel of water.
+NARRATOR (friendly): Then Emma noticed something. On the ground near the empty tank was a strange little trail. It looked like wet footprints!
+NARRATOR (whispering): But they weren't human footprints. They were tiny, and round, almost like water drops.
+NARRATOR (cheerful): Emma followed them. Let's count them together! One... two... three... four!
+NARRATOR (friendly): The footprints disappeared behind a bush. Emma moved the leaves aside.
+EMMA (excited): Max! Look!
+NARRATOR (friendly): Behind the bush was a tiny blue door, no bigger than a lunchbox. And written across it were five glowing words.
+NARRATOR (whispering): Only those who care may enter.
+MAX: That's weird.
+EMMA (excited): That's awesome!
+NARRATOR (excited): She opened the door. Whoosh! A powerful blue wind rushed out and pulled the two children inside!
+KIDS (terrified): Aaaaaah!
+NARRATOR (excited): They were falling, down, down, down, through a giant tunnel made completely of water! They spun around like leaves in a storm.
+MAX (shouting): Emma!
+EMMA: Max!
+MAX (shouting): Where are we going?
+EMMA: I don't know!
+NARRATOR (excited): Then... boom! They landed on something soft.
+
+## 6. Wally Water Drop
+> The Water Kingdom: a lagoon of giant lily pads, bubble trees, glowing waterfalls. Wally: a round blue drop with sparkly eyes and little drop-shaped ears. A giant screen floats in the sky and shows Sunnyville wasting water; drops multiply into a river.
+NARRATOR (friendly): Emma opened her eyes. She was sitting on a giant lily pad, and Max was lying right beside her.
+NARRATOR (cheerful): And floating in front of them was a tiny blue creature, with a round body, sparkling eyes, and little water-drop ears.
+WALLY (cheerful): Finally! You took your time!
+MAX: Who are you?
+WALLY (cheerful): I am Wally!
+MAX: Wally what?
+WALLY (excited): Wally Water Drop!
+EMMA: A talking water drop?
+WALLY: A talking, very important water drop, thank you very much!
+MAX: Did you take the water from Sunnyville?
+WALLY: No.
+MAX: Then who did?
+NARRATOR (whispering): Wally's smile disappeared.
+WALLY: Nobody.
+EMMA: What do you mean?
+NARRATOR (friendly): Wally pointed at a giant screen floating in the sky. On the screen was a picture of Sunnyville. Then the picture changed.
+NARRATOR (friendly): Max saw himself, brushing his teeth with the tap running. Then he saw Emma, singing in a very long shower.
+NARRATOR (friendly): Then Max playing with the garden hose, and Emma filling a bucket and leaving it outside to spill. Then their neighbours, and then everyone in Sunnyville.
+WALLY (sad): You didn't lose your water. You wasted it.
+MAX: But it was only a little!
+WALLY: That's what everyone says.
+NARRATOR (friendly): He snapped his fingers, and the screen changed. One tiny drop appeared. Then another, and another.
+NARRATOR (excited): Soon there were thousands! Millions! Billions of drops!
+WALLY: One drop seems tiny. But one drop, plus one drop, plus one drop, can become a river!
+NARRATOR (cheerful): Can you say it with Wally? One drop, plus one drop, plus one drop, makes a river!
+EMMA: So what happened to all that water?
+NARRATOR (friendly): Wally pointed toward a huge mountain far away.
+WALLY: The water is trapped in the Land of Lost Drops.
+MAX: Can we get it back?
+WALLY: Maybe.
+KIDS: Maybe?
+WALLY: There is only one way. You must find... the Last Drop!
+
+## 7. The Land of Lost Drops
+> Journey: a sparkling river, an ice mountain, trees with drop-shaped leaves. A giant gate. Inside: sad little drops under rocks, in broken buckets and puddles; a huge clanking collector machine; Mr. Drip (purple, huge ears, round belly, giant curly mustache, name sign); a mountain of buckets.
+NARRATOR (friendly): Wally led Max and Emma through the magical water kingdom. They crossed a sparkling river, they climbed a mountain made of ice, and they passed trees whose leaves were shaped like water drops.
+NARRATOR (friendly): At last, they reached a giant gate. Above it were the words: The Land of Lost Drops.
+NARRATOR (whispering): The gate slowly opened. Creeeeak.
+NARRATOR (friendly): Inside was a strange place. There were millions of little water drops everywhere. Some were hiding under rocks, some were trapped inside broken buckets, some were sitting in enormous puddles... and some were simply crying.
+DROPLET (sad): Help me! Please help me!
+NARRATOR (friendly): One tiny drop ran toward Emma, and she picked it up very carefully.
+EMMA: What happened to you?
+DROPLET: That machine collects all the water that people waste!
+MAX: What does it do with the water?
+MR DRIP: Nothing!
+NARRATOR (friendly): Everyone turned. Standing beside the machine was a giant purple creature, with enormous ears, a round belly, and a giant curly mustache. Around his neck he wore a sign: Mr. Drip.
+MAX (whispering): He looks silly.
+MR DRIP (cheerful): I heard that!
+NARRATOR (cheerful): Emma giggled. Mr. Drip frowned and twirled his mustache.
+MR DRIP: Do you know why I collect wasted water?
+MAX: Because you're evil?
+MR DRIP: No.
+EMMA: Because you're hungry?
+MR DRIP: No.
+MAX: Because you like buckets?
+MR DRIP (cheerful): Yes!
+NARRATOR (friendly): Mr. Drip pointed proudly at a mountain of buckets. Big buckets, small buckets, red buckets, and spotty buckets!
+MR DRIP (cheerful): I love buckets!
+NARRATOR (cheerful): Everyone stared. Mr. Drip sighed.
+
+## 8. The Water Cycle
+> A huge grumpy black cloud spins, confused. Wally shows the water cycle as a bright loop: lake → sun → rising steam → cloud → rain → river → lake. The kids do the arm movements. A map to the Waterfall of Tomorrow.
+MR DRIP: But I didn't steal your water.
+NARRATOR (friendly): He pointed at a huge black cloud, spinning round and round in the sky.
+MR DRIP: The people of Sunnyville wasted so much water that the water cycle got all confused!
+MAX: The water cycle?
+WALLY (cheerful): Water travels around the Earth again and again! Watch!
+NARRATOR (friendly): The warm sun shines on the rivers and lakes, and tiny bits of water float up into the sky, like invisible steam.
+NARRATOR (friendly): High up in the sky, they cool down and gather together to make clouds. And when the clouds get big and heavy, down comes the rain! Pitter, patter!
+NARRATOR (friendly): The rain fills the rivers and lakes again, and round and round it goes!
+NARRATOR (cheerful): Let's do the water cycle together! Point up, up to the sky! Make a big cloud with your arms! Now wiggle your fingers down, like rain!
+EMMA: So water doesn't just disappear?
+WALLY (cheerful): Exactly! But clean water that we can use is precious. When people waste it or make it dirty, there isn't enough for everyone.
+MAX: So what do we do?
+NARRATOR (friendly): Mr. Drip pointed toward a distant mountain, sparkling high above the clouds.
+MR DRIP: You need to reach the Waterfall of Tomorrow.
+EMMA: What's there?
+MR DRIP (whispering): The Last Drop.
+NARRATOR (friendly): Max and Emma looked at each other. Then they started walking.
+
+## 9. The Leaking Village
+> A tiny village of round houses with drop-shaped roofs: leaking pipes, a pipe spraying the street, a tap running in an empty kitchen. A village girl shrugs. Emma waters a wilting flower with a cup; Max fixes pipes with a big wrench; everyone helps; a black cloud above turns bright blue.
+NARRATOR (friendly): The first place they reached was a tiny village. The houses were beautiful, but something was wrong. Water was spraying everywhere!
+NARRATOR (friendly): One pipe was leaking. Drip, drip, drip! Another pipe was spraying water right into the street. And a tap was running in an empty kitchen, with nobody there at all.
+MAX (shouting): Why isn't anyone turning them off?
+NARRATOR (friendly): A little girl just shrugged.
+GIRL: It's only water.
+NARRATOR (friendly): Max stopped. Those words sounded familiar. He had said them many times himself. It's only water.
+NARRATOR (friendly): Wally looked at him. Max looked away, and his cheeks turned pink.
+NARRATOR (friendly): Then Emma noticed a tiny flower beside the road. It was wilting, with its head hanging down. She picked up a cup, carefully caught some water from the leaking pipe, and poured it onto the flower.
+NARRATOR (cheerful): Slowly, the flower stood up straight and opened its petals!
+EMMA (excited): Look!
+EMMA: Water doesn't belong on the street. It belongs where it's needed.
+NARRATOR (friendly): Max grabbed a big wrench. Clank, clank, clank! He tightened the leaking pipe, and the spraying stopped.
+NARRATOR (cheerful): Everyone cheered! Then another pipe started leaking. Drip! Max ran over. Then another one! Drip! Emma ran there.
+NARRATOR (friendly): Soon everyone in the village was helping. They fixed the leaks, they turned off the taps, and they saved the water.
+WALLY (cheerful): First lesson!
+MAX (shouting): Fix the leak!
+EMMA (excited): Turn off the tap!
+VILLAGE (shouting): Every drop counts!
+NARRATOR (excited): And suddenly, one of the giant black clouds above them turned bright blue!
+
+## 10. The Bathroom Monster
+> A pink castle shaped like a giant bathtub. Inside: an overflowing tub, the floor flooding, a huge green furry monster in a rubber-duck hat. He turns off the tap, uses a small bucket, jumps out, and hugs Max a bit too hard.
+NARRATOR (friendly): Their next stop was a strange castle. From outside, they could hear splash, splash, splash! And singing!
+MONSTER (cheerful): La la la la laaa!
+MAX: That's definitely a bathroom.
+NARRATOR (friendly): They opened the door. Inside was a giant bathtub, and it was overflowing! Water was spilling all over the floor.
+NARRATOR (cheerful): And sitting inside the tub was a huge, green, furry monster, wearing a rubber duck hat!
+MONSTER (excited): Welcome! Welcome, little friends!
+MAX (excited): Your bathtub is overflowing!
+NARRATOR (friendly): The monster looked down.
+MONSTER: Oh. [[0.3]] I was waiting for the water to get warmer.
+EMMA: You could turn it off while you wait!
+MONSTER: I could?
+KIDS: Yes!
+NARRATOR (friendly): He turned the tap off. Squeak! And then... silence.
+MONSTER (cheerful): That's easy!
+MAX: And you don't need a giant bath every single time.
+MONSTER (sad): But I love bubbles!
+WALLY (cheerful): You can still have bubbles!
+EMMA: Just don't waste water.
+NARRATOR (friendly): The monster thought about it. He thought very, very hard. Hmmmm. Then he grabbed a small bucket.
+MONSTER (excited): I'll use this!
+NARRATOR (friendly): He filled it carefully, just enough for a bubbly wash, and the bathroom floor stopped flooding.
+NARRATOR (cheerful): The monster jumped out of the tub.
+MONSTER (excited): I saved water!
+MAX (cheerful): Great job!
+MONSTER (excited): Thank you! Come here, little friend!
+NARRATOR (cheerful): The monster gave Max a big, happy hug... a bit too big, and a bit too happy.
+MAX: Oooof!
+NARRATOR (cheerful): Everyone laughed!
+
+## 11. The Toothbrush Race
+> A shiny arena with two giant sinks and toothbrushes taller than the kids. Countdown 3-2-1. Max's tap runs; Emma shouts; Max turns it off; Emma wins. Max holds his toothbrush up like a sword: "the tap sleeps".
+NARRATOR (friendly): Next came a very strange challenge.
+WALLY (excited): It's time for the Toothbrush Race!
+MAX: The what?
+NARRATOR (cheerful): A giant toothbrush appeared. Then another, and another! Two shiny sinks popped up, with taps as tall as lamp posts.
+EMMA: This is ridiculous!
+WALLY (cheerful): Ready?
+KIDS: Ready!
+NARRATOR (cheerful): Count down with Wally! Three... two... one...
+WALLY (shouting): Go!
+NARRATOR (friendly): Max started brushing, scrub, scrub, scrub! But his tap was running, splash, splash, splash!
+EMMA (excited): Max!
+MAX: What?
+EMMA (excited): Turn it off!
+NARRATOR (friendly): Max looked at the water, splashing away down the drain.
+MAX: Oh!
+NARRATOR (friendly): He turned it off and kept on brushing. But Emma finished first!
+EMMA (excited): I win!
+MAX: That wasn't fair!
+EMMA: You forgot the most important rule!
+MAX: What rule?
+EMMA: Turn off the tap while you brush!
+WALLY (cheerful): Exactly! A running tap can waste a whole bucket of water while you brush.
+NARRATOR (friendly): Max grinned, and held up his toothbrush like a sword.
+MAX (cheerful): Fine! From now on, the tap sleeps while I brush!
+NARRATOR (cheerful): Everyone laughed. Will your tap sleep while you brush tonight? Night night, sleepy tap!
+
+## 12. The Garden of Thirsty Plants
+> A rainbow garden of flowers with little faces, all drooping. A giant hose that wiggles like a snake, and a small watering can. The flowers lift their heads; one flower sneezes and sprinkles everyone.
+NARRATOR (friendly): The children kept going, and soon they reached a beautiful garden. Flowers covered the ground: red, yellow, pink and purple!
+NARRATOR (cheerful): Can you name the colours with me? Red! Yellow! Pink! Purple!
+NARRATOR (sad): But all the flowers were drooping.
+EMMA (sad): They need water.
+NARRATOR (friendly): She picked up a giant hose. It was so big, it wiggled like a snake!
+WALLY (excited): Wait!
+EMMA: Why?
+WALLY: Do you really need the giant hose?
+NARRATOR (friendly): Emma looked around, and saw a small watering can. She picked it up.
+EMMA: This is enough.
+NARRATOR (friendly): She watered the flowers carefully. Not too much, not too little, just enough.
+NARRATOR (cheerful): One by one, the flowers lifted their heads... and one flower even sneezed!
+FLOWER: Ah... ah... achoo!
+MAX (excited): That flower just sneezed!
+EMMA: Oops! That one got too much water!
+NARRATOR (cheerful): The flower shook its petals and sprinkled everyone.
+FLOWER: Achoo!
+NARRATOR (cheerful): Everyone laughed!
+WALLY: Plants need water too. But that doesn't mean we should flood them.
+EMMA (cheerful): Use only what they need!
+
+## 13. The Great Water Challenge
+> A huge arena full of cheering water drops waving flags; a giant scoreboard; five challenge cards (toothbrush, leaking tap, shower, watering plants, washing machine with one shirt); DING points; 5/5; five giant drops merge into a key.
+NARRATOR (friendly): Finally, Wally brought them to a giant arena. Thousands of water drops were watching, cheering, and waving tiny flags!
+NARRATOR (excited): A giant scoreboard lit up. At the top it said: The Great Water Challenge!
+MAX (excited): What do we have to do?
+WALLY (cheerful): You must save water in five different situations. And you at home can play too! Shout the answer as loud as you can!
+NARRATOR (cheerful): Challenge one! Brushing your teeth!
+MAX (shouting): Turn off the tap!
+NARRATOR (cheerful): Ding! One point!
+NARRATOR (cheerful): Challenge two! A leaking tap!
+EMMA (excited): Fix it!
+NARRATOR (cheerful): Ding! Two points!
+NARRATOR (cheerful): Challenge three! A long, long shower!
+MAX (shouting): Take a shorter shower!
+NARRATOR (cheerful): Ding! Three points!
+NARRATOR (cheerful): Challenge four! Watering the plants!
+EMMA (excited): Use only what the plants need!
+NARRATOR (cheerful): Ding! Four points!
+NARRATOR (friendly): Challenge five! A picture appeared. It showed a washing machine with only one little shirt inside.
+MAX: Hmm. What do we do?
+WALLY: Think!
+EMMA: Wait until there are enough clothes for a full load!
+NARRATOR (excited): Ding! The crowd exploded!
+CROWD (shouting): Yaaaay!
+NARRATOR (excited): The scoreboard flashed: five out of five!
+NARRATOR (friendly): Then something amazing happened. The five points floated into the sky and became five giant, shining drops. The drops joined together and formed... a key!
+WALLY (excited): This is the key to the Waterfall of Tomorrow!
+
+## 14. The Last Drop
+> The climb: wind and swirling clouds. A giant crystal waterfall, dry; one tiny glowing drop floats. BOOM: the Waste Monster (huge, grey-purple, enormous hands, leaky broken buckets on his body). The kids shout; the Last Drop glows; the buckets pop away; he shrinks into a tiny purple drop.
+NARRATOR (friendly): The children climbed the mountain, higher, and higher, and higher. The wind grew stronger, and clouds swirled all around them.
+NARRATOR (friendly): At last, they reached the top. There stood a giant crystal waterfall... but there was almost no water.
+NARRATOR (whispering): Only one tiny drop remained. It floated in the air, glowing softly.
+WALLY (whispering): The Last Drop.
+NARRATOR (friendly): Max reached toward it, but before he could touch it... the ground shook! Boom!
+NARRATOR (excited): A giant shadow appeared. It was the Waste Monster! He had enormous hands, and every time he moved, water spilled from the broken buckets stuck all over his body.
+WASTE MONSTER (shouting): Ha ha ha ha!
+MAX (shouting): Who are you?
+WASTE MONSTER (shouting): I am the Waste Monster!
+NARRATOR (friendly): Emma stepped forward. She was a little bit scared, but very brave.
+EMMA: Why do you waste water?
+NARRATOR (friendly): The monster stopped. He looked confused.
+WASTE MONSTER: I don't know.
+EMMA: Then why?
+WASTE MONSTER: I suppose... [[0.4]] because everyone else did.
+NARRATOR (friendly): Max thought about that. He remembered his own habits: leaving the tap running, playing with the hose, taking long showers. He looked at Emma.
+MAX (hopeful): We can change.
+WASTE MONSTER (shouting): You? How?
+NARRATOR (friendly): Max turned toward the mountain, took a deep breath, and shouted:
+MAX (shouting): By teaching everyone!
+EMMA (excited): Families!
+WALLY (shouting): Schools!
+MAX (shouting): Friends!
+EMMA (excited): Neighbours!
+NARRATOR (excited): And suddenly, the tiny Last Drop began to glow. Bright blue, then brighter, and brighter!
+NARRATOR (friendly): The Waste Monster's buckets began to disappear. Pop, pop, pop! The monster got smaller, and smaller, and smaller, until he wasn't a giant monster at all.
+NARRATOR (cheerful): He was a tiny, purple water drop!
+TINY DROP: What happened?
+WALLY (cheerful): You stopped wasting.
+TINY DROP (cheerful): I think I like this better!
+
+## 15. Back to Sunnyville
+> The Last Drop shoots up; water bursts from the mountain; rivers and lakes fill; rain over the kingdom, then over Sunnyville; tanks fill. The kids are back home: tap on-and-off, a five-minute shower timer, the hose put away for a watering can. "One drop plus one drop..."
+NARRATOR (friendly): The Last Drop floated up toward the sky. Then... whoosh! A giant stream of water burst from the mountain!
+NARRATOR (excited): The rivers filled! The lakes filled! The clouds became big and heavy... and suddenly... rain!
+NARRATOR (friendly): Rain fell across the magical kingdom. Then the rain clouds travelled across the sky, all the way to Sunnyville. Drip, drip, drip... and then, whoosh, rain!
+NARRATOR (cheerful): Everyone ran outside. Children danced, parents laughed, flowers opened, and the trees sparkled. The empty water tanks began to fill up again!
+NARRATOR (friendly): And Max and Emma found themselves back inside their house. Their mother stared at them.
+MOM: Where have you two been?
+NARRATOR (cheerful): Max looked at Emma. Emma looked at Max. Then they both smiled.
+KIDS (cheerful): Learning!
+MOM: Learning what?
+NARRATOR (friendly): Max ran to the bathroom. He turned on the tap, and water came out! He filled his cup, and then quickly turned it off. His mother smiled.
+NARRATOR (friendly): Emma went to the shower and set a timer. Five minutes. Beep!
+NARRATOR (friendly): Max went outside and saw the garden hose. He picked it up, and then he put it away. Instead, he used a small watering can.
+DAD: What happened to you two?
+MAX (cheerful): We discovered something.
+DAD: What?
+NARRATOR (friendly): Max held up one finger.
+MAX: One drop seems tiny.
+NARRATOR (friendly): Emma held up another.
+EMMA: But one drop, plus one drop...
+MAX: Plus one drop...
+KIDS (shouting): Can make a huge difference!
+NARRATOR (cheerful): Their parents smiled the biggest smiles.
+
+## 16. Wally's Message
+> Night. A cosy bathroom with a moon in the window; the kids in pyjamas brushing; Wally appears on the mirror; three signs, then the giant EVERY DROP COUNTS sign; the whole town shouts from their windows.
+NARRATOR (friendly): That night, Max and Emma were getting ready for bed. Emma brushed her teeth, and turned off the tap.
+MAX (cheerful): You remembered!
+EMMA (cheerful): You remembered too!
+NARRATOR (whispering): Suddenly... drip. They both froze. Drip.
+NARRATOR (friendly): A tiny blue drop appeared on the bathroom mirror. It had two eyes and a little smile. It was Wally!
+WALLY (cheerful): Hi!
+MAX (excited): Wally!
+WALLY (cheerful): You did a great job today.
+EMMA: Will the water always be safe now?
+WALLY: That depends.
+EMMA: On what?
+WALLY: On everyone.
+MAX: Everyone?
+WALLY: Water belongs to all of us. People, animals, trees, flowers, birds, and everything that lives.
+EMMA: So what should we do?
+NARRATOR (friendly): Wally held up a tiny sign. It said: Save water. Then another sign appeared: Don't waste it. Then another: Keep it clean.
+NARRATOR (excited): And finally, the biggest sign of all: Every drop counts!
+MAX (shouting): Every drop counts!
+EMMA (excited): Every drop counts!
+WALLY (shouting): Every drop counts!
+NARRATOR (excited): And then the whole town shouted it too!
+TOWN (shouting): Every drop counts!
+
+## 17. The Water Patrol
+> The next morning: school with a CHECK THE TAP sign; Water Patrol badges; kindly reminders; a montage of good habits; a week later: green town, clean river, birds back; the mayor's giant blue sign; a little cloud drops Plop on Max's nose; the final message; subscribe end card.
+NARRATOR (friendly): The next morning, Sunnyville looked different. Max's school had a brand new rule. Before leaving a classroom... check the tap!
+NARRATOR (cheerful): The children started a Water Patrol. Emma became the captain, and Max became the vice-captain, with shiny blue badges!
+NARRATOR (friendly): Their job was simple. If they saw water being wasted, they would kindly remind people.
+EMMA (cheerful): Please turn off the tap.
+MAX (cheerful): Please fix that leak.
+EMMA (cheerful): Let's use only what we need.
+MAX (cheerful): Let's keep our rivers clean!
+NARRATOR (friendly): At first, some children laughed. But then something happened. They started noticing how much water they could save.
+NARRATOR (friendly): One child turned off the tap while brushing. Another took shorter showers. Another collected rainwater in a barrel for the garden. Another told his parents about fixing a leaking tap. And another stopped throwing rubbish into the river.
+NARRATOR (cheerful): Soon, the whole town joined in!
+NARRATOR (friendly): A week later, Sunnyville's water tanks were healthy again. The garden was green, the river was clean, the birds came back, and the flowers were blooming.
+NARRATOR (cheerful): In the middle of the town, the mayor put up a giant blue sign. It said: Sunnyville, home of the water-saving kids!
+NARRATOR (friendly): Max and Emma stood beneath it.
+EMMA: Do you think Wally can see us?
+NARRATOR (friendly): Max looked up at the sky. A tiny blue cloud floated overhead. Then one little drop fell, right onto Max's nose. Plop!
+EMMA (excited): Wally!
+WALLY (cheerful): Keep saving!
+MAX (cheerful): We will!
+EMMA (excited): We promise!
+NARRATOR (friendly): Remember, water is not just something that comes from a tap. Water gives life. It grows our food, fills our rivers, helps trees grow, gives animals a home, and helps people live.
+NARRATOR (friendly): So whenever you see a running tap, or a leaking pipe, or water being wasted, remember Sunnyville. Remember Max and Emma. And remember the smallest hero of all... the Last Drop.
+NARRATOR (hopeful): Because sometimes, the smallest drop can make the biggest difference.
+NARRATOR (cheerful): And from that day on, whenever the children of Sunnyville turned off a tap, they smiled and said...
+EVERYONE (shouting): Every drop counts!
+NARRATOR (cheerful): The End! If you liked our video, hit the like button, and subscribe to our channel for more videos! Bye bye!
+WALLY (cheerful): Bye! Every drop counts!

@@ -1,4 +1,5 @@
 import React from "react";
+import { important } from "./hide";
 import { AbsoluteFill, random } from "remotion";
 import { Defs } from "../RedHen/props";
 import { Sky, Tint, skyAt as skyAtRH } from "../RedHen/world";
@@ -716,7 +717,7 @@ export const NewBarn: React.FC = () => {
 // Tractor (~260 px long, side-on, facing +x). wheel = rotation in degrees; origin at the ground under the middle.
 // SEAT is where a driver sits (Jack's feet origin with seat=1 goes there).
 export const TRACTOR_SEAT: [number, number] = [-40, -150];
-export const Tractor: React.FC<{ readonly t: number; readonly wheel?: number; readonly bounce?: number; readonly driver?: React.ReactNode }> = ({ t, wheel = 0, bounce = 0, driver }) => {
+const TractorArt: React.FC<{ readonly t: number; readonly wheel?: number; readonly bounce?: number; readonly driver?: React.ReactNode }> = ({ t, wheel = 0, bounce = 0, driver }) => {
   const red = "#e8473c";
   const dark = "#3a3a44";
   const b = Math.sin(t * 18) * 2 * bounce;
@@ -937,3 +938,6 @@ export const Swing: React.FC<{ readonly x: number; readonly y: number; readonly 
     <rect x={-70} y={292} width={140} height={20} rx={8} fill="#e8634a" {...ol("#e8634a")} />
   </g>
 );
+
+// Hidden in mask mode (caption placement for the Shorts, see hide.tsx)
+export const Tractor = important(TractorArt);

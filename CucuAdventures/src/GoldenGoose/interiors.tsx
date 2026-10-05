@@ -1,4 +1,5 @@
 import React from "react";
+import { important } from "./hide";
 import { AbsoluteFill } from "remotion";
 import { Defs } from "../RedHen/props";
 import { ol } from "./cast";
@@ -122,7 +123,7 @@ export const Shop: React.FC<{
 };
 
 // Balance scales (origin at the base on the counter). tip = -1..1 tilts the beam; left pan holds `left`
-export const Scales: React.FC<{ readonly tip?: number; readonly left?: React.ReactNode }> = ({ tip = 0, left }) => {
+const ScalesArt: React.FC<{ readonly tip?: number; readonly left?: React.ReactNode }> = ({ tip = 0, left }) => {
   const a = tip * 12;
   const r = (a * Math.PI) / 180;
   const lx = -90 * Math.cos(r);
@@ -152,7 +153,7 @@ export const Scales: React.FC<{ readonly tip?: number; readonly left?: React.Rea
 };
 
 // A big magnifying glass (origin at the handle end, lens up and to the right)
-export const Magnifier: React.FC<{ readonly s?: number; readonly rot?: number; readonly inside?: React.ReactNode }> = ({ s = 1, rot = 0, inside }) => (
+const MagnifierArt: React.FC<{ readonly s?: number; readonly rot?: number; readonly inside?: React.ReactNode }> = ({ s = 1, rot = 0, inside }) => (
   <g transform={`scale(${s}) rotate(${rot})`}>
     <rect x={-8} y={-90} width={16} height={90} rx={8} fill="#8b5a2b" {...ol("#8b5a2b")} />
     <defs>
@@ -318,7 +319,7 @@ export const Bedroom: React.FC<{
 };
 
 // ---------------------------------------------------------------- daydream props (for thought clouds): a mansion, a mountain of gold, a golden car
-export const Mansion: React.FC<{ readonly s?: number }> = ({ s = 1 }) => (
+const MansionArt: React.FC<{ readonly s?: number }> = ({ s = 1 }) => (
   <g transform={`scale(${s})`}>
     <rect x={-160} y={-160} width={320} height={160} fill="#fff1d0" {...ol("#fff1d0")} />
     <path d="M-180 -156 L0 -250 L180 -156Z" fill={G.gold} {...ol(G.gold)} />
@@ -332,7 +333,7 @@ export const Mansion: React.FC<{ readonly s?: number }> = ({ s = 1 }) => (
     <path d="M140 -228 L175 -290 L210 -228Z" fill={G.gold} {...ol(G.gold)} />
   </g>
 );
-export const GoldPile: React.FC<{ readonly s?: number; readonly t?: number }> = ({ s = 1, t = 0 }) => (
+const GoldPileArt: React.FC<{ readonly s?: number; readonly t?: number }> = ({ s = 1, t = 0 }) => (
   <g transform={`scale(${s})`}>
     <path d="M-200 0 Q-150 -120 -60 -170 Q0 -230 60 -170 Q150 -120 200 0Z" fill={G.gold} {...ol(G.gold)} />
     {new Array(16).fill(true).map((_, i) => {
@@ -345,7 +346,7 @@ export const GoldPile: React.FC<{ readonly s?: number; readonly t?: number }> = 
     ))}
   </g>
 );
-export const GoldenCar: React.FC<{ readonly s?: number; readonly t?: number }> = ({ s = 1, t = 0 }) => (
+const GoldenCarArt: React.FC<{ readonly s?: number; readonly t?: number }> = ({ s = 1, t = 0 }) => (
   <g transform={`scale(${s})`}>
     <path d="M-170 -40 L-160 -90 Q-120 -100 -90 -100 L-50 -150 L70 -150 L110 -100 L160 -90 L170 -40Z" fill={G.gold} {...ol(G.gold)} />
     <path d="M-40 -140 L-20 -104 L50 -104 L64 -140Z" fill="#cfe9f2" {...ol("#cfe9f2", 1.6)} />
@@ -358,3 +359,10 @@ export const GoldenCar: React.FC<{ readonly s?: number; readonly t?: number }> =
     ))}
   </g>
 );
+
+// Hidden in mask mode (caption placement for the Shorts, see hide.tsx)
+export const Scales = important(ScalesArt);
+export const Magnifier = important(MagnifierArt);
+export const Mansion = important(MansionArt);
+export const GoldPile = important(GoldPileArt);
+export const GoldenCar = important(GoldenCarArt);

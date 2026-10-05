@@ -13,6 +13,7 @@ import { GoldPile, Mansion } from "./GoldenGoose/interiors";
 import { GoldenEgg, Hearts } from "./GoldenGoose/props";
 import { Actors, View, ViewCtx, stage } from "./GoldenGoose/stage";
 import { BarnInside, Hilltop, HILL_TOP, NEST, Outdoor, SKY } from "./GoldenGoose/world";
+import { GRADE_FILTER } from "./GoldenGoose/grade";
 
 const S = 1080;
 const T = 0.2; // a still moment: nobody is speaking
@@ -291,5 +292,12 @@ export const GoosePost4: React.FC = () => {
 
 export const COMMUNITY = {
   "Red-Hen-Community": [RedHenPost1, RedHenPost2, RedHenPost3, RedHenPost4],
-  "Golden-Goose-Community": [GoosePost1, GoosePost2, GoosePost3, GoosePost4],
+  "Golden-Goose-Community": [GoosePost1, GoosePost2, GoosePost3, GoosePost4].map((P) => {
+    const Graded: React.FC = () => (
+      <AbsoluteFill style={{ filter: GRADE_FILTER }}>
+        <P />
+      </AbsoluteFill>
+    );
+    return Graded;
+  }),
 } as const;

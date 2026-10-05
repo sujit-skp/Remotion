@@ -177,7 +177,7 @@ JACK (shouting): Wake up, Goldie! No more waiting! Give me all the golden eggs! 
 NARRATOR (terrified): He shook the nest. He tossed the straw everywhere, looking for the treasure inside.
 GOLDIE (scared): Honk! Honk! Honk!
 NARRATOR (sad): Poor Goldie woke up terrified. She flapped her wings, squeezed through the open window, and ran away into the dark night.
-NARRATOR (sad): And in the empty nest, there were no golden eggs. Not one. Not two. Not hundreds. Nothing at all.
+NARRATOR (sad): And in the empty nest, there were no golden eggs. Not one, not two, not hundreds. Nothing at all.
 JACK (sad): Where are the golden eggs?
 NARRATOR (sad): There were none. Goldie was just a goose, who could lay one egg a day. There had never been hundreds of eggs inside her.
 NARRATOR (sad): Jack's heart sank. He had been so busy wanting more, that he had forgotten the most important thing of all. Goldie herself.
@@ -188,7 +188,7 @@ JACK (sad): Goldie! Goldie, come back!
 NARRATOR (sad): Jack searched for Goldie all night long. He looked in the fields. He looked by the pond. At last, as the sun came up, he found her, shivering in the tall reeds.
 JACK (sad): Goldie... I'm so sorry. Please come home.
 NARRATOR (sad): Goldie came home. But she stayed in the corner of the barn and wouldn't look at him.
-NARRATOR (sad): The next morning, Jack ran to the barn. But there was no golden egg. He waited. Nothing.
+NARRATOR (sad): The next morning, Jack ran to the barn. But there was no golden egg. He waited, and waited… nothing.
 NARRATOR (sad): The next morning, there was still no golden egg. And the morning after that... nothing.
 NARRATOR (friendly): Do you know why? When a goose is frightened and sad, she can't lay any eggs at all.
 NARRATOR (sad): Jack sat beside the empty nest, his head hanging low.
@@ -257,6 +257,6 @@ NARRATOR (cheerful): Jack shared it! He helped Henry fix his old fence, and he b
 KIDS: Thank you, Mister Jack!
 NARRATOR (friendly): Because Jack had finally learned something that gold could never teach him. Greed makes us want more and more. But gratitude helps us love what we already have.
 NARRATOR (friendly): And from that day on, Jack lived happily ever after, with his wonderful goose, Goldie.
-NARRATOR (cheerful): What are you thankful for today? Tell us in the comments! And if you liked this story, give it a big thumbs up, and Goldie will give you a great big honk!
+NARRATOR (cheerful): What are you thankful for today? If you liked this story, please subscribe to Cucu Adventures, and Goldie will give you a great big honk!
 GOLDIE (happy): Honk! Honk!
 NARRATOR (cheerful): The End!

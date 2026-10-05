@@ -584,6 +584,190 @@ def s_creak(L):
     return reverb(pan(s * np.minimum(1, np.minimum(u / 0.1, (1 - u) / 0.2)), 0), 0.6, 0.12)
 
 
+# ---------- water and everyday sounds (The Last Drop, 2026-10-05) ----------
+
+def drop_chirp(f0, f1, d):
+    """A water-drop 'plip': a sine whose pitch rises fast (a bubble resonance), quick decay."""
+    tt = t(d)
+    f = f0 * (f1 / f0) ** np.minimum(1, tt / (d * 0.5))
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.minimum(1, tt / 0.002) * np.exp(-tt / (d * 0.3))
+
+
+def scatter(L, rate, make, gain=1.0):
+    """Sprinkle short sounds from make() at random times over L seconds (mono)."""
+    out = np.zeros(int(L * SR) + SR)
+    for _ in range(max(1, int(L * rate))):
+        x = make()
+        i = int(rng.uniform(0, L) * SR)
+        out[i : i + len(x)] += x * rng.uniform(0.4, 1.0) * gain
+    return out[: int(L * SR)]
+
+
+def fit(x, n):
+    """Pad or cut a mono signal to n samples."""
+    return np.pad(x, (0, max(0, n - len(x))))[:n]
+
+
+def s_drip(L):
+    """One clear water drop falling into water: plip."""
+    x = drop_chirp(rng.uniform(700, 900), rng.uniform(1800, 2300), 0.09)
+    x = np.concatenate([x, np.zeros(int(0.05 * SR))])
+    return reverb(pan(x, 0), 0.5, 0.18)
+
+
+def s_tap_run(L):
+    """A tap running into a sink: bright water hiss with fast flutter and bubbling plips (length)."""
+    L = L or 3
+    tt = t(L)
+    out = np.zeros((len(tt), 2))
+    for ch in range(2):
+        bed = moving_band(shaped_noise(L, 0.8), [1800, 2200, 1700, 2400], 1.8)
+        flutter = 0.75 + 0.25 * np.abs(np.sin(2 * np.pi * rng.uniform(13, 19) * tt + rng.uniform(0, 6)))
+        plips = scatter(L, 40, lambda: drop_chirp(rng.uniform(500, 1200), rng.uniform(1300, 3000), rng.uniform(0.02, 0.05)), 0.25)
+        out[:, ch] = bed * flutter * 0.7 + fit(plips, len(tt))
+    return out * np.minimum(1, np.minimum(tt / 0.15, (L - tt) / 0.3))[:, None]
+
+
+def s_splash(L):
+    """A big splash: a wet noise burst, then droplets falling back."""
+    L = L or 1.4
+    tt = t(L)
+    burst = moving_band(shaped_noise(L, 0.7), [900, 2500, 1600], 2.2) * np.exp(-tt / 0.18) * np.minimum(1, tt / 0.01)
+    drops = scatter(L * 0.8, 25, lambda: drop_chirp(rng.uniform(600, 1100), rng.uniform(1500, 3200), rng.uniform(0.03, 0.06)), 0.35)
+    drops = fit(np.concatenate([np.zeros(int(0.12 * SR)), drops]), len(tt))
+    return reverb(pan(burst + drops * np.exp(-tt / 0.6), 0), 0.6, 0.15)
+
+
+def s_gurgle(L):
+    """Water gurgling down a drain: low glugging bubbles (length)."""
+    L = L or 2
+    tt = t(L)
+    x = fit(scatter(L, 14, lambda: drop_chirp(rng.uniform(180, 300), rng.uniform(400, 700), rng.uniform(0.06, 0.12))), len(tt))
+    x += moving_band(shaped_noise(L, 1.2), [400], 1.5) * 0.15
+    return reverb(pan(x * np.minimum(1, np.minimum(tt / 0.1, (L - tt) / 0.4)), 0), 0.4, 0.12)
+
+
+def s_squeak(L):
+    """A tap handle squeaking as it turns."""
+    L = L or 0.35
+    tt = t(L)
+    u = tt / L
+    f0 = np.interp(u, [0, 0.6, 1], [1100, 1500, 1300]) * (1 + 0.06 * np.sin(2 * np.pi * 40 * tt))
+    s = voice(tt, f0, [np.full(len(tt), 2400.0), np.full(len(tt), 4200.0)], bw=(500, 700), noise_amt=0.1, rough=0.6, harm=10)
+    return reverb(pan(s * np.minimum(1, np.minimum(u / 0.1, (1 - u) / 0.25)), 0), 0.3, 0.08)
+
+
+def s_bubbles(L):
+    """Soap bubbles / underwater bubbling: lots of tiny rising plips (length)."""
+    L = L or 2
+    tt = t(L)
+    out = np.zeros((len(tt), 2))
+    for ch in range(2):
+        out[:, ch] = fit(scatter(L, 30, lambda: drop_chirp(rng.uniform(500, 1400), rng.uniform(1500, 3800), rng.uniform(0.02, 0.06)), 0.6), len(tt))
+    return out * np.minimum(1, np.minimum(tt / 0.1, (L - tt) / 0.4))[:, None]
+
+
+def s_spray(L):
+    """A garden hose spraying: steady high hiss with a little flutter (length)."""
+    L = L or 3
+    tt = t(L)
+    out = np.zeros((len(tt), 2))
+    for ch in range(2):
+        out[:, ch] = moving_band(shaped_noise(L, 0.3), [4200], 2.4) * (0.85 + 0.15 * np.sin(2 * np.pi * 23 * tt + ch))
+    return out * np.minimum(1, np.minimum(tt / 0.1, (L - tt) / 0.3))[:, None]
+
+
+def s_pour(L):
+    """A watering can pouring: a soft trickle with gentle plips (length)."""
+    L = L or 3
+    tt = t(L)
+    out = np.zeros((len(tt), 2))
+    for ch in range(2):
+        bed = moving_band(shaped_noise(L, 1.0), [1200, 1500], 1.6) * 0.5
+        plips = scatter(L, 22, lambda: drop_chirp(rng.uniform(450, 900), rng.uniform(1000, 2200), rng.uniform(0.03, 0.07)), 0.5)
+        out[:, ch] = bed + fit(plips, len(tt))
+    return out * np.minimum(1, np.minimum(tt / 0.2, (L - tt) / 0.4))[:, None]
+
+
+def s_clank(L):
+    """A wrench clanking on a metal pipe."""
+    tt = t(L or 0.8)
+    f = rng.uniform(650, 850)
+    s = sum(a * np.sin(2 * np.pi * f * r * tt) * np.exp(-tt / d) for r, a, d in [(1, 1, 0.22), (2.32, 0.7, 0.14), (4.1, 0.45, 0.08), (6.7, 0.25, 0.04)])
+    s += moving_band(noise(len(tt)), [1500], 2) * np.exp(-tt / 0.01) * 0.8
+    return reverb(pan(s, 0), 0.5, 0.12)
+
+
+def s_scrub(L):
+    """A toothbrush scrubbing: rhythmic bristly bursts (length)."""
+    L = L or 2
+    tt = t(L)
+    strokes = np.abs(np.sin(2 * np.pi * 3.2 * tt)) ** 2
+    s = moving_band(shaped_noise(L, 0.4), [5000], 1.8) * strokes
+    return pan(s * np.minimum(1, np.minimum(tt / 0.05, (L - tt) / 0.1)), 0)
+
+
+def s_timer(L):
+    """A kitchen timer: beep-beep-beep."""
+    parts = []
+    for _ in range(3):
+        tt = t(0.11)
+        parts += [np.sin(2 * np.pi * 2900 * tt) * np.minimum(1, np.minimum(tt / 0.005, (0.11 - tt) / 0.01)), np.zeros(int(0.09 * SR))]
+    return pan(np.concatenate(parts), 0)
+
+
+def s_cheer(L):
+    """A happy crowd of kids cheering 'yaaay!' (length)."""
+    L = L or 2.4
+    tt = t(L)
+    u = tt / L
+    out = np.zeros((len(tt), 2))
+    for _ in range(14):
+        f0 = rng.uniform(260, 520) * (1 + 0.12 * np.sin(np.pi * np.minimum(u * 1.6, 1))) * (1 + 0.02 * np.sin(2 * np.pi * rng.uniform(5, 8) * tt))
+        F1 = np.interp(u, [0, 0.15, 1], [600, 850, 700]) * rng.uniform(0.9, 1.1)
+        F2 = np.interp(u, [0, 0.15, 1], [1900, 1700, 2200]) * rng.uniform(0.9, 1.1)
+        s = voice(tt, f0, [F1, F2, np.full(len(tt), 3000.0)], noise_amt=0.06, harm=14)
+        start = rng.uniform(0, 0.15)
+        amp = np.clip((u - start) / 0.08, 0, 1) * np.minimum(1, (1 - u) / 0.4) ** 1.3
+        out += pan(s * amp, rng.uniform(-0.8, 0.8))
+    out += pan(moving_band(shaped_noise(L, 0.8), [2500], 2) * 0.25 * np.minimum(1, (1 - u) / 0.4), 0)
+    return reverb(out, 1.0, 0.2)
+
+
+def s_woof(L):
+    """A small puppy's happy bark: 'arf!'."""
+    tt = t(0.16)
+    u = tt / 0.16
+    f0 = 620 * (1 + 0.35 * np.sin(np.pi * u)) * rng.uniform(0.93, 1.07)
+    s = voice(tt, f0, [np.interp(u, [0, 0.3, 1], [700, 1100, 800]), np.full(len(tt), 1800.0), np.full(len(tt), 3000.0)], bw=(260, 320, 450), noise_amt=0.12, rough=0.9)
+    return reverb(pan(s * np.minimum(1, u / 0.08) * np.minimum(1, (1 - u) / 0.3), 0), 0.3, 0.08)
+
+
+def s_tweet(L):
+    """Little birds singing: quick chirps and trills (length)."""
+    L = L or 3
+
+    def chirp():
+        d = rng.uniform(0.04, 0.1)
+        tt = t(d)
+        f = rng.uniform(2600, 3600) + rng.choice([-1, 1]) * rng.uniform(600, 1500) * tt / d
+        return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * tt / d)
+
+    tt = t(L)
+    out = np.zeros((len(tt), 2))
+    for ch in range(2):
+        out[:, ch] = fit(scatter(L, 7, chirp, 0.6), len(tt))
+    return reverb(out, 0.6, 0.15)
+
+
+def s_splat(L):
+    """A wet mud splat."""
+    tt = t(L or 0.5)
+    s = moving_band(shaped_noise(len(tt) / SR, 1.4), [350, 250], 1.8) * np.exp(-tt / 0.08) * np.minimum(1, tt / 0.004)
+    s += fit(drop_chirp(200, 380, 0.12), len(tt)) * 0.5
+    return reverb(pan(s, 0), 0.3, 0.08)
+
+
 # name: (function, category folder in exp_vids, library peak dBFS, description)
 SOUNDS = {
     "pop": (lambda L: s_pop(L), "01-ui-motion", -30.5, "bubbly pop for pop-ins"),
@@ -628,6 +812,21 @@ SOUNDS = {
     "clink": (s_clink, "06-everyday-objects", -32.0, "bright metallic tap on gold"),
     "tractor": (s_tractor, "06-everyday-objects", -32.0, "little tractor putt-putt engine (length)"),
     "creak": (s_creak, "06-everyday-objects", -32.0, "wooden door creak (length)"),
+    "drip": (s_drip, "06-everyday-objects", -30.0, "one water drop falling: plip"),
+    "tap-run": (s_tap_run, "06-everyday-objects", -34.0, "tap running into a sink (length)"),
+    "splash": (s_splash, "06-everyday-objects", -28.0, "big water splash"),
+    "gurgle": (s_gurgle, "06-everyday-objects", -32.0, "water gurgling down a drain (length)"),
+    "squeak": (s_squeak, "06-everyday-objects", -34.0, "tap handle squeak"),
+    "bubbles": (s_bubbles, "06-everyday-objects", -34.0, "bubbling / soap bubbles (length)"),
+    "spray": (s_spray, "06-everyday-objects", -36.0, "garden hose spray hiss (length)"),
+    "pour": (s_pour, "06-everyday-objects", -34.0, "watering can trickle (length)"),
+    "clank": (s_clank, "06-everyday-objects", -30.0, "wrench clank on a metal pipe"),
+    "scrub": (s_scrub, "06-everyday-objects", -36.0, "toothbrush scrubbing (length)"),
+    "timer": (s_timer, "06-everyday-objects", -34.0, "kitchen timer beep-beep-beep"),
+    "cheer": (s_cheer, "02-reactions-comedy", -28.0, "crowd of kids cheering yaaay (length)"),
+    "woof": (s_woof, "08-nature-animals", -30.0, "small puppy bark: arf!"),
+    "tweet": (s_tweet, "08-nature-animals", -36.0, "little birds chirping (length)"),
+    "splat": (s_splat, "02-reactions-comedy", -30.0, "wet mud splat"),
 }
 
 

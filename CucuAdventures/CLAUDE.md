@@ -8,6 +8,7 @@ Second YouTube channel: Hindu mythology stories in **Hindi** (voiceover, script 
 - Keep on-screen counters and badges out of the top-left corner. In 9:16, overlays start below `VERTICAL.safeTop`.
 - Videos rendered before the watermark existed: render `Cucu-Watermark-H` / `-V` as a transparent PNG at the video's scale and stamp it with ffmpeg `overlay=0:0` (audio copied).
 - Thumbnails and Pinterest pins are designed separately and don't get the watermark.
+- **Pinterest pins for every story** (from 2026-10-05): 3 pins, each showing **one moral of the story** in big type with the story's own characters and set, **2:3 at exactly 1000×1500 PNG**, saved to `Stories/<story>/pinterest-pin/pin1.png … pin3.png`. Build them with `src/brand/PinFrame.tsx` (`PIN_VIEW`, `PinMoral`, `PinFooter`) in the story's `Pins.tsx`, registered as `<Story>-Pin1…3`; examples: `src/LastDrop/Pins.tsx`, `src/GoldenGoose/Pins.tsx`. Nothing cropped: characters stand clear of the moral text and the footer.
 - Each story's YouTube package is `Stories/<story>/Package.md` (`channel: cucu-adventures`, made for kids), written in the fixed headings of `publisher/PACKAGE-FORMAT.md` so the publisher app can read it: one `## SHORT n · <file name>` section per short (YouTube title + description, Instagram and TikTok captions; **every Instagram caption is 1,900–2,100 characters**: hook line, the moment and the moral, questions for parents and kids, "full story on YouTube, link in bio", 20–30 hashtags — details in `publisher/PACKAGE-FORMAT.md`), everything else (comments, replies, keyword map, Pinterest) under `## EXTRAS · …`. Template: `Stories/2 The Goose With The Golden Eggs/Package.md`.
 
 ## House style for 2D stories
@@ -60,3 +61,32 @@ In dialogue stories characters may lip-sync (the exp_vids "characters never talk
 
 Packages are installed only at the repo root: `npm install <pkg>@4.0.530 --save-exact -w CucuAdventures`. Keep every `@remotion/*` package on the same version.
 The Remotion agent skills (`npx remotion skills add`) live in `.agents/skills` and `.claude/skills`. Re-run that command after a fresh clone.
+
+## Quality checklist for every story (the user's rules, learned on the Goose story, 2026-10-05)
+Build every new story to these from the start, and check each one before rendering the final. Reference implementation: `src/GoldenGoose/`.
+
+**Look**
+- **Its own setup**: a new environment design (sky, sun, clouds, hills, trees, buildings, ground) and a new lead-character design for every story. Never reuse the previous story's world or lead.
+- **Bright, cheerful colours, never dull**: saturated, kid-friendly palettes. If a palette comes out muted, add a grade like the Goose's (`src/GoldenGoose/grade.ts`: CSS `saturate(1.28) contrast(1.06) brightness(1.03)` = ffmpeg `eq=saturation=1.28:contrast=1.06:brightness=0.015:gamma=1.02`).
+- **Thin self-coloured outlines** on everything (`ol()` in `src/GoldenGoose/cast.tsx`; near-white fills get a warm grey line).
+- **Thoughts, memories and dreams are in full colour**: never greyscale, sepia or faded "old photo" looks, and drawn *above* any night/darkness overlay so they stay bright.
+- **Nothing is cropped**: characters, props (eggs, coins…), thought clouds, comic words and titles stay fully inside the frame with a margin (~60 px) in both 16:9 and 9:16. Check the frame edges in every stills pass.
+- **No overlapping or ghosted text**: several thoughts/words sit side by side as solid clouds; never stacked, faded copies.
+- **Believable, complete clothes** for every character (e.g. a proper buttoned waistcoat, shirt collar, belt), not loose shapes.
+
+**Voice**
+- **Natural pace, never a slow robot**: never use Azure's `sad` speaking style. Keep `(sad)` in the script (it drives the sad acting) but set `"styleMap": { "sad": "friendly" }` on every voice in `cast.json`. After generating, measure words per minute per speaker/style: aim for ~140–160 wpm for the narrator and fix anything slower. Avoid long runs of tiny sentences ("Not one. Not two.") — join them with commas.
+- **Made for kids = no comments**: never ask viewers to comment; the ending asks them to **subscribe** (on screen and in the narration).
+
+**Shorts**
+- 4K (2160×3840), each with its **own thumbnail/cover design**.
+- The **hook title pops in at the start, stays ~4 s, then disappears** (`HOOK_OUT`/`HOOK_END` in `src/GoldenGoose/Shorts.tsx`); captions start after it.
+- **Captions never cover characters or important props**: run `node ../tools/caption-slots.mjs src/<story>.ts <ShortId> <out.json> '{"n":<index>}'` before rendering; each caption chunk takes the clearest of four slots (bottom preferred). Wrap every new key prop with `important()` from `src/GoldenGoose/hide.tsx` so it is measured.
+- **No speaker names** above captions — only the spoken words.
+
+**Deliverables and rendering**
+- Film and Shorts in 4K, thumbnails 8K PNG only; corrected files **replace** the old ones (no `-old` or `-v2` copies kept once approved).
+- **Use the GPU** (RTX 3050 laptop): `node ../tools/render-parts.mjs <Comp> <out.mp4> --4k --gpu [--grade "<ffmpeg vf>"] --vo <voiceover.json>` (frames drawn with `--gl=angle`, encoded with NVENC through Remotion's bundled ffmpeg; the system ffmpeg needs NVIDIA driver ≥ 610). Shorts: frames with `--sequence --image-format=jpeg --jpeg-quality=95 --scale=2 --gl=angle`, then NVENC. Examples: `Stories/2 The Goose With The Golden Eggs/brighten-all.sh`, `fix-round3.sh`.
+- Background jobs stop at 2 h: split long renders with `--only`, and keep going until everything is delivered.
+
+**Final check before delivering** (one stills pass + ffprobe): colours bright · nothing cropped at the edges · no text over characters · thoughts in colour · voice pace measured · every file 4K (thumbnails 8K) with sound.

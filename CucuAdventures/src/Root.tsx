@@ -11,6 +11,7 @@ import { WatermarkOnly, withWatermark } from "./brand/Watermark";
 import { STYLE_SAMPLE_DURATION, StyleSample } from "./RedHenSample/StyleSample";
 import { COMMUNITY } from "./Community";
 import { GOLDEN_GOOSE_DURATION, GoldenGoose, partFrames } from "./GoldenGoose/GoldenGoose";
+import { LastDropRoot } from "./LastDrop/Root";
 
 // "Cucu Adventures" kids-channel watermark (src/brand/Watermark.tsx): The Little Red Hen and every new kids video from here on.
 // The older samples (Ganesh-Race, Ganesh-Race-V2, Meeku-Kitten) stay without it.
@@ -68,5 +69,8 @@ export const RemotionRoot: React.FC = () => (
     {/* The watermark alone on a transparent frame (stamp older renders with ffmpeg): render as PNG at the video's scale */}
     <Composition id="Cucu-Watermark-H" component={WatermarkOnly} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="Cucu-Watermark-V" component={WatermarkOnly} durationInFrames={1} fps={30} width={1080} height={1920} />
+    {/* 3: The Last Drop — ~24 min English kids story about saving water (film, parts, shorts, thumbnails, posts, kit previews).
+        Story + media: Stories/3 save water for kids/ · its own Studio entry: npx remotion studio src/lastdrop.ts */}
+    <LastDropRoot />
   </>
 );

@@ -10,12 +10,17 @@
 //   --720                  --scale=0.6667 --crf=23 (quick test render)
 //   --only 2,5             re-render just these parts (after a fix), then re-join
 //   --force                re-render every part even if it exists
+//   (default)              picks the render path for this machine: GPU when NVENC works (NVIDIA GPU), else CPU (x264)
+//   --gpu                  prefer the GPU path: frames drawn in Chrome on the GPU (--gl=angle, JPEG frames), encoded with
+//                          NVENC through Remotion's bundled ffmpeg; falls back to the CPU if this machine has no NVENC
+//   --cpu                  force the CPU path (x264)
+//   --grade "<vf>"         (with --gpu) a colour filter applied by the system ffmpeg on the way to the encoder, e.g. "eq=saturation=1.28"
 //   --list                 show the parts and exit
 //
 // Parts go to <out dir>/parts/<name>-NN.mp4 and are kept, so a fix only costs the parts it touches.
 // Example:  node ../tools/render-parts.mjs Little-Red-Hen-SelfOutline "Stories/1 THE LITTLE RED HEN/renders/Red-Hen-4K.mp4" --4k --vo "Stories/1 THE LITTLE RED HEN/voiceover.json"
 
-import { execFileSync, spawnSync } from "node:child_process";
+import { execFileSync, spawn, spawnSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -28,7 +33,7 @@ const opt = (k, d) => {
   return i >= 0 ? args[i + 1] : d;
 };
 const flag = (k) => args.includes(`--${k}`);
-const [comp, outArg] = args.filter((a, i) => !a.startsWith("--") && !args[i - 1]?.match(/^--(vo|max|only)$/));
+const [comp, outArg] = args.filter((a, i) => !a.startsWith("--") && !args[i - 1]?.match(/^--(vo|max|only|grade)$/));
 if (!comp || !outArg) {
   console.log(fs.readFileSync(new URL(import.meta.url), "utf8").split("\n").filter((l) => l.startsWith("//")).map((l) => l.slice(3)).join("\n"));
   process.exit(1);
@@ -85,12 +90,56 @@ const quality = flag("4k")
     : ["--crf=18", "--color-space=bt709"];
 const only = opt("only") ? opt("only").split(",").map((n) => Number(n) - 1) : null;
 
+// ---------- GPU path: frames drawn on the GPU → (optional colour grade) → NVENC encode
+const NVENC_FFMPEG = path.resolve(import.meta.dirname, "..", "node_modules", "@remotion", "compositor-win32-x64-msvc", process.platform === "win32" ? "ffmpeg.exe" : "ffmpeg");
+const gpuPart = async (i, s, e) => {
+  const frames = path.join(partsDir, `${name}-frames-${String(i + 1).padStart(2, "0")}`);
+  fs.rmSync(frames, { recursive: true, force: true });
+  const scale = quality.find((x) => x.startsWith("--scale")) ?? "--scale=1";
+  run(["remotion", "render", comp, frames, `--frames=${s}-${e}`, "--sequence", "--image-format=jpeg", "--jpeg-quality=95", "--gl=angle", scale, ...extra]);
+  const first = fs.readdirSync(frames).filter((f) => f.endsWith(".jpeg")).sort()[0];
+  const m = first.match(/^(.*?)(\d+)\.jpeg$/);
+  const pattern = path.join(frames, `${m[1]}%0${m[2].length}d.jpeg`);
+  const start = String(Number(m[2]));
+  const enc = ["-hide_banner", "-loglevel", "error", "-y", "-c:v", "h264_nvenc", "-preset", "p4", "-rc", "vbr", "-cq", "18", "-b:v", "0", "-pix_fmt", "yuv420p", file(i)];
+  const grade = opt("grade");
+  if (grade) {
+    // the system ffmpeg grades, Remotion's ffmpeg encodes on the GPU (raw frames through a pipe, in an AVI wrapper)
+    const dec = spawn("ffmpeg", ["-hide_banner", "-loglevel", "error", "-framerate", String(fps), "-start_number", start, "-i", pattern, "-vf", grade, "-pix_fmt", "yuv420p", "-c:v", "rawvideo", "-f", "avi", "-"], { stdio: ["ignore", "pipe", "inherit"] });
+    const encP = spawn(NVENC_FFMPEG, ["-f", "avi", "-i", "-", ...enc], { stdio: ["pipe", "inherit", "inherit"] });
+    dec.stdout.pipe(encP.stdin);
+    const code = await new Promise((res) => encP.on("close", res));
+    if (code !== 0) throw new Error(`grade/encode failed for part ${i + 1}`);
+  } else {
+    execFileSync(NVENC_FFMPEG, ["-framerate", String(fps), "-start_number", start, "-i", pattern, ...enc], { stdio: "inherit" });
+  }
+  fs.rmSync(frames, { recursive: true, force: true });
+};
+
+// ---------- GPU or CPU: chosen per machine
+// Default: use the GPU path when this machine can encode with NVENC (an NVIDIA GPU with a recent driver), otherwise
+// the CPU path (x264). --gpu / --cpu force a choice; --gpu still falls back to the CPU if NVENC isn't available.
+const nvencWorks = () => {
+  if (!fs.existsSync(NVENC_FFMPEG)) return false;
+  try {
+    // encode one tiny image (tools/nvenc-probe.jpg) with NVENC; Remotion's ffmpeg has no test-pattern source
+    execFileSync(NVENC_FFMPEG, ["-hide_banner", "-loglevel", "error", "-i", path.join(import.meta.dirname, "nvenc-probe.jpg"), "-c:v", "h264_nvenc", "-f", "null", "-"], { stdio: "ignore" });
+    return true;
+  } catch {
+    return false;
+  }
+};
+const useGpu = !flag("cpu") && nvencWorks();
+console.log(useGpu ? "render path: GPU (Chrome on the GPU + NVENC)" : `render path: CPU (x264)${flag("gpu") ? " — NVENC not available on this machine, falling back" : ""}`);
+if (!useGpu && opt("grade")) console.log("note: --grade only applies on the GPU path; on the CPU path render with the composition's own colour grade instead");
+
 // ---------- render the video parts (muted)
 for (const [i, [s, e]] of parts.entries()) {
   const want = only ? only.includes(i) : flag("force") || !fs.existsSync(file(i));
   if (!want) continue;
   console.log(`\n=== part ${i + 1}/${parts.length}  (${fmt(s)}–${fmt(e + 1)}) ===`);
-  run(["remotion", "render", comp, file(i), `--frames=${s}-${e}`, "--muted", ...quality, ...extra]);
+  if (useGpu) await gpuPart(i, s, e);
+  else run(["remotion", "render", comp, file(i), `--frames=${s}-${e}`, "--muted", ...quality, ...extra]);
 }
 const missing = parts.map((_, i) => i).filter((i) => !fs.existsSync(file(i)));
 if (missing.length) throw new Error(`missing parts: ${missing.map((i) => i + 1).join(", ")}`);

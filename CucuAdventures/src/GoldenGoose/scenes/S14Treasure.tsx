@@ -53,8 +53,9 @@ const GREED2 = W(196, "Greed");
 const BUT = W(196, "But");
 const EVER = L(197, "NARRATOR");
 const CTA = L(198, "NARRATOR");
-const COMMENTS = W(198, "Tell");
-const THUMBS = W(198, "thumbs");
+// Made-for-kids videos have comments off, so the ending asks to subscribe instead
+const COMMENTS = W(198, "If"); // "If you liked this story…": the subscribe button pops in
+const THUMBS = W(198, "subscribe"); // the little hand taps it
 const BIGHONK = W(198, "Goldie");
 const HONKEND = L(199, "GOLDIE");
 const THE_END = L(200, "NARRATOR");
@@ -91,26 +92,29 @@ const SoupBowl: React.FC<{ readonly t: number }> = ({ t }) => (
     <rect x={60} y={-92} width={12} height={70} rx={6} transform="rotate(28 66 -57)" fill="#c9ccd6" {...ol("#c9ccd6", 1.6)} />
   </g>
 );
-const ThumbsUp: React.FC<{ readonly s?: number }> = ({ s = 1 }) => (
-  <g transform={`scale(${s})`}>
-    <rect x={-96} y={-10} width={50} height={120} rx={12} fill="#3f9bd6" {...ol("#3f9bd6", 2.4)} />
-    <rect x={-50} y={-30} width={130} height={140} rx={36} fill={G.skin} {...ol(G.skin, 2.4)} />
-    <rect x={-24} y={-150} width={50} height={140} rx={25} fill={G.skin} {...ol(G.skin, 2.4)} />
-    {[8, 40, 72].map((y) => (
-      <path key={y} d={`M30 ${y} L80 ${y}`} stroke={G.skinShade} strokeWidth={5} strokeLinecap="round" />
-    ))}
-    <ellipse cx={0} cy={-130} rx={14} ry={10} fill="#ffe1cf" />
-  </g>
-);
-const CommentBubble: React.FC<{ readonly t: number }> = ({ t }) => (
-  <g>
-    <path d="M-150 -90 Q-150 -120 -120 -120 L120 -120 Q150 -120 150 -90 L150 30 Q150 60 120 60 L-40 60 L-90 110 L-80 60 L-120 60 Q-150 60 -150 30Z" fill="#ffffff" {...ol("#ffffff", 3)} strokeLinejoin="round" />
-    {[-60, 0, 60].map((x, i) => (
-      <circle key={x} cx={x} cy={-30 - Math.abs(Math.sin(t * 6 - i * 0.8)) * 14} r={18} fill={["#ff8fa8", "#ffd23f", "#7fd3ff"][i]} {...ol(["#ff8fa8", "#ffd23f", "#7fd3ff"][i], 1.6)} />
-    ))}
-    <g transform="translate(120 -110) scale(0.6)">
-      <HeartShape />
+// A big red SUBSCRIBE button with a bell; press 0..1 squashes it as the hand taps, done turns it to "SUBSCRIBED"
+const SubscribeButton: React.FC<{ readonly t: number; readonly press: number; readonly done: boolean }> = ({ t, press, done }) => {
+  const fill = done ? "#8a8f98" : "#ff3b30";
+  return (
+    <g transform={`scale(${1 - press * 0.08})`}>
+      <rect x={-250} y={-62} width={500} height={124} rx={62} fill={fill} {...ol(fill, 3)} />
+      <text x={done ? -10 : -30} y={20} textAnchor="middle" fontFamily={FONT} fontWeight={800} fontSize={done ? 54 : 62} fill="#ffffff">
+        {done ? "SUBSCRIBED ✓" : "SUBSCRIBE"}
+      </text>
+      {/* bell */}
+      <g transform={`translate(${done ? 205 : 190} -4) rotate(${done ? Math.sin(t * 14) * 18 : 0})`}>
+        <path d="M-22 14 Q-22 -26 0 -28 Q22 -26 22 14 L28 22 L-28 22Z" fill="#ffd23f" {...ol("#ffd23f", 2.4)} />
+        <circle cy={28} r={7} fill="#ffd23f" {...ol("#ffd23f", 2)} />
+      </g>
     </g>
+  );
+};
+// A cartoon hand that taps (tap 0..1 = down)
+const TapHand: React.FC<{ readonly tap: number }> = ({ tap }) => (
+  <g transform={`translate(${-tap * 10} ${tap * 26}) rotate(-20)`}>
+    <rect x={-16} y={-120} width={32} height={90} rx={16} fill="#f6c29a" {...ol("#f6c29a", 2.4)} />
+    <path d="M-36 -40 Q-40 30 0 40 Q40 30 36 -40 Q20 -50 0 -46 Q-20 -50 -36 -40Z" fill="#f6c29a" {...ol("#f6c29a", 2.4)} />
+    <rect x={-40} y={36} width={80} height={36} rx={10} fill="#ffc93c" {...ol("#ffc93c", 2.4)} />
   </g>
 );
 // A rail fence (Henry's): loose planks swing up into place as fix goes 0 → 1
@@ -575,7 +579,7 @@ const HillShot: React.FC<SceneProps> = ({ t }) => {
           <Hearts x={(JH[0] + GH[0]) / 2} y={JH[1] - 380} t={t} on={window4(t, FRIEND, FRIEND + 0.4, HONKS.end + 0.4, HONKS.end + 0.8)} />
           <Twinkles x={(JH[0] + GH[0]) / 2} y={JH[1] - 300} t={t} r={180} n={5} s={window4(t, W(189, "treasure"), W(189, "treasure") + 0.4, HONKS.end, HONKS.end + 0.4)} />
           {/* "the golden eggs were the greatest treasure" — a little glowing egg in a thought */}
-          <Thought x={JH[0] - 200} y={JH[1] - 520} s={hold(t, W(187, "golden"), W(187, "golden") + 0.3, HONKQ.start, HONKQ.start + 0.3)} w={260} h={180} tx={JH[0] - 20} ty={JH[1] - 360}>
+          <Thought x={JH[0] - 250} y={JH[1] - 330} s={hold(t, W(187, "golden"), W(187, "golden") + 0.3, HONKQ.start, HONKQ.start + 0.3)} w={260} h={180} tx={JH[0] - 20} ty={JH[1] - 360}>
             <g transform="translate(0 40)">
               <GoldenEgg s={1.1} glow={0.6} rays={0.5} t={t} />
             </g>
@@ -997,7 +1001,9 @@ const CtaShot: React.FC<SceneProps> = ({ t }) => {
     ["GOLDIE", 1480, 1130, { s: 1.7, face: -1, lookAt: "cam", shadow: false, puff: hold(t, BIGHONK, BIGHONK + 0.4, HONKEND.end, HONKEND.end + 0.3) * 0.7, flap: honk ? 1 : 0, happy: t > BIGHONK && !honk ? true : undefined, hop: honk ? Math.abs(Math.sin(t * 9)) * 30 : 0 }],
   ]);
   const q = pop(t, CTA.start, 0.4) * (1 - ramp(t, COMMENTS - 0.3, COMMENTS - 0.1));
-  const bub = pop(t, COMMENTS - 0.1, 0.4) * (1 - ramp(t, THUMBS - 0.4, THUMBS - 0.2));
+  const btn = pop(t, COMMENTS - 0.1, 0.45) * (1 - ramp(t, HONKEND.end + 0.2, HONKEND.end + 0.5));
+  const tap = bump(t, THUMBS - 0.05, THUMBS + 0.35);
+  const hand = hold(t, COMMENTS + 0.3, COMMENTS + 0.7, THUMBS + 0.9, THUMBS + 1.3);
   return (
     <Panel t={t}>
       <Actors list={cast} t={t} />
@@ -1009,20 +1015,19 @@ const CtaShot: React.FC<SceneProps> = ({ t }) => {
           </text>
         </g>
       )}
-      {bub > 0.01 && (
-        <g transform={`translate(960 ${330 + Math.sin(t * 3) * 8}) scale(${bub * 1.4})`}>
-          <CommentBubble t={t} />
+      {btn > 0.01 && (
+        <g transform={`translate(1150 ${330 + Math.sin(t * 3) * 6}) scale(${btn * 1.1 * (1 + thumbs * 0.04)})`}>
+          <SubscribeButton t={t} press={tap} done={t > THUMBS + 0.2} />
+          {hand > 0.01 && (
+            <g transform={`translate(150 ${60 + (1 - hand) * 260})`} opacity={hand}>
+              <TapHand tap={tap} />
+            </g>
+          )}
         </g>
       )}
-      {thumbs > 0.01 && (
-        <g transform={`translate(960 ${430 + Math.sin(t * 3) * 8}) rotate(${Math.sin(t * 4) * 5}) scale(${thumbs * (1 - ramp(t, HONKEND.end + 0.2, HONKEND.end + 0.5)) * 1.5})`}>
-          <ThumbsUp />
-        </g>
-      )}
-      <Burst x={960} y={380} t={t} at={THUMBS} s={2} />
+      <Burst x={1150} y={330} t={t} at={THUMBS + 0.15} s={2.2} />
       <Word x={960} y={130} s={pop(t, CTA.start, 0.4) * (1 - ramp(t, COMMENTS - 0.3, COMMENTS - 0.1))} text="Thankful for...?" size={84} color="#ff8fa8" rot={-3} />
-      <Word x={960} y={130} s={pop(t, COMMENTS, 0.4) * (1 - ramp(t, THUMBS - 0.4, THUMBS - 0.2))} text="Comment below!" size={84} color="#7fd3ff" rot={-3} />
-      <Word x={960} y={130} s={pop(t, THUMBS, 0.4) * (1 - ramp(t, HONKEND.start - 0.3, HONKEND.start - 0.1))} text="Thumbs up!" size={92} color="#7ed957" rot={-3} />
+      <Word x={960} y={130} s={pop(t, COMMENTS, 0.4) * (1 - ramp(t, HONKEND.start - 0.3, HONKEND.start - 0.1))} text="Please subscribe!" size={92} color="#ff5c5c" rot={-3} />
       <Word x={1420} y={330} s={pop(t, HONKEND.start, 0.3)} text="HONK! HONK!" size={100} color="#ffd23f" rot={6} />
     </Panel>
   );
@@ -1150,9 +1155,9 @@ export const S14_CUES: Cue[] = [
   c(CTA.start - 0.15, "swipe", 0.5, 0.6),
   c(CTA.start, "pop"),
   c(COMMENTS - 0.1, "pop"),
-  c(COMMENTS + 0.3, "typing", 1.2, 0.4),
-  c(THUMBS - 0.1, "pop"),
-  c(THUMBS, "ding"),
+  c(THUMBS, "click"),
+  c(THUMBS + 0.15, "ding"),
+  c(THUMBS + 0.3, "notification", 1.2, 0.6),
   c(BIGHONK, "boing", 0.6, 0.4),
   c(THE_END.start - 0.15, "whoosh-soft", 0.8, 0.5),
   c(THE_END.start, "heavenly-shimmer", 3, 0.7),

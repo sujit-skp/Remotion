@@ -5,7 +5,7 @@ import { ol } from "../cast";
 import { Cue, c, each, v } from "../cues";
 import { BED, Bedroom, GoldPile, Mansion } from "../interiors";
 import { Burst, Coin, GoldenEgg, Hearts, Question, Thought, Twinkles, Word, Zzz } from "../props";
-import { Actors, Cam, Opts, camAt, drift, stage, useView, walker } from "../stage";
+import { Actors, Cam, Layer, Opts, camAt, drift, stage, useView, walker } from "../stage";
 import { FONT, G, Pt, bump, clamp01, easeOut, hold, mix, pop, qbez, ramp, track, window4 } from "../theme";
 import { L, Name, W } from "../timing";
 import { BarnInside, FARM_S, Farm, NEST, NestBack, NestFront, SKY } from "../world";
@@ -696,38 +696,6 @@ const BarnShot: React.FC<SceneProps> = ({ t }) => {
           {/* warm lantern light */}
           <circle cx={lampScreenAt[0]} cy={lampScreenAt[1]} r={330} fill="url(#s10Glow)" opacity={0.42} style={{ mixBlendMode: "screen" }} />
 
-          {/* memories of the good things Goldie gave him */}
-          {memSpots.map(([x, y], i) => (
-            <g key={i} filter="url(#s10Sepia)" opacity={0.95}>
-              <Thought x={x} y={y} s={memS(i)} w={300} h={230} tx={eyes[0][0] + 40} ty={headY - 80}>
-                {i === 0 && (
-                  <g transform="translate(0 50)">
-                    <GoldenEgg s={1.3} rays={0.4} t={t} />
-                  </g>
-                )}
-                {i === 1 && (
-                  <g transform="scale(0.7)">
-                    <MemRoof />
-                  </g>
-                )}
-                {i === 2 && (
-                  <g transform="scale(0.75)">
-                    <MemFood />
-                  </g>
-                )}
-                {i === 3 && <MemBoots t={t} />}
-              </Thought>
-            </g>
-          ))}
-          <Hearts x={eyes[0][0] + 20} y={headY - 120} t={t} on={window4(t, MEMS[1], MEMS[1] + 0.5, MEM.end - 0.4, MEM.end)} />
-          {/* "Maybe Henry was right…" */}
-          <g filter="url(#s10Sepia)">
-            <Thought x={j.x + 300} y={300} s={window4(t, HENRY.start - 0.1, HENRY.start + 0.3, STEP + 0.4, STEP + 0.8)} w={260} h={250} tx={j.x + 60} ty={headY - 70}>
-              <g transform="translate(0 100)">
-                <Actors list={stage(t, [["HENRY", 0, 0, { s: 0.36, face: -1, armR: 150 + Math.sin(t * 8) * 15, elbowR: 20, expr: "smile", shadow: false, auto: false }]])} t={t} />
-              </g>
-            </Thought>
-          </g>
           {/* the gold daydream returns, bigger than ever */}
           <Thought x={1080} y={300} s={goldS} w={420} h={300} tx={eyes[1][0] + 30} ty={headY - 80}>
             <circle r={150} fill="url(#s10Gold)" opacity={0.8} />
@@ -882,7 +850,43 @@ const BarnShot: React.FC<SceneProps> = ({ t }) => {
         </g>
       }
       overlay={
-        <rect x={-200} y={-200} width={2320} height={1480} fill="url(#s10Vig)" opacity={vig} />
+        <>
+          <rect x={-200} y={-200} width={2320} height={1480} fill="url(#s10Vig)" opacity={vig} />
+          <Layer cam={cam} p={1}>
+          {/* memories of the good things Goldie gave him — full colour, drawn above the night darkening */}
+          {memSpots.map(([x, y], i) => (
+            <g key={i}>
+              <Thought x={x} y={y} s={memS(i)} w={300} h={230} tx={eyes[0][0] + 40} ty={headY - 80}>
+                {i === 0 && (
+                  <g transform="translate(0 50)">
+                    <GoldenEgg s={1.3} rays={0.4} t={t} />
+                  </g>
+                )}
+                {i === 1 && (
+                  <g transform="scale(0.7)">
+                    <MemRoof />
+                  </g>
+                )}
+                {i === 2 && (
+                  <g transform="scale(0.75)">
+                    <MemFood />
+                  </g>
+                )}
+                {i === 3 && <MemBoots t={t} />}
+              </Thought>
+            </g>
+          ))}
+          <Hearts x={eyes[0][0] + 20} y={headY - 120} t={t} on={window4(t, MEMS[1], MEMS[1] + 0.5, MEM.end - 0.4, MEM.end)} />
+          {/* "Maybe Henry was right…" */}
+          <g>
+            <Thought x={j.x + 300} y={470} s={window4(t, HENRY.start - 0.1, HENRY.start + 0.3, STEP + 0.4, STEP + 0.8)} w={260} h={250} tx={j.x + 60} ty={headY - 70}>
+              <g transform="translate(0 100)">
+                <Actors list={stage(t, [["HENRY", 0, 0, { s: 0.36, face: -1, armR: 150 + Math.sin(t * 8) * 15, elbowR: 20, expr: "smile", shadow: false, auto: false }]])} t={t} />
+              </g>
+            </Thought>
+          </g>
+          </Layer>
+        </>
       }
     />
   );

@@ -551,7 +551,7 @@ export interface PersonLook {
 }
 export type PersonName = "HENRY" | "GOLDSMITH" | "EMMA" | "NOAH" | "LILY";
 export const LOOKS: Record<PersonName, PersonLook> = {
-  HENRY: { skin: "#f2c2a0", hair: "#f4f1ea", hairStyle: "white-wisps", beard: "white-full", top: "#e9e2d0", bottom: "#7a8a5a", outfit: "vest-trousers", extra: "#a8643f", shoes: "#6b4a32", glasses: true, belly: 0.3 },
+  HENRY: { skin: "#f2c2a0", hair: "#f4f1ea", hairStyle: "white-wisps", beard: "white-full", top: "#f4ecd8", bottom: "#8a6142", outfit: "vest-trousers", extra: "#4f9a6a", shoes: "#5a3a22", glasses: true, belly: 0.3 },
   GOLDSMITH: { skin: "#e7b38e", hair: "#8a8a92", hairStyle: "bald-sides", beard: "mustache", top: "#f7f0e2", bottom: "#4f4a6a", outfit: "apron", extra: "#6a5acd", shoes: "#3f2f28", glasses: true, belly: 0.7 },
   EMMA: { skin: "#f7cba8", hair: "#7a3b1e", hairStyle: "ponytail", top: "#ff8fa8", bottom: "#ff8fa8", outfit: "dress", extra: "#e8473c", shoes: "#e8473c", kid: true },
   NOAH: { skin: "#c98e66", hair: "#2e1f18", hairStyle: "cap", top: "#5fb3e8", bottom: "#4a5a7a", outfit: "tee-shorts", extra: "#ffb02e", shoes: "#ffffff", kid: true },
@@ -616,9 +616,22 @@ export const Person: React.FC<{ readonly t: number; readonly p: Pose; readonly l
         {L.outfit === "dress" && <path d={`M${-bw - 14} ${hipY + 4} Q0 ${hipY + 18} ${bw + 14} ${hipY + 4}`} stroke="#ffffff" strokeWidth={5} fill="none" opacity={0.7} />}
         {L.outfit === "vest-trousers" && (
           <>
-            <path d={`M${-bw + 2} ${shY - 6} L-14 ${hipY - 10} L${-bw - 2} ${hipY - 10}Z M${bw - 2} ${shY - 6} L14 ${hipY - 10} L${bw + 2} ${hipY - 10}Z`} fill={L.extra} {...ol(L.extra)} />
-            <circle cx={-22} cy={mid} r={4} fill="#f2d07a" />
-            <circle cx={-22} cy={mid + 26} r={4} fill="#f2d07a" />
+            {/* a proper buttoned waistcoat over the shirt: one piece with a V-neck, pockets and buttons */}
+            <path
+              d={`M${-bw} ${shY - 4} L-30 ${shY - 10} L0 ${mid - 12} L30 ${shY - 10} L${bw} ${shY - 4} Q${bw + 10} ${mid} ${bw + 4} ${hipY + 8} L6 ${hipY + 16} L0 ${hipY + 6} L-6 ${hipY + 16} L${-bw - 4} ${hipY + 8} Q${-bw - 10} ${mid} ${-bw} ${shY - 4}Z`}
+              fill={L.extra}
+              {...ol(L.extra)}
+            />
+            <path d={`M0 ${mid - 12} L0 ${hipY + 6}`} stroke={deeper(L.extra)} strokeWidth={2.4} />
+            {[0, 1, 2].map((k) => (
+              <circle key={k} cx={-9} cy={mid + 4 + k * 26} r={4.5} fill="#f2d07a" {...ol("#f2d07a", 1.4)} />
+            ))}
+            <path d={`M${-bw + 18} ${mid + 34} l26 0 M${bw - 44} ${mid + 34} l26 0`} stroke={deeper(L.extra)} strokeWidth={3} strokeLinecap="round" />
+            {/* shirt collar */}
+            <path d={`M-30 ${shY - 10} L-6 ${shY + 8} L-2 ${shY - 14}Z M30 ${shY - 10} L6 ${shY + 8} L2 ${shY - 14}Z`} fill={L.top} {...ol(L.top)} />
+            {/* belt with a buckle */}
+            <rect x={-bw - 4} y={hipY + 12} width={2 * bw + 8} height={14} rx={4} fill="#5a3a22" {...ol("#5a3a22", 1.6)} />
+            <rect x={-12} y={hipY + 10} width={24} height={18} rx={3} fill="none" stroke="#e8c45a" strokeWidth={3.5} />
           </>
         )}
         {L.outfit === "apron" && (

@@ -5,7 +5,7 @@ import { Cue, c, v } from "../cues";
 import { GoldPile } from "../interiors";
 import { Burst, Coin, Dust, GoldenEgg, Hearts, NameTag, Thought, Twinkles, Word } from "../props";
 import { Actors, Cam, camAt, drift, stage, walker } from "../stage";
-import { FONT, clamp01, easeOut, hold, pop, qbez, ramp, window4 } from "../theme";
+import { FONT, clamp01, easeOut, hold, pop, qbez, ramp } from "../theme";
 import { L, W } from "../timing";
 import { AppleTree, Bench, HenryCottage, Outdoor, SKY, skyAt } from "../world";
 import { SceneProps } from "./S1Hook";
@@ -61,24 +61,6 @@ const Apple: React.FC<{ readonly s?: number }> = ({ s = 1 }) => (
 );
 
 // A speech balloon with wrapped lines (origin at the tail tip; the balloon sits above)
-const Balloon: React.FC<{ readonly x: number; readonly y: number; readonly s: number; readonly lines: string[]; readonly o?: number }> = ({ x, y, s, lines, o = 1 }) => {
-  if (s <= 0.01 || o <= 0.01) return null;
-  const w = Math.max(...lines.map((l) => l.length)) * 23 + 70;
-  const h = lines.length * 54 + 40;
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`} opacity={o}>
-      <path d={`M0 0 L-30 -70 L30 -70Z`} fill="#ffffff" {...ol("#ffffff", 3)} />
-      <rect x={-w / 2} y={-70 - h} width={w} height={h} rx={34} fill="#ffffff" {...ol("#ffffff", 3)} />
-      <path d="M-30 -72 L30 -72" stroke="#ffffff" strokeWidth={8} />
-      {lines.map((l, i) => (
-        <text key={i} x={0} y={-70 - h + 62 + i * 54} textAnchor="middle" fontFamily={FONT} fontWeight={800} fontSize={42} fill="#5a6a8a">
-          {l}
-        </text>
-      ))}
-    </g>
-  );
-};
-
 // Soft clouds that drift over the sun while Henry speaks (screen space)
 const DimClouds: React.FC<{ readonly t: number; readonly on: number }> = ({ t, on }) =>
   on <= 0.01 ? null : (
@@ -331,13 +313,18 @@ const TreeShot: React.FC<SceneProps> = ({ t }) => {
 };
 
 // ---------------------------------------------------------------- the walk home, Henry's words following him
+// The three thought clouds of the walk home: [x offset from Jack, y, width, text] — side by side, never overlapping
+const ECHO: [number, number, number, string][] = [
+  [-460, 410, 470, "Wanting everything…"],
+  [70, 370, 340, "…all at once…"],
+  [590, 410, 500, "…can lose everything!"],
+];
 const HomeShot: React.FC<SceneProps> = ({ t }) => {
   const j = walker(t, [
     [WALK_HOME, 3200],
     [HOME.end + 1, 4300],
   ]);
   const cam = drift({ x: j.x + 80, y: 640, z: 1.2 }, t, 0.6);
-  const words = window4(t, W(115, "words") - 0.6, W(115, "words") - 0.2, HOME.end + 0.2, HOME.end + 0.7);
   const cast = stage(t, [
     [
       "JACK",
@@ -368,23 +355,18 @@ const HomeShot: React.FC<SceneProps> = ({ t }) => {
       children={<Actors list={cast} t={t} />}
       front={
         <g>
-          <Balloon
-            x={j.x - 120 + Math.sin(t * 1.6) * 10}
-            y={500 + Math.sin(t * 2.2) * 8}
-            s={0.75 + words * 0.2}
-            o={words * (0.55 + 0.45 * (1 - ramp(t, W(115, "mind"), HOME.end + 0.4)))}
-            lines={["Sometimes, wanting everything", "at once can make you", "lose everything."]}
-          />
-          {[0, 1].map((i) => (
-            <Balloon
-              key={i}
-              x={j.x - 300 - i * 200}
-              y={480 - i * 30}
-              s={0.55 - i * 0.1}
-              o={words * (0.3 - i * 0.12) * (0.6 + 0.4 * Math.sin(t * 3 + i))}
-              lines={i ? ["…lose everything."] : ["…wanting everything…"]}
-            />
-          ))}
+          {/* Henry's words running through Jack's head: three solid thought clouds side by side, popping in one after another */}
+          {ECHO.map(([dx, dy, w, text], i) => {
+            const at = W(115, "words") - 0.4 + i * 0.6;
+            const sc = pop(t, at, 0.45) * (1 - ramp(t, HOME.end + 0.2, HOME.end + 0.6));
+            return (
+              <Thought key={i} x={j.x + dx} y={dy + Math.sin(t * 2 + i) * 6} s={sc} w={w} h={150} tx={j.x + 20} ty={560}>
+                <text y={16} textAnchor="middle" fontFamily={FONT} fontWeight={800} fontSize={44} fill={i === 2 ? "#e8634a" : "#5a6a8a"}>
+                  {text}
+                </text>
+              </Thought>
+            );
+          })}
         </g>
       }
     />

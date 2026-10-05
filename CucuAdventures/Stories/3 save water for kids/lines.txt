@@ -1,0 +1,369 @@
+id | section | speaker (style) | start-end | text   — from voiceover.json
+0 | 1 | NARRATOR (whispering) | 0.60-5.53 | Shhh... listen. Drip... drip... drip.
+1 | 1 | NARRATOR (excited) | 5.79-11.88 | What if one morning you turned on the tap, and nothing came out? Not even one tiny drop!
+2 | 1 | MAX (terrified) | 12.22-12.65 | Uh-oh!
+3 | 1 | EMMA (-) | 12.99-14.52 | Where did all the water go?
+4 | 1 | NARRATOR (cheerful) | 14.86-23.40 | Come on an amazing adventure with Max, Emma, and a very important little water drop. This is... The Last Drop!
+5 | 2 | NARRATOR (friendly) | 24.40-30.95 | Once upon a time, in a bright and cheerful little town called Sunnyville, there lived two best friends named Max and Emma.
+6 | 2 | NARRATOR (friendly) | 31.21-38.96 | Max was ten years old, and Emma was eight. And there was one thing they both loved more than anything else in the whole wide world...
+7 | 2 | MAX (excited) | 39.30-40.01 | Water!
+8 | 2 | EMMA (-) | 40.35-40.92 | Water!
+9 | 2 | NARRATOR (cheerful) | 41.26-47.59 | Not drinking water. Well, not exactly. They loved playing with it!
+10 | 2 | NARRATOR (friendly) | 47.85-56.06 | On hot summer mornings, Max would turn on the garden hose and make a giant muddy river, with mud pies, mud castles, and one very muddy puppy.
+11 | 2 | MAX (excited) | 56.40-59.91 | Look, Emma! The Mighty Mud River!
+12 | 2 | NARRATOR (friendly) | 60.25-63.48 | And Emma loved taking very, very long showers.
+13 | 2 | EMMA (-) | 63.82-66.65 | La la la! La la laaa!
+14 | 2 | NARRATOR (cheerful) | 66.99-75.30 | Sometimes she would sing one song, then another, and then another. And sometimes she would forget that she was even taking a shower at all!
+15 | 2 | MOM (-) | 75.64-78.27 | Emma! Are you still in there?
+16 | 2 | EMMA (-) | 78.61-79.78 | Yes, Mom!
+17 | 2 | MOM (-) | 80.12-80.79 | Why?
+18 | 2 | EMMA (-) | 81.13-82.05 | I'm thinking!
+19 | 2 | MOM (-) | 82.39-83.38 | About what?
+20 | 2 | EMMA (-) | 83.72-84.53 | I don't know!
+21 | 2 | NARRATOR (cheerful) | 84.86-94.26 | Max wasn't much better. When he brushed his teeth, he left the tap running the whole time. Shhhhhhhh!
+22 | 2 | NARRATOR (friendly) | 94.52-99.42 | The water rushed down the sink, gurgle, gurgle, gurgle, all the way down the drain.
+23 | 2 | DAD (-) | 99.76-102.10 | Max, turn off the tap while you're brushing.
+24 | 2 | MAX (cheerful) | 102.44-103.14 | I will!
+25 | 2 | NARRATOR (cheerful) | 103.48-110.50 | His dad had told him hundreds of times, and Max always answered, I will! But then... he would forget.
+26 | 2 | NARRATOR (friendly) | 110.76-116.38 | Do you ever forget to turn off the tap? Let's find out why every single drop matters.
+27 | 3 | NARRATOR (friendly) | 117.38-120.87 | Then, one Monday morning, something very strange happened.
+28 | 3 | NARRATOR (friendly) | 121.13-127.24 | Max woke up, yawned a giant yawn, and shuffled to the bathroom. He turned on the tap.
+29 | 3 | NARRATOR (whispering) | 127.50-128.34 | Nothing.
+30 | 3 | NARRATOR (friendly) | 128.60-135.77 | He turned it again. Nothing. He turned it all the way. Still nothing!
+31 | 3 | NARRATOR (friendly) | 136.03-137.53 | Max stared at the tap.
+32 | 3 | MAX (terrified) | 137.87-139.54 | Uh-oh. Emma!
+33 | 3 | NARRATOR (friendly) | 139.88-142.54 | Emma came running in her fluffy bunny slippers.
+34 | 3 | EMMA (-) | 142.88-143.23 | What?
+35 | 3 | MAX (excited) | 143.57-144.97 | There's no water!
+36 | 3 | NARRATOR (cheerful) | 145.31-151.62 | Emma looked at the tap. Then she looked at Max. Then she looked at the tap again.
+37 | 3 | EMMA (-) | 151.97-153.79 | Maybe the water is sleeping.
+38 | 3 | MAX (-) | 154.13-155.27 | Water doesn't sleep.
+39 | 3 | EMMA (whispering) | 155.61-156.39 | Are you sure?
+40 | 3 | NARRATOR (whispering) | 156.73-167.00 | Suddenly, they heard something. Drip. They froze. Drip. And then... drip.
+41 | 3 | NARRATOR (friendly) | 167.26-173.26 | A tiny drop of water rolled to the end of the tap, wobbled, and fell into the sink. Plop!
+42 | 3 | NARRATOR (friendly) | 173.52-175.24 | Emma's eyes became huge.
+43 | 3 | EMMA (whispering) | 175.58-176.22 | Max...
+44 | 3 | MAX (-) | 176.56-177.04 | What?
+45 | 3 | EMMA (whispering) | 177.38-179.52 | I think the water is disappearing!
+46 | 4 | NARRATOR (friendly) | 180.52-187.00 | Max and Emma ran downstairs. Their mother was standing in the kitchen, holding an empty glass.
+47 | 4 | MAX (excited) | 187.34-188.00 | Mom!
+48 | 4 | NARRATOR (cheerful) | 188.34-191.70 | Their father came rushing in, still wearing only one sock.
+49 | 4 | DAD (excited) | 192.04-193.08 | What happened?
+50 | 4 | EMMA (-) | 193.42-194.57 | There's no water!
+51 | 4 | NARRATOR (friendly) | 194.91-207.75 | Dad walked over to the kitchen tap and turned it on. Nothing. He checked the bathroom. Nothing. He checked the garden hose. Nothing at all!
+52 | 4 | NARRATOR (friendly) | 208.01-214.85 | Then he went outside, to the big blue water tank behind the house. He climbed the ladder and peeked inside.
+53 | 4 | NARRATOR (whispering) | 215.11-220.86 | The tank was almost empty. Only a tiny puddle was left at the very bottom.
+54 | 4 | MOM (-) | 221.20-223.11 | But yesterday the tank was full!
+55 | 4 | DAD (-) | 223.45-224.84 | That doesn't make sense.
+56 | 4 | NARRATOR (excited) | 225.18-228.25 | Just then, their neighbour came running down the street.
+57 | 4 | LADY (excited) | 228.59-230.73 | There's no water at my house either!
+58 | 4 | GRANDPA (shouting) | 231.07-231.91 | None at mine!
+59 | 4 | BOY (excited) | 232.25-234.02 | There's no water in the park!
+60 | 4 | NARRATOR (friendly) | 234.36-244.16 | Everyone began talking at once. Sunnyville had a problem. A big problem! And no one knew where the water had gone.
+61 | 5 | NARRATOR (friendly) | 245.16-253.57 | Then Emma noticed something. On the ground near the empty tank was a strange little trail. It looked like wet footprints!
+62 | 5 | NARRATOR (whispering) | 253.84-260.44 | But they weren't human footprints. They were tiny, and round, almost like water drops.
+63 | 5 | NARRATOR (cheerful) | 260.70-267.51 | Emma followed them. Let's count them together! One... two... three... four!
+64 | 5 | NARRATOR (friendly) | 267.77-272.61 | The footprints disappeared behind a bush. Emma moved the leaves aside.
+65 | 5 | EMMA (excited) | 272.95-274.87 | Max! Look!
+66 | 5 | NARRATOR (friendly) | 275.21-282.51 | Behind the bush was a tiny blue door, no bigger than a lunchbox. And written across it were five glowing words.
+67 | 5 | NARRATOR (whispering) | 282.77-284.80 | Only those who care may enter.
+68 | 5 | MAX (-) | 285.14-285.94 | That's weird.
+69 | 5 | EMMA (excited) | 286.28-287.21 | That's awesome!
+70 | 5 | NARRATOR (excited) | 287.55-295.50 | She opened the door. Whoosh! A powerful blue wind rushed out and pulled the two children inside!
+71 | 5 | KIDS (terrified) | 295.84-296.43 | Aaaaaah!
+72 | 5 | NARRATOR (excited) | 296.77-305.09 | They were falling, down, down, down, through a giant tunnel made completely of water! They spun around like leaves in a storm.
+73 | 5 | MAX (shouting) | 305.43-305.99 | Emma!
+74 | 5 | EMMA (-) | 306.33-306.98 | Max!
+75 | 5 | MAX (shouting) | 307.32-308.39 | Where are we going?
+76 | 5 | EMMA (-) | 308.73-309.54 | I don't know!
+77 | 5 | NARRATOR (excited) | 309.88-314.00 | Then... boom! They landed on something soft.
+78 | 6 | NARRATOR (friendly) | 315.00-321.64 | Emma opened her eyes. She was sitting on a giant lily pad, and Max was lying right beside her.
+79 | 6 | NARRATOR (cheerful) | 321.90-328.35 | And floating in front of them was a tiny blue creature, with a round body, sparkling eyes, and little water-drop ears.
+80 | 6 | WALLY (cheerful) | 328.69-331.38 | Finally! You took your time!
+81 | 6 | MAX (-) | 331.72-332.47 | Who are you?
+82 | 6 | WALLY (cheerful) | 332.81-333.76 | I am Wally!
+83 | 6 | MAX (-) | 334.11-334.90 | Wally what?
+84 | 6 | WALLY (excited) | 335.24-336.67 | Wally Water Drop!
+85 | 6 | EMMA (-) | 337.01-338.36 | A talking water drop?
+86 | 6 | WALLY (-) | 338.69-342.35 | A talking, very important water drop, thank you very much!
+87 | 6 | MAX (-) | 342.69-344.49 | Did you take the water from Sunnyville?
+88 | 6 | WALLY (-) | 344.83-345.36 | No.
+89 | 6 | MAX (-) | 345.70-346.63 | Then who did?
+90 | 6 | NARRATOR (whispering) | 346.98-348.87 | Wally's smile disappeared.
+91 | 6 | WALLY (-) | 349.21-350.19 | Nobody.
+92 | 6 | EMMA (-) | 350.53-351.37 | What do you mean?
+93 | 6 | NARRATOR (friendly) | 351.71-360.12 | Wally pointed at a giant screen floating in the sky. On the screen was a picture of Sunnyville. Then the picture changed.
+94 | 6 | NARRATOR (friendly) | 360.38-370.33 | Max saw himself, brushing his teeth with the tap running. Shhhhhh! Then he saw Emma, singing in a very long shower.
+95 | 6 | NARRATOR (friendly) | 370.59-379.50 | Then Max playing with the garden hose, and Emma filling a bucket and leaving it outside to spill. Then their neighbours, and then everyone in Sunnyville.
+96 | 6 | WALLY (sad) | 379.84-382.72 | You didn't lose your water. You wasted it.
+97 | 6 | MAX (-) | 383.06-384.35 | But it was only a little!
+98 | 6 | WALLY (-) | 384.69-386.06 | That's what everyone says.
+99 | 6 | NARRATOR (friendly) | 386.39-394.39 | He snapped his fingers, and the screen changed. One tiny drop appeared. Then another, and another.
+100 | 6 | NARRATOR (excited) | 394.65-400.69 | Soon there were thousands! Millions! Billions of drops!
+101 | 6 | WALLY (-) | 401.04-407.62 | One drop seems tiny. But one drop, plus one drop, plus one drop, can become a river!
+102 | 6 | NARRATOR (cheerful) | 407.96-414.20 | Can you say it with Wally? One drop, plus one drop, plus one drop, makes a river!
+103 | 6 | EMMA (-) | 414.54-416.61 | So what happened to all that water?
+104 | 6 | NARRATOR (friendly) | 416.95-419.60 | Wally pointed toward a huge mountain far away.
+105 | 6 | WALLY (-) | 419.94-422.38 | The water is trapped in the Land of Lost Drops.
+106 | 6 | MAX (-) | 422.73-423.73 | Can we get it back?
+107 | 6 | WALLY (-) | 424.07-424.82 | Maybe.
+108 | 6 | KIDS (-) | 425.16-425.85 | Maybe?
+109 | 6 | WALLY (-) | 426.19-430.34 | There is only one way. You must find... the Last Drop!
+110 | 7 | NARRATOR (friendly) | 431.34-441.75 | Wally led Max and Emma through the magical water kingdom. They crossed a sparkling river, they climbed a mountain made of ice, and they passed trees whose leaves were shaped like water drops.
+111 | 7 | NARRATOR (friendly) | 442.01-448.13 | At last, they reached a giant gate. Above it were the words: The Land of Lost Drops.
+112 | 7 | NARRATOR (whispering) | 448.39-451.80 | The gate slowly opened. Creeeeak.
+113 | 7 | NARRATOR (friendly) | 452.06-465.77 | Inside was a strange place. There were millions of little water drops everywhere. Some were hiding under rocks, some were trapped inside broken buckets, some were sitting in enormous puddles... and some were simply crying.
+114 | 7 | DROPLET (sad) | 466.11-468.57 | Help me! Please help me!
+115 | 7 | NARRATOR (friendly) | 468.91-472.69 | One tiny drop ran toward Emma, and she picked it up very carefully.
+116 | 7 | EMMA (-) | 473.03-474.12 | What happened to you?
+117 | 7 | DROPLET (-) | 474.46-477.59 | That machine collects all the water that people waste!
+118 | 7 | MAX (-) | 477.93-479.30 | What does it do with the water?
+119 | 7 | MR DRIP (-) | 479.64-480.22 | Nothing!
+120 | 7 | NARRATOR (friendly) | 480.56-492.93 | Everyone turned. Standing beside the machine was a giant purple creature, with enormous ears, a round belly, and a giant curly mustache. Around his neck he wore a sign: Mr. Drip.
+121 | 7 | MAX (whispering) | 493.27-494.25 | He looks silly.
+122 | 7 | MR DRIP (cheerful) | 494.59-495.35 | I heard that!
+123 | 7 | NARRATOR (cheerful) | 495.69-500.30 | Emma giggled. Mr. Drip frowned and twirled his mustache.
+124 | 7 | MR DRIP (-) | 500.64-502.68 | Do you know why I collect wasted water?
+125 | 7 | MAX (-) | 503.02-504.09 | Because you're evil?
+126 | 7 | MR DRIP (-) | 504.43-504.89 | No.
+127 | 7 | EMMA (-) | 505.24-506.42 | Because you're hungry?
+128 | 7 | MR DRIP (-) | 506.76-507.22 | No.
+129 | 7 | MAX (-) | 507.56-508.92 | Because you like buckets?
+130 | 7 | MR DRIP (cheerful) | 509.26-509.76 | Yes!
+131 | 7 | NARRATOR (friendly) | 510.10-518.20 | Mr. Drip pointed proudly at a mountain of buckets. Big buckets, small buckets, red buckets, and spotty buckets!
+132 | 7 | MR DRIP (cheerful) | 518.54-519.65 | I love buckets!
+133 | 7 | NARRATOR (cheerful) | 520.00-523.40 | Everyone stared. Mr. Drip sighed.
+134 | 8 | MR DRIP (-) | 524.40-526.00 | But I didn't steal your water.
+135 | 8 | NARRATOR (friendly) | 526.34-530.32 | He pointed at a huge black cloud, spinning round and round in the sky.
+136 | 8 | MR DRIP (-) | 530.65-535.48 | The people of Sunnyville wasted so much water that the water cycle got all confused!
+137 | 8 | MAX (-) | 535.82-536.87 | The water cycle?
+138 | 8 | WALLY (cheerful) | 537.21-541.12 | Water travels around the Earth again and again! Watch!
+139 | 8 | NARRATOR (friendly) | 541.46-547.96 | The warm sun shines on the rivers and lakes, and tiny bits of water float up into the sky, like invisible steam.
+140 | 8 | NARRATOR (friendly) | 548.22-558.47 | High up in the sky, they cool down and gather together to make clouds. And when the clouds get big and heavy, down comes the rain! Pitter, patter!
+141 | 8 | NARRATOR (friendly) | 558.73-562.80 | The rain fills the rivers and lakes again, and round and round it goes!
+142 | 8 | NARRATOR (cheerful) | 563.06-574.34 | Let's do the water cycle together! Point up, up to the sky! Make a big cloud with your arms! Now wiggle your fingers down, like rain!
+143 | 8 | EMMA (-) | 574.68-576.74 | So water doesn't just disappear?
+144 | 8 | WALLY (cheerful) | 577.08-585.44 | Exactly! But clean water that we can use is precious. When people waste it or make it dirty, there isn't enough for everyone.
+145 | 8 | MAX (-) | 585.78-586.94 | So what do we do?
+146 | 8 | NARRATOR (friendly) | 587.28-591.40 | Mr. Drip pointed toward a distant mountain, sparkling high above the clouds.
+147 | 8 | MR DRIP (-) | 591.74-593.90 | You need to reach the Waterfall of Tomorrow.
+148 | 8 | EMMA (-) | 594.25-594.98 | What's there?
+149 | 8 | MR DRIP (whispering) | 595.32-596.29 | The Last Drop.
+150 | 8 | NARRATOR (friendly) | 596.63-600.98 | Max and Emma looked at each other. Then they started walking.
+151 | 9 | NARRATOR (friendly) | 601.98-611.06 | The first place they reached was a tiny village. The houses were beautiful, but something was wrong. Water was spraying everywhere!
+152 | 9 | NARRATOR (friendly) | 611.32-626.77 | One pipe was leaking. Drip, drip, drip! Another pipe was spraying water right into the street. Shhhhhh! And a tap was running in an empty kitchen, with nobody there at all.
+153 | 9 | MAX (shouting) | 627.11-628.85 | Why isn't anyone turning them off?
+154 | 9 | NARRATOR (friendly) | 629.19-630.81 | A little girl just shrugged.
+155 | 9 | GIRL (-) | 631.15-632.31 | It's only water.
+156 | 9 | NARRATOR (friendly) | 632.65-641.62 | Max stopped. Those words sounded familiar. He had said them many times himself. It's only water.
+157 | 9 | NARRATOR (friendly) | 641.88-646.81 | Wally looked at him. Max looked away, and his cheeks turned pink.
+158 | 9 | NARRATOR (friendly) | 647.07-659.46 | Then Emma noticed a tiny flower beside the road. It was wilting, with its head hanging down. She picked up a cup, carefully caught some water from the leaking pipe, and poured it onto the flower.
+159 | 9 | NARRATOR (cheerful) | 659.72-663.24 | Slowly, the flower stood up straight and opened its petals!
+160 | 9 | EMMA (excited) | 663.58-664.01 | Look!
+161 | 9 | EMMA (-) | 664.27-668.85 | Water doesn't belong on the street. It belongs where it's needed.
+162 | 9 | NARRATOR (friendly) | 669.19-677.47 | Max grabbed a big wrench. Clank, clank, clank! He tightened the leaking pipe, and the spraying stopped.
+163 | 9 | NARRATOR (cheerful) | 677.73-690.85 | Everyone cheered! Then another pipe started leaking. Drip! Max ran over. Then another one! Drip! Emma ran there.
+164 | 9 | NARRATOR (friendly) | 691.11-698.19 | Soon everyone in the village was helping. They fixed the leaks, they turned off the taps, and they saved the water.
+165 | 9 | WALLY (cheerful) | 698.53-699.49 | First lesson!
+166 | 9 | MAX (shouting) | 699.83-700.77 | Fix the leak!
+167 | 9 | EMMA (excited) | 701.11-702.21 | Turn off the tap!
+168 | 9 | VILLAGE (shouting) | 702.54-704.08 | Every drop counts!
+169 | 9 | NARRATOR (excited) | 704.42-708.45 | And suddenly, one of the giant black clouds above them turned bright blue!
+170 | 10 | NARRATOR (friendly) | 709.45-718.16 | Their next stop was a strange castle. From outside, they could hear splash, splash, splash! And singing!
+171 | 10 | MONSTER (cheerful) | 718.50-719.73 | La la la la laaa!
+172 | 10 | MAX (-) | 720.07-721.65 | That's definitely a bathroom.
+173 | 10 | NARRATOR (friendly) | 721.99-730.34 | They opened the door. Inside was a giant bathtub, and it was overflowing! Water was spilling all over the floor.
+174 | 10 | NARRATOR (cheerful) | 730.60-735.79 | And sitting inside the tub was a huge, green, furry monster, wearing a rubber duck hat!
+175 | 10 | MONSTER (excited) | 736.13-739.00 | Welcome! Welcome, little friends!
+176 | 10 | MAX (excited) | 739.34-741.32 | Your bathtub is overflowing!
+177 | 10 | NARRATOR (friendly) | 741.66-743.18 | The monster looked down.
+178 | 10 | MONSTER (-) | 743.52-746.85 | Oh. I was waiting for the water to get warmer.
+179 | 10 | EMMA (-) | 747.19-749.06 | You could turn it off while you wait!
+180 | 10 | MONSTER (-) | 749.40-750.02 | I could?
+181 | 10 | KIDS (-) | 750.36-751.06 | Yes!
+182 | 10 | NARRATOR (friendly) | 751.40-757.10 | He turned the tap off. Squeak! And then... silence.
+183 | 10 | MONSTER (cheerful) | 757.44-758.33 | That's easy!
+184 | 10 | MAX (-) | 758.67-761.18 | And you don't need a giant bath every single time.
+185 | 10 | MONSTER (sad) | 761.52-762.78 | But I love bubbles!
+186 | 10 | WALLY (cheerful) | 763.12-764.59 | You can still have bubbles!
+187 | 10 | EMMA (-) | 764.92-766.44 | Just don't waste water.
+188 | 10 | NARRATOR (friendly) | 766.78-775.37 | The monster thought about it. He thought very, very hard. Hmmmm. Then he grabbed a small bucket.
+189 | 10 | MONSTER (excited) | 775.71-776.68 | I'll use this!
+190 | 10 | NARRATOR (friendly) | 777.02-781.99 | He filled it carefully, just enough for a bubbly wash, and the bathroom floor stopped flooding.
+191 | 10 | NARRATOR (cheerful) | 782.25-784.21 | The monster jumped out of the tub.
+192 | 10 | MONSTER (excited) | 784.55-785.63 | I saved water!
+193 | 10 | MAX (cheerful) | 785.97-786.92 | Great job!
+194 | 10 | MONSTER (excited) | 787.26-790.03 | Thank you! Come here, little friend!
+195 | 10 | NARRATOR (cheerful) | 790.37-795.11 | The monster gave Max a big, happy hug... a bit too big, and a bit too happy.
+196 | 10 | MAX (-) | 795.45-795.85 | Oooof!
+197 | 10 | NARRATOR (cheerful) | 796.19-797.37 | Everyone laughed!
+198 | 11 | NARRATOR (friendly) | 798.37-800.62 | Next came a very strange challenge.
+199 | 11 | WALLY (excited) | 800.96-802.94 | It's time for the Toothbrush Race!
+200 | 11 | MAX (-) | 803.28-803.91 | The what?
+201 | 11 | NARRATOR (cheerful) | 804.25-813.28 | A giant toothbrush appeared. Then another, and another! Two shiny sinks popped up, with taps as tall as lamp posts.
+202 | 11 | EMMA (-) | 813.62-815.08 | This is ridiculous!
+203 | 11 | WALLY (cheerful) | 815.41-816.13 | Ready?
+204 | 11 | KIDS (-) | 816.47-817.27 | Ready!
+205 | 11 | NARRATOR (cheerful) | 817.61-821.56 | Count down with Wally! Three... two... one...
+206 | 11 | WALLY (shouting) | 821.90-822.45 | Go!
+207 | 11 | NARRATOR (friendly) | 822.79-831.61 | Max started brushing, scrub, scrub, scrub! But his tap was running. Shhhhhhh!
+208 | 11 | EMMA (excited) | 831.95-832.60 | Max!
+209 | 11 | MAX (-) | 832.94-833.42 | What?
+210 | 11 | EMMA (excited) | 833.76-834.63 | Turn it off!
+211 | 11 | NARRATOR (friendly) | 834.97-838.24 | Max looked at the water, splashing away down the drain.
+212 | 11 | MAX (-) | 838.58-839.10 | Oh!
+213 | 11 | NARRATOR (friendly) | 839.44-844.07 | He turned it off and kept on brushing. But Emma finished first!
+214 | 11 | EMMA (excited) | 844.41-845.03 | I win!
+215 | 11 | MAX (-) | 845.37-846.40 | That wasn't fair!
+216 | 11 | EMMA (-) | 846.75-848.88 | You forgot the most important rule!
+217 | 11 | MAX (-) | 849.22-850.01 | What rule?
+218 | 11 | EMMA (-) | 850.35-852.40 | Turn off the tap while you brush!
+219 | 11 | WALLY (cheerful) | 852.74-857.68 | Exactly! A running tap can waste a whole bucket of water while you brush.
+220 | 11 | NARRATOR (friendly) | 858.02-860.97 | Max grinned, and held up his toothbrush like a sword.
+221 | 11 | MAX (cheerful) | 861.31-865.39 | Fine! From now on, the tap sleeps while I brush!
+222 | 11 | NARRATOR (cheerful) | 865.73-873.39 | Everyone laughed. Will your tap sleep while you brush tonight? Shhh... sleepy tap!
+223 | 12 | NARRATOR (friendly) | 874.39-882.54 | The children kept going, and soon they reached a beautiful garden. Flowers covered the ground: red, yellow, pink and purple!
+224 | 12 | NARRATOR (cheerful) | 882.80-890.39 | Can you name the colours with me? Red! Yellow! Pink! Purple!
+225 | 12 | NARRATOR (sad) | 890.65-892.57 | But all the flowers were drooping.
+226 | 12 | EMMA (sad) | 892.91-894.02 | They need water.
+227 | 12 | NARRATOR (friendly) | 894.36-899.67 | She picked up a giant hose. It was so big, it wiggled like a snake!
+228 | 12 | WALLY (excited) | 900.01-900.59 | Wait!
+229 | 12 | EMMA (-) | 900.92-901.34 | Why?
+230 | 12 | WALLY (-) | 901.68-903.46 | Do you really need the giant hose?
+231 | 12 | NARRATOR (friendly) | 903.80-908.83 | Emma looked around, and saw a small watering can. She picked it up.
+232 | 12 | EMMA (-) | 909.17-910.18 | This is enough.
+233 | 12 | NARRATOR (friendly) | 910.52-916.51 | She watered the flowers carefully. Not too much, not too little, just enough.
+234 | 12 | NARRATOR (cheerful) | 916.77-921.35 | One by one, the flowers lifted their heads... and one flower even sneezed!
+235 | 12 | FLOWER (-) | 921.69-923.11 | Ah... ah... achoo!
+236 | 12 | MAX (excited) | 923.45-925.18 | That flower just sneezed!
+237 | 12 | EMMA (-) | 925.52-928.86 | Oops! That one got too much water!
+238 | 12 | NARRATOR (cheerful) | 929.20-932.12 | The flower shook its petals and sprinkled everyone.
+239 | 12 | FLOWER (-) | 932.46-932.99 | Achoo!
+240 | 12 | NARRATOR (cheerful) | 933.33-934.51 | Everyone laughed!
+241 | 12 | WALLY (-) | 934.85-938.69 | Plants need water too. But that doesn't mean we should flood them.
+242 | 12 | EMMA (cheerful) | 939.03-940.63 | Use only what they need!
+243 | 13 | NARRATOR (friendly) | 941.63-949.87 | Finally, Wally brought them to a giant arena. Thousands of water drops were watching, cheering, and waving tiny flags!
+244 | 13 | NARRATOR (excited) | 950.13-955.92 | A giant scoreboard lit up. At the top it said: The Great Water Challenge!
+245 | 13 | MAX (excited) | 956.26-957.66 | What do we have to do?
+246 | 13 | WALLY (cheerful) | 958.00-965.87 | You must save water in five different situations. And you at home can play too! Shout the answer as loud as you can!
+247 | 13 | NARRATOR (cheerful) | 966.21-969.26 | Challenge one! Brushing your teeth!
+248 | 13 | MAX (shouting) | 969.60-970.57 | Turn off the tap!
+249 | 13 | NARRATOR (cheerful) | 970.91-973.35 | Ding! One point!
+250 | 13 | NARRATOR (cheerful) | 973.61-976.67 | Challenge two! A leaking tap!
+251 | 13 | EMMA (excited) | 977.01-977.64 | Fix it!
+252 | 13 | NARRATOR (cheerful) | 977.98-980.45 | Ding! Two points!
+253 | 13 | NARRATOR (cheerful) | 980.71-984.41 | Challenge three! A long, long shower!
+254 | 13 | MAX (shouting) | 984.75-986.21 | Take a shorter shower!
+255 | 13 | NARRATOR (cheerful) | 986.55-989.04 | Ding! Three points!
+256 | 13 | NARRATOR (cheerful) | 989.30-992.70 | Challenge four! Watering the plants!
+257 | 13 | EMMA (excited) | 993.04-994.99 | Use only what the plants need!
+258 | 13 | NARRATOR (cheerful) | 995.33-997.88 | Ding! Four points!
+259 | 13 | NARRATOR (friendly) | 998.14-1005.53 | Challenge five! A picture appeared. It showed a washing machine with only one little shirt inside.
+260 | 13 | MAX (-) | 1005.87-1007.95 | Hmm. What do we do?
+261 | 13 | WALLY (-) | 1008.29-1008.78 | Think!
+262 | 13 | EMMA (-) | 1009.12-1012.32 | Wait until there are enough clothes for a full load!
+263 | 13 | NARRATOR (excited) | 1012.66-1015.77 | Ding! The crowd exploded!
+264 | 13 | CROWD (shouting) | 1016.11-1017.26 | Yaaaay!
+265 | 13 | NARRATOR (excited) | 1017.60-1020.19 | The scoreboard flashed: five out of five!
+266 | 13 | NARRATOR (friendly) | 1020.45-1031.20 | Then something amazing happened. The five points floated into the sky and became five giant, shining drops. The drops joined together and formed... a key!
+267 | 13 | WALLY (excited) | 1031.54-1034.06 | This is the key to the Waterfall of Tomorrow!
+268 | 14 | NARRATOR (friendly) | 1035.06-1043.08 | The children climbed the mountain, higher, and higher, and higher. The wind grew stronger, and clouds swirled all around them.
+269 | 14 | NARRATOR (friendly) | 1043.34-1050.10 | At last, they reached the top. There stood a giant crystal waterfall... but there was almost no water.
+270 | 14 | NARRATOR (whispering) | 1050.36-1056.34 | Only one tiny drop remained. It floated in the air, glowing softly.
+271 | 14 | WALLY (whispering) | 1056.68-1057.64 | The Last Drop.
+272 | 14 | NARRATOR (friendly) | 1057.98-1063.39 | Max reached toward it, but before he could touch it... the ground shook! Boom!
+273 | 14 | NARRATOR (excited) | 1063.65-1075.16 | A giant shadow appeared. It was the Waste Monster! He had enormous hands, and every time he moved, water spilled from the broken buckets stuck all over his body.
+274 | 14 | WASTE MONSTER (shouting) | 1075.50-1076.49 | Ha ha ha ha!
+275 | 14 | MAX (shouting) | 1076.83-1077.64 | Who are you?
+276 | 14 | WASTE MONSTER (shouting) | 1077.98-1079.64 | I am the Waste Monster!
+277 | 14 | NARRATOR (friendly) | 1079.98-1085.10 | Emma stepped forward. She was a little bit scared, but very brave.
+278 | 14 | EMMA (-) | 1085.44-1086.78 | Why do you waste water?
+279 | 14 | NARRATOR (friendly) | 1087.12-1090.63 | The monster stopped. He looked confused.
+280 | 14 | WASTE MONSTER (-) | 1090.97-1091.63 | I don't know.
+281 | 14 | EMMA (-) | 1091.97-1092.64 | Then why?
+282 | 14 | WASTE MONSTER (-) | 1092.98-1096.50 | I suppose... because everyone else did.
+283 | 14 | NARRATOR (friendly) | 1096.84-1106.91 | Max thought about that. He remembered his own habits: leaving the tap running, playing with the hose, taking long showers. He looked at Emma.
+284 | 14 | MAX (hopeful) | 1107.25-1108.31 | We can change.
+285 | 14 | WASTE MONSTER (shouting) | 1108.65-1110.85 | You? How?
+286 | 14 | NARRATOR (friendly) | 1111.19-1114.90 | Max turned toward the mountain, took a deep breath, and shouted:
+287 | 14 | MAX (shouting) | 1115.24-1116.54 | By teaching everyone!
+288 | 14 | EMMA (excited) | 1116.88-1117.78 | Families!
+289 | 14 | WALLY (shouting) | 1118.12-1118.90 | Schools!
+290 | 14 | MAX (shouting) | 1119.24-1120.04 | Friends!
+291 | 14 | EMMA (excited) | 1120.38-1121.17 | Neighbours!
+292 | 14 | NARRATOR (excited) | 1121.51-1128.29 | And suddenly, the tiny Last Drop began to glow. Bright blue, then brighter, and brighter!
+293 | 14 | NARRATOR (friendly) | 1128.55-1140.21 | The Waste Monster's buckets began to disappear. Pop, pop, pop! The monster got smaller, and smaller, and smaller, until he wasn't a giant monster at all.
+294 | 14 | NARRATOR (cheerful) | 1140.47-1142.86 | He was a tiny, purple water drop!
+295 | 14 | TINY DROP (-) | 1143.20-1143.90 | What happened?
+296 | 14 | WALLY (cheerful) | 1144.24-1145.41 | You stopped wasting.
+297 | 14 | TINY DROP (cheerful) | 1145.75-1147.08 | I think I like this better!
+298 | 15 | NARRATOR (friendly) | 1148.08-1155.95 | The Last Drop floated up toward the sky. Then... whoosh! A giant stream of water burst from the mountain!
+299 | 15 | NARRATOR (excited) | 1156.21-1164.21 | The rivers filled! The lakes filled! The clouds became big and heavy... and suddenly... rain!
+300 | 15 | NARRATOR (friendly) | 1164.47-1175.42 | Rain fell across the magical kingdom. Then the rain clouds travelled across the sky, all the way to Sunnyville. Drip, drip, drip... and then, whoosh, rain!
+301 | 15 | NARRATOR (cheerful) | 1175.68-1186.17 | Everyone ran outside. Children danced, parents laughed, flowers opened, and the trees sparkled. The empty water tanks began to fill up again!
+302 | 15 | NARRATOR (friendly) | 1186.43-1191.96 | And Max and Emma found themselves back inside their house. Their mother stared at them.
+303 | 15 | MOM (-) | 1192.31-1193.61 | Where have you two been?
+304 | 15 | NARRATOR (cheerful) | 1193.95-1199.81 | Max looked at Emma. Emma looked at Max. Then they both smiled.
+305 | 15 | KIDS (cheerful) | 1200.15-1201.01 | Learning!
+306 | 15 | MOM (-) | 1201.35-1202.38 | Learning what?
+307 | 15 | NARRATOR (friendly) | 1202.72-1213.73 | Max ran to the bathroom. He turned on the tap, and water came out! He filled his cup, and then quickly turned it off. His mother smiled.
+308 | 15 | NARRATOR (friendly) | 1213.99-1219.70 | Emma went to the shower and set a timer. Five minutes. Beep!
+309 | 15 | NARRATOR (friendly) | 1219.96-1229.34 | Max went outside and saw the garden hose. He picked it up, and then he put it away. Instead, he used a small watering can.
+310 | 15 | DAD (-) | 1229.67-1230.88 | What happened to you two?
+311 | 15 | MAX (cheerful) | 1231.22-1232.48 | We discovered something.
+312 | 15 | DAD (-) | 1232.82-1233.36 | What?
+313 | 15 | NARRATOR (friendly) | 1233.70-1235.41 | Max held up one finger.
+314 | 15 | MAX (-) | 1235.76-1237.22 | One drop seems tiny.
+315 | 15 | NARRATOR (friendly) | 1237.56-1238.94 | Emma held up another.
+316 | 15 | EMMA (-) | 1239.28-1241.76 | But one drop, plus one drop...
+317 | 15 | MAX (-) | 1242.10-1243.07 | Plus one drop...
+318 | 15 | KIDS (shouting) | 1243.41-1245.21 | Can make a huge difference!
+319 | 15 | NARRATOR (cheerful) | 1245.55-1247.85 | Their parents smiled the biggest smiles.
+320 | 16 | NARRATOR (friendly) | 1248.85-1255.44 | That night, Max and Emma were getting ready for bed. Emma brushed her teeth, and turned off the tap.
+321 | 16 | MAX (cheerful) | 1255.78-1256.79 | You remembered!
+322 | 16 | EMMA (cheerful) | 1257.13-1258.41 | You remembered too!
+323 | 16 | NARRATOR (whispering) | 1258.75-1263.91 | Suddenly... drip. They both froze. Drip.
+324 | 16 | NARRATOR (friendly) | 1264.17-1271.88 | A tiny blue drop appeared on the bathroom mirror. It had two eyes and a little smile. It was Wally!
+325 | 16 | WALLY (cheerful) | 1272.22-1272.77 | Hi!
+326 | 16 | MAX (excited) | 1273.11-1273.91 | Wally!
+327 | 16 | WALLY (cheerful) | 1274.25-1275.79 | You did a great job today.
+328 | 16 | EMMA (-) | 1276.13-1278.28 | Will the water always be safe now?
+329 | 16 | WALLY (-) | 1278.62-1279.61 | That depends.
+330 | 16 | EMMA (-) | 1279.94-1280.48 | On what?
+331 | 16 | WALLY (-) | 1280.82-1281.85 | On everyone.
+332 | 16 | MAX (-) | 1282.18-1282.91 | Everyone?
+333 | 16 | WALLY (-) | 1283.25-1291.08 | Water belongs to all of us. People, animals, trees, flowers, birds, and everything that lives.
+334 | 16 | EMMA (-) | 1291.42-1292.65 | So what should we do?
+335 | 16 | NARRATOR (friendly) | 1292.99-1303.67 | Wally held up a tiny sign. It said: Save water. Then another sign appeared: Don't waste it. Then another: Keep it clean.
+336 | 16 | NARRATOR (excited) | 1303.93-1307.56 | And finally, the biggest sign of all: Every drop counts!
+337 | 16 | MAX (shouting) | 1307.90-1309.26 | Every drop counts!
+338 | 16 | EMMA (excited) | 1309.60-1311.09 | Every drop counts!
+339 | 16 | WALLY (shouting) | 1311.43-1312.70 | Every drop counts!
+340 | 16 | NARRATOR (excited) | 1313.04-1315.45 | And then the whole town shouted it too!
+341 | 16 | TOWN (shouting) | 1315.79-1317.58 | Every drop counts!
+342 | 17 | NARRATOR (friendly) | 1318.58-1327.99 | The next morning, Sunnyville looked different. Max's school had a brand new rule. Before leaving a classroom... check the tap!
+343 | 17 | NARRATOR (cheerful) | 1328.25-1336.20 | The children started a Water Patrol. Emma became the captain, and Max became the vice-captain, with shiny blue badges!
+344 | 17 | NARRATOR (friendly) | 1336.46-1342.18 | Their job was simple. If they saw water being wasted, they would kindly remind people.
+345 | 17 | EMMA (cheerful) | 1342.52-1343.95 | Please turn off the tap.
+346 | 17 | MAX (cheerful) | 1344.29-1345.51 | Please fix that leak.
+347 | 17 | EMMA (cheerful) | 1345.85-1347.62 | Let's use only what we need.
+348 | 17 | MAX (cheerful) | 1347.96-1349.48 | Let's keep our rivers clean!
+349 | 17 | NARRATOR (friendly) | 1349.83-1358.06 | At first, some children laughed. But then something happened. They started noticing how much water they could save.
+350 | 17 | NARRATOR (friendly) | 1358.32-1374.89 | One child turned off the tap while brushing. Another took shorter showers. Another collected rainwater in a barrel for the garden. Another told his parents about fixing a leaking tap. And another stopped throwing rubbish into the river.
+351 | 17 | NARRATOR (cheerful) | 1375.15-1377.32 | Soon, the whole town joined in!
+352 | 17 | NARRATOR (friendly) | 1377.58-1386.90 | A week later, Sunnyville's water tanks were healthy again. The garden was green, the river was clean, the birds came back, and the flowers were blooming.
+353 | 17 | NARRATOR (cheerful) | 1387.16-1394.72 | In the middle of the town, the mayor put up a giant blue sign. It said: Sunnyville, home of the water-saving kids!
+354 | 17 | NARRATOR (friendly) | 1394.98-1396.92 | Max and Emma stood beneath it.
+355 | 17 | EMMA (-) | 1397.26-1399.08 | Do you think Wally can see us?
+356 | 17 | NARRATOR (friendly) | 1399.42-1409.68 | Max looked up at the sky. A tiny blue cloud floated overhead. Then one little drop fell, right onto Max's nose. Plop!
+357 | 17 | EMMA (excited) | 1410.02-1410.59 | Wally!
+358 | 17 | WALLY (cheerful) | 1410.93-1411.82 | Keep saving!
+359 | 17 | MAX (cheerful) | 1412.16-1412.99 | We will!
+360 | 17 | EMMA (excited) | 1413.33-1414.38 | We promise!
+361 | 17 | NARRATOR (friendly) | 1414.72-1427.08 | Remember, water is not just something that comes from a tap. Water gives life. It grows our food, fills our rivers, helps trees grow, gives animals a home, and helps people live.
+362 | 17 | NARRATOR (friendly) | 1427.34-1439.53 | So whenever you see a running tap, or a leaking pipe, or water being wasted, remember Sunnyville. Remember Max and Emma. And remember the smallest hero of all... the Last Drop.
+363 | 17 | NARRATOR (hopeful) | 1439.79-1444.35 | Because sometimes, the smallest drop can make the biggest difference.
+364 | 17 | NARRATOR (cheerful) | 1444.61-1449.63 | And from that day on, whenever the children of Sunnyville turned off a tap, they smiled and said...
+365 | 17 | EVERYONE (shouting) | 1449.97-1451.80 | Every drop counts!
+366 | 17 | NARRATOR (cheerful) | 1452.14-1462.80 | The End! If you loved this adventure, subscribe to Cucu Adventures for more fun stories. And remember to turn off the tap! Bye bye!
+367 | 17 | WALLY (cheerful) | 1463.14-1465.63 | Bye! Every drop counts!

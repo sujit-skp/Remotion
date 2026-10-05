@@ -1,4 +1,5 @@
 import React from "react";
+import { HideCtx } from "./hide";
 import { BASE, Goose, Jack, LOOKS, Person, Pose, goldieHead } from "./cast";
 import { Pt, blink, bump, clamp01 } from "./theme";
 import { Name, isSpeaking, speakingLine, talk } from "./timing";
@@ -100,7 +101,9 @@ export const stage = (t: number, list: [Name, number, number, Opts?][]): Actor[]
 };
 
 export const ActorView: React.FC<{ readonly a: Actor; readonly t: number }> = ({ a, t }) => {
+  const hidden = React.useContext(HideCtx);
   const p = a.pose;
+  if (hidden) return null;
   const body = a.name === "GOLDIE" ? <Goose t={t} p={p} /> : a.name === "JACK" ? <Jack t={t} p={p} /> : <Person t={t + SEED[a.name]} p={p} look={LOOKS[a.name]} />;
   const wsh = a.name === "GOLDIE" ? 100 : a.name === "EMMA" || a.name === "NOAH" || a.name === "LILY" ? 80 : 110;
   return (

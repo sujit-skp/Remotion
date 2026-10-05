@@ -1,4 +1,5 @@
 import React from "react";
+import { important } from "./hide";
 import { random } from "remotion";
 import { Sparkle } from "../GaneshRace/shapes";
 import { ink } from "../GaneshRaceV2/theme";
@@ -9,7 +10,7 @@ import { FONT, G, Pt, clamp01, ramp } from "./theme";
 export { Burst, Confetti, Dust, WateringCan } from "../RedHen/props";
 
 // ---------------------------------------------------------------- the golden egg (~70 px tall), origin at its bottom
-export const GoldenEgg: React.FC<{ readonly s?: number; readonly glow?: number; readonly rot?: number; readonly t?: number; readonly rays?: number }> = ({ s = 1, glow = 0, rot = 0, t = 0, rays = 0 }) => (
+const GoldenEggArt: React.FC<{ readonly s?: number; readonly glow?: number; readonly rot?: number; readonly t?: number; readonly rays?: number }> = ({ s = 1, glow = 0, rot = 0, t = 0, rays = 0 }) => (
   <g transform={`scale(${s}) rotate(${rot} 0 -35)`}>
     {rays > 0.01 && (
       <g transform={`translate(0 -36) rotate(${t * 20})`} opacity={rays}>
@@ -27,7 +28,7 @@ export const GoldenEgg: React.FC<{ readonly s?: number; readonly glow?: number; 
 );
 
 // Twinkles around something golden
-export const Twinkles: React.FC<{ readonly x: number; readonly y: number; readonly t: number; readonly r?: number; readonly n?: number; readonly s?: number }> = ({ x, y, t, r = 70, n = 4, s = 1 }) =>
+const TwinklesArt: React.FC<{ readonly x: number; readonly y: number; readonly t: number; readonly r?: number; readonly n?: number; readonly s?: number }> = ({ x, y, t, r = 70, n = 4, s = 1 }) =>
   s <= 0.01 ? null : (
     <g>
       {new Array(n).fill(true).map((_, i) => {
@@ -133,14 +134,14 @@ export const Pocket: React.FC<{ readonly s: number }> = ({ s }) =>
   );
 
 // A gold coin, and a bag of coins
-export const Coin: React.FC<{ readonly s?: number; readonly spin?: number }> = ({ s = 1, spin = 0 }) => (
+const CoinArt: React.FC<{ readonly s?: number; readonly spin?: number }> = ({ s = 1, spin = 0 }) => (
   <g transform={`scale(${s * Math.max(0.15, Math.abs(Math.cos(spin)))} ${s})`}>
     <circle r={26} fill={G.gold} {...ol(G.gold, 2.02)} />
     <circle r={17} fill="none" stroke={G.goldDark} strokeWidth={3.5} />
     <path d="M-6 -8 L0 -12 L0 12" stroke={G.goldDark} strokeWidth={4} fill="none" strokeLinecap="round" />
   </g>
 );
-export const CoinBag: React.FC<{ readonly s?: number }> = ({ s = 1 }) => (
+const CoinBagArt: React.FC<{ readonly s?: number }> = ({ s = 1 }) => (
   <g transform={`scale(${s})`}>
     <path d="M-30 -60 Q0 -40 30 -60 L22 -40 Q74 -10 60 40 Q50 70 0 70 Q-50 70 -60 40 Q-74 -10 -22 -40Z" fill="#c9a36a" {...ol("#c9a36a", 2.25)} strokeLinejoin="round" />
     <path d="M-24 -40 Q0 -30 24 -40" stroke="#8b5a2b" strokeWidth={7} />
@@ -150,7 +151,7 @@ export const CoinBag: React.FC<{ readonly s?: number }> = ({ s = 1 }) => (
 );
 
 // Big outlined comic word (e.g. "HONK!", "CLINK!") popping from a point
-export const Word: React.FC<{ readonly x: number; readonly y: number; readonly s: number; readonly text: string; readonly color?: string; readonly size?: number; readonly rot?: number }> = ({
+const WordArt: React.FC<{ readonly x: number; readonly y: number; readonly s: number; readonly text: string; readonly color?: string; readonly size?: number; readonly rot?: number }> = ({
   x,
   y,
   s,
@@ -177,7 +178,7 @@ export const Word: React.FC<{ readonly x: number; readonly y: number; readonly s
   );
 
 // A bouncing pointer arrow (for "Look! There!")
-export const Pointer: React.FC<{ readonly x: number; readonly y: number; readonly t: number; readonly s: number }> = ({ x, y, t, s }) =>
+const PointerArt: React.FC<{ readonly x: number; readonly y: number; readonly t: number; readonly s: number }> = ({ x, y, t, s }) =>
   s <= 0.01 ? null : (
     <g transform={`translate(${x} ${y - Math.abs(Math.sin(t * 6)) * 24}) scale(${s})`}>
       <path d="M0 0 L-44 -56 L-18 -56 L-18 -120 L18 -120 L18 -56 L44 -56Z" fill="#ff5c5c" {...ol("#ff5c5c", 2.7)} strokeLinejoin="round" />
@@ -185,7 +186,7 @@ export const Pointer: React.FC<{ readonly x: number; readonly y: number; readonl
   );
 
 // Little hearts floating up from a point
-export const Hearts: React.FC<{ readonly x: number; readonly y: number; readonly t: number; readonly on: number }> = ({ x, y, t, on }) =>
+const HeartsArt: React.FC<{ readonly x: number; readonly y: number; readonly t: number; readonly on: number }> = ({ x, y, t, on }) =>
   on <= 0.01 ? null : (
     <g opacity={on}>
       {[0, 1, 2].map((i) => {
@@ -201,7 +202,7 @@ export const Hearts: React.FC<{ readonly x: number; readonly y: number; readonly
 export const fadeIO = (t: number, a: number, b: number, fade = 0.25) => clamp01((t - a) / fade) * clamp01((b - t) / fade);
 
 // Character name tag for introductions (thin self-coloured outline)
-export const NameTag: React.FC<{ readonly x: number; readonly y: number; readonly s: number; readonly text: string; readonly color?: string }> = ({ x, y, s, text, color = "#ffe08a" }) => {
+const NameTagArt: React.FC<{ readonly x: number; readonly y: number; readonly s: number; readonly text: string; readonly color?: string }> = ({ x, y, s, text, color = "#ffe08a" }) => {
   if (s <= 0.01) return null;
   const w = text.length * 30 + 64;
   return (
@@ -216,7 +217,7 @@ export const NameTag: React.FC<{ readonly x: number; readonly y: number; readonl
 };
 
 // Thought cloud, with three small puffs trailing down to (tx, ty)
-export const Thought: React.FC<{ readonly x: number; readonly y: number; readonly s: number; readonly w: number; readonly h: number; readonly tx: number; readonly ty: number; readonly children?: React.ReactNode }> = ({
+const ThoughtArt: React.FC<{ readonly x: number; readonly y: number; readonly s: number; readonly w: number; readonly h: number; readonly tx: number; readonly ty: number; readonly children?: React.ReactNode }> = ({
   x,
   y,
   s,
@@ -248,7 +249,7 @@ export const Thought: React.FC<{ readonly x: number; readonly y: number; readonl
 };
 
 // A bouncing question mark
-export const Question: React.FC<{ readonly x: number; readonly y: number; readonly s: number; readonly t: number }> = ({ x, y, s, t }) =>
+const QuestionArt: React.FC<{ readonly x: number; readonly y: number; readonly s: number; readonly t: number }> = ({ x, y, s, t }) =>
   s <= 0.01 ? null : (
     <text x={x} y={y} transform={`rotate(${Math.sin(t * 3) * 8} ${x} ${y})`} textAnchor="middle" fontFamily={FONT} fontWeight={800} fontSize={120 * s} fill="#ffcf3f" stroke={ink("#ffcf3f")} strokeWidth={4} paintOrder="stroke">
       ?
@@ -279,3 +280,14 @@ export const Bucket: React.FC = () => (
   </g>
 );
 
+// Hidden in mask mode (caption placement for the Shorts, see hide.tsx)
+export const GoldenEgg = important(GoldenEggArt);
+export const Twinkles = important(TwinklesArt);
+export const Coin = important(CoinArt);
+export const CoinBag = important(CoinBagArt);
+export const Word = important(WordArt);
+export const Pointer = important(PointerArt);
+export const Hearts = important(HeartsArt);
+export const NameTag = important(NameTagArt);
+export const Thought = important(ThoughtArt);
+export const Question = important(QuestionArt);

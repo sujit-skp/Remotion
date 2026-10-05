@@ -6,6 +6,8 @@ import { S } from "./timing";
 import { KIT_FRAMES, KitPreview } from "./KitPreview";
 import { GooseShort, SHORTS, shortFrames } from "./Shorts";
 import { THUMBS, Thumb } from "./Thumbnails";
+import { PINS, Pin } from "./Pins";
+import { PIN_H, PIN_W } from "../brand/PinFrame";
 
 // Studio entry for this story only:  npx remotion studio src/goose.ts   (the main src/index.ts still lists every video)
 const GoldenGooseW = withWatermark(GoldenGoose);
@@ -48,5 +50,9 @@ export const GooseRoot: React.FC = () => (
     ))}
     {/* Art check: the shared kit (people, sets, props), one set per second */}
     <Composition id="Golden-Goose-Kit" component={KitPreview} durationInFrames={KIT_FRAMES} fps={30} width={1920} height={1080} />
+    {/* Pinterest pins, 2:3, 1000×1500 PNG (no watermark): npx remotion still src/goose.ts Golden-Goose-Pin1 <out.png> --frame=15 */}
+    {PINS.map((n) => (
+      <Composition key={`pin${n}`} id={`Golden-Goose-Pin${n}`} component={Pin} durationInFrames={30} fps={30} width={PIN_W} height={PIN_H} defaultProps={{ n }} />
+    ))}
   </>
 );

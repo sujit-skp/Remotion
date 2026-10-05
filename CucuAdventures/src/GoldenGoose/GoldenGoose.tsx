@@ -14,6 +14,7 @@ import { S11Empty } from "./scenes/S11Empty";
 import { S12Lesson } from "./scenes/S12Lesson";
 import { S13Grateful } from "./scenes/S13Grateful";
 import { S14Treasure } from "./scenes/S14Treasure";
+import { GRADE_FILTER } from "./grade";
 import { useView } from "./stage";
 import { CUES, musicLevel } from "./sfx";
 import { FPS, OUT, clamp01, ease, ramp } from "./theme";
@@ -74,7 +75,8 @@ const Sfx: React.FC = () => (
 );
 
 // end: where this cut of the film stops (seconds) — the full film, or the end of a review part
-export const GoldenGoose: React.FC<{ readonly end?: number }> = ({ end = VO_DURATION }) => {
+// grade: the brighter colour grade as a CSS filter (off when the renderer applies the identical ffmpeg grade instead)
+export const GoldenGoose: React.FC<{ readonly end?: number; readonly grade?: boolean }> = ({ end = VO_DURATION, grade = true }) => {
   const frame = useCurrentFrame();
   const t = frame / FPS;
   let k = 0;
@@ -86,7 +88,9 @@ export const GoldenGoose: React.FC<{ readonly end?: number }> = ({ end = VO_DURA
 
   return (
     <AbsoluteFill style={{ backgroundColor: OUT }}>
-      <Scene t={t} />
+      <AbsoluteFill style={{ filter: grade ? GRADE_FILTER : undefined }}>
+        <Scene t={t} />
+      </AbsoluteFill>
       <Iris r={r} />
       <AbsoluteFill style={{ backgroundColor: "#fffaf0", opacity: 1 - ramp(t, 0, 0.5) + (fullEnd ? ramp(t, VO_DURATION - 1.2, VO_DURATION - 0.1) : 0) }} />
       <Html5Audio src={staticFile("goose/voiceover.wav")} />

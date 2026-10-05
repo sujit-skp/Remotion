@@ -62,8 +62,11 @@ const ssmlFor = (who, line) => {
   const lang = v.voice.split("-").slice(0, 2).join("-");
   const body = esc(line.text).replace(/\[\[([\d.]+)\]\]/g, (_, s) => `<break time="${Math.round(Number(s) * 1000)}ms"/>`);
   let inner = `<prosody rate="${pct(v.rate ?? 0)}" pitch="${pct(v.pitch ?? 0)}">${body}</prosody>`;
-  const style = line.style ?? v.style;
-  if (v.styles && style) inner = `<mstts:express-as style="${style}" styledegree="${v.styledegree ?? 1.3}">${inner}</mstts:express-as>`;
+  // styleMap: voice one script style as another (e.g. { "sad": "friendly" }): the script keeps "sad" so the
+  // characters still act sad, but the voice stays natural — a "sad" Azure style sounds slow and robotic
+  const style = v.styleMap?.[line.style ?? ""] ?? line.style ?? v.style;
+  // styledegrees: per-style strength, e.g. { "sad": 0.6 } — a strong "sad" makes some voices slow and robotic
+  if (v.styles && style) inner = `<mstts:express-as style="${style}" styledegree="${v.styledegrees?.[style] ?? v.styledegree ?? 1.3}">${inner}</mstts:express-as>`;
   return `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="${lang}"><voice name="${v.voice}">${inner}</voice></speak>`;
 };
 

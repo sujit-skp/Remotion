@@ -1,7 +1,7 @@
 # 🪿🥚 PACKAGE — THE GOOSE WITH THE GOLDEN EGGS
 channel: cucu-adventures
 
-> 🎬 **Kids' animated story** · ⏱️ 16:53 · 👧👦 ages 3–8 · 💛 lesson: gratitude over greed
+> 🎬 **Kids' animated story** · ⏱️ 16:24 · 👧👦 ages 3–8 · 💛 lesson: gratitude over greed
 > Main video: `renders/Golden-Goose-4K.mp4` · Shorts: `renders/shorts/` · Thumbnails: `thumbnails/`
 
 > [!IMPORTANT]
@@ -41,19 +41,19 @@ This kid-friendly version is gentle and safe for little ones: Goldie is never hu
 
 STORY TIMESTAMPS:
 00:00 - What would you do with a golden egg?
-00:20 - Jack's Little Farm
+00:19 - Jack's Little Farm
 01:51 - Something Shiny!
 02:52 - The Goldsmith ("Are you SURE?")
 04:03 - Thank You, Goldie
 04:21 - Again and Again (count the eggs!)
-05:27 - A Very Special Goose
-06:20 - More, More, More…
-07:40 - Under the Apple Tree
-09:08 - The Night in the Barn
-11:23 - Empty Nests
-12:37 - Henry's Lesson
-13:46 - A Grateful Heart
-15:08 - The Greatest Treasure
+05:26 - A Very Special Goose
+06:19 - More, More, More…
+07:39 - Under the Apple Tree
+09:05 - The Night in the Barn
+11:08 - Empty Nests
+12:10 - Henry's Lesson
+13:18 - A Grateful Heart
+14:40 - The Greatest Treasure
 
 MEET THE CHARACTERS:
 👨‍🌾 Jack — a kind, hard-working young farmer
