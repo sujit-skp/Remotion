@@ -1,0 +1,29 @@
+[00:33:43] film: grading 9 parts
+[00:49:54] film done
+[00:49:54] Short-2-Are-You-Sure: measuring caption slots
+rendering plain frames…
+rendering masked frames…
+src/GoldenGoose/caption-slots/Short-2-Are-You-Sure.json: 1379 frames · frames where the bottom slot is busy (>5%): 612 · best-slot counts 174/0/903/302
+[00:51:30] Short-2-Are-You-Sure: rendering 4K frames on the GPU
+[00:54:25] Short-2-Are-You-Sure done
+[00:54:25] Short-3-Count-The-Eggs: measuring caption slots
+rendering plain frames…
+rendering masked frames…
+src/GoldenGoose/caption-slots/Short-3-Count-The-Eggs.json: 1618 frames · frames where the bottom slot is busy (>5%): 90 · best-slot counts 942/0/304/372
+[00:56:16] Short-3-Count-The-Eggs: rendering 4K frames on the GPU
+[01:00:02] Short-3-Count-The-Eggs done
+[01:00:02] Short-4-Too-Greedy: measuring caption slots
+rendering plain frames…
+rendering masked frames…
+src/GoldenGoose/caption-slots/Short-4-Too-Greedy.json: 1569 frames · frames where the bottom slot is busy (>5%): 118 · best-slot counts 374/4/597/594
+[01:01:43] Short-4-Too-Greedy: rendering 4K frames on the GPU
+[01:05:04] Short-4-Too-Greedy done
+[01:05:04] Short-5-Greatest-Treasure: measuring caption slots
+rendering plain frames…
+rendering masked frames…
+src/GoldenGoose/caption-slots/Short-5-Greatest-Treasure.json: 1448 frames · frames where the bottom slot is busy (>5%): 81 · best-slot counts 1188/0/0/260
+[01:06:54] Short-5-Greatest-Treasure: rendering 4K frames on the GPU
+[01:10:39] Short-5-Greatest-Treasure done
+[01:10:39] thumbnails + community posts
+[01:10:49] ALL DONE
+exit 0
