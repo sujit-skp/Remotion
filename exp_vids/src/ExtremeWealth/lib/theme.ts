@@ -1,5 +1,6 @@
 import { loadFont as loadHand } from "@remotion/google-fonts/PatrickHand";
 import { loadFont as loadTitle } from "@remotion/google-fonts/LuckiestGuy";
+import { createContext, useContext } from "react";
 import { interpolate, spring, useCurrentFrame } from "remotion";
 
 export const HAND_FONT = loadHand("normal", { weights: ["400"], subsets: ["latin"] }).fontFamily;
@@ -30,7 +31,11 @@ export interface SceneProps {
 }
 
 // Absolute time (seconds) of the current frame inside a scene
-export const useNow = (t0: number) => t0 + useCurrentFrame() / FPS;
+// Maps the timeline's time to the time the scenes were written for. Identity unless a story re-voiced
+// after its scenes were built provides one (TrickBrain v2: src/TrickBrain/timemap.ts).
+export const TimeWarp = createContext<(t: number) => number>((t) => t);
+
+export const useNow = (t0: number) => useContext(TimeWarp)(t0 + useCurrentFrame() / FPS);
 
 export const ramp = (x: number, a: number, b: number, from = 0, to = 1) =>
   interpolate(x, [a, b], [from, to], {

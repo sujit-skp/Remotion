@@ -55,3 +55,8 @@ When the user says "let's start":
    (~3 h 45 min GPU: parts 2–14 + join, 5 Shorts, thumbnails/posts/pins). Schedule one check for when it should end.
 4. Final: ffprobe the film (3840×2160, ~24:10, audio) + 5 Shorts (2160×3840, audio) + stills sizes; delete Part1-review.mp4
    once the film is verified; report. Budget ~50–70k tokens.
+
+## Status: COMPLETE — round 2 (2026-10-08 20:45)
+- Film `renders/Last-Drop-4K.mp4`: 3840×2160, 24:10, audio (all round-2 fixes). Shorts: 5 × 2160×3840 with audio.
+- Thumbnails 10 × 8K PNG, community posts 4 × 2160², Pinterest pins 3 × 1000×1500 — all re-rendered with the new hands.
+- Package.md chapter times updated for 24:10. Part1-review.mp4 deleted (it is film part 1).

@@ -59,7 +59,7 @@ const Still: React.FC<{ readonly children: React.ReactNode }> = ({
 }) => <Stage>{children}</Stage>;
 
 // Radiating comic-burst rays from (cx, cy)
-const Rays: React.FC<{
+export const Rays: React.FC<{
   readonly cx: number;
   readonly cy: number;
   readonly r: number;
@@ -114,7 +114,7 @@ const burstEllipse = (
     return `${i ? "L" : "M"} ${cx + Math.cos(a) * rx * k} ${cy + Math.sin(a) * ry * k}`;
   }).join(" ") + " Z";
 
-const Vignette: React.FC<{
+export const Vignette: React.FC<{
   readonly id: string;
   readonly w?: number;
   readonly h?: number;
@@ -139,7 +139,7 @@ const Vignette: React.FC<{
 );
 
 // Small doodles that tile a background (lightbulbs, gears, question marks, sparks)
-const Doodles: React.FC<{
+export const Doodles: React.FC<{
   readonly w: number;
   readonly h: number;
   readonly color: string;

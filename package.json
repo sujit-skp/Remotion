@@ -6,6 +6,7 @@
   "workspaces": [
     "exp_vids",
     "CucuAdventures",
+    "DevKathaHQ",
     "tools",
     "publisher"
   ],

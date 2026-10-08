@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Sequence, staticFile } from "remotion";
 import { SfxCue, SfxTrack } from "./lib/sfx";
-import { FPS, SceneProps } from "./lib/theme";
+import { FPS, SceneProps, TimeWarp } from "./lib/theme";
 
 export interface SceneDef {
   // Absolute start/end in the voice track (seconds)
@@ -21,7 +21,10 @@ export const Timeline: React.FC<{
   readonly end: number;
   // Voice track in public/ (each story has its own)
   readonly voice?: string;
-}> = ({ scenes, sfx, start, end, voice = "audio/extreme-wealth-voice.wav" }) => (
+  // Optional time map (see TimeWarp in lib/theme)
+  readonly warp?: (t: number) => number;
+}> = ({ scenes, sfx, start, end, voice = "audio/extreme-wealth-voice.wav", warp = (t) => t }) => (
+  <TimeWarp.Provider value={warp}>
   <AbsoluteFill style={{ backgroundColor: "#1b1b1b" }}>
     {scenes
       .filter((s) => s.to > start && s.from < end)
@@ -33,6 +36,7 @@ export const Timeline: React.FC<{
     <Audio src={staticFile(voice)} trimBefore={f(start)} trimAfter={f(end)} />
     <SfxTrack cues={sfx.filter((c) => c.at < end)} offset={start} />
   </AbsoluteFill>
+  </TimeWarp.Provider>
 );
 
 export const framesFor = (start: number, end: number) => f(end) - f(start);

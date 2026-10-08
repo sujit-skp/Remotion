@@ -29,6 +29,7 @@ import {
   brainHand,
   headOf,
 } from "./props";
+import { V2_ACTIVE } from "../v2";
 
 // G — "Make the Ten-Minute Deal. On days when you feel zero motivation, tell yourself: 'I will work on this for just ten
 // minutes. If I still hate it after that, I have full permission to stop.' Nine times out of ten, you'll keep going."
@@ -61,7 +62,8 @@ export const G_Deal: React.FC<SceneProps> = ({ t0 }) => {
         <Whiteboard x={1420} y={290} w={680} h={340}>
           <Title x={1420} y={182} text="THE 10-MINUTE DEAL" size={54} color="#ff5a3d" scale={popAt(now, 523.85, 10)} />
           {new Array(10).fill(true).map((_, i) => {
-            const leaving = i === 9;
+            // v2 dropped the invented "nine times out of ten": everyone keeps going and the board says so
+            const leaving = !V2_ACTIVE && i === 9;
             const fx = 1135 + i * 62 + (leaving ? leaver * 90 : 0);
             return (
               <Figure
@@ -78,7 +80,7 @@ export const G_Deal: React.FC<SceneProps> = ({ t0 }) => {
               />
             );
           })}
-          <Title x={1420} y={268} text="9 / 10" size={66} color={GREEN} scale={popAt(now, 535.99, 10)} />
+          <Title x={1420} y={268} text={V2_ACTIVE ? "KEEP GOING!" : "9 / 10"} size={V2_ACTIVE ? 58 : 66} color={GREEN} scale={popAt(now, 535.99, 10)} />
         </Whiteboard>
         <Table x={800} w={520} />
         {/* zero motivation */}

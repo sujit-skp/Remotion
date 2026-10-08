@@ -1,6 +1,0 @@
-file 'TB-Part1-4K.mp4'
-file 'TB-Part2-4K.mp4'
-file 'TB-Part3-4K.mp4'
-file 'TB-Part4-4K.mp4'
-file 'TB-Part5-4K.mp4'
-file 'TB-Part6-4K.mp4'

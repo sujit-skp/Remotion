@@ -1,0 +1,24 @@
+[
+  {
+    "overall_score": 69,
+    "detected_text": "2-MINUTE TRICK 2:00",
+    "word_count": 2,
+    "breakdown": {
+      "glancability_contrast": 14,
+      "emotional_pull": 11,
+      "typography": 17,
+      "curiosity_gap": 13,
+      "pairing_synergy": 14
+    },
+    "strengths": [
+      "Bold, high-contrast typography with strong drop shadows that remains legible on small screens.",
+      "Provides a concrete time anchor ('2-MINUTE') that lowers the perceived barrier to taking action."
+    ],
+    "weaknesses": [
+      "Repeats the word 'TRICK' from the title rather than introducing a fresh complementary hook.",
+      "Thin stick-figure limbs and scattered floating bricks become visual clutter at mobile scale."
+    ],
+    "actionable_recommendation": "Remove the scattered brick clutter to clean up the focal point, and change the text to 'JUST 2 MINUTES' to create stronger synergy without repeating 'TRICK' from the title.",
+    "filename": "thumb4-8K.png"
+  }
+]

@@ -14,6 +14,7 @@ export type SfxName =
   | "flatline" | "tunnel-wind" | "glass-shatter" | "heavenly-shimmer" | "heavenly-shimmer1" | "heavenly-shimmer2" | "footsteps" | "door-light"
   // generated with tools/synth.py
   | "phone-buzz" | "notification" | "notification1"
+  | "bell-synth" | "bowl-synth" | "sparkle-synth" | "thud-synth" | "rumble-synth"
   | "fire-synth" | "snore-synth" | "roar-synth" | "roar-synth1" | "siren-synth" | "flies-synth"
   // farm / animal sounds (tools/synth.py, shared with CucuAdventures)
   | "honk" | "honk1" | "honk2" | "honk-sad" | "honk-sad1" | "honk-sad2" | "honk-ask" | "honk-ask1" | "honk-ask2" | "honk-scared" | "honk-scared1" | "honk-scared2"
@@ -21,7 +22,11 @@ export type SfxName =
   // water + everyday sounds for The Last Drop (tools/synth.py, shared with CucuAdventures)
   | "drip" | "drip1" | "drip2" | "tap-run" | "splash" | "splash1" | "gurgle" | "squeak" | "squeak1" | "bubbles" | "spray" | "pour" | "clank" | "clank1" | "scrub" | "timer" | "cheer" | "cheer1" | "woof" | "woof1" | "tweet" | "splat" | "splat1"
   // synthesised variants of the everyday sounds (tools/synth.py --match <original>), rotated with the original
-  | "pop-synth" | "pop-synth1" | "pop-synth2" | "pop-small-synth" | "pop-small-synth1" | "pop-small-synth2" | "click-synth" | "click-synth1" | "click-synth2" | "whoosh-synth" | "whoosh-synth1" | "whoosh-synth2" | "whoosh-soft-synth" | "whoosh-soft-synth1" | "whoosh-soft-synth2" | "swipe-synth" | "swipe-synth1" | "swipe-synth2" | "ding-synth" | "ding-synth1" | "ding-synth2" | "slam-synth" | "slam-synth1" | "slam-synth2";
+  | "pop-synth" | "pop-synth1" | "pop-synth2" | "pop-small-synth" | "pop-small-synth1" | "pop-small-synth2" | "click-synth" | "click-synth1" | "click-synth2" | "whoosh-synth" | "whoosh-synth1" | "whoosh-synth2" | "whoosh-soft-synth" | "whoosh-soft-synth1" | "whoosh-soft-synth2" | "swipe-synth" | "swipe-synth1" | "swipe-synth2" | "ding-synth" | "ding-synth1" | "ding-synth2" | "slam-synth" | "slam-synth1" | "slam-synth2"
+  // mythology / katha sounds for Dev Katha HQ (tools/synth.py, shared with CucuAdventures and DevKathaHQ)
+  | "shankh" | "damru" | "mridang" | "mridang1" | "war-drums" | "thunder" | "thunder1" | "divine-hit" | "divine-hit1" | "aura-hum"
+  | "chakra" | "arrow" | "arrow1" | "arrow2" | "hiss" | "sea-waves" | "churn" | "stone-grind" | "boil" | "gong" | "gong1"
+  | "ghungroo" | "crowd-war" | "chains" | "chains1" | "poison-smoke";
 
 // The sound files themselves are pre-mixed (about -25 to -30 dB), so they play at
 // full file volume. Use `gain` on a cue to adjust a single moment.
@@ -32,6 +37,10 @@ const MAX_LENGTH: Partial<Record<SfxName, number>> = {
   helicopter: 3, plane: 3, "phone-hold": 3, thermostat: 3, treadmill: 3, savanna: 6, baboon: 4,
   "cash-register": 1.8, ding: 1.8, "whoosh-soft": 1.5, typing: 2, "beep-monitor": 2.5, flatline: 2,
   "tunnel-wind": 2.5, "heavenly-shimmer": 2.4, footsteps: 1.8,
+  // katha sounds: long tails play out in full unless a cue sets `len`
+  shankh: 6.9, damru: 3.3, mridang: 3.5, mridang1: 3.5, "war-drums": 6.5, thunder: 7, thunder1: 7, "divine-hit": 6, "divine-hit1": 6,
+  "aura-hum": 15, chakra: 3.3, hiss: 2.8, "sea-waves": 20, churn: 13, "stone-grind": 7, boil: 4.3, gong: 8, gong1: 8, ghungroo: 3,
+  "crowd-war": 12, chains: 2.6, chains1: 2.6, "poison-smoke": 5,
 };
 
 // A few files arrive un-mixed (much louder than the rest); this brings them to the level of their siblings.
@@ -66,6 +75,12 @@ export const VARIANT_GROUPS: readonly (readonly SfxName[])[] = [
   ["swipe", "swipe-synth", "swipe-synth1", "swipe-synth2"],
   ["ding", "ding-synth", "ding-synth1", "ding-synth2"],
   ["slam", "slam-synth", "slam-synth1", "slam-synth2"],
+  ["mridang", "mridang1"],
+  ["thunder", "thunder1"],
+  ["divine-hit", "divine-hit1"],
+  ["gong", "gong1"],
+  ["chains", "chains1"],
+  ["arrow", "arrow1", "arrow2"],
 ];
 
 // Give it every cue of a story (all parts); any cue naming a family member gets the next file in that family.

@@ -1,0 +1,42 @@
+{
+ "key": 2,
+ "duration": 814.09,
+ "segments": [
+  {
+   "start": 0,
+   "mood": "mystery"
+  },
+  {
+   "start": 50.03,
+   "mood": "calm"
+  },
+  {
+   "start": 160.09,
+   "mood": "bhakti"
+  },
+  {
+   "start": 280.39,
+   "mood": "tension"
+  },
+  {
+   "start": 358.46,
+   "mood": "mystery"
+  },
+  {
+   "start": 444.77,
+   "mood": "sorrow"
+  },
+  {
+   "start": 556.74,
+   "mood": "bhakti"
+  },
+  {
+   "start": 653.75,
+   "mood": "calm"
+  },
+  {
+   "start": 743.75,
+   "mood": "divine"
+  }
+ ]
+}

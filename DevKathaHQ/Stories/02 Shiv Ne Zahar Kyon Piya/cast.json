@@ -1,0 +1,18 @@
+{
+  "lang": "hi-IN",
+  "gaps": { "line": 0.3, "sameSpeaker": 0.22, "section": 0.45, "lead": 0.8, "tail": 3.0 },
+  "voices": {
+    "NARRATOR": { "voice": "hi-IN-ArjunNeural", "rate": 0, "pitch": 0 },
+    "SHIVA":    { "voice": "hi-IN-MadhurNeural", "rate": -6, "pitch": -6 },
+    "VISHNU":   { "voice": "hi-IN-AaravNeural", "rate": -9, "pitch": -3 },
+    "PARVATI":  { "voice": "hi-IN-SwaraNeural", "styles": true, "style": "empathetic", "rate": -12, "pitch": 0, "styleMap": { "sad": "empathetic" } },
+    "D1": { "voice": "hi-IN-KunalNeural", "rate": 0, "pitch": -3 },
+    "D2": { "voice": "hi-IN-RehaanNeural", "rate": 0, "pitch": 2 },
+    "D3": { "voice": "hi-IN-AaravNeural", "rate": 0, "pitch": -8 },
+    "C4": { "voice": "hi-IN-ArjunNeural", "rate": 6, "pitch": -5 }
+  },
+  "groups": {
+    "DEVAS": ["D1", "D2", "D3"],
+    "CROWD": ["D1", "D2", "D3", "C4"]
+  }
+}

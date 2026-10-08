@@ -1,0 +1,20 @@
+1618 words matched, 20 anchor runs, 1625 segments -> src/TrickBrain/timemap-data.json
+
+NEW (needs its own scene), in new time:
+  0:00.00 - 0:07.76  (7.8 s)  Why do you lose 60 minutes before every 2-minute task, but never before TikTok? Your brain thinks work could kill you.
+  0:58.29 - 1:01.35  (3.1 s)  And the last one sounds completely wrong.
+  4:23.73 - 4:31.36  (7.6 s)  But starting is only half the battle. The next trick makes your brain actually want to keep going.
+  6:01.32 - 6:10.88  (9.6 s)  Bribery works. But the next trick works even on days when you have zero motivation, because it changes your room, not your mind.
+  7:48.10 - 7:52.22  (4.1 s)  And now, the trick that sounds completely wrong.
+  9:06.65 - 9:09.77  (3.1 s)  That's trick number one, sneaking back in.
+
+CUT (skipped by the map), in old time:
+  0:23.75 - 0:28.69  (4.9 s)  What if that feeling is just your get-out-of-jail-free card for being human? That's right.
+  0:50.84 - 0:51.39  (0.6 s)  exactly
+  6:02.53 - 6:07.27  (4.7 s)  Your willpower is a finite resource that runs out by ten A.M.
+  6:30.48 - 6:35.09  (4.6 s)  Make it so you'd have to spend more energy avoiding them than putting them on.
+  7:11.64 - 7:13.69  (2.0 s)  to wall off distracting sites.
+  7:25.11 - 7:30.16  (5.1 s)  The more steps you add, the less likely you are to drift off track.
+  8:36.56 - 8:43.51  (7.0 s)  Allowing for boredom can actually make focused work feel more novel and engaging later.
+  9:16.18 - 9:23.69  (7.5 s)  Think of it like an athlete: you're managing your energy. Recovery is just as important as performance.
+  10:30.23 - 10:33.61  (3.4 s)  I'm genuinely curious to see what works for you.

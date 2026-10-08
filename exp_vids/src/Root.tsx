@@ -28,6 +28,10 @@ import { PART5_FRAMES as WYD_PART5_FRAMES, WhenYouDiePart5 } from "./WhenYouDie/
 import { PART6_FRAMES as WYD_PART6_FRAMES, WhenYouDiePart6 } from "./WhenYouDie/part6";
 import { WYD_FULL_FRAMES, WhenYouDieFull } from "./WhenYouDie/Full";
 import { Thumb1, Thumb2, Thumb3, Thumb4 } from "./WhenYouDie/thumbnails";
+import { NewThumb1, NewThumb2, NewThumb3, NewThumb4 } from "./WhenYouDie/thumbnails2";
+import * as TBSet2 from "./TrickBrain/thumbnails2";
+import * as TBPostSet2 from "./TrickBrain/community2";
+import * as WYDPost from "./WhenYouDie/community";
 // EW2-IMPORTS
 import { PART1_FRAMES as EW2_P1, ExtremeWealthV2Part1 } from "./ExtremeWealthV2/part1";
 import { PART2_FRAMES as EW2_P2, ExtremeWealthV2Part2 } from "./ExtremeWealthV2/part2";
@@ -41,6 +45,7 @@ import { PART6_FRAMES as EW2_P6, ExtremeWealthV2Part6 } from "./ExtremeWealthV2/
 
 
 import { TB_FULL, TB_PARTS } from "./TrickBrain/compositions";
+import { TB3_FULL, TB3_SEQ_COMPS } from "./TrickBrain3";
 import { Post1 as TBPost1, Post2 as TBPost2, Post3 as TBPost3, Post4 as TBPost4 } from "./TrickBrain/community";
 import { Banner, LogoBrain, LogoBurst, Thumb1 as TBThumb1, Thumb2 as TBThumb2, Thumb3 as TBThumb3, Thumb4 as TBThumb4 } from "./TrickBrain/branding";
 
@@ -280,6 +285,11 @@ export const RemotionRoot: React.FC = () => (
       <Composition key={i} id={`TB-Part${i + 1}`} component={C} durationInFrames={frames} fps={30} width={1920} height={1080} />
     ))}
     <Composition id="TB-Full" component={TB_FULL.C} durationInFrames={TB_FULL.frames} fps={30} width={1920} height={1080} />
+    {/* Story 03 v3 — smooth rebuild (src/TrickBrain3): the film + one comp per sequence for quick checks */}
+    <Composition id="TB3-Full" component={TB3_FULL.C} durationInFrames={TB3_FULL.frames} fps={30} width={1920} height={1080} />
+    {TB3_SEQ_COMPS.map(({ id, C, frames }) => (
+      <Composition key={id} id={id} component={C} durationInFrames={frames} fps={30} width={1920} height={1080} />
+    ))}
     {/* Channel branding (Bazinga Reality) and this video's thumbnails — render as stills */}
     <Composition id="BR-Logo-Burst" component={LogoBurst} durationInFrames={30} fps={30} width={1024} height={1024} />
     <Composition id="BR-Logo-Brain" component={LogoBrain} durationInFrames={30} fps={30} width={1024} height={1024} />
@@ -288,10 +298,32 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="TB-Thumb2" component={TBThumb2} durationInFrames={30} fps={30} width={1920} height={1080} />
     <Composition id="TB-Thumb3" component={TBThumb3} durationInFrames={30} fps={30} width={1920} height={1080} />
     <Composition id="TB-Thumb4" component={TBThumb4} durationInFrames={30} fps={30} width={1920} height={1080} />
+    {/* How To Trick Your Brain — thumbnail set 2 */}
+    <Composition id="TB-NewThumb1" component={TBSet2.NewThumb1} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="TB-NewThumb2" component={TBSet2.NewThumb2} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="TB-NewThumb3" component={TBSet2.NewThumb3} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="TB-NewThumb4" component={TBSet2.NewThumb4} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="TB-NewThumb5" component={TBSet2.NewThumb5} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="TB-NewThumb6" component={TBSet2.NewThumb6} durationInFrames={30} fps={30} width={1920} height={1080} />
+    {/* When You Die — new thumbnails (v2, vector editorial) */}
+    <Composition id="WYD-NewThumb1" component={NewThumb1} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="WYD-NewThumb2" component={NewThumb2} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="WYD-NewThumb3" component={NewThumb3} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="WYD-NewThumb4" component={NewThumb4} durationInFrames={30} fps={30} width={1920} height={1080} />
     {/* YouTube community-post carousel (1:1) */}
     <Composition id="TB-Post1" component={TBPost1} durationInFrames={30} fps={30} width={1080} height={1080} />
     <Composition id="TB-Post2" component={TBPost2} durationInFrames={30} fps={30} width={1080} height={1080} />
     <Composition id="TB-Post3" component={TBPost3} durationInFrames={30} fps={30} width={1080} height={1080} />
     <Composition id="TB-Post4" component={TBPost4} durationInFrames={30} fps={30} width={1080} height={1080} />
+    {/* How To Trick Your Brain — community post set 2 */}
+    <Composition id="TB-Post2-1" component={TBPostSet2.Post1} durationInFrames={30} fps={30} width={1080} height={1080} />
+    <Composition id="TB-Post2-2" component={TBPostSet2.Post2} durationInFrames={30} fps={30} width={1080} height={1080} />
+    <Composition id="TB-Post2-3" component={TBPostSet2.Post3} durationInFrames={30} fps={30} width={1080} height={1080} />
+    <Composition id="TB-Post2-4" component={TBPostSet2.Post4} durationInFrames={30} fps={30} width={1080} height={1080} />
+    {/* When You Die — community post */}
+    <Composition id="WYD-Post1" component={WYDPost.Post1} durationInFrames={30} fps={30} width={1080} height={1080} />
+    <Composition id="WYD-Post2" component={WYDPost.Post2} durationInFrames={30} fps={30} width={1080} height={1080} />
+    <Composition id="WYD-Post3" component={WYDPost.Post3} durationInFrames={30} fps={30} width={1080} height={1080} />
+    <Composition id="WYD-Post4" component={WYDPost.Post4} durationInFrames={30} fps={30} width={1080} height={1080} />
   </>
 );

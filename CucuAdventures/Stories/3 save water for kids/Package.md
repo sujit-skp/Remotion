@@ -1,7 +1,7 @@
 # 💧🚰 PACKAGE — THE LAST DROP
 channel: cucu-adventures
 
-> 🎬 **Kids' animated story** · ⏱️ 24:28 · 👧👦 ages 3–8 · 💙 lesson: every drop counts (saving water)
+> 🎬 **Kids' animated story** · ⏱️ 24:10 · 👧👦 ages 3–8 · 💙 lesson: every drop counts (saving water)
 > Main video: `renders/Last-Drop-4K.mp4` · Shorts: `renders/shorts/` · Thumbnails: `thumbnails/`
 
 > [!IMPORTANT]
@@ -48,22 +48,22 @@ Children can join in all through the film: count the footprints, say "one drop p
 
 STORY TIMESTAMPS:
 0:00 The Hook: where did the water go?
-0:23 Sunnyville
-1:56 Nothing!
-3:00 The Empty Tank
-4:04 The Tiny Blue Door (count the footprints!)
-5:14 Wally Water Drop
-7:10 The Land of Lost Drops
-8:43 The Water Cycle (do the arm moves!)
-10:01 The Leaking Village
-11:49 The Bathroom Monster
-13:17 The Toothbrush Race (3… 2… 1… go!)
-14:33 The Garden of Thirsty Plants
-15:41 The Great Water Challenge (shout the answers!)
-17:14 The Last Drop
-19:07 Back to Sunnyville
-20:48 Wally's Message
-21:58 The Water Patrol
+0:18 Sunnyville
+1:48 Nothing!
+2:51 The Empty Tank
+3:56 The Tiny Blue Door (count the footprints!)
+5:05 Wally Water Drop
+6:59 The Land of Lost Drops
+8:32 The Water Cycle (do the arm moves!)
+9:50 The Leaking Village
+11:34 The Bathroom Monster
+13:03 The Toothbrush Race (3… 2… 1… go!)
+14:18 The Garden of Thirsty Plants
+15:25 The Great Water Challenge (shout the answers!)
+16:58 The Last Drop
+18:51 Back to Sunnyville
+20:32 Wally's Message
+21:42 The Water Patrol
 
 MEET THE CHARACTERS:
 👦 Max: 10 years old, always forgets to turn off the tap

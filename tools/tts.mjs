@@ -93,13 +93,23 @@ const azure = async (text) => {
     return `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="${lang}"><voice name="${voice}">${inner}</voice></speak>`;
   };
 
-  // Tagged scripts are synthesised one paragraph (blank-line block) at a time and joined:
-  // Azure caps a single request at 10 minutes. Pauses: --gap between lines (ms, default 350), --para-gap after a paragraph (600).
+  // Tagged scripts are synthesised a few paragraphs (blank-line blocks) per request and joined.
+  // Pauses: --gap between lines (ms, default 350), --para-gap between paragraphs (600). The paragraph
+  // breaks sit INSIDE a request: Azure drops a <break> at the very end of a request (the pause came out
+  // ~0.1 s), and longer requests keep the HD voices natural. --chunk-words (350, ~2.5 min) per request;
+  // Azure caps a request at 10 minutes.
   let docs;
   if (opt("ssml")) docs = [fs.readFileSync(path.resolve(opt("ssml")), "utf8")];
   else if (/^\s*\[[^\]]+\]/m.test(text)) {
     const blocks = text.split(/\r?\n\s*\r?\n/).map((b) => b.trim()).filter(Boolean);
-    docs = blocks.map((b, i) => wrap(taggedSsml(b) + (i < blocks.length - 1 ? `<break time="${opt("para-gap", 600)}ms"/>` : "")));
+    const count = (s) => s.replace(/\[[^\]]+\]/g, "").split(/\s+/).filter(Boolean).length;
+    const groups = [];
+    for (const b of blocks) {
+      const g = groups.at(-1);
+      if (g && g.reduce((n, x) => n + count(x), 0) + count(b) <= Number(opt("chunk-words", 350))) g.push(b);
+      else groups.push([b]);
+    }
+    docs = groups.map((g) => wrap(g.map(taggedSsml).join(`<break time="${opt("para-gap", 600)}ms"/>`)));
   } else docs = [wrap(`<prosody rate="${opt("rate", "+0%")}" pitch="${opt("pitch", "+0%")}">${esc(text)}</prosody>`)];
 
   const pcmOf = (wav) => {
@@ -137,6 +147,15 @@ const azure = async (text) => {
         parts.push(pcm);
         words.push(...got);
         clock += args.includes("--wav") ? pcm.length / 2 / 48000 : result.audioDuration / 1e7;
+        // Between requests: append silence AFTER the request's own audio (never cutting into it) up to
+        // --para-gap, since the trailing <break> is dropped (WAV only; ~0.08 s is the next request's lead-in).
+        if (args.includes("--wav") && i < docs.length - 1 && got.length) {
+          const para = Number(opt("para-gap", 600)) / 1000;
+          const pad = Math.max(0, para - (clock - got.at(-1).end) - 0.08);
+          const n = Math.round(pad * 48000);
+          parts.push(Buffer.alloc(n * 2));
+          clock += n / 48000;
+        }
         break;
       }
       const err = sdk.CancellationDetails.fromResult(result).errorDetails;

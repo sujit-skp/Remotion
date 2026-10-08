@@ -3,51 +3,50 @@ channel: bazinga-reality
 
 ## YOUTUBE · Video
 file: renders/How To Trick Your Brain-FULL-4K.mp4
-thumbnail: thumbnails/thumb1.jpg
+thumbnail: thumbnails/thumb8-just-2-minutes-8K.png
 made-for-kids: no
 
 ## YOUTUBE · Titles (4, under 60 characters)
-1. How To Trick Your Brain Into Working
-2. Why You Procrastinate (And How To Stop)
-3. Stop Being Lazy: The 2-Minute Brain Hack
-4. The Neuroscience of Laziness Explained
+1. You're Not Lazy: 4 Ways to Trick Your Brain Into Working
+2. Why You Waste 60 Minutes Before Every 2-Minute Task
+3. Stop Procrastinating: The 2-Minute Rule + 3 More Tricks
+4. Why You Procrastinate: 4 Tricks Your Brain Can't Resist
 
 
 ## YOUTUBE · Description (3,500–4,000 characters)
 
 #Psychology #Productivity #Procrastination
 
-Ever sit down at your desk to tackle a massive, important task, only to suddenly realize you've spent an hour organizing your desktop icons or seeing what your third-grade classmate is up to? This video explores the shocking truth behind why we avoid hard work: procrastination is not a time management problem, nor is it a character flaw—it is a deeply ingrained emotional regulation problem. We break down the survival instincts that make your brain actively protect you from the discomfort of difficult things.
+Why do you procrastinate, losing 60 minutes before a 2-minute task but never before TikTok? You're not lazy: here's how to stop procrastinating with 4 science-backed ways to trick your brain into working. This video explores the shocking truth behind why we avoid hard work: procrastination is not a time management problem, nor is it a character flaw—it is a deeply ingrained emotional regulation problem. We break down the survival instincts that make your brain actively protect you from the discomfort of difficult things.
 
 While modern productivity culture pushes willpower and relentless hustle, cognitive neuroscience reveals that your brain is actually an energy hoarder, constantly caught in a dramatic negotiation between instant gratification and long-term goals. When faced with a boring, frustrating, or anxiety-inducing task, the amygdala flags it as a threat, actively shoving you toward anything that offers immediate emotional relief. We break down the clinical evidence behind this reaction and share practical, science-backed psychological tricks to manipulate your own brain into getting things done.
 
-This is not another motivational video telling you to simply "work harder." It is an evidence-backed exploration of human psychology, showing you exactly how to bypass your brain's fierce resistance, hack your dopamine reward system, and use strategic rest as a weapon for focus.
 
 TIMESTAMPS:
-00:00 - Introduction: The Procrastination Trap
-01:03 - Your Brain Isn't Lazy, It's an Energy Hoarder
-02:40 - The 2-Minute Gateway Habit
-04:14 - Hacking Your Reward System with Temptation Bundling
-05:47 - Engineer Your Environment for Laziness
-07:35 - Embracing Strategic Laziness
-09:28 - Working Smarter, Not Harder
+00:00 - Why You Lose 60 Minutes Before a 2-Minute Task
+01:08 - Your Brain Isn't Lazy, It's an Energy Hoarder
+02:47 - Trick 1: The 2-Minute Gateway Habit
+04:31 - Trick 2: Temptation Bundling
+06:10 - Trick 3: Engineer Your Environment for Laziness
+07:52 - Trick 4: Strategic Laziness (Sounds Wrong, Works)
+09:35 - Recap: Working Smarter, Not Harder
 
 EPISODE BREAKDOWN & KEY SCIENTIFIC RESEARCH:
 
 The "Why" Behind Avoidance:
-Procrastination is often misunderstood as pure laziness, but it is actually your brain's salience network operating exactly as it evolved to. When you face a task that triggers mild negative feelings like dread or boredom, your amygdala registers it as an emotional threat to be avoided. Researchers emphasize that procrastination is essentially short-term mood repair, creating a cycle of guilt and stress that makes the task loom even larger the next time you try to start it.
+Procrastination is often misunderstood as pure laziness, but it is actually your brain's salience network operating exactly as it evolved to. When you face a task that triggers mild negative feelings like dread or boredom, your amygdala registers it as an emotional threat to be avoided. Researchers describe procrastination as short-term mood repair, which feeds a cycle of guilt and stress.
 
 The 2-Minute Gateway:
-The hardest part of any major task is simply overcoming the initial psychological friction required to begin. We explore James Clear's "2-Minute Rule," which dictates that any new habit must take less than two minutes to complete. By shrinking "write a massive report" to "write one sentence," you completely bypass the amygdala's threat response and use momentum to your advantage.
+The hardest part is starting. We explore James Clear's "2-Minute Rule," which dictates that any new habit must take less than two minutes to complete. Shrink "write a report" to "write one sentence" and momentum does the rest.
 
 Temptation Bundling and Dopamine:
 Because your brain craves the instant dopamine hit of highly rewarding activities, you can leverage behavioral economist Katherine Milkman's concept of "Temptation Bundling." This strategy links a task you want to do with a task you need to do, holding your dopamine hostage until the necessary work is completed.
 
 Friction and Environment Design:
-Willpower is a finite resource that depletes throughout the day, meaning your physical environment dictates your success far more than sheer discipline. We explain how to make true productivity the laziest option available by manipulating visual cues and adjusting friction.
+Willpower is unreliable from one moment to the next, so your physical environment often shapes what you do more than sheer discipline does. Visual cues and a little friction make productivity the lazy option.
 
 Strategic Laziness and Recovery:
-Productivity culture often frames rest as failure, but pushing through exhaustion contradicts your brain's biological wiring. We discuss how scheduling intentional "do-nothing" time lets the prefrontal cortex recharge, plus the "10-Minute Deal" for lowering the stakes of starting.
+Productivity culture often frames rest as failure, but pushing through exhaustion contradicts your brain's biological wiring. We discuss how scheduling intentional "do-nothing" time lets the prefrontal cortex recharge, plus the "10-Minute Deal".
 
 ACADEMIC CITATIONS & REFERENCES:
 • Clear, J. (2018). Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones.
@@ -56,7 +55,7 @@ ACADEMIC CITATIONS & REFERENCES:
 
 🤖 AI Disclosure: This video is fully AI-generated — script, voiceover, illustrations, animation & editing. All theories & studies are based on real publicly available research (see References); visuals depict no real persons. For education / entertainment only, not professional advice.
 
-If this made you rethink why you procrastinate, drop a like — and subscribe for a new dark psychology breakdown every week.
+If this made you rethink why you procrastinate, drop a like — and subscribe for more psychology, explained simply.
 
 
 

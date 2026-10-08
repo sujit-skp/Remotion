@@ -1,0 +1,25 @@
+{
+  "name": "DevKathaHQ",
+  "version": "1.0.0",
+  "description": "Dev Katha HQ — Hindi katha videos from 3D CGI stills (Google Flow) + voiceover, music, SFX, motion",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "lint": "eslint src && tsc"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.530",
+    "@remotion/google-fonts": "4.0.530",
+    "@remotion/media-utils": "4.0.530",
+    "@remotion/noise": "4.0.530",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.530"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.530",
+    "@types/react": "19.2.7",
+    "eslint": "9.19.0",
+    "typescript": "5.9.3"
+  }
+}

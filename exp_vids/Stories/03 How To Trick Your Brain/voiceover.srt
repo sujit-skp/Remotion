@@ -1,1143 +1,1127 @@
 1
-00:00:00,067 --> 00:00:01,990
-Ever sit down at your desk, stare at
+00:00:00,067 --> 00:00:02,009
+Why do you lose 60 minutes before every
 
 2
-00:00:01,990 --> 00:00:05,067
-a huge, important task, and then suddenly realize
+00:00:02,009 --> 00:00:04,378
+2-minute task, but never before TikTok?
 
 3
-00:00:05,067 --> 00:00:07,796
-you've spent an hour organizing your desktop icons,
+00:00:05,003 --> 00:00:06,831
+Your brain thinks work could kill you.
 
 4
-00:00:07,874 --> 00:00:09,681
-or seeing what your third-grade classmate is up
+00:00:07,761 --> 00:00:09,645
+Ever sit down at your desk, stare at
 
 5
-00:00:09,681 --> 00:00:10,028
-to?
+00:00:09,645 --> 00:00:12,683
+a huge, important task, and then suddenly realize
 
 6
-00:00:10,551 --> 00:00:12,009
-You know the feeling.
+00:00:12,684 --> 00:00:15,375
+you've spent an hour organizing your desktop icons,
 
 7
-00:00:12,051 --> 00:00:13,967
-That sweet little voice in your head calls
+00:00:15,491 --> 00:00:17,375
+or seeing what your third-grade classmate is up
 
 8
-00:00:13,967 --> 00:00:16,884
-you lazy, the guilt settles in, and you
+00:00:17,375 --> 00:00:17,682
+to?
 
 9
-00:00:16,885 --> 00:00:19,593
-swear you'll really start in five more minutes.
+00:00:18,117 --> 00:00:19,367
+You know the feeling.
 
 10
-00:00:19,676 --> 00:00:20,592
-For the tenth time.
+00:00:19,367 --> 00:00:21,450
+That sweet little voice in your head calls
 
 11
-00:00:20,723 --> 00:00:22,238
-But what if I told you that laziness
+00:00:21,451 --> 00:00:24,284
+you lazy, the guilt settles in, and you
 
 12
-00:00:22,277 --> 00:00:23,752
-isn't your real problem?
+00:00:24,284 --> 00:00:26,949
+swear you'll really start in five more minutes.
 
 13
-00:00:23,868 --> 00:00:26,004
-What if that feeling is just your get-out-of-jail-free
+00:00:27,033 --> 00:00:28,158
+For the tenth time.
 
 14
-00:00:26,005 --> 00:00:27,053
-card for being human?
+00:00:29,056 --> 00:00:30,843
+But what if I told you that laziness
 
 15
-00:00:27,691 --> 00:00:28,331
-That's right.
+00:00:30,882 --> 00:00:32,046
+isn't your real problem?
 
 16
-00:00:28,691 --> 00:00:31,011
+00:00:32,747 --> 00:00:35,226
 It's not a character flaw; it's a deeply
 
 17
-00:00:31,011 --> 00:00:32,731
+00:00:35,226 --> 00:00:36,947
 ingrained survival instinct.
 
 18
-00:00:33,364 --> 00:00:35,407
+00:00:37,730 --> 00:00:39,946
 Your brain isn't being difficult for the fun
 
 19
-00:00:35,407 --> 00:00:35,623
+00:00:39,946 --> 00:00:40,511
 of it.
 
 20
-00:00:35,929 --> 00:00:39,016
+00:00:40,598 --> 00:00:43,164
 It's actively trying to" protect" you from the
 
 21
-00:00:39,016 --> 00:00:41,668
+00:00:43,165 --> 00:00:45,903
 horrible discomfort of doing hard things.
 
 22
-00:00:42,086 --> 00:00:45,284
+00:00:46,343 --> 00:00:49,187
 It turns out procrastination isn't just bad time
 
 23
-00:00:45,285 --> 00:00:46,086
+00:00:49,188 --> 00:00:49,986
 management.
 
 24
-00:00:46,352 --> 00:00:48,708
+00:00:50,166 --> 00:00:52,299
 It's an emotional regulation problem.
 
 25
-00:00:48,841 --> 00:00:50,543
-In the next few minutes, I'm going to
+00:00:53,313 --> 00:00:55,312
+So I'm going to show you how this
 
 26
-00:00:50,543 --> 00:00:52,925
-show you exactly how this system works, and
+00:00:55,398 --> 00:00:57,270
+system works, and four tricks that use its
 
 27
-00:00:52,925 --> 00:00:55,010
-more importantly, how to use its own cheap
+00:00:57,271 --> 00:00:58,292
+own cheap tactics against it.
 
 28
-00:00:55,011 --> 00:00:55,989
-tactics against it.
+00:00:58,462 --> 00:01:00,632
+And the last one sounds completely wrong.
 
 29
-00:00:56,670 --> 00:00:58,910
+00:01:01,351 --> 00:01:04,711
 We're not going to fight your brain.
 
 30
-00:00:58,910 --> 00:01:00,790
+00:01:04,751 --> 00:01:07,391
 We're going to trick it into thinking productivity
 
 31
-00:01:00,790 --> 00:01:02,510
+00:01:07,391 --> 00:01:07,391
 is the easiest, most rewarding choice on the
 
 32
-00:01:02,510 --> 00:01:02,910
+00:01:07,391 --> 00:01:07,391
 menu.
 
 33
-00:01:03,082 --> 00:01:05,321
+00:01:08,397 --> 00:01:10,436
 Let's get one thing straight: you are not
 
 34
-00:01:05,321 --> 00:01:06,321
+00:01:10,436 --> 00:01:11,396
 a lazy person.
 
 35
-00:01:06,902 --> 00:01:08,110
+00:01:11,813 --> 00:01:12,979
 Congratulations.
 
 36
-00:01:08,277 --> 00:01:09,485
+00:01:13,147 --> 00:01:15,063
 Your brain, however, is cheap.
 
 37
-00:01:10,537 --> 00:01:13,580
+00:01:15,765 --> 00:01:18,286
 It has a very strong bias towards conserving
 
 38
-00:01:13,581 --> 00:01:14,319
+00:01:18,287 --> 00:01:19,025
 energy.
 
 39
-00:01:14,581 --> 00:01:17,755
+00:01:19,331 --> 00:01:22,156
 This lovely feature goes back to our evolutionary
 
 40
-00:01:17,755 --> 00:01:20,798
+00:01:22,157 --> 00:01:24,807
 past, where saving a calorie meant you didn't
 
 41
-00:01:20,798 --> 00:01:21,318
+00:01:24,808 --> 00:01:25,330
 die.
 
 42
-00:01:21,759 --> 00:01:24,335
+00:01:25,969 --> 00:01:28,890
 That ancient wiring is still humming away, but
 
 43
-00:01:24,336 --> 00:01:27,066
+00:01:28,891 --> 00:01:31,852
 instead of helping you avoid saber-toothed tigers, it's
 
 44
-00:01:27,067 --> 00:01:28,566
+00:01:31,853 --> 00:01:33,353
 helping you avoid your tax return.
 
 45
-00:01:29,252 --> 00:01:31,417
+00:01:34,082 --> 00:01:36,331
 Which, to be fair, can feel just as
 
 46
-00:01:31,418 --> 00:01:31,959
+00:01:36,331 --> 00:01:36,872
 threatening.
 
 47
-00:01:32,071 --> 00:01:33,686
+00:01:37,562 --> 00:01:39,177
 Think of it this way: your brain is
 
 48
-00:01:33,686 --> 00:01:35,955
+00:01:39,177 --> 00:01:41,446
 in a constant, dramatic negotiation.
 
 49
-00:01:36,506 --> 00:01:39,351
+00:01:42,040 --> 00:01:44,770
 On one side, you have instant gratification: a
 
 50
-00:01:39,352 --> 00:01:40,928
+00:01:44,771 --> 00:01:46,424
 delicious slice of cake.
 
 51
-00:01:41,045 --> 00:01:43,660
+00:01:46,463 --> 00:01:49,078
 On the other, your important task: a plate
 
 52
-00:01:43,660 --> 00:01:44,736
+00:01:49,079 --> 00:01:50,117
 of soggy broccoli.
 
 53
-00:01:45,489 --> 00:01:46,977
+00:01:50,918 --> 00:01:52,493
 We know which one is good for us
 
 54
-00:01:46,978 --> 00:01:48,807
+00:01:52,493 --> 00:01:54,322
 in the long run, but the cake is
 
 55
-00:01:48,807 --> 00:01:50,297
+00:01:54,323 --> 00:01:56,025
 right here, right now.
 
 56
-00:01:50,390 --> 00:01:52,749
+00:01:56,615 --> 00:01:58,735
 Here's the science, made simple.
 
 57
-00:01:53,372 --> 00:01:55,675
+00:01:59,390 --> 00:02:01,477
 When you face a task that triggers even
 
 58
-00:01:55,675 --> 00:01:59,806
+00:02:01,477 --> 00:02:05,476
 mildly negative feelings, like boredom, anxiety, or a
 
 59
-00:01:59,807 --> 00:02:03,502
+00:02:05,477 --> 00:02:09,129
 vague sense of dread, your brain's salience network,
 
 60
-00:02:03,545 --> 00:02:07,154
+00:02:09,172 --> 00:02:12,737
 featuring the ever-dramatic amygdala, flags it as a
 
 61
-00:02:07,155 --> 00:02:08,502
+00:02:12,738 --> 00:02:14,042
 threat to be avoided.
 
 62
-00:02:08,975 --> 00:02:11,576
+00:02:14,704 --> 00:02:17,188
 It's registering the negative emotion and shoving you
 
 63
-00:02:11,576 --> 00:02:14,257
+00:02:17,189 --> 00:02:19,946
 toward literally anything else that will bring relief.
 
 64
-00:02:14,681 --> 00:02:17,376
+00:02:20,400 --> 00:02:23,398
 The problem is, that sweet, sweet relief from
 
 65
-00:02:17,376 --> 00:02:19,594
+00:02:23,399 --> 00:02:25,486
 scrolling TikTok is temporary.
 
 66
-00:02:19,637 --> 00:02:22,550
+00:02:25,704 --> 00:02:28,529
 It's quickly replaced by guilt and more stress,
 
 67
-00:02:22,637 --> 00:02:25,028
+00:02:28,574 --> 00:02:30,921
 which makes the task loom even larger next
 
 68
-00:02:25,028 --> 00:02:25,419
+00:02:30,921 --> 00:02:31,312
 time.
 
 69
-00:02:26,009 --> 00:02:29,008
+00:02:31,975 --> 00:02:35,017
 A truly vicious, and truly effective, cycle.
 
 70
-00:02:29,113 --> 00:02:30,946
+00:02:35,884 --> 00:02:37,717
 The good news is, you don't have to
 
 71
-00:02:30,947 --> 00:02:32,363
+00:02:37,717 --> 00:02:39,050
 find more willpower.
 
 72
-00:02:32,363 --> 00:02:33,654
+00:02:39,091 --> 00:02:40,300
 That's exhausting.
 
 73
-00:02:33,738 --> 00:02:35,321
+00:02:40,342 --> 00:02:41,925
 You just need a better system.
 
 74
-00:02:35,926 --> 00:02:39,966
+00:02:42,562 --> 00:02:45,002
 We're going to work with your brain's programming,
 
 75
-00:02:39,966 --> 00:02:40,686
+00:02:45,002 --> 00:02:45,482
 not against it.
 
 76
-00:02:40,686 --> 00:02:40,686
+00:02:45,641 --> 00:02:46,882
 Let's get into the hacks.
 
 77
-00:02:40,911 --> 00:02:42,984
+00:02:47,562 --> 00:02:49,525
 Trick number one: the Two-Minute Gateway.
 
 78
-00:02:43,621 --> 00:02:45,404
+00:02:50,215 --> 00:02:52,432
 We all know the hardest part of any
 
 79
-00:02:45,404 --> 00:02:46,880
+00:02:52,432 --> 00:02:54,259
 task is just starting.
 
 80
-00:02:46,881 --> 00:02:49,621
+00:02:54,520 --> 00:02:56,824
 Your brain builds up the effort needed to
 
 81
-00:02:49,621 --> 00:02:52,534
+00:02:56,824 --> 00:03:00,084
 begin into this huge, imaginary wall.
 
 82
-00:02:53,148 --> 00:02:54,828
+00:03:00,720 --> 00:03:02,440
 The first trick is to make that wall
 
 83
-00:02:54,828 --> 00:02:57,348
+00:03:02,440 --> 00:03:05,040
 so small it's basically a speed bump.
 
 84
-00:02:57,668 --> 00:02:59,748
+00:03:05,440 --> 00:03:08,120
 This is often called the Two-Minute Rule, a
 
 85
-00:02:59,748 --> 00:03:02,628
+00:03:08,120 --> 00:03:10,960
 concept from James Clear's book, Atomic Habits.
 
 86
-00:03:03,050 --> 00:03:06,049
+00:03:11,581 --> 00:03:14,287
 The rule is insultingly simple: a new habit
 
 87
-00:03:06,049 --> 00:03:08,091
+00:03:14,288 --> 00:03:16,206
 should take less than two minutes to do."
 
 88
-00:03:08,731 --> 00:03:12,379
+00:03:16,622 --> 00:03:20,260
 Write a book" becomes" write one sentence."" Clean
 
 89
-00:03:12,379 --> 00:03:15,031
+00:03:20,261 --> 00:03:22,990
 the entire disaster zone of a kitchen" becomes"
 
 90
-00:03:15,109 --> 00:03:17,985
+00:03:22,991 --> 00:03:25,894
 put one dish in the dishwasher."" Run three
 
 91
-00:03:17,986 --> 00:03:21,287
+00:03:25,895 --> 00:03:29,408
 miles" becomes" put on your running shoes." And"
 
 92
-00:03:21,288 --> 00:03:24,670
+00:03:29,408 --> 00:03:32,446
 study for my exam" becomes" open my notes."
 
 93
-00:03:25,282 --> 00:03:27,321
+00:03:32,917 --> 00:03:34,997
 Yes, it sounds ridiculous.
 
 94
-00:03:27,522 --> 00:03:28,522
+00:03:35,117 --> 00:03:36,236
 That's why it works.
 
 95
-00:03:28,841 --> 00:03:30,522
+00:03:36,437 --> 00:03:38,237
 It's powerful for two reasons.
 
 96
-00:03:30,680 --> 00:03:33,157
+00:03:38,833 --> 00:03:41,353
 First, it just slips right past your brain's
 
 97
-00:03:33,157 --> 00:03:34,071
+00:03:41,353 --> 00:03:42,180
 resistance.
 
 98
-00:03:34,114 --> 00:03:36,201
+00:03:42,267 --> 00:03:44,397
 An action that takes less than two minutes
 
 99
-00:03:36,201 --> 00:03:37,332
+00:03:44,398 --> 00:03:45,615
 doesn't feel threatening.
 
 100
-00:03:38,004 --> 00:03:40,492
+00:03:46,312 --> 00:03:48,666
 There's no anxiety attached to just opening a
 
 101
-00:03:40,493 --> 00:03:41,293
+00:03:48,666 --> 00:03:49,511
 document.
 
 102
-00:03:41,470 --> 00:03:42,937
+00:03:49,733 --> 00:03:51,645
 The mental pushback just...
 
 103
-00:03:43,471 --> 00:03:44,448
+00:03:52,179 --> 00:03:53,290
 disappears.
 
 104
-00:03:45,101 --> 00:03:47,541
+00:03:53,962 --> 00:03:56,162
 Second, it uses a basic law of human
 
 105
-00:03:47,541 --> 00:03:50,781
+00:03:56,162 --> 00:03:59,602
 physics: an object in motion stays in motion.
 
 106
-00:03:51,217 --> 00:03:53,693
+00:04:00,028 --> 00:04:02,940
 The Two-Minute Rule isn't about the whole task.
 
 107
-00:03:53,737 --> 00:03:55,911
+00:04:03,027 --> 00:04:05,549
 It's a" gateway habit" designed to just get
 
 108
-00:03:55,912 --> 00:03:56,608
+00:04:05,549 --> 00:04:06,244
 you moving.
 
 109
-00:03:57,302 --> 00:04:00,885
+00:04:06,928 --> 00:04:08,718
 Once you've put on your running shoes and
 
 110
-00:04:00,886 --> 00:04:03,052
+00:04:08,719 --> 00:04:10,635
 are standing by the door, going for a
 
 111
-00:04:03,052 --> 00:04:04,177
+00:04:10,636 --> 00:04:13,053
 short walk feels much less awful.
 
 112
-00:04:04,177 --> 00:04:06,260
+00:04:13,428 --> 00:04:15,928
 Once you've written one sentence, you might just
 
 113
-00:04:06,261 --> 00:04:08,051
+00:04:15,928 --> 00:04:17,593
 find the words for a second, and then
 
 114
-00:04:08,051 --> 00:04:08,636
+00:04:17,594 --> 00:04:18,218
 a third.
 
 115
-00:04:09,278 --> 00:04:11,652
+00:04:18,856 --> 00:04:20,855
 The goal isn't to do everything at once.
 
 116
-00:04:11,861 --> 00:04:14,194
+00:04:20,856 --> 00:04:23,439
 It's to master the art of just showing
 
 117
-00:04:14,194 --> 00:04:14,444
+00:04:23,439 --> 00:04:23,730
 up.
 
 118
-00:04:14,571 --> 00:04:16,681
-Trick number two: hack your reward system with
+00:04:24,418 --> 00:04:26,714
+But starting is only half the battle.
 
 119
-00:04:16,682 --> 00:04:17,681
-Temptation Bundling.
+00:04:27,183 --> 00:04:29,737
+The next trick makes your brain actually want
 
 120
-00:04:18,269 --> 00:04:20,267
-Your brain is a dopamine fiend.
+00:04:29,737 --> 00:04:30,673
+to keep going.
 
 121
-00:04:20,461 --> 00:04:23,077
-It's a toddler chasing a sugar high, craving
+00:04:31,359 --> 00:04:33,543
+Trick number two: hack your reward system with
 
 122
-00:04:23,077 --> 00:04:25,922
-the feel-good chemical that comes from rewarding activities.
+00:04:33,544 --> 00:04:34,544
+Temptation Bundling.
 
 123
-00:04:26,672 --> 00:04:28,585
-Hard work has a delayed reward.
+00:04:35,178 --> 00:04:37,176
+Your brain is a dopamine fiend.
 
 124
-00:04:28,586 --> 00:04:31,281
-Distractions offer an instant hit.
+00:04:37,370 --> 00:04:39,908
+It's a toddler chasing a sugar high, craving
 
 125
-00:04:31,705 --> 00:04:34,225
-This next trick, with the fancy name" Temptation
+00:04:39,908 --> 00:04:42,792
+the feel-good chemical that comes from rewarding activities.
 
 126
-00:04:34,225 --> 00:04:36,545
-Bundling," pairs something you want to do with
+00:04:43,488 --> 00:04:45,140
+Hard work has a delayed reward.
 
 127
-00:04:36,545 --> 00:04:37,985
-something you need to do.
+00:04:45,141 --> 00:04:47,705
+Distractions offer an instant hit.
 
 128
-00:04:38,671 --> 00:04:42,496
-Coined by behavioral economist Katherine Milkman, the strategy
+00:04:48,657 --> 00:04:51,456
+This next trick, with the fancy name" Temptation
 
 129
-00:04:42,496 --> 00:04:45,367
-is to link an instant-gratification activity with a
+00:04:51,456 --> 00:04:53,897
+Bundling," pairs something you want to do with
 
 130
-00:04:45,367 --> 00:04:46,714
-task you've been avoiding.
+00:04:53,897 --> 00:04:55,097
+something you need to do.
 
 131
-00:04:47,366 --> 00:04:49,686
-You create a simple rule: you only get
+00:04:55,543 --> 00:04:59,237
+Coined by behavioral economist Katherine Milkman, the strategy
 
 132
-00:04:49,686 --> 00:04:51,446
-the fun thing while you are doing the
+00:04:59,237 --> 00:05:01,846
+is to link an instant-gratification activity with a
 
 133
-00:04:51,446 --> 00:04:52,246
-boring thing.
+00:05:01,847 --> 00:05:03,195
+task you've been avoiding.
 
 134
-00:04:52,364 --> 00:04:52,979
-Here's what this looks like.
+00:05:03,804 --> 00:05:06,044
+You create a simple rule: you only get
 
 135
-00:04:53,865 --> 00:04:56,634
-You only get to listen to your favorite
+00:05:06,044 --> 00:05:07,564
+the fun thing while you are doing the
 
 136
-00:04:56,634 --> 00:04:58,057
-true-crime podcast while you're cleaning or doing laundry.
+00:05:07,564 --> 00:05:08,284
+boring thing.
 
 137
-00:04:58,839 --> 00:05:00,607
-You can only watch the next episode of
+00:05:08,871 --> 00:05:09,909
+Here's what this looks like.
 
 138
-00:05:00,608 --> 00:05:02,223
-that show you're bingeing while you're on the
+00:05:10,400 --> 00:05:11,939
+You only get to listen to your favorite
 
 139
-00:05:02,223 --> 00:05:02,607
-treadmill.
+00:05:11,939 --> 00:05:14,399
+true-crime podcast while you're cleaning or doing laundry.
 
 140
-00:05:03,020 --> 00:05:05,366
-You get to enjoy that fancy seven-dollar coffee,
+00:05:14,972 --> 00:05:16,663
+You can only watch the next episode of
 
 141
-00:05:05,481 --> 00:05:07,442
-but only while you're clearing out your morning
+00:05:16,664 --> 00:05:18,548
+that show you're bingeing while you're on the
 
 142
-00:05:07,443 --> 00:05:08,096
-emails.
+00:05:18,548 --> 00:05:18,548
+treadmill.
 
 143
-00:05:08,700 --> 00:05:10,892
-You're allowed to scroll Instagram for ten minutes,
+00:05:19,058 --> 00:05:21,404
+You get to enjoy that fancy seven-dollar coffee,
 
 144
-00:05:10,892 --> 00:05:13,354
-but only after you've meditated for ten minutes.
+00:05:21,596 --> 00:05:23,211
+but only while you're clearing out your morning
 
 145
-00:05:14,020 --> 00:05:16,784
-This works because you're holding the dopamine hostage
+00:05:23,212 --> 00:05:23,788
+emails.
 
 146
-00:05:16,785 --> 00:05:18,190
-until the work gets done.
+00:05:24,370 --> 00:05:26,368
+You're allowed to scroll Instagram for ten minutes,
 
 147
-00:05:18,863 --> 00:05:21,484
-Suddenly, the task isn't just a source of
+00:05:26,369 --> 00:05:28,677
+but only after you've meditated for ten minutes.
 
 148
-00:05:21,485 --> 00:05:24,329
-pain; it's the ticket to the pleasure you're
+00:05:29,301 --> 00:05:32,023
+This works because you're holding the dopamine hostage
 
 149
-00:05:24,329 --> 00:05:24,906
-craving.
+00:05:32,023 --> 00:05:33,470
+until the work gets done.
 
 150
-00:05:25,324 --> 00:05:27,280
-Over time, your brain might even start to
+00:05:34,177 --> 00:05:36,798
+Suddenly, the task isn't just a source of
 
 151
-00:05:27,280 --> 00:05:30,124
-associate the hard task with the good feeling,
+00:05:36,799 --> 00:05:39,421
+pain; it's the ticket to the pleasure you're
 
 152
-00:05:30,213 --> 00:05:32,257
-which is a truly wild thought.
+00:05:39,421 --> 00:05:39,998
+craving.
 
 153
-00:05:32,978 --> 00:05:35,185
-To try this, make two lists.
+00:05:40,427 --> 00:05:42,427
+Over time, your brain might even start to
 
 154
-00:05:35,727 --> 00:05:38,103
-On one side, your guilty pleasures.
+00:05:42,427 --> 00:05:45,138
+associate the hard task with the good feeling,
 
 155
-00:05:38,395 --> 00:05:40,811
-On the other, the tasks you keep putting
+00:05:45,361 --> 00:05:47,227
+which is a truly wild thought.
 
 156
-00:05:40,812 --> 00:05:41,227
-off.
+00:05:47,911 --> 00:05:49,869
+To try this, make two lists.
 
 157
-00:05:41,910 --> 00:05:43,832
-Now, play matchmaker.
+00:05:50,245 --> 00:05:52,661
+On one side, your guilty pleasures.
 
 158
-00:05:44,102 --> 00:05:45,909
-What can you bundle together to make the
+00:05:52,745 --> 00:05:55,036
+On the other, the tasks you keep putting
 
 159
-00:05:45,910 --> 00:05:47,601
-hard stuff feel like a treat?
+00:05:55,036 --> 00:05:55,494
+off.
 
 160
-00:05:47,706 --> 00:05:51,076
-Trick number three: engineer your environment for laziness.
+00:05:56,164 --> 00:05:57,855
+Now, play matchmaker.
 
 161
-00:05:51,708 --> 00:05:55,098
-Your brain is incredibly responsive to visual cues.
+00:05:58,048 --> 00:05:59,856
+What can you bundle together to make the
 
 162
-00:05:55,274 --> 00:05:57,186
-If you see a cookie, you want a
+00:05:59,856 --> 00:06:01,317
+hard stuff feel like a treat?
 
 163
-00:05:57,187 --> 00:05:57,708
-cookie.
+00:06:02,026 --> 00:06:03,260
+Bribery works.
 
 164
-00:05:58,340 --> 00:06:00,377
-If you see your phone light up, you
+00:06:03,558 --> 00:06:05,600
+But the next trick works even on days
 
 165
-00:06:00,378 --> 00:06:02,532
-feel an almost supernatural pull to check it.
+00:06:05,601 --> 00:06:08,494
+when you have zero motivation, because it changes
 
 166
-00:06:02,961 --> 00:06:05,503
-Your willpower is a finite resource that runs
+00:06:08,494 --> 00:06:10,196
+your room, not your mind.
 
 167
-00:06:05,503 --> 00:06:06,670
-out by ten A.M.
+00:06:10,881 --> 00:06:14,140
+Trick number three: engineer your environment for laziness.
 
 168
-00:06:07,271 --> 00:06:09,271
-So instead of relying on it, let's make
+00:06:14,830 --> 00:06:18,177
+Your brain is incredibly responsive to visual cues.
 
 169
-00:06:09,271 --> 00:06:11,951
-being productive the laziest option available.
+00:06:18,655 --> 00:06:20,526
+If you see a cookie, you want a
 
 170
-00:06:12,521 --> 00:06:15,361
-The strategy has two parts: increase the friction
+00:06:20,526 --> 00:06:20,917
+cookie.
 
 171
-00:06:15,361 --> 00:06:17,961
-for bad habits, and decrease the friction for
+00:06:21,618 --> 00:06:23,309
+If you see your phone light up, you
 
 172
-00:06:17,961 --> 00:06:18,641
-good ones.
+00:06:23,310 --> 00:06:25,732
+feel an almost supernatural pull to check it.
 
 173
-00:06:18,750 --> 00:06:20,403
-To decrease friction for the things you want
+00:06:26,401 --> 00:06:29,121
+So instead of relying on willpower, let's make
 
 174
-00:06:20,404 --> 00:06:22,673
-to do, basically treat your future self like
+00:06:29,121 --> 00:06:31,841
+being productive the laziest option available.
 
 175
-00:06:22,673 --> 00:06:24,096
-a very forgetful toddler.
+00:06:32,261 --> 00:06:35,180
+The strategy has two parts: increase the friction
 
 176
-00:06:24,693 --> 00:06:26,151
-Prepare the night before.
+00:06:35,180 --> 00:06:37,701
+for bad habits, and decrease the friction for
 
 177
-00:06:26,193 --> 00:06:27,193
-Want to work out?
+00:06:37,701 --> 00:06:38,341
+good ones.
 
 178
-00:06:27,400 --> 00:06:29,900
-Lay out your gym clothes, shoes, and water
+00:06:39,218 --> 00:06:41,370
+To decrease friction for the things you want
 
 179
-00:06:29,901 --> 00:06:30,484
-bottle.
+00:06:41,371 --> 00:06:43,101
+to do, basically treat your future self like
 
 180
-00:06:30,693 --> 00:06:32,151
-Make it so you'd have to spend more
+00:06:43,102 --> 00:06:44,525
+a very forgetful toddler.
 
 181
-00:06:32,151 --> 00:06:34,358
-energy avoiding them than putting them on.
+00:06:45,192 --> 00:06:46,650
+Prepare the night before.
 
 182
-00:06:35,086 --> 00:06:36,753
-Prime your workspace.
+00:06:46,859 --> 00:06:47,692
+Want to work out?
 
 183
-00:06:36,753 --> 00:06:38,586
-If you need to write a report, open
+00:06:48,067 --> 00:06:50,692
+Lay out your gym clothes, shoes, and water
 
 184
-00:06:38,586 --> 00:06:40,503
-the document before you walk away.
+00:06:50,692 --> 00:06:51,108
+bottle.
 
 185
-00:06:40,670 --> 00:06:42,669
-When you sit down, step one is already
+00:06:51,801 --> 00:06:53,051
+Prime your workspace.
 
 186
-00:06:42,670 --> 00:06:43,086
-done.
+00:06:53,343 --> 00:06:55,176
+If you need to write a report, open
 
 187
-00:06:43,520 --> 00:06:44,770
-Keep it visible.
+00:06:55,176 --> 00:06:57,093
+the document before you walk away.
 
 188
-00:06:44,895 --> 00:06:46,062
-Want to read more?
+00:06:57,218 --> 00:06:59,301
+When you sit down, step one is already
 
 189
-00:06:46,104 --> 00:06:47,103
-Leave a book on your pillow.
+00:06:59,301 --> 00:06:59,676
+done.
 
 190
-00:06:47,436 --> 00:06:49,604
-You have to physically move it to go
+00:07:00,131 --> 00:07:01,506
+Keep it visible.
 
 191
-00:06:49,604 --> 00:06:50,062
-to sleep.
+00:07:01,506 --> 00:07:03,047
+Want to read more?
 
 192
-00:06:50,154 --> 00:06:52,069
-To increase friction for the things you want
+00:07:03,089 --> 00:07:04,256
+Leave a book on your pillow.
 
 193
-00:06:52,069 --> 00:06:54,749
-to avoid, you create an annoyance barrier.
+00:07:04,590 --> 00:07:06,215
+You have to physically move it to go
 
 194
-00:06:55,390 --> 00:06:56,870
-Put your phone in another room.
+00:07:06,215 --> 00:07:06,715
+to sleep.
 
 195
-00:06:56,990 --> 00:06:58,429
-This is famous for a reason.
+00:07:07,309 --> 00:07:09,181
+To increase friction for the things you want
 
 196
-00:06:59,039 --> 00:07:00,193
-If you have to get up and walk
+00:07:09,181 --> 00:07:11,649
+to avoid, you create an annoyance barrier.
 
 197
-00:07:00,193 --> 00:07:02,461
-down the hall to check social media, that
+00:07:12,269 --> 00:07:13,429
+Put your phone in another room.
 
 198
-00:07:02,461 --> 00:07:04,000
-little bit of effort is often enough to
+00:07:13,909 --> 00:07:15,308
+This is famous for a reason.
 
 199
-00:07:04,001 --> 00:07:07,436
-make you think," Nah, never mind." Use technology
+00:07:15,957 --> 00:07:17,149
+If you have to get up and walk
 
 200
-00:07:07,437 --> 00:07:08,685
-against itself.
+00:07:17,149 --> 00:07:19,149
+down the hall to check social media, that
 
 201
-00:07:08,729 --> 00:07:11,270
-Install a website blocker like Freedom or Cold
+00:07:19,149 --> 00:07:20,686
+little bit of effort is often enough to
 
 202
-00:07:11,270 --> 00:07:13,478
-Turkey to wall off distracting sites.
+00:07:20,687 --> 00:07:24,440
+make you think," Nah, never mind." Use technology
 
 203
-00:07:13,687 --> 00:07:15,853
-It's like a digital babysitter you pay for.
+00:07:24,441 --> 00:07:25,732
+against itself.
 
 204
-00:07:16,506 --> 00:07:17,746
-Use the Twenty-Second Rule.
+00:07:25,856 --> 00:07:28,524
+Install a website blocker like Freedom or Cold
 
 205
-00:07:18,225 --> 00:07:20,185
-Add at least twenty seconds of effort between
+00:07:28,524 --> 00:07:29,149
+Turkey.
 
 206
-00:07:20,185 --> 00:07:21,506
-you and your bad habit.
+00:07:29,399 --> 00:07:31,690
+It's like a digital babysitter you pay for.
 
 207
-00:07:22,026 --> 00:07:23,906
-Unplug the TV and put the remote in
+00:07:32,363 --> 00:07:33,643
+Use the Twenty-Second Rule.
 
 208
-00:07:23,906 --> 00:07:25,106
-a drawer in another room.
+00:07:34,123 --> 00:07:36,283
+Add at least twenty seconds of effort between
 
 209
-00:07:25,839 --> 00:07:28,142
-The more steps you add, the less likely
+00:07:36,283 --> 00:07:37,603
+you and your bad habit.
 
 210
-00:07:28,142 --> 00:07:29,621
-you are to drift off track.
+00:07:38,203 --> 00:07:40,242
+Unplug the TV and put the remote in
 
 211
-00:07:30,162 --> 00:07:32,761
-You're redesigning your surroundings to make productivity the
+00:07:40,242 --> 00:07:41,602
+a drawer in another room.
 
 212
-00:07:32,761 --> 00:07:35,802
-default choice: the path of least resistance.
+00:07:42,263 --> 00:07:44,983
+You're redesigning your surroundings to make productivity the
 
 213
-00:07:35,927 --> 00:07:39,074
-Trick number four: embrace strategic laziness.
+00:07:44,983 --> 00:07:48,103
+default choice: the path of least resistance.
 
 214
-00:07:39,775 --> 00:07:41,857
-Ah, productivity culture.
+00:07:48,740 --> 00:07:51,462
+And now, the trick that sounds completely wrong.
 
 215
-00:07:41,857 --> 00:07:44,150
-The glorious belief that rest is a sign
+00:07:52,216 --> 00:07:55,031
+Trick number four: embrace strategic laziness.
 
 216
-00:07:44,150 --> 00:07:46,524
-of weakness, and if you're not burning out,
+00:07:55,648 --> 00:07:57,523
+Ah, productivity culture.
 
 217
-00:07:46,733 --> 00:07:47,608
-you're not trying.
+00:07:57,523 --> 00:07:59,898
+The glorious belief that rest is a sign
 
 218
-00:07:48,292 --> 00:07:51,465
-But remember, your brain is wired to conserve
+00:07:59,898 --> 00:08:02,231
+of weakness, and if you're not burning out,
 
 219
-00:07:51,465 --> 00:07:52,333
-energy.
+00:08:02,273 --> 00:08:03,106
+you're not trying.
 
 220
-00:07:52,639 --> 00:07:55,682
-Fighting that twenty-four seven is a recipe for
+00:08:03,866 --> 00:08:06,953
+But remember, your brain is wired to conserve
 
 221
-00:07:55,683 --> 00:07:56,552
-disaster.
+00:08:06,953 --> 00:08:07,691
+energy.
 
 222
-00:07:56,995 --> 00:07:59,354
-The final trick is to reframe rest not
+00:08:07,865 --> 00:08:10,692
+Fighting that twenty-four seven is a recipe for
 
 223
-00:07:59,354 --> 00:08:02,155
-as failure, but as a strategic tool.
+00:08:10,693 --> 00:08:11,606
+disaster.
 
 224
-00:08:02,515 --> 00:08:06,159
-This is about being" intentionally lazy." There's a
+00:08:12,288 --> 00:08:14,967
+The final trick is to reframe rest not
 
 225
-00:08:06,159 --> 00:08:08,855
-huge difference between collapsing on the couch to
+00:08:14,967 --> 00:08:17,568
+as failure, but as a strategic tool.
 
 226
-00:08:08,855 --> 00:08:12,594
-avoid a task, and scheduling rest to recharge.
+00:08:17,928 --> 00:08:21,501
+This is about being" intentionally lazy." There's a
 
 227
-00:08:13,289 --> 00:08:15,598
-True recovery lets the smart part of your
+00:08:21,501 --> 00:08:24,239
+huge difference between collapsing on the couch to
 
 228
-00:08:15,599 --> 00:08:20,000
-brain, the prefrontal cortex, come back online stronger.
+00:08:24,239 --> 00:08:27,675
+avoid a task, and scheduling rest to recharge.
 
 229
-00:08:20,632 --> 00:08:23,214
-It's the intellectual excuse for a nap.
+00:08:28,403 --> 00:08:30,580
+Real rest lets the planning part of your
 
 230
-00:08:23,301 --> 00:08:25,660
-Here's how to practice strategic laziness.
+00:08:30,581 --> 00:08:33,913
+brain, the prefrontal cortex, recharge.
 
 231
-00:08:26,249 --> 00:08:28,518
-Schedule" do-nothing" time.
+00:08:34,537 --> 00:08:36,743
+It's the intellectual excuse for a nap.
 
 232
-00:08:28,634 --> 00:08:29,864
-Put it in your calendar.
+00:08:37,333 --> 00:08:39,692
+Here's how to practice strategic laziness.
 
 233
-00:08:30,095 --> 00:08:32,018
-This is time where your only job is
+00:08:40,281 --> 00:08:42,550
+Schedule" do-nothing" time.
 
 234
-00:08:32,018 --> 00:08:33,325
-to not be productive.
+00:08:42,627 --> 00:08:44,012
+Put it in your calendar.
 
 235
-00:08:33,825 --> 00:08:36,056
-Nap, stare at a wall, let your mind
+00:08:44,204 --> 00:08:46,088
+This is time where your only job is
 
 236
-00:08:36,056 --> 00:08:36,556
-wander.
+00:08:46,089 --> 00:08:47,511
+to not be productive.
 
 237
-00:08:37,213 --> 00:08:40,501
-Allowing for boredom can actually make focused work
+00:08:48,011 --> 00:08:50,780
+Nap, stare at a wall, let your mind
 
 238
-00:08:40,501 --> 00:08:43,078
-feel more novel and engaging later.
+00:08:50,781 --> 00:08:51,319
+wander.
 
 239
-00:08:43,507 --> 00:08:44,698
+00:08:51,992 --> 00:08:53,268
 Make the Ten-Minute Deal.
 
 240
-00:08:45,124 --> 00:08:47,761
+00:08:53,821 --> 00:08:56,417
 On days when you feel zero motivation, tell
 
 241
-00:08:47,762 --> 00:08:49,890
+00:08:56,418 --> 00:08:58,630
 yourself:" I will work on this for just
 
 242
-00:08:49,890 --> 00:08:50,783
+00:08:58,631 --> 00:08:59,481
 ten minutes.
 
 243
-00:08:51,039 --> 00:08:53,123
+00:08:59,822 --> 00:09:01,779
 If I still hate it after that, I
 
 244
-00:08:53,124 --> 00:08:55,901
-have full permission to stop." Nine times out
+00:09:01,780 --> 00:09:04,823
+have full permission to stop." Often, once you've
 
 245
-00:08:55,901 --> 00:08:57,358
-of ten, you'll keep going.
+00:09:04,823 --> 00:09:06,654
+started, you'll keep going.
 
 246
-00:08:58,026 --> 00:09:00,318
-But giving yourself an escape hatch makes starting
+00:09:06,655 --> 00:09:09,114
+That's trick number one, sneaking back in.
 
 247
-00:09:00,318 --> 00:09:02,318
-feel less like a prison sentence.
+00:09:09,768 --> 00:09:12,225
+But giving yourself an escape hatch makes starting
 
 248
-00:09:02,761 --> 00:09:03,761
-Take real breaks.
+00:09:12,226 --> 00:09:14,434
+feel less like a prison sentence.
 
 249
-00:09:03,961 --> 00:09:05,881
-A break isn't switching from a spreadsheet to
+00:09:15,025 --> 00:09:16,185
+Take real breaks.
 
 250
-00:09:05,881 --> 00:09:07,121
-your social media feed.
+00:09:16,465 --> 00:09:18,704
+A break isn't switching from a spreadsheet to
 
 251
-00:09:07,730 --> 00:09:09,895
-That's just procrastinating on your break.
+00:09:18,704 --> 00:09:19,985
+your social media feed.
 
 252
-00:09:10,559 --> 00:09:12,892
-A real break means changing your state.
+00:09:20,626 --> 00:09:22,625
+That's just procrastinating on your break.
 
 253
-00:09:13,018 --> 00:09:16,184
-Get up, stretch, walk outside for five minutes.
+00:09:23,071 --> 00:09:25,444
+A real break means changing your state.
 
 254
-00:09:16,862 --> 00:09:19,122
-Think of it like an athlete: you're managing
+00:09:25,655 --> 00:09:29,154
+Get up, stretch, walk outside for five minutes.
 
 255
-00:09:19,122 --> 00:09:20,079
-your energy.
-
-256
-00:09:20,166 --> 00:09:23,254
-Recovery is just as important as performance.
-
-257
-00:09:23,687 --> 00:09:26,479
+00:09:29,825 --> 00:09:32,783
 When you're intentional about downtime, you're not being
 
-258
-00:09:26,479 --> 00:09:27,144
+256
+00:09:32,784 --> 00:09:33,449
 lazy.
 
-259
-00:09:27,396 --> 00:09:28,646
+257
+00:09:33,658 --> 00:09:34,784
 You're being smart.
 
-260
-00:09:28,764 --> 00:09:30,764
+258
+00:09:35,693 --> 00:09:37,613
 So, let's recap the mission.
 
-261
-00:09:30,924 --> 00:09:33,844
+259
+00:09:37,772 --> 00:09:40,613
 The war against your" lazy" brain is over.
 
-262
-00:09:34,397 --> 00:09:37,247
+260
+00:09:41,296 --> 00:09:44,317
 You're going to stop fighting, and start engaging
 
-263
-00:09:37,247 --> 00:09:39,716
+261
+00:09:44,318 --> 00:09:46,274
 in some light psychological manipulation.
 
-264
-00:09:40,398 --> 00:09:43,517
+262
+00:09:46,709 --> 00:09:50,189
 First, you'll shrink your tasks into absurdly small
 
-265
-00:09:43,517 --> 00:09:45,318
+263
+00:09:50,189 --> 00:09:52,189
 gateway habits with the Two-Minute Rule.
 
-266
-00:09:45,755 --> 00:09:48,407
+264
+00:09:52,760 --> 00:09:55,258
 Second, you'll bribe your brain by linking work
 
-267
-00:09:48,408 --> 00:09:50,793
+265
+00:09:55,259 --> 00:09:57,529
 with pleasure, using Temptation Bundling.
 
-268
-00:09:51,444 --> 00:09:54,324
+266
+00:09:58,197 --> 00:10:01,077
 Third, you'll become the architect of your focus,
 
-269
-00:09:54,364 --> 00:09:57,364
+267
+00:10:01,157 --> 00:10:04,197
 by engineering your environment to make productivity the
 
-270
-00:09:57,364 --> 00:09:58,444
+268
+00:10:04,197 --> 00:10:05,117
 lazy choice.
 
-271
-00:09:59,065 --> 00:10:03,315
+269
+00:10:05,809 --> 00:10:09,934
 And finally, you'll embrace Strategic Laziness, using rest
 
-272
-00:10:03,315 --> 00:10:03,981
+270
+00:10:09,934 --> 00:10:10,684
 as a weapon.
 
-273
-00:10:04,084 --> 00:10:07,082
+271
+00:10:11,378 --> 00:10:14,203
 Productivity isn't about forcing yourself to do things
 
-274
-00:10:07,083 --> 00:10:07,734
+272
+00:10:14,204 --> 00:10:14,812
 you hate.
 
-275
-00:10:08,424 --> 00:10:11,800
+273
+00:10:15,488 --> 00:10:18,731
 It's about understanding your brain's wiring, and creating
 
-276
-00:10:11,800 --> 00:10:14,334
+274
+00:10:18,732 --> 00:10:20,909
 a system where doing the right thing feels
 
-277
-00:10:14,335 --> 00:10:16,023
+275
+00:10:20,910 --> 00:10:22,465
 like the most natural thing.
 
-278
-00:10:16,673 --> 00:10:19,352
+276
+00:10:23,133 --> 00:10:25,933
 It's not about working harder; it's about working
 
-279
-00:10:19,352 --> 00:10:20,073
+277
+00:10:25,933 --> 00:10:26,573
 smarter.
 
-280
-00:10:20,485 --> 00:10:22,569
+278
+00:10:27,204 --> 00:10:29,661
 And by smarter, I mean with more high-level
 
-281
-00:10:22,569 --> 00:10:23,983
+279
+00:10:29,662 --> 00:10:31,245
 bribery and deception.
 
-282
-00:10:24,103 --> 00:10:26,602
+280
+00:10:31,926 --> 00:10:34,009
 Now, for your first two-minute task: go to
 
-283
-00:10:26,602 --> 00:10:28,228
+281
+00:10:34,010 --> 00:10:35,635
 the comments and let me know which one
 
-284
-00:10:28,228 --> 00:10:30,228
+282
+00:10:35,635 --> 00:10:37,385
 of these tricks you're going to try first.
-
-285
-00:10:30,901 --> 00:10:33,192
-I'm genuinely curious to see what works for
-
-286
-00:10:33,193 --> 00:10:33,608
-you.

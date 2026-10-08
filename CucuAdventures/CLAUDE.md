@@ -35,6 +35,7 @@ Side-on characters (hen, chick, duck) show **one eye** with the beak at the fron
 - `src/VectorSample/` — 30 s Kailash scene (Shri Yantra, Mahadev silhouette, parallax ridges, gold title): the mythology vector look.
 
 ## Workflow
+0. **Story review first** (`tools/yt-skills/story-review`, kids rules in `tools/yt-skills/voices/cucu-adventures.md`): score, rewrite, re-score, save `review.md`; the edited script becomes `Story Script.txt`.
 1. Script → voiceover (see the root `CLAUDE.md` for voices). Multi-character stories: `tools/cast.mjs` (one Azure voice per character from the story's `cast.json`, styles per line, per-line cache) or `tools/dialogue.mjs`. Save everything in `Stories/<story>/`.
 2. Time every action and the camera to the voiceover's line/word timings (`voiceover.json`), so a regenerated voiceover re-syncs the film.
 3. SFX: reuse the shared library (`public/sfx/`, see Media). Missing sounds → synthesise them into the shared library (see Media). Animal speakers (a goose's honks) can be a cast.json `sfx` voice in `tools/cast.mjs`. Background music: `python ../tools/kidsmusic.py --seconds <n> --out Stories/<story>/music.mp3`.

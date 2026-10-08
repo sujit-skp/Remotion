@@ -768,6 +768,502 @@ def s_splat(L):
     return reverb(pan(s, 0), 0.3, 0.08)
 
 
+# ---------- mythology / katha sounds (Dev Katha HQ, 2026-10-07) ----------
+
+def filt(x, lo=None, hi=None, order=2):
+    """Zero-phase high-/low-/band-pass via the FFT (Butterworth-shaped magnitude). Mono or stereo."""
+    pad = int(0.25 * SR)
+    xp = np.pad(x, ((pad, pad),) + ((0, 0),) * (x.ndim - 1))
+    f = np.fft.rfftfreq(len(xp), 1 / SR)
+    g = np.ones_like(f)
+    if lo:
+        g /= np.sqrt(1 + (lo / np.maximum(f, 1e-3)) ** (2 * order))
+    if hi:
+        g /= np.sqrt(1 + (f / hi) ** (2 * order))
+    y = np.fft.irfft(np.fft.rfft(xp, axis=0) * (g[:, None] if x.ndim > 1 else g), len(xp), axis=0)
+    return y[pad : pad + len(x)]
+
+
+def hp(x, f=22):
+    """Remove DC and sub-audible rumble."""
+    return filt(x, f, None, 3)
+
+
+def norm(x):
+    return x / (np.abs(x).max() + 1e-9)
+
+
+def drift(tt, rate):
+    """Smooth random wobble, roughly -1..1 (three slow sines), for natural pitch / level movement."""
+    return sum(np.sin(2 * np.pi * rate * rng.uniform(0.6, 1.6) * tt + rng.uniform(0, 6.28)) for _ in range(3)) / 2
+
+
+def place(out, x, at, gain=1.0):
+    """Add x (mono or stereo, like out) into out at `at` seconds, clipped to out's length."""
+    i = int(at * SR)
+    if i < 0:
+        x, i = x[-i:], 0
+    j = min(len(out), i + len(x))
+    if j > i:
+        out[i:j] += x[: j - i] * gain
+
+
+def grains(n, power, ms=1):
+    """Sparse random gate (crackle / grit): per-millisecond random levels raised to `power`."""
+    step = int(SR * ms / 1000)
+    g = np.repeat(rng.random(n // step + 2) ** power, step)[:n]
+    return np.convolve(g, np.ones(step) / step, "same")
+
+
+def membrane(f, dur, drop=0.3, drop_t=0.03, decay=0.3, slap=0.3, slap_lo=300, slap_hi=3000, modes=((1, 1), (1.59, 0.45), (2.14, 0.3), (2.3, 0.2), (2.65, 0.12))):
+    """One drum-head hit: circular-membrane modes with a pitch drop, plus the stick / hand slap."""
+    tt = t(dur)
+    ph = 2 * np.pi * np.cumsum(f * (1 + drop * np.exp(-tt / drop_t))) / SR
+    s = sum(a * np.sin(r * ph) * np.exp(-tt / (decay / r**0.7)) for r, a in modes)
+    s += filt(noise(len(tt)), slap_lo, slap_hi) * np.exp(-tt / 0.012) * slap
+    return s * np.minimum(1, tt / 0.0006)
+
+
+def s_shankh(L):
+    """Conch (shankh) blown: breath, a scoop up into a nasal brassy tone that wavers, long swell (length)."""
+    L = L or 4.5
+    tt = t(L)
+    u = tt / L
+    scoop = 0.9 + 0.1 * np.minimum(1, tt / 0.45) ** 0.7 + 0.025 * np.clip((u - 0.5) / 0.5, 0, 1)
+    waver = 1 + 0.004 * np.sin(2 * np.pi * rng.uniform(4.5, 5.5) * tt) * np.minimum(1, tt / 1.2) + 0.006 * drift(tt, 0.8)
+    f0 = rng.uniform(300, 350) * scoop * waver
+    amp = np.minimum(1, tt / 0.8) ** 1.5 * (0.8 + 0.2 * u) * (1 + 0.05 * drift(tt, 3)) * np.minimum(1, (L - tt) / 0.7) ** 1.3
+    F = [np.full(len(tt), 1050.0), np.full(len(tt), 2400.0), np.full(len(tt), 3500.0)]
+    tone = sum(g * voice(tt, f0 * det, F, bw=(220, 320, 500), noise_amt=0.0, harm=26) for det, g in ((1.0, 1.0), (1.004, 0.35), (0.997, 0.3)))
+    drive = 0.8 + 2.2 * amp  # blowing harder makes it brassier
+    tone = np.tanh(norm(tone) * drive) / np.tanh(drive) * amp
+    breath = norm(moving_band(shaped_noise(L, 0.8), [1600, 1300, 1500], 1.6))
+    breath *= 0.45 * np.exp(-tt / 0.3) * np.minimum(1, tt / 0.03) + 0.06 * amp
+    return hp(reverb(pan(tone + breath, 0), 3.0, 0.3))
+
+
+def s_damru(L):
+    """Shiva's damru: the beads rattle both heads in rapid alternation, accelerating then steady (length)."""
+    L = L or 2.5
+    out = np.zeros((int(L * SR), 2))
+    heads = (rng.uniform(380, 430), rng.uniform(460, 520))
+    at, k = 0.01, 0
+    while at < L - 0.12:
+        rate = 9 + 11 * min(1, at / (L * 0.45)) ** 1.4  # taps per second
+        squeeze = 1 + 0.06 * np.sin(2 * np.pi * at / 1.7)  # squeezing the lacing bends the pitch
+        hit = membrane(heads[k % 2] * squeeze * rng.uniform(0.985, 1.015), 0.22, drop=0.12, drop_t=0.008, decay=0.06, slap=0.9, slap_lo=1200, slap_hi=7000)
+        place(out, pan(hit * rng.uniform(0.75, 1.0), 0.2 if k % 2 else -0.2), at + abs(rng.normal(0, 0.002)))
+        at += 1 / rate
+        k += 1
+    out *= np.minimum(1, (L - t(L)) / 0.1)[:, None]
+    return hp(reverb(out, 0.9, 0.18))
+
+
+def s_mridang(L):
+    """Mridangam phrase (~2 s): ringing pitched right-head strokes (nam, dhin, ta, ki) over the bass left head (thom)."""
+    fr, fl = rng.uniform(255, 295), rng.uniform(70, 85)
+
+    def right(kind):
+        tt = t(0.9)
+        ph = 2 * np.pi * np.cumsum(fr * (1 + 0.012 * np.exp(-tt / 0.05))) / SR
+        partials = {
+            "nam": [(1, 1, 0.32), (2, 0.85, 0.26), (3, 0.6, 0.2), (4, 0.4, 0.14), (5, 0.22, 0.1)],
+            "dhin": [(1, 1, 0.5), (2, 0.4, 0.28), (3, 0.18, 0.15)],
+            "ta": [(1, 0.5, 0.05), (2, 0.4, 0.04), (3, 0.3, 0.03)],
+            "ki": [(1, 0.35, 0.03), (2.6, 0.25, 0.02)],
+        }[kind]
+        s = sum(a * np.sin(r * ph + rng.uniform(0, 6.28)) * np.exp(-tt / d) for r, a, d in partials)
+        s += filt(noise(len(tt)), 800, 6000) * np.exp(-tt / 0.006) * {"nam": 0.35, "dhin": 0.2, "ta": 0.6, "ki": 0.5}[kind]
+        return s * np.minimum(1, tt / 0.0008)
+
+    def left():
+        return membrane(fl, 0.9, drop=0.35, drop_t=0.06, decay=0.35, slap=0.25, slap_lo=150, slap_hi=1500, modes=((1, 1), (1.5, 0.3), (2, 0.15)))
+
+    phrases = [
+        "tham - ki ta dhin - ta ki nam ki ta thom tham ki ta dhin tham",
+        "tham ki ta ki nam - thom - dhin ki ta tham - ki ta nam tham",
+    ]
+    step = 0.12
+    out = np.zeros((int(3 * SR), 2))
+    for i, s in enumerate(phrases[rng.integers(len(phrases))].split()):
+        at = i * step + abs(rng.normal(0, 0.003))
+        g = {"tham": 1.0, "nam": 0.9, "dhin": 0.85, "thom": 0.9, "ta": 0.7, "ki": 0.55}.get(s, 0)
+        if s in ("tham", "thom"):
+            place(out, pan(left(), -0.15), at, g)
+        if s in ("tham", "nam", "dhin", "ta", "ki"):
+            place(out, pan(right("nam" if s == "tham" else s), 0.15), at, g * rng.uniform(0.85, 1.0))
+    return hp(reverb(out, 0.9, 0.18))
+
+
+def s_war_drums(L):
+    """Big ensemble war drums (taiko / nagara): low booms and mid drums in a driving rhythm, unison final hit (length)."""
+    L = L or 6
+    out = np.zeros((int((L + 2) * SR), 2))
+    step = rng.uniform(0.19, 0.22)
+    low = "X..x..X.X.x.X..."
+    mid = "..x.xx.x.x.x.xxx"
+    roll = "xxxxxxxxxxxxXXXX"
+
+    def hit(kind, at, vel):
+        for _ in range(3 if kind == "low" else 4):  # several drummers per part
+            if kind == "low":
+                s = membrane(rng.uniform(46, 56), 1.6, drop=0.5, drop_t=0.05, decay=0.55, slap=0.5, slap_lo=150, slap_hi=1200)
+            else:
+                s = membrane(rng.uniform(105, 135), 0.8, drop=0.35, drop_t=0.03, decay=0.22, slap=0.9, slap_lo=300, slap_hi=4000) * 0.85
+            place(out, pan(s * vel * rng.uniform(0.8, 1.0), rng.uniform(-0.6, 0.6)), at + abs(rng.normal(0, 0.006)))
+
+    bar, at = 0, 0.02
+    while at + 16 * step < L - 0.8:
+        for i in range(16):
+            if low[i] != ".":
+                hit("low", at + i * step, 1.0 if low[i] == "X" else 0.65)
+            m = roll[i] if bar % 4 == 3 else mid[i]
+            if m != ".":
+                hit("mid", at + i * step, (1.0 if m == "X" else 0.6) * (0.6 + 0.4 * i / 15 if bar % 4 == 3 else 1))
+        at += 16 * step
+        bar += 1
+    hit("low", at, 1.2)
+    hit("mid", at, 1.0)
+    out = np.tanh(norm(out) * 1.8)
+    return hp(reverb(out, 2.2, 0.28))
+
+
+def s_thunder(L):
+    """Thunder: a ripping crack overhead, then a long rolling rumble (length)."""
+    L = L or 8
+    tt = t(L)
+    bank = filt(noise(SR), 600, 9000)
+    crack = np.zeros(len(tt))
+    for _ in range(260):  # the rip: a dense cluster of sharp bursts
+        at = 0.04 + rng.exponential(0.09)
+        n = int(rng.uniform(0.001, 0.006) * SR)
+        i0 = rng.integers(0, SR - n)
+        place(crack, bank[i0 : i0 + n] * np.exp(-np.arange(n) / (n / 3)) * rng.uniform(0.2, 1) * np.exp(-(at - 0.04) / 0.25), at)
+    crack = norm(crack) + norm(filt(noise(len(tt)), 80, 5000)) * np.exp(-np.maximum(tt - 0.04, 0) / 0.07) * (tt > 0.04) * 0.6
+    tb = np.maximum(tt - 0.06, 0)
+    boom = np.sin(2 * np.pi * np.cumsum(35 + 40 * np.exp(-tb / 0.3)) / SR) * np.exp(-tb / 1.2) * (tt > 0.06) * np.minimum(1, tb / 0.02)
+    out = np.zeros((len(tt), 2))
+    for ch in range(2):
+        rolls = np.zeros(len(tt))
+        for k, at in enumerate(0.2 + np.cumsum(rng.uniform(0.4, 1.1, 10))):
+            rolls += np.exp(-0.5 * ((tt - at) / (0.35 + 0.22 * k)) ** 2) * rng.uniform(0.5, 1) * np.exp(-at / (L * 0.4))
+        texture = 0.6 + 0.4 * np.abs(drift(tt, 5))
+        rumble = norm(filt(shaped_noise(L, 2.0), 25, 260)) * rolls * texture
+        grumble = norm(filt(noise(len(tt)), 300, 1200)) * rolls**2 * 0.25
+        out[:, ch] = rumble + grumble + 0.5 * boom + 0.75 * np.roll(crack, ch * int(0.0007 * SR))
+    out *= np.minimum(1, (L - tt) / 2)[:, None]
+    return hp(reverb(out, 3.0, 0.25))
+
+
+def s_divine_hit(L):
+    """Divine impact: a reversed shimmer swells in, a deep boom lands, a bright golden shimmer rings on (length of the tail)."""
+    lead, tail = rng.uniform(1.1, 1.5), L or 5
+    out = np.zeros((int((lead + tail) * SR), 2))
+    tl = t(lead)
+    chord = rng.uniform(430, 470) * np.array([1, 1.25, 1.5, 2, 2.5, 3])
+    rise = np.exp((tl - lead) / 0.35)  # like a bell tail played backwards
+    tones = sum(np.sin(2 * np.pi * f * tl + rng.uniform(0, 6.28)) for f in chord) / len(chord)
+    air = norm(moving_band(shaped_noise(lead, 0.4), np.geomspace(1200, 8000, 32), 1.4)) * (tl / lead) ** 4
+    place(out, pan((tones * rise * 0.6 + air * 0.7) * np.minimum(1, (lead - tl) / 0.004), np.sin(2 * np.pi * tl / lead * 1.5) * 0.5), 0)
+    ti = t(tail)
+    sub = np.sin(2 * np.pi * np.cumsum(36 + 70 * np.exp(-ti / 0.06)) / SR) * np.exp(-ti / 1.3)
+    punch = norm(filt(noise(len(ti)), 40, 400)) * np.exp(-ti / 0.05) * 0.7
+    snap = norm(filt(noise(len(ti)), 1500, 9000)) * np.exp(-ti / 0.012) * 0.45
+    ring = sum(np.sin(2 * np.pi * f * 2 * ti + rng.uniform(0, 6.28)) * (1 + 0.3 * np.sin(2 * np.pi * rng.uniform(0.5, 2) * ti)) * np.exp(-ti / rng.uniform(1.5, 3)) for f in chord) * 0.07
+    place(out, pan((sub + punch + snap) * np.minimum(1, ti / 0.002) + ring, 0), lead)
+    place(out, norm(s_shimmer(tail * 0.7)) * 0.3, lead)
+    return hp(reverb(out, 3.5, 0.3))
+
+
+def s_aura_hum(L):
+    """Deep mystical OM-like drone: a rich harmonic hum breathing between 'O' and 'M' colours, an overtone gliding above (length)."""
+    L = L or 12
+    tt = t(L)
+    f = rng.uniform(63, 70)
+    breathe = np.sin(2 * np.pi * tt / rng.uniform(7, 9))
+    F1, F2 = 420 + 120 * breathe, 850 + 150 * breathe
+    Fo = f * (8 + 3 * (0.5 + 0.5 * np.sin(2 * np.pi * tt / 11 + 1)))  # overtone gliding over harmonics 8-11
+    out = np.zeros((len(tt), 2))
+    for det, p in ((-0.18, -0.4), (0.0, 0.0), (0.21, 0.4)):
+        ph = 2 * np.pi * (f + det) * tt
+        s = np.zeros(len(tt))
+        for h in range(1, 80):
+            fh = h * (f + det)
+            if fh > 5000:
+                break
+            g = 0.06 + 0.9 * np.exp(-fh / 180) + np.exp(-0.5 * ((fh - F1) / 140) ** 2) + 0.55 * np.exp(-0.5 * ((fh - F2) / 200) ** 2) + 0.45 * np.exp(-0.5 * ((fh - Fo) / 45) ** 2)
+            s += g * np.sin(h * ph + rng.uniform(0, 6.28)) / h**0.4
+        out += pan(s, p)
+    out += pan(np.sin(np.pi * f * tt) * 0.35 * np.abs(out).max(), 0)  # sub octave
+    out *= ((0.9 + 0.1 * drift(tt, 0.2)) * np.minimum(1, np.minimum(tt / 2.5, (L - tt) / 3)))[:, None]
+    return hp(reverb(out, 4, 0.35))
+
+
+def s_chakra(L):
+    """Spinning discus (Sudarshan chakra) flying past: rotating whirr, serrated-edge buzz and a metallic ring, with doppler (length)."""
+    L = L or 2.5
+    tt = t(L)
+    side = rng.choice([-1, 1])
+    x = (tt / L * 2 - 1) * side
+    r = np.sqrt(x**2 + 0.22**2)
+    dop = 1 - 0.12 * x * side / r  # higher while coming in, lower going away
+    spin = 2 * np.pi * np.cumsum(rng.uniform(16, 22) * dop) / SR
+    whirr = norm(moving_band(shaped_noise(L, 0.8), 1000 * dop[:: SR // 100], 1.4)) * (0.35 + 0.65 * (0.5 + 0.5 * np.sin(spin)) ** 3)
+    edge = norm(moving_band(shaped_noise(L, 0.3), 4500 * dop[:: SR // 100], 1.0)) * (0.5 + 0.5 * np.sin(4 * spin)) ** 2 * 0.5
+    base = rng.uniform(1100, 1500)
+    ring = sum(a * np.sin(2 * np.pi * np.cumsum(base * k * dop) / SR) for k, a in ((1, 1), (2.43, 0.5), (3.97, 0.3), (5.6, 0.15))) * (0.8 + 0.2 * np.sin(spin)) * 0.2
+    s = (whirr + edge + ring) * (0.22 / r) ** 0.9 * np.minimum(1, np.minimum(tt / 0.05, (L - tt) / 0.15))
+    return hp(reverb(pan(s, x * 0.85), 1.0, 0.2))
+
+
+def s_arrow(L):
+    """Arrow loosed: bowstring twang and snap, then a fast whistling whoosh flying away."""
+    out = np.zeros((SR, 2))
+    tt = t(0.6)
+    ph = 2 * np.pi * np.cumsum(rng.uniform(95, 125) * (1 + 0.05 * np.exp(-tt / 0.015))) / SR
+    twang = norm(sum(np.sin(h * ph) / h**0.9 * np.exp(-tt / (0.28 / h**0.35)) for h in range(1, 14))) * np.minimum(1, tt / 0.0005)
+    twang += norm(filt(noise(len(tt)), 1500, 8000)) * np.exp(-tt / 0.002) * 0.8  # release snap
+    twang += np.sin(2 * np.pi * 210 * tt) * np.exp(-tt / 0.04) * 0.4  # bow limb knock
+    place(out, pan(twang * 0.6, 0), 0)
+    fly = rng.uniform(0.38, 0.5)
+    tw = t(fly)
+    v = tw / fly
+    air = norm(moving_band(shaped_noise(fly, 0.6), np.interp(np.linspace(0, 1, 32), [0, 0.2, 1], [900, 3800, 1600]), 1.0))
+    air *= 0.7 + 0.3 * np.sin(2 * np.pi * rng.uniform(55, 75) * tw)  # fletching flutter
+    whistle = np.sin(2 * np.pi * np.cumsum(np.interp(v, [0, 0.2, 1], [2600, 2900, 2100])) / SR) * 0.12
+    env = np.minimum(1, v / 0.12) ** 2 * np.exp(-np.maximum(v - 0.12, 0) / 0.3)
+    place(out, pan((air * 1.3 + whistle) * env, rng.choice([-1, 1]) * np.clip(v * 1.2, 0, 0.8)), 0.02)
+    return hp(reverb(out, 0.8, 0.15))
+
+
+def s_hiss(L):
+    """Large snake hiss: a hard sibilant hiss with a throaty undertone, swelling and tapering (length)."""
+    L = L or 2.5
+    tt = t(L)
+    amp = np.minimum(1, tt / 0.12) ** 1.5 * (1 + 0.12 * drift(tt, 2.5)) * np.minimum(1, (L - tt) / (0.35 * L)) ** 1.4
+    common = shaped_noise(L, 0.2)
+    out = np.zeros((len(tt), 2))
+    for ch in range(2):
+        src = common * 0.7 + shaped_noise(L, 0.2) * 0.5
+        hi = norm(moving_band(src, 5200 * (1 + 0.12 * drift(np.linspace(0, L, 64), 0.8)), 1.3))
+        mid = norm(moving_band(src, [2600], 1.0))
+        throat = norm(moving_band(src, [900], 1.0))
+        out[:, ch] = (hi + 0.35 * mid + 0.15 * throat) * amp
+    return hp(reverb(out, 0.6, 0.12))
+
+
+def s_sea_waves(L):
+    """Ocean ambience: waves surging in, breaking and washing out in foam over a low swell (length)."""
+    L = L or 20
+    tt = t(L)
+    out = np.zeros((len(tt) + 8 * SR, 2))
+    for ch in range(2):
+        out[: len(tt), ch] += norm(filt(shaped_noise(L, 1.6), 30, 500)) * 0.18
+    at = -rng.uniform(1, 3)
+    while at < L - 2:
+        D = rng.uniform(5, 7.5)
+        tw = t(D)
+        v = tw / D
+        crash = rng.uniform(0.38, 0.5)
+        env = np.where(v < crash, (v / crash) ** 2.2, np.exp(-(v - crash) / 0.22))
+        body = norm(moving_band(shaped_noise(D, 1.2), np.interp(np.linspace(0, 1, 64), [0, crash, crash + 0.05, 1], [250, 1300, 2600, 900]), 2.2))
+        fizz = norm(filt(noise(len(tw)), 2500, 10000) * (0.3 + grains(len(tw), 3)))
+        fizz *= np.clip((v - crash) / 0.05, 0, 1) * np.exp(-np.maximum(v - crash, 0) / 0.3) * 0.5
+        place(out, pan((body * env + fizz) * rng.uniform(0.7, 1), rng.uniform(-0.45, 0.45)), at)
+        at += rng.uniform(4.5, 7)
+    out = out[: len(tt)] * np.minimum(1, np.minimum(tt / 2, (L - tt) / 2))[:, None]
+    return hp(reverb(out, 1.2, 0.15))
+
+
+def s_churn(L):
+    """Giant churning ocean: deep water swirling round the stereo field, turbulence, big glugs and sloshes (length)."""
+    L = L or 12
+    tt = t(L)
+    P = rng.uniform(3.2, 4.2)
+    out = np.zeros((len(tt), 2))
+    sub = norm(filt(shaped_noise(L, 2.0), 25, 70)) * 0.4
+    for ch in range(2):
+        sw = 0.5 + 0.5 * np.sin(2 * np.pi * tt / P + ch * 1.2)
+        deep = norm(moving_band(shaped_noise(L, 1.8), 110 + 220 * (0.5 + 0.5 * np.sin(2 * np.pi * np.linspace(0, L, 256) / P + ch * 1.2)), 1.6))
+        turb = norm(filt(shaped_noise(L, 1.0), 500, 2200)) * (0.3 + 0.7 * np.abs(drift(tt, 1.8))) * sw**2
+        glugs = fit(scatter(L, 9, lambda: drop_chirp(rng.uniform(70, 130), rng.uniform(180, 320), rng.uniform(0.12, 0.28))), len(tt))
+        out[:, ch] = deep * (0.55 + 0.45 * sw) + 0.35 * turb + 0.5 * glugs + sub
+    for k in np.arange(P / 4, L, P):  # a slosh at each swirl peak
+        d = rng.uniform(1.0, 1.6)
+        ts = t(d)
+        slosh = norm(filt(noise(len(ts)), 400, 4000)) * np.minimum(1, ts / 0.3) ** 2 * np.exp(-np.maximum(ts - 0.3, 0) / 0.35) * 0.4
+        place(out, pan(slosh, rng.uniform(-0.6, 0.6)), k - 0.3)
+    out *= np.minimum(1, np.minimum(tt / 1.5, (L - tt) / 2))[:, None]
+    return hp(reverb(out, 2.0, 0.25))
+
+
+def s_stone_grind(L):
+    """Huge stone grinding and turning: low rumble, gritty scraping, stick-slip groans and settling thumps (length)."""
+    L = L or 6
+    tt = t(L)
+    P = rng.uniform(2.0, 2.8)
+    press = 0.55 + 0.45 * np.sin(2 * np.pi * tt / P) ** 2
+    rumble = norm(filt(shaped_noise(L, 2.0), 25, 160))
+    f0 = rng.uniform(42, 55) * (1 + 0.08 * drift(tt, 0.6)) * (1 + 0.15 * press)
+    groan = np.tanh(norm(voice(tt, f0, [np.full(len(tt), 280.0), np.full(len(tt), 650.0)], bw=(120, 200), noise_amt=0.05, harm=40, rough=1.6)) * 2)
+    slip = (0.5 + 0.5 * np.sin(2 * np.pi * np.cumsum(22 * (1 + 0.3 * drift(tt, 0.7))) / SR)) ** 4  # stick-slip judder
+    groan *= (0.3 + 0.7 * slip) * np.clip(drift(tt, 0.35) + 0.4, 0, 1)
+    out = np.zeros((len(tt), 2))
+    for ch in range(2):
+        grit = norm(filt(noise(len(tt)), 180, 2800) * grains(len(tt), 6))
+        out[:, ch] = (0.6 * rumble + 0.8 * grit) * press + 0.7 * groan
+    for _ in range(3):
+        place(out, pan(membrane(rng.uniform(38, 48), 1.2, drop=0.3, decay=0.4, slap=0.4, slap_lo=100, slap_hi=900) * 0.4, rng.uniform(-0.3, 0.3)), rng.uniform(0.5, L - 1.2))
+    out *= np.minimum(1, np.minimum(tt / 0.6, (L - tt) / 1.0))[:, None]
+    return hp(reverb(out, 1.6, 0.25))
+
+
+def s_boil(L):
+    """Thick toxic boiling: heavy blorping bubbles, small bubbles, surface pops and a crackling sizzle (length)."""
+    L = L or 4
+    tt = t(L)
+    bank = filt(noise(SR), 800, 5000)
+
+    def popper():
+        n = int(rng.uniform(0.001, 0.003) * SR)
+        i0 = rng.integers(0, SR - n)
+        return bank[i0 : i0 + n] * np.exp(-np.arange(n) / (n / 3))
+
+    out = np.zeros((len(tt), 2))
+    for ch in range(2):
+        blorps = fit(scatter(L, 16, lambda: drop_chirp(rng.uniform(110, 220), rng.uniform(260, 520), rng.uniform(0.08, 0.18))), len(tt))
+        bubbles = fit(scatter(L, 55, lambda: drop_chirp(rng.uniform(300, 700), rng.uniform(800, 1800), rng.uniform(0.02, 0.05))), len(tt))
+        pops = norm(fit(scatter(L, 25, popper), len(tt)))
+        sizzle = norm(filt(noise(len(tt)), 3500, 12000) * (0.12 + grains(len(tt), 4)))
+        bed = norm(filt(shaped_noise(L, 1.2), 150, 700))
+        out[:, ch] = 0.9 * blorps + 0.5 * bubbles + 0.3 * pops + 0.6 * sizzle + 0.25 * bed
+    out *= np.minimum(1, np.minimum(tt / 0.3, (L - tt) / 0.5))[:, None]
+    return hp(reverb(out, 0.5, 0.12))
+
+
+def s_gong(L):
+    """Large temple gong: soft mallet thump, deep inharmonic tone, high partials blooming into a long shimmering decay."""
+    L = L or 10
+    tt = t(L)
+    f0 = rng.uniform(68, 82)
+    low = [(1, 1.0), (1.52, 0.7), (2.0, 0.55), (2.31, 0.5), (2.79, 0.45), (3.4, 0.4), (4.1, 0.35)]
+    high = [(r, 0.3 * r**-0.25) for r in np.sort(np.exp(rng.uniform(np.log(4.5), np.log(80), 46)))]
+    glide = 1 + 0.006 * np.exp(-tt / 0.5)  # the tone settles slightly after the strike
+    out = np.zeros((len(tt), 2))
+    for r, a in low + high:
+        if f0 * r > 15000:
+            continue
+        rise = 0.003 if r < 4.5 else rng.uniform(0.15, 0.9) * min(1, r / 20)  # high partials bloom after the hit
+        e = (1 - np.exp(-tt / rise)) * np.exp(-tt / (L * 0.5 / (1 + 0.03 * r)))
+        ph = 2 * np.pi * np.cumsum(f0 * r * glide) / SR
+        s = np.sin(ph + rng.uniform(0, 6.28)) + 0.6 * np.sin(ph + 2 * np.pi * rng.uniform(0.2, 1.4) * tt + rng.uniform(0, 6.28))
+        out += pan(a * e * s, rng.uniform(-0.4, 0.4))
+    thump = norm(filt(noise(len(tt)), 30, 600)) * np.exp(-tt / 0.03) * 0.8 + np.sin(2 * np.pi * 55 * tt) * np.exp(-tt / 0.15) * 0.5
+    out = norm(out) + pan(thump * np.minimum(1, tt / 0.002), 0) * 0.6
+    return hp(reverb(out, 4.5, 0.3))
+
+
+def s_ghungroo(L):
+    """Ankle bells (ghungroo): bright tiny-bell jingles in clusters on each step of a dance, light jingle between (length)."""
+    L = L or 2.5
+    n = int(L * SR)
+    out = np.zeros((n + SR, 2))
+    bells = []
+    for _ in range(24):
+        tb = t(0.25)
+        f = rng.uniform(3200, 5800)
+        d = rng.uniform(0.06, 0.16)
+        b = sum(a * np.sin(2 * np.pi * f * r * tb + rng.uniform(0, 6.28)) * np.exp(-tb / (d / r**0.5)) for r, a in ((1, 1), (1.47, 0.5), (2.09, 0.3), (2.76, 0.15)) if f * r < 16000)
+        b += norm(filt(noise(len(tb)), 5000, 12000)) * np.exp(-tb / 0.003) * 0.6  # the pellet inside
+        bells.append(b * np.minimum(1, tb / 0.0004))
+
+    def jingle(at, g):
+        place(out, pan(bells[rng.integers(len(bells))] * g * rng.uniform(0.4, 1), rng.uniform(-0.5, 0.5)), at)
+
+    beat, at = rng.uniform(0.22, 0.28), 0.02
+    while at < L - 0.3:
+        for _ in range(rng.integers(18, 32)):  # one step: a burst of bells
+            jingle(at + rng.exponential(0.012), 1.0)
+        at += beat * rng.choice([1, 1, 0.5, 1.5])
+    for _ in range(int(L * 50)):
+        jingle(rng.uniform(0, L - 0.1), rng.uniform(0.15, 0.3))
+    out = out[:n] * np.minimum(1, (L - t(L)) / 0.2)[:, None]
+    return hp(reverb(out, 0.8, 0.18))
+
+
+def s_crowd_war(L):
+    """Distant army in battle: a wash of many roaring voices (no words), surging, with faint clashes of metal (length)."""
+    L = L or 10
+    tt = t(L)
+    out = np.zeros((len(tt), 2))
+    for _ in range(32):
+        env = np.zeros(len(tt))
+        at = rng.uniform(-1, 1.5)
+        while at < L:
+            d = rng.uniform(0.9, 2.4)
+            env += np.exp(-0.5 * ((tt - at - d / 2) / (d / 3.2)) ** 2)  # one shout
+            at += d + rng.uniform(0.1, 1.2)
+        env = np.minimum(env, 1)
+        f0 = rng.uniform(95, 200) * (1 + 0.18 * env) * (1 + 0.02 * drift(tt, 5))
+        F1, F2 = np.array([(750, 1200), (550, 900), (650, 1700)][rng.integers(3)]) * rng.uniform(0.9, 1.1)
+        s = voice(tt, f0, [np.full(len(tt), F1), np.full(len(tt), F2), np.full(len(tt), 2600.0)], bw=(200, 260, 400), noise_amt=0.2, harm=18, rough=0.6)
+        out += pan(norm(s) * env, rng.uniform(-0.8, 0.8))
+    out = norm(filt(out, 60, 1600))  # distance
+    surge = 0.65 + 0.35 * np.clip(drift(tt, 0.12), -1, 1)
+    for ch in range(2):
+        out[:, ch] = out[:, ch] * surge + norm(filt(shaped_noise(L, 1.0), 150, 1500)) * 0.35 * surge
+    for _ in range(int(L * 0.7)):
+        place(out, pan(norm(filt(s_clank(0.6).mean(1), 200, 3000)) * rng.uniform(0.08, 0.18), rng.uniform(-0.7, 0.7)), rng.uniform(0.5, L - 1))
+    out *= np.minimum(1, np.minimum(tt / 1.5, (L - tt) / 2))[:, None]
+    return hp(reverb(out, 3.0, 0.45))
+
+
+def s_chains(L):
+    """Heavy iron chains: shaken in rattling bursts of clinking links, then dropped with a clunk."""
+    L = L or 2.4
+    out = np.zeros((int((L + 1) * SR), 2))
+    grit = filt(noise(SR), 2500, 9000)
+
+    def link(heavy):
+        d = rng.uniform(0.05, 0.12) if heavy else rng.uniform(0.02, 0.07)
+        tl = t(d * 4)
+        f = rng.uniform(450, 900) if heavy else rng.uniform(1700, 4200)
+        s = sum(a * np.sin(2 * np.pi * f * r * tl + rng.uniform(0, 6.28)) * np.exp(-tl / (d / r**0.6)) for r, a in ((1, 1), (2.21, 0.6), (3.73, 0.4), (5.9, 0.2)) if f * r < 16000)
+        i0 = rng.integers(0, SR - len(tl))
+        s += norm(grit[i0 : i0 + len(tl)]) * np.exp(-tl / 0.002) * 1.2  # contact click
+        if heavy:
+            s += np.sin(2 * np.pi * rng.uniform(140, 200) * tl) * np.exp(-tl / 0.03) * 0.8
+        return s * np.minimum(1, tl / 0.0003)
+
+    drop = L - 0.7
+    for at0 in np.linspace(0.02, drop - 0.55, 3) + rng.uniform(0, 0.08, 3):
+        dur = rng.uniform(0.3, 0.5)
+        for _ in range(int(dur * 160)):  # most links clatter early in each shake
+            place(out, pan(link(rng.random() < 0.25) * rng.uniform(0.3, 1), rng.uniform(-0.4, 0.4)), at0 + rng.beta(1.5, 3) * dur)
+    for _ in range(14):
+        place(out, pan(link(True) * rng.uniform(0.5, 1), rng.uniform(-0.3, 0.3)), drop + rng.exponential(0.05))
+    place(out, pan(membrane(rng.uniform(80, 100), 0.5, drop=0.2, decay=0.12, slap=0.5, slap_lo=200, slap_hi=2000), 0), drop)
+    return hp(reverb(out, 0.7, 0.18))
+
+
+def s_poison_smoke(L):
+    """Poison smoke: a dark ominous whoosh over a dissonant low drone, then a gassy hiss spreading wide (length)."""
+    L = L or 4
+    tt = t(L)
+    u = tt / L
+    whoosh = norm(moving_band(shaped_noise(L, 1.5), np.interp(np.linspace(0, 1, 64), [0, 0.18, 1], [120, 520, 200]), 1.6))
+    whoosh *= np.minimum(1, u / 0.18) ** 2 * np.exp(-np.maximum(u - 0.18, 0) / 0.45)
+    dark = sum(np.sin(h * 2 * np.pi * f * tt) / h for f in (55, 58.3, 77.8) for h in range(1, 9))
+    dark = norm(filt(dark, 30, 400)) * np.minimum(1, u / 0.25) * np.minimum(1, (1 - u) / 0.4) * 0.35
+    spread = np.clip((u - 0.1) / 0.5, 0, 1)
+    env = np.clip((u - 0.08) / 0.35, 0, 1) ** 1.5 * np.minimum(1, (1 - u) / 0.45) * (0.75 + 0.25 * np.abs(drift(tt, 9)))
+    mid = norm(filt(noise(len(tt)), 2500, 9000))
+    out = pan(whoosh + dark, 0)
+    for ch in range(2):  # the hiss starts in the centre and spreads to both sides
+        out[:, ch] += (mid * (1 - 0.6 * spread) + norm(filt(noise(len(tt)), 2500, 9000)) * spread) * env * 0.45
+    return hp(reverb(out, 2.5, 0.3))
+
+
 # name: (function, category folder in exp_vids, library peak dBFS, description)
 SOUNDS = {
     "pop": (lambda L: s_pop(L), "01-ui-motion", -30.5, "bubbly pop for pop-ins"),
@@ -827,6 +1323,26 @@ SOUNDS = {
     "woof": (s_woof, "08-nature-animals", -30.0, "small puppy bark: arf!"),
     "tweet": (s_tweet, "08-nature-animals", -36.0, "little birds chirping (length)"),
     "splat": (s_splat, "02-reactions-comedy", -30.0, "wet mud splat"),
+    # mythology / katha (Dev Katha HQ)
+    "shankh": (s_shankh, "09-spiritual", -28.0, "conch blow: breath, scoop up, wavering brassy swell (length)"),
+    "damru": (s_damru, "09-spiritual", -30.0, "Shiva's damru rattle, accelerating then steady (length)"),
+    "mridang": (s_mridang, "09-spiritual", -30.0, "mridangam phrase, ~2 s (each variant a different phrase)"),
+    "war-drums": (s_war_drums, "03-impacts-tension", -24.0, "ensemble war drums, booming rhythm (length)"),
+    "thunder": (s_thunder, "08-nature-animals", -22.0, "thunder crack + long rolling rumble (length)"),
+    "divine-hit": (s_divine_hit, "03-impacts-tension", -21.0, "reverse swell -> divine boom + shimmer tail (length)"),
+    "aura-hum": (s_aura_hum, "09-spiritual", -32.0, "deep OM-like harmonic drone (length)"),
+    "chakra": (s_chakra, "03-impacts-tension", -28.0, "spinning discus whirr + metal ring flying past (length)"),
+    "arrow": (s_arrow, "03-impacts-tension", -28.0, "bowstring twang + arrow whoosh"),
+    "hiss": (s_hiss, "08-nature-animals", -32.0, "large snake hiss (length)"),
+    "sea-waves": (s_sea_waves, "08-nature-animals", -34.0, "ocean waves surge and wash (length)"),
+    "churn": (s_churn, "08-nature-animals", -30.0, "giant churning ocean, swirling water (length)"),
+    "stone-grind": (s_stone_grind, "03-impacts-tension", -30.0, "huge stone grinding / turning rumble (length)"),
+    "boil": (s_boil, "08-nature-animals", -33.0, "thick toxic boiling + sizzle (length)"),
+    "gong": (s_gong, "09-spiritual", -26.0, "large temple gong, long shimmering decay (length)"),
+    "ghungroo": (s_ghungroo, "09-spiritual", -32.0, "ankle bells jingling on dance steps (length)"),
+    "crowd-war": (s_crowd_war, "03-impacts-tension", -32.0, "distant army battle roar, no words (length)"),
+    "chains": (s_chains, "06-everyday-objects", -30.0, "heavy chains rattled, then dropped"),
+    "poison-smoke": (s_poison_smoke, "03-impacts-tension", -30.0, "dark whoosh + spreading gassy hiss (length)"),
 }
 
 

@@ -14,6 +14,7 @@ If the user gives only a script, generate the voiceover with Azure first: format
 
 ## Before building (decide, don't ask)
 The user does not want approval stops: make these decisions yourself from the style rules, record them in `Stories/<story>/plan.md`, build through to the finished render, and report at the end. (Still ask which voice for a new English voiceover, and ask only when genuinely blocked, e.g. a real-world sound that can't be synthesised.)
+0. **Story review first** (`tools/yt-skills/story-review`): score the script (hook + retention checks), rewrite it, re-score, save `review.md`, then format the edited script for the voiceover.
 1. Plan: parts (~1.5–2.5 min each, cut in a pause between sentences), cast (reuse vs new), background mood per section, storyboard for Part 1.
 2. SFX: build the cue plan from the files **already in `public/sfx`**. When nothing existing works, first try `python ../tools/synth.py <sound> --to exp_vids` (`--list` shows the types: pops, whooshes, dings, shimmers, risers, booms, heartbeat, ticks, wind, roar, meow, rain…); it writes `<sound>-synth*.mp3` at library level. Tell the user which files you added. Ask the user for a file only for real-world sounds synthesis can't do (animals, vehicles, glass, crowds), 1–2 at most. The user dislikes long shopping lists.
 3. Resolve open questions with sensible defaults (tone, sensitive labels/numbers, real people, title) and note them in plan.md.
@@ -23,9 +24,11 @@ The user does not want approval stops: make these decisions yourself from the st
 - **Big characters**: leads at Figure scale ~1.5–1.9, never cut off at the frame edge.
 - New visual beats land on the exact spoken words (labels pop, props enter, expressions change).
 - Colourful backgrounds that change mood per section (never plain white).
-- **No subtitles, no background music.** Short labels only: chapter banners, names, key terms. Speech bubbles for short quoted lines are fine.
+- **No subtitles.** Short labels only: chapter banners, names, key terms. Speech bubbles for short quoted lines are fine.
+- **Background music: none for now.** At the start of the NEXT story, ask the user whether to add a music bed and in what style (2026-10-08: they want to think about it; the kidsmusic.py ukulele/marimba bed was rejected for this channel, "sounds very bad"). If music is added, the ducking pattern is in `src/TrickBrain/v2/music.tsx` (0.06 under speech / 0.12 in pauses; voice ≈ −23 LUFS).
 - Keep the camera inside the set: at zoom `z`, the focus x must stay within `[W/2/z − 80, W − W/2/z + 80]` (same for y) or a black strip shows.
 - Labels must not cover faces; check every still for overlaps.
+- **Crops are judged on screen, after the camera**: a label inside the set can still be cut off when the camera is zoomed (story 03 v2: a "×10" title cut at the top edge at 0:28). Keep every label/title/stamp ≥ 60 px inside the frame at the zoom it's seen at, and before the final render do a dense stills sweep (one still every ~1.5 s, scale 0.25, 4×4 contact sheets) of the whole film.
 - Serious stories: calm, awed tone with gentle humour; no comedy stings.
 - Recurring cast (`ExtremeWealth/lib/Figure.tsx`): Everyman (blue cap), Billionaire, Yes-men, Scientist (lab coat), Brain mascot. `Figure` also supports `hair` (short/long/bun), `outfit` gown/scrubs, `hat="surgical"`, `mask`, `ghost` (soul tail), expressions `asleep`/`blissful`.
 - Real people appear as plain stick figures with a name tag — no likenesses.

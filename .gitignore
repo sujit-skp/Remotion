@@ -57,3 +57,7 @@ publish-log.json
 # Publisher: local state and build output
 publisher/data/
 publisher/dist/
+
+# upstream copy of the YouTube skill pack (adapted version lives in tools/yt-skills)
+youtube-agent-skill/
+__pycache__/

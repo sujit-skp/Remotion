@@ -11,6 +11,7 @@ import { FLOOR_Y, RED, SceneProps, popAt, ramp, shakeAt, useNow } from "../../Ex
 import { Shot, ease } from "../../WhenYouDie/lib/camera";
 import { Hero } from "../lib/cast";
 import { DESK_TOP, HomeOffice } from "../lib/sets";
+import { V2_ACTIVE } from "../v2";
 import { BrainShades, Check, HardThings, JailCard, ProfileCard, RedX, Shield, SparkleRing, Tally, TaskTower, WideBg, WideFloor } from "./props";
 
 // Hero at the desk: sitting on the chair, facing the monitor
@@ -116,7 +117,9 @@ export const C_NotLazy: React.FC<SceneProps> = ({ t0 }) => {
   const now = useNow(t0);
   const shatter = 22.9;
   const k = ramp(now, shatter, shatter + 0.8);
-  const grab = ease(ramp(now, 27.7, 28.3));
+  // v2 cut the get-out-of-jail-free line, so the card (and the grab) only plays with the v1 voice
+  const card = V2_ACTIVE ? 0 : 1;
+  const grab = card * ease(ramp(now, 27.7, 28.3));
   const flawOut = ramp(now, 30.4, 30.8);
   const heroArm = now < 27.7 ? (now > 25.2 ? 60 : 30) : 30 + 100 * grab;
   return (
@@ -166,12 +169,12 @@ export const C_NotLazy: React.FC<SceneProps> = ({ t0 }) => {
         <JailCard
           x={1250 + (655 - 1250) * grab}
           y={420 + (420 - 420) * grab}
-          s={(1 - 0.65 * grab) * popAt(now, 25.19)}
+          s={card * (1 - 0.65 * grab) * popAt(now, 25.19)}
           flip={Math.abs(Math.cos(ramp(now, 25.19, 26.0) * Math.PI * 2))}
           rot={-6 + 12 * grab}
         />
-        <SparkleRing x={1250} y={420} r={300} now={now} opacity={ramp(now, 26.0, 26.2) * ramp(now, 27.6, 27.9, 1, 0)} n={6} />
-        <SparkleRing x={655} y={420} r={130} now={now} opacity={ramp(now, 28.2, 28.4) * ramp(now, 29.0, 29.3, 1, 0)} n={4} size={20} />
+        <SparkleRing x={1250} y={420} r={300} now={now} opacity={card * ramp(now, 26.0, 26.2) * ramp(now, 27.6, 27.9, 1, 0)} n={6} />
+        <SparkleRing x={655} y={420} r={130} now={now} opacity={card * ramp(now, 28.2, 28.4) * ramp(now, 29.0, 29.3, 1, 0)} n={4} size={20} />
         {/* not a character flaw … */}
         <g opacity={1 - flawOut} transform={`translate(0 ${-200 * flawOut})`}>
           <Tag x={1250} y={380} text="CHARACTER FLAW" size={70} color="#5b6472" scale={popAt(now, 29.09)} rotate={-3} />

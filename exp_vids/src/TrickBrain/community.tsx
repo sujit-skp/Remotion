@@ -12,7 +12,7 @@ import { Couch, Zzz } from "./part5/props";
 
 const S = 1080;
 
-const Card: React.FC<{ readonly children: React.ReactNode }> = ({ children }) => (
+export const Card: React.FC<{ readonly children: React.ReactNode }> = ({ children }) => (
   <svg viewBox={`0 0 ${S} ${S}`} width={S} height={S} style={{ position: "absolute", inset: 0 }}>
     <g stroke={INK} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" fill="none">
       {children}
@@ -20,7 +20,7 @@ const Card: React.FC<{ readonly children: React.ReactNode }> = ({ children }) =>
   </svg>
 );
 
-const Rays: React.FC<{ readonly cx: number; readonly cy: number; readonly a: string; readonly b: string; readonly n?: number }> = ({ cx, cy, a, b, n = 22 }) => (
+export const Rays: React.FC<{ readonly cx: number; readonly cy: number; readonly a: string; readonly b: string; readonly n?: number }> = ({ cx, cy, a, b, n = 22 }) => (
   <g stroke="none">
     <rect x={0} y={0} width={S} height={S} fill={a} />
     {Array.from({ length: n }, (_, i) => {
@@ -32,7 +32,7 @@ const Rays: React.FC<{ readonly cx: number; readonly cy: number; readonly a: str
   </g>
 );
 
-const Vignette: React.FC<{ readonly id: string }> = ({ id }) => (
+export const Vignette: React.FC<{ readonly id: string }> = ({ id }) => (
   <>
     <defs>
       <radialGradient id={id} cx="50%" cy="45%" r="75%">
@@ -45,7 +45,7 @@ const Vignette: React.FC<{ readonly id: string }> = ({ id }) => (
 );
 
 // Bottom caption strip + channel tag and "n/4" page marker
-const Footer: React.FC<{ readonly n: number; readonly text: string; readonly accent: string }> = ({ n, text, accent }) => (
+export const Footer: React.FC<{ readonly n: number; readonly text: string; readonly accent: string }> = ({ n, text, accent }) => (
   <g>
     <rect x={50} y={880} width={980} height={120} rx={30} fill={WHITE} strokeWidth={8} />
     <text x={540} y={955} textAnchor="middle" fontFamily={HAND_FONT} fontSize={50} fill={INK} stroke="none">

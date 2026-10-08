@@ -1,0 +1,93 @@
+// Characters of story 02. Lock strings are pasted verbatim into every prompt by tools/build_story.py.
+// card: <name on the name card> | <short title under it>
+
+## भगवान शिव
+key: shiva
+role: महादेव, आदियोगी, कैलाशपति — before he drinks the poison | Male
+card: महादेव शिव | कैलाशपति · आदियोगी
+lock: a high-quality stylized 3D cinematic CGI character of a powerful male supreme ascetic deity, age 32, monumental towering height, stylized ash-grey-blue skin, thick matted jata locks adorned with crescent moon and ribbon of river Ganga, third eye mark on the forehead, with exactly two arms, wearing stylized CGI tiger-skin garments and saffron sash, sacred rudraksha malas around a bare neck, glowing trishul and damru, serene compassionate cosmic expression, clearly computer-generated, not photorealistic, not live-action
+
+## नीलकंठ महादेव
+key: neelkanth
+role: Shiva after drinking Halahal — the blue throat | Male
+card: नीलकंठ | जिसका कंठ नीला हो
+lock: a high-quality stylized 3D cinematic CGI character of a powerful male supreme ascetic deity, age 32, monumental towering height, stylized ash-grey-blue skin, a softly glowing deep sapphire-blue throat, thick matted jata locks adorned with crescent moon and ribbon of river Ganga, third eye mark on the forehead, with exactly two arms, wearing stylized CGI tiger-skin garments and saffron sash, sacred rudraksha malas, glowing trishul and damru, serene compassionate cosmic expression of calm endurance, clearly computer-generated, not photorealistic, not live-action
+
+## माँ पार्वती
+key: parvati
+role: Shiva's consort, Adi-Shakti | Female
+card: माँ पार्वती | आदिशक्ति
+lock: a high-quality stylized 3D cinematic CGI character of a graceful divine female goddess, age 28, elegant tall height, stylized radiant fair golden skin, long black hair in a jewelled bun with jasmine, a delicate gold crown and red sindoor, with exactly two arms, wearing stylized CGI deep red silk saree with heavy gold zari border, gold necklaces, earrings and green-and-gold bangles, loving compassionate expression, clearly computer-generated, not photorealistic, not live-action
+
+## भगवान विष्णु
+key: vishnu
+role: The preserver, guide of the devas | Male
+card: भगवान विष्णु | सृष्टि के पालनहार
+lock: a high-quality stylized 3D cinematic CGI character of a majestic male preserver deity, age 30, tall divine height, stylized luminous deep-blue skin, long dark curly hair under a tall jewelled golden kirita mukut, with exactly four arms, wearing stylized CGI golden-yellow silk pitambar and royal sash, Kaustubha gem, vanamala garland and pearl malas, holding Sudarshana Chakra, Panchajanya shankha, golden gada and a pink lotus, serene wise smile, clearly computer-generated, not photorealistic, not live-action
+
+## कूर्म अवतार
+key: kurma
+role: Vishnu's giant tortoise avatar | Male
+card: कूर्म अवतार | भगवान विष्णु का कछुआ रूप
+lock: a high-quality stylized 3D cinematic CGI creature of the Kurma avatar, a colossal divine tortoise as large as an island, stylized jade-green and bronze skin, with exactly zero human arms and four massive flippers, a vast domed shell engraved with glowing golden lotus mandalas, golden ornaments and a Vaishnava tilak on the brow, calm ancient eyes full of compassion, clearly computer-generated, not photorealistic, not live-action
+
+## वासुकी
+key: vasuki
+role: King of the nagas, the churning rope | Male
+card: वासुकी | नागों के राजा
+lock: a high-quality stylized 3D cinematic CGI creature of a colossal divine serpent king, endlessly long powerful body, stylized iridescent emerald-and-sapphire scales with gold underbelly plates, a single majestic cobra hood with gold-inlaid patterns crowned by a glowing nagamani jewel, with exactly zero human arms, gold hood ornaments and jewelled bands along the body, wise noble eyes, dignified expression of silent endurance, clearly computer-generated, not photorealistic, not live-action
+
+## देवराज इंद्र
+key: indra
+role: King of the devas | Male
+card: देवराज इंद्र | स्वर्ग के राजा
+lock: a high-quality stylized 3D cinematic CGI character of a regal male king of the devas, age 35, tall royal height, stylized fair golden skin, black hair and neat black beard under a tall golden crown, with exactly two arms, wearing stylized CGI white-and-gold royal silk garments, jewelled armlets and necklaces, holding a golden vajra thunderbolt, proud lordly expression, clearly computer-generated, not photorealistic, not live-action
+
+## ऐरावत
+key: airavat
+role: Indra's divine white elephant | Male
+card: ऐरावत | इंद्र का दिव्य हाथी
+lock: a high-quality stylized 3D cinematic CGI creature of a colossal divine white elephant, towering height, stylized pearl-white skin, with exactly zero human arms and four mighty legs, four long ivory tusks, golden caparison with rubies and a gold-tasselled headdress, proud restless eyes, clearly computer-generated, not photorealistic, not live-action
+
+## ऋषि दुर्वासा
+key: durvasa
+role: The great sage who curses the devas | Male
+card: ऋषि दुर्वासा | महान तपस्वी
+lock: a high-quality stylized 3D cinematic CGI character of an elderly male sage, age 70, lean tall height, stylized weathered wheat-brown skin, long white jata and a flowing white beard, tripundra tilak, with exactly two arms, wearing stylized CGI saffron-ochre ascetic cloth and a deer-skin shawl, rudraksha malas, wooden kamandalu and a staff, intense fiery eyes, clearly computer-generated, not photorealistic, not live-action
+
+## राजा बलि
+key: bali
+role: King of the daityas (asuras) | Male
+card: राजा बलि | दैत्यों के राजा
+lock: a high-quality stylized 3D cinematic CGI character of a mighty male asura emperor, age 35, tall powerful height, stylized deep bronze skin, long black hair and short black beard under a heavy golden crown, with exactly two arms, wearing stylized CGI crimson-and-black royal armour with gold trim and jewelled armlets, holding a golden mace, confident ambitious expression, clearly computer-generated, not photorealistic, not live-action
+
+## देवी लक्ष्मी
+key: lakshmi
+role: Goddess of Shri, rises from the ocean | Female
+card: देवी लक्ष्मी | श्री और समृद्धि की देवी
+lock: a high-quality stylized 3D cinematic CGI character of a radiant divine female goddess, age 25, graceful height, stylized glowing golden skin, long black hair under a jewelled gold crown, with exactly four arms, wearing stylized CGI rich red silk saree with gold zari, gold jewellery and a lotus garland, two hands holding pink lotuses, one hand in blessing pouring gold coins, one hand in varada mudra, seated on a giant pink lotus, gentle benevolent smile, clearly computer-generated, not photorealistic, not live-action
+
+## ब्रह्मा जी
+key: brahma
+role: The creator | Male
+card: ब्रह्मा जी | सृष्टि के रचयिता
+lock: a high-quality stylized 3D cinematic CGI character of an ancient male creator deity, age 70, tall dignified height, stylized warm golden-saffron skin, four bearded heads facing four directions with long white beards and golden crowns, with exactly four arms, wearing stylized CGI white and saffron silk garments with gold borders, holding palm-leaf Vedas, a lotus, a kamandalu and a japa mala, wise thoughtful expression, clearly computer-generated, not photorealistic, not live-action
+
+## देवता
+key: devas
+role: The devas (group) | Male
+lock: a group of high-quality stylized 3D cinematic CGI characters, the radiant devas, stylized golden-fair skin, golden crowns and white-and-gold silk garments, each with exactly two arms, clearly computer-generated, not photorealistic, not live-action
+ref: no
+
+## असुर
+key: asuras
+role: The asuras (group) | Male
+lock: a group of high-quality stylized 3D cinematic CGI characters, the asura warriors, stylized dark bronze and charcoal skin, black-iron and crimson armour with horned helmets, each with exactly two arms, fierce bold expressions, clearly computer-generated, not photorealistic, not live-action
+ref: no
+
+## हलाहल
+key: halahal
+role: The deadliest poison, rises from the ocean | —
+card: हलाहल | ब्रह्मांड का सबसे घातक विष
+lock: the Halahal poison, a colossal living storm of thick black-violet smoke and boiling dark liquid glowing with toxic neon blue-green light and crackling purple lightning, stylized 3D cinematic CGI effect, clearly computer-generated, not photorealistic, not live-action
+ref: no
