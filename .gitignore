@@ -61,3 +61,8 @@ publisher/dist/
 # upstream copy of the YouTube skill pack (adapted version lives in tools/yt-skills)
 youtube-agent-skill/
 __pycache__/
+
+# render byproducts: logs, part lists, temporary code backups (media itself is ignored above)
+*-log.txt
+**/renders/**/parts/
+**/code-backup-*/
