@@ -379,14 +379,14 @@ export const Thumb1: React.FC = () => (
     ))}
     <Vignette id="t1v" />
     <Title
-      x={1470}
-      y={190}
+      x={1420}
+      y={225}
       text="TRICK YOUR"
       size={160}
       color={WHITE}
       rotate={-4}
     />
-    <Title x={1500} y={375} text="BRAIN" size={240} color={GOLD} rotate={-4} />
+    <Title x={1450} y={405} text="BRAIN" size={240} color={GOLD} rotate={-4} />
   </Still>
 );
 
@@ -415,16 +415,16 @@ export const Thumb2: React.FC = () => (
     <RedX x={1700} y={940} r={110} progress={1} width={26} />
     <Vignette id="t2v" strength={0.35} />
     <Title
-      x={1450}
-      y={190}
+      x={1400}
+      y={225}
       text="YOUR BRAIN"
       size={170}
       color={WHITE}
       rotate={-4}
     />
     <Title
-      x={1440}
-      y={385}
+      x={1400}
+      y={415}
       text="IS CHEAP"
       size={210}
       color={RED}

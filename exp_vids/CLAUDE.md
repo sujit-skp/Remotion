@@ -12,6 +12,12 @@ New stories live in `Stories/<NN> <Story Name>/` and **all of that story's media
 
 If the user gives only a script, generate the voiceover with Azure first: format the script into one beat per line with delivery tags (`[quiet intensity] …`), show it, ask which voice (the user's three: `en-US-Andrew:DragonHDLatestNeural`, `en-US-AndrewMultilingualNeural`, `en-US-Steffan:DragonHDLatestNeural`), then run `node ../tools/tts.mjs --file <script> --voice <id> --wav --out <story folder>/vo`. Its `.json` has exact word timings, so no SRT or `align-words` step is needed.
 
+## Who builds what (since 2026-10-09)
+The user saves this Claude account's limit for office coding. **Claude does the creative front; Google Antigravity does the heavy build.**
+- Claude: story-review → voiceover → storyboard (every beat and every transition designed, as in `Stories/03 How To Trick Your Brain/renders/v3/plan.md`) → `HANDOFF.md` in the story's render folder (status, rules, commands, ordered tasks; model: `renders/v3/HANDOFF.md` of story 03) → after AG finishes, a cheap verification (ffprobe + 1–2 tiled frame grabs from the final video, joins ±0.2 s). Fixes go back to AG as a short prompt.
+- Antigravity: builds the sequences, stills checks, the dense crop sweep, 4K renders, final assembly.
+- Use a fresh Claude session per story. No parallel builder agents here unless the user asks.
+
 ## Before building (decide, don't ask)
 The user does not want approval stops: make these decisions yourself from the style rules, record them in `Stories/<story>/plan.md`, build through to the finished render, and report at the end. (Still ask which voice for a new English voiceover, and ask only when genuinely blocked, e.g. a real-world sound that can't be synthesised.)
 0. **Story review first** (`tools/yt-skills/story-review`): score the script (hook + retention checks), rewrite it, re-score, save `review.md`, then format the edited script for the voiceover.
@@ -74,7 +80,7 @@ The MP4 only appears when the render finishes. System ffmpeg (WinGet) has the fu
 ## Channel: Bazinga Reality
 Tagline: "Real science. Ridiculous drawings." Logos and banner are Remotion stills in `src/TrickBrain/branding.tsx` (`BR-Logo-Burst`, `BR-Logo-Brain`, `BR-Banner`, banner title inside YouTube's 1546x423 safe area); exports are in `Stories/03 How To Trick Your Brain/branding/`.
 
-**Thumbnails per video** (in the story's `thumbnails/` folder): at least 4, designed at 1920x1080, rendered with `--scale=4 --frame=15` to 8K PNG (frame 0 catches characters mid-blink; still comps are 30 frames long). Keep **only the 8K PNGs** in `thumbnails/`: no JPG or smaller copies (YouTube accepts thumbnails up to 50 MB, so the 8K PNG is uploaded directly). Rules: one big emotion, 3–4 words, high contrast, nothing important bottom-right (timestamp).
+**Thumbnails per video** (in the story's `thumbnails/` folder): at least 4, designed at 1920x1080, rendered with `--scale=4 --frame=15` to 8K PNG (frame 0 catches characters mid-blink; still comps are 30 frames long). Keep **only the 8K PNGs** in `thumbnails/`: no JPG or smaller copies (YouTube accepts thumbnails up to 50 MB, so the 8K PNG is uploaded directly). Rules: one big emotion, 3–4 words, high contrast, nothing important bottom-right (timestamp). **Channel branding on every thumbnail** (the user's design, 2026-10-09): the channel logo (`BR - logo transparent.png`, no background, straight on the thumbnail) top-left and a gold "4K" badge top-right. Register each thumbnail comp as `component={branded(MyThumb)}` (`src/branding/ChannelBadges.tsx`) and keep the title and the characters clear of both top corners.
 
 **Every story ships a full YouTube package**: make all of these as part of the pipeline once the video is rendered, without being asked. Use story 03 as the template for format and length.
 1. **Thumbnails**: as above (8K PNG only).

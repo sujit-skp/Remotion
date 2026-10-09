@@ -2,6 +2,7 @@ import "./index.css";
 import { Composition } from "remotion";
 import { HelloWorld } from "./HelloWorld";
 import { Logo } from "./HelloWorld/Logo";
+import { branded } from "./branding/ChannelBadges";
 import {
   WHY_RICH_DURATION,
   WhyRichNeverHearNo,
@@ -257,10 +258,10 @@ const ArchiveCompositions: React.FC = () => {
         height={1080}
       />
       {/* When You Die — YouTube thumbnails */}
-      <Composition id="WYD-Thumb1" component={Thumb1} durationInFrames={30} fps={30} width={1920} height={1080} />
-      <Composition id="WYD-Thumb2" component={Thumb2} durationInFrames={30} fps={30} width={1920} height={1080} />
-      <Composition id="WYD-Thumb3" component={Thumb3} durationInFrames={30} fps={30} width={1920} height={1080} />
-      <Composition id="WYD-Thumb4" component={Thumb4} durationInFrames={30} fps={30} width={1920} height={1080} />
+      <Composition id="WYD-Thumb1" component={branded(Thumb1)} durationInFrames={30} fps={30} width={1920} height={1080} />
+      <Composition id="WYD-Thumb2" component={branded(Thumb2)} durationInFrames={30} fps={30} width={1920} height={1080} />
+      <Composition id="WYD-Thumb3" component={branded(Thumb3)} durationInFrames={30} fps={30} width={1920} height={1080} />
+      <Composition id="WYD-Thumb4" component={branded(Thumb4)} durationInFrames={30} fps={30} width={1920} height={1080} />
       {/* The Dark Psychology of Extreme Wealth — v2 (continuous style) */}
       {/* EW2-COMPS */}
       <Composition id="EW2-Part1" component={ExtremeWealthV2Part1} durationInFrames={EW2_P1} fps={30} width={1920} height={1080} />
@@ -294,22 +295,22 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="BR-Logo-Burst" component={LogoBurst} durationInFrames={30} fps={30} width={1024} height={1024} />
     <Composition id="BR-Logo-Brain" component={LogoBrain} durationInFrames={30} fps={30} width={1024} height={1024} />
     <Composition id="BR-Banner" component={Banner} durationInFrames={30} fps={30} width={2560} height={1440} />
-    <Composition id="TB-Thumb1" component={TBThumb1} durationInFrames={30} fps={30} width={1920} height={1080} />
-    <Composition id="TB-Thumb2" component={TBThumb2} durationInFrames={30} fps={30} width={1920} height={1080} />
-    <Composition id="TB-Thumb3" component={TBThumb3} durationInFrames={30} fps={30} width={1920} height={1080} />
-    <Composition id="TB-Thumb4" component={TBThumb4} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="TB-Thumb1" component={branded(TBThumb1)} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="TB-Thumb2" component={branded(TBThumb2)} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="TB-Thumb3" component={branded(TBThumb3)} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="TB-Thumb4" component={branded(TBThumb4)} durationInFrames={30} fps={30} width={1920} height={1080} />
     {/* How To Trick Your Brain — thumbnail set 2 */}
-    <Composition id="TB-NewThumb1" component={TBSet2.NewThumb1} durationInFrames={30} fps={30} width={1920} height={1080} />
-    <Composition id="TB-NewThumb2" component={TBSet2.NewThumb2} durationInFrames={30} fps={30} width={1920} height={1080} />
-    <Composition id="TB-NewThumb3" component={TBSet2.NewThumb3} durationInFrames={30} fps={30} width={1920} height={1080} />
-    <Composition id="TB-NewThumb4" component={TBSet2.NewThumb4} durationInFrames={30} fps={30} width={1920} height={1080} />
-    <Composition id="TB-NewThumb5" component={TBSet2.NewThumb5} durationInFrames={30} fps={30} width={1920} height={1080} />
-    <Composition id="TB-NewThumb6" component={TBSet2.NewThumb6} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="TB-NewThumb1" component={branded(TBSet2.NewThumb1)} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="TB-NewThumb2" component={branded(TBSet2.NewThumb2)} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="TB-NewThumb3" component={branded(TBSet2.NewThumb3)} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="TB-NewThumb4" component={branded(TBSet2.NewThumb4)} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="TB-NewThumb5" component={branded(TBSet2.NewThumb5)} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="TB-NewThumb6" component={branded(TBSet2.NewThumb6)} durationInFrames={30} fps={30} width={1920} height={1080} />
     {/* When You Die — new thumbnails (v2, vector editorial) */}
-    <Composition id="WYD-NewThumb1" component={NewThumb1} durationInFrames={30} fps={30} width={1920} height={1080} />
-    <Composition id="WYD-NewThumb2" component={NewThumb2} durationInFrames={30} fps={30} width={1920} height={1080} />
-    <Composition id="WYD-NewThumb3" component={NewThumb3} durationInFrames={30} fps={30} width={1920} height={1080} />
-    <Composition id="WYD-NewThumb4" component={NewThumb4} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="WYD-NewThumb1" component={branded(NewThumb1)} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="WYD-NewThumb2" component={branded(NewThumb2)} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="WYD-NewThumb3" component={branded(NewThumb3)} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="WYD-NewThumb4" component={branded(NewThumb4)} durationInFrames={30} fps={30} width={1920} height={1080} />
     {/* YouTube community-post carousel (1:1) */}
     <Composition id="TB-Post1" component={TBPost1} durationInFrames={30} fps={30} width={1080} height={1080} />
     <Composition id="TB-Post2" component={TBPost2} durationInFrames={30} fps={30} width={1080} height={1080} />

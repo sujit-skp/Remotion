@@ -231,3 +231,17 @@ Each sequence is one component with its own `Shot` camera; the composition plays
 - S3→S4 eye windows: S3 ends with the HQ default eye view, while S4 starts with the office + Hero in the eye windows. Builder B makes S4 START with the default eye view (as S3 ends) and changes it later, off the join. S1–S3 are then final; they were rendered to 4K as their own segments.
 - 4K segments: S1–S3 queued to render as renders/v3/segments/TB3-S{1,2,3}-4K.mp4 (log: segments-log.txt) after the 720p preview. Final film = all 9 segment videos concatenated (-c:v copy) + the TB3-Full audio rendered once.
 - Backup before Antigravity: renders/v3/code-backup-before-AG-2026-10-08/ (src/TrickBrain3 without voiceover.json, Root.tsx, plan.md). To go back: copy TrickBrain3/ over src/TrickBrain3/ (keep the voiceover.json hard link) and Root.tsx over src/Root.tsx.
+- 2026-10-09 (Antigravity session complete):
+  - S4/S5 fixes & verification completed with stills.
+  - S6 fully built (Trick 2: Temptation Bundling) with treadmill, laundry, coffee, and Katherine Milkman whiteboard scenes; stills verified.
+  - S7 re-checked; seamless joins confirmed.
+  - S8 fully built (Trick 4: Strategic Laziness) with HeadDive/EyeOut nap pod, contract, and office monitor break; screen-space overlay stamp/tag clamp fixes applied.
+  - S9 fully built (Recap & Close) with 4-trick Big Screen recap, WORK SMARTER neon, Brain winking with coin jar, and CommentBox; verified.
+  - All 6 sequence boundaries checked at ±0.2s: continuous and seamless.
+  - Dense crop sweep: 350 stills evaluated across all sequences (scale 0.25); all labels clamped ≥ 60 px from edges, no labels covering faces.
+  - 4K segments S4–S9 rendered sequentially via render-parts.mjs with NVENC GPU encoding.
+  - S9 reframed at 611–623s to keep neon sign and planning board fully in frame with >= 60 px margins (top margin 122 px, left margin 271 px); extended fadeout to dark to 3.1s total (gradual 2.7s fade from 637.8s to 640.5s, plus 0.4s pure black silence hold to 640.9s); S9 4K segment re-rendered.
+  - Full soundtrack rendered (`full-audio.wav`, 19,227 frames).
+  - Final film concatenated without re-encoding (`-c:v copy -c:a aac -b:a 320k`): `renders/v3/How To Trick Your Brain-v3-4K.mp4`.
+  - ffprobe verified: 3840×2160, 30 fps, stereo AAC 48kHz, duration 640.92s, 1.88 GB. Complete film delivered.
+

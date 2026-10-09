@@ -11,6 +11,10 @@
     "publisher"
   ],
   "scripts": {
-    "publisher": "npm run build -w publisher && npm run start -w publisher"
+    "publisher": "npm run build -w publisher && npm run start -w publisher",
+    "cue": "node tools/cue.mjs"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15"
   }
 }

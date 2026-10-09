@@ -26,7 +26,7 @@ import { CamRef, Ball, Lbl, NameTag, Thought, Tick, ek, lerp, showAt } from "./p
 import { Handshake, S45, ScreenC } from "./s4";
 import { HANDOFF, MATCH_COLOR, SEQS } from "./seqs";
 import { APT_W, Apartment } from "./sets/Apartment";
-import { Candy, HQ, HQ_CARDS, HQ_EYES, HQ_W } from "./sets/HQ";
+import { Candy, DefaultEyeView, HQ, HQ_CARDS, HQ_EYES, HQ_W } from "./sets/HQ";
 import { EyeOut, MatchFill } from "./transitions";
 import { SafeShot, circleOnScreen, screenPos, walk } from "./view";
 import { at } from "./words";
@@ -432,9 +432,17 @@ const hqA = (now: number) => {
   const c0 = HQ_CARDS[0];
   const fx = lerp(c0.x, HQ_EYES.left.x, fly);
   const fy = lerp(c0.y, HQ_EYES.left.y, fly) - Math.sin(fly * Math.PI) * 120;
+  const eyeBlend = ramp(now, S.from + 0.35, S.from + 0.85);
+  const eyeViewNode =
+    eyeBlend <= 0 ? undefined : eyeBlend >= 1 ? officeB(Math.max(now, EYE_T)) : (
+      <g>
+        <DefaultEyeView />
+        <g opacity={eyeBlend}>{officeB(Math.max(now, EYE_T))}</g>
+      </g>
+    );
   return (
     <SafeShot now={now} keys={KA} worldW={HQ_W}>
-      <HQ now={now} {...HQ_PLAN} screen={<ScreenC now={now} />} cards={[{ shown: now > S.from + 0.35 ? 0 : 1 }]} eyeView={officeB(Math.max(now, EYE_T))} eyeBlur={4}>
+      <HQ now={now} {...HQ_PLAN} screen={<ScreenC now={now} />} cards={[{ shown: now > S.from + 0.35 ? 0 : 1 }]} eyeView={eyeViewNode} eyeBlur={4}>
         <Handshake now={now} gears={1 - ramp(now, S.from + 0.3, S.from + 0.8)} />
         {now > S.from + 0.35 && fly < 1 && (
           <g transform={`translate(${fx} ${fy}) rotate(${fly * 360}) scale(${1.1 - 0.8 * fly})`}>
