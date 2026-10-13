@@ -1,6 +1,6 @@
 # Voice — Bazinga Reality (`exp_vids/`)
 
-English psychology / science / "how your mind and body really work" explainers, ~8–12 minutes,
+English psychology / science / "how your mind and body really work" explainers, **10–15 minutes** (user, 2026-10-09; expand thin scripts with real, cited research),
 told over 2D stick-figure animation. No face on camera: an AI narrator (usually Andrew HD) reads
 the script, so it is written for the ear, one beat per line with a delivery tag
 (`[playful]`, `[calm wonder]`, `[quiet intensity]`, `[wry humor]`, `[warm encouragement]`).

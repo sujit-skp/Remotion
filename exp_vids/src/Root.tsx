@@ -49,6 +49,7 @@ import { TB_FULL, TB_PARTS } from "./TrickBrain/compositions";
 import { TB3_FULL, TB3_SEQ_COMPS } from "./TrickBrain3";
 import { Post1 as TBPost1, Post2 as TBPost2, Post3 as TBPost3, Post4 as TBPost4 } from "./TrickBrain/community";
 import { Banner, LogoBrain, LogoBurst, Thumb1 as TBThumb1, Thumb2 as TBThumb2, Thumb3 as TBThumb3, Thumb4 as TBThumb4 } from "./TrickBrain/branding";
+import { WI_PART1, WI_PART2 } from "./WhyIgnoring/compositions";
 
 // Finished stories stay in the code but are hidden from the Studio sidebar.
 // Set SHOW_ARCHIVE = true to see (or re-render) them again.
@@ -281,6 +282,9 @@ const ArchiveCompositions: React.FC = () => {
 export const RemotionRoot: React.FC = () => (
   <>
     {SHOW_ARCHIVE && <ArchiveCompositions />}
+    {/* Story 04 — Why Ignoring Works */}
+    <Composition id="WI-Part1" component={WI_PART1.C} durationInFrames={WI_PART1.frames} fps={30} width={1920} height={1080} />
+    <Composition id="WI-Part2" component={WI_PART2.C} durationInFrames={WI_PART2.frames} fps={30} width={1920} height={1080} />
     {/* Story 03 — How To Trick Your Brain */}
     {TB_PARTS.map(({ C, frames }, i) => (
       <Composition key={i} id={`TB-Part${i + 1}`} component={C} durationInFrames={frames} fps={30} width={1920} height={1080} />

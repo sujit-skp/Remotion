@@ -1,0 +1,23 @@
+{
+  "duration": 321.72,
+  "sections": [
+    { "n": 1, "start": 0.0, "title": "Intro 1" },
+    { "n": 2, "start": 16.0, "title": "Intro 2" },
+    { "n": 3, "start": 32.0, "title": "Verse 1A" },
+    { "n": 4, "start": 58.0, "title": "Verse 1B" },
+    { "n": 5, "start": 82.0, "title": "Pre-Chorus" },
+    { "n": 6, "start": 105.0, "title": "Chorus 1A" },
+    { "n": 7, "start": 124.0, "title": "Chorus 1B" },
+    { "n": 8, "start": 142.0, "title": "Verse 2A" },
+    { "n": 9, "start": 160.0, "title": "Verse 2B" },
+    { "n": 10, "start": 175.0, "title": "Chorus 2A" },
+    { "n": 11, "start": 198.0, "title": "Chorus 2B" },
+    { "n": 12, "start": 222.0, "title": "Bridge: Earth Splits" },
+    { "n": 13, "start": 242.0, "title": "Bridge: Tandav" },
+    { "n": 14, "start": 262.0, "title": "Bridge: Spoken Declaration" },
+    { "n": 15, "start": 275.0, "title": "Climax A" },
+    { "n": 16, "start": 285.0, "title": "Climax B" },
+    { "n": 17, "start": 296.0, "title": "Final Chorus" },
+    { "n": 18, "start": 315.0, "title": "Outro" }
+  ]
+}
