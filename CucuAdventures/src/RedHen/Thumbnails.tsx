@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill, useVideoConfig } from "remotion";
 import { Sparkle } from "../GaneshRace/shapes";
 import { LineCtx } from "./cast";
-import { Defs, GoldSeed, Loaf, SeedHeap, Sheaf, Steam } from "./props";
+import { Defs, GoldSeed, Loaf, SeedHeap, Sheaf, Slice, Steam } from "./props";
 import { Actors, Opts, stage } from "./stage";
 import { FONT, K, OUT } from "./theme";
 import { Name } from "./timing";
@@ -47,12 +47,20 @@ export const Meadow: React.FC<{ readonly w: number; readonly h: number; readonly
 );
 
 // Big outlined title text (SVG), with a drop shadow
-export const Title: React.FC<{ readonly x: number; readonly y: number; readonly size: number; readonly text: string; readonly fill?: string; readonly rot?: number }> = ({ x, y, size, text, fill = "#ffffff", rot = 0 }) => (
+export const Title: React.FC<{ readonly x: number; readonly y: number; readonly size: number; readonly text: string; readonly fill?: string; readonly rot?: number; readonly edge?: string }> = ({
+  x,
+  y,
+  size,
+  text,
+  fill = "#ffffff",
+  rot = 0,
+  edge = OUT,
+}) => (
   <g transform={`translate(${x} ${y}) rotate(${rot})`} fontFamily={FONT} fontWeight={800} fontSize={size} textAnchor="middle">
     <text y={size * 0.09} fill="rgba(59,36,23,0.55)" stroke="rgba(59,36,23,0.55)" strokeWidth={size * 0.2} strokeLinejoin="round">
       {text}
     </text>
-    <text fill={fill} stroke={OUT} strokeWidth={size * 0.15} strokeLinejoin="round" paintOrder="stroke">
+    <text fill={fill} stroke={edge} strokeWidth={size * 0.15} strokeLinejoin="round" paintOrder="stroke">
       {text}
     </text>
   </g>
@@ -148,7 +156,21 @@ const WheatBasket: React.FC<{ readonly x: number; readonly y: number; readonly s
   </g>
 );
 
-// ---------------------------------------------------------------- the five designs
+const Tear: React.FC<{ readonly x: number; readonly y: number; readonly s: number }> = ({ x, y, s }) => (
+  <path transform={`translate(${x} ${y}) scale(${s})`} d="M0 -26 Q18 2 0 18 Q-18 2 0 -26Z" fill="#7fd3ff" stroke={OUT} strokeWidth={4} />
+);
+// The story's name, the thing parents actually search for — on every CTR-reworked design
+const StoryName: React.FC<{ readonly x: number; readonly y: number; readonly size: number; readonly rot?: number; readonly lines?: 1 | 2 }> = ({ x, y, size, rot = -3, lines = 2 }) =>
+  lines === 2 ? (
+    <>
+      <Title x={x} y={y} size={size} text="LITTLE RED" fill="#ffffff" edge="#b3261e" rot={rot} />
+      <Title x={x} y={y + size * 1.08} size={size * 1.3} text="HEN" fill="#ff3b30" edge="#6e0f0a" rot={rot} />
+    </>
+  ) : (
+    <Title x={x} y={y} size={size} text="THE LITTLE RED HEN" fill="#ffffff" edge="#b3261e" rot={rot} />
+  );
+
+// ---------------------------------------------------------------- the designs
 const design = (n: number, w: number, h: number): React.ReactNode => {
   const v = h > w;
   const still: Opts = { open: 1, still: true };
@@ -277,6 +299,106 @@ const design = (n: number, w: number, h: number): React.ReactNode => {
     );
   }
 
+  // 6 — CTR rework: one huge joyful face + the glowing golden bread + the story name, on a warm background
+  if (n === 6) {
+    const glowLoaf = (x: number, y: number, sc: number) => (
+      <g transform={`translate(${x} ${y})`}>
+        <Loaf s={sc} glow={1} t={T} steam={0} />
+      </g>
+    );
+    return (
+      <>
+        <Rays w={w} h={h} a="#ffb703" b="#ffd166" cx={v ? 540 : 1250} cy={v ? 1150 : 560} />
+        {v ? (
+          <>
+            {cast([["RUBY", 600, 2380, { s: 4.4, face: -1, expr: "grin", mouth: 1, wide: 0.6, brow: 0.8, lookAt: "cam" }]])}
+            {glowLoaf(470, 1780, 2.1)}
+            <Steam x={470} y={1470} t={0.4} s={2.2} />
+            <Twinkles pts={[[160, 1420, 1.3], [820, 1500, 1.1], [300, 1820, 0.9], [760, 1800, 1]]} />
+            <StoryName x={540} y={290} size={190} />
+          </>
+        ) : (
+          <>
+            {cast([["RUBY", 1300, 1560, { s: 4.6, face: -1, expr: "grin", mouth: 1, wide: 0.6, brow: 0.8, lookAt: "cam" }]])}
+            {glowLoaf(760, 1010, 2.2)}
+            <Steam x={760} y={700} t={0.4} s={2.2} />
+            <Twinkles pts={[[420, 690, 1.3], [1100, 640, 1.1], [520, 960, 0.9], [1060, 980, 1]]} />
+            <StoryName x={500} y={230} size={170} />
+          </>
+        )}
+      </>
+    );
+  }
+
+  // 7 — CTR rework: the conflict — sad Ruby with a tear vs Benny and Milo shouting "NOT ME!"
+  if (n === 7) {
+    const shout: Opts = { face: -1, mouth: 1, expr: "grin", slant: -0.9, wide: 0.3, armR: 95, armL: -40, lookAt: "cam" };
+    return (
+      <>
+        <Rays w={w} h={h} a="#ff7fa8" b="#ffa3c2" cx={v ? 540 : 1150} cy={v ? 1100 : 560} />
+        {v ? (
+          <>
+            {cast([
+              ["MILO", 800, 1480, { ...shout, s: 2.0 }],
+              ["BENNY", 330, 1500, { ...shout, s: 2.2, face: 1 }],
+              ["RUBY", 560, 2250, { s: 3.1, face: 1, expr: "sad", slant: 0, brow: 0.9, wide: 0.7, lookAt: [0.3, -0.6], armR: 60, holdR: <g transform="translate(40 -10)"><Loaf s={0.55} t={T} /></g> }],
+            ])}
+            <Tear x={560 + 66 * 3.1} y={2250 - 190 * 3.1} s={2.2} />
+            <Shout x={560} y={760} w={860} h={330} tx={420} ty={1020} text="NOT ME!" size={170} />
+            <StoryName x={540} y={290} size={170} />
+          </>
+        ) : (
+          <>
+            {cast([
+              ["MILO", 1760, 1170, { ...shout, s: 2.4 }],
+              ["BENNY", 1380, 1200, { ...shout, s: 2.75 }],
+              ["RUBY", 520, 1500, { s: 3.9, face: 1, expr: "sad", slant: 0, brow: 0.9, wide: 0.7, lookAt: [1, -0.1], armR: 60, holdR: <g transform="translate(40 -10)"><Loaf s={0.55} t={T} /></g> }],
+            ])}
+            <Tear x={520 + 66 * 3.9} y={1500 - 190 * 3.9} s={2.6} />
+            <Shout x={1430} y={190} w={820} h={300} tx={1300} ty={430} text="NOT ME!" size={160} />
+            <StoryName x={470} y={175} size={120} lines={1} />
+          </>
+        )}
+      </>
+    );
+  }
+
+  // 8 — CTR rework: curiosity — shocked Ruby while her friends are holding slices of HER bread
+  if (n === 8) {
+    const munch = (face: number): Opts => ({ face, happy: true, expr: "grin", armR: 100, holdR: <g transform="translate(0 -10)"><Slice s={1.1} /></g>, lookAt: "cam" });
+    return (
+      <>
+        <Rays w={w} h={h} a="#3cc0a8" b="#6fd6c2" cx={v ? 540 : 1100} cy={v ? 1200 : 560} />
+        {v ? (
+          <>
+            {cast([
+              ["BENNY", 250, 1430, { ...munch(1), s: 1.9 }],
+              ["DAISY", 560, 1400, { ...munch(1), s: 1.75 }],
+              ["MILO", 860, 1430, { ...munch(-1), s: 1.8 }],
+              ["RUBY", 560, 2280, { s: 3.2, face: 1, expr: "o", wide: 1, brow: 1, lookAt: [0.2, -1] }],
+            ])}
+            <QMark x={900} y={1650} s={1.3} rot={14} />
+            <Title x={540} y={720} size={150} text="WHO EATS" fill="#ffd23f" rot={-3} />
+            <Title x={540} y={880} size={150} text="THE BREAD?" fill="#ffd23f" rot={-3} />
+            <StoryName x={540} y={260} size={150} />
+          </>
+        ) : (
+          <>
+            {cast([
+              ["BENNY", 1090, 1120, { ...munch(-1), s: 2.2 }],
+              ["DAISY", 1440, 1110, { ...munch(-1), s: 2.0 }],
+              ["MILO", 1770, 1120, { ...munch(-1), s: 2.05 }],
+              ["RUBY", 420, 1480, { s: 3.7, face: 1, expr: "o", wide: 1, brow: 1, lookAt: [1, 0] }],
+            ])}
+            <QMark x={820} y={640} s={1.4} rot={14} />
+            <Title x={1400} y={210} size={130} text="WHO EATS THE BREAD?" fill="#ffd23f" rot={-3} />
+            <StoryName x={430} y={175} size={110} lines={1} />
+          </>
+        )}
+      </>
+    );
+  }
+
   // 5 — WHO WILL HELP? (farm version): cheerful Ruby with her wheat, puzzled Benny and Milo
   if (n === 5) {
     const puzzled = (face: number, chin: number): Opts => ({ face, lookAt: [face * 0.5, -0.9], brow: 0.8, slant: 0.6, expr: "sad", armR: chin, armL: -20 });
@@ -397,4 +519,4 @@ export const Thumb: React.FC<{ readonly n: number }> = ({ n }) => {
     </AbsoluteFill>
   );
 };
-export const THUMBS = [1, 2, 3, 4, 5];
+export const THUMBS = [1, 2, 3, 4, 5, 6, 7, 8];

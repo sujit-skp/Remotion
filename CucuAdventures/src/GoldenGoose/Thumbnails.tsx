@@ -6,11 +6,12 @@ import { GoldenEgg, Hearts } from "./props";
 import { Actors, LANDSCAPE, VERTICAL, ViewCtx, stage } from "./stage";
 import { GRADE_FILTER } from "./grade";
 import { FONT, G } from "./theme";
-import { BarnInside, Hilltop, HILL_TOP, NEST, SKY } from "./world";
+import { BarnInside, Farm, Hilltop, HILL_TOP, NEST, SKY } from "./world";
+import { Chicken } from "./cast";
 
-// Five thumbnails (one cover per Short) in 16:9 (1920×1080) and 9:16 (1080×1920), drawn from the film's own sets (no watermark).
+// Six thumbnails (1–5: one cover per Short; 6: the main film cover, out on the sunny farm) in 16:9 (1920×1080) and 9:16 (1080×1920), drawn from the film's own sets (no watermark).
 // 8K stills:  npx remotion still Golden-Goose-Thumb1-H <out.png> --scale=4 --frame=15   (entry src/goose.ts)
-export const THUMBS = [1, 2, 3, 4, 5] as const;
+export const THUMBS = [1, 2, 3, 4, 5, 6] as const;
 const T = 0.2;
 
 const Title: React.FC<{ readonly top: string; readonly sub?: string; readonly tall: boolean; readonly color?: string; readonly at?: "top" | "bottom" }> = ({ top, sub, tall, color = "#fff8e6", at = "top" }) => (
@@ -132,6 +133,40 @@ const ThumbArt: React.FC<{ readonly n: number }> = ({ n }) => {
           }
         />
         <Title top="ARE YOU SURE?!" sub="Pure gold… or not? 😂" tall={tall} />
+      </ViewCtx.Provider>
+    );
+  }
+  if (n === 6) {
+    // Out on the sunny farm: Jack crouched close-up, cupping the shining egg in both hands; Goldie honking proudly; hens behind
+    const cast = stage(T, [
+      ["JACK", 2260, 1060, { s: 1.25, crouch: 0.55, big: 1, wide: 1, expr: "o", lookAt: { at: [2240, 560] }, armL: -12, elbowL: -62, armR: -12, elbowR: -62, holdBoth: <g transform="translate(0 20)"><GoldenEgg s={1.5} glow={1} rays={0} t={1} /></g>, auto: false }],
+      ["GOLDIE", 2565, 1070, { s: 1.2, face: -1, puff: 1, neck: 0.7, mouth: 0.9, flap: 0.5, wide: 1 }],
+    ]);
+    const hens: [number, number, string, number][] = [
+      [1880, 990, "#c8743a", 1],
+      [1990, 1030, "#b5612e", -1],
+    ];
+    return (
+      <ViewCtx.Provider value={view}>
+        <Farm
+          t={T}
+          sky={SKY.noon}
+          cam={tall ? { x: 2430, y: 690, z: 1.55 } : { x: 2067, y: 690, z: 1.35 }}
+          children={
+            <>
+              {!tall && hens.map(([x, y, c, f], i) => (
+                <g key={i} transform={`translate(${x} ${y}) scale(${f * 0.95} 0.95)`}>
+                  <Chicken t={T} body={c} seed={i} peck={i === 1 ? 0.6 : 0} />
+                </g>
+              ))}
+              <Actors list={cast} t={T} />
+              {[0, 1, 2, 3, 4].map((i) => (
+                <Sparkle key={i} x={2380 + i * 40} y={600 - (i % 2) * 40} s={1} rot={i * 30} />
+              ))}
+            </>
+          }
+        />
+        <Title top="A GOLDEN EGG?!" sub="The Goose with the Golden Eggs" tall={tall} />
       </ViewCtx.Provider>
     );
   }
