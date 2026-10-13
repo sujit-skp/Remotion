@@ -292,7 +292,7 @@ const Pills: React.FC<{ readonly now: number }> = ({ now }) => {
 // =====================================================================
 // D. Savanna
 // =====================================================================
-const Sav: React.FC<{ readonly now: number }> = ({ now }) => {
+export const Sav: React.FC<{ readonly now: number }> = ({ now }) => {
   const night = ramp(now, T.sleep - 0.6, T.sleep + 1.0) * (1 - ramp(now, T.brutal - 1, T.brutal));
   const eyes = ramp(now, T.predators, T.predators + 0.5) * (1 - ramp(now, T.feel + 2, T.scramble + 1));
   const turned = now > T.shut;
@@ -350,7 +350,7 @@ const Sav: React.FC<{ readonly now: number }> = ({ now }) => {
 };
 
 // Broken arm vs cold shoulder (insert card over a veil).
-const Difference: React.FC<{ readonly now: number }> = ({ now }) => {
+export const Difference: React.FC<{ readonly now: number }> = ({ now }) => {
   const s = popAt(now, T.brutal);
   if (s < 0.01) return null;
   const healK = ramp(now, T.heals, T.heals + 1.2);

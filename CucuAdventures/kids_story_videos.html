@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>31 Long-Form Kids' Story Video Compilations</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fef9f3;
+      --card: #ffffff;
+      --text: #2d2a32;
+      --muted: #6b6570;
+      --primary: #ff6b6b;
+      --secondary: #4ecdc4;
+      --accent: #ffe66d;
+      --purple: #a78bfa;
+      --pink: #f472b6;
+      --blue: #60a5fa;
+      --green: #34d399;
+      --orange: #fb923c;
+      --shadow: 0 8px 30px rgba(45, 42, 50, 0.08);
+      --radius: 20px;
+      --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Nunito', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+
+    /* Decorative background shapes */
+    body::before {
+      content: '';
+      position: fixed;
+      top: -120px;
+      right: -80px;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(255,107,107,0.12) 0%, transparent 70%);
+      border-radius: 50%;
+      z-index: 0;
+      pointer-events: none;
+    }
+    body::after {
+      content: '';
+      position: fixed;
+      bottom: -100px;
+      left: -60px;
+      width: 350px;
+      height: 350px;
+      background: radial-gradient(circle, rgba(78,205,196,0.12) 0%, transparent 70%);
+      border-radius: 50%;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      padding: 48px 20px 32px;
+      position: relative;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #ff6b6b, #f472b6);
+      color: white;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 8px 18px;
+      border-radius: 50px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 15px rgba(255,107,107,0.3);
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+
+    h1 {
+      font-family: 'Fredoka', sans-serif;
+      font-size: clamp(1.9rem, 5vw, 2.8rem);
+      font-weight: 700;
+      background: linear-gradient(135deg, #ff6b6b 0%, #a78bfa 50%, #4ecdc4 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 12px;
+      letter-spacing: -0.5px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.1rem;
+      max-width: 640px;
+      margin: 0 auto 28px;
+      font-weight: 500;
+    }
+
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 8px;
+    }
+
+    .stat-pill {
+      background: var(--card);
+      padding: 12px 22px;
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: transform var(--transition);
+    }
+    .stat-pill:hover { transform: translateY(-3px); }
+    .stat-pill span { font-size: 1.4rem; }
+
+    /* Controls */
+    .controls {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .search-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .search-box {
+      flex: 1;
+      min-width: 220px;
+      position: relative;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 14px 18px 14px 48px;
+      border: 2px solid #f0ebe3;
+      border-radius: 14px;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      background: #faf7f2;
+      transition: border-color var(--transition), box-shadow var(--transition);
+      outline: none;
+    }
+    .search-box input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 4px rgba(255,107,107,0.15);
+      background: white;
+    }
+    .search-box input::placeholder { color: #b0a8b0; font-weight: 500; }
+    .search-icon {
+      position: absolute;
+      left: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 1.2rem;
+      pointer-events: none;
+    }
+
+    .sort-select {
+      padding: 14px 18px;
+      border: 2px solid #f0ebe3;
+      border-radius: 14px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text);
+      background: #faf7f2;
+      cursor: pointer;
+      outline: none;
+      min-width: 180px;
+      transition: border-color var(--transition);
+    }
+    .sort-select:focus { border-color: var(--secondary); }
+
+    .category-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .cat-btn {
+      padding: 10px 18px;
+      border: none;
+      border-radius: 50px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all var(--transition);
+      background: #f5f0e8;
+      color: var(--muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .cat-btn:hover {
+      transform: translateY(-2px);
+      background: #ebe4d8;
+    }
+    .cat-btn.active {
+      color: white;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+    }
+    .cat-btn[data-cat="all"].active { background: linear-gradient(135deg, #ff6b6b, #f472b6); }
+    .cat-btn[data-cat="fairy"].active { background: linear-gradient(135deg, #a78bfa, #818cf8); }
+    .cat-btn[data-cat="bedtime"].active { background: linear-gradient(135deg, #60a5fa, #38bdf8); }
+    .cat-btn[data-cat="readaloud"].active { background: linear-gradient(135deg, #34d399, #2dd4bf); }
+    .cat-btn[data-cat="animated"].active { background: linear-gradient(135deg, #fb923c, #f97316); }
+
+    .results-info {
+      font-weight: 600;
+      color: var(--muted);
+      font-size: 0.95rem;
+      padding: 0 4px;
+    }
+
+    /* Video Grid */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 22px;
+    }
+
+    .video-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: transform var(--transition), box-shadow var(--transition);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      animation: cardIn 0.4s ease backwards;
+    }
+    .video-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 16px 40px rgba(45, 42, 50, 0.14);
+    }
+
+    @keyframes cardIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .card-top {
+      height: 8px;
+      width: 100%;
+    }
+    .card-top.fairy { background: linear-gradient(90deg, #a78bfa, #c4b5fd); }
+    .card-top.bedtime { background: linear-gradient(90deg, #60a5fa, #93c5fd); }
+    .card-top.readaloud { background: linear-gradient(90deg, #34d399, #6ee7b7); }
+    .card-top.animated { background: linear-gradient(90deg, #fb923c, #fdba74); }
+
+    .card-body {
+      padding: 22px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card-cat {
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      width: fit-content;
+      padding: 4px 10px;
+      border-radius: 8px;
+    }
+    .card-cat.fairy { background: #f3e8ff; color: #7c3aed; }
+    .card-cat.bedtime { background: #e0f2fe; color: #0284c7; }
+    .card-cat.readaloud { background: #d1fae5; color: #059669; }
+    .card-cat.animated { background: #ffedd5; color: #ea580c; }
+
+    .card-title {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      line-height: 1.35;
+      color: var(--text);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-channel {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    .meta-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 10px;
+      background: #f8f4ed;
+      color: var(--text);
+    }
+
+    .card-footer {
+      padding: 0 22px 22px;
+      margin-top: auto;
+    }
+
+    .watch-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 13px;
+      border: none;
+      border-radius: 14px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: white;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform var(--transition), box-shadow var(--transition), filter var(--transition);
+      background: linear-gradient(135deg, #ff6b6b, #f472b6);
+      box-shadow: 0 4px 14px rgba(255,107,107,0.3);
+    }
+    .watch-btn:hover {
+      transform: scale(1.03);
+      filter: brightness(1.05);
+      box-shadow: 0 6px 20px rgba(255,107,107,0.4);
+    }
+    .watch-btn:active { transform: scale(0.98); }
+
+    /* Empty state */
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 60px 20px;
+      color: var(--muted);
+    }
+    .empty-state .emoji { font-size: 3.5rem; margin-bottom: 12px; }
+    .empty-state h3 { font-family: 'Fredoka', sans-serif; font-size: 1.4rem; margin-bottom: 8px; color: var(--text); }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    footer a:hover { text-decoration: underline; }
+
+    /* Scroll to top */
+    #scrollTop {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      border: none;
+      background: linear-gradient(135deg, #ff6b6b, #f472b6);
+      color: white;
+      font-size: 1.4rem;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(255,107,107,0.35);
+      opacity: 0;
+      visibility: hidden;
+      transition: all var(--transition);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #scrollTop.visible {
+      opacity: 1;
+      visibility: visible;
+    }
+    #scrollTop:hover { transform: scale(1.1); }
+
+    /* Responsive */
+    @media (max-width: 640px) {
+      .controls { padding: 16px; }
+      .search-row { flex-direction: column; }
+      .sort-select { width: 100%; }
+      .video-grid { grid-template-columns: 1fr; }
+      .stats { gap: 10px; }
+      .stat-pill { padding: 10px 16px; font-size: 0.85rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">✨ 31 Magical Compilations</div>
+      <h1>Kids' Story Video Compilations</h1>
+      <p class="subtitle">
+        Hours of fairy tales, bedtime stories, read-alouds & animated adventures — 
+        over <strong>300+ individual stories</strong> ready to play.
+      </p>
+      <div class="stats">
+        <div class="stat-pill"><span>📚</span> <span id="totalVideos">31</span> Videos</div>
+        <div class="stat-pill"><span>⏱️</span> <span id="totalHours">~70+</span> Hours</div>
+        <div class="stat-pill"><span>👀</span> <span id="totalViews">300M+</span> Views</div>
+      </div>
+    </header>
+
+    <div class="controls">
+      <div class="search-row">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Search by title or channel..." autocomplete="off" />
+        </div>
+        <select class="sort-select" id="sortSelect">
+          <option value="default">✨ Default order</option>
+          <option value="views-desc">👀 Most views</option>
+          <option value="views-asc">👀 Least views</option>
+          <option value="length-desc">⏱️ Longest first</option>
+          <option value="length-asc">⏱️ Shortest first</option>
+          <option value="title-asc">🔤 Title A–Z</option>
+          <option value="title-desc">🔤 Title Z–A</option>
+        </select>
+      </div>
+      <div class="category-pills">
+        <button class="cat-btn active" data-cat="all">🌈 All</button>
+        <button class="cat-btn" data-cat="fairy">🏰 Fairy Tales</button>
+        <button class="cat-btn" data-cat="bedtime">🌙 Bedtime</button>
+        <button class="cat-btn" data-cat="readaloud">📖 Read Alouds</button>
+        <button class="cat-btn" data-cat="animated">📺 Animated</button>
+      </div>
+      <div class="results-info" id="resultsInfo">Showing all 31 videos</div>
+    </div>
+
+    <div class="video-grid" id="videoGrid"></div>
+  </div>
+
+  <footer>
+    Made with ❤️ for little story lovers · Data compiled from popular YouTube channels
+  </footer>
+
+  <button id="scrollTop" title="Back to top">↑</button>
+
+  <script>
+    const videos = [
+      // Fairy Tales
+      { title: "All Stories - Fairy tale Compilation", channel: "English Singsing", length: "2h 58m", lengthMin: 178, views: "7.9M", viewsNum: 7.9, url: "http://www.youtube.com/watch?v=DHI_DhxcYqM", cat: "fairy", emoji: "🏰" },
+      { title: "Fairy Tales And Bedtime Stories For Kids In English", channel: "T-Series Kids Hut", length: "2h 43m", lengthMin: 163, views: "14.8M", viewsNum: 14.8, url: "http://www.youtube.com/watch?v=yjI8OuM0L2o", cat: "fairy", emoji: "🏰" },
+      { title: "Grimm's Fairy Tales by Brothers Grimm (Audiobook)", channel: "Chillbooks", length: "10h 53m", lengthMin: 653, views: "666K", viewsNum: 0.666, url: "http://www.youtube.com/watch?v=m8JvmtxjC1M", cat: "fairy", emoji: "🏰" },
+      { title: "Princess Stories - Fairy tale Compilation", channel: "English Singsing", length: "35m", lengthMin: 35, views: "6.3M", viewsNum: 6.3, url: "http://www.youtube.com/watch?v=wCYcguuDBCo", cat: "fairy", emoji: "🏰" },
+      { title: "Fairy Tales Compilation (Billy Goats Gruff & More)", channel: "Gigglebox", length: "33m", lengthMin: 33, views: "3.6M", viewsNum: 3.6, url: "http://www.youtube.com/watch?v=QxuoeKmB2BU", cat: "fairy", emoji: "🏰" },
+      { title: "TOP 5 Tales of 2022 | Fairy Tales", channel: "Fairy Tales for Kids", length: "57m", lengthMin: 57, views: "1.6M", viewsNum: 1.6, url: "http://www.youtube.com/watch?v=cikNqWycPnI", cat: "fairy", emoji: "🏰" },
+
+      // Bedtime
+      { title: "Hector & Sunny Compilation 🐶🧡", channel: "Koala Moon", length: "9h 13m", lengthMin: 553, views: "793K", viewsNum: 0.793, url: "http://www.youtube.com/watch?v=mhFUIBKXrn4", cat: "bedtime", emoji: "🌙" },
+      { title: "Goodnight Animals 🐨💤 (Ultimate Calming Stories)", channel: "Koala Moon", length: "6h 00m", lengthMin: 360, views: "481K", viewsNum: 0.481, url: "http://www.youtube.com/watch?v=55DScz0y3Bc", cat: "bedtime", emoji: "🌙" },
+      { title: "Secret World Bedtime Stories", channel: "Koala Moon", length: "4h 00m", lengthMin: 240, views: "105K", viewsNum: 0.105, url: "http://www.youtube.com/watch?v=nNuwvocjqlQ", cat: "bedtime", emoji: "🌙" },
+      { title: "Step into Wonderland ✨ Magical Stories", channel: "Koala Moon", length: "4h 00m", lengthMin: 240, views: "102K", viewsNum: 0.102, url: "http://www.youtube.com/watch?v=PbZ_Itami20", cat: "bedtime", emoji: "🌙" },
+      { title: "You'll Always Be My Baby Bear", channel: "Koala Moon Jr.", length: "2h 30m", lengthMin: 150, views: "425K", viewsNum: 0.425, url: "http://www.youtube.com/watch?v=uPcjyl1ybtw", cat: "bedtime", emoji: "🌙" },
+      { title: "The Most Calming Sleepy Tales", channel: "Koala Moon", length: "2h 00m", lengthMin: 120, views: "1.0M", viewsNum: 1.0, url: "http://www.youtube.com/watch?v=WqdEsz3lwxg", cat: "bedtime", emoji: "🌙" },
+      { title: "Top 10 Bedtime Stories | Peaceful Sleep", channel: "T-Series Kids Hut", length: "1h 30m", lengthMin: 90, views: "693K", viewsNum: 0.693, url: "http://www.youtube.com/watch?v=yiHZ2482SBI", cat: "bedtime", emoji: "🌙" },
+      { title: "Bedtime Stories For Kids - Top 10 Compilation", channel: "T-Series Kids Hut", length: "1h 16m", lengthMin: 76, views: "1.4M", viewsNum: 1.4, url: "http://www.youtube.com/watch?v=2w9OJmb11Mk", cat: "bedtime", emoji: "🌙" },
+      { title: "Milo the Sleepy Mouse (Relaxing Music)", channel: "Snuggle", length: "23m", lengthMin: 23, views: "6.6M", viewsNum: 6.6, url: "http://www.youtube.com/watch?v=Zu5EOcd-L4U", cat: "bedtime", emoji: "🌙" },
+
+      // Read Alouds
+      { title: "2+ Hours of Animal & Adventure Read Alouds", channel: "Hoots & Tales", length: "2h 14m", lengthMin: 134, views: "473K", viewsNum: 0.473, url: "http://www.youtube.com/watch?v=JmN8fOpINoo", cat: "readaloud", emoji: "📖" },
+      { title: "2+ Hours of Animal Storybooks", channel: "Hoots & Tales", length: "2h 03m", lengthMin: 123, views: "6.0M", viewsNum: 6.0, url: "http://www.youtube.com/watch?v=zAFAr2bRn1g", cat: "readaloud", emoji: "📖" },
+      { title: "Mega Dr. Seuss Storytime Marathon!", channel: "Dr. Seuss", length: "1h 50m", lengthMin: 110, views: "374K", viewsNum: 0.374, url: "http://www.youtube.com/watch?v=R-oGAjoFuNw", cat: "readaloud", emoji: "📖" },
+      { title: "Family Stories for Kids | Animated Read Aloud", channel: "Vooks", length: "1h 35m", lengthMin: 95, views: "6.2M", viewsNum: 6.2, url: "http://www.youtube.com/watch?v=9G18UA311QA", cat: "readaloud", emoji: "📖" },
+      { title: "1+ Hour Bedtime Stories for Kids 🌙", channel: "Hoots & Tales", length: "1h 03m", lengthMin: 63, views: "739K", viewsNum: 0.739, url: "http://www.youtube.com/watch?v=4weBFqjmXmA", cat: "readaloud", emoji: "📖" },
+      { title: "1 Hour of Dr. Seuss Animated Read Alouds!", channel: "Read With Me", length: "58m", lengthMin: 58, views: "988K", viewsNum: 0.988, url: "http://www.youtube.com/watch?v=TJSpDptLozM", cat: "readaloud", emoji: "📖" },
+      { title: "Dr Seuss Classics Green Eggs and Ham", channel: "TourWiseAmerica", length: "50m", lengthMin: 50, views: "400K", viewsNum: 0.4, url: "http://www.youtube.com/watch?v=9GM0P-BlEIQ", cat: "readaloud", emoji: "📖" },
+
+      // Animated
+      { title: "Marble Run Fun! (Full Episodes)", channel: "Peppa Pig Official", length: "11h 55m", lengthMin: 715, views: "12.8M", viewsNum: 12.8, url: "http://www.youtube.com/watch?v=VoP80bdxYho", cat: "animated", emoji: "📺" },
+      { title: "SHORT STORIES FOR KIDS (ONE HOUR +)", channel: "T-Series Kids Hut", length: "2h 11m", lengthMin: 131, views: "5.7M", viewsNum: 5.7, url: "http://www.youtube.com/watch?v=wYwxYYbcsaI", cat: "animated", emoji: "📺" },
+      { title: "Top 10 Adventure Stories for Kids", channel: "T-Series Kids Hut", length: "1h 51m", lengthMin: 111, views: "523K", viewsNum: 0.523, url: "http://www.youtube.com/watch?v=l6k3fPZj5eI", cat: "animated", emoji: "📺" },
+      { title: "Smart Kids Stories - English Story Compilation", channel: "T-Series Kids Hut", length: "1h 27m", lengthMin: 87, views: "3.6M", viewsNum: 3.6, url: "http://www.youtube.com/watch?v=CzfWPGDAS4g", cat: "animated", emoji: "📺" },
+      { title: "Childhood Stories (Compilation)", channel: "Haminations", length: "1h 22m", lengthMin: 82, views: "9.2M", viewsNum: 9.2, url: "http://www.youtube.com/watch?v=pcG8hjPfbIk", cat: "animated", emoji: "📺" },
+      { title: "SHORT STORY for CHILDREN (15 Moral Stories)", channel: "T-Series Kids Hut", length: "1h 10m", lengthMin: 70, views: "7.7M", viewsNum: 7.7, url: "http://www.youtube.com/watch?v=h6exBJL8Ovg", cat: "animated", emoji: "📺" },
+      { title: "Peppa Pig Full Episodes | Pottery", channel: "George Pig", length: "1h 04m", lengthMin: 64, views: "15.9M", viewsNum: 15.9, url: "http://www.youtube.com/watch?v=LMuBxwVy3HM", cat: "animated", emoji: "📺" },
+      { title: "Peppa Pig Full Episodes | New Peppa Pig", channel: "Peppa Pig Adv.", length: "1h 04m", lengthMin: 64, views: "61.6M", viewsNum: 61.6, url: "http://www.youtube.com/watch?v=H2QVb20d78Y", cat: "animated", emoji: "📺" },
+      { title: "Peppa Pig's Long Train Journey", channel: "Peppa Pig Official", length: "45m", lengthMin: 45, views: "74.5M", viewsNum: 74.5, url: "http://www.youtube.com/watch?v=6l0kwK-C9Y8", cat: "animated", emoji: "📺" },
+    ];
+
+    const catLabels = {
+      fairy: "Fairy Tales",
+      bedtime: "Bedtime Stories",
+      readaloud: "Read Alouds",
+      animated: "Animated Stories"
+    };
+
+    let currentCat = "all";
+    let currentSort = "default";
+    let searchQuery = "";
+
+    const grid = document.getElementById("videoGrid");
+    const searchInput = document.getElementById("searchInput");
+    const sortSelect = document.getElementById("sortSelect");
+    const resultsInfo = document.getElementById("resultsInfo");
+    const catBtns = document.querySelectorAll(".cat-btn");
+    const scrollTopBtn = document.getElementById("scrollTop");
+
+    function getFilteredSorted() {
+      let list = [...videos];
+
+      // Category filter
+      if (currentCat !== "all") {
+        list = list.filter(v => v.cat === currentCat);
+      }
+
+      // Search filter
+      if (searchQuery) {
+        const q = searchQuery.toLowerCase();
+        list = list.filter(v =>
+          v.title.toLowerCase().includes(q) ||
+          v.channel.toLowerCase().includes(q)
+        );
+      }
+
+      // Sort
+      switch (currentSort) {
+        case "views-desc":
+          list.sort((a, b) => b.viewsNum - a.viewsNum);
+          break;
+        case "views-asc":
+          list.sort((a, b) => a.viewsNum - b.viewsNum);
+          break;
+        case "length-desc":
+          list.sort((a, b) => b.lengthMin - a.lengthMin);
+          break;
+        case "length-asc":
+          list.sort((a, b) => a.lengthMin - b.lengthMin);
+          break;
+        case "title-asc":
+          list.sort((a, b) => a.title.localeCompare(b.title));
+          break;
+        case "title-desc":
+          list.sort((a, b) => b.title.localeCompare(a.title));
+          break;
+        default:
+          // keep original order
+          break;
+      }
+
+      return list;
+    }
+
+    function render() {
+      const list = getFilteredSorted();
+      resultsInfo.textContent = list.length === videos.length
+        ? `Showing all ${list.length} videos`
+        : `Showing ${list.length} of ${videos.length} videos`;
+
+      if (list.length === 0) {
+        grid.innerHTML = `
+          <div class="empty-state">
+            <div class="emoji">🔎</div>
+            <h3>No stories found</h3>
+            <p>Try a different search or category</p>
+          </div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map((v, i) => `
+        <article class="video-card" style="animation-delay: ${Math.min(i * 0.04, 0.4)}s">
+          <div class="card-top ${v.cat}"></div>
+          <div class="card-body">
+            <span class="card-cat ${v.cat}">${v.emoji} ${catLabels[v.cat]}</span>
+            <h2 class="card-title">${v.title}</h2>
+            <div class="card-channel">📺 ${v.channel}</div>
+            <div class="card-meta">
+              <span class="meta-badge">⏱️ ${v.length}</span>
+              <span class="meta-badge">👀 ${v.views}</span>
+            </div>
+          </div>
+          <div class="card-footer">
+            <a class="watch-btn" href="${v.url}" target="_blank" rel="noopener noreferrer">
+              ▶ Watch on YouTube
+            </a>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    // Event listeners
+    searchInput.addEventListener("input", (e) => {
+      searchQuery = e.target.value.trim();
+      render();
+    });
+
+    sortSelect.addEventListener("change", (e) => {
+      currentSort = e.target.value;
+      render();
+    });
+
+    catBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        catBtns.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentCat = btn.dataset.cat;
+        render();
+      });
+    });
+
+    // Scroll to top
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 400) {
+        scrollTopBtn.classList.add("visible");
+      } else {
+        scrollTopBtn.classList.remove("visible");
+      }
+    });
+    scrollTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    // Initial render
+    render();
+  </script>
+</body>
+</html>
