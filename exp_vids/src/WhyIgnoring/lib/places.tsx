@@ -243,7 +243,7 @@ export const PillStudy: React.FC<Kids & { readonly days?: number; readonly meter
 // =====================================================================
 export const SAVANNA_W = 3200;
 export const FIRE_SPOT = { x: 1000, y: 900 };
-export const Savanna: React.FC<Kids & { readonly night?: number; readonly eyes?: number }> = ({ children, night = 0, eyes = 0 }) => {
+export const Savanna: React.FC<Kids & { readonly night?: number; readonly eyes?: number; readonly mammoth?: boolean }> = ({ children, night = 0, eyes = 0, mammoth = true }) => {
   const f = useCurrentFrame();
   const flick = 1 + 0.07 * Math.sin(f * 0.6) + 0.04 * Math.sin(f * 1.3);
   const n = night > 0.5;
@@ -286,7 +286,7 @@ export const Savanna: React.FC<Kids & { readonly night?: number; readonly eyes?:
         <path d="M 440 840 Q 580 560 720 840 Z" fill="#c9965f" />
         <path d="M 545 840 Q 580 750 615 840 Z" fill={PAL.woodDark} />
       </g>
-      <g transform="translate(2150 710) scale(0.6)" {...O} opacity={n ? 0 : 1}>
+      <g transform="translate(2150 710) scale(0.6)" {...O} opacity={n || !mammoth ? 0 : 1}>
         <ellipse cx={0} cy={-90} rx={120} ry={78} fill="#9b7a62" />
         <circle cx={-110} cy={-118} r={58} fill="#9b7a62" />
         <path d="M -150 -90 Q -188 -20 -150 20" fill="none" strokeWidth={16} stroke="#9b7a62" />

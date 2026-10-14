@@ -137,7 +137,7 @@ export const Toon: React.FC<ToonProps> = ({
     ? [-1, 1].map((s) => `M ${s * 14} ${hipY + bob} L ${s * 20} -8`)
     : walking
       ? [swing * 0.38 + 0.08, -swing * 0.38 - 0.08].map((a, i) => `M ${(i ? 1 : -1) * 6} ${hipY + bob} L ${Math.sin(a) * (-hipY - 8)} -8`)
-      : [-1, 1].map((s) => `M ${s * 14} ${hipY} L ${s * 17} -8`);
+      : [-1, 1].map((s) => (isDress ? `M ${s * 14} ${hipY} L ${s * 17} -8` : `M ${s * 15} ${hipY} L ${s * 27} -8`));
   const footOf = (d: string) => {
     const m = d.match(/L (-?[\d.]+) (-?[\d.]+)$/);
     return m ? [parseFloat(m[1]), parseFloat(m[2])] : [0, 0];
@@ -197,11 +197,16 @@ export const Toon: React.FC<ToonProps> = ({
       {/* Legs + shoes */}
       {legs.map((d, i) => {
         const [fx, fy] = footOf(d);
-        const side = i === 0 ? -1 : 1;
+        // Side-view shoe: heel under the leg, toe pointing the way the figure faces (both feet the same way).
+        const f = facing;
+        const k = isDress ? 1 : 1.3; // men's shoes a little bigger
+        const P = (dx: number, dy: number) => `${fx + f * dx * k} ${fy + dy * k}`;
+        const shoe = `M ${P(-9, 2)} Q ${P(-11, -9)} ${P(-3, -11)} L ${P(9, -10)} Q ${P(25, -8)} ${P(27, 1)} Q ${P(27, 6)} ${P(21, 6)} L ${P(-6, 6)} Q ${P(-10, 6)} ${P(-9, 2)} Z`;
         return (
           <g key={i}>
-            {tube(d, legW, legFill)}
-            <path d={`M ${fx - side * 10} ${fy - 4} Q ${fx - side * 10} ${fy - 12} ${fx + side * 4} ${fy - 10} Q ${fx + side * 22} ${fy - 6} ${fx + side * 20} ${fy + 4} L ${fx - side * 10} ${fy + 4} Z`} fill={shoeColor} />
+            {tube(isDress ? d : d.replace(/L (-?[\d.]+) (-?[\d.]+)$/, (_m, a, b) => `L ${a} ${parseFloat(b) - 7}`), legW, legFill)}
+            <path d={shoe} fill={shoeColor} />
+            <path d={`M ${P(-7, 5)} L ${P(22, 5)}`} stroke={shoeColor === "#3d405b" ? "#2a2c40" : "#2e241e"} strokeWidth={2.4 / scale} />
           </g>
         );
       })}

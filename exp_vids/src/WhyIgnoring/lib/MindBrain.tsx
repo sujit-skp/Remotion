@@ -63,7 +63,7 @@ export const MindBrain: React.FC<{
         return (
           <g key={s}>
             {tube(`M ${s * 30} -100 L ${fx} -8`, 10, WHITE)}
-            <path d={`M ${fx - s * 10} -4 Q ${fx - s * 10} -12 ${fx + s * 4} -10 Q ${fx + s * 20} -6 ${fx + s * 18} 4 L ${fx - s * 10} 4 Z`} fill="#3d405b" />
+            <ellipse cx={fx + s * 4} cy={-1} rx={15} ry={8} fill="#3d405b" transform={`rotate(${s * 8} ${fx + s * 4} -1)`} />
           </g>
         );
       })}
