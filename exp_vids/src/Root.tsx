@@ -50,6 +50,8 @@ import { TB3_FULL, TB3_SEQ_COMPS } from "./TrickBrain3";
 import { Post1 as TBPost1, Post2 as TBPost2, Post3 as TBPost3, Post4 as TBPost4 } from "./TrickBrain/community";
 import { Banner, LogoBrain, LogoBurst, Thumb1 as TBThumb1, Thumb2 as TBThumb2, Thumb3 as TBThumb3, Thumb4 as TBThumb4 } from "./TrickBrain/branding";
 import { WI_PART1, WI_PART2, WI_PART3, WI_PART4, WI_PART5, WI_PART6, WI_FULL } from "./WhyIgnoring/compositions";
+import { THUMBS as WI_THUMBS } from "./WhyIgnoring/thumbs";
+import { POSTS as WI_POSTS } from "./WhyIgnoring/community";
 
 // Finished stories stay in the code but are hidden from the Studio sidebar.
 // Set SHOW_ARCHIVE = true to see (or re-render) them again.
@@ -289,6 +291,12 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="WI-Part4" component={WI_PART4.C} durationInFrames={WI_PART4.frames} fps={30} width={1920} height={1080} />
     <Composition id="WI-Part5" component={WI_PART5.C} durationInFrames={WI_PART5.frames} fps={30} width={1920} height={1080} />
     <Composition id="WI-Part6" component={WI_PART6.C} durationInFrames={WI_PART6.frames} fps={30} width={1920} height={1080} />
+    {WI_POSTS.map(({ id, C }) => (
+      <Composition key={id} id={id} component={C} durationInFrames={30} fps={30} width={1080} height={1080} />
+    ))}
+    {WI_THUMBS.map(({ id, C }) => (
+      <Composition key={id} id={id} component={branded(C)} durationInFrames={30} fps={30} width={1920} height={1080} />
+    ))}
     <Composition id="WI-Full" component={WI_FULL.C} durationInFrames={WI_FULL.frames} fps={30} width={1920} height={1080} />
     {/* Story 03 — How To Trick Your Brain */}
     {TB_PARTS.map(({ C, frames }, i) => (

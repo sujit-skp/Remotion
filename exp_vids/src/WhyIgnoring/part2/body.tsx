@@ -14,10 +14,10 @@ export const PART2_END = at("And humans figured");
 
 const T = {
   computer: at("computer program"),
-  hurt1: at("It still hurt", 122),
+  hurt1: at("It still hurt", at("computer program")),
   group: at("They had people"),
   disliked: at("openly disliked"),
-  hurt2: at("It still hurt", 127),
+  hurt2: at("It still hurt", at("openly disliked")),
   check: at("doesn't check who"),
   alarm: at("sounds the alarm"),
   texts: at("They even tried"),
@@ -120,7 +120,11 @@ const Robot: React.FC<{ readonly x: number; readonly y: number; readonly s: numb
   </g>
 );
 
-const BALL_FROM = [PLAYER_SPOTS[0], PLAYER_SPOTS[1]].map((p) => ({ x: p.x, y: p.y - 230 }));
+// hand-to-hand: outstretched arms (90°) of the two players / robots
+const BALL_FROM = [
+  { x: PLAYER_SPOTS[0].x + 110, y: PLAYER_SPOTS[0].y - 190 },
+  { x: PLAYER_SPOTS[1].x - 110, y: PLAYER_SPOTS[1].y - 190 },
+];
 const Tests: React.FC<{ readonly now: number }> = ({ now }) => {
   const test2 = now > T.group - 0.2;
   const robots = !test2 && now > T.computer - 0.3;
@@ -140,13 +144,13 @@ const Tests: React.FC<{ readonly now: number }> = ({ now }) => {
     <Cyberball score={marquee}>
       {robots ? (
         <>
-          <Robot x={PLAYER_SPOTS[0].x} y={PLAYER_SPOTS[0].y} s={0.75} facing={1} arm={110} />
-          <Robot x={PLAYER_SPOTS[1].x} y={PLAYER_SPOTS[1].y} s={0.75} facing={-1} arm={110} />
+          <Robot x={PLAYER_SPOTS[0].x} y={PLAYER_SPOTS[0].y} s={0.75} facing={1} arm={98} />
+          <Robot x={PLAYER_SPOTS[1].x} y={PLAYER_SPOTS[1].y} s={0.75} facing={-1} arm={98} />
         </>
       ) : (
         <>
-          <Toon x={PLAYER_SPOTS[0].x} y={PLAYER_SPOTS[0].y} scale={0.75} body="shirt" color={test2 ? PAL.navy : PAL.blue} hair="short" hairColor="#2b1d14" facing={1} expression={test2 ? "smug" : "grin"} rightArm={110} />
-          <Toon x={PLAYER_SPOTS[1].x} y={PLAYER_SPOTS[1].y} scale={0.75} body="shirt" color={test2 ? PAL.navy : PAL.orange} hair="short" hairColor="#7a4a22" facing={-1} expression={test2 ? "smug" : "grin"} leftArm={110} />
+          <Toon x={PLAYER_SPOTS[0].x} y={PLAYER_SPOTS[0].y} scale={0.75} body="shirt" color={test2 ? PAL.navy : PAL.blue} hair="short" hairColor="#2b1d14" facing={1} expression={test2 ? "smug" : "grin"} rightArm={90} />
+          <Toon x={PLAYER_SPOTS[1].x} y={PLAYER_SPOTS[1].y} scale={0.75} body="shirt" color={test2 ? PAL.navy : PAL.orange} hair="short" hairColor="#7a4a22" facing={-1} expression={test2 ? "smug" : "grin"} leftArm={90} />
           {test2 &&
             [0, 1].map((i) => (
               <g key={i} transform={`translate(${PLAYER_SPOTS[i].x} ${PLAYER_SPOTS[i].y - 165})`}>

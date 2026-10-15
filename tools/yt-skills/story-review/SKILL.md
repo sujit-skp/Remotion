@@ -54,6 +54,7 @@ Rewrite only what scored below 8, keeping the user's story, characters, facts an
 - Make the payoff explicit; one closing ask.
 - Kids: keep it safe, funny and warm; Dev Katha: no new katha content, no filler lines.
 - Never invent a number, study, event or quote to raise a score.
+- **Spoken lines use plain words only** (always, even where nothing else is rewritten): no letter-stretched or all-caps words ("EEEEK", "A-CHOO", "GLOOOOW", "Shhhhhh", "PUSH!", "VERY"). Azure spells them out or mangles them. Write "eek", "ah... ah... achoo", "glow", "shh", "push!" and let "!" and the delivery style carry the energy; big sound words can still appear on screen. `tools/cast.mjs` refuses to run while any remain.
 
 ## 4. Re-score and save
 

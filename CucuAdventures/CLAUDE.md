@@ -8,7 +8,8 @@ Second YouTube channel: Hindu mythology stories in **Hindi** (voiceover, script 
 - Keep on-screen counters and badges out of the top-left corner. In 9:16, overlays start below `VERTICAL.safeTop`.
 - Videos rendered before the watermark existed: render `Cucu-Watermark-H` / `-V` as a transparent PNG at the video's scale and stamp it with ffmpeg `overlay=0:0` (audio copied).
 - Thumbnails and Pinterest pins are designed separately and don't get the watermark.
-- **Pinterest pins for every story** (from 2026-10-05): 3 pins, each showing **one moral of the story** in big type with the story's own characters and set, **2:3 at exactly 1000×1500 PNG**, saved to `Stories/<story>/pinterest-pin/pin1.png … pin3.png`. Build them with `src/brand/PinFrame.tsx` (`PIN_VIEW`, `PinMoral`, `PinFooter`) in the story's `Pins.tsx`, registered as `<Story>-Pin1…3`; examples: `src/LastDrop/Pins.tsx`, `src/GoldenGoose/Pins.tsx`. Nothing cropped: characters stand clear of the moral text and the footer.
+- **Pinterest pins for every story** (from 2026-10-05): 3 pins, each showing **one moral of the story** in big type with the story's own characters and set, **2:3 at exactly 1000×1500 PNG**, saved to `Stories/<story>/media/images/pinterest/pin1.png … pin3.png` (from story 5; stories 2–3 still use `pinterest-pin/`). Build them with `src/brand/PinFrame.tsx` (`PIN_VIEW`, `PinMoral`, `PinFooter`) in the story's `Pins.tsx`, registered as `<Story>-Pin1…3`; examples: `src/LastDrop/Pins.tsx`, `src/GoldenGoose/Pins.tsx`. Nothing cropped: characters stand clear of the moral text and the footer.
+- **No YouTube community posts for Cucu Adventures** (2026-10-15): made-for-kids channels can't post to the Community tab, so packages have no community-post section or images.
 - Each story's YouTube package is `Stories/<story>/Package.md` (`channel: cucu-adventures`, made for kids), written in the fixed headings of `publisher/PACKAGE-FORMAT.md` so the publisher app can read it: one `## SHORT n · <file name>` section per short (YouTube title + description, Instagram and TikTok captions; **every Instagram caption is 1,900–2,100 characters**: hook line, the moment and the moral, questions for parents and kids, "full story on YouTube, link in bio", 20–30 hashtags — details in `publisher/PACKAGE-FORMAT.md`), everything else (comments, replies, keyword map, Pinterest) under `## EXTRAS · …`. Template: `Stories/2 The Goose With The Golden Eggs/Package.md`.
 
 ## House style for 2D stories
@@ -37,9 +38,10 @@ Side-on characters (hen, chick, duck) show **one eye** with the beak at the fron
 ## Workflow
 0. **Story review first** (`tools/yt-skills/story-review`, kids rules in `tools/yt-skills/voices/cucu-adventures.md`): score, rewrite, re-score, save `review.md`; the edited script becomes `Story Script.txt`.
 1. Script → voiceover (see the root `CLAUDE.md` for voices). Multi-character stories: `tools/cast.mjs` (one Azure voice per character from the story's `cast.json`, styles per line, per-line cache) or `tools/dialogue.mjs`. Save everything in `Stories/<story>/`.
+1b. **Look sheet, then wait for the user's OK** (from story 5, 2026-10-14): render `Stories/<story>/preview/` — `cast-sheet.png` (every character on a name card in one view), `<lead>-poses.png`, one `set-0N-<name>.png` per set with characters in it, and `sets-overview.png` (ffmpeg tile). Pattern: `src/Pumpkin/castSheet.tsx` (its own `registerRoot`; `npx remotion still src/Pumpkin/castSheet.tsx PK-Cast <out.png> --frame=15`). Build scenes in the main session, never with parallel builder agents (token cost).
 2. Time every action and the camera to the voiceover's line/word timings (`voiceover.json`), so a regenerated voiceover re-syncs the film.
 3. SFX: reuse the shared library (`public/sfx/`, see Media). Missing sounds → synthesise them into the shared library (see Media). Animal speakers (a goose's honks) can be a cast.json `sfx` voice in `tools/cast.mjs`. Background music: `python ../tools/kidsmusic.py --seconds <n> --out Stories/<story>/music.mp3`.
-4. Check with `npx tsc --noEmit` and `npx eslint src`, one stills check (a few frames at `--scale=0.3`, tiled with ffmpeg `hstack`/`tile`), fix, then render.
+4. Check with `npx tsc --noEmit` and `npx eslint src`, then a **dense stills check before every render: one frame every ~3 s across the whole part** (`node ld-stills.mjs <dir> 0.3 <secs…> --entry src/<story>.ts --comp <Comp>`), looking for overlaps (a character standing on/behind another, overlay layers landing on the wrong face), crops at the edges, and bubbles off-screen or covering someone. **After moving any character, re-check every shot it appears in**, and put holds between camera keys so a move can't pass through a bad framing. Fix, re-check the fixed frames, then render. (2026-10-14: a sparse check let the Mayor stand on a pumpkin and a pumpkin's eyes land on his face.)
 5. Samples at 720p (`--scale=0.6667`); finals in 4K. Long videos always in parts (see Commands).
 
 Fonts: `@remotion/google-fonts` — YatraOne (Hindi titles), TiroDevanagariHindi (Hindi text), Baloo2 (kids' English titles).
@@ -73,13 +75,22 @@ Build every new story to these from the start, and check each one before renderi
 - **Thoughts, memories and dreams are in full colour**: never greyscale, sepia or faded "old photo" looks, and drawn *above* any night/darkness overlay so they stay bright.
 - **Nothing is cropped**: characters, props (eggs, coins…), thought clouds, comic words and titles stay fully inside the frame with a margin (~60 px) in both 16:9 and 9:16. Check the frame edges in every stills pass.
 - **No overlapping or ghosted text**: several thoughts/words sit side by side as solid clouds; never stacked, faded copies.
+- **Sets feel full and lush, never empty** (2026-10-14, Pumpkin story): gardens and meadows get bushes, flower clumps and plants in the gaps (`Bush`, `Flowers`, `GardenDecor` in `src/Pumpkin/world.tsx`), kept behind or between characters. **Glows are strong**: a bright core, a big halo and a pool of light on the ground, not a faint tint.
+- **Buildings stand straight** (no leaning/skewed walls; the user found them ugly, 2026-10-14). **Nothing covers a character's eyes**: masks, hats and hair sit behind or around the eyes, never across them.
 - **Believable, complete clothes** for every character (e.g. a proper buttoned waistcoat, shirt collar, belt), not loose shapes.
 
 **Voice**
 - **Natural pace, never a slow robot**: never use Azure's `sad` speaking style. Keep `(sad)` in the script (it drives the sad acting) but set `"styleMap": { "sad": "friendly" }` on every voice in `cast.json`. After generating, measure words per minute per speaker/style: aim for ~140–160 wpm for the narrator and fix anything slower. Avoid long runs of tiny sentences ("Not one. Not two.") — join them with commas.
+- **Every film ends with a fade-out** (2026-10-15): after the last spoken line, ~2 s fade to black of the picture *and* the watermark, with the voice, music and every SFX fading on the same curve (`EndBlack` + `endFade` in `src/Pumpkin/Film.tsx`).
 - **Made for kids = no comments**: never ask viewers to comment; the ending asks them to **subscribe** (on screen and in the narration).
 
-**Shorts**
+**Shorts** (new approach from 2026-10-15: the old film-clip Shorts got ~0 views while the films got 1.3–1.8k; plan + reasons in `Stories/5 the Little Pumpkin/shorts-plan.md`, code in `src/Pumpkin/Shorts.tsx`)
+- Pick 5 standalone moments (yt-shorts skill), **35–45 s** each, ending on a line that loops back into the start.
+- **A NEW spoken hook from frame 0** (narrator, generated with `tools/cast.mjs` from a small hooks script), scored with `hookscore.py`: **STRONG (≥ 72) only**, facts from the story only (no invented numbers). The pattern that scores: "you" early, a real number as a digit, a name, what is at risk ("before Halloween is lost"), a question.
+- **Motion at frame 0**: 1.6 s of the payoff under the hook, then the scene leading in (music only) until the hook ends, then the moment with the film's own sound. No fade-in, no title card.
+- **Big on-screen text for the first 2 s** (different words from the hook), then word-by-word captions; **join-in bubbles** (count with me, say it with me, guess) — kids answer the screen.
+- Native vertical framing with its own camera per Short: characters big (zoom ~1.5–2.2) and every character fully in or fully out; text boxes go where nobody stands (`textTop`).
+- Audio note: Remotion's `volume` callback counts frames from where that audio starts playing, not from the file start — offset spans must add their own start time.
 - 4K (2160×3840), each with its **own thumbnail/cover design**.
 - The **hook title pops in at the start, stays ~4 s, then disappears** (`HOOK_OUT`/`HOOK_END` in `src/GoldenGoose/Shorts.tsx`); captions start after it.
 - **Captions never cover characters or important props**: run `node ../tools/caption-slots.mjs src/<story>.ts <ShortId> <out.json> '{"n":<index>}'` before rendering; each caption chunk takes the clearest of four slots (bottom preferred). Wrap every new key prop with `important()` from `src/GoldenGoose/hide.tsx` so it is measured.

@@ -1,0 +1,161 @@
+{
+  "lang": "en-US",
+  "gaps": {
+    "line": 0.36,
+    "sameSpeaker": 0.28,
+    "section": 1,
+    "lead": 0.6,
+    "tail": 2.4
+  },
+  "voices": {
+    "NARRATOR": {
+      "voice": "en-US-AriaNeural",
+      "styles": true,
+      "style": "friendly",
+      "rate": -4,
+      "pitch": 0,
+      "styleMap": {
+        "sad": "friendly",
+        "scared": "terrified",
+        "friendly": "cheerful"
+      },
+      "styledegrees": {
+        "cheerful": 1
+      }
+    },
+    "TOBY": {
+      "voice": "en-US-JasonNeural",
+      "styles": true,
+      "style": "cheerful",
+      "rate": -10,
+      "pitch": 12,
+      "styleMap": {
+        "sad": "hopeful",
+        "friendly": "cheerful",
+        "scared": "terrified"
+      }
+    },
+    "FLICKER": {
+      "voice": "en-US-AnaNeural",
+      "rate": 8,
+      "pitch": 6
+    },
+    "BELLA": {
+      "voice": "en-US-NancyNeural",
+      "styles": true,
+      "style": "cheerful",
+      "rate": -2,
+      "pitch": 2,
+      "styleMap": {
+        "sad": "friendly",
+        "scared": "terrified"
+      }
+    },
+    "ROUNDY": {
+      "voice": "en-US-TonyNeural",
+      "styles": true,
+      "style": "cheerful",
+      "rate": 4,
+      "pitch": 12,
+      "styleMap": {
+        "sad": "friendly",
+        "scared": "terrified"
+      }
+    },
+    "MAYOR": {
+      "voice": "en-US-DavisNeural",
+      "styles": true,
+      "style": "excited",
+      "rate": -2,
+      "pitch": -6,
+      "styleMap": {
+        "sad": "friendly",
+        "scared": "terrified"
+      }
+    },
+    "TICKLES": {
+      "voice": "en-GB-RyanNeural",
+      "styles": true,
+      "style": "cheerful",
+      "rate": -6,
+      "pitch": -8,
+      "styleMap": {
+        "sad": "chat",
+        "friendly": "chat",
+        "excited": "cheerful",
+        "scared": "chat"
+      }
+    },
+    "HICCUP": {
+      "voice": "en-GB-MaisieNeural",
+      "rate": 2,
+      "pitch": 8
+    },
+    "GOLDIE": {
+      "voice": "en-US-SaraNeural",
+      "styles": true,
+      "style": "friendly",
+      "rate": -2,
+      "pitch": 4,
+      "styleMap": {
+        "sad": "friendly",
+        "scared": "terrified"
+      }
+    },
+    "A CHILD": {
+      "voice": "en-US-AnaNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "KID TWO": {
+      "voice": "en-GB-MaisieNeural",
+      "rate": 2,
+      "pitch": 0
+    },
+    "KID THREE": {
+      "voice": "en-US-JasonNeural",
+      "styles": true,
+      "style": "excited",
+      "rate": 4,
+      "pitch": 10
+    },
+    "PUMPKIN TWO": {
+      "voice": "en-US-JaneNeural",
+      "styles": true,
+      "style": "excited",
+      "rate": 0,
+      "pitch": 6
+    },
+    "MAMA HEDGEHOG": {
+      "voice": "en-US-JaneNeural",
+      "styles": true,
+      "style": "terrified",
+      "rate": 0,
+      "pitch": 4
+    },
+    "PAPA HEDGEHOG": {
+      "voice": "en-US-GuyNeural",
+      "styles": true,
+      "style": "terrified",
+      "rate": 0,
+      "pitch": -4
+    }
+  },
+  "groups": {
+    "PUMPKINS": [
+      "BELLA",
+      "ROUNDY",
+      "PUMPKIN TWO"
+    ],
+    "CHILDREN": [
+      "A CHILD",
+      "KID TWO",
+      "KID THREE"
+    ],
+    "HEDGEHOGS": [
+      "HICCUP",
+      "MAMA HEDGEHOG",
+      "PAPA HEDGEHOG"
+    ]
+  }
+}

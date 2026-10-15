@@ -19,6 +19,7 @@ const opt = (k, d) => {
   return v;
 };
 const comp = opt("--comp", "Last-Drop");
+const entry = opt("--entry", "src/lastdrop.ts"); // another story: --entry src/pumpkin.ts --comp Pumpkin
 const props = JSON.parse(opt("--props", "{}"));
 const [outDir, scaleS, ...secs] = args;
 if (!outDir || !secs.length) throw new Error("usage: node ld-stills.mjs <outDir> <scale> <sec> ...");
@@ -26,7 +27,7 @@ const scale = Number(scaleS);
 fs.mkdirSync(outDir, { recursive: true });
 for (const f of fs.readdirSync(outDir)) if (/^s\d{3}\.jpg$/.test(f)) fs.unlinkSync(path.join(outDir, f));
 
-const serveUrl = await bundle({ entryPoint: path.resolve("src/lastdrop.ts"), publicDir: path.resolve("public") });
+const serveUrl = await bundle({ entryPoint: path.resolve(entry), publicDir: path.resolve("public") });
 const composition = await selectComposition({ serveUrl, id: comp, inputProps: props });
 for (const [i, s] of secs.entries()) {
   const frame = Math.min(composition.durationInFrames - 1, Math.max(0, Math.round(Number(s) * 30)));

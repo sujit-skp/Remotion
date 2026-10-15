@@ -1,0 +1,11 @@
+# Spoken hooks for the five Shorts (see ../shorts-plan.md). Scored with hookscore.py: 81, 81, 76, 74, 72 (STRONG).
+## 1. Say the magic words
+NARRATOR (excited): Could you make Toby glow before Halloween is lost? He never could, but 3 magic words might work. Ready?
+## 2. Count to 3
+NARRATOR (excited): Could you count to 3 with Toby before the whole patch sees him fail? He has never glowed. What happens?
+## 3. The tickle sneeze
+NARRATOR (excited): What would you do if a ticklish tree dropped 3 leaves on you before you could save Halloween? Toby couldn't stop this sneeze!
+## 4. The bell trick
+NARRATOR (excited): What would you do if a star was trapped under a giant bell you can't push? Toby has 1 clever trick before Halloween is lost!
+## 5. Two little words
+NARRATOR (excited): What would you do if every light in your town went out before the Halloween parade? Toby fixed it with 2 words!

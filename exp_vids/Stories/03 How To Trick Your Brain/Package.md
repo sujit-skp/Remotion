@@ -53,9 +53,8 @@ ACADEMIC CITATIONS & REFERENCES:
 • Milkman, K. L., Minson, J. A., & Volpp, K. G. (2014). Holding the Hunger Games Hostage at the Gym: An Evaluation of Temptation Bundling. Management Science.
 • Sirois, F. M., & Pychyl, T. A. (2013). Procrastination and the Priority of Short-Term Mood Regulation: Consequences for Future Self. Social and Personality Psychology Compass.
 
-🤖 AI Disclosure: This video is fully AI-generated — script, voiceover, illustrations, animation & editing. All theories & studies are based on real publicly available research (see References); visuals depict no real persons. For education / entertainment only, not professional advice.
 
-If this made you rethink why you procrastinate, drop a like — and subscribe for more psychology, explained simply.
+Subscribe to Bazinga Reality for real science and ridiculous drawings every week.
 
 
 

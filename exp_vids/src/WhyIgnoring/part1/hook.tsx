@@ -1,5 +1,5 @@
-// Part 1 · Hook (0:00 – 0:17): Maya on the sofa, message left on "Seen", the Brain's alarm,
-// the 2003 UCLA scan card, and "the same alarm as a real injury".
+// Part 1 · Hook (0:00 – ~0:10): Maya paces with her phone, message left on "Seen", the Brain's alarm,
+// and "the same alarm as a real injury". (The "In 2003, UCLA scans…" line was cut from the hook, 2026-10-14.)
 import React from "react";
 import { SfxCue } from "../../ExtremeWealth/lib/sfx";
 import { HAND_FONT, SceneProps, TITLE_FONT, popAt, ramp, useNow } from "../../ExtremeWealth/lib/theme";
@@ -9,15 +9,11 @@ import { PAL } from "../lib/palette";
 import { at, endOf } from "../lib/words";
 
 export const HOOK_START = 0;
-export const HOOK_END = at("We're told the silent"); // 17.1 s, the turn starts here
+export const HOOK_END = at("We're told the silent"); // the turn starts here
 
 const T = {
   dying: at("dying"),
   seen: at("Seen"),
-  y2003: at("In 2003"),
-  scans: at("scans"),
-  but: at("But what does"),
-  cost: at("cost you"),
   nervous: at("To your nervous"),
   leftOnSeen: at("left on Seen"),
   rude: at("just rude"),
@@ -62,26 +58,6 @@ const ChatCard: React.FC<{ readonly now: number }> = ({ now }) => {
   );
 };
 
-// "2003 · UCLA" scan card over the window (fades before the camera pushes in).
-const ScanCard: React.FC<{ readonly now: number }> = ({ now }) => {
-  const s = popAt(now, T.y2003);
-  const out = 1 - ramp(now, T.but - 0.2, T.but + 0.3);
-  const glow = ramp(now, T.scans, T.scans + 0.5);
-  if (s < 0.01 || out <= 0) return null;
-  return (
-    <g transform={`translate(400 330) scale(${s})`} opacity={out} stroke={PAL.ink} strokeWidth={2.2}>
-      <rect x={-150} y={-120} width={300} height={240} rx={20} fill={PAL.paper} />
-      <ellipse cx={0} cy={-20} rx={95} ry={66} fill="#f2b8c6" />
-      <path d="M -60 -40 Q -20 -70 30 -40 M -70 0 Q -20 -14 40 4" fill="none" strokeWidth={1.6} />
-      <circle cx={20} cy={-36} r={34} fill={PAL.orange} opacity={glow * 0.35} stroke="none" />
-      <ellipse cx={20} cy={-36} rx={20} ry={14} fill={PAL.bad} opacity={glow} stroke="none" />
-      <text x={0} y={92} textAnchor="middle" fontFamily={TITLE_FONT} fontSize={34} fill={PAL.navy} stroke="none">
-        2003 · UCLA
-      </text>
-    </g>
-  );
-};
-
 // "= INJURY" first-aid card under the chat card.
 const InjuryCard: React.FC<{ readonly now: number }> = ({ now }) => {
   const s = popAt(now, T.alarm);
@@ -101,34 +77,32 @@ const InjuryCard: React.FC<{ readonly now: number }> = ({ now }) => {
 // Maya paces in front of the sofa, staring at her phone: [time, x] stops; she walks between them.
 const PACE: readonly (readonly [number, number])[] = [
   [0, 900],
-  [1.9, 1060],
-  [2.5, 1060],
-  [5.4, 820],
-  [6.0, 820],
-  [T.leftOnSeen - 0.6, 980],
+  [T.seen - 0.6, 1050],
+  [T.nervous + 0.2, 1050],
+  [T.leftOnSeen - 0.1, 880],
 ];
 const easeIO = (k: number) => k * k * (3 - 2 * k);
+// x, whether she is walking, and which way she faces (the direction of her last move)
 const paceAt = (now: number) => {
+  let dir: 1 | -1 = 1;
   for (let i = 0; i < PACE.length - 1; i++) {
     const [ta, xa] = PACE[i];
     const [tb, xb] = PACE[i + 1];
+    if (xb !== xa) dir = xb > xa ? 1 : -1;
     if (now >= ta && now < tb) {
-      const moving = xa !== xb;
-      return { x: xa + (xb - xa) * easeIO((now - ta) / (tb - ta)), moving, dir: (xb >= xa ? 1 : -1) as 1 | -1 };
+      return { x: xa + (xb - xa) * easeIO((now - ta) / (tb - ta)), moving: xa !== xb, dir };
     }
   }
-  const last = PACE[PACE.length - 1];
-  return { x: last[1], moving: false, dir: 1 as const };
+  return { x: PACE[PACE.length - 1][1], moving: false, dir };
 };
 
 export const Hook: React.FC<SceneProps> = ({ t0 }) => {
   const now = useNow(t0);
   const p = paceAt(now);
-  // facing: the walking direction; when standing, keep the last direction
-  const facing: 1 | -1 = p.moving ? p.dir : now < 2.5 ? 1 : now < 6.0 ? -1 : 1;
+  const facing: 1 | -1 = p.dir;
   const mayaY = SOFA_SPOT.y + 15;
   const chest = { x: p.x, y: mayaY - 246 * 1.3 };
-  const pulse = ramp(now, T.cost, T.cost + 0.4) * (1 + 0.12 * Math.sin(now * 7));
+  const pulse = ramp(now, T.nervous, T.nervous + 0.4) * (1 + 0.12 * Math.sin(now * 7));
   const alarmUp = ramp(now, T.sets, T.alarm);
   const brainIn = popAt(now, T.dying - 0.1);
   const shake = now > T.dying && now < T.seen + 0.6 ? Math.sin(now * 40) * 6 : 0;
@@ -140,14 +114,13 @@ export const Hook: React.FC<SceneProps> = ({ t0 }) => {
         now={now}
         keys={[
           [0, 1.08, 1000, 545],
-          [T.but - 0.1, 1.1, 980, 545],
-          [T.cost + 0.4, 1.26, 1020, 570],
-          [T.leftOnSeen, 1.22, 1110, 560],
-          [T.injuryEnd, 1.18, 1110, 560],
+          [T.seen, 1.1, 1000, 545],
+          [T.nervous + 0.6, 1.2, 1000, 565],
+          [T.leftOnSeen, 1.2, 1080, 560],
+          [T.injuryEnd, 1.16, 1080, 560],
           [HOOK_END, 1.05, 990, 540],
         ]}
       >
-        <ScanCard now={now} />
         <g opacity={1 - ramp(now, HOOK_END - 0.9, HOOK_END - 0.2)}>
           <ChatCard now={now} />
           <InjuryCard now={now} />
@@ -160,7 +133,7 @@ export const Hook: React.FC<SceneProps> = ({ t0 }) => {
         )}
         {/* the alarm: a soft pulsing glow behind her body */}
         {pulse > 0 && (
-          <circle cx={chest.x} cy={chest.y} r={(125 + 70 * alarmUp) * pulse} fill={PAL.orange} opacity={0.3} stroke="none" />
+          <circle cx={p.x} cy={chest.y} r={(125 + 70 * alarmUp) * pulse} fill={PAL.orange} opacity={0.3} stroke="none" />
         )}
         <Maya
           x={p.x}
@@ -181,11 +154,8 @@ export const HOOK_SFX: SfxCue[] = [
   { at: 0.25, name: "pop-small" },
   { at: T.dying - 0.05, name: "ding" },
   { at: T.seen, name: "notification" },
-  { at: T.y2003, name: "pop" },
-  { at: T.scans, name: "click" },
-  { at: T.but, name: "whoosh-soft" },
-  { at: T.cost, name: "pop-small" },
-  { at: T.nervous, name: "click" },
+  { at: T.nervous, name: "whoosh-soft" },
+  { at: T.nervous + 0.6, name: "pop-small" },
   { at: T.leftOnSeen, name: "marker" },
   { at: T.alarm, name: "pop" },
   { at: T.injury, name: "ding" },

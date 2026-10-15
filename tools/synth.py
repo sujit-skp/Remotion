@@ -169,6 +169,22 @@ def s_bell(L):
     return reverb(pan(s, 0), 4, 0.4)
 
 
+def s_dingdong(L):
+    """Bright village bell struck twice: a high "ding", then a lower "dong" (a major third down), each with a clang."""
+    gap = 0.55
+    f = rng.uniform(820, 900)
+    ratios = [(1, 1, 1.4), (2.0, 0.45, 0.8), (2.4, 0.3, 0.6), (3.0, 0.22, 0.45), (4.2, 0.12, 0.25), (5.4, 0.06, 0.15)]
+    ding = bell_partials(f, 2.2, ratios)
+    dong = bell_partials(f / 1.26, 2.6, ratios)
+    for x in (ding, dong):
+        x += noise(len(x)) * env_ad(len(x), 0.0001, 0.006) * 0.5  # the clapper's clang
+    out = np.zeros(int((gap + 2.6) * SR))
+    out[: len(ding)] += ding
+    i = int(gap * SR)
+    out[i : i + len(dong)] += dong * 0.95
+    return reverb(pan(out, 0), 1.6, 0.22)
+
+
 def s_bowl(L):
     L = L or 10
     f = rng.uniform(200, 240)
@@ -1276,6 +1292,7 @@ SOUNDS = {
     "sparkle": (s_sparkle, "09-spiritual", -36.0, "twinkling pings (length)"),
     "shimmer": (s_shimmer, "09-spiritual", -38.0, "heavenly shimmer swell (length)"),
     "bell": (s_bell, "09-spiritual", -32.0, "temple bell with long tail"),
+    "dingdong": (s_dingdong, "06-everyday-objects", -12.0, "bright village bell, two strikes: ding-dong"),
     "bowl": (s_bowl, "09-spiritual", -34.0, "singing bowl (length)"),
     "drone": (s_drone, "09-spiritual", -30.0, "tanpura Sa-Pa drone bed (length)"),
     "riser": (s_riser, "03-impacts-tension", -29.5, "tension riser ending on the cut (length)"),

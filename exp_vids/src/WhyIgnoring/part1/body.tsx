@@ -46,7 +46,7 @@ const T = {
   bone: at("A broken bone"),
   punch: at("A punch in"),
   channel: at("Your brain doesn't keep"),
-  socket: at("social pain", 79),
+  socket: at("social pain", at("Your brain doesn't keep")),
   someone: at("So when someone"),
   wound: at("like a wound"),
   bleeding: at("stop bleeding"),
@@ -97,9 +97,11 @@ const NameTag: React.FC<{ readonly x: number; readonly y: number; readonly t: st
 // =====================================================================
 const Turn: React.FC<{ readonly now: number }> = ({ now }) => {
   // Ethan walks in from the right, stands, then walks off before the roadmap.
-  const inK = ease(ramp(now, BODY1_START, T.mature));
-  const outK = ease(ramp(now, T.next - 0.2, T.next + 1.6));
-  const ex = lerp(lerp(2150, 1380, inK), 2250, outK);
+  // Ethan fades in at his spot (left of the plant, never over it) and fades out with a small step.
+  const inK = ease(ramp(now, BODY1_START, BODY1_START + 0.9));
+  const outK = ease(ramp(now, T.next - 0.2, T.next + 1.0));
+  const ex = lerp(lerp(1320, 1360, inK), 1400, outK);
+  const ethanOpacity = inK * (1 - outK);
   const ethanWalking = (inK > 0 && inK < 1) || (outK > 0 && outK < 1);
   const ethanFacing: 1 | -1 = outK > 0 ? 1 : now > T.walk && inK >= 1 ? 1 : -1;
   const halo = popAt(now, T.silent);
@@ -140,7 +142,7 @@ const Turn: React.FC<{ readonly now: number }> = ({ now }) => {
         </g>
       )}
       <Brain x={590} y={915} scale={0.62} mood={now > T.neuro ? "worried" : "scared"} leftArm={now > T.neuro && now < T.opposite + 1 ? 70 : 20} rightArm={20} />
-      <Ethan x={ex} y={920} scale={1.3} facing={ethanFacing} walkPhase={ethanWalking ? now * 7 : undefined} expression={now > T.mature ? "smug" : "neutral"} crossedArms={!ethanWalking && now > T.mature} />
+      <Ethan x={ex} y={920} scale={1.3} opacity={ethanOpacity} facing={ethanFacing} walkPhase={ethanWalking ? now * 7 : undefined} expression={now > T.mature ? "smug" : "neutral"} crossedArms={!ethanWalking && now > T.mature} />
       {halo > 0.01 && (
         <ellipse
           cx={ex + fall * 30}
@@ -181,9 +183,9 @@ const HeldPhone: React.FC = () => (
 const Lab: React.FC<{ readonly now: number }> = ({ now }) => {
   const second = now > T.scans - 0.6;
   const mayaK = ease(ramp(now, T.ucla - 0.6, T.head));
-  const intoK = ease(ramp(now, T.slid + 0.3, T.game));
-  const mx = lerp(lerp(-120, 860, mayaK), 600, intoK);
-  const mayaOpacity = second ? 0 : 1 - intoK;
+  const intoK = 0;
+  const mx = lerp(-120, 860, mayaK);
+  const mayaOpacity = second ? 0 : 1;
   const plaque = popAt(now, T.ucla);
   const glow = second ? ramp(now, T.litUp - 0.2, T.litUp + 0.5) : 0;
   const boneIcon = popAt(now, T.bone);
@@ -241,7 +243,12 @@ const Lab: React.FC<{ readonly now: number }> = ({ now }) => {
 // =====================================================================
 // C. Cyberball
 // =====================================================================
-const SPOT_HAND = PLAYER_SPOTS.map((p, i) => ({ x: p.x, y: p.y - (i === 2 ? 300 : 230) }));
+// Outstretched hands (arm 90°): Toon hand = shoulder + 112 along the arm; scale 0.75 for the two players, 0.95 for Maya.
+const SPOT_HAND = [
+  { x: PLAYER_SPOTS[0].x + 110, y: PLAYER_SPOTS[0].y - 190 },
+  { x: PLAYER_SPOTS[1].x - 110, y: PLAYER_SPOTS[1].y - 190 },
+  { x: PLAYER_SPOTS[2].x + 130, y: PLAYER_SPOTS[2].y - 240 },
+];
 type Throw = { readonly t: number; readonly from: number; readonly to: number };
 const THROWS: Throw[] = (() => {
   const out: Throw[] = [];
@@ -276,11 +283,11 @@ const Game: React.FC<{ readonly now: number }> = ({ now }) => {
   const left = now > T.stop;
   const reach = ball.toMaya || (!left && now > T.throwYou && now < T.throwYou + 1.4);
   const drop = ramp(now, T.stop, T.only + 0.8);
-  const mayaArm = left ? lerp(130, 14, drop) : reach ? 140 : 40;
+  const mayaArm = left ? lerp(90, 14, drop) : reach ? 90 : 40;
   return (
     <Cyberball>
-      <Toon x={PLAYER_SPOTS[0].x} y={PLAYER_SPOTS[0].y} scale={0.75} body="shirt" color={PAL.blue} hair="short" hairColor="#2b1d14" facing={1} expression={left ? "grin" : "happy"} rightArm={110} leftArm={20} />
-      <Toon x={PLAYER_SPOTS[1].x} y={PLAYER_SPOTS[1].y} scale={0.75} body="shirt" color={PAL.orange} hair="short" hairColor="#7a4a22" facing={-1} expression={left ? "grin" : "happy"} leftArm={110} rightArm={20} />
+      <Toon x={PLAYER_SPOTS[0].x} y={PLAYER_SPOTS[0].y} scale={0.75} body="shirt" color={PAL.blue} hair="short" hairColor="#2b1d14" facing={1} expression={left ? "grin" : "happy"} rightArm={90} leftArm={20} />
+      <Toon x={PLAYER_SPOTS[1].x} y={PLAYER_SPOTS[1].y} scale={0.75} body="shirt" color={PAL.orange} hair="short" hairColor="#7a4a22" facing={-1} expression={left ? "grin" : "happy"} leftArm={90} rightArm={20} />
       <Maya x={PLAYER_SPOTS[2].x} y={PLAYER_SPOTS[2].y} scale={0.95} expression={now > T.stand ? "sad" : left ? "worried" : "happy"} leftArm={mayaArm} rightArm={mayaArm} />
       <circle cx={ball.x} cy={ball.y} r={24} fill={PAL.coral} stroke={PAL.ink} strokeWidth={2.2} />
     </Cyberball>
@@ -320,9 +327,10 @@ const FTHROWS: FThrow[] = (() => {
 const Frisbee: React.FC<{ readonly now: number; readonly exitK: number }> = ({ now, exitK }) => {
   const pt = (k: "s1" | "s2" | "w" | "feet") => {
     if (k === "feet") return { x: W.x + 110, y: W.y - 10 };
-    if (k === "w") return { x: W.x + 70, y: W.y - 250 };
+    if (k === "w") return { x: W.x + 175, y: W.y - 215 };
     const s = k === "s1" ? S1 : S2;
-    return { x: s.x + exitK * 1100 - 60, y: s.y - 300 };
+    // strangers hold the left arm out at 60° toward Williams (scale 1.15): hand ≈ (-151, -225)
+    return { x: s.x + exitK * 1100 - 151, y: s.y - 225 };
   };
   let last: FThrow | undefined;
   for (const th of FTHROWS) if (th.t <= now) last = th;
@@ -331,7 +339,9 @@ const Frisbee: React.FC<{ readonly now: number; readonly exitK: number }> = ({ n
   const a = pt(last.from);
   const b = pt(last.to);
   const x = lerp(a.x, b.x, k);
-  const y = lerp(a.y, b.y, k) - Math.sin(k * Math.PI) * 120;
+  // stranger↔stranger passes go high, over their heads; throws to/from Williams stay low
+  const between = (last.from === "s1" || last.from === "s2") && (last.to === "s1" || last.to === "s2");
+  const y = lerp(a.y, b.y, k) - Math.sin(k * Math.PI) * (between ? 280 : 120);
   return <ellipse cx={x} cy={y} rx={40} ry={11} fill={PAL.coral} stroke={PAL.ink} strokeWidth={2.2} transform={`rotate(${-8 + Math.sin(now * 9) * 4} ${x} ${y})`} />;
 };
 
@@ -344,7 +354,7 @@ const ParkScene: React.FC<{ readonly now: number }> = ({ now }) => {
   const f = now * 6;
   return (
     <Park>
-      <Williams x={W.x} y={W.y} scale={1.2} sitting facing={1} expression={left ? (now > T.noReason ? "sad" : "worried") : playing ? "grin" : "happy"} rightArm={playing ? 120 : now > T.threw && now < T.threw + 0.8 ? 120 : 20} leftArm={20} />
+      <Williams x={W.x} y={W.y} scale={1.2} sitting facing={1} expression={left ? (now > T.noReason ? "sad" : "worried") : playing ? "grin" : "happy"} rightArm={playing ? 90 : now > T.threw && now < T.threw + 0.8 ? 90 : 20} leftArm={20} />
       <NameTag x={W.x} y={W.y - 440} t="K. WILLIAMS" s={tag * (1 - ramp(now, T.stung - 0.4, T.stung))} />
       <Toon x={S1.x + exitK * 1100} y={S1.y} scale={1.15} body="shirt" color={PAL.orange} hair="short" hairColor="#3b2a20" facing={exitK > 0 ? 1 : -1} walkPhase={exitK > 0 && exitK < 1 ? f : undefined} expression="happy" leftArm={60} />
       <Toon x={S2.x + exitK * 1100} y={S2.y} scale={1.15} body="dress" color={PAL.sky} hair="bob" hairColor="#24170f" facing={exitK > 0 ? 1 : -1} walkPhase={exitK > 0 && exitK < 1 ? f + 1.5 : undefined} expression="happy" leftArm={60} />
@@ -368,7 +378,7 @@ export const Body1: React.FC<SceneProps> = ({ t0 }) => {
   const now = useNow(t0);
   // blend windows
   const toLab = ramp(now, T.y2003 - 0.15, T.y2003 + 0.45);
-  const toGame = ramp(now, T.game + 0.35, T.toss - 0.05);
+  const toGame = ramp(now, T.game - 0.15, T.game + 0.35);
   const backToLab = ramp(now, T.scans - 0.5, T.scans + 0.1);
   const toPark = ramp(now, T.origin - 0.5, T.origin + 0.1);
   const shrink = ease(ramp(now, T.became, T.became + 1.3));
@@ -408,9 +418,9 @@ export const Body1: React.FC<SceneProps> = ({ t0 }) => {
                 ? [
                     [T.y2003 - 0.2, 1.6, 440, 590],
                     [T.ucla + 0.3, 1.0, 960, 540],
-                    [T.slid, 1.08, 760, 560],
-                    [T.game, 1.1, 1300, 470],
-                    [T.toss, 4.2, 1460, 450],
+                    [T.slid, 1.08, 1000, 560],
+                    [T.game - 0.4, 1.1, 1300, 470],
+                    [T.game + 0.35, 4.2, 1460, 450],
                   ]
                 : [
                     [T.scans - 0.5, 3.4, 1460, 450],
@@ -431,7 +441,7 @@ export const Body1: React.FC<SceneProps> = ({ t0 }) => {
           <Cam04
             now={now}
             keys={[
-              [T.game + 0.35, 1.5, 960, 560],
+              [T.game - 0.15, 1.5, 960, 560],
               [T.throwYou, 1.0, 960, 540],
               [T.stop, 1.05, 960, 560],
               [T.stand, 1.2, 960, 650],

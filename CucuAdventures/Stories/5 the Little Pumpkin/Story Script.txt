@@ -45,17 +45,17 @@ NARRATOR (whispering): And you already know his one problem. Toby couldn't glow,
 > Evening practice. Big Bella, the largest pumpkin, puffs out her cheeks, wiggles her leaves and squeezes her eyes shut. GLOOOW! She shines like a lantern.
 NARRATOR (friendly): Every evening, the pumpkins practised their glow.
 BELLA (cheerful): Watch this, little ones! Puff your cheeks, wiggle your leaves, squeeze your eyes shut, and...
-NARRATOR (excited): GLOOOOW! Big Bella shone like a golden lantern.
+NARRATOR (excited): Glow! Big Bella shone like a golden lantern.
 PUMPKINS (excited): Wow!
 > Roundy wiggles, giggles and shakes his tiny stem. GLOW! The others laugh with him.
-ROUNDY (excited): My turn! Wiggle, giggle, wiggle... GLOW! Hee-hee-hee!
+ROUNDY (excited): My turn! Wiggle, giggle, wiggle... Glow! Hee-hee-hee!
 NARRATOR (cheerful): Roundy giggled so much that all the pumpkins giggled too. One by one they lit up, until the whole garden sparkled like a field of little suns.
 > Toby alone in the dark corner, eyes squeezed shut, tongue sticking out, wobbling. Big "1… 2… 3…" counting bubbles pop up.
-TOBY (hopeful): Okay, Toby. You can do this. Count with me! One... two... three... GLOW!
+TOBY (hopeful): Okay, Toby. You can do this. Count with me! One... two... three... Glow!
 NARRATOR (friendly): He squeezed his eyes, wiggled his leaves, shook his round little body, and he even stuck out his tongue! And then... [[0.6]] nothing. Absolutely nothing.
 > Flicker lands on Toby's head again, smiling now.
 FLICKER (friendly): My name is Flicker. Don't worry, Toby. Everyone has something special inside them.
-TOBY (sad): I just wish I knew what my special thing was.
+TOBY (sad): I just wish... [[0.35]] I knew what my special thing was.
 NARRATOR (whispering): Toby didn't know it yet, but by tomorrow night, he would find out, in the biggest adventure of his life.
 
 ## 3. The Night the Lights Went Out   (2:55–5:25)
@@ -69,10 +69,10 @@ NARRATOR (friendly): Toby smiled a nervous little smile. Maybe, just maybe, toni
 > Practice montage: Toby bouncing, smiling up at the sun, Flicker tickling his stem. Toby laughs so hard he rolls down a little hill. BOING! BOING! BUMP! Into a pile of soft leaves.
 NARRATOR (cheerful): So he practised all morning. He bounced up and down, he smiled at the sun, and he even asked Flicker to tickle his stem!
 FLICKER (cheerful): Tickle, tickle, tickle!
-NARRATOR (excited): Toby laughed so hard that he rolled right down a little hill. Boing, boing... BUMP! Into a pile of soft autumn leaves.
+NARRATOR (excited): Toby laughed so hard that he rolled right down a little hill. Boing, boing... bump! Into a pile of soft autumn leaves.
 TOBY (cheerful): Well, I still can't glow. But at least I can make people laugh!
 > Sunset. The sky turns deep purple. A cold wind sweeps the patch; every glowing pumpkin flickers once, twice... POOF! Total dark, only eyes visible.
-NARRATOR (whispering): But as the sun went down, something strange happened. The sky turned purple, a cold wind swept through the patch, and every glowing pumpkin flickered once, twice, and then... POOF! All the lights went out!
+NARRATOR (whispering): But as the sun went down, something strange happened. The sky turned purple, a cold wind swept through the patch, and every glowing pumpkin flickered once, twice, and then... poof! All the lights went out!
 BELLA (terrified): Oh, no! My glow is gone!
 ROUNDY (terrified): Mine too! I can't see my own stem!
 > The Mayor jumps so high his shoes squeak. SQUEAK!
@@ -98,10 +98,10 @@ FLICKER (friendly): Are you scared, Toby?
 TOBY (scared): Just a little bit.
 FLICKER (cheerful): Me too! But being scared together is much less scary.
 > Something brushes Toby's side. EEEEEK! He jumps. A branch above wiggles: a tree with a long bendy nose and curly leaf hair, giggling.
-NARRATOR (excited): Suddenly something brushed against Toby's side, and EEEEK, he jumped right off the ground! Then, from up above, came a giggle.
-TICKLES (cheerful): Hee-hee-hee! Welcome to my forest! I'm Tickles the Tree, and I'm very, VERY ticklish!
+NARRATOR (excited): Suddenly something brushed against Toby's side, and, eek, he jumped right off the ground! Then, from up above, came a giggle.
+TICKLES (cheerful): Hee-hee-hee! Welcome to my forest! I'm Tickles the Tree, and I'm very, very ticklish!
 > Tickles shakes his branches. A shower of leaves: one on Toby's nose, one on his head, one stuck between his leaves. A-CHOO! Toby rolls backwards. PLOP! Into soft moss.
-NARRATOR (cheerful): Tickles shook his branches, and a shower of leaves came tumbling down. One landed on Toby's nose, one on his head, and one got stuck right between his tiny green leaves. A... a... A-CHOO! Toby sneezed so hard that he rolled backwards, plop, into a pile of moss!
+NARRATOR (cheerful): Tickles shook his branches, and a shower of leaves came tumbling down. One landed on Toby's nose, one on his head, and one got stuck right between his tiny green leaves. Ah... ah... achoo! Toby sneezed so hard that he rolled backwards, plop, into a pile of moss!
 TICKLES (cheerful): Oops! Sorry, little pumpkin, my branches get very giggly!
 NARRATOR (friendly): Toby laughed too, and the scary forest didn't feel so scary any more.
 TOBY (friendly): Tickles, have you seen a golden light near the old windmill?
@@ -115,7 +115,7 @@ HICCUP (scared): Help! My foot is stuck! Can somebody please help me? Hic!
 NARRATOR (friendly): It was a baby hedgehog called Hiccup, and one of his little feet was stuck between two loose boards.
 TOBY (friendly): Don't worry, Hiccup. We'll help you!
 > Flicker lights the bridge. Toby pushes his round body against a board. CREAK... CREEEAK... POP!
-NARRATOR (excited): Flicker flew down to light the bridge, and Toby pushed his round body against the board. He pushed, and pushed, and PUSHED! Creak... creeeak... POP! The board moved, and Hiccup's foot came free.
+NARRATOR (excited): Flicker flew down to light the bridge, and Toby pushed his round body against the board. He pushed, and pushed, and pushed! Creak... creak... pop! The board moved, and Hiccup's foot came free.
 HICCUP (excited): I'm free! Thank you, Toby, you saved me! Hic!
 > Hiccup hugs Toby. A tiny golden sparkle flashes on Toby's orange skin, just for a second. Only Flicker sees it.
 NARRATOR (whispering): And at that very moment, a tiny golden sparkle appeared on Toby's orange skin.
@@ -133,7 +133,7 @@ GOLDIE (sad): Hello, little pumpkin. My name is Goldie. Every Halloween, I send 
 FLICKER (friendly): So what happened?
 > Full-colour picture bubble: Goldie in the sky, a big gust of wind, Goldie tumbling down, the old bell falling off its hook and landing on top of her. DONG!
 GOLDIE (sad): Last night, a big gust of wind knocked me out of the sky. I landed here, and this old bell fell right on top of me. Now my magic can't reach the village!
-NARRATOR (excited): The bell was much too heavy for a little pumpkin. But Toby had to try. Push with him! Push, push, PUSH!
+NARRATOR (excited): The bell was much too heavy for a little pumpkin. But Toby had to try. Push with him! Push, push, push!
 > Toby and Flicker pushing the bell, faces scrunched. It doesn't move an inch.
 NARRATOR (friendly): But the bell didn't move, not even a wobble.
 FLICKER (sad): Oh, no! What are we going to do now?
@@ -141,7 +141,7 @@ FLICKER (sad): Oh, no! What are we going to do now?
 NARRATOR (friendly): Toby thought very carefully. Then he noticed the old rope, tied from the bell's handle up to the windmill's wooden wheel.
 TOBY (excited): Maybe we don't need to lift the bell. Maybe the windmill can lift it for us!
 > Toby nudges the stuck wheel. It creaks. A huge gust: WHOOOOSH! The blades start to spin, the rope pulls tight, the bell tips over. DING!
-NARRATOR (excited): Toby rolled up to the stuck wheel and gave it a nudge. Creeeak... creeeak... and then, with one enormous gust of wind, WHOOOOSH! The windmill began to spin! The rope pulled tight, the bell tipped over, and... DING! Out bounced the little golden star!
+NARRATOR (excited): Toby rolled up to the stuck wheel and gave it a nudge. Creak... creak... and then, with one enormous gust of wind, whoosh! The windmill began to spin! The rope pulled tight, the bell tipped over, and... ding! Out bounced the little golden star!
 GOLDIE (excited): I'm free! Thank you!
 > Goldie floats above Toby, but she is pale and dim. Down in the valley, the village is dark; tiny children are taking off their costumes.
 NARRATOR (friendly): But Goldie was still very dim. And far below, in the dark village, the children were already taking off their costumes.
@@ -156,20 +156,20 @@ GOLDIE (friendly): Perhaps you just haven't found out how... yet.
 > The way home. Wind whipping leaves, branches swaying, a cloud covering the moon. Flicker flies ahead, Goldie floats beside Toby.
 NARRATOR (friendly): Toby hurried back toward the village, with Goldie floating beside him and Flicker lighting the way. But the wind was getting stronger, the branches shook, and a cloud covered the moon.
 > CRAAACK! A big branch falls across the path, a safe distance ahead. Behind it, small voices.
-NARRATOR (excited): Then, CRAAACK! A big branch fell across the path. And from behind it came tiny voices.
+NARRATOR (excited): Then, crack! A big branch fell across the path. And from behind it came tiny voices.
 HEDGEHOGS (scared): Help! Help!
 NARRATOR (friendly): It was Hiccup and his whole hedgehog family! They couldn't get past the branch to their home.
 > A path forks off around the hill: a quick way back. Toby looks at it, then at the branch.
 FLICKER (friendly): Toby, there's a quicker path round the hill. If we take it, we'll reach the village in time!
 TOBY (friendly): But Hiccup needs help. The parade can wait a little. Friends come first!
 > Toby pushes the branch, wobbling, leaves shaking. Flicker pulls twigs away; Goldie shines as bright as she can. The kids are invited to call out.
-NARRATOR (excited): So Toby pushed the branch with all his might. His little body wobbled, his leaves shook, Flicker pulled away the twigs, and Goldie shone as bright as she could. Push, push, PUSH! And slowly, the branch rolled aside.
+NARRATOR (excited): So Toby pushed the branch with all his might. His little body wobbled, his leaves shook, Flicker pulled away the twigs, and Goldie shone as bright as she could. Push, push, push! And slowly, the branch rolled aside.
 HICCUP (excited): Thank you, Toby! You're the bravest pumpkin in the whole world! Hic!
 > Toby feels warm inside. A golden glow starts in the middle of his body, spreads to his sides, then to his leaves. GLOW... GLOW... GLOW! The forest around him lights up gold.
 NARRATOR (whispering): Toby felt a warm, fuzzy feeling inside. And then something wonderful happened. A golden glow appeared, right in the middle of his round little body.
-NARRATOR (excited): It spread to his sides, then up to his tiny green leaves. Say it with me! Glow, Toby, glow! GLOW, TOBY, GLOW!
+NARRATOR (excited): It spread to his sides, then up to his tiny green leaves. Say it with me! Glow, Toby, glow! Glow, Toby, glow!
 NARRATOR (excited): Toby was shining! Not a little sparkle, but a big, warm, beautiful golden glow!
-TOBY (excited): I'm glowing! I'm REALLY glowing!
+TOBY (excited): I'm glowing! I'm really glowing!
 FLICKER (excited): You did it, Toby!
 GOLDIE (cheerful): Every time you helped someone, your light grew a little bigger. And tonight, it was ready!
 > Goldie brightens too, fed by Toby's glow. Toby rolls down the hill like a little golden lantern, lighting the path wherever he goes. ROLL-ROLL-ROLL!
@@ -182,9 +182,9 @@ NARRATOR (friendly): In the dark town square, the whole village was waiting, and
 MAYOR (sad): I'm terribly sorry, everyone. Without the pumpkin lights, we can't have the parade.
 BELLA (sad): Maybe Halloween is over for this year.
 > At the end of the road, a golden light: blink... blink... BLINK! It rolls closer. It's Toby!
-NARRATOR (whispering): But then, from the end of the road, came a little golden light. Blink... blink... BLINK!
+NARRATOR (whispering): But then, from the end of the road, came a little golden light. Blink... blink... blink!
 A CHILD (excited): Look! Something's coming!
-PUMPKINS (excited): It's TOBY!
+PUMPKINS (excited): It's Toby!
 > Toby rolls into the square, glowing. Goldie rises above the square and showers golden sparks onto every pumpkin. They flicker, but only weakly.
 TOBY (cheerful): Don't worry, everyone. We're going to bring Halloween back!
 NARRATOR (excited): Goldie rose high into the air and sent down a shower of golden sparks. They landed on every pumpkin, and the pumpkins flickered, but only a tiny bit.
@@ -197,9 +197,9 @@ NARRATOR (cheerful): Roundy giggled, and another sparkle appeared!
 TOBY (friendly): And Mr Mayor, thank you for bringing our village together.
 MAYOR (excited): Well, I never!
 > Kindness spreads: pumpkins thanking each other, children hugging friends, villagers hanging lanterns together. Each kind act adds a sparkle, the light growing across the square.
-NARRATOR (excited): Then everyone joined in. The pumpkins thanked each other, the children hugged their friends, and the villagers helped each other hang the lanterns. And with every kind word, the pumpkins shone brighter, and brighter, and BRIGHTER!
+NARRATOR (excited): Then everyone joined in. The pumpkins thanked each other, the children hugged their friends, and the villagers helped each other hang the lanterns. And with every kind word, the pumpkins shone brighter, and brighter, and brighter!
 > GLOW! GLOW! GLOW! The whole square bursts into golden light: hundreds of pumpkins, houses, paths.
-NARRATOR (excited): Glow! Glow! GLOW! Hundreds of pumpkins sparkled like little suns, and the village paths shone gold!
+NARRATOR (excited): Glow! Glow! Glow! Hundreds of pumpkins sparkled like little suns, and the village paths shone gold!
 MAYOR (excited): Hip-hip-hooray! Halloween is saved!
 CHILDREN (excited): Trick or treat!
 > The parade: music (DUM-DUM-DA-DA-DUM!), little witches dancing, tiny superheroes marching, silly monsters pulling funny faces. Toby at the very front, Bella beside him, Roundy bouncing behind, Flicker drawing glowing circles in the sky.
@@ -212,7 +212,7 @@ GOLDIE (friendly): You saved Halloween, Toby.
 TOBY (friendly): We saved Halloween, together.
 GOLDIE (friendly): And what do you think now, about being special?
 > The lesson, big and simple on screen: KINDNESS IS A LIGHT THAT GROWS WHEN YOU SHARE IT.
-TOBY (friendly): I used to think I had to be the biggest and the brightest pumpkin to be special. But now I know that being kind is a light too, and it grows every time you share it.
+TOBY (friendly): I used to think [[0.2]] I had to be the biggest and the brightest pumpkin, [[0.25]] to be special. [[0.5]] But now I know [[0.3]] that being kind is a light too, [[0.3]] and it grows every time you share it.
 > Goldie places a tiny golden star on Toby's green leaf. It glows softly on its own.
 NARRATOR (friendly): Goldie smiled, and before she flew back into the sky, she left a tiny golden star on Toby's leaf. It glowed softly, even when Toby wasn't trying.
 GOLDIE (friendly): So you'll always remember your first Halloween adventure.

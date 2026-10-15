@@ -24,3 +24,4 @@ Numbers, studies or quotes that are not in the source. Medical advice beyond gen
 ## Format
 Hook in the first 15 s with no channel intro; one idea per section with a visual for every beat;
 the payoff stated plainly; one closing ask (like/subscribe) at the very end.
+Description sign-off, word for word: "Subscribe to Bazinga Reality for real science and ridiculous drawings every week." Never an "AI-generated" disclaimer in descriptions.

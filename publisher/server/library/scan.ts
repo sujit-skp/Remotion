@@ -103,7 +103,8 @@ export async function buildStory(dir: string, source: SourceStatus, files: Found
     }
   }
 
-  const thumbnails = images(path.join(dir, 'thumbnails'), dir);
+  // Thumbnails live in thumbnails/ or, for stories with a media/ folder, media/images/thumbnails/.
+  const thumbnails = [...images(path.join(dir, 'thumbnails'), dir), ...images(path.join(dir, 'media', 'images', 'thumbnails'), dir)];
   // "-V" / "-H" mark vertical and horizontal images: Thumb1-V.jpg, Thumb1-V-8K.png, cover_v.jpg…
   const vertical = (t: FileRef) => /[-_ ]v(?:[-_ .])/i.test(t.name);
   const horizontal = (t: FileRef) => /[-_ ]h(?:[-_ .])/i.test(t.name);

@@ -5,7 +5,7 @@ Lines starting with `[tag]` are spoken (voiceover script). Lines starting with `
 Lead: **Maya** (the viewer's stand-in). Narration stays in second person ("you").
 
 ## 1. Hook (0:00–0:15)
-[tense curiosity] Why do you feel you're dying when 1 text says Seen? In 2003, UCLA scans found why. But what does that silence cost you?
+[tense curiosity] Why do you feel you're dying when 1 text says Seen?
 > Maya on the sofa, phone up: her message "Hey, can we talk?" + "Seen 3:14 PM". Brain pops up ringing an alarm bell on "dying". "2003 · UCLA" card with a brain scan in the window space. "cost you" → a red pulse in her chest.
 [thoughtful reflection] To your nervous system, a message left on Seen isn't just rude. It sets off the same alarm as a real injury.
 > The red pulse becomes a first-aid alarm icon over the chest; Brain hits a big red button.

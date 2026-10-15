@@ -6,7 +6,7 @@ import type { View } from "../RedHen/stage";
 // Pinterest pins for every Cucu Adventures story: 2:3, exactly 1000×1500 (Pinterest's recommended size), PNG.
 // Three pins per story, each one moral of the story: the moral in big type at the top, the story's own characters
 // and set in the lower two thirds (drawn by the story inside <ViewCtx.Provider value={PIN_VIEW}>), a footer pill.
-// Saved to Stories/<story>/pinterest-pin/pin1.png … pin3.png. No watermark (like thumbnails).
+// Saved to Stories/<story>/media/images/pinterest/pin1.png … pin3.png (older stories: pinterest-pin/). No watermark (like thumbnails).
 export const PIN_W = 1000;
 export const PIN_H = 1500;
 export const PIN_VIEW: View = { w: PIN_W, h: PIN_H, zoom: 1, dy: 0, safeTop: 0 };

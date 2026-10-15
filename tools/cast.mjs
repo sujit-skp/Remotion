@@ -53,6 +53,26 @@ for (const raw of fs.readFileSync(scriptPath, "utf8").split(/\r?\n/)) {
   lines.push({ section, sectionNo, speaker, style: m[2]?.trim(), text: m[3].trim() });
 }
 
+// ---------- spoken-text check ----------
+// Azure spells out or mangles letter-stretched and all-caps words ("EEEEK", "A-CHOO", "GLOOOOW", "PUSH!"), so the
+// voiceover refuses to run until they are written as plain words ("eek", "ah... ah... achoo", "glow", "push!").
+// (Learned on The Last Drop's "Shhhhhh" and the Pumpkin story's "EEEEK"; override only on purpose with --allow-sound-words.)
+const ALLOWED_CAPS = new Set(["I", "OK", "TV", "UK", "USA"]);
+const badWords = (text) =>
+  text
+    .replace(/\[\[[\d.]+\]\]/g, " ")
+    .split(/\s+/)
+    .map((w) => w.replace(/^[^A-Za-z]+|[^A-Za-z]+$/g, ""))
+    .filter((w) => w && (/([A-Za-z])\1\1/.test(w) || (/^[A-Z][A-Z-]+$/.test(w) && !ALLOWED_CAPS.has(w))));
+if (!process.argv.includes("--allow-sound-words")) {
+  const hits = lines.map((l, i) => ({ i, l, bad: badWords(l.text) })).filter((h) => h.bad.length);
+  if (hits.length) {
+    console.error("Spoken lines with words Azure will mispronounce (write them as plain words):");
+    for (const h of hits) console.error(`  line ${h.i} ${h.l.speaker}: ${h.bad.join(", ")}   | ${h.l.text.slice(0, 90)}`);
+    process.exit(1);
+  }
+}
+
 // ---------- SSML ----------
 
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
