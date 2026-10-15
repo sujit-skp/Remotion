@@ -12,11 +12,39 @@ New stories live in `Stories/<NN> <Story Name>/` and **all of that story's media
 
 If the user gives only a script, generate the voiceover with Azure first: format the script into one beat per line with delivery tags (`[quiet intensity] …`), show it, ask which voice (the user's three: `en-US-Andrew:DragonHDLatestNeural`, `en-US-AndrewMultilingualNeural`, `en-US-Steffan:DragonHDLatestNeural`), then run `node ../tools/tts.mjs --file <script> --voice <id> --wav --out <story folder>/vo`. Its `.json` has exact word timings, so no SRT or `align-words` step is needed.
 
-## Who builds what (since 2026-10-09)
-The user saves this Claude account's limit for office coding. **Claude does the creative front; Google Antigravity does the heavy build.**
-- Claude: story-review → voiceover → storyboard (every beat and every transition designed, as in `Stories/03 How To Trick Your Brain/renders/v3/plan.md`) → `HANDOFF.md` in the story's render folder (status, rules, commands, ordered tasks; model: `renders/v3/HANDOFF.md` of story 03) → after AG finishes, a cheap verification (ffprobe + 1–2 tiled frame grabs from the final video, joins ±0.2 s). Fixes go back to AG as a short prompt.
-- Antigravity: builds the sequences, stills checks, the dense crop sweep, 4K renders, final assembly.
-- Use a fresh Claude session per story. No parallel builder agents here unless the user asks.
+## The story pipeline (standard since Story 04, 2026-10-15)
+Every Bazinga Reality story follows these steps, in order. Claude builds everything in the main session
+(Antigravity is no longer used; no parallel builder agents). Reference story: `Stories/04 WhyIgnoringWorks/`
+(`plan.md` there logs every step and decision), code `src/WhyIgnoring/`.
+1. **Story review** (`tools/yt-skills/story-review` + `yt-script`): score → rewrite in the channel voice → re-score →
+   `review.md`. Target **hook STRONG (aim 90+, never keyword-stuffed: it must sound natural)** and story ≥ 85.
+   Length 10–15 min (~1,600–2,300 words); expand with **real, cited research only**. Master script
+   `script-beats.md` (every spoken line + an ON SCREEN note); `voiceover script.txt` / `Story Script.txt` generated
+   from it; the user's original kept untouched.
+2. **Voiceover**: ask which voice (Andrew HD usual) → `tools/tts.mjs --wav` → measure wpm (140–160) → cap pauses with
+   `scripts/cap-pauses.py` (Story 04: 0.2 s in the first 60 s, 0.42 s after) → hard-link into `public/audio/` and
+   `src/<Story>/lib/voiceover.json`. Keep the originals (`vo-original/` or `*-original.*`).
+3. **Look sheet → user OK** (the one approval stop): own characters for this story (adult Toon style, `lib/Toon.tsx`
+   pattern) + own sets (calm, 2–4 props), rendered to `preview/` (cast sheet, poses, one still per set). Nothing is
+   built before the OK. Iterate on feedback here, it is the cheapest place to change the look.
+4. **Hook sample**: build the hook (first ~10–17 s) and render a 720p sample for the user before building the rest.
+5. **Build part by part** (6 parts of ~1.5–2 min, cut in pauses): every beat on its words via `words.ts` (anchor
+   every lookup to a word, never to absolute seconds), own `Cam04`/`Stage04`, continuous camera, light SFX. Stills
+   check each part (frames at every transition and join), fix, re-check.
+6. **Dense stills check** of the whole film before the final render: a frame every ~3 s (`WI-Full`, SCALE 0.25,
+   tiled sheets). Fix every crop, overlap, empty frame, and re-check those times.
+7. **4K render**: `node ../tools/render-parts.mjs <Comp>-PartN … --4k --force` for N = 1..6, then
+   `renders/join-full.sh` (full audio rendered once, parts joined `-c:v copy`, **last 2 s fade to black** with the
+   audio). Verify: ffprobe (3840×2160, 30 fps, audio, length), frames at the joins, black last frame.
+8. **YouTube package**: 4+ thumbnails (8K PNG, logo only, no 4K badge; score the user's ideas with `yt-package`
+   rules), `Package.md` (rules below), 4 community-post cards.
+9. **3 Shorts** (when the user asks): new scripts with scored hooks, own voiceovers (0.15 s pauses), own vertical
+   scenes (1080×1920, action in y 180–1250, 2–4 word captions ≤ 20 characters at y 1380, end-tag arrow), rendered
+   4K 2160×3840, one 8K vertical thumbnail each, `## SHORT n` sections (YouTube + Instagram). Pattern:
+   `src/WhyIgnoring/shorts/` + `Stories/04 WhyIgnoringWorks/shorts/make-shorts.sh`.
+10. **Status note** in `plan.md` after every step, so work can resume after a pause or an account switch.
+User feedback after a render: fix in code, stills-check the changed times, re-render only the affected parts
+(or all six if a shared drawing changed), re-join.
 
 ## Before building (decide, don't ask)
 **Length: every film runs 10–15 minutes** (user, 2026-10-09). If the edited script is shorter (~1,600 words ≈ 10 min at 160 wpm), expand it during story-review with real, cited research before the voiceover.
@@ -88,13 +116,13 @@ The MP4 only appears when the render finishes. System ffmpeg (WinGet) has the fu
 ## Channel: Bazinga Reality
 Tagline: "Real science. Ridiculous drawings." Logos and banner are Remotion stills in `src/TrickBrain/branding.tsx` (`BR-Logo-Burst`, `BR-Logo-Brain`, `BR-Banner`, banner title inside YouTube's 1546x423 safe area); exports are in `Stories/03 How To Trick Your Brain/branding/`.
 
-**Thumbnails per video** (in the story's `thumbnails/` folder): at least 4, designed at 1920x1080, rendered with `--scale=4 --frame=15` to 8K PNG (frame 0 catches characters mid-blink; still comps are 30 frames long). Keep **only the 8K PNGs** in `thumbnails/`: no JPG or smaller copies (YouTube accepts thumbnails up to 50 MB, so the 8K PNG is uploaded directly). Rules: one big emotion, 3–4 words, high contrast, nothing important bottom-right (timestamp). **Channel branding on every thumbnail** (the user's design, 2026-10-09): the channel logo (`BR - logo transparent.png`, no background, straight on the thumbnail) top-left and a gold "4K" badge top-right. Register each thumbnail comp as `component={branded(MyThumb)}` (`src/branding/ChannelBadges.tsx`) and keep the title and the characters clear of both top corners.
+**Thumbnails per video** (in the story's `thumbnails/` folder): at least 4, designed at 1920x1080, rendered with `--scale=4 --frame=15` to 8K PNG (frame 0 catches characters mid-blink; still comps are 30 frames long). Keep **only the 8K PNGs** in `thumbnails/`: no JPG or smaller copies (YouTube accepts thumbnails up to 50 MB, so the 8K PNG is uploaded directly). Rules: one big emotion, 3–4 words, high contrast, nothing important bottom-right (timestamp). **Channel branding on every thumbnail** (the user's design, 2026-10-09): the channel logo (`BR - logo transparent.png`, no background, straight on the thumbnail) top-left (no "4K" badge: dropped 2026-10-15, YouTube shows a 4K label itself). Register each thumbnail comp as `component={branded(MyThumb)}` (`src/branding/ChannelBadges.tsx`) and keep the title and the characters clear of the top-left corner.
 
 **Every story ships a full YouTube package**: make all of these as part of the pipeline once the video is rendered, without being asked. Use story 03 as the template for format and length.
 1. **Thumbnails**: as above (8K PNG only).
-2. **`Package.md`** in the story folder, in the fixed headings of `publisher/PACKAGE-FORMAT.md` (`channel: bazinga-reality`, a `## YOUTUBE · Video` block naming the full render and the upload JPG thumbnail) so the publisher app can read it, with: 4 titles (under 60 characters); a description of 3500–4000 characters (hashtags first, hook, timestamps, a breakdown by section, citations, then the channel's call to action as the last line, word for word: *"Subscribe to Bazinga Reality for real science and ridiculous drawings every week."*). **No AI disclaimer in the description** and `ai-content: no` in `## YOUTUBE · Video` (user decision 2026-10-14: our videos are original cartoon/vector animation, which YouTube's synthetic-content label doesn't require, and a disclaimer pushes viewers away). A one-line "for education, not medical advice" note is fine where the topic needs it; tags (under 500 characters); 20 comments (5 one-line, 10 two-line, 5 three-line, casual viewer voice with emojis); 20 two-line replies. If the story has Shorts, each `## SHORT n` section's Instagram caption is **1,900–2,100 characters** (structure in `publisher/PACKAGE-FORMAT.md`).
+2. **`Package.md`** in the story folder, in the fixed headings of `publisher/PACKAGE-FORMAT.md` (`channel: bazinga-reality`, a `## YOUTUBE · Video` block naming the full render and the upload JPG thumbnail) so the publisher app can read it, with: 4 titles (under 60 characters); a description of 3500–4000 characters (hashtags first, hook, **5–7 chapter timestamps** (first at 00:00, each chapter ≥ 10 s; group sections, never one per scene — user 2026-10-15), a breakdown by section, citations, then the channel's call to action as the last line, word for word: *"Subscribe to Bazinga Reality for real science and ridiculous drawings every week."*). **No AI disclaimer in the description** and `ai-content: no` in `## YOUTUBE · Video` (user decision 2026-10-14: our videos are original cartoon/vector animation, which YouTube's synthetic-content label doesn't require, and a disclaimer pushes viewers away). A one-line "for education, not medical advice" note is fine where the topic needs it; tags (under 500 characters); 20 comments (5 one-line, 10 two-line, 5 three-line, casual viewer voice with emojis); 20 two-line replies. **Platforms for Bazinga Reality: YouTube (video + Shorts + community post) and Instagram only — no TikTok captions or sections** (user, 2026-10-15). If the story has Shorts, each `## SHORT n` section's Instagram caption is **1,900–2,100 characters** (structure in `publisher/PACKAGE-FORMAT.md`).
 3. **Community post**: 4 images at 1:1 in the story's `community-post/` folder, designed at 1080x1080 and rendered with `--scale=2 --frame=15` to 2160x2160 PNG. They are a swipeable carousel: card 1 is the hook, cards 2–3 are key takeaways, card 4 is a takeaway plus "Full video on the channel now ▶". Each card has a big title, the story's characters, a one-line caption strip, a "BAZINGA REALITY" tag and an n/4 marker (pattern: `src/TrickBrain/community.tsx`, comps `TB-Post1–4`). At the end of the package file, add a "YouTube Community Post" section with the image order, a ready-to-paste caption (hook, the tricks/points with emojis, a question for the comments, a pointer to the full video, hashtags) and an optional follow-up poll.
 
 ## Story status
-- 01 Extreme Wealth (`src/ExtremeWealthV2/`), 02 When You Die (`src/WhenYouDie/`): finished.
-- 03 How To Trick Your Brain (`src/TrickBrain/`): full 4K render done (`Stories/03 How To Trick Your Brain/renders/How To Trick Your Brain-FULL-4K.mp4`, 10:34); waiting for the user's change requests. To apply changes: edit scenes, delete only the affected part MP4s, rerun `renders/render-all.sh` (skips parts that exist), re-mux. SFX-only changes need only the full-audio render + mux. Check `render-log.txt` first. Story 03 keeps its own frozen `STORY03_GROUPS` for SFX rotation.
+- 01 Extreme Wealth (`src/ExtremeWealthV2/`), 02 When You Die (`src/WhenYouDie/`), 03 How To Trick Your Brain (`src/TrickBrain*`): finished.
+- 04 Why Ignoring Works (`src/WhyIgnoring/`): **done 2026-10-15** — film `Stories/04 WhyIgnoringWorks/renders/Why Ignoring Works - FULL-4K.mp4` (10:05), package, thumbnails, community post, 3 Shorts (voiced with Andrew Multilingual while Andrew HD was down). The reference for every new story.

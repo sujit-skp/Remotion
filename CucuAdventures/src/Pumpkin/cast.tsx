@@ -10,7 +10,7 @@ export type Mood = "smile" | "happy" | "laugh" | "sad" | "scared" | "wow" | "thi
 
 // ---------- faces ----------
 
-const Eye: React.FC<{ x: number; y: number; r: number; open?: number; look?: Pt; sparkle?: boolean; lash?: boolean; happy?: boolean }> = ({ x, y, r, open = 1, look = [0, 0], sparkle = true, lash = false, happy = false }) => {
+export const Eye: React.FC<{ x: number; y: number; r: number; open?: number; look?: Pt; sparkle?: boolean; lash?: boolean; happy?: boolean }> = ({ x, y, r, open = 1, look = [0, 0], sparkle = true, lash = false, happy = false }) => {
   if (happy || open < 0.12)
     return <path d={`M ${x - r * 0.8} ${y + (happy ? r * 0.2 : 0)} Q ${x} ${y - (happy ? r * 0.9 : -r * 0.3)} ${x + r * 0.8} ${y + (happy ? r * 0.2 : 0)}`} fill="none" stroke={P.eye} strokeWidth={r * 0.22} strokeLinecap="round" />;
   const ry = r * 1.12 * open;
@@ -32,7 +32,7 @@ const Eye: React.FC<{ x: number; y: number; r: number; open?: number; look?: Pt;
   );
 };
 
-const Mouth: React.FC<{ x: number; y: number; w: number; mood: Mood; talk?: number }> = ({ x, y, w, mood, talk = 0 }) => {
+export const Mouth: React.FC<{ x: number; y: number; w: number; mood: Mood; talk?: number }> = ({ x, y, w, mood, talk = 0 }) => {
   const sw = Math.max(2.5, w * 0.09);
   if (mood === "sad") return <path d={`M ${x - w * 0.4} ${y + w * 0.18} Q ${x} ${y - w * 0.12} ${x + w * 0.4} ${y + w * 0.18}`} fill="none" stroke={P.mouth} strokeWidth={sw} strokeLinecap="round" />;
   if (mood === "think" || mood === "sleep") return <path d={`M ${x - w * 0.22} ${y} Q ${x} ${y + w * 0.08} ${x + w * 0.22} ${y}`} fill="none" stroke={P.mouth} strokeWidth={sw} strokeLinecap="round" />;
@@ -339,7 +339,7 @@ const Shoe: React.FC<{ x: number; kind: ShoeKind; c: string; c2?: string; s?: nu
   </g>
 );
 
-export const Mayor: React.FC<{ t: number; s?: number; mood?: Mood; talk?: number; armL?: number; armR?: number; hop?: number; look?: Pt; eyesOnly?: boolean }> = ({ t, s = 1, mood = "smile", talk = 0, armL = 12, armR = -12, hop = 0, look = [0, 0], eyesOnly = false }) => {
+export const Mayor: React.FC<{ t: number; s?: number; mood?: Mood; talk?: number; armL?: number; armR?: number; hop?: number; look?: Pt; eyesOnly?: boolean; hatSpin?: number }> = ({ t, s = 1, mood = "smile", talk = 0, armL = 12, armR = -12, hop = 0, look = [0, 0], eyesOnly = false, hatSpin = 0 }) => {
   // mask mode (caption placement in the Shorts): characters draw nothing
   const hidden = React.useContext(HideCtx);
   const open = blink(t, 13);
@@ -388,13 +388,15 @@ export const Mayor: React.FC<{ t: number; s?: number; mood?: Mood; talk?: number
           <path key={k} d={`M 0 -218 C ${k * 12} -226 ${k * 34} -224 ${k * 40} -212 C ${k * 46} -200 ${k * 30} -196 ${k * 30} -206 C ${k * 30} -212 ${k * 38} -212 ${k * 36} -206`} fill="none" stroke={P.stache} strokeWidth={9} strokeLinecap="round" />
         ))}
         <Mouth x={0} y={-198} w={26} mood={mood} talk={talk} />
-        {/* tall purple top hat */}
+        {/* tall purple top hat; hatSpin (turns, Boo film): 0.5 = spun round backwards (the buckle ends up on the other side) */}
         <g transform="translate(0 -278)">
+          <g transform={`translate(0 ${-Math.sin(Math.PI * Math.min(1, Math.max(0, hatSpin) * 2)) * 50}) scale(${Math.cos(2 * Math.PI * hatSpin)} 1)`}>
           <ellipse cx={0} cy={0} rx={66} ry={12} fill={P.hat} {...ol(P.hat)} />
           <path d="M -40 -4 L -46 -118 Q 0 -128 46 -118 L 40 -4 Q 0 6 -40 -4 Z" fill={P.hat} {...ol(P.hat)} />
           <path d="M -41 -20 Q 0 -12 41 -20 L 42 -42 Q 0 -34 -42 -42 Z" fill={P.hatBand} {...ol(P.hatBand)} />
           <ellipse cx={0} cy={-120} rx={46} ry={9} fill={blend(P.hat, "#ffffff", 0.15)} {...ol(P.hat)} />
           <circle cx={26} cy={-31} r={8} fill={P.gold} {...ol(P.gold, 1.6)} />
+          </g>
         </g>
       </g>
     </g>

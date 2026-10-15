@@ -25,23 +25,21 @@ Why does one ignored text feel like you're dying? Being left on "Seen" isn't jus
 
 In 2003, UCLA researchers scanned volunteers playing a ball-tossing game, Cyberball, until the other players stopped throwing to them. Being left out lit up the dorsal anterior cingulate cortex, a region also involved in physical pain.
 
+WHAT YOU'LL LEARN:
+• Why being left on "Seen" can register in your brain like a physical injury
+• Why your brain sounds the alarm even when a computer or a stranger ignores you
+• Why silence hurts more than a fight, and the four needs it attacks at once
+• The demand-withdraw trap that keeps couples stuck, and Gottman's stonewalling
+• What actually switches the alarm off, and the one sentence to use when you need space
+
 TIMESTAMPS:
 00:00 - Why 1 ignored text feels like dying
-00:31 - The 2003 UCLA brain-scan study
-01:16 - A frisbee in the park: where Cyberball came from
-01:44 - "It still hurt": computers, rivals and text messages
-02:25 - The painkiller experiment
-02:52 - Why your brain wires silence to pain
-03:44 - Ostracism: from ancient Athens to solitary confinement
-04:22 - The three waves of being ignored
-04:58 - Why silence hurts more than a fight
-05:37 - Four needs silence attacks at once
-06:02 - Why it can hit women harder
-06:38 - The demand-withdraw trap and stonewalling
-07:20 - Stone-Age brain, smartphone world
-08:15 - The cure: prove you're not alone
-08:57 - If you're the one who wants to go quiet
-09:34 - What's really happening when you're left on Seen
+00:31 - The brain scans: being ignored hurts like real pain
+02:52 - Why your brain wired silence to pain
+04:22 - Why silence hurts more than a fight
+06:02 - Why it hits women harder + the stonewalling trap
+07:20 - Stone-Age brain, smartphone world: the cure
+08:57 - The one sentence that stops the damage
 
 EPISODE BREAKDOWN & KEY RESEARCH:
 
@@ -113,6 +111,128 @@ What hurts more?
 - Total silence 🤐
 - Both equally 😵
 - Neither, I'm fine 😎
+
+## SHORT 1 · Short1-Painkiller-4K
+file: shorts/short1-painkiller/Short1-Painkiller-4K.mp4
+made-for-kids: no
+thumbnail: shorts/short1-painkiller/Short1-Painkiller-V-8K.png
+### YouTube title
+Could a Headache Pill Stop Heartbreak? (2010 Study) #Shorts
+### YouTube description
+Being left on Seen can set off the same alarm as a real injury. In 2010, scientists tested whether an ordinary painkiller could calm hurt feelings, and the results were strange. (Not advice!)
+
+Full video: Why 1 Ignored Text Feels Like You're Dying, on the channel.
+
+#Psychology #SilentTreatment #Shorts
+
+Subscribe to Bazinga Reality for real science and ridiculous drawings every week.
+### Instagram caption
+Could a headache pill stop you hurting when one text says "Seen"? 💊📱
+
+Here's the wild part. To your nervous system, a message left on Seen isn't just rude. Brain scans show that being ignored lights up a region that also fires for physical pain, the same alarm as a broken bone or a punch in the nose. 🧠
+
+So in 2010, scientists tried something strange. For three weeks, volunteers took either an ordinary painkiller or a sugar pill, every single day. The painkiller group reported fewer hurt feelings, day after day. And when they were scanned while being left out, their pain region was calmer too. 😮
+
+Please don't take that as advice! 🙅 It just shows how literal this is. When someone goes quiet on you and it physically aches, you're not being dramatic. Your brain is treating silence like an injury.
+
+The real fix isn't a pill. It's proof you still belong: call a friend, step outside, talk to someone who's glad to hear from you. 🫂
+
+3 things to remember 📝
+1️⃣ Social pain uses some of the same wiring as physical pain.
+2️⃣ Feeling hurt by silence isn't weakness; it's an ancient survival alarm.
+3️⃣ The fastest relief is connection with people who show up for you.
+
+Have you ever felt a silence physically? 👇 And what helps you most: talking it out, or getting space first?
+
+Save this for the next time a "Seen" with no reply ruins your evening. 🔖
+
+The full video (why silence hurts more than a fight, and what actually switches the alarm off) is on our YouTube channel: Bazinga Reality, link in bio. 🎬
+
+Follow for more real science, explained with ridiculous drawings. ✏️🧠
+
+For education only, not medical or relationship advice.
+
+#Psychology #SilentTreatment #Ghosting #LeftOnSeen #MentalHealth #RelationshipAdvice #BrainScience #Neuroscience #SocialPain #Loneliness #Belonging #Overthinking #Attachment #EmotionalHealth #SelfCare #Healing #Breakup #Communication #Science #PsychologyFacts #MindsetMatters #Shorts #Reels #LearnOnInstagram #BazingaReality
+
+## SHORT 2 · Short2-Cyberball-4K
+file: shorts/short2-cyberball/Short2-Cyberball-4K.mp4
+made-for-kids: no
+thumbnail: shorts/short2-cyberball/Short2-Cyberball-V-8K.png
+### YouTube title
+1 Frisbee Proved Why Being Ignored Hurts So Much #Shorts
+### YouTube description
+A psychologist got left out of a frisbee game by two strangers, and it hurt far more than it should have. That moment became Cyberball, one of psychology's most famous experiments.
+
+Full video: Why 1 Ignored Text Feels Like You're Dying, on the channel.
+
+#Psychology #Ghosting #Shorts
+
+Subscribe to Bazinga Reality for real science and ridiculous drawings every week.
+### Instagram caption
+Why does being ignored hurt, even by two total strangers? 🥏
+
+Psychologist Kipling Williams was sitting in a park when a frisbee landed at his feet. He threw it back, and two strangers let him join their game. A minute later they stopped throwing to him. No reason. No goodbye. And it stung far more than it should have. 😶
+
+So he turned it into an experiment called Cyberball, a simple ball-toss game on a screen. 🎮 Players were told the others were just a computer: it still hurt. Players were left out by a group they openly disliked: it still hurt. Even in a group chat, when two people quietly stopped replying, the third person felt worse about themselves and less like they belonged. 📱
+
+Your brain doesn't stop to check who is ignoring you, or whether they even matter. It just sounds the alarm. 🔔 That's why being ghosted by someone you barely know can still ruin your afternoon, and why it's not a sign that something's wrong with you.
+
+3 things to remember 📝
+1️⃣ It hurts even when the people ignoring you don't matter to you.
+2️⃣ A few minutes of being left out is enough to drop mood and belonging.
+3️⃣ If it stings, that's your brain doing its job, not you being too sensitive.
+
+Has a stranger ever ignored you and it stuck with you way longer than it should have? 👇 Tell us below.
+
+Save this for the next time a stranger's silence gets under your skin. 🔖
+
+The full video (why silence hurts more than a fight, and what actually switches the alarm off) is on our YouTube channel: Bazinga Reality, link in bio. 🎬
+
+For education only, not medical or relationship advice.
+
+#Psychology #SilentTreatment #Ghosting #LeftOnSeen #MentalHealth #RelationshipAdvice #BrainScience #Neuroscience #SocialPain #Loneliness #Belonging #Overthinking #Attachment #EmotionalHealth #SelfCare #Healing #Breakup #Communication #Science #PsychologyFacts #MindsetMatters #Shorts #Reels #LearnOnInstagram #BazingaReality
+
+## SHORT 3 · Short3-FightVsSilence-4K
+file: shorts/short3-fight-vs-silence/Short3-FightVsSilence-4K.mp4
+made-for-kids: no
+thumbnail: shorts/short3-fight-vs-silence/Short3-FightVsSilence-V-8K.png
+### YouTube title
+Why Silence Hurts More Than 1 Screaming Match #Shorts
+### YouTube description
+A fight has a start, a peak and an end. Silence has none of that, and it attacks four needs at once. Plus the one sentence that turns a cold shoulder into a healthy pause.
+
+Full video: Why 1 Ignored Text Feels Like You're Dying, on the channel.
+
+#Psychology #SilentTreatment #Shorts
+
+Subscribe to Bazinga Reality for real science and ridiculous drawings every week.
+### Instagram caption
+Why does silence hurt more than a screaming match? 🤐
+
+When someone yells at you, it feels awful. But they're still looking at you. Their anger is proof you still exist in their world, that you matter enough to fight with. A fight has a start, a peak and an end. 📈
+
+Silence has none of that. So your brain fills the gap with the worst story it can find. 😰 Researchers say being ignored hits four needs at once: belonging, self-esteem, control, and the feeling that you matter at all.
+
+And unlike a broken bone, which heals and stops hurting, a silence can loop in your head for days, weeks, even months. 🔁
+
+If you're the one who needs space, the fix is one sentence: "I need an hour to cool down. Then let's talk." 🕐 That's a pause with a promise. The other person's brain knows the connection is still there, and when it's coming back. Silence without that promise is what turns a pause into a weapon.
+
+3 things to remember 📝
+1️⃣ A fight still tells you that you exist; silence tells you nothing.
+2️⃣ Silence attacks belonging, self-esteem, control and meaning at once.
+3️⃣ Space is healthy when it comes with a promise and a time to talk again.
+
+Which hurts you more: a loud fight or total silence? 👇 And which one are you in an argument?
+
+Save this and send it to the person who goes quiet in every argument. 🔖 It might help you both.
+
+The full video (why silence hurts more than a fight, and what actually switches the alarm off) is on our YouTube channel: Bazinga Reality, link in bio. 🎬
+
+Follow for more real science, explained with ridiculous drawings. ✏️🧠
+
+For education only, not medical or relationship advice.
+
+#Psychology #SilentTreatment #Ghosting #LeftOnSeen #MentalHealth #RelationshipAdvice #BrainScience #Neuroscience #SocialPain #Loneliness #Belonging #Overthinking #Attachment #EmotionalHealth #SelfCare #Healing #Breakup #Communication #Science #PsychologyFacts #MindsetMatters #Shorts #Reels #LearnOnInstagram #BazingaReality
 
 ## EXTRAS · Thumbnail scores (yt-package rules; title.py pairing check vs title 1)
 | # | Concept | Text | Words | Score | Note |

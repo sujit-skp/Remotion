@@ -214,7 +214,7 @@ const Callback: React.FC<{ readonly now: number }> = ({ now }) => {
 // C. Dawn on the savanna: the tribe welcomes Stone-Age Maya
 const Dawn: React.FC<{ readonly now: number }> = ({ now }) => {
   const back = ease(ramp(now, T.hurts + 0.4, T.beg + 0.6));
-  const mx = lerp(2150, 1420, back);
+  const mx = lerp(1980, 1420, back);
   const welcome = now > T.beg + 0.4;
   const wave = now > T.connect;
   const verdict = popAt(now, T.verdict);

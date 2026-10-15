@@ -106,14 +106,14 @@ const Turn: React.FC<{ readonly now: number }> = ({ now }) => {
   const ethanFacing: 1 | -1 = outK > 0 ? 1 : now > T.walk && inK >= 1 ? 1 : -1;
   const halo = popAt(now, T.silent);
   const fall = ease(ramp(now, T.opposite, T.opposite + 0.9));
-  const sign = popAt(now, T.high);
+  const cardsOut = 1 - ramp(now, T.switches + 0.3, T.switches + 0.7);
+  const sign = popAt(now, T.high) * cardsOut;
   const flip = ramp(now, T.weapons - 0.3, T.weapons + 0.2);
   const flipScale = Math.abs(Math.cos(flip * Math.PI));
   const weapon = flip > 0.5;
   const flinch = now > T.weapons && now < T.weapons + 0.5 ? Math.sin((now - T.weapons) * 20) * 6 : 0;
   const mayaLooksUp = now > T.silent + 0.4;
-  const cardsOut = 1 - ramp(now, T.y2003 - 0.6, T.y2003);
-  const road = [popAt(now, T.brain), popAt(now, T.match), popAt(now, T.switches)].map((v) => v * cardsOut);
+    const road = [popAt(now, T.brain), popAt(now, T.match), popAt(now, T.switches)].map((v) => v * cardsOut);
   return (
     <LivingRoom>
       {/* roadmap cards in the wall space */}
@@ -196,7 +196,7 @@ const Lab: React.FC<{ readonly now: number }> = ({ now }) => {
   const bandage = ramp(now, T.wound, T.wound + 0.6);
   return (
     <ScanLab glow={glow}>
-      <Card x={1460} y={200} w={360} h={84} s={plaque}>
+      <Card x={1460} y={235} w={360} h={84} s={plaque}>
         <Txt y={13} t="UCLA LAB · 2003" size={36} />
       </Card>
       {/* bone / punch icons next to the monitor, with arrows to the red spot */}
@@ -214,7 +214,7 @@ const Lab: React.FC<{ readonly now: number }> = ({ now }) => {
       {boneIcon > 0.5 && <path d={`M 1130 330 Q 1300 330 ${1300 + 140 * boneIcon} 410`} stroke={PAL.ink} strokeWidth={3} fill="none" strokeDasharray="10 8" />}
       {punchIcon > 0.5 && <path d={`M 1130 500 Q 1300 500 ${1300 + 140 * punchIcon} 430`} stroke={PAL.ink} strokeWidth={3} fill="none" strokeDasharray="10 8" />}
       {/* one socket for both kinds of pain */}
-      <Card x={680} y={210} w={600} h={190} s={plug}>
+      <Card x={900} y={160} w={600} h={190} s={plug}>
         <Txt x={-190} y={-34} t="IGNORED" size={30} c={PAL.blue} />
         <Txt x={-190} y={56} t="BONE" size={30} c={PAL.bad} />
         <path d={`M -110 -44 Q ${lerp(-40, 40, plugIn)} -44 ${lerp(60, 150, plugIn)} 0`} stroke={PAL.blue} strokeWidth={6} fill="none" />
@@ -224,7 +224,7 @@ const Lab: React.FC<{ readonly now: number }> = ({ now }) => {
         <circle cx={214} cy={0} r={6} fill={PAL.ink} />
       </Card>
       {mayaOpacity > 0.01 && <Maya x={mx} y={905} scale={lerp(1.25, 0.7, intoK)} opacity={mayaOpacity} facing={intoK > 0 ? -1 : 1} walkPhase={(mayaK > 0 && mayaK < 1) || (intoK > 0 && intoK < 1) ? now * 7 : undefined} expression="neutral" />}
-      <DrLee x={1760} y={905} scale={1.25} facing={-1} expression="happy" leftArm={now > T.y2003 + 1 && now < T.ucla + 1.5 ? 140 : 14} rightArm={14} />
+      <DrLee x={second ? 1640 : 1760} y={905} scale={1.25} facing={-1} expression="happy" leftArm={now > T.y2003 + 1 && now < T.ucla + 1.5 ? 140 : 14} rightArm={14} />
       {brainIn > 0.01 && (
         <g transform={`translate(1000 905) scale(${brainIn})`}>
           <Brain x={0} y={0} scale={0.75} mood={bandage > 0.5 ? "sad" : "worried"} leftArm={bandage > 0 ? 100 : 20} rightArm={bandage > 0 ? 100 : 20} />
@@ -424,9 +424,9 @@ export const Body1: React.FC<SceneProps> = ({ t0 }) => {
                   ]
                 : [
                     [T.scans - 0.5, 3.4, 1460, 450],
-                    [T.region + 0.8, 1.35, 1300, 470],
-                    [T.channel - 0.3, 1.32, 1250, 460],
-                    [T.channel + 0.6, 1.18, 880, 470],
+                    [T.scans + 1.0, 1.35, 1300, 550],
+                    [T.channel - 0.3, 1.32, 1250, 550],
+                    [T.channel + 0.6, 1.18, 880, 495],
                     [T.someone + 0.3, 1.12, 960, 520],
                     [T.bleeding + 0.6, 1.0, 960, 540],
                   ]

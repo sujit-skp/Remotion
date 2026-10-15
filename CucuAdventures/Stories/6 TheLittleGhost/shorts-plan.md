@@ -1,0 +1,21 @@
+# Shorts plan — Boo, the Little Ghost Who Was Afraid of the Dark
+
+Same rules as the Pumpkin story (`Stories/5 the Little Pumpkin/shorts-plan.md`): a NEW spoken narrator hook from frame 0 (STRONG ≥ 72, story facts only), 1.6 s of the payoff under it, big on-screen words for the first 2 s (different from the hook), then the film's own audio; 35–45 s; the last line loops back into the hook; native 9:16 camera, characters big, captions placed with `tools/caption-slots.mjs`; 4K (2160×3840) with its own 8K PNG cover; watermark on.
+
+The blueprint (TheLittleGhost.md, part 3) wrote new character lines for each Short. I kept its five moments, on-screen words and covers, but used the house approach (new hook + the film's own lines), because those new lines would need their own voice and animation and the house approach is what the Shorts are now tested on. The blueprint's claimed hook scores (76–84) were not measured. Its Short 3 closed with "tell us if you guessed", which is a comment request and not allowed on made-for-kids videos, so that line is dropped.
+
+Hook audio: `shorts/Shorts Hooks.txt` → `shorts/voiceover.json` (+ `media/audio/shorts-hooks/voiceover.wav`), narrator Aria, excited.
+
+| # | Short (file) | Hook (score) | Film spans (voiceover.json lines) | Length | On-screen 0–2 s | Teaser (payoff, 1.6 s) | Loop |
+|---|---|---|---|---|---|---|---|
+| 1 | `Short-1-Ghost-Nightlight-4K` | "What would you do if every ghost could say boo except you? Little Boo never could, so count to 3 with him before Halloween!" (**84**) | 2:20.3–2:52.1 (lines 18–22: count 1-2-3, "Meep!", Flicker "everyone feels scared sometimes") | ~40 s | A GHOST WITH A NIGHTLIGHT?! | Boo blushing pink after "Meep!" (2:36) | "even brave heroes!" → "every ghost could say boo except you?" |
+| 2 | `Short-2-Shadow-Monster-Game-4K` | "What would you do if a shadow with 10 wiggly fingers stopped you before Halloween? Little Boo was scared, but count to 3 and shine the light!" (**74**) | 6:47.2–7:17.3 (lines 53–54: countdown, the reveal) + 7:29.6–7:35.1 (line 56 "It's just Tickles!") | ~44 s | MONSTER OR FRIEND? | POOF: the light hits the shadow, Tickles in the cape (7:05) | "just Tickles, wearing a superhero cape!" → "a shadow with 10 wiggly fingers…" |
+| 3 | `Short-3-Pirate-Hiccup-4K` | "What would you do if a pirate monster on a dark bridge went hic? Little Boo was scared, but count to 3 before you guess!" (**75**) | 9:29.4–10:02.5 (lines 72–74: "does a monster go hic?", countdown, it's Hiccup) | ~41 s | WHO IS UNDER THE HAT? | the hat lifting off Hiccup (≈10:25 picture, film audio muted) | "It was Hiccup, the baby hedgehog!" → "a pirate monster that went hic" |
+| 4 | `Short-4-Glow-Boo-Glow-4K` | "What would you do if you had to fly into the dark before Halloween is lost? Little Boo never could, until you shout 3 words!" (**86**) | 12:56.3–13:08.6 (lines 96–98: "Glow, Boo, glow!" ×2) + 13:21.0–13:39.2 (lines 100–101: the glow, "I'm glowing!") | ~39 s | SAY THE MAGIC WORDS! | Boo bursting into starlight at the windmill top (13:25) | "I'm really glowing in the dark!" → "fly into the dark" |
+| 5 | `Short-5-Happy-Boo-Parade-4K` | "What would you do if every lantern went out before your Halloween party? Little Boo never said a big boo, until now!" (**82**) | 15:07.5–15:21.9 (lines 116–118: "my light grows", thank-you, first lanterns) + 15:29.6–15:50.8 (lines 120–122: Bella, "Happy Halloween… boo!", every lantern bursts) | ~43 s | BRAVE LITTLE BOO! | the whole square bursting gold and pearl (15:45) | "every lantern burst into golden starlight" → "every lantern went out" |
+
+Join-in bubbles: 1 "1… 2… 3… BOO!", 2 and 3 "1… 2… 3… SHINE THE LIGHT!", 4 "GLOW, BOO, GLOW!", 5 "SAY BOO!".
+
+Hooks tried and rejected: "Could you say boo if you were a ghost who never could?" (64), "Would you be scared of a pirate monster that goes hic?" (68), "Could you fly to the top of a dark windmill…" (59), "every lantern in town … kind words and 1 big boo" (69 / 71), "1 little ghost who was scared of the dark fixed it" (69). Story 5's "3 magic words might work" wording was avoided on purpose so the two series Shorts don't sound the same.
+
+Publishing (from the blueprint): 1 Short a day, 25–29 Oct, 13:30–17:00 Lisbon time; set Related Video to the film on each.

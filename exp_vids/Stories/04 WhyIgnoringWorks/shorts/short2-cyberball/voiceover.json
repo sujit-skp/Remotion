@@ -1,0 +1,706 @@
+{
+ "engine": "azure",
+ "text": "[tense curiosity] Why does being ignored hurt you, even by 2 strangers? 1 frisbee showed why. But what does it cost you?\n[playful] A psychologist named Kipling Williams was sitting in a park when a frisbee landed at his feet.\n[playful] He threw it back, and the two strangers let him join their game.\n[wry humor] A minute later, they stopped throwing to him. No reason. No goodbye.\n[thoughtful reflection] It stung far more than it should have, so he turned it into an experiment called Cyberball.\n[wry humor] Players told the others were just a computer? It still hurt.\n[wry humor] Left out by a group they openly disliked? It still hurt.\n[calm wonder] Even in a group chat, when two people quietly stopped replying, the third felt worse about themselves, and less like they belonged.\n[quiet intensity] Your brain doesn't check who is ignoring you, or whether they matter. It just sounds the alarm.",
+ "words": [
+  {
+   "word": "Why",
+   "start": 0.097,
+   "end": 0.231
+  },
+  {
+   "word": "does",
+   "start": 0.231,
+   "end": 0.352
+  },
+  {
+   "word": "being",
+   "start": 0.352,
+   "end": 0.631
+  },
+  {
+   "word": "ignored",
+   "start": 0.631,
+   "end": 1.177
+  },
+  {
+   "word": "hurt",
+   "start": 1.189,
+   "end": 1.408
+  },
+  {
+   "word": "you,",
+   "start": 1.42,
+   "end": 1.65
+  },
+  {
+   "word": "even",
+   "start": 1.8,
+   "end": 1.983
+  },
+  {
+   "word": "by",
+   "start": 1.983,
+   "end": 2.116
+  },
+  {
+   "word": "2",
+   "start": 2.128,
+   "end": 2.432
+  },
+  {
+   "word": "strangers?",
+   "start": 2.444,
+   "end": 3.233
+  },
+  {
+   "word": "1",
+   "start": 3.383,
+   "end": 3.565
+  },
+  {
+   "word": "frisbee",
+   "start": 3.565,
+   "end": 3.916
+  },
+  {
+   "word": "showed",
+   "start": 3.916,
+   "end": 4.196
+  },
+  {
+   "word": "why.",
+   "start": 4.208,
+   "end": 4.56
+  },
+  {
+   "word": "But",
+   "start": 4.71,
+   "end": 4.77
+  },
+  {
+   "word": "what",
+   "start": 4.77,
+   "end": 4.843
+  },
+  {
+   "word": "does",
+   "start": 4.843,
+   "end": 4.94
+  },
+  {
+   "word": "it",
+   "start": 4.952,
+   "end": 5.025
+  },
+  {
+   "word": "cost",
+   "start": 5.037,
+   "end": 5.401
+  },
+  {
+   "word": "you?",
+   "start": 5.401,
+   "end": 5.632
+  },
+  {
+   "word": "A",
+   "start": 5.782,
+   "end": 5.83
+  },
+  {
+   "word": "psychologist",
+   "start": 5.83,
+   "end": 6.756
+  },
+  {
+   "word": "named",
+   "start": 6.906,
+   "end": 7.242
+  },
+  {
+   "word": "Kipling",
+   "start": 7.338,
+   "end": 7.771
+  },
+  {
+   "word": "Williams",
+   "start": 7.771,
+   "end": 8.312
+  },
+  {
+   "word": "was",
+   "start": 8.336,
+   "end": 8.504
+  },
+  {
+   "word": "sitting",
+   "start": 8.516,
+   "end": 8.841
+  },
+  {
+   "word": "in",
+   "start": 8.841,
+   "end": 8.889
+  },
+  {
+   "word": "a",
+   "start": 8.901,
+   "end": 8.949
+  },
+  {
+   "word": "park",
+   "start": 8.949,
+   "end": 9.345
+  },
+  {
+   "word": "when",
+   "start": 9.466,
+   "end": 9.562
+  },
+  {
+   "word": "a",
+   "start": 9.574,
+   "end": 9.61
+  },
+  {
+   "word": "frisbee",
+   "start": 9.61,
+   "end": 10.067
+  },
+  {
+   "word": "landed",
+   "start": 10.067,
+   "end": 10.463
+  },
+  {
+   "word": "at",
+   "start": 10.463,
+   "end": 10.547
+  },
+  {
+   "word": "his",
+   "start": 10.547,
+   "end": 10.656
+  },
+  {
+   "word": "feet.",
+   "start": 10.656,
+   "end": 11.052
+  },
+  {
+   "word": "He",
+   "start": 11.202,
+   "end": 11.274
+  },
+  {
+   "word": "threw",
+   "start": 11.274,
+   "end": 11.455
+  },
+  {
+   "word": "it",
+   "start": 11.467,
+   "end": 11.551
+  },
+  {
+   "word": "back,",
+   "start": 11.551,
+   "end": 11.935
+  },
+  {
+   "word": "and",
+   "start": 12.085,
+   "end": 12.133
+  },
+  {
+   "word": "the",
+   "start": 12.133,
+   "end": 12.206
+  },
+  {
+   "word": "two",
+   "start": 12.206,
+   "end": 12.458
+  },
+  {
+   "word": "strangers",
+   "start": 12.458,
+   "end": 13.059
+  },
+  {
+   "word": "let",
+   "start": 13.059,
+   "end": 13.155
+  },
+  {
+   "word": "him",
+   "start": 13.155,
+   "end": 13.239
+  },
+  {
+   "word": "join",
+   "start": 13.239,
+   "end": 13.516
+  },
+  {
+   "word": "their",
+   "start": 13.516,
+   "end": 13.66
+  },
+  {
+   "word": "game.",
+   "start": 13.66,
+   "end": 14.008
+  },
+  {
+   "word": "A",
+   "start": 14.158,
+   "end": 14.211
+  },
+  {
+   "word": "minute",
+   "start": 14.224,
+   "end": 14.497
+  },
+  {
+   "word": "later,",
+   "start": 14.51,
+   "end": 14.862
+  },
+  {
+   "word": "they",
+   "start": 15.012,
+   "end": 15.129
+  },
+  {
+   "word": "stopped",
+   "start": 15.142,
+   "end": 15.493
+  },
+  {
+   "word": "throwing",
+   "start": 15.493,
+   "end": 15.91
+  },
+  {
+   "word": "to",
+   "start": 15.91,
+   "end": 16.027
+  },
+  {
+   "word": "him.",
+   "start": 16.04,
+   "end": 16.301
+  },
+  {
+   "word": "No",
+   "start": 16.451,
+   "end": 16.62
+  },
+  {
+   "word": "reason.",
+   "start": 16.633,
+   "end": 17.076
+  },
+  {
+   "word": "No",
+   "start": 17.226,
+   "end": 17.356
+  },
+  {
+   "word": "goodbye.",
+   "start": 17.356,
+   "end": 17.773
+  },
+  {
+   "word": "It",
+   "start": 17.923,
+   "end": 18.004
+  },
+  {
+   "word": "stung",
+   "start": 18.004,
+   "end": 18.357
+  },
+  {
+   "word": "far",
+   "start": 18.371,
+   "end": 18.806
+  },
+  {
+   "word": "more",
+   "start": 18.806,
+   "end": 19.227
+  },
+  {
+   "word": "than",
+   "start": 19.24,
+   "end": 19.336
+  },
+  {
+   "word": "it",
+   "start": 19.349,
+   "end": 19.417
+  },
+  {
+   "word": "should",
+   "start": 19.417,
+   "end": 19.634
+  },
+  {
+   "word": "have,",
+   "start": 19.634,
+   "end": 20.096
+  },
+  {
+   "word": "so",
+   "start": 20.246,
+   "end": 20.355
+  },
+  {
+   "word": "he",
+   "start": 20.369,
+   "end": 20.505
+  },
+  {
+   "word": "turned",
+   "start": 20.505,
+   "end": 20.736
+  },
+  {
+   "word": "it",
+   "start": 20.736,
+   "end": 20.79
+  },
+  {
+   "word": "into",
+   "start": 20.79,
+   "end": 21.062
+  },
+  {
+   "word": "an",
+   "start": 21.062,
+   "end": 21.13
+  },
+  {
+   "word": "experiment",
+   "start": 21.13,
+   "end": 21.89
+  },
+  {
+   "word": "called",
+   "start": 21.904,
+   "end": 22.217
+  },
+  {
+   "word": "Cyberball.",
+   "start": 22.23,
+   "end": 23.059
+  },
+  {
+   "word": "Players",
+   "start": 23.209,
+   "end": 23.665
+  },
+  {
+   "word": "told",
+   "start": 23.756,
+   "end": 24.068
+  },
+  {
+   "word": "the",
+   "start": 24.081,
+   "end": 24.186
+  },
+  {
+   "word": "others",
+   "start": 24.186,
+   "end": 24.589
+  },
+  {
+   "word": "were",
+   "start": 24.602,
+   "end": 24.719
+  },
+  {
+   "word": "just",
+   "start": 24.732,
+   "end": 24.941
+  },
+  {
+   "word": "a",
+   "start": 24.954,
+   "end": 24.993
+  },
+  {
+   "word": "computer?",
+   "start": 24.993,
+   "end": 25.527
+  },
+  {
+   "word": "It",
+   "start": 25.677,
+   "end": 25.755
+  },
+  {
+   "word": "still",
+   "start": 25.755,
+   "end": 26.015
+  },
+  {
+   "word": "hurt.",
+   "start": 26.015,
+   "end": 26.406
+  },
+  {
+   "word": "Left",
+   "start": 26.556,
+   "end": 26.764
+  },
+  {
+   "word": "out",
+   "start": 26.764,
+   "end": 26.999
+  },
+  {
+   "word": "by",
+   "start": 27.064,
+   "end": 27.233
+  },
+  {
+   "word": "a",
+   "start": 27.233,
+   "end": 27.311
+  },
+  {
+   "word": "group",
+   "start": 27.324,
+   "end": 27.767
+  },
+  {
+   "word": "they",
+   "start": 27.884,
+   "end": 28.053
+  },
+  {
+   "word": "openly",
+   "start": 28.066,
+   "end": 28.444
+  },
+  {
+   "word": "disliked?",
+   "start": 28.444,
+   "end": 29.082
+  },
+  {
+   "word": "It",
+   "start": 29.232,
+   "end": 29.31
+  },
+  {
+   "word": "still",
+   "start": 29.31,
+   "end": 29.583
+  },
+  {
+   "word": "hurt.",
+   "start": 29.583,
+   "end": 30.0
+  },
+  {
+   "word": "Even",
+   "start": 30.15,
+   "end": 30.317
+  },
+  {
+   "word": "in",
+   "start": 30.317,
+   "end": 30.386
+  },
+  {
+   "word": "a",
+   "start": 30.386,
+   "end": 30.442
+  },
+  {
+   "word": "group",
+   "start": 30.442,
+   "end": 30.733
+  },
+  {
+   "word": "chat,",
+   "start": 30.747,
+   "end": 31.233
+  },
+  {
+   "word": "when",
+   "start": 31.383,
+   "end": 31.606
+  },
+  {
+   "word": "two",
+   "start": 31.62,
+   "end": 31.883
+  },
+  {
+   "word": "people",
+   "start": 31.897,
+   "end": 32.495
+  },
+  {
+   "word": "quietly",
+   "start": 32.495,
+   "end": 33.078
+  },
+  {
+   "word": "stopped",
+   "start": 33.092,
+   "end": 33.536
+  },
+  {
+   "word": "replying,",
+   "start": 33.536,
+   "end": 34.161
+  },
+  {
+   "word": "the",
+   "start": 34.311,
+   "end": 34.436
+  },
+  {
+   "word": "third",
+   "start": 34.436,
+   "end": 34.908
+  },
+  {
+   "word": "felt",
+   "start": 34.922,
+   "end": 35.27
+  },
+  {
+   "word": "worse",
+   "start": 35.27,
+   "end": 35.645
+  },
+  {
+   "word": "about",
+   "start": 35.645,
+   "end": 35.936
+  },
+  {
+   "word": "themselves,",
+   "start": 35.936,
+   "end": 36.714
+  },
+  {
+   "word": "and",
+   "start": 36.864,
+   "end": 37.017
+  },
+  {
+   "word": "less",
+   "start": 37.031,
+   "end": 37.239
+  },
+  {
+   "word": "like",
+   "start": 37.253,
+   "end": 37.42
+  },
+  {
+   "word": "they",
+   "start": 37.42,
+   "end": 37.545
+  },
+  {
+   "word": "belonged.",
+   "start": 37.558,
+   "end": 38.142
+  },
+  {
+   "word": "Your",
+   "start": 38.292,
+   "end": 38.387
+  },
+  {
+   "word": "brain",
+   "start": 38.387,
+   "end": 38.767
+  },
+  {
+   "word": "doesn't",
+   "start": 38.781,
+   "end": 39.134
+  },
+  {
+   "word": "check",
+   "start": 39.134,
+   "end": 39.419
+  },
+  {
+   "word": "who",
+   "start": 39.433,
+   "end": 39.569
+  },
+  {
+   "word": "is",
+   "start": 39.569,
+   "end": 39.691
+  },
+  {
+   "word": "ignoring",
+   "start": 39.691,
+   "end": 40.343
+  },
+  {
+   "word": "you,",
+   "start": 40.343,
+   "end": 40.574
+  },
+  {
+   "word": "or",
+   "start": 40.724,
+   "end": 40.833
+  },
+  {
+   "word": "whether",
+   "start": 40.833,
+   "end": 41.064
+  },
+  {
+   "word": "they",
+   "start": 41.078,
+   "end": 41.173
+  },
+  {
+   "word": "matter.",
+   "start": 41.186,
+   "end": 41.635
+  },
+  {
+   "word": "It",
+   "start": 41.785,
+   "end": 41.853
+  },
+  {
+   "word": "just",
+   "start": 41.853,
+   "end": 42.043
+  },
+  {
+   "word": "sounds",
+   "start": 42.043,
+   "end": 42.315
+  },
+  {
+   "word": "the",
+   "start": 42.315,
+   "end": 42.369
+  },
+  {
+   "word": "alarm.",
+   "start": 42.369,
+   "end": 42.844
+  }
+ ]
+}

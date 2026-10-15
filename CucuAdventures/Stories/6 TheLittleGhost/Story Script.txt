@@ -1,0 +1,239 @@
+# Boo, the Little Ghost Who Was Afraid of the Dark 👻🎃
+For kids aged 3–8 · about 17½ minutes · funny → cosy-spooky → magical → exciting → heartwarming
+Lesson: Being brave doesn't mean you're never scared. It means helping your friends, even when you are.
+Episode 2 of the Halloween series (sequel to "Toby the Little Pumpkin Who Saved Halloween").
+
+Cast: Boo (a tiny, marshmallow-round white ghost with huge sparkly eyes and pink cheeks; afraid of the dark) ·
+Toby (the small round Kindness Pumpkin with Goldie's tiny golden star on his green leaf; glows warm gold) ·
+Flicker (a tiny, cheeky firefly) · Big Bella (the biggest pumpkin, kind and bright) · Roundy (a giggly little pumpkin) ·
+the Mayor (tall purple hat, curly orange moustache, squeaky shoes) · Tickles the Tree (talking tree, bendy nose, curly leaf hair, very ticklish) ·
+Hiccup (a baby hedgehog who hiccups when he's nervous) · Goldie (the tiny golden star in the sky) · A CHILD (a little girl in the crowd) ·
+PUMPKINS (all the pumpkins together) · CHILDREN (the village children together) · GHOSTS (three friendly attic ghosts).
+The user's blueprint is kept untouched in "TheLittleGhost.md". Review and scores: review.md.
+
+Format: SPEAKER (style): line.  [[1.2]] = a pause in seconds.  Lines starting with ">" are on-screen notes, not spoken.
+
+What changed from the blueprint
+- New cold-open hook (hookscore 95 STRONG, was 36): "What would you do if every ghost loved the dark except you?"
+- The wind now blows on Halloween day itself (the blueprint said "Trick-or-Treat Eve" in the hook, but the party is "tomorrow").
+- Sec. 2 opens with a new guessing question (the nightlight), since the hook already says what Boo fears.
+- The little girl who wants to be a witch is set up in sec. 3, so the witch hat pays off in sec. 7.
+- No hat covers anyone's eyes (house rule): the Mayor's hat spins round backwards; the pirate hat covers Hiccup like a tent.
+- Spoken lines use plain words only (eek, achoo-boo, whoosh, ooh, boo); the big sound words stay on screen.
+- "The dark isn't scary at all" → "doesn't feel so scary", so it doesn't contradict "I was still a little bit scared".
+- One closing ask (subscribe); "watch Toby next" moved to the end-screen picture only.
+
+
+## 1. The Hook   (0:00–0:28)
+> Night in Pumpkin Patch Village. Golden pumpkins glow along the picket fence. At the edge of the patch, a tiny round white ghost hugs Toby the glowing pumpkin like a warm nightlight, shivering at a shadow. Flicker lands on the ghost's head. Title card: BOO, THE LITTLE GHOST WHO WAS AFRAID OF THE DARK.
+NARRATOR (excited): What would you do if every ghost loved the dark except you? Little Boo never did, but 3 costumes got lost before Halloween!
+FLICKER (cheerful): Excuse me! Are you a spooky ghost, or a very cuddly marshmallow?
+BOO (scared): I'm a ghost! [[0.3]] I just like sitting next to Toby, because he glows!
+NARRATOR (cheerful): This is the story of how the smallest ghost on Windmill Hill faced the dark, helped his friends, and saved Trick-or-Treat night!
+
+## 2. The Ghost Who Needed a Nightlight   (0:28–3:16)
+> A big "?" bubble pops up next to shivering Boo; inside it a little glowing pumpkin pops in (the answer: A NIGHTLIGHT!). Then pan up to Windmill Hill at twilight: three happy white ghosts loop around the old windmill's blades.
+NARRATOR (excited): Can you guess what a little ghost who is afraid of the dark needs every single night? A nightlight! And Boo's nightlight was a pumpkin!
+NARRATOR (friendly): High on top of Windmill Hill, inside the cosy wooden attic of the old windmill, lived the friendly Halloween ghosts, with round white tummies, wavy little tails and big cheerful smiles.
+> The ghosts float out of the windmill window into the starry purple sky, doing loop-de-loops and waving to the village below.
+NARRATOR (friendly): On the night before Halloween, the ghosts loved to float out into the dark sky, dance around the moon, play hide-and-seek in the clouds, and practise their happy Halloween greeting.
+GHOSTS (cheerful): Woo-hoo! Happy Halloween! Boo!
+NARRATOR (cheerful): Every ghost loved the dark night sky. Well... [[0.4]] almost every ghost.
+> Camera pushes in to the little round attic window. Boo peeks out and looks down at a dark shadow under a bush. He shivers (on screen: BRRR-BOOP!) and turns pale icy blue.
+NARRATOR (friendly): In the smallest window peeked a tiny ghost named Boo, round and soft as a marshmallow, with rosy pink cheeks and the biggest, sparkliest eyes you have ever seen.
+NARRATOR (whispering): But whenever the sun went down and the shadows grew long, Little Boo's tummy went flutter-flutter, and his tail went wobble-wobble!
+BOO (scared): Oh, dear! That shadow looks awfully wiggly down there!
+> Boo zips down the hill (WHOOSH!) into Pumpkin Patch Village and snuggles beside Toby, who glows warm gold, Goldie's tiny star on his leaf.
+NARRATOR (cheerful): So every evening, as soon as the sky turned purple, Boo floated straight down the hill to the brightest spot in the village, right beside his best friend, Toby the Little Pumpkin!
+TOBY (friendly): Hello, Boo! Ready for your evening nightlight?
+BOO (friendly): Oh, yes please, Toby! Your golden glow makes the shadows go away.
+> Evening practice in the patch. Big Bella and Roundy glow brightly. Flicker hovers in front of Boo.
+NARRATOR (friendly): Down in the pumpkin patch, Toby and Flicker were helping Little Boo practise his Halloween voice for tomorrow's big Trick-or-Treat party.
+BELLA (cheerful): Come on, Little Boo! Take a big deep breath, wave your little ghost arms, and give us a great big friendly boo!
+ROUNDY (excited): Yes, yes! Like this! Wiggle, giggle... boo! Hee-hee-hee!
+> Boo floats up a little, squeezes his eyes shut and puffs out his cheeks. Big "1… 2… 3…" counting bubbles pop up on screen.
+BOO (hopeful): Okay, Boo. You can be brave. Count with me, everyone! One... [[0.4]] two... [[0.4]] three... [[0.4]]
+NARRATOR (excited): Boo puffed out his cheeks, opened his mouth wide, and went...
+BOO (scared): Meep!
+> Boo blushes bright pink and hides behind Toby's round orange body. The pumpkins giggle kindly. An owl hoots far away.
+NARRATOR (friendly): Not a big spooky boo, just a tiny, squeaky little meep! And when an owl hooted far away, Boo jumped right behind Toby's leaves!
+FLICKER (friendly): Don't worry, Little Boo! Everyone feels scared sometimes, even brave heroes!
+BOO (sad): Not me. [[0.4]] How can I ever be brave, [[0.25]] when I'm afraid of the dark and I can't even say boo?
+TOBY (friendly): You have the kindest heart on the whole hill, Boo. And tomorrow night, I'll share my glow with you the whole way!
+NARRATOR (whispering): Little Boo smiled a tiny smile. He didn't know it yet, but before the night was over, he would have to fly where no pumpkin could roll.
+
+## 3. The Great Costume Wind   (3:16–5:57)
+> Late afternoon, Halloween day. DING-DONG! The village bell rings. The Mayor marches into the patch (SQUEAK, SQUEAK, SQUEAK!) pulling a wooden cart with three costumes on hangers and a shiny Golden Treat Kettle. Village children follow him.
+NARRATOR (cheerful): The next afternoon, the village bell rang, ding-dong! And here came the Mayor, in his tall purple hat, with his curly orange moustache and his shoes that went squeak, squeak, squeak!
+MAYOR (excited): Attention, everyone! Tonight is the great Trick-or-Treat costume party! Look at the special costumes for the village children!
+> Close-up on the cart: a sparkly purple witch hat with stars, a bright red superhero cape, a big captain's pirate hat, and the shiny Golden Treat Kettle full of wrapped sweets.
+NARRATOR (excited): On the rack hung a sparkly witch hat, a bright red superhero cape and a big captain's pirate hat, and right in the middle sat the shiny Golden Treat Kettle!
+PUMPKINS (excited): Ooh!
+A CHILD (excited): I'm going to be a witch tonight! The sparkliest witch in the whole village!
+ROUNDY (excited): And look at the superhero cape! Swish, swish, swish!
+> Sunset begins. Boo floats down beside Toby, smiling at the colourful costumes.
+NARRATOR (friendly): As the sun began to set, Little Boo floated down beside Toby. As long as he stayed close to Toby's golden light, he didn't feel scared at all.
+> The sky turns deep indigo-purple. A huge playful gust of autumn wind swirls down from the hills (WHOOOOOSH!). Leaves spin through the air.
+NARRATOR (whispering): But just as the sun dipped behind the hills, a giant, swirling autumn wind swept down into the village. Whoosh!
+> The wind catches the rack (FLAP! FLAP! ZOOM!): the cape, the pirate hat, the witch hat and the Golden Treat Kettle lift into the air and sail away into the dark Forest of Ticklish Trees.
+NARRATOR (excited): The wind tickled the trees, rattled the fences, and then, flap, flap, whoosh! It lifted every costume right up into the air!
+BELLA (terrified): Oh, no! The costumes are flying away!
+ROUNDY (terrified): And the Golden Treat Kettle, [[0.2]] too!
+> The Mayor jumps so high that his tall purple hat spins round backwards on his head (SQUEAK-SQUEAK!). His face stays clear.
+NARRATOR (excited): The Mayor jumped so high, his shoes squeaked twice and his tall hat spun right round backwards!
+MAYOR (terrified): Great bouncing pumpkins! Everything blew straight into the dark Forest of Ticklish Trees! And the big ghosts have already flown across the valley! Without the costumes and the treat kettle, the children's party is ruined!
+> Everyone looks toward the forest entrance: dark purple and shadowy. Boo shivers (on screen: BRRR-BOOP!).
+NARRATOR (whispering): Everyone looked toward the forest, where the shadows were very dark and very long, and Little Boo shivered from his head to his wavy little tail.
+TOBY (hopeful): I can roll into the forest! My golden star will light the path!
+FLICKER (friendly): Wait a second, Toby. What if the costumes are stuck high up in the branches? Pumpkins can't fly!
+> Close on Boo. He looks at the dark forest and gulps. A full-colour thought cloud pops up above him: the village children looking sad without their costumes and treats.
+NARRATOR (friendly): Toby couldn't fly, and Flicker was much too tiny to carry a heavy hat or a kettle. There was only one friend there who could float up high, and that was Little Boo.
+BOO (scared): Into... [[0.35]] the dark forest? [[0.4]] Where all the shadows live?
+TOBY (friendly): You won't be alone, Boo. I'll roll right beside you and shine as bright as I can!
+> Boo looks at the sad Mayor and the little girl, then at glowing Toby. He takes a big breath and nods.
+BOO (hopeful): I'm still scared of the dark. [[0.3]] But our friends need their costumes! Let's go, Toby!
+> Toby rolls toward the forest (ROLL, ROLL, ROLL!) with a warm golden circle on the path. Boo floats beside him holding one of Toby's green leaves; Flicker zooms ahead.
+NARRATOR (excited): So off rolled Toby, roll, roll, roll! And floating right beside him, holding tight to Toby's green leaf, went Little Boo!
+
+## 4. The Shadow in the Ticklish Trees   (5:57–8:47)
+> Inside the Forest of Ticklish Trees at night: deep purple and blue, but bright and saturated. Toby's glow makes a warm circle around Toby, Boo and Flicker. CRUNCH, CRUNCH!
+NARRATOR (friendly): Inside the forest, the trees were tall and the night was quiet. Toby's golden glow made a warm, cosy circle of light all around them, as the leaves went crunch, crunch, crunch.
+FLICKER (friendly): How are you doing, [[0.2]] Little Boo?
+BOO (whispering): My tummy is still doing little flip-flops. [[0.3]] Thank goodness for Toby's light!
+> Ahead on the path, just outside the light, a giant dark shadow looms on a tree trunk: a huge flapping cape and ten long wiggly fingers (WIGGLE-WIGGLE-SWISH!).
+NARRATOR (whispering): Then, suddenly, Boo stopped floating. Right ahead on the path stood a giant, dark shadow! It had a huge flapping cape and ten long, wiggly fingers, going wiggle, wiggle, swish!
+BOO (scared): Eek! A shadow monster! Hide me, Toby, hide me!
+> Boo zips behind Toby and peeks just his big sparkly eyes over Toby's stem, shivering icy blue. Toby speaks straight away.
+TOBY (friendly): Wait a minute, Boo! A shadow is just an ordinary thing playing dress-up in the dark. Let's shine our light on it together!
+> Big glowing join-in bubbles: "1… 2… 3… SHINE THE LIGHT!"
+NARRATOR (excited): Help Toby and Boo chase the shadow away! Count to three and shout, shine the light! Ready? One... [[0.35]] two... [[0.35]] three... [[0.35]] Shine the light!
+> Toby rolls forward and beams his glow onto the shadow. POOF! The shadow is gone: it's Tickles the Tree, the red superhero cape draped over his lower branch, his leafy twigs wiggling.
+NARRATOR (cheerful): Toby rolled forward, his golden light beamed bright, and... [[0.4]] surprise! It wasn't a monster at all! It was Tickles the Tree, with the red superhero cape tangled right across his ticklish branches!
+TICKLES (cheerful): Hee-hee-hee! Ho-ho-ho! Oh, please help me, little friends! This superhero cape is tickling my twigs! Hee-hee-hee!
+BOO (excited): It's not a monster! It's just Tickles, wearing a superhero cape!
+> Boo laughs with relief and floats up to the branch, gently untangling the cape. Tickles giggles and shakes his leafy hair.
+NARRATOR (friendly): Boo floated right up to the branch and gently untangled the bright red cape.
+TICKLES (cheerful): Oh, thank you, little ghost! Wait... my nose is tickling too! Ah... [[0.3]] ah...
+> A shower of golden and orange leaves tumbles onto Boo: one lands on his head like a hat, one on his cheek, one under his nose. AH… AH… ACHOO-BOO! He does a backwards loop-de-loop (WHOOPS-PLOP!) into a soft pile of green moss.
+NARRATOR (excited): Tickles shook his branches, and a shower of autumn leaves came tumbling down! One landed on Boo's head, one stuck to his pink cheek, and one tickled right under his nose!
+BOO (excited): Ah... [[0.3]] ah... [[0.3]] achoo-boo!
+NARRATOR (cheerful): Boo sneezed a tiny ghost sneeze so big that he did a backwards loop-de-loop, whoops, plop, right into a soft pillow of moss!
+> Boo sits up in the moss with a leaf on his head and bursts out laughing; Toby and Flicker laugh too. A tiny pearly-blue sparkle flashes on Boo's round tummy for one second. Only Flicker notices.
+BOO (cheerful): Hee-hee! That wasn't scary at all! That was silly!
+NARRATOR (whispering): And right when Boo laughed, holding the superhero cape, a tiny pearly sparkle flashed in the middle of his round white tummy!
+FLICKER (excited): Ooh! Boo, did you see that? You sparkled!
+BOO (friendly): Sparkled? No, Flicker, that's just Toby's golden light bouncing off me!
+NARRATOR (whispering): The little sparkle had already faded away. Boo thought it was just Toby's light... [[0.4]] but did you see Boo sparkle too?
+
+## 5. The Pirate Monster on the Bridge   (8:47–11:11)
+> Boo lays the folded red cape safely on Toby's back. They go on down the path toward the wooden bridge over the stream.
+NARRATOR (friendly): Boo tucked the red superhero cape safely beside Toby's leaves, and on they went, deeper into the forest.
+TICKLES (friendly): Check down by the wooden bridge, little ones! The wind blew something shiny and noisy right toward the stream!
+> At the bridge, outside the ring of light, a bumpy dark shadow with a giant three-cornered pirate hat and a curved hook-shape hops up and down on the planks (BUMP-CLANK! BUMP-CLANK!).
+NARRATOR (whispering): Soon they reached the little wooden bridge over the stream. And right in the middle of the bridge, in the dark, something with a giant pirate hat was hopping up and down! Bump, clank! Bump, clank!
+HICCUP (scared): Argh! Help! [[0.3]] Hic! [[0.3]] Get it off me! [[0.3]] Hic!
+> Boo shivers (BRRR-BOOP!) and grabs Toby's leaf again.
+BOO (scared): Ooh, Toby! That shadow has a giant hat, and it's making pirate noises!
+TOBY (friendly): Listen closely, Boo! Does a scary pirate monster go hic? Let's shine our light and see who needs help!
+> Big glowing join-in bubbles: "1… 2… 3… SHINE THE LIGHT!"
+NARRATOR (excited): Everyone ready? Let's help Boo and Toby light up the bridge! Count with me: One... [[0.35]] two... [[0.35]] three... [[0.35]] Shine the light!
+> Toby's glow lights the bridge. The giant pirate hat sits over Hiccup like a tent (only his little nose and feet poke out), and the Golden Treat Kettle's handle is hooked on his prickly back.
+NARRATOR (cheerful): The golden light shone across the bridge, and look who was under that giant pirate hat! It wasn't a pirate monster at all. It was Hiccup, the baby hedgehog!
+HICCUP (scared): Is somebody there? [[0.3]] Hic! [[0.3]] The wind dropped this big hat right on top of me, and this shiny kettle is stuck on my prickles! [[0.3]] Hic!
+BOO (friendly): Oh, poor Hiccup! Hold still, little friend, I'll help you!
+> Toby rolls onto the bridge to hold the kettle steady. Boo floats over Hiccup, lifts the pirate hat off with his soft ghost hands and unhooks the kettle handle from Hiccup's quills (PING! POP!).
+NARRATOR (excited): Boo forgot all about being scared. He floated over the dark stream, lifted off the giant pirate hat, and gently unhooked the Golden Treat Kettle. Ping... pop!
+HICCUP (excited): I can see again! [[0.3]] Hic! [[0.3]] Thank you, Little Boo! You have the gentlest hands in the whole forest!
+> Hiccup hugs Boo's wavy tail. Two bright pearly-white sparkles flash across Boo's cheeks and tummy and glow for two full seconds.
+NARRATOR (whispering): Hiccup gave Boo a big thankful hug. And at that very moment, two bright, pearly-white sparkles shimmered across Boo's tummy and cheeks!
+TOBY (excited): Boo! Look! Flicker was right, you are sparkling!
+BOO (excited): Wait... [[0.3]] was that really me?
+FLICKER (cheerful): Your tummy lit up, [[0.2]] like a little star!
+> Another big gust of wind (WHOOOOSH!) rustles the treetops. They look up through a gap in the branches toward the top of Windmill Hill.
+NARRATOR (excited): Just then, another gust of wind swept over the trees, whoosh! And high up on Windmill Hill, they saw the last missing costume!
+
+## 6. The Witch Hat on Windmill Hill   (11:11–14:04)
+> Wide shot of Windmill Hill. The sparkly purple witch hat is snagged on the very top blade of the tall windmill. A big cloud slides across the full moon and the top half of the windmill goes into deep shadow.
+NARRATOR (whispering): High, high up, snagged on the very top blade of the old windmill, was the sparkly witch hat. And just then, a big fluffy cloud slid across the moon, and the top of the windmill went deep, dark and shadowy!
+HICCUP (scared): Oh, dear! [[0.3]] Hic! [[0.3]] It's all the way at the top! And it's so dark up there!
+> At the foot of the windmill, Toby tries to roll up the steep wooden wall (BUMP, SLIDE!) and rolls right back down.
+NARRATOR (friendly): Toby tried to roll up the side of the windmill, bump, slide, but pumpkins are much too round to climb walls. And Toby's golden light could only reach halfway up the tower.
+TOBY (sad): My glow can't reach that high, Boo. And I can't climb the blades.
+> Boo looks up at the shadow over the top blade, then down at the village in the valley, where the lanterns flicker out in the wind.
+NARRATOR (whispering): There was no nightlight up there. If Little Boo wanted to save the sparkly witch hat, he would have to fly into the dark all by himself.
+BOO (scared): It's so dark up at the top... [[0.4]] My tail is wobbling again.
+FLICKER (friendly): Wait, Boo! Think about Tickles the Tree, and think about Hiccup on the bridge. Were the dark shadows scary once you got close?
+BOO (whispering): No... [[0.35]] underneath the dark shadows, it was just my friends.
+TOBY (friendly): The dark up there is just the night sky holding the stars, Boo! And we'll be cheering for you, right down here!
+HICCUP (excited): You can do it, Little Boo! [[0.3]] Hic!
+> Boo takes a deep breath. His icy-blue shiver fades. He floats up off the grass toward the dark windmill blades.
+NARRATOR (excited): Little Boo took a big, deep breath. He looked at his friends, he wiggled his wavy tail, and up, up, up he floated into the dark shadow!
+> Halfway up, the wind blows (WHOOOSH!) and the shadow is very dark. Boo pauses, trembling. Big glowing join-in text: "GLOW, BOO, GLOW! WHOOSH, BOO, WHOOSH!"
+NARRATOR (excited): The wind is blowing hard, and it's very dark up there! Little Boo needs our help to feel brave! Call out as loud as you can: Glow, Boo, glow! Whoosh, Boo, whoosh! Say it with me!
+TOBY (excited): Glow, Boo, glow!
+HICCUP (excited): Whoosh, Boo, whoosh! [[0.25]] Hic!
+NARRATOR (excited): Louder, everyone! Glow, Boo, glow! Whoosh, Boo, whoosh!
+> As the cheers echo up the hill, Boo reaches the top blade and unhooks the witch hat. A soft pearly-white starlight glow starts in the middle of his tummy, spreads to his cheeks, and shines out to his wavy tail (GLOW… GLOW… GLOW!).
+NARRATOR (whispering): Up in the dark shadow, Boo heard his friends cheering. He reached out his gentle hands, unhooked the sparkly witch hat, and felt a warm, wonderful feeling right inside his heart!
+NARRATOR (excited): And then, a bright, pearly starlight glow burst out from the middle of his round little tummy! It spread to his rosy cheeks, out to his little arms, and all the way to his wavy tail!
+BOO (excited): Look at me! I'm glowing! I'm really glowing in the dark!
+> Boo's starlight lights up the whole top of the windmill. The cloud parts, and Goldie the Star twinkles down at him from the sky.
+GOLDIE (cheerful): Well done, Little Boo! Every time you helped a friend, even when you felt scared, your brave light grew inside you!
+BOO (cheerful): The dark doesn't feel so scary, [[0.25]] when you have a light inside!
+> Boo puts the witch hat on his own head and swoops down the hill like a shooting star (WHOOOOOSH!), while Toby rolls below carrying the cape and Hiccup rides in the Golden Treat Kettle wearing the pirate hat.
+BOO (excited): Come on, everyone! Let's save Trick-or-Treat night!
+NARRATOR (excited): And down Windmill Hill swooped Little Boo, shining like a friendly little moon and lighting up the whole forest path!
+
+## 7. The Trick-or-Treat Starlight Parade   (14:04–16:16)
+> The town square in Pumpkin Patch Village. The wind has blown out the hanging paper lanterns; the square is dim (but still colourful). Villagers, children and the pumpkins wait by the stage. The Mayor looks down sadly.
+NARRATOR (friendly): Back in the town square, the wind had blown out the village lanterns, [[0.25]] and the Mayor had some very sad news for the children.
+MAYOR (sad): I am terribly sorry, little ones. The costumes are lost in the dark forest, and the village lanterns have blown out. We'll have to go home early.
+A CHILD (sad): Oh, no... [[0.3]] no Trick-or-Treat party?
+> High above the dark treetops at the end of the road, a bright pearly starlight and a warm golden glow appear (SHIMMER… BLINK… WHOOSH!).
+NARRATOR (whispering): But then, just above the treetops at the end of the road, came a bright, pearly starlight and a warm golden glow! Shimmer... blink... whoosh!
+A CHILD (excited): Look up in the sky! What is that shining light?
+PUMPKINS (excited): It's Toby! And Little Boo!
+> Boo swoops into the square glowing pearly-white and places the sparkly witch hat on the little girl's head. Toby rolls in with the red cape, and Hiccup pops out of the Golden Treat Kettle wearing the pirate hat.
+BOO (cheerful): Nobody has to go home! We brought back all the costumes, and the Golden Treat Kettle!
+HICCUP (excited): Special delivery! [[0.3]] Hic!
+> The children put on their costumes and cheer, but the paper lanterns above the square are still dark.
+MAYOR (excited): My stars and whiskers, you found them! But look, the wind blew out all our high village lanterns, and it's still too dark around the houses!
+TOBY (friendly): Boo knows how to chase away the dark! Tell them, Boo!
+> Boo floats up to the middle of the square and smiles at everyone.
+BOO (friendly): My light grows every time I share it with my friends! Watch this!
+> Boo floats to Toby first. As he speaks, a stream of pearly starlight rises and lights the first string of lanterns (PING! GLOW!).
+BOO (friendly): Toby, [[0.25]] thank you for being my nightlight, [[0.2]] when I was too scared to go alone!
+NARRATOR (cheerful): Toby beamed, and a shower of sparkles floated up and lit the first row of lanterns!
+> Boo floats to Hiccup and Big Bella. More sparkles rise and light the middle lanterns (PING! PING! GLOW!).
+BOO (friendly): Hiccup, [[0.2]] thank you for being so brave on the bridge! [[0.3]] And Bella, [[0.2]] thank you for teaching me my Halloween voice!
+BELLA (cheerful): Anytime, Little Boo! Now let's hear that big Halloween boo!
+> Boo takes a breath and gives a happy, musical, glowing BOOOO! that sends a wave of starlight across the whole square.
+BOO (excited): Happy Halloween... [[0.3]] boo!
+NARRATOR (excited): It wasn't a tiny meep any more! It was the happiest, brightest boo you have ever heard! And as all the children and pumpkins cheered, every lantern in the square burst into golden starlight!
+MAYOR (excited): Hip-hip-hooray! Little Boo and Toby saved Trick-or-Treat night!
+> Big join-in prompt on screen: "SHOUT TRICK OR TREAT!"
+NARRATOR (excited): Shout it with the children! One, two, three...
+CHILDREN (excited): Trick or treat!
+> Parade music (DUM-DUM-DA-DA-DUM!). The children dance in their witch, superhero and pirate costumes; Hiccup hands out sweets from the Golden Treat Kettle; Toby, Bella and Roundy roll at the front; Boo loops through the starry sky above them.
+NARRATOR (cheerful): The music played, dum-dum-da-da-dum! The little witch danced, the superhero swooshed his red cape, Hiccup shared sweets from the Golden Treat Kettle, and floating at the front of the parade, lighting up the sky, was Little Boo!
+
+## 8. Boo's Little Nightlight   (16:16–17:14)
+> Bedtime after the party. Toby and Boo rest under the big old tree above the softly glowing village. Flicker curls up on Toby's stem; Goldie twinkles in the sky.
+TOBY (friendly): You flew all the way to the top of the dark windmill, Boo. You weren't scared at all!
+BOO (friendly): Oh, [[0.25]] I was still a little bit scared, Toby.
+> The lesson in big, warm, simple letters (clear of the characters): BEING BRAVE DOESN'T MEAN YOU'RE NEVER SCARED. IT MEANS HELPING YOUR FRIENDS EVEN WHEN YOU ARE.
+BOO (friendly): I used to think [[0.25]] that brave heroes never feel afraid of the dark. [[0.45]] But now I know [[0.3]] that being brave just means helping your friends, [[0.3]] even when your tummy feels a little bit wiggly.
+> Toby touches his leaf (with Goldie's star) to Boo's hand. A tiny golden star-badge appears on Boo's chest, glowing softly beside Boo's own pearly light.
+NARRATOR (friendly): Toby smiled, and touched the little golden star on his leaf right against Boo's hand. A tiny golden star appeared on Boo's chest, glowing softly, like a little badge of courage.
+TOBY (friendly): Now we're nightlight buddies forever, Boo.
+> Montage: Boo floating happily through the starry sky with the other ghosts; Boo showing a scared baby rabbit that a shadow is only a bush; Boo and Toby leading next year's parade.
+NARRATOR (friendly): From that night on, Little Boo wasn't afraid of the night sky any more. And whenever a little animal in the forest felt scared of a shadow, Boo floated right down to be their friendly nightlight.
+> Boo snuggles onto a fluffy white cloud beside Toby's bed of autumn leaves. Their two soft lights, pearly white and warm gold, twinkle gently as the screen dims.
+BOO (whispering): Goodnight, Toby. Goodnight, Flicker.
+TOBY (whispering): Goodnight, Little Boo.
+FLICKER (whispering): Goodnight, brave little ghost.
+
+## 9. Goodbye   (17:14–17:33)
+> Boo, Toby, Flicker, Hiccup, Bella and Roundy wave at the camera. A sparkling Subscribe button pops up. The end picture also shows a small "Toby the Little Pumpkin" poster (no words spoken about it).
+NARRATOR (cheerful): Thank you for helping Little Boo shine in the dark! If you loved Boo and Toby, ask your grown-up to subscribe to Cucu Adventures for more magical stories. Happy Halloween, little friends!
+BOO (cheerful): Happy Halloween! Boo!

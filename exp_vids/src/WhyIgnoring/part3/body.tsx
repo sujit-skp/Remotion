@@ -141,7 +141,7 @@ const Athens: React.FC<{ readonly now: number }> = ({ now }) => {
 
 // B. Prisons + UN rule (calm insert)
 const Prison: React.FC<{ readonly now: number }> = ({ now }) => {
-  const door = popAt(now, T.today + 0.15);
+  const door = 1;
   const un = popAt(now, T.un);
   const days = popAt(now, T.fifteen);
   const bell = popAt(now, T.seriously);

@@ -316,7 +316,7 @@ export const Sav: React.FC<{ readonly now: number }> = ({ now }) => {
   const stoneLabel = popAt(now, T.rewind) * (1 - ramp(now, T.happy - 0.4, T.happy));
   const welcome = now > T.scramble + 1.4;
   return (
-    <Savanna night={night} eyes={eyes}>
+    <Savanna night={night} eyes={eyes} mammoth={now < T.hunt - 0.8}>
       <TribeMan x={760} y={905} scale={1.3} facing={turned && !welcome ? -1 : 1} expression={turned && !welcome ? "neutral" : "happy"} rightArm={welcome ? 120 : 20} />
       <TribeMan2 x={1720} y={905} scale={1.3} facing={turned && !welcome ? 1 : -1} expression={turned && !welcome ? "neutral" : "happy"} leftArm={welcome ? 120 : 20} />
       <TribeWoman x={1180} y={905} scale={1.3} facing={turned && !welcome ? -1 : -1} expression={turned && !welcome ? "neutral" : "happy"} leftArm={welcome ? 120 : 20} />

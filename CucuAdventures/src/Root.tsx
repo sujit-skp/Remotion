@@ -13,6 +13,7 @@ import { COMMUNITY } from "./Community";
 import { GOLDEN_GOOSE_DURATION, GoldenGoose, partFrames } from "./GoldenGoose/GoldenGoose";
 import { LastDropRoot } from "./LastDrop/Root";
 import { PumpkinRoot } from "./Pumpkin/Root";
+import { BooRoot } from "./Boo/Root";
 
 // "Cucu Adventures" kids-channel watermark (src/brand/Watermark.tsx): The Little Red Hen and every new kids video from here on.
 // The older samples (Ganesh-Race, Ganesh-Race-V2, Meeku-Kitten) stay without it.
@@ -76,5 +77,8 @@ export const RemotionRoot: React.FC = () => (
     {/* 5: Toby the Little Pumpkin Who Saved Halloween — ~15 min English kids story (film + review parts).
         Story + media: Stories/5 the Little Pumpkin/ · its own Studio entry: npx remotion studio src/pumpkin.ts */}
     <PumpkinRoot />
+    {/* 6: Boo, the Little Ghost Who Was Afraid of the Dark — ~17½ min English kids story, Halloween episode 2 (film + parts).
+        Story + media: Stories/6 TheLittleGhost/ · its own Studio entry: npx remotion studio src/boo.ts */}
+    <BooRoot />
   </>
 );

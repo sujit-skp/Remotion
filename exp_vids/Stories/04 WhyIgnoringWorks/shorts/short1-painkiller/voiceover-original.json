@@ -1,0 +1,656 @@
+{
+ "engine": "azure",
+ "text": "[tense curiosity] Could a headache pill stop you hurting when 1 text says Seen? In 2010, scientists tested it. But what does that silence cost you?\n[quiet intensity] To your nervous system, a message left on Seen isn't just rude. It sets off the same alarm as a real injury.\n[dramatic] Brain scans show being ignored lights up a region that also fires for physical pain. A broken bone. A punch in the nose.\n[conspiratorial] So scientists tried something strange.\n[calm wonder] For three weeks, volunteers took either an ordinary painkiller or a sugar pill, every single day.\n[tense curiosity] The painkiller group reported fewer hurt feelings. And when they were left out, their pain region was calmer too.\n[wry humor] Please don't take that as advice. But it shows how literal this is.\n[quiet intensity] To your brain, being ignored isn't drama. It's pain.",
+ "words": [
+  {
+   "word": "Could",
+   "start": 0.097083,
+   "end": 0.182041
+  },
+  {
+   "word": "a",
+   "start": 0.182041,
+   "end": 0.2184569
+  },
+  {
+   "word": "headache",
+   "start": 0.230583,
+   "end": 0.606791
+  },
+  {
+   "word": "pill",
+   "start": 0.618937,
+   "end": 0.873791
+  },
+  {
+   "word": "stop",
+   "start": 0.885916,
+   "end": 1.177186
+  },
+  {
+   "word": "you",
+   "start": 1.1893119,
+   "end": 1.2863949000000001
+  },
+  {
+   "word": "hurting",
+   "start": 1.286416,
+   "end": 1.662624
+  },
+  {
+   "word": "when",
+   "start": 1.893208,
+   "end": 2.050978
+  },
+  {
+   "word": "1",
+   "start": 2.050979,
+   "end": 2.354374
+  },
+  {
+   "word": "text",
+   "start": 2.3665,
+   "end": 2.669895
+  },
+  {
+   "word": "says",
+   "start": 2.669895,
+   "end": 2.936895
+  },
+  {
+   "word": "Seen?",
+   "start": 2.94902,
+   "end": 3.252415
+  },
+  {
+   "word": "In 2010,",
+   "start": 3.652916,
+   "end": 4.6966038999999995
+  },
+  {
+   "word": "scientists",
+   "start": 4.89077,
+   "end": 5.4732899999999995
+  },
+  {
+   "word": "tested",
+   "start": 5.473291,
+   "end": 5.825228
+  },
+  {
+   "word": "it.",
+   "start": 5.82525,
+   "end": 5.995145
+  },
+  {
+   "word": "But",
+   "start": 6.3835,
+   "end": 6.456312
+  },
+  {
+   "word": "what",
+   "start": 6.456312,
+   "end": 6.54127
+  },
+  {
+   "word": "does",
+   "start": 6.54127,
+   "end": 6.626207
+  },
+  {
+   "word": "that",
+   "start": 6.626208,
+   "end": 6.783978
+  },
+  {
+   "word": "silence",
+   "start": 6.796125,
+   "end": 7.220875
+  },
+  {
+   "word": "cost",
+   "start": 7.220875,
+   "end": 7.572812000000001
+  },
+  {
+   "word": "you?",
+   "start": 7.572812,
+   "end": 7.7791239999999995
+  },
+  {
+   "word": "To",
+   "start": 8.341229,
+   "end": 8.395562
+  },
+  {
+   "word": "your",
+   "start": 8.395562,
+   "end": 8.517853
+  },
+  {
+   "word": "nervous",
+   "start": 8.517854,
+   "end": 8.898291
+  },
+  {
+   "word": "system,",
+   "start": 8.911875,
+   "end": 9.401
+  },
+  {
+   "word": "a",
+   "start": 9.835791,
+   "end": 9.862957
+  },
+  {
+   "word": "message",
+   "start": 9.862958,
+   "end": 10.352083
+  },
+  {
+   "word": "left",
+   "start": 10.365666,
+   "end": 10.691749
+  },
+  {
+   "word": "on",
+   "start": 10.705354,
+   "end": 10.868395
+  },
+  {
+   "word": "Seen",
+   "start": 10.868395,
+   "end": 11.330352999999999
+  },
+  {
+   "word": "isn't",
+   "start": 11.615666,
+   "end": 11.928166
+  },
+  {
+   "word": "just",
+   "start": 11.94177,
+   "end": 12.29502
+  },
+  {
+   "word": "rude.",
+   "start": 12.29502,
+   "end": 12.702623999999998
+  },
+  {
+   "word": "It",
+   "start": 13.137416,
+   "end": 13.205353
+  },
+  {
+   "word": "sets",
+   "start": 13.205354,
+   "end": 13.422749
+  },
+  {
+   "word": "off",
+   "start": 13.436333,
+   "end": 13.626541
+  },
+  {
+   "word": "the",
+   "start": 13.640125,
+   "end": 13.735228999999999
+  },
+  {
+   "word": "same",
+   "start": 13.73525,
+   "end": 14.034145
+  },
+  {
+   "word": "alarm",
+   "start": 14.034145,
+   "end": 14.618374000000001
+  },
+  {
+   "word": "as",
+   "start": 14.79502,
+   "end": 14.917311
+  },
+  {
+   "word": "a",
+   "start": 14.917312,
+   "end": 14.958062
+  },
+  {
+   "word": "real",
+   "start": 14.958062,
+   "end": 15.379249
+  },
+  {
+   "word": "injury.",
+   "start": 15.392854,
+   "end": 15.881979
+  },
+  {
+   "word": "Brain",
+   "start": 16.464458,
+   "end": 16.810187
+  },
+  {
+   "word": "scans",
+   "start": 16.810187,
+   "end": 17.408582
+  },
+  {
+   "word": "show",
+   "start": 17.581479,
+   "end": 18.100104
+  },
+  {
+   "word": "being",
+   "start": 18.233062,
+   "end": 18.605395
+  },
+  {
+   "word": "ignored",
+   "start": 18.685187,
+   "end": 19.350082
+  },
+  {
+   "word": "lights",
+   "start": 19.363395,
+   "end": 19.722436000000002
+  },
+  {
+   "word": "up",
+   "start": 19.735729,
+   "end": 19.855415999999998
+  },
+  {
+   "word": "a",
+   "start": 19.855416,
+   "end": 19.908603000000003
+  },
+  {
+   "word": "region",
+   "start": 19.908604,
+   "end": 20.506999
+  },
+  {
+   "word": "that",
+   "start": 20.812854,
+   "end": 20.932541
+  },
+  {
+   "word": "also",
+   "start": 20.932541,
+   "end": 21.411249
+  },
+  {
+   "word": "fires",
+   "start": 21.41125,
+   "end": 21.889979
+  },
+  {
+   "word": "for",
+   "start": 21.90327,
+   "end": 22.022956999999998
+  },
+  {
+   "word": "physical",
+   "start": 22.022958,
+   "end": 22.461790999999998
+  },
+  {
+   "word": "pain.",
+   "start": 22.461791,
+   "end": 22.834124000000003
+  },
+  {
+   "word": "A",
+   "start": 23.246375,
+   "end": 23.299562
+  },
+  {
+   "word": "broken",
+   "start": 23.299562,
+   "end": 23.658603000000003
+  },
+  {
+   "word": "bone.",
+   "start": 23.671895,
+   "end": 24.017644999999998
+  },
+  {
+   "word": "A",
+   "start": 24.456479,
+   "end": 24.509666000000003
+  },
+  {
+   "word": "punch",
+   "start": 24.509666,
+   "end": 24.788916
+  },
+  {
+   "word": "in",
+   "start": 24.788916,
+   "end": 24.842103
+  },
+  {
+   "word": "the",
+   "start": 24.842104,
+   "end": 24.895291
+  },
+  {
+   "word": "nose.",
+   "start": 24.895291,
+   "end": 25.453811
+  },
+  {
+   "word": "So",
+   "start": 26.042645,
+   "end": 26.21552
+  },
+  {
+   "word": "scientists",
+   "start": 26.228812,
+   "end": 26.893707000000003
+  },
+  {
+   "word": "tried",
+   "start": 26.907,
+   "end": 27.266041
+  },
+  {
+   "word": "something",
+   "start": 27.266041,
+   "end": 27.611791
+  },
+  {
+   "word": "strange.",
+   "start": 27.611791,
+   "end": 28.36977
+  },
+  {
+   "word": "For",
+   "start": 28.991104,
+   "end": 29.28277
+  },
+  {
+   "word": "three",
+   "start": 29.296666,
+   "end": 29.616103
+  },
+  {
+   "word": "weeks,",
+   "start": 29.616104,
+   "end": 30.227208
+  },
+  {
+   "word": "volunteers",
+   "start": 30.324437,
+   "end": 31.171666
+  },
+  {
+   "word": "took",
+   "start": 31.185541,
+   "end": 31.491103
+  },
+  {
+   "word": "either",
+   "start": 31.560541,
+   "end": 31.866103
+  },
+  {
+   "word": "an",
+   "start": 31.866104,
+   "end": 31.963333
+  },
+  {
+   "word": "ordinary",
+   "start": 31.977208,
+   "end": 32.491103
+  },
+  {
+   "word": "painkiller",
+   "start": 32.491104,
+   "end": 33.379999
+  },
+  {
+   "word": "or",
+   "start": 33.491104,
+   "end": 33.65777
+  },
+  {
+   "word": "a",
+   "start": 33.6577699,
+   "end": 33.7133319
+  },
+  {
+   "word": "sugar",
+   "start": 33.727208,
+   "end": 34.143874
+  },
+  {
+   "word": "pill,",
+   "start": 34.143875,
+   "end": 34.560541
+  },
+  {
+   "word": "every",
+   "start": 35.088333,
+   "end": 35.379999
+  },
+  {
+   "word": "single",
+   "start": 35.393875,
+   "end": 35.713312
+  },
+  {
+   "word": "day.",
+   "start": 35.713333,
+   "end": 36.116102999999995
+  },
+  {
+   "word": "The",
+   "start": 36.722541,
+   "end": 36.783228
+  },
+  {
+   "word": "painkiller",
+   "start": 36.783229,
+   "end": 37.280791
+  },
+  {
+   "word": "group",
+   "start": 37.280812,
+   "end": 37.596353
+  },
+  {
+   "word": "reported",
+   "start": 37.705562,
+   "end": 38.215270000000004
+  },
+  {
+   "word": "fewer",
+   "start": 38.2273949,
+   "end": 38.6400199
+  },
+  {
+   "word": "hurt",
+   "start": 38.6400199,
+   "end": 38.9191449
+  },
+  {
+   "word": "feelings.",
+   "start": 38.9191449,
+   "end": 39.5866239
+  },
+  {
+   "word": "And",
+   "start": 39.974979,
+   "end": 40.059937
+  },
+  {
+   "word": "when",
+   "start": 40.072062,
+   "end": 40.169145
+  },
+  {
+   "word": "they",
+   "start": 40.1691449,
+   "end": 40.2541029
+  },
+  {
+   "word": "were",
+   "start": 40.254104,
+   "end": 40.363333
+  },
+  {
+   "word": "left",
+   "start": 40.363333,
+   "end": 40.690999
+  },
+  {
+   "word": "out,",
+   "start": 40.691,
+   "end": 41.006541000000006
+  },
+  {
+   "word": "their",
+   "start": 41.2735199,
+   "end": 41.431289899999996
+  },
+  {
+   "word": "pain",
+   "start": 41.443416,
+   "end": 41.795353
+  },
+  {
+   "word": "region",
+   "start": 41.8075,
+   "end": 42.207978999999995
+  },
+  {
+   "word": "was",
+   "start": 42.207979,
+   "end": 42.329333
+  },
+  {
+   "word": "calmer",
+   "start": 42.329354,
+   "end": 42.669166000000004
+  },
+  {
+   "word": "too.",
+   "start": 42.681291,
+   "end": 43.069645
+  },
+  {
+   "word": "Please",
+   "start": 43.602937,
+   "end": 43.785228
+  },
+  {
+   "word": "don't",
+   "start": 43.79825,
+   "end": 43.980541
+  },
+  {
+   "word": "take",
+   "start": 43.993562,
+   "end": 44.227937
+  },
+  {
+   "word": "that",
+   "start": 44.227937,
+   "end": 44.397206999999995
+  },
+  {
+   "word": "as",
+   "start": 44.397208,
+   "end": 44.501374
+  },
+  {
+   "word": "advice.",
+   "start": 44.501375,
+   "end": 45.152416
+  },
+  {
+   "word": "But",
+   "start": 45.556062,
+   "end": 45.608145
+  },
+  {
+   "word": "it",
+   "start": 45.6081449,
+   "end": 45.6732489
+  },
+  {
+   "word": "shows",
+   "start": 45.67325,
+   "end": 45.99877
+  },
+  {
+   "word": "how",
+   "start": 46.011791,
+   "end": 46.233145
+  },
+  {
+   "word": "literal",
+   "start": 46.246166,
+   "end": 46.701895
+  },
+  {
+   "word": "this",
+   "start": 46.7018949,
+   "end": 46.9232489
+  },
+  {
+   "word": "is.",
+   "start": 46.92325,
+   "end": 47.326895
+  },
+  {
+   "word": "To",
+   "start": 47.898083,
+   "end": 47.979603
+  },
+  {
+   "word": "your",
+   "start": 47.979604,
+   "end": 48.142645
+  },
+  {
+   "word": "brain,",
+   "start": 48.1426449,
+   "end": 48.6453529
+  },
+  {
+   "word": "being",
+   "start": 48.944291,
+   "end": 49.21602
+  },
+  {
+   "word": "ignored",
+   "start": 49.229604,
+   "end": 49.895374000000004
+  },
+  {
+   "word": "isn't",
+   "start": 50.167104,
+   "end": 50.438833
+  },
+  {
+   "word": "drama.",
+   "start": 50.438854,
+   "end": 51.023083
+  },
+  {
+   "word": "It's",
+   "start": 51.457875,
+   "end": 51.566562000000005
+  },
+  {
+   "word": "pain.",
+   "start": 51.566562,
+   "end": 52.014936999999996
+  }
+ ]
+}

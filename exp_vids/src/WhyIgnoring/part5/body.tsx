@@ -105,17 +105,17 @@ const Campfire: React.FC<{ readonly now: number }> = ({ now }) => {
   const blink = Math.floor(now * 4) % 3;
   return (
     <Savanna night={1}>
-      <TribeMan x={FIRE_SPOT.x + 380} y={905} scale={1.2} facing={1} expression="happy" />
-      <TribeWoman x={FIRE_SPOT.x + 200} y={905} scale={1.2} facing={-1} expression="happy" />
-      <TribeMan2 x={FIRE_SPOT.x + 560} y={905} scale={1.2} facing={-1} expression="grin" />
-      <Maya x={FIRE_SPOT.x - 200} y={905} scale={1.2} stoneAge facing={1} expression="happy" />
+      <TribeMan x={FIRE_SPOT.x + 560} y={905} scale={1.2} facing={1} expression="happy" />
+      <TribeWoman x={FIRE_SPOT.x + 380} y={905} scale={1.2} facing={-1} expression="happy" />
+      <TribeMan2 x={FIRE_SPOT.x + 740} y={905} scale={1.2} facing={-1} expression="grin" />
+      <Maya x={FIRE_SPOT.x + 200} y={905} scale={1.2} stoneAge facing={1} expression="happy" />
       <Card x={FIRE_SPOT.x - 60} y={250} w={460} h={100} s={stone * cardsOut}>
         <Txt y={16} t="STONE-AGE BRAIN" size={42} />
       </Card>
       <Card x={FIRE_SPOT.x + 460} y={250} w={460} h={100} s={receipts * cardsOut}>
         <Txt y={16} t="READ RECEIPTS" size={42} c={PAL.blue} />
       </Card>
-      <BigPhone x={FIRE_SPOT.x + 820} y={430} s={phone * 0.75}>
+      <BigPhone x={FIRE_SPOT.x + 960} y={430} s={phone * 0.75}>
         <rect x={-110} y={-120} width={180} height={60} rx={22} fill={PAL.coral} />
         <Txt x={-20} y={-80} t="hey :)" size={34} c={PAL.paper} hand />
         {dotsOn && (

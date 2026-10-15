@@ -1,0 +1,681 @@
+{
+ "engine": "azure",
+ "text": "[tense curiosity] Why does silence hurt you more than a fight? It attacks 4 needs at once. But what does it cost you?\n[wry humor] When someone yells at you, it feels awful. But they're still looking at you. You still matter enough to fight with.\n[calm wonder] A fight has a start, a peak, and an end.\n[quiet intensity] Silence has none of that. So your brain fills the gap with the worst story it can find.\n[dramatic] It hits belonging, self-esteem, control, and the feeling that you matter, all at once.\n[thoughtful reflection] A broken bone heals and the pain fades. A silence can loop for days, weeks, even months.\n[confident] If you're the one who needs space, the fix is one sentence.\n[warm encouragement] \"I need an hour to cool down. Then let's talk.\"\n[confident] That's a pause with a promise. Silence without one is a weapon.",
+ "words": [
+  {
+   "word": "Why",
+   "start": 0.097,
+   "end": 0.218
+  },
+  {
+   "word": "does",
+   "start": 0.218,
+   "end": 0.34
+  },
+  {
+   "word": "silence",
+   "start": 0.352,
+   "end": 0.874
+  },
+  {
+   "word": "hurt",
+   "start": 0.874,
+   "end": 1.104
+  },
+  {
+   "word": "you",
+   "start": 1.117,
+   "end": 1.238
+  },
+  {
+   "word": "more",
+   "start": 1.25,
+   "end": 1.59
+  },
+  {
+   "word": "than",
+   "start": 1.602,
+   "end": 1.675
+  },
+  {
+   "word": "a",
+   "start": 1.675,
+   "end": 1.711
+  },
+  {
+   "word": "fight?",
+   "start": 1.723,
+   "end": 2.148
+  },
+  {
+   "word": "It",
+   "start": 2.298,
+   "end": 2.359
+  },
+  {
+   "word": "attacks",
+   "start": 2.359,
+   "end": 2.783
+  },
+  {
+   "word": "4",
+   "start": 2.796,
+   "end": 3.063
+  },
+  {
+   "word": "needs",
+   "start": 3.063,
+   "end": 3.281
+  },
+  {
+   "word": "at",
+   "start": 3.281,
+   "end": 3.342
+  },
+  {
+   "word": "once.",
+   "start": 3.354,
+   "end": 3.851
+  },
+  {
+   "word": "But",
+   "start": 4.001,
+   "end": 4.074
+  },
+  {
+   "word": "what",
+   "start": 4.074,
+   "end": 4.147
+  },
+  {
+   "word": "does",
+   "start": 4.147,
+   "end": 4.244
+  },
+  {
+   "word": "it",
+   "start": 4.256,
+   "end": 4.329
+  },
+  {
+   "word": "cost",
+   "start": 4.341,
+   "end": 4.681
+  },
+  {
+   "word": "you?",
+   "start": 4.681,
+   "end": 4.899
+  },
+  {
+   "word": "When",
+   "start": 5.049,
+   "end": 5.115
+  },
+  {
+   "word": "someone",
+   "start": 5.115,
+   "end": 5.349
+  },
+  {
+   "word": "yells",
+   "start": 5.349,
+   "end": 5.674
+  },
+  {
+   "word": "at",
+   "start": 5.687,
+   "end": 5.779
+  },
+  {
+   "word": "you,",
+   "start": 5.779,
+   "end": 6.013
+  },
+  {
+   "word": "it",
+   "start": 6.163,
+   "end": 6.267
+  },
+  {
+   "word": "feels",
+   "start": 6.28,
+   "end": 6.697
+  },
+  {
+   "word": "awful.",
+   "start": 6.71,
+   "end": 7.322
+  },
+  {
+   "word": "But",
+   "start": 7.472,
+   "end": 7.537
+  },
+  {
+   "word": "they're",
+   "start": 7.55,
+   "end": 7.641
+  },
+  {
+   "word": "still",
+   "start": 7.641,
+   "end": 7.902
+  },
+  {
+   "word": "looking",
+   "start": 7.902,
+   "end": 8.201
+  },
+  {
+   "word": "at",
+   "start": 8.201,
+   "end": 8.331
+  },
+  {
+   "word": "you.",
+   "start": 8.344,
+   "end": 8.592
+  },
+  {
+   "word": "You",
+   "start": 8.742,
+   "end": 8.82
+  },
+  {
+   "word": "still",
+   "start": 8.82,
+   "end": 9.093
+  },
+  {
+   "word": "matter",
+   "start": 9.106,
+   "end": 9.484
+  },
+  {
+   "word": "enough",
+   "start": 9.484,
+   "end": 9.783
+  },
+  {
+   "word": "to",
+   "start": 9.783,
+   "end": 9.861
+  },
+  {
+   "word": "fight",
+   "start": 9.874,
+   "end": 10.226
+  },
+  {
+   "word": "with.",
+   "start": 10.239,
+   "end": 10.591
+  },
+  {
+   "word": "A",
+   "start": 10.741,
+   "end": 10.796
+  },
+  {
+   "word": "fight",
+   "start": 10.796,
+   "end": 11.074
+  },
+  {
+   "word": "has",
+   "start": 11.088,
+   "end": 11.282
+  },
+  {
+   "word": "a",
+   "start": 11.282,
+   "end": 11.338
+  },
+  {
+   "word": "start,",
+   "start": 11.338,
+   "end": 11.81
+  },
+  {
+   "word": "a",
+   "start": 11.96,
+   "end": 12.029
+  },
+  {
+   "word": "peak,",
+   "start": 12.043,
+   "end": 12.571
+  },
+  {
+   "word": "and",
+   "start": 12.721,
+   "end": 12.832
+  },
+  {
+   "word": "an",
+   "start": 12.832,
+   "end": 12.916
+  },
+  {
+   "word": "end.",
+   "start": 12.916,
+   "end": 13.318
+  },
+  {
+   "word": "Silence",
+   "start": 13.468,
+   "end": 13.89
+  },
+  {
+   "word": "has",
+   "start": 13.903,
+   "end": 14.08
+  },
+  {
+   "word": "none",
+   "start": 14.08,
+   "end": 14.365
+  },
+  {
+   "word": "of",
+   "start": 14.365,
+   "end": 14.447
+  },
+  {
+   "word": "that.",
+   "start": 14.46,
+   "end": 14.813
+  },
+  {
+   "word": "So",
+   "start": 14.963,
+   "end": 15.059
+  },
+  {
+   "word": "your",
+   "start": 15.059,
+   "end": 15.167
+  },
+  {
+   "word": "brain",
+   "start": 15.167,
+   "end": 15.684
+  },
+  {
+   "word": "fills",
+   "start": 15.684,
+   "end": 15.955
+  },
+  {
+   "word": "the",
+   "start": 15.955,
+   "end": 16.05
+  },
+  {
+   "word": "gap",
+   "start": 16.064,
+   "end": 16.458
+  },
+  {
+   "word": "with",
+   "start": 16.458,
+   "end": 16.553
+  },
+  {
+   "word": "the",
+   "start": 16.553,
+   "end": 16.662
+  },
+  {
+   "word": "worst",
+   "start": 16.662,
+   "end": 17.029
+  },
+  {
+   "word": "story",
+   "start": 17.029,
+   "end": 17.504
+  },
+  {
+   "word": "it",
+   "start": 17.518,
+   "end": 17.599
+  },
+  {
+   "word": "can",
+   "start": 17.599,
+   "end": 17.708
+  },
+  {
+   "word": "find.",
+   "start": 17.708,
+   "end": 18.238
+  },
+  {
+   "word": "It",
+   "start": 18.388,
+   "end": 18.454
+  },
+  {
+   "word": "hits",
+   "start": 18.454,
+   "end": 18.667
+  },
+  {
+   "word": "belonging,",
+   "start": 18.667,
+   "end": 19.452
+  },
+  {
+   "word": "self-esteem,",
+   "start": 19.602,
+   "end": 20.679
+  },
+  {
+   "word": "control,",
+   "start": 20.829,
+   "end": 21.64
+  },
+  {
+   "word": "and",
+   "start": 21.79,
+   "end": 21.843
+  },
+  {
+   "word": "the",
+   "start": 21.843,
+   "end": 21.91
+  },
+  {
+   "word": "feeling",
+   "start": 21.923,
+   "end": 22.349
+  },
+  {
+   "word": "that",
+   "start": 22.349,
+   "end": 22.455
+  },
+  {
+   "word": "you",
+   "start": 22.455,
+   "end": 22.548
+  },
+  {
+   "word": "matter,",
+   "start": 22.561,
+   "end": 23.146
+  },
+  {
+   "word": "all",
+   "start": 23.296,
+   "end": 23.496
+  },
+  {
+   "word": "at",
+   "start": 23.496,
+   "end": 23.576
+  },
+  {
+   "word": "once.",
+   "start": 23.576,
+   "end": 24.134
+  },
+  {
+   "word": "A",
+   "start": 24.284,
+   "end": 24.325
+  },
+  {
+   "word": "broken",
+   "start": 24.325,
+   "end": 24.733
+  },
+  {
+   "word": "bone",
+   "start": 24.746,
+   "end": 25.031
+  },
+  {
+   "word": "heals",
+   "start": 25.031,
+   "end": 25.711
+  },
+  {
+   "word": "and",
+   "start": 25.806,
+   "end": 25.887
+  },
+  {
+   "word": "the",
+   "start": 25.887,
+   "end": 25.969
+  },
+  {
+   "word": "pain",
+   "start": 25.969,
+   "end": 26.336
+  },
+  {
+   "word": "fades.",
+   "start": 26.336,
+   "end": 27.083
+  },
+  {
+   "word": "A",
+   "start": 27.233,
+   "end": 27.274
+  },
+  {
+   "word": "silence",
+   "start": 27.287,
+   "end": 27.749
+  },
+  {
+   "word": "can",
+   "start": 27.763,
+   "end": 27.953
+  },
+  {
+   "word": "loop",
+   "start": 27.967,
+   "end": 28.143
+  },
+  {
+   "word": "for",
+   "start": 28.143,
+   "end": 28.279
+  },
+  {
+   "word": "days,",
+   "start": 28.293,
+   "end": 28.836
+  },
+  {
+   "word": "weeks,",
+   "start": 28.986,
+   "end": 29.666
+  },
+  {
+   "word": "even",
+   "start": 29.816,
+   "end": 30.06
+  },
+  {
+   "word": "months.",
+   "start": 30.074,
+   "end": 30.644
+  },
+  {
+   "word": "If",
+   "start": 30.794,
+   "end": 30.882
+  },
+  {
+   "word": "you're",
+   "start": 30.894,
+   "end": 30.969
+  },
+  {
+   "word": "the",
+   "start": 30.969,
+   "end": 31.044
+  },
+  {
+   "word": "one",
+   "start": 31.057,
+   "end": 31.282
+  },
+  {
+   "word": "who",
+   "start": 31.282,
+   "end": 31.407
+  },
+  {
+   "word": "needs",
+   "start": 31.407,
+   "end": 31.644
+  },
+  {
+   "word": "space,",
+   "start": 31.644,
+   "end": 32.357
+  },
+  {
+   "word": "the",
+   "start": 32.507,
+   "end": 32.619
+  },
+  {
+   "word": "fix",
+   "start": 32.632,
+   "end": 33.194
+  },
+  {
+   "word": "is",
+   "start": 33.344,
+   "end": 33.482
+  },
+  {
+   "word": "one",
+   "start": 33.482,
+   "end": 33.807
+  },
+  {
+   "word": "sentence.\"",
+   "start": 33.807,
+   "end": 34.457
+  },
+  {
+   "word": "I",
+   "start": 34.607,
+   "end": 34.698
+  },
+  {
+   "word": "need",
+   "start": 34.698,
+   "end": 34.867
+  },
+  {
+   "word": "an",
+   "start": 34.867,
+   "end": 34.946
+  },
+  {
+   "word": "hour",
+   "start": 34.946,
+   "end": 35.206
+  },
+  {
+   "word": "to",
+   "start": 35.219,
+   "end": 35.284
+  },
+  {
+   "word": "cool",
+   "start": 35.297,
+   "end": 35.571
+  },
+  {
+   "word": "down.",
+   "start": 35.571,
+   "end": 35.974
+  },
+  {
+   "word": "Then",
+   "start": 36.124,
+   "end": 36.254
+  },
+  {
+   "word": "let's",
+   "start": 36.267,
+   "end": 36.437
+  },
+  {
+   "word": "talk.\"",
+   "start": 36.437,
+   "end": 36.853
+  },
+  {
+   "word": "That's",
+   "start": 37.003,
+   "end": 37.128
+  },
+  {
+   "word": "a",
+   "start": 37.128,
+   "end": 37.191
+  },
+  {
+   "word": "pause",
+   "start": 37.203,
+   "end": 37.616
+  },
+  {
+   "word": "with",
+   "start": 37.616,
+   "end": 37.741
+  },
+  {
+   "word": "a",
+   "start": 37.741,
+   "end": 37.778
+  },
+  {
+   "word": "promise.",
+   "start": 37.778,
+   "end": 38.428
+  },
+  {
+   "word": "Silence",
+   "start": 38.578,
+   "end": 39.166
+  },
+  {
+   "word": "without",
+   "start": 39.178,
+   "end": 39.703
+  },
+  {
+   "word": "one",
+   "start": 39.716,
+   "end": 40.116
+  },
+  {
+   "word": "is",
+   "start": 40.266,
+   "end": 40.366
+  },
+  {
+   "word": "a",
+   "start": 40.366,
+   "end": 40.428
+  },
+  {
+   "word": "weapon.",
+   "start": 40.428,
+   "end": 40.828
+  }
+ ]
+}

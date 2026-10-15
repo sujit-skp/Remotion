@@ -1280,6 +1280,36 @@ def s_poison_smoke(L):
     return hp(reverb(out, 2.5, 0.3))
 
 
+def s_owl(L):
+    """A friendly owl far away: "hoo… hoo-hoo", soft breathy low tones with a gentle downward glide."""
+    f0 = rng.uniform(360, 410)
+    notes = [(0.0, 0.42), (0.62, 0.22), (0.9, 0.55)]  # (start, length) of each hoot
+    out = np.zeros(int(2.2 * SR))
+    for st, ln in notes:
+        tt = t(ln)
+        glide = f0 * (1.04 - 0.08 * tt / ln)
+        ph = 2 * np.pi * np.cumsum(glide) / SR
+        tone = np.sin(ph) + 0.18 * np.sin(2 * ph) + 0.06 * np.sin(3 * ph)
+        env = np.minimum(1, tt / 0.06) * np.minimum(1, (ln - tt) / 0.12) ** 1.3
+        breath = shaped_noise(ln, 1.2) * 0.12
+        i = int(st * SR)
+        out[i : i + len(tt)] += (tone + breath) * env
+    return reverb(pan(out, -0.2), 1.8, 0.35)
+
+
+def s_crunch(L):
+    """One crunchy footstep in dry autumn leaves: a cluster of tiny crackles over ~0.25 s."""
+    ln = 0.32
+    out = np.zeros(int(ln * SR))
+    for _ in range(int(rng.uniform(28, 40))):
+        st = int(rng.uniform(0, 0.22) * SR)
+        n = int(rng.uniform(0.003, 0.012) * SR)
+        burst = noise(n) * env_ad(n, 0.0005, rng.uniform(0.002, 0.006)) * rng.uniform(0.3, 1.0)
+        out[st : st + n] += burst
+    out = out * np.minimum(1, (ln - t(ln)) / 0.08)
+    return reverb(pan(out, rng.uniform(-0.3, 0.3)), 0.6, 0.12)
+
+
 # name: (function, category folder in exp_vids, library peak dBFS, description)
 SOUNDS = {
     "pop": (lambda L: s_pop(L), "01-ui-motion", -30.5, "bubbly pop for pop-ins"),
@@ -1312,6 +1342,8 @@ SOUNDS = {
     "siren": (s_siren, "03-impacts-tension", -32.0, "alarm siren wail (length)"),
     "flies": (s_flies, "08-nature-animals", -36.0, "buzzing flies circling (length)"),
     "rumble": (s_rumble, "03-impacts-tension", -30.0, "low earth rumble (length)"),
+    "crunch": (s_crunch, "06-everyday-objects", -22.0, "crunchy step in dry autumn leaves"),
+    "owl": (s_owl, "08-nature-animals", -24.0, "a friendly owl far away: hoo... hoo-hoo"),
     "meow": (s_meow, "08-nature-animals", -30.0, "kitten meow, each variant different (length)"),
     "purr": (s_purr, "08-nature-animals", -34.0, "contented cat purr (length)"),
     "rain": (s_rain, "08-nature-animals", -34.0, "steady rain ambience (length)"),
