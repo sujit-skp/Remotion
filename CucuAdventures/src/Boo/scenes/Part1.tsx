@@ -334,7 +334,7 @@ const ShotE: React.FC<{ t: number }> = ({ t }) => {
           <GhostWindmill x={MILL.x} y={MILL.y} s={MILL.s} spin={millSpin(t)} t={t} />
           {/* Boo, small, peeking from the round attic window */}
           {peek > 0 && at(WIN[0], WIN[1] + 20 + (1 - peek) * 26, <Boo t={t} s={0.2} mood="scared" scared={0.5} look={[0.4, 0.8]} wave={0} />)}
-          {ghosts.filter((g) => g.s >= 0.3).map((g) => <g key={g.k} opacity={g.o}>{at(g.x, g.y, <AtticGhost t={t} s={g.s} kind={g.k} tilt={g.tilt} mood={sayIdx >= 0 && t < L(7).end + 0.3 ? "laugh" : "happy"} arms={sayIdx >= 0 ? "up" : "wave"} face={g.k === 1 ? -1 : 1} />)}</g>)}
+          {ghosts.filter((g) => g.s >= 0.3).map((g) => <g key={g.k} opacity={g.o}>{at(g.x, g.y, <AtticGhost t={t} s={g.s} kind={g.k} tilt={g.tilt} talk={talk(["GHOST ONE", "GHOST TWO", "GHOST THREE"][g.k], t)} mood={sayIdx >= 0 && t < L(7).end + 0.3 ? "laugh" : "happy"} arms={sayIdx >= 0 ? "up" : "wave"} face={g.k === 1 ? -1 : 1} />)}</g>)}
         </g>
       }
       screen={

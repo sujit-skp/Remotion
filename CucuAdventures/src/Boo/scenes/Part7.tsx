@@ -38,8 +38,8 @@ const booAt = (t: number): [number, number] => {
   const tx = tobyX(t);
   const over = ease(ramp(t, W(77, "floated") - 0.2, W(77, "stream") + 0.4));
   const down = ease(ramp(t, W(79, "hug") - 0.6, W(79, "hug")));
-  const bx = mix(tx - 130, HIC[0] + 120, over);
-  const by = mix(915, 760, over) + down * 120;
+  const bx = mix(tx - 130, HIC[0] + 120, over) + down * 75;
+  const by = mix(915, 760, over) + down * 140;
   return [bx, by + Math.sin(t * 2.4) * 6];
 };
 
@@ -82,8 +82,8 @@ const Scene5: React.FC<{ t: number }> = ({ t }) => {
     [L(80).start + 0.3, 900, 840, 1.55],
     [L(82).end, 900, 840, 1.55],
     [gust, 900, 700, 1.05],
-    [W(83, "Windmill") - 0.3, 700, 300, 1.0],
-    [S6, 700, 300, 1.0],
+    [W(83, "Windmill") - 0.3, 760, 520, 1.0],
+    [S6, 760, 520, 1.0],
   ]);
   return (
     <Shot
@@ -118,9 +118,9 @@ const Scene5: React.FC<{ t: number }> = ({ t }) => {
           {lit > 0 && (
             <g opacity={lit}>
               {lift > 0.5 && at(HIC[0] + 10, HIC[1] - hicJump * 14 - hug * 10, <Hedgehog t={t} s={0.95} face={1} mood={t > L(78).start ? "laugh" : "scared"} talk={talk("HICCUP", t)} hic={hicJump} />)}
-              {unhook < 1 && at(mix(HIC[0] + 46, HIC[0] + 150, unhook), mix(HIC[1] - 40, BRIDGE[1] + 6, unhook), <g transform={`rotate(${mix(-28, 0, unhook)})`}><TreatKettle t={t} s={0.3} /></g>)}
-              {unhook >= 1 && at(HIC[0] + 160, BRIDGE[1] + 8, <TreatKettle t={t} s={0.3} />)}
-              {lift < 1 && at(HIC[0], HIC[1], <HatTent t={t} s={0.62} lift={lift} />)}
+              {unhook < 1 && at(mix(HIC[0] - 40, HIC[0] - 130, unhook), mix(HIC[1] - 78, BRIDGE[1] + 10, unhook), <g transform={`rotate(${mix(24, 0, unhook)})`}><TreatKettle t={t} s={0.3} /></g>)}
+              {unhook >= 1 && at(HIC[0] - 130, BRIDGE[1] + 10, <TreatKettle t={t} s={0.3} />)}
+              {lift < 1 && at(HIC[0], HIC[1], <HatTent t={t} s={0.62} lift={lift} talk={talk("HICCUP", t)} />)}
               {lift >= 1 && at(HIC[0] - 230, BRIDGE[1] + 34, <PirateHat s={0.4} />)}
             </g>
           )}
@@ -149,7 +149,7 @@ const Scene5: React.FC<{ t: number }> = ({ t }) => {
           </g>
           {at(t > L(82).start - 0.5 ? bx + 110 : tx - 250, (t > L(82).start - 0.5 ? by - 160 : 760) + Math.sin(t * 6) * 10, <Flicker t={t} s={0.55} face={-1} talk={talk("FLICKER", t)} mood={talk("FLICKER", t) > 0 ? "smile" : "happy"} />)}
           {/* the gust over the treetops */}
-          {bump(t, gust - 0.6, gust + 1.4) > 0 && Array.from({ length: 6 }, (_, i) => {
+          {t > gust - 0.6 && t < gust + 1.4 && Array.from({ length: 6 }, (_, i) => {
             const u = ramp(t, gust - 0.6 + i * 0.08, gust + 1.2 + i * 0.08);
             const x = 2200 - u * 2800;
             return <path key={i} d={`M ${x} ${300 + i * 70} q 90 -26 180 0 q 90 26 180 0`} fill="none" stroke="#ffffff" strokeWidth={6} strokeLinecap="round" opacity={0.5 * Math.sin(u * Math.PI)} />;

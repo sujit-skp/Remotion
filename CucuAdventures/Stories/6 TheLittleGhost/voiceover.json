@@ -1,59 +1,59 @@
 {
- "duration": 1052.96,
+ "duration": 1053.09,
  "sections": [
   {
    "n": 1,
-   "title": "1. The Hook   (0:00–0:30)",
+   "title": "1. The Hook   (0:00–0:28)",
    "start": 0,
    "end": 28.15
   },
   {
    "n": 2,
-   "title": "2. The Ghost Who Needed a Nightlight   (0:30–2:55)",
+   "title": "2. The Ghost Who Needed a Nightlight   (0:28–3:16)",
    "start": 28.15,
    "end": 196.022
   },
   {
    "n": 3,
-   "title": "3. The Great Costume Wind   (2:55–5:20)",
+   "title": "3. The Great Costume Wind   (3:16–5:57)",
    "start": 196.022,
    "end": 357.125
   },
   {
    "n": 4,
-   "title": "4. The Shadow in the Ticklish Trees   (5:20–8:00)",
+   "title": "4. The Shadow in the Ticklish Trees   (5:57–8:47)",
    "start": 357.125,
    "end": 527.799
   },
   {
    "n": 5,
-   "title": "5. The Pirate Monster on the Bridge   (8:00–10:15)",
+   "title": "5. The Pirate Monster on the Bridge   (8:47–11:11)",
    "start": 527.799,
    "end": 671.91
   },
   {
    "n": 6,
-   "title": "6. The Witch Hat on Windmill Hill   (10:15–12:15)",
+   "title": "6. The Witch Hat on Windmill Hill   (11:11–14:04)",
    "start": 671.91,
    "end": 844.124
   },
   {
    "n": 7,
-   "title": "7. The Trick-or-Treat Starlight Parade   (12:15–14:10)",
+   "title": "7. The Trick-or-Treat Starlight Parade   (14:04–16:16)",
    "start": 844.124,
    "end": 976.975
   },
   {
    "n": 8,
-   "title": "8. Boo's Little Nightlight   (14:10–15:05)",
+   "title": "8. Boo's Little Nightlight   (16:16–17:14)",
    "start": 976.975,
    "end": 1034.199
   },
   {
    "n": 9,
-   "title": "9. Goodbye   (15:05–15:20)",
+   "title": "9. Goodbye   (17:14–17:33)",
    "start": 1034.199,
-   "end": 1052.96
+   "end": 1053.09
   }
  ],
  "lines": [
@@ -13510,7 +13510,7 @@
    "style": "cheerful",
    "text": "Thank you for helping Little Boo shine in the dark! If you loved Boo and Toby, ask your grown-up to subscribe to Cucu Adventures for more magical stories. Happy Halloween, little friends!",
    "start": 1034.699,
-   "end": 1047.445,
+   "end": 1047.575,
    "words": [
     {
      "w": "Thank",
@@ -13605,72 +13605,67 @@
     {
      "w": "grown-up",
      "s": 1040.346,
-     "e": 1040.815
+     "e": 1040.828
     },
     {
      "w": "to",
-     "s": 1040.828,
-     "e": 1040.919
+     "s": 1040.841,
+     "e": 1040.932
     },
     {
      "w": "subscribe",
-     "s": 1040.932,
-     "e": 1041.557
+     "s": 1040.945,
+     "e": 1041.596
     },
     {
      "w": "to",
-     "s": 1041.57,
-     "e": 1041.687
+     "s": 1041.609,
+     "e": 1041.726
     },
     {
-     "w": "Cucu",
-     "s": 1041.7,
-     "e": 1042.13
-    },
-    {
-     "w": "Adventures",
-     "s": 1042.143,
-     "e": 1042.768
+     "w": "Cucu Adventures",
+     "s": 1041.739,
+     "e": 1042.885
     },
     {
      "w": "for",
-     "s": 1042.781,
-     "e": 1042.898
+     "s": 1042.898,
+     "e": 1043.028
     },
     {
      "w": "more",
-     "s": 1042.911,
-     "e": 1043.132
+     "s": 1043.041,
+     "e": 1043.25
     },
     {
      "w": "magical",
-     "s": 1043.145,
-     "e": 1043.64
+     "s": 1043.263,
+     "e": 1043.77
     },
     {
      "w": "stories.",
-     "s": 1043.653,
-     "e": 1044.33
+     "s": 1043.783,
+     "e": 1044.46
     },
     {
      "w": "Happy",
-     "s": 1045.229,
-     "e": 1045.645
+     "s": 1045.359,
+     "e": 1045.776
     },
     {
      "w": "Halloween,",
-     "s": 1045.658,
-     "e": 1046.27
+     "s": 1045.789,
+     "e": 1046.401
     },
     {
      "w": "little",
-     "s": 1046.479,
-     "e": 1046.739
+     "s": 1046.609,
+     "e": 1046.869
     },
     {
      "w": "friends!",
-     "s": 1046.752,
-     "e": 1047.403
+     "s": 1046.882,
+     "e": 1047.533
     }
    ]
   },
@@ -13680,23 +13675,23 @@
    "speaker": "BOO",
    "style": "cheerful",
    "text": "Happy Halloween! Boo!",
-   "start": 1047.805,
-   "end": 1050.56,
+   "start": 1047.935,
+   "end": 1050.69,
    "words": [
     {
      "w": "Happy",
-     "s": 1047.805,
-     "e": 1048.173
+     "s": 1047.935,
+     "e": 1048.303
     },
     {
      "w": "Halloween!",
-     "s": 1048.186,
-     "e": 1048.951
+     "s": 1048.316,
+     "e": 1049.081
     },
     {
      "w": "Boo!",
-     "s": 1049.844,
-     "e": 1050.545
+     "s": 1049.974,
+     "e": 1050.676
     }
    ]
   }

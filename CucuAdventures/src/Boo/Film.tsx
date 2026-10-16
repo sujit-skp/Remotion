@@ -6,6 +6,9 @@ import { PART2_CUES, PART2_SHOTS } from "./scenes/Part2";
 import { PART3_CUES, PART3_SHOTS } from "./scenes/Part3";
 import { PART5_CUES, PART5_SHOTS } from "./scenes/Part5";
 import { PART7_CUES, PART7_SHOTS } from "./scenes/Part7";
+import { PART8_CUES, PART8_SHOTS } from "./scenes/Part8";
+import { PART10_CUES, PART10_SHOTS } from "./scenes/Part10";
+import { PART11_CUES, PART11_SHOTS } from "./scenes/Part11";
 import { clamp01, ease, ramp } from "./theme";
 import { FPS, LINES, S, SECTIONS, VO_DURATION } from "./timing";
 
@@ -15,8 +18,8 @@ import { FPS, LINES, S, SECTIONS, VO_DURATION } from "./timing";
 // Built and rendered in parts (Boo-Part1 …); the whole film is Boo. Same film machinery as episode 1 (src/Pumpkin/Film.tsx).
 
 type ShotC = React.FC<{ t: number }>;
-const SHOTS: [number, ShotC][] = [...PART1_SHOTS, ...PART2_SHOTS, ...PART3_SHOTS, ...PART5_SHOTS, ...PART7_SHOTS];
-const CUES: Cue[] = [...PART1_CUES, ...PART2_CUES, ...PART3_CUES, ...PART5_CUES, ...PART7_CUES];
+const SHOTS: [number, ShotC][] = [...PART1_SHOTS, ...PART2_SHOTS, ...PART3_SHOTS, ...PART5_SHOTS, ...PART7_SHOTS, ...PART8_SHOTS, ...PART10_SHOTS, ...PART11_SHOTS];
+const CUES: Cue[] = [...PART1_CUES, ...PART2_CUES, ...PART3_CUES, ...PART5_CUES, ...PART7_CUES, ...PART8_CUES, ...PART10_CUES, ...PART11_CUES];
 
 const XF = 0.4; // crossfade between shots inside a section
 // The film's ending (house rule from 2026-10-15): after Boo's "Happy Halloween! Boo!" the picture fades to black

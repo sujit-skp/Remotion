@@ -96,7 +96,8 @@ const Scene4: React.FC<{ t: number }> = ({ t }) => {
   const tickPop = clamp01(ramp(t, shine + 0.4, shine + 0.9));
   const shake = Math.max(bump(t, L(55).start, L(55).start + 2.4), bump(t, W(55, "Heeheehee", 1) - 0.2, L(55).end + 0.3), bump(t, W(59, "shook") - 0.1, W(59, "down") + 0.6) * 1.3, bump(t, W(58, "Ah"), W(58, "ah") + 0.8) * 0.4);
   const bs = booState(t);
-  const capeOnBranch = !bs.holding;
+  // the cape is on Tickles' branch only until Boo untangles it (it never goes back)
+  const capeOnBranch = t < W(57, "untangled") + 0.3;
   const leafHat = t > W(59, "head") - 0.1 && t < S5 + 0.4;
   const leafCheek = t > W(59, "cheek") - 0.1 && t < W(60, "achooboo");
   const leafNose = t > W(59, "nose") - 0.1 && t < W(60, "achooboo");

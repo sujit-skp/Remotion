@@ -34,13 +34,27 @@ export const Eye: React.FC<{ x: number; y: number; r: number; open?: number; loo
 
 export const Mouth: React.FC<{ x: number; y: number; w: number; mood: Mood; talk?: number }> = ({ x, y, w, mood, talk = 0 }) => {
   const sw = Math.max(2.5, w * 0.09);
+  // While a character is speaking (talk > 0) the mouth always opens and closes with the words, whatever the mood,
+  // and wide enough to read at film size, so kids can see who is talking (user, Boo film 2026-10-16).
+  const talking = talk > 0.04;
+  if (talking && (mood === "scared" || mood === "wow")) return <ellipse cx={x} cy={y + w * 0.08} rx={w * 0.22} ry={w * (0.16 + talk * 0.36)} fill={P.mouth} {...ol(P.mouth, 1.6)} />;
+  if (talking) {
+    const o = 0.14 + talk * 0.55;
+    return (
+      <g>
+        <path d={`M ${x - w * 0.42} ${y - w * 0.05} Q ${x} ${y + w * (0.1 + o * 1.4)} ${x + w * 0.42} ${y - w * 0.05} Z`} fill={P.mouth} {...ol(P.mouth, 1.6)} />
+        <path d={`M ${x - w * 0.2} ${y + w * o * 0.55} Q ${x} ${y + w * o * 0.25} ${x + w * 0.2} ${y + w * o * 0.55} Q ${x} ${y + w * (0.05 + o * 0.75)} ${x - w * 0.2} ${y + w * o * 0.55}`} fill={P.tongue} />
+      </g>
+    );
+  }
   if (mood === "sad") return <path d={`M ${x - w * 0.4} ${y + w * 0.18} Q ${x} ${y - w * 0.12} ${x + w * 0.4} ${y + w * 0.18}`} fill="none" stroke={P.mouth} strokeWidth={sw} strokeLinecap="round" />;
   if (mood === "think" || mood === "sleep") return <path d={`M ${x - w * 0.22} ${y} Q ${x} ${y + w * 0.08} ${x + w * 0.22} ${y}`} fill="none" stroke={P.mouth} strokeWidth={sw} strokeLinecap="round" />;
   if (mood === "scared" || mood === "wow") {
     const o = 0.32 + talk * 0.15;
     return <ellipse cx={x} cy={y + w * 0.08} rx={w * 0.2} ry={w * o} fill={P.mouth} {...ol(P.mouth, 1.6)} />;
   }
-  const open = mood === "laugh" ? 0.5 : mood === "happy" ? 0.34 : talk * 0.3;
+  // only a laugh shows an open mouth when not speaking ("happy" listeners smile with closed mouths, so the speaker stands out)
+  const open = mood === "laugh" ? 0.5 : 0;
   if (open < 0.05) return <path d={`M ${x - w * 0.42} ${y - w * 0.04} Q ${x} ${y + w * 0.36} ${x + w * 0.42} ${y - w * 0.04}`} fill="none" stroke={P.mouth} strokeWidth={sw} strokeLinecap="round" />;
   return (
     <g>
@@ -280,10 +294,12 @@ export const Flicker: React.FC<{ t: number; s?: number; face?: 1 | -1; mood?: Mo
       {/* one eye (side-on), smile at the front */}
       <Eye x={30} y={-12} r={10} open={open} look={[0.6, 0]} happy={mood === "laugh"} />
       <ellipse cx={22} cy={4} rx={5} ry={3} fill={P.cheek} opacity={0.7} />
-      {mood === "wow" || mood === "scared" ? (
+      {talk > 0.04 ? (
+        <ellipse cx={39} cy={5} rx={7} ry={3 + talk * 8} fill={P.mouth} stroke={P.mouth} strokeWidth={1.6} />
+      ) : mood === "wow" || mood === "scared" ? (
         <ellipse cx={40} cy={4} rx={3.5} ry={5} fill={P.mouth} />
       ) : (
-        <path d={`M 32 2 Q 40 ${8 + talk * 6} 46 0`} fill={talk > 0.2 ? P.mouth : "none"} stroke={P.mouth} strokeWidth={2.4} strokeLinecap="round" />
+        <path d="M 32 2 Q 40 8 46 0" fill="none" stroke={P.mouth} strokeWidth={2.4} strokeLinecap="round" />
       )}
     </g>
   );
@@ -387,7 +403,7 @@ export const Mayor: React.FC<{ t: number; s?: number; mood?: Mood; talk?: number
         {[-1, 1].map((k) => (
           <path key={k} d={`M 0 -218 C ${k * 12} -226 ${k * 34} -224 ${k * 40} -212 C ${k * 46} -200 ${k * 30} -196 ${k * 30} -206 C ${k * 30} -212 ${k * 38} -212 ${k * 36} -206`} fill="none" stroke={P.stache} strokeWidth={9} strokeLinecap="round" />
         ))}
-        <Mouth x={0} y={-198} w={26} mood={mood} talk={talk} />
+        <Mouth x={0} y={-196} w={32} mood={mood} talk={talk} />
         {/* tall purple top hat; hatSpin (turns, Boo film): 0.5 = spun round backwards (the buckle ends up on the other side) */}
         <g transform="translate(0 -278)">
           <g transform={`translate(0 ${-Math.sin(Math.PI * Math.min(1, Math.max(0, hatSpin) * 2)) * 50}) scale(${Math.cos(2 * Math.PI * hatSpin)} 1)`}>
@@ -451,7 +467,7 @@ export const Kid: React.FC<{ t: number; s?: number; c: Costume; mood?: Mood; tal
         <Eye x={14} y={-150} r={8} open={open} happy={mood === "laugh"} />
         <ellipse cx={-25} cy={-136} rx={6} ry={3.5} fill={P.cheek} opacity={0.6} />
         <ellipse cx={25} cy={-136} rx={6} ry={3.5} fill={P.cheek} opacity={0.6} />
-        <Mouth x={0} y={-128} w={20} mood={mood} talk={talk} />
+        <Mouth x={0} y={-128} w={26} mood={mood} talk={talk} />
         {!noHat && c === "witch" && (
           <g transform="translate(0 -184)">
             <ellipse cx={0} cy={0} rx={56} ry={10} fill="#5a2fa8" {...ol("#5a2fa8")} />
@@ -504,7 +520,7 @@ export const Hedgehog: React.FC<{ t: number; s?: number; face?: 1 | -1; mood?: M
       <circle cx={84} cy={-36} r={8} fill={P.nose} {...ol(P.nose, 1.8)} />
       <Eye x={52} y={-52} r={9} open={open} look={[0.5, 0]} happy={mood === "laugh"} />
       <ellipse cx={46} cy={-32} rx={7} ry={4} fill={P.cheek} opacity={0.7} />
-      {mood === "scared" || mood === "wow" ? <ellipse cx={66} cy={-24} rx={5} ry={6} fill={P.mouth} /> : <path d={`M 58 -26 Q 66 ${-20 + talk * 5} 74 -27`} fill="none" stroke={P.mouth} strokeWidth={2.6} strokeLinecap="round" />}
+      {talk > 0.04 ? <ellipse cx={66} cy={-22} rx={7} ry={3 + talk * 9} fill={P.mouth} stroke={P.mouth} strokeWidth={1.6} /> : mood === "scared" || mood === "wow" ? <ellipse cx={66} cy={-24} rx={5} ry={6} fill={P.mouth} /> : <path d="M 58 -26 Q 66 -20 74 -27" fill="none" stroke={P.mouth} strokeWidth={2.6} strokeLinecap="round" />}
       <ellipse cx={30} cy={-80} rx={9} ry={12} fill={P.hogFace} {...ol(P.hogFace)} />
       {bow && <path d="M 4 -92 L 18 -84 L 4 -76 Z M 32 -92 L 18 -84 L 32 -76 Z" fill="#ff5c9a" {...ol("#ff5c9a", 1.8)} />}
       {cap && <path d="M -6 -84 Q 16 -112 42 -88 L 60 -84 L 40 -80 Q 16 -78 -6 -84 Z" fill="#3a7bff" {...ol("#3a7bff")} />}

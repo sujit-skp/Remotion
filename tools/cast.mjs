@@ -77,10 +77,28 @@ if (!process.argv.includes("--allow-sound-words")) {
 
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const pct = (n) => `${n >= 0 ? "+" : ""}${n}%`;
+// Pronunciations: words Azure says wrong, spoken as an alias while the subtitles keep the real spelling.
+// Built-in defaults (Azure says "Cucu" as "chuchu"), plus a story's own in cast.json: "say": { "Word": "how to say it" }.
+const SAY = { Cucu: "Koo koo", ...(cast.say ?? {}) };
+const sayAs = (text) => Object.entries(SAY).reduce((t, [word, alias]) => t.replace(new RegExp(`\\b${word}\\b`, "g"), `<sub alias="${alias}">${word}</sub>`), text);
+// Azure reports an alias as its spoken words plus a stray '">Word' token; merge them back into the real word for the timings
+const unAlias = (words) => {
+  const out = [];
+  for (const w of words) {
+    const m = /">([^<]*)$/.exec(w.word);
+    if (m) {
+      const alias = Object.entries(SAY).find(([word]) => m[1].startsWith(word));
+      const n = alias ? alias[1].split(/\s+/).length : 0;
+      const first = n ? out.splice(out.length - n, n)[0] : null;
+      out.push({ word: m[1], start: first ? first.start : w.start, end: w.end });
+    } else out.push(w);
+  }
+  return out;
+};
 const ssmlFor = (who, line) => {
   const v = cast.voices[who];
   const lang = v.voice.split("-").slice(0, 2).join("-");
-  const body = esc(line.text).replace(/\[\[([\d.]+)\]\]/g, (_, s) => `<break time="${Math.round(Number(s) * 1000)}ms"/>`);
+  const body = sayAs(esc(line.text)).replace(/\[\[([\d.]+)\]\]/g, (_, s) => `<break time="${Math.round(Number(s) * 1000)}ms"/>`);
   let inner = `<prosody rate="${pct(v.rate ?? 0)}" pitch="${pct(v.pitch ?? 0)}">${body}</prosody>`;
   // styleMap: voice one script style as another (e.g. { "sad": "friendly" }): the script keeps "sad" so the
   // characters still act sad, but the voice stays natural — a "sad" Azure style sounds slow and robotic
@@ -126,7 +144,7 @@ const speak = async (ssml) => {
   const key = crypto.createHash("sha1").update(ssml).digest("hex").slice(0, 16);
   const wavFile = path.join(cacheDir, `${key}.wav`);
   const jsonFile = path.join(cacheDir, `${key}.json`);
-  if (fs.existsSync(wavFile) && fs.existsSync(jsonFile)) return { pcm: fs.readFileSync(wavFile), words: JSON.parse(fs.readFileSync(jsonFile, "utf8")) };
+  if (fs.existsSync(wavFile) && fs.existsSync(jsonFile)) return { pcm: fs.readFileSync(wavFile), words: unAlias(JSON.parse(fs.readFileSync(jsonFile, "utf8"))) };
   for (let attempt = 1; ; attempt++) {
     const synth = new sdk.SpeechSynthesizer(config, null);
     const words = [];
@@ -145,7 +163,7 @@ const speak = async (ssml) => {
       fs.writeFileSync(wavFile, out.pcm);
       fs.writeFileSync(jsonFile, JSON.stringify(out.words));
       synthCount++;
-      return out;
+      return { ...out, words: unAlias(out.words) };
     }
     const err = sdk.CancellationDetails.fromResult(result).errorDetails;
     if (attempt >= 4) throw new Error(`Azure: ${err}`);

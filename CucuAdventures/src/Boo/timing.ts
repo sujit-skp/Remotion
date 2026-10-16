@@ -68,4 +68,4 @@ export const talk = (name: string, t: number): number => {
 };
 
 // Review/render parts (≤ 2.5 min, cut on shot changes). Part n runs PARTS[n-1] → PARTS[n]. Grows as parts are built.
-export const PARTS = [0, (L(11).end + L(12).start) / 2, SECTIONS[2].start, (L(36).end + L(37).start) / 2, SECTIONS[3].start, (L(54).end + L(55).start) / 2, SECTIONS[4].start, SECTIONS[5].start];
+export const PARTS = [0, (L(11).end + L(12).start) / 2, SECTIONS[2].start, (L(36).end + L(37).start) / 2, SECTIONS[3].start, (L(54).end + L(55).start) / 2, SECTIONS[4].start, SECTIONS[5].start, (L(93).end + L(94).start) / 2, SECTIONS[6].start, SECTIONS[7].start, vo.duration];

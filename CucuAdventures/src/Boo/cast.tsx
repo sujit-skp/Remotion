@@ -161,7 +161,7 @@ export const Boo: React.FC<BooProps> = ({ t, s = 1, mood = "smile", talk = 0, lo
 };
 
 // The three friendly attic ghosts: bigger, each with its own breath of colour and one accessory.
-export const AtticGhost: React.FC<{ t: number; s?: number; kind: 0 | 1 | 2; tilt?: number; mood?: Mood; arms?: BooArms; face?: 1 | -1 }> = ({ t, s = 1, kind, tilt = 0, mood = "happy", arms = "wave", face = 1 }) => {
+export const AtticGhost: React.FC<{ t: number; s?: number; kind: 0 | 1 | 2; tilt?: number; mood?: Mood; arms?: BooArms; face?: 1 | -1; talk?: number }> = ({ t, s = 1, kind, tilt = 0, mood = "happy", arms = "wave", face = 1, talk = 0 }) => {
   const hidden = React.useContext(HideCtx);
   const id = useUid();
   if (hidden) return null;
@@ -194,7 +194,7 @@ export const AtticGhost: React.FC<{ t: number; s?: number; kind: 0 | 1 | 2; tilt
       <Eye x={-Wd * 0.18} y={ey} r={er} open={open} happy={mood === "laugh"} />
       <Eye x={Wd * 0.18} y={ey} r={er} open={open} happy={mood === "laugh"} />
       {[-1, 1].map((k) => <ellipse key={k} cx={k * Wd * 0.32} cy={ey + er * 1.3} rx={er * 0.6} ry={er * 0.34} fill="#ff9ac0" opacity={0.7} />)}
-      <Mouth x={0} y={ey + er * 1.5} w={Wd * 0.24} mood={mood} />
+      <Mouth x={0} y={ey + er * 1.5} w={Wd * 0.24} mood={mood} talk={talk} />
       {kind === 0 && ( // a polka-dot bow
         <g transform={`translate(${Wd * 0.22} ${-Ht + 30}) rotate(18)`}>
           <path d="M 0 0 L -34 -20 L -34 20 Z M 0 0 L 34 -20 L 34 20 Z" fill="#ff6fae" {...ol("#ff6fae", 2.2)} />
@@ -301,21 +301,30 @@ export const TreatKettle: React.FC<{ t?: number; full?: boolean; s?: number }> =
       <path d="M -96 -120 Q -100 -230 0 -236 Q 100 -230 96 -120" fill="none" stroke={B.kettle} strokeWidth={8} strokeLinecap="round" />
       {/* spout */}
       <path d="M 96 -70 Q 150 -90 168 -140 L 186 -132 Q 172 -60 106 -36 Z" fill={`url(#kt${id})`} {...ol(B.kettle)} />
-      {full &&
-        Array.from({ length: 9 }, (_, i) => {
-          const x = -80 + i * 20;
-          const y = -132 - ((i * 37) % 3) * 12 - Math.sin(t * 3 + i) * 2;
-          const c = candy[i % candy.length];
-          return (
-            <g key={i} transform={`translate(${x} ${y}) rotate(${(i * 41) % 60 - 30})`}>
-              <path d="M -24 -6 L -14 0 L -24 6 Z M 24 -6 L 14 0 L 24 6 Z" fill={c} {...ol(c, 1.6)} />
-              <ellipse rx={15} ry={11} fill={c} {...ol(c, 1.6)} />
-              <path d="M -8 -6 L 8 6" stroke="#ffffff" strokeWidth={3} opacity={0.7} />
-            </g>
-          );
-        })}
       <path d="M -120 -110 Q -134 -10 -60 0 L 60 0 Q 134 -10 120 -110 Q 0 -138 -120 -110 Z" fill={`url(#kt${id})`} {...ol(B.kettle)} />
       <ellipse cx={0} cy={-112} rx={122} ry={20} fill={B.kettleDark} {...ol(B.kettle)} />
+      {full && (
+        <g>
+          <clipPath id={`kc${id}`}>
+            <path d="M -116 -112 A 116 18 0 0 0 116 -112 L 116 -170 L -116 -170 Z" />
+          </clipPath>
+          <g clipPath={`url(#kc${id})`}>
+            {Array.from({ length: 11 }, (_, i) => {
+              const x = -96 + i * 19;
+              const y = -114 - ((i * 37) % 3) * 6 - Math.sin(t * 3 + i) * 1.5;
+              const c = candy[i % candy.length];
+              return (
+                <g key={i} transform={`translate(${x} ${y}) rotate(${(i * 41) % 60 - 30})`}>
+                  <path d="M -22 -6 L -13 0 L -22 6 Z M 22 -6 L 13 0 L 22 6 Z" fill={c} {...ol(c, 1.6)} />
+                  <ellipse rx={14} ry={10} fill={c} {...ol(c, 1.6)} />
+                  <path d="M -7 -5 L 7 5" stroke="#ffffff" strokeWidth={3} opacity={0.7} />
+                </g>
+              );
+            })}
+          </g>
+          <path d="M -122 -112 A 122 20 0 0 0 122 -112" fill="none" stroke={B.kettle} strokeWidth={7} />
+        </g>
+      )}
       <ellipse cx={-62} cy={-64} rx={14} ry={30} fill="#ffffff" opacity={0.55} transform="rotate(20 -62 -64)" />
       <g transform="translate(0 -56)">
         <StarShape r={20} fill="#fff6b0" />
@@ -380,8 +389,9 @@ export const PirateShadow: React.FC<{ t: number; fade?: number; s?: number }> = 
 };
 
 // Hiccup under the giant pirate hat: the hat sits over him like a tent, only his nose and feet show (house rule: nothing across the eyes)
-export const HatTent: React.FC<{ t: number; s?: number; lift?: number }> = ({ t, s = 1, lift = 0 }) => {
-  const hop = lift > 0 ? 0 : Math.abs(Math.sin(t * 5)) * 18;
+export const HatTent: React.FC<{ t: number; s?: number; lift?: number; talk?: number }> = ({ t, s = 1, lift = 0, talk = 0 }) => {
+  // the hat bounces with each word while Hiccup talks underneath (you can't see his mouth), and hops a little otherwise
+  const hop = lift > 0 ? 0 : talk > 0.04 ? talk * 26 : Math.abs(Math.sin(t * 5)) * 8;
   return (
     <g transform={`scale(${s})`}>
       {/* little feet + nose poking out */}
