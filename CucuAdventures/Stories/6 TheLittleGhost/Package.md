@@ -1,7 +1,7 @@
 # 👻 PACKAGE — BOO, THE LITTLE GHOST WHO WAS AFRAID OF THE DARK
 channel: cucu-adventures
 
-> 🎬 **Kids' animated Halloween story** (episode 2 of the Halloween series, after "Toby the Little Pumpkin Who Saved Halloween") · ⏱️ ~17:35 · 👧👦 ages 3–8 · 💛 lesson: being brave doesn't mean you're never scared, it means helping your friends even when you are
+> 🎬 **Kids' animated Halloween story** (episode 2 of the Halloween series, after "Toby the Little Pumpkin Who Saved Halloween") · ⏱️ 17:33 · 👧👦 ages 3–8 · 💛 lesson: being brave doesn't mean you're never scared, it means helping your friends even when you are
 > Main video: `media/videos/Boo the Little Ghost Who Was Afraid of the Dark-4K.mp4` · Shorts: `media/videos/shorts/` · Thumbnails: `media/images/thumbnails/`
 
 > [!IMPORTANT]
@@ -9,7 +9,7 @@ channel: cucu-adventures
 > That turns off comments, the notification bell, end screens, cards and personalised ads, so the **Comments & Replies** sections below are for **Instagram Reels, Facebook and parent communities**, not YouTube.
 > 🔗 On each Short, set **Related video** to the film, so Shorts viewers can tap through to the full story.
 > 🗓️ **Timing:** publish the film **Saturday 24 Oct 2026, 05:00 Lisbon time (WEST)**, 7 days before Halloween, then one Short a day 25–29 Oct, 13:30–17:00 Lisbon time (see EXTRAS · Release plan).
-> ⏱️ Chapter times below come from the voiceover; check them against the final render before publishing.
+> ⏱️ Chapter times match the final film (it runs on the voiceover's clock), checked 2026-10-16.
 
 ---
 
@@ -142,7 +142,7 @@ A giant shadow with 10 wiggly fingers blocks the forest path. Count to 3 and sho
 ### Instagram caption
 A giant shadow with ten wiggly fingers is blocking the path… monster or friend? Shout "Shine the light!" and find out 🔦👀
 
-Little Boo, the ghost who is afraid of the dark, is floating through the Forest of Ticklish Trees with his best friend Toby the glowing pumpkin. They're on a mission: a big autumn wind has blown every Halloween costume into the forest, and the village party depends on them. 🎃
+Little Boo, the ghost who is afraid of the dark, is floating through the Forest of Ticklish Trees with his best friend Toby the glowing pumpkin. They're on a mission: the wind has blown every Halloween costume into the forest, and the village party depends on them. 🎃
 
 Then Boo stops. Right ahead, on a tree trunk, stands a giant dark shadow with a huge flapping cape and ten long wiggly fingers going wiggle, wiggle, swish! "Eek! A shadow monster! Hide me, Toby!"
 

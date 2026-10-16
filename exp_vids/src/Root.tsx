@@ -52,6 +52,7 @@ import { Banner, LogoBrain, LogoBurst, Thumb1 as TBThumb1, Thumb2 as TBThumb2, T
 import { WI_PART1, WI_PART2, WI_PART3, WI_PART4, WI_PART5, WI_PART6, WI_FULL } from "./WhyIgnoring/compositions";
 import { THUMBS as WI_THUMBS } from "./WhyIgnoring/thumbs";
 import { POSTS as WI_POSTS } from "./WhyIgnoring/community";
+import { GQ_PART1, GQ_PART2, GQ_PART3, GQ_PART4, GQ_PART5, GQ_PART6 } from "./GoQuiet/compositions";
 
 // Finished stories stay in the code but are hidden from the Studio sidebar.
 // Set SHOW_ARCHIVE = true to see (or re-render) them again.
@@ -285,6 +286,12 @@ export const RemotionRoot: React.FC = () => (
   <>
     {SHOW_ARCHIVE && <ArchiveCompositions />}
     {/* Story 04 — Why Ignoring Works */}
+    <Composition id="GQ-Part1" component={GQ_PART1.C} durationInFrames={GQ_PART1.frames} fps={30} width={1920} height={1080} />
+    <Composition id="GQ-Part2" component={GQ_PART2.C} durationInFrames={GQ_PART2.frames} fps={30} width={1920} height={1080} />
+    <Composition id="GQ-Part3" component={GQ_PART3.C} durationInFrames={GQ_PART3.frames} fps={30} width={1920} height={1080} />
+    <Composition id="GQ-Part4" component={GQ_PART4.C} durationInFrames={GQ_PART4.frames} fps={30} width={1920} height={1080} />
+    <Composition id="GQ-Part5" component={GQ_PART5.C} durationInFrames={GQ_PART5.frames} fps={30} width={1920} height={1080} />
+    <Composition id="GQ-Part6" component={GQ_PART6.C} durationInFrames={GQ_PART6.frames} fps={30} width={1920} height={1080} />
     <Composition id="WI-Part1" component={WI_PART1.C} durationInFrames={WI_PART1.frames} fps={30} width={1920} height={1080} />
     <Composition id="WI-Part2" component={WI_PART2.C} durationInFrames={WI_PART2.frames} fps={30} width={1920} height={1080} />
     <Composition id="WI-Part3" component={WI_PART3.C} durationInFrames={WI_PART3.frames} fps={30} width={1920} height={1080} />

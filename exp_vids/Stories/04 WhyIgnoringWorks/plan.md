@@ -1,6 +1,11 @@
 # Why Ignoring Works — Story 04 plan (Bazinga Reality)
 
-## ⏸ Status (2026-10-13)
+## ✅ CLOSED (2026-10-16)
+Story 04 is finished and cross-checked. **Upload these:** film `renders/Why Ignoring Works - FULL-4K.mp4` (10:05), thumbnails `thumbnails/*-8K.png` (no 4K badge), Shorts `shorts/*/*-4K.mp4` + `*-V-8K.png`, community cards `community-post/`, text in `Package.md`.
+**Do NOT upload anything from `media/`**: `media/videos/` (old 10:40 film + parts), `media/images/thumbnails/` (old, with the 4K badge), `media/audio/full-audio.wav` + `media/audio/parts/` are outdated copies from 2026-10-15 16:51 — the user will delete them (and the regenerable `renders/parts/`) later. Keep `media/audio/voiceover.wav` (current VO, hard-linked to `public/audio/why-ignoring-voice.wav`) and `media/audio/vo-original/`.
+Optional later: re-voice the Shorts in Andrew HD (`shorts/make-shorts.sh`), commit the code.
+
+## Log (2026-10-13 → 2026-10-15)
 - Antigravity's builds were dropped by the user; all AG code, renders and the old voiceover were deleted.
 - **Done:** story v4 (`script-beats.md`, hook 94 STRONG, review 94/100, ~11 min) · characters (`src/WhyIgnoring/lib/Toon.tsx`, `cast.tsx`) · 12 sets (`lib/places.tsx`) · look sheets in `preview/` (approved).
 - **Voiceover done** (2026-10-13): `voiceover.wav` 10:37 (last word 637.1 s), 1,679 words, 158 wpm, Andrew HD; hard-linked to `public/audio/why-ignoring-voice.wav` and `src/WhyIgnoring/lib/voiceover.json`.

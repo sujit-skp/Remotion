@@ -66,3 +66,6 @@
 - renders/ keeps only the *-list.txt files. public/pumpkin/*.wav|mp3 are hard links to media/audio (still linked).
 - Re-rendering a part: write to media/videos/parts/ (not renders/4K/); join-film.sh already uses the new paths.
   A regenerated voiceover lands in the story root: move it to media/audio/ and re-link public/pumpkin/voiceover.wav.
+
+## 2026-10-16: "Cucu" pronunciation fix
+- The narrator said "chuchu Adventures" in the goodbye (line 135). Re-voiced that one line as "Koo koo" (tools/cast.mjs alias), spliced it into the original voiceover at the same start (all other timings and lip-sync unchanged), rebuilt the soundtrack and swapped it into the existing 4K film (no video re-render). Original voiceover backed up in media/audio/vo-backup-before-cucu/. The Shorts never say the name, so they are unchanged.

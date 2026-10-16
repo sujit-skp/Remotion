@@ -137,3 +137,10 @@ Master file: `script-beats.md` (every beat with its ON SCREEN note). `voiceover 
 - Gottman — stonewalling, one of the "Four Horsemen" predicting divorce.
 - Sandstrom & Dunn (2014), *PSPB* — a genuine chat with a barista raises mood and belonging.
 - Ancient Athens ostracism (ostrakon, 10-year exile); UN Nelson Mandela Rules (2015) — solitary beyond 15 consecutive days is prohibited.
+
+---
+
+## v5 note (2026-10-14/15) — final as published
+- Hook trimmed at the user's request: "In 2003, UCLA scans found why. But what does that silence cost you?" was cut. Final hook: *"Why do you feel you're dying when 1 text says Seen?"* — `hookscore.py` **72 STRONG** (the 94 above was for the longer v4 hook).
+- Pauses capped (0.2 s first 60 s, 0.42 s after): film 10:05.
+- Everything else in the v4 score table stands.
