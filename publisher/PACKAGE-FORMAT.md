@@ -1,14 +1,24 @@
 # Package.md format
 
-Every story folder has one `Package.md`. The publisher reads it by its section headings, so the **headings below must be spelled exactly** (emojis and notes in brackets are fine, e.g. `## 📝 YOUTUBE · Description (about 3,600 characters)`). Anything else goes under `## EXTRAS · …`; the app keeps it with the story but never uploads it.
+Every story folder has one `Package.md`, and **every media file lives in the story's `media/` folder** (all projects):
+
+```
+<story>/Package.md, plan.md, scripts, voiceover.json/.srt     ← text at the story root
+<story>/media/videos/          the film       media/videos/shorts/   Shorts      media/videos/parts/   render parts
+<story>/media/images/thumbnails/  community-post/  shorts/ (vertical covers)  preview/  pinterest-pin/
+<story>/media/audio/           voiceovers, full mix, music      media/audio/parts/   media/audio/shorts/<short>/
+```
+`tools/organize-media.py "<story folder>"` moves stray media into this layout and fixes the paths. Older `renders/` and `thumbnails/` folders are still read.
+
+ The publisher reads it by its section headings, so the **headings below must be spelled exactly** (emojis and notes in brackets are fine, e.g. `## 📝 YOUTUBE · Description (about 3,600 characters)`). Anything else goes under `## EXTRAS · …`; the app keeps it with the story but never uploads it.
 
 ```markdown
 # PACKAGE — The Goose With The Golden Eggs
 channel: cucu-adventures                     ← which channel it's for (shown in the app, used to pre-select the channel)
 
 ## YOUTUBE · Video
-file: renders/Golden-Goose-4K.mp4            ← optional; default = biggest video in renders/
-thumbnail: thumbnails/Thumb1-H.jpg           ← optional; default = first *-H.jpg in thumbnails/
+file: media/videos/Golden-Goose-4K.mp4       ← optional; default = biggest landscape video in media/videos/
+thumbnail: media/images/thumbnails/Thumb1-H.jpg ← optional; default = first *-H.jpg in media/images/thumbnails/
 made-for-kids: yes                           ← optional; default comes from the library folder (Settings)
 ai-content: no                               ← optional; YouTube's "altered or synthetic content" label
 captions: voiceover.srt                      ← optional; default = voiceover.srt in the story folder
@@ -32,16 +42,16 @@ text
 
 ## YOUTUBE · Community Post
 ### Images
-1. `post1.png` — what the card shows        ← files in community-post/, in upload order
+1. `post1.png` — what the card shows        ← files in media/images/community-post/, in upload order
 ### Caption
 text
 ### Poll
 text
 
-## SHORT 1 · Golden-Goose-Short-1-Real-Gold   ← name = the file in renders/shorts/ (".mp4" optional)
-file: renders/shorts/other-name.mp4          ← optional, only if the name differs
+## SHORT 1 · Golden-Goose-Short-1-Real-Gold   ← name = the file in media/videos/shorts/ (".mp4" optional)
+file: media/videos/shorts/other-name.mp4     ← optional, only if the name differs
 made-for-kids: yes                           ← optional per Short; otherwise the main video's settings apply
-thumbnail: thumbnails/Thumb2-V.jpg           ← optional; default = first vertical (*-V.jpg) image in thumbnails/
+thumbnail: media/images/thumbnails/Thumb2-V.jpg ← optional; default = first vertical (*-V.jpg) image in media/images/thumbnails/ or media/images/shorts/
 ### YouTube title
 ### YouTube description
 ### Instagram caption                         ← the Reel caption: 1,900–2,100 characters (Instagram allows 2,200), see the rules below

@@ -46,7 +46,7 @@ function walk(root: string): Found[] {
   return out;
 }
 
-/** The story a video belongs to: the nearest folder up with a Package.md, else the folder holding renders/, else its own folder. */
+/** The story a video belongs to: the nearest folder up with a Package.md, else the folder holding media/ (or the older renders/), else its own folder. */
 function storyDirOf(file: string, root: string): string {
   const dir = path.dirname(file);
   for (let cur = dir; isInside(root, cur); cur = path.dirname(cur)) {
@@ -54,7 +54,7 @@ function storyDirOf(file: string, root: string): string {
     if (cur === root) break;
   }
   const segs = path.relative(root, dir).split(path.sep);
-  const i = segs.findIndex((s) => s.toLowerCase() === 'renders');
+  const i = segs.findIndex((s) => s.toLowerCase() === 'media' || s.toLowerCase() === 'renders');
   return i >= 0 ? path.join(root, ...segs.slice(0, i)) : dir;
 }
 
@@ -103,8 +103,13 @@ export async function buildStory(dir: string, source: SourceStatus, files: Found
     }
   }
 
-  // Thumbnails live in thumbnails/ or, for stories with a media/ folder, media/images/thumbnails/.
-  const thumbnails = [...images(path.join(dir, 'thumbnails'), dir), ...images(path.join(dir, 'media', 'images', 'thumbnails'), dir)];
+  // Thumbnails live in media/images/thumbnails/ (+ media/images/shorts/ for the Shorts' vertical covers);
+  // older stories may still use thumbnails/.
+  const thumbnails = [
+    ...images(path.join(dir, 'media', 'images', 'thumbnails'), dir),
+    ...images(path.join(dir, 'media', 'images', 'shorts'), dir),
+    ...images(path.join(dir, 'thumbnails'), dir),
+  ];
   // "-V" / "-H" mark vertical and horizontal images: Thumb1-V.jpg, Thumb1-V-8K.png, cover_v.jpg…
   const vertical = (t: FileRef) => /[-_ ]v(?:[-_ .])/i.test(t.name);
   const horizontal = (t: FileRef) => /[-_ ]h(?:[-_ .])/i.test(t.name);
@@ -126,19 +131,19 @@ export async function buildStory(dir: string, source: SourceStatus, files: Found
   const mainFromPkg = pkg ? existing(dir, pkg.video.file) : null;
   if (pkg?.video.file && !mainFromPkg) warnings.push(`Main video "${pkg.video.file}" is not on this computer`);
   const shortFiles = (pkg?.shorts || []).map((s) => {
-    const rel = s.props.file || `renders/shorts/${/\.\w{3,4}$/.test(s.name) ? s.name : `${s.name}.mp4`}`;
-    const abs = existing(dir, rel);
+    const name = /\.\w{3,4}$/.test(s.name) ? s.name : `${s.name}.mp4`;
+    const abs = s.props.file ? existing(dir, s.props.file) : existing(dir, `media/videos/shorts/${name}`) || existing(dir, `renders/shorts/${name}`);
     if (!abs) warnings.push(`Short "${s.name}" is not on this computer`);
     return { short: s, abs };
   });
 
   const probes = await probeAll(files);
-  // Without a package entry, the biggest landscape render in renders/ is taken as the main video.
+  // Without a package entry, the biggest landscape video in media/videos/ (or the older renders/) is the main video.
   const autoMain = mainFromPkg
     ? null
     : files
         .map((f, i) => ({ f, p: probes[i] }))
-        .filter(({ f, p }) => !isPart(f.abs) && /[\\/]renders[\\/][^\\/]+$/i.test(f.abs) && orientationOf(p) === 'landscape')
+        .filter(({ f, p }) => !isPart(f.abs) && /[\\/](?:renders|media[\\/]videos)[\\/][^\\/]+$/i.test(f.abs) && orientationOf(p) === 'landscape')
         .sort((a, b) => b.f.size - a.f.size)[0]?.f.abs;
 
   const base = (props: VideoProps): Omit<YouTubeMeta, 'titles' | 'title' | 'description' | 'tags' | 'thumbnail' | 'thumbnails' | 'captions'> => ({

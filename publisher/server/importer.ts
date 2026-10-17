@@ -104,12 +104,13 @@ export async function importVideo(req: ImportRequest, sources: SourceStatus[], s
     title = path.basename(dir);
   }
 
-  const { dest, method } = await place(video, path.join(dir, 'renders', req.kind === 'short' ? 'shorts' : ''));
+  // every story keeps its media in media/ (films in media/videos/, Shorts in media/videos/shorts/, covers in media/images/thumbnails/)
+  const { dest, method } = await place(video, path.join(dir, 'media', 'videos', req.kind === 'short' ? 'shorts' : ''));
   const videoRel = path.relative(dir, dest).replace(/\\/g, '/');
 
   const thumbRels: string[] = [];
   for (const t of thumbs) {
-    const { dest: td } = await place(t, path.join(dir, 'thumbnails'));
+    const { dest: td } = await place(t, path.join(dir, 'media', 'images', 'thumbnails'));
     thumbRels.push(path.relative(dir, td).replace(/\\/g, '/'));
   }
 
@@ -138,8 +139,8 @@ export async function importVideo(req: ImportRequest, sources: SourceStatus[], s
   return { storyId: tokenOf(dir), videoId: tokenOf(dest), dir, method };
 }
 
-/** Adds an image from anywhere to a story's thumbnails/ folder. */
+/** Adds an image from anywhere to a story's media/images/thumbnails/ folder. */
 export async function addThumbnail(storyDir: string, image: string) {
-  const { dest } = await place(assertPicked(image), path.join(storyDir, 'thumbnails'));
+  const { dest } = await place(assertPicked(image), path.join(storyDir, 'media', 'images', 'thumbnails'));
   return dest;
 }
