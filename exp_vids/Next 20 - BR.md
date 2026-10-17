@@ -541,3 +541,21 @@ packaging_rules: Titles < 60 chars | Thumbnail text <= 3 words | Zero title/thum
   2. *The "Frames Per Second" Theory of Why Years Fly By* (Bejan 2019).
   3. *How to Make Next Month Feel Twice as Long as Last Month*.
 - **End-Screen Bridge (Loop Back to Top Performer):** Point viewers back to your highest-converting series opener (*"Why 1 Ignored Text Feels Like You're Dying"* or *"Why Some People Go Quiet When They're Hurt"*).
+
+---
+
+# PRODUCTION ORDER (decided 2026-10-17)
+> Follow this order for the next stories. All 10 are roadmap entries above (roadmap # in brackets); nothing new invented. Titles and target keywords come from the keyword research.
+
+| Next | Roadmap | Video | Target keyword | Score | Searches |
+|---|---|---|---|---|---|
+| 1 | #18 | Can't Take Compliments? Here's What Your Brain Is Actually Doing | cant take compliments | 64 | 4,225 |
+| 2 | #17 | Intuition or Anxiety? How Your Brain Tells Them Apart | intuition vs anxiety | 63 | 3,835 |
+| 3 | #10 | Why You Cringe at Memories From 10 Years Ago | cringe memories | 61 | 5,038 |
+| 4 | #14 | Why One Appointment Ruins Your Whole Day (Waiting Mode) | waiting mode | 60 | 3,823 |
+| 5 | #4 | Why the Strong Friend Always Burns Out | emotional labor | 60 | 4,104 |
+| 6 | #15 | One Hour of Scrolling Makes You Numb — Here's the Science | phone addiction | 68 | 120,562 |
+| 7 | #5 | Why Small Talk Physically Drains You | sensory overload | 63 | 27,348 |
+| 8 | #19 | Why You Walk Into a Room and Forget Everything (Doorway Effect) | doorway effect | 60 | 11,650 |
+| 9 | #11 | Why You Stay Up Late Even When You're Exhausted | revenge bedtime procrastination | 58 | 3,930 |
+| 10 | #2 | Why You Pull Away When Someone Likes You Back | avoidant attachment | 61 | 33,977 |

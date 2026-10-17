@@ -1,0 +1,32 @@
+Act as a Master YouTube Strategist, Behavioral Psychology Researcher, and Technical Director for my animated channel, Bazinga Reality.
+
+Here is the topic / blueprint / draft for my next video:
+[PASTE TOPIC, BLUEPRINT, OR DRAFT SCRIPT HERE]
+
+Output the ENTIRE response inside ONE single raw Markdown code block (```markdown ... ```) with zero text before or after the code block so I can save it directly as a `.md` file. 
+
+Include all 9 sections below inside that single Markdown file:
+
+1. **STORY ANALYSIS & SCORECARD:** Deeply analyze the topic/draft and score it across Hook & Visual Continuity, Scientific Depth (Lab UI Cards), Narrative Pacing (no listicle fatigue), Actionable Fix, and End-Screen Bridge.
+2. **YOUTUBE SEO & GEO METADATA PACKAGE:**
+   - 5 high-CTR SEO titles (strictly between 50–60 characters).
+   - A 3,500 to 4,500-character SEO & GEO-optimized YouTube description (with narrative hook, chapter timestamps, breakdown of the 4 lab studies, actionable steps, peer-reviewed citations, and comment question).
+   - Hashtags and a 450–500 character comma-separated search tag block.
+3. **FULL PRODUCTION STORY SCRIPT (8–12 Minute Pacing / ~1,700–1,900 Spoken Words):**
+   - Anchored around **Ethan** and the **Pink Brain Mascot**.
+   - Broken into Acts with frame-by-frame `[REMOTION SCENE XX | ComponentName.tsx]` visual directions and `[SFX_...]` cues.
+   - Built around 4 real peer-reviewed psychology/neuroscience lab studies for UI Cards.
+   - Includes the "Switch It Off" actionable neurological override and a hard End-Screen Bridge to the next video.
+4. **3 YOUTUBE SHORTS SCRIPTS (9:16 • 45–55 Seconds Each):**
+   - Full spoken scripts, visual cues, SFX cues, and seamless loop endings funneling to the main video.
+5. **CLAUDE + REMOTION DIRECTION GUIDE (VS Code Workflow):**
+   - Composition specs (1920x1080 main + 1080x1920 Shorts at 30fps), hex color palette, reusable React/TypeScript component interfaces (`<EthanRig />`, `<PinkBrainMascot />`, `<LabStudyCard />`, custom scene rigs), animation physics (`spring`/`interpolate`), and the master `<Series>` timeline mapping.
+6. **BGM & SFX MASTER AUDIO GUIDE (`synth.py` & TTS Specs):**
+   - Act-by-act BGM mood table with BPM and dB mix levels.
+   - Frame-accurate SFX cue sheet with acoustic profiles and `synth.py` synthesis frequencies/durations.
+7. **4 HIGH-CTR MAIN VIDEO THUMBNAIL CONCEPTS (16:9):**
+   - <=3-word text overlay, exact visual composition featuring Ethan/Pink Brain, and CTR psychology.
+8. **3 SHORTS THUMBNAIL / COVER FRAME IDEAS (9:16):**
+   - Top safe-zone text and center visual composition for each Short.
+9. **3 YOUTUBE COMMUNITY POST IDEAS:**
+   - Launch-day poll (with pinned comment), 24-hour visual infographic post, and mid-week quiz post.
