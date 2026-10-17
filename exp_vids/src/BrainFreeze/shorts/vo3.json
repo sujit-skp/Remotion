@@ -1,0 +1,646 @@
+{
+ "engine": "azure",
+ "text": "[tense curiosity] Why does praise from someone you love feel like pressure? A 2017 Waterloo study found why. What does it cost you?\n[calm wonder] Researchers asked people to remember a compliment from their partner. People with high self-esteem felt warmer and more secure.\n[quiet intensity] People with low self-esteem got much less out of the very same praise.\n[thoughtful reflection] Psychologists call a related pattern fear of positive evaluation. Praise stops feeling like a trophy, and starts feeling like a bill. Now the bar is higher.\n[wry humor] So you say, oh, I just got lucky. You're yanking the bar back down, so you're allowed to be human next time.\n[warm encouragement] The same team found a fix. Think about what the compliment says about you in the bigger picture.\n[confident] Tap the related video below for the two-second trick.",
+ "words": [
+  {
+   "word": "Why",
+   "start": 0.067,
+   "end": 0.222
+  },
+  {
+   "word": "does",
+   "start": 0.223,
+   "end": 0.417
+  },
+  {
+   "word": "praise",
+   "start": 0.417,
+   "end": 0.805
+  },
+  {
+   "word": "from",
+   "start": 0.805,
+   "end": 0.999
+  },
+  {
+   "word": "someone",
+   "start": 1.0,
+   "end": 1.349
+  },
+  {
+   "word": "you",
+   "start": 1.349,
+   "end": 1.465
+  },
+  {
+   "word": "love",
+   "start": 1.466,
+   "end": 1.776
+  },
+  {
+   "word": "feel",
+   "start": 1.776,
+   "end": 2.009
+  },
+  {
+   "word": "like",
+   "start": 2.009,
+   "end": 2.203
+  },
+  {
+   "word": "pressure?",
+   "start": 2.203,
+   "end": 3.096
+  },
+  {
+   "word": "A",
+   "start": 3.246,
+   "end": 3.362
+  },
+  {
+   "word": "2017",
+   "start": 3.362,
+   "end": 4.373
+  },
+  {
+   "word": "Waterloo",
+   "start": 4.373,
+   "end": 4.761
+  },
+  {
+   "word": "study",
+   "start": 4.761,
+   "end": 5.11
+  },
+  {
+   "word": "found",
+   "start": 5.111,
+   "end": 5.344
+  },
+  {
+   "word": "why.",
+   "start": 5.344,
+   "end": 5.965
+  },
+  {
+   "word": "What",
+   "start": 6.115,
+   "end": 6.309
+  },
+  {
+   "word": "does",
+   "start": 6.309,
+   "end": 6.464
+  },
+  {
+   "word": "it",
+   "start": 6.464,
+   "end": 6.541
+  },
+  {
+   "word": "cost",
+   "start": 6.542,
+   "end": 6.775
+  },
+  {
+   "word": "you?",
+   "start": 6.775,
+   "end": 7.124
+  },
+  {
+   "word": "Researchers",
+   "start": 7.274,
+   "end": 7.851
+  },
+  {
+   "word": "asked",
+   "start": 7.852,
+   "end": 8.207
+  },
+  {
+   "word": "people",
+   "start": 8.207,
+   "end": 8.473
+  },
+  {
+   "word": "to",
+   "start": 8.474,
+   "end": 8.607
+  },
+  {
+   "word": "remember",
+   "start": 8.607,
+   "end": 9.051
+  },
+  {
+   "word": "a",
+   "start": 9.052,
+   "end": 9.14
+  },
+  {
+   "word": "compliment",
+   "start": 9.141,
+   "end": 9.763
+  },
+  {
+   "word": "from",
+   "start": 9.763,
+   "end": 9.94
+  },
+  {
+   "word": "their",
+   "start": 9.941,
+   "end": 10.162
+  },
+  {
+   "word": "partner.",
+   "start": 10.162,
+   "end": 10.829
+  },
+  {
+   "word": "People",
+   "start": 10.979,
+   "end": 11.379
+  },
+  {
+   "word": "with",
+   "start": 11.379,
+   "end": 11.556
+  },
+  {
+   "word": "high",
+   "start": 11.557,
+   "end": 11.823
+  },
+  {
+   "word": "self-esteem",
+   "start": 11.824,
+   "end": 12.668
+  },
+  {
+   "word": "felt",
+   "start": 12.668,
+   "end": 13.023
+  },
+  {
+   "word": "warmer",
+   "start": 13.024,
+   "end": 13.646
+  },
+  {
+   "word": "and",
+   "start": 13.646,
+   "end": 13.868
+  },
+  {
+   "word": "more",
+   "start": 13.868,
+   "end": 14.09
+  },
+  {
+   "word": "secure.",
+   "start": 14.09,
+   "end": 14.801
+  },
+  {
+   "word": "People",
+   "start": 14.951,
+   "end": 15.211
+  },
+  {
+   "word": "with",
+   "start": 15.212,
+   "end": 15.385
+  },
+  {
+   "word": "low",
+   "start": 15.386,
+   "end": 15.603
+  },
+  {
+   "word": "self-esteem",
+   "start": 15.604,
+   "end": 16.343
+  },
+  {
+   "word": "got",
+   "start": 16.343,
+   "end": 16.603
+  },
+  {
+   "word": "much",
+   "start": 16.604,
+   "end": 17.038
+  },
+  {
+   "word": "less",
+   "start": 17.038,
+   "end": 17.385
+  },
+  {
+   "word": "out",
+   "start": 17.386,
+   "end": 17.516
+  },
+  {
+   "word": "of",
+   "start": 17.517,
+   "end": 17.603
+  },
+  {
+   "word": "the",
+   "start": 17.604,
+   "end": 17.733
+  },
+  {
+   "word": "very",
+   "start": 17.733,
+   "end": 18.081
+  },
+  {
+   "word": "same",
+   "start": 18.082,
+   "end": 18.429
+  },
+  {
+   "word": "praise.",
+   "start": 18.43,
+   "end": 19.169
+  },
+  {
+   "word": "Psychologists",
+   "start": 19.319,
+   "end": 20.058
+  },
+  {
+   "word": "call",
+   "start": 20.058,
+   "end": 20.405
+  },
+  {
+   "word": "a",
+   "start": 20.406,
+   "end": 20.536
+  },
+  {
+   "word": "related",
+   "start": 20.536,
+   "end": 21.101
+  },
+  {
+   "word": "pattern",
+   "start": 21.101,
+   "end": 21.579
+  },
+  {
+   "word": "fear",
+   "start": 21.579,
+   "end": 22.013
+  },
+  {
+   "word": "of",
+   "start": 22.014,
+   "end": 22.144
+  },
+  {
+   "word": "positive",
+   "start": 22.145,
+   "end": 22.753
+  },
+  {
+   "word": "evaluation.",
+   "start": 22.753,
+   "end": 23.709
+  },
+  {
+   "word": "Praise",
+   "start": 23.859,
+   "end": 24.293
+  },
+  {
+   "word": "stops",
+   "start": 24.294,
+   "end": 24.641
+  },
+  {
+   "word": "feeling",
+   "start": 24.642,
+   "end": 25.033
+  },
+  {
+   "word": "like",
+   "start": 25.033,
+   "end": 25.206
+  },
+  {
+   "word": "a",
+   "start": 25.207,
+   "end": 25.25
+  },
+  {
+   "word": "trophy,",
+   "start": 25.251,
+   "end": 25.946
+  },
+  {
+   "word": "and",
+   "start": 26.033,
+   "end": 26.206
+  },
+  {
+   "word": "starts",
+   "start": 26.207,
+   "end": 26.511
+  },
+  {
+   "word": "feeling",
+   "start": 26.511,
+   "end": 26.902
+  },
+  {
+   "word": "like",
+   "start": 26.903,
+   "end": 27.076
+  },
+  {
+   "word": "a",
+   "start": 27.077,
+   "end": 27.207
+  },
+  {
+   "word": "bill.",
+   "start": 27.207,
+   "end": 27.858
+  },
+  {
+   "word": "Now",
+   "start": 28.008,
+   "end": 28.313
+  },
+  {
+   "word": "the",
+   "start": 28.313,
+   "end": 28.443
+  },
+  {
+   "word": "bar",
+   "start": 28.444,
+   "end": 28.704
+  },
+  {
+   "word": "is",
+   "start": 28.705,
+   "end": 28.834
+  },
+  {
+   "word": "higher.",
+   "start": 28.834,
+   "end": 29.355
+  },
+  {
+   "word": "So",
+   "start": 29.505,
+   "end": 29.713
+  },
+  {
+   "word": "you",
+   "start": 29.714,
+   "end": 29.839
+  },
+  {
+   "word": "say,",
+   "start": 29.839,
+   "end": 30.297
+  },
+  {
+   "word": "oh,",
+   "start": 30.447,
+   "end": 30.905
+  },
+  {
+   "word": "I",
+   "start": 31.055,
+   "end": 31.18
+  },
+  {
+   "word": "just",
+   "start": 31.18,
+   "end": 31.388
+  },
+  {
+   "word": "got",
+   "start": 31.388,
+   "end": 31.553
+  },
+  {
+   "word": "lucky.",
+   "start": 31.554,
+   "end": 32.137
+  },
+  {
+   "word": "You're",
+   "start": 32.263,
+   "end": 32.595
+  },
+  {
+   "word": "yanking",
+   "start": 32.595,
+   "end": 32.97
+  },
+  {
+   "word": "the",
+   "start": 32.97,
+   "end": 33.095
+  },
+  {
+   "word": "bar",
+   "start": 33.095,
+   "end": 33.304
+  },
+  {
+   "word": "back",
+   "start": 33.305,
+   "end": 33.555
+  },
+  {
+   "word": "down,",
+   "start": 33.555,
+   "end": 34.013
+  },
+  {
+   "word": "so",
+   "start": 34.055,
+   "end": 34.221
+  },
+  {
+   "word": "you're",
+   "start": 34.221,
+   "end": 34.471
+  },
+  {
+   "word": "allowed",
+   "start": 34.471,
+   "end": 34.762
+  },
+  {
+   "word": "to",
+   "start": 34.763,
+   "end": 34.846
+  },
+  {
+   "word": "be",
+   "start": 34.846,
+   "end": 35.012
+  },
+  {
+   "word": "human",
+   "start": 35.013,
+   "end": 35.304
+  },
+  {
+   "word": "next",
+   "start": 35.305,
+   "end": 35.596
+  },
+  {
+   "word": "time.",
+   "start": 35.596,
+   "end": 35.929
+  },
+  {
+   "word": "The",
+   "start": 36.079,
+   "end": 36.245
+  },
+  {
+   "word": "same",
+   "start": 36.246,
+   "end": 36.496
+  },
+  {
+   "word": "team",
+   "start": 36.496,
+   "end": 36.787
+  },
+  {
+   "word": "found",
+   "start": 36.788,
+   "end": 37.038
+  },
+  {
+   "word": "a",
+   "start": 37.038,
+   "end": 37.079
+  },
+  {
+   "word": "fix.",
+   "start": 37.079,
+   "end": 37.704
+  },
+  {
+   "word": "Think",
+   "start": 37.854,
+   "end": 38.146
+  },
+  {
+   "word": "about",
+   "start": 38.147,
+   "end": 38.354
+  },
+  {
+   "word": "what",
+   "start": 38.354,
+   "end": 38.521
+  },
+  {
+   "word": "the",
+   "start": 38.522,
+   "end": 38.647
+  },
+  {
+   "word": "compliment",
+   "start": 38.647,
+   "end": 39.147
+  },
+  {
+   "word": "says",
+   "start": 39.147,
+   "end": 39.354
+  },
+  {
+   "word": "about",
+   "start": 39.354,
+   "end": 39.646
+  },
+  {
+   "word": "you",
+   "start": 39.647,
+   "end": 39.855
+  },
+  {
+   "word": "in",
+   "start": 39.855,
+   "end": 39.938
+  },
+  {
+   "word": "the",
+   "start": 39.938,
+   "end": 40.104
+  },
+  {
+   "word": "bigger",
+   "start": 40.105,
+   "end": 40.396
+  },
+  {
+   "word": "picture.",
+   "start": 40.397,
+   "end": 40.98
+  },
+  {
+   "word": "Tap",
+   "start": 41.13,
+   "end": 41.41
+  },
+  {
+   "word": "the",
+   "start": 41.41,
+   "end": 41.53
+  },
+  {
+   "word": "related",
+   "start": 41.53,
+   "end": 41.89
+  },
+  {
+   "word": "video",
+   "start": 41.89,
+   "end": 42.21
+  },
+  {
+   "word": "below",
+   "start": 42.21,
+   "end": 42.57
+  },
+  {
+   "word": "for",
+   "start": 42.57,
+   "end": 42.69
+  },
+  {
+   "word": "the",
+   "start": 42.69,
+   "end": 42.81
+  },
+  {
+   "word": "two-second",
+   "start": 42.81,
+   "end": 43.329
+  },
+  {
+   "word": "trick.",
+   "start": 43.329,
+   "end": 43.729
+  }
+ ]
+}

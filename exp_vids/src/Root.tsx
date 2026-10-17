@@ -54,6 +54,7 @@ import { THUMBS as WI_THUMBS } from "./WhyIgnoring/thumbs";
 import { THUMBS as GQ_THUMBS } from "./GoQuiet/thumbs";
 import { POSTS as GQ_POSTS } from "./GoQuiet/community";
 import { POSTS as WI_POSTS } from "./WhyIgnoring/community";
+import { BF_COMPS } from "./BrainFreeze/compositions";
 import { GQ_PART1, GQ_PART2, GQ_PART3, GQ_PART4, GQ_PART5, GQ_PART6, GQ_PART7, GQ_FULL } from "./GoQuiet/compositions";
 
 // Finished stories stay in the code but are hidden from the Studio sidebar.
@@ -287,6 +288,10 @@ const ArchiveCompositions: React.FC = () => {
 export const RemotionRoot: React.FC = () => (
   <>
     {SHOW_ARCHIVE && <ArchiveCompositions />}
+    {/* Story 06 — Why Your Brain Freezes When Someone Compliments You */}
+    {BF_COMPS.map(({ id, C, frames }) => (
+      <Composition key={id} id={id} component={C} durationInFrames={frames} fps={30} width={1920} height={1080} />
+    ))}
     {/* Story 04 — Why Ignoring Works */}
     <Composition id="GQ-Part1" component={GQ_PART1.C} durationInFrames={GQ_PART1.frames} fps={30} width={1920} height={1080} />
     <Composition id="GQ-Part2" component={GQ_PART2.C} durationInFrames={GQ_PART2.frames} fps={30} width={1920} height={1080} />

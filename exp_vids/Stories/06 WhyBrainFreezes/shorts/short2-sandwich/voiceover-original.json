@@ -1,0 +1,561 @@
+{
+ "engine": "azure",
+ "text": "[tense curiosity] Why do you flinch when someone praises you? Your brain is waiting for the but, before you can stop it. Here's why.\n[calm wonder] Growing up, when someone wanted to criticize you, how did they often start? With a compliment.\n[wry humor] You're such a smart kid, but this grade. Managers even call it the compliment sandwich.\n[quiet intensity] Do that often enough, and your brain learns a simple rule. Kind words mean something bad is coming.\n[calm wonder] And a 2014 study found extra-big praise can backfire too. Kids with low self-esteem who heard it then avoided challenges.\n[warm encouragement] Next time, let the compliment land, with no but attached.\n[confident] Tap the related video below to switch the alarm off.",
+ "words": [
+  {
+   "word": "Why",
+   "start": 0.067,
+   "end": 0.261
+  },
+  {
+   "word": "do",
+   "start": 0.262,
+   "end": 0.339
+  },
+  {
+   "word": "you",
+   "start": 0.339,
+   "end": 0.455
+  },
+  {
+   "word": "flinch",
+   "start": 0.456,
+   "end": 0.8049999999999999
+  },
+  {
+   "word": "when",
+   "start": 0.805,
+   "end": 0.9600000000000001
+  },
+  {
+   "word": "someone",
+   "start": 0.961,
+   "end": 1.31
+  },
+  {
+   "word": "praises",
+   "start": 1.31,
+   "end": 1.737
+  },
+  {
+   "word": "you?",
+   "start": 1.737,
+   "end": 2.0860000000000003
+  },
+  {
+   "word": "Your",
+   "start": 2.631,
+   "end": 2.863
+  },
+  {
+   "word": "brain",
+   "start": 2.863,
+   "end": 3.135
+  },
+  {
+   "word": "is",
+   "start": 3.135,
+   "end": 3.25
+  },
+  {
+   "word": "waiting",
+   "start": 3.251,
+   "end": 3.6399999999999997
+  },
+  {
+   "word": "for",
+   "start": 3.64,
+   "end": 3.7550000000000003
+  },
+  {
+   "word": "the",
+   "start": 3.756,
+   "end": 3.872
+  },
+  {
+   "word": "but,",
+   "start": 3.872,
+   "end": 4.261
+  },
+  {
+   "word": "before",
+   "start": 4.533,
+   "end": 4.882000000000001
+  },
+  {
+   "word": "you",
+   "start": 4.883,
+   "end": 4.999
+  },
+  {
+   "word": "can",
+   "start": 5,
+   "end": 5.116
+  },
+  {
+   "word": "stop",
+   "start": 5.116,
+   "end": 5.425999999999999
+  },
+  {
+   "word": "it.",
+   "start": 5.427,
+   "end": 5.776
+  },
+  {
+   "word": "Here's",
+   "start": 5.893,
+   "end": 6.242
+  },
+  {
+   "word": "why.",
+   "start": 6.242,
+   "end": 6.591
+  },
+  {
+   "word": "Growing",
+   "start": 7.011,
+   "end": 7.4110000000000005
+  },
+  {
+   "word": "up,",
+   "start": 7.411,
+   "end": 7.944
+  },
+  {
+   "word": "when",
+   "start": 7.944,
+   "end": 8.166
+  },
+  {
+   "word": "someone",
+   "start": 8.167,
+   "end": 8.567
+  },
+  {
+   "word": "wanted",
+   "start": 8.567,
+   "end": 8.833
+  },
+  {
+   "word": "to",
+   "start": 8.833,
+   "end": 8.92
+  },
+  {
+   "word": "criticize",
+   "start": 8.921,
+   "end": 9.588
+  },
+  {
+   "word": "you,",
+   "start": 9.589,
+   "end": 10.077
+  },
+  {
+   "word": "how",
+   "start": 10.078,
+   "end": 10.299999999999999
+  },
+  {
+   "word": "did",
+   "start": 10.3,
+   "end": 10.432
+  },
+  {
+   "word": "they",
+   "start": 10.432,
+   "end": 10.610000000000001
+  },
+  {
+   "word": "often",
+   "start": 10.611,
+   "end": 10.921000000000001
+  },
+  {
+   "word": "start?",
+   "start": 10.921,
+   "end": 11.766
+  },
+  {
+   "word": "With",
+   "start": 12.033,
+   "end": 12.299
+  },
+  {
+   "word": "a",
+   "start": 12.3,
+   "end": 12.388
+  },
+  {
+   "word": "compliment.",
+   "start": 12.389,
+   "end": 13.011
+  },
+  {
+   "word": "You're",
+   "start": 13.473,
+   "end": 13.723
+  },
+  {
+   "word": "such",
+   "start": 13.723,
+   "end": 13.889000000000001
+  },
+  {
+   "word": "a",
+   "start": 13.89,
+   "end": 13.931000000000001
+  },
+  {
+   "word": "smart",
+   "start": 13.932,
+   "end": 14.307
+  },
+  {
+   "word": "kid,",
+   "start": 14.307,
+   "end": 15.14
+  },
+  {
+   "word": "but",
+   "start": 15.14,
+   "end": 15.263
+  },
+  {
+   "word": "this",
+   "start": 15.264,
+   "end": 15.555
+  },
+  {
+   "word": "grade.",
+   "start": 15.556,
+   "end": 16.015
+  },
+  {
+   "word": "Managers",
+   "start": 16.264,
+   "end": 16.806
+  },
+  {
+   "word": "even",
+   "start": 16.807,
+   "end": 17.057
+  },
+  {
+   "word": "call",
+   "start": 17.057,
+   "end": 17.305
+  },
+  {
+   "word": "it",
+   "start": 17.306,
+   "end": 17.39
+  },
+  {
+   "word": "the",
+   "start": 17.39,
+   "end": 17.515
+  },
+  {
+   "word": "compliment",
+   "start": 17.515,
+   "end": 17.973
+  },
+  {
+   "word": "sandwich.",
+   "start": 17.973,
+   "end": 18.723
+  },
+  {
+   "word": "Do",
+   "start": 18.95,
+   "end": 19.08
+  },
+  {
+   "word": "that",
+   "start": 19.08,
+   "end": 19.252999999999997
+  },
+  {
+   "word": "often",
+   "start": 19.254,
+   "end": 19.601000000000003
+  },
+  {
+   "word": "enough,",
+   "start": 19.602,
+   "end": 20.123
+  },
+  {
+   "word": "and",
+   "start": 20.21,
+   "end": 20.34
+  },
+  {
+   "word": "your",
+   "start": 20.341,
+   "end": 20.514
+  },
+  {
+   "word": "brain",
+   "start": 20.515,
+   "end": 20.819
+  },
+  {
+   "word": "learns",
+   "start": 20.819,
+   "end": 21.078
+  },
+  {
+   "word": "a",
+   "start": 21.079,
+   "end": 21.123
+  },
+  {
+   "word": "simple",
+   "start": 21.124,
+   "end": 21.602
+  },
+  {
+   "word": "rule.",
+   "start": 21.602,
+   "end": 22.122
+  },
+  {
+   "word": "Kind",
+   "start": 22.428,
+   "end": 22.819000000000003
+  },
+  {
+   "word": "words",
+   "start": 22.819,
+   "end": 23.165
+  },
+  {
+   "word": "mean",
+   "start": 23.166,
+   "end": 23.384
+  },
+  {
+   "word": "something",
+   "start": 23.384,
+   "end": 23.775
+  },
+  {
+   "word": "bad",
+   "start": 23.776,
+   "end": 23.993
+  },
+  {
+   "word": "is",
+   "start": 23.993,
+   "end": 24.122999999999998
+  },
+  {
+   "word": "coming.",
+   "start": 24.124,
+   "end": 24.689
+  },
+  {
+   "word": "And",
+   "start": 25.192,
+   "end": 25.325
+  },
+  {
+   "word": "a",
+   "start": 25.325,
+   "end": 25.369
+  },
+  {
+   "word": "2014",
+   "start": 25.37,
+   "end": 26.392
+  },
+  {
+   "word": "study",
+   "start": 26.392,
+   "end": 26.791999999999998
+  },
+  {
+   "word": "found",
+   "start": 26.792,
+   "end": 27.058
+  },
+  {
+   "word": "extra-big",
+   "start": 27.059,
+   "end": 27.77
+  },
+  {
+   "word": "praise",
+   "start": 27.77,
+   "end": 28.303
+  },
+  {
+   "word": "can",
+   "start": 28.303,
+   "end": 28.436
+  },
+  {
+   "word": "backfire",
+   "start": 28.436,
+   "end": 29.057
+  },
+  {
+   "word": "too.",
+   "start": 29.058,
+   "end": 29.592
+  },
+  {
+   "word": "Kids",
+   "start": 30.125,
+   "end": 30.436
+  },
+  {
+   "word": "with",
+   "start": 30.436,
+   "end": 30.658
+  },
+  {
+   "word": "low",
+   "start": 30.659,
+   "end": 30.924999999999997
+  },
+  {
+   "word": "self-esteem",
+   "start": 30.925,
+   "end": 31.769000000000002
+  },
+  {
+   "word": "who",
+   "start": 31.903,
+   "end": 32.08
+  },
+  {
+   "word": "heard",
+   "start": 32.081,
+   "end": 32.747
+  },
+  {
+   "word": "it",
+   "start": 32.748,
+   "end": 32.836
+  },
+  {
+   "word": "then",
+   "start": 32.836,
+   "end": 33.058
+  },
+  {
+   "word": "avoided",
+   "start": 33.059,
+   "end": 33.413999999999994
+  },
+  {
+   "word": "challenges.",
+   "start": 33.414,
+   "end": 34.214
+  },
+  {
+   "word": "Next",
+   "start": 34.709,
+   "end": 35
+  },
+  {
+   "word": "time,",
+   "start": 35.001,
+   "end": 35.541999999999994
+  },
+  {
+   "word": "let",
+   "start": 35.626,
+   "end": 35.751
+  },
+  {
+   "word": "the",
+   "start": 35.751,
+   "end": 35.916999999999994
+  },
+  {
+   "word": "compliment",
+   "start": 35.918,
+   "end": 36.458999999999996
+  },
+  {
+   "word": "land,",
+   "start": 36.459,
+   "end": 36.916000000000004
+  },
+  {
+   "word": "with",
+   "start": 36.958,
+   "end": 37.208999999999996
+  },
+  {
+   "word": "no",
+   "start": 37.209,
+   "end": 37.499
+  },
+  {
+   "word": "but",
+   "start": 37.5,
+   "end": 37.792
+  },
+  {
+   "word": "attached.",
+   "start": 37.793,
+   "end": 38.541
+  },
+  {
+   "word": "Tap",
+   "start": 39.017,
+   "end": 39.257000000000005
+  },
+  {
+   "word": "the",
+   "start": 39.257,
+   "end": 39.376999999999995
+  },
+  {
+   "word": "related",
+   "start": 39.377,
+   "end": 39.777
+  },
+  {
+   "word": "video",
+   "start": 39.777,
+   "end": 40.137
+  },
+  {
+   "word": "below",
+   "start": 40.137,
+   "end": 40.617
+  },
+  {
+   "word": "to",
+   "start": 40.617,
+   "end": 40.736
+  },
+  {
+   "word": "switch",
+   "start": 40.736,
+   "end": 41.096
+  },
+  {
+   "word": "the",
+   "start": 41.096,
+   "end": 41.257
+  },
+  {
+   "word": "alarm",
+   "start": 41.257,
+   "end": 41.536
+  },
+  {
+   "word": "off.",
+   "start": 41.536,
+   "end": 41.937000000000005
+  }
+ ]
+}

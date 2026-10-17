@@ -1,0 +1,596 @@
+{
+ "engine": "azure",
+ "text": "[tense curiosity] Why do you argue with people who compliment you? You list your mistakes before you can stop. A Texas lab found why.\n[calm wonder] Psychologist William Swann found your brain wants to be right about you, even more than it wants to feel good.\n[thoughtful reflection] If your inner map says five out of ten, a ten-out-of-ten compliment isn't a reward. It's a system error.\n[quiet intensity] In his studies, people who saw themselves negatively rated glowing feedback as less accurate than criticism.\n[wry humor] So you deflect. You erase the ten, and the map stays right.\n[warm encouragement] The fix: don't agree with the score. Just thank them for noticing. Thank you, that really means a lot.\n[confident] Tap the related video below for the other three switches.",
+ "words": [
+  {
+   "word": "Why",
+   "start": 0.067,
+   "end": 0.222
+  },
+  {
+   "word": "do",
+   "start": 0.223,
+   "end": 0.3
+  },
+  {
+   "word": "you",
+   "start": 0.3,
+   "end": 0.416
+  },
+  {
+   "word": "argue",
+   "start": 0.417,
+   "end": 0.688
+  },
+  {
+   "word": "with",
+   "start": 0.689,
+   "end": 0.844
+  },
+  {
+   "word": "people",
+   "start": 0.844,
+   "end": 1.077
+  },
+  {
+   "word": "who",
+   "start": 1.077,
+   "end": 1.232
+  },
+  {
+   "word": "compliment",
+   "start": 1.233,
+   "end": 1.7760000000000002
+  },
+  {
+   "word": "you?",
+   "start": 1.776,
+   "end": 2.009
+  },
+  {
+   "word": "You",
+   "start": 2.592,
+   "end": 2.862
+  },
+  {
+   "word": "list",
+   "start": 2.863,
+   "end": 3.135
+  },
+  {
+   "word": "your",
+   "start": 3.135,
+   "end": 3.2889999999999997
+  },
+  {
+   "word": "mistakes",
+   "start": 3.29,
+   "end": 3.7560000000000002
+  },
+  {
+   "word": "before",
+   "start": 3.756,
+   "end": 4.106
+  },
+  {
+   "word": "you",
+   "start": 4.106,
+   "end": 4.2219999999999995
+  },
+  {
+   "word": "can",
+   "start": 4.223,
+   "end": 4.3389999999999995
+  },
+  {
+   "word": "stop.",
+   "start": 4.339,
+   "end": 5.038
+  },
+  {
+   "word": "A",
+   "start": 5.233,
+   "end": 5.348999999999999
+  },
+  {
+   "word": "Texas",
+   "start": 5.349,
+   "end": 5.776
+  },
+  {
+   "word": "lab",
+   "start": 5.776,
+   "end": 5.97
+  },
+  {
+   "word": "found",
+   "start": 5.97,
+   "end": 6.241
+  },
+  {
+   "word": "why.",
+   "start": 6.242,
+   "end": 6.63
+  },
+  {
+   "word": "Psychologist",
+   "start": 7.063,
+   "end": 7.818
+  },
+  {
+   "word": "William",
+   "start": 7.819,
+   "end": 8.13
+  },
+  {
+   "word": "Swann",
+   "start": 8.13,
+   "end": 8.618
+  },
+  {
+   "word": "found",
+   "start": 8.619,
+   "end": 8.93
+  },
+  {
+   "word": "your",
+   "start": 8.93,
+   "end": 9.107
+  },
+  {
+   "word": "brain",
+   "start": 9.107,
+   "end": 9.507
+  },
+  {
+   "word": "wants",
+   "start": 9.507,
+   "end": 9.773
+  },
+  {
+   "word": "to",
+   "start": 9.774,
+   "end": 9.860999999999999
+  },
+  {
+   "word": "be",
+   "start": 9.862,
+   "end": 10.085
+  },
+  {
+   "word": "right",
+   "start": 10.085,
+   "end": 10.351
+  },
+  {
+   "word": "about",
+   "start": 10.352,
+   "end": 10.663
+  },
+  {
+   "word": "you,",
+   "start": 10.663,
+   "end": 11.15
+  },
+  {
+   "word": "even",
+   "start": 11.285,
+   "end": 11.596
+  },
+  {
+   "word": "more",
+   "start": 11.596,
+   "end": 11.907
+  },
+  {
+   "word": "than",
+   "start": 11.907,
+   "end": 12.084
+  },
+  {
+   "word": "it",
+   "start": 12.085,
+   "end": 12.173
+  },
+  {
+   "word": "wants",
+   "start": 12.174,
+   "end": 12.395999999999999
+  },
+  {
+   "word": "to",
+   "start": 12.396,
+   "end": 12.529
+  },
+  {
+   "word": "feel",
+   "start": 12.53,
+   "end": 12.796
+  },
+  {
+   "word": "good.",
+   "start": 12.796,
+   "end": 13.328999999999999
+  },
+  {
+   "word": "If",
+   "start": 13.818,
+   "end": 13.948
+  },
+  {
+   "word": "your",
+   "start": 13.949,
+   "end": 14.166
+  },
+  {
+   "word": "inner",
+   "start": 14.166,
+   "end": 14.383000000000001
+  },
+  {
+   "word": "map",
+   "start": 14.384,
+   "end": 14.644
+  },
+  {
+   "word": "says",
+   "start": 14.645,
+   "end": 14.991999999999999
+  },
+  {
+   "word": "five",
+   "start": 14.992,
+   "end": 15.339
+  },
+  {
+   "word": "out",
+   "start": 15.34,
+   "end": 15.47
+  },
+  {
+   "word": "of",
+   "start": 15.471,
+   "end": 15.601
+  },
+  {
+   "word": "ten,",
+   "start": 15.601,
+   "end": 16.121000000000002
+  },
+  {
+   "word": "a",
+   "start": 16.165,
+   "end": 16.296
+  },
+  {
+   "word": "ten-out-of-ten",
+   "start": 16.297,
+   "end": 16.992
+  },
+  {
+   "word": "compliment",
+   "start": 16.992,
+   "end": 17.643
+  },
+  {
+   "word": "isn't",
+   "start": 17.643,
+   "end": 17.991
+  },
+  {
+   "word": "a",
+   "start": 17.992,
+   "end": 18.035
+  },
+  {
+   "word": "reward.",
+   "start": 18.036,
+   "end": 18.818
+  },
+  {
+   "word": "It's",
+   "start": 18.862,
+   "end": 19.078999999999997
+  },
+  {
+   "word": "a",
+   "start": 19.079,
+   "end": 19.122
+  },
+  {
+   "word": "system",
+   "start": 19.123,
+   "end": 19.688000000000002
+  },
+  {
+   "word": "error.",
+   "start": 19.688,
+   "end": 20.209
+  },
+  {
+   "word": "In",
+   "start": 20.447,
+   "end": 20.532999999999998
+  },
+  {
+   "word": "his",
+   "start": 20.534,
+   "end": 20.663999999999998
+  },
+  {
+   "word": "studies,",
+   "start": 20.664,
+   "end": 21.272000000000002
+  },
+  {
+   "word": "people",
+   "start": 21.36,
+   "end": 21.750999999999998
+  },
+  {
+   "word": "who",
+   "start": 21.751,
+   "end": 21.881
+  },
+  {
+   "word": "saw",
+   "start": 21.881,
+   "end": 22.098
+  },
+  {
+   "word": "themselves",
+   "start": 22.099,
+   "end": 22.664
+  },
+  {
+   "word": "negatively",
+   "start": 22.664,
+   "end": 23.316000000000003
+  },
+  {
+   "word": "rated",
+   "start": 23.316,
+   "end": 23.707
+  },
+  {
+   "word": "glowing",
+   "start": 23.707,
+   "end": 24.185000000000002
+  },
+  {
+   "word": "feedback",
+   "start": 24.186,
+   "end": 24.838
+  },
+  {
+   "word": "as",
+   "start": 24.838,
+   "end": 25.055
+  },
+  {
+   "word": "less",
+   "start": 25.055,
+   "end": 25.402
+  },
+  {
+   "word": "accurate",
+   "start": 25.403,
+   "end": 26.011
+  },
+  {
+   "word": "than",
+   "start": 26.012,
+   "end": 26.229
+  },
+  {
+   "word": "criticism.",
+   "start": 26.229,
+   "end": 27.011
+  },
+  {
+   "word": "So",
+   "start": 27.433,
+   "end": 27.599
+  },
+  {
+   "word": "you",
+   "start": 27.599,
+   "end": 27.724
+  },
+  {
+   "word": "deflect.",
+   "start": 27.724,
+   "end": 28.474
+  },
+  {
+   "word": "You",
+   "start": 28.516,
+   "end": 28.766
+  },
+  {
+   "word": "erase",
+   "start": 28.766,
+   "end": 29.098999999999997
+  },
+  {
+   "word": "the",
+   "start": 29.099,
+   "end": 29.224
+  },
+  {
+   "word": "ten,",
+   "start": 29.224,
+   "end": 29.681
+  },
+  {
+   "word": "and",
+   "start": 29.723,
+   "end": 29.849
+  },
+  {
+   "word": "the",
+   "start": 29.849,
+   "end": 29.974
+  },
+  {
+   "word": "map",
+   "start": 29.974,
+   "end": 30.222
+  },
+  {
+   "word": "stays",
+   "start": 30.223,
+   "end": 30.557
+  },
+  {
+   "word": "right.",
+   "start": 30.558,
+   "end": 30.933
+  },
+  {
+   "word": "The",
+   "start": 31.432,
+   "end": 31.557
+  },
+  {
+   "word": "fix:",
+   "start": 31.557,
+   "end": 32.182
+  },
+  {
+   "word": "don't",
+   "start": 32.432,
+   "end": 32.723
+  },
+  {
+   "word": "agree",
+   "start": 32.724,
+   "end": 32.974
+  },
+  {
+   "word": "with",
+   "start": 32.974,
+   "end": 33.13999999999999
+  },
+  {
+   "word": "the",
+   "start": 33.141,
+   "end": 33.266
+  },
+  {
+   "word": "score.",
+   "start": 33.266,
+   "end": 33.849
+  },
+  {
+   "word": "Just",
+   "start": 33.849,
+   "end": 34.138999999999996
+  },
+  {
+   "word": "thank",
+   "start": 34.14,
+   "end": 34.391
+  },
+  {
+   "word": "them",
+   "start": 34.391,
+   "end": 34.556
+  },
+  {
+   "word": "for",
+   "start": 34.556,
+   "end": 34.681
+  },
+  {
+   "word": "noticing.",
+   "start": 34.681,
+   "end": 35.431999999999995
+  },
+  {
+   "word": "Thank",
+   "start": 35.516,
+   "end": 35.891
+  },
+  {
+   "word": "you,",
+   "start": 35.891,
+   "end": 36.306999999999995
+  },
+  {
+   "word": "that",
+   "start": 36.307,
+   "end": 36.64
+  },
+  {
+   "word": "really",
+   "start": 36.641,
+   "end": 37.016
+  },
+  {
+   "word": "means",
+   "start": 37.016,
+   "end": 37.224
+  },
+  {
+   "word": "a",
+   "start": 37.224,
+   "end": 37.306999999999995
+  },
+  {
+   "word": "lot.",
+   "start": 37.307,
+   "end": 37.682
+  },
+  {
+   "word": "Tap",
+   "start": 38.143,
+   "end": 38.343
+  },
+  {
+   "word": "the",
+   "start": 38.343,
+   "end": 38.463
+  },
+  {
+   "word": "related",
+   "start": 38.463,
+   "end": 38.823
+  },
+  {
+   "word": "video",
+   "start": 38.823,
+   "end": 39.143
+  },
+  {
+   "word": "below",
+   "start": 39.143,
+   "end": 39.503
+  },
+  {
+   "word": "for",
+   "start": 39.503,
+   "end": 39.623
+  },
+  {
+   "word": "the",
+   "start": 39.623,
+   "end": 39.782999999999994
+  },
+  {
+   "word": "other",
+   "start": 39.783,
+   "end": 40.023
+  },
+  {
+   "word": "three",
+   "start": 40.023,
+   "end": 40.262
+  },
+  {
+   "word": "switches.",
+   "start": 40.262,
+   "end": 40.863
+  }
+ ]
+}
