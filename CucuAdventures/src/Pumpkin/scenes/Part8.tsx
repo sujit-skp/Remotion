@@ -280,7 +280,7 @@ export const PART8_CUES: Cue[] = [
   c(L(109).start, "cheer", 1.5, 0.3),
   c(W(111, "rose"), "whoosh-soft", 1, 0.5),
   c(W(111, "shower"), "heavenly-shimmer", 3, 0.7),
-  c(W(111, "flickered"), "power-down", 1, 0.25),
+  c(W(111, "flickered"), "power-down-synth3", 1, 0.25),
   c(W(114, "sparkle"), "sparkle-synth", 1.2, 0.7),
   c(W(116, "sparkle"), "sparkle-synth", 1.2, 0.7),
   c(L(118).start, "boing", 0.6, 0.5),

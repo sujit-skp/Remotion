@@ -1,11 +1,11 @@
 """Turn Google Flow downloads into numbered, watermark-free scene images.
 
-    py -3.11 DevKathaHQ/prep_images.py "DevKathaHQ/Stories/01 Banasura Katha"            number + clean everything in images/inbox/
+    py -3.11 DevKathaHQ/prep_images.py "DevKathaHQ/Stories/01 Banasura Katha"            number + clean everything in media/images/inbox/
     py -3.11 DevKathaHQ/prep_images.py "DevKathaHQ/Stories/01 Banasura Katha" --dry-run  show the order, change nothing
     py -3.11 DevKathaHQ/prep_images.py "DevKathaHQ/Stories/01 Banasura Katha" --as 12    a regenerated image replaces scene12
     py -3.11 DevKathaHQ/prep_images.py <story> --start 41                                 number from scene41 (default: after the last sceneN)
 
-1. Order: the files in images/inbox/ are numbered by arrival (file modified time = when Flow's download landed),
+1. Order: the files in media/images/inbox/ are numbered by arrival (file modified time = when Flow's download landed),
    ties broken by the timestamp in Flow's file name (…_2K_202609062005.jpeg), then by name.
 2. Watermark: Gemini puts its sparkle in a fixed square at the bottom-right corner (96 px logo, 64 px margin when both
    sides are over 1024 px, else 48 px / 32 px). Only the sparkle's own shape (gemini-sparkle-96.png, measured from real
@@ -13,7 +13,7 @@
    Flat areas (plain sky) get a smooth OpenCV fill instead, because LaMa leaves specks there.
    --square inpaints the whole square instead. --opencv uses OpenCV instead
    (no iopaint needed, softer result).
-3. Output: images/sceneN.png. The originals move to images/originals/, and images/order.csv records
+3. Output: media/images/sceneN.png. The originals move to media/images/originals/, and media/images/order.csv records
    scene, original name, arrival time, so nothing is lost and the order can be checked.
 """
 import argparse
@@ -112,8 +112,8 @@ def clean_opencv(jobs):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("story", help="story folder (uses images/inbox) or any folder of images with --inbox")
-    ap.add_argument("--inbox", help="folder with the Flow downloads (default: <story>/images/inbox)")
+    ap.add_argument("story", help="story folder (uses media/images/inbox) or any folder of images with --inbox")
+    ap.add_argument("--inbox", help="folder with the Flow downloads (default: <story>/media/images/inbox)")
     ap.add_argument("--start", type=int, help="first scene number (default: after the last sceneN.png)")
     ap.add_argument("--as", dest="as_", type=int, help="one image only: save it as this scene number (replaces it)")
     ap.add_argument("--dry-run", action="store_true", help="print the order, change nothing")
@@ -124,7 +124,8 @@ def main():
     a = ap.parse_args()
 
     story = Path(a.story).resolve()
-    images = story / "images" if (story / "images").is_dir() or not a.inbox else story
+    # story images live in media/images/ (all projects, 2026-10-17); older stories may still use images/
+    images = (story / "media" / "images" if (story / "media" / "images").is_dir() or not (story / "images").is_dir() else story / "images") if not a.inbox or (story / "media" / "images").is_dir() or (story / "images").is_dir() else story
     inbox = Path(a.inbox).resolve() if a.inbox else images / "inbox"
     if not inbox.is_dir():
         sys.exit(f"no inbox folder: {inbox}  (put the Flow downloads there)")

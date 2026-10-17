@@ -10,7 +10,7 @@ export type SfxName =
   | "cash-register" | "coins" | "money-count" | "jackpot" | "forklift" | "ship-horn"
   | "clock-tick" | "car-horn" | "car-zoom" | "helicopter" | "plane"
   | "phone-hold" | "dice" | "candy-jar" | "camera-shutter" | "treadmill" | "thermostat"
-  | "neuron-zap" | "power-down" | "glitch" | "beep-monitor" | "baboon" | "savanna"
+  | "neuron-zap" | "power-down" | "power-down-synth" | "power-down-synth1" | "power-down-synth2" | "power-down-synth3" | "glitch" | "beep-monitor" | "baboon" | "savanna"
   | "flatline" | "tunnel-wind" | "glass-shatter" | "heavenly-shimmer" | "heavenly-shimmer1" | "heavenly-shimmer2" | "footsteps" | "door-light"
   // generated with tools/synth.py
   | "phone-buzz" | "notification" | "notification1"
@@ -63,7 +63,11 @@ export interface SfxCue {
 // Families of interchangeable files. rotateVariants() cycles each family in time order across a whole
 // story, so the same file never plays twice in a row (the user dislikes hearing the same sound over and over).
 // Cues can name any member (usually the original); the rotation picks the actual file.
+// power-down family (tools/synth.py powerdown, 2026-10-17): the original was replaced (clean end) + 4 synthesised siblings
+export const POWER_DOWN_FAMILY: readonly SfxName[] = ["power-down", "power-down-synth", "power-down-synth1", "power-down-synth2", "power-down-synth3"];
+
 export const VARIANT_GROUPS: readonly (readonly SfxName[])[] = [
+  POWER_DOWN_FAMILY,
   ["heavenly-shimmer", "heavenly-shimmer1", "heavenly-shimmer2"],
   ["notification", "notification1"],
   ["roar-synth", "roar-synth1"],

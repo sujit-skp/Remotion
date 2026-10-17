@@ -9,6 +9,8 @@
 - writes <story>/assets.json: which scenes have images, which cards exist, music yes/no, the SFX library names
   (the composition imports it, so missing files never break a render)
 Everything stays in the story folder; public/ only holds hard links.
+Media layout (all projects, 2026-10-17): media/audio/ (voiceover.wav, music.mp3), media/images/ (sceneN.png, 4k/, inbox/,
+originals/, namecards/). Older stories with the files at the root / images/ / namecards/ still work.
 """
 import json
 import os
@@ -35,11 +37,12 @@ def main():
     assets = {"images": [], "cards": [], "music": False, "voiceover": False}
 
     for name, key in (("voiceover.wav", "voiceover"), ("music.mp3", "music")):
-        if (story / name).exists():
-            link(story / name, pub / name)
+        src = next((p for p in (story / "media" / "audio" / name, story / name) if p.exists()), None)
+        if src:
+            link(src, pub / name)
             assets[key] = True
 
-    imgs = story / "images"
+    imgs = story / "media" / "images" if (story / "media" / "images").is_dir() or not (story / "images").is_dir() else story / "images"
     k4 = imgs / "4k"
     for p in sorted(imgs.glob("scene*.png"), key=lambda p: int(re.sub(r"\D", "", p.stem) or 0)):
         m = re.fullmatch(r"scene(\d+)", p.stem)
@@ -56,7 +59,8 @@ def main():
         link(out, pub / "img" / f"scene{n}.jpg")
         assets["images"].append(n)
 
-    for p in sorted((story / "namecards").glob("*.png")) if (story / "namecards").is_dir() else []:
+    cards = next((d for d in (story / "media" / "images" / "namecards", story / "namecards") if d.is_dir()), None)
+    for p in sorted(cards.glob("*.png")) if cards else []:
         link(p, pub / "cards" / p.name)
         assets["cards"].append(p.stem)
 

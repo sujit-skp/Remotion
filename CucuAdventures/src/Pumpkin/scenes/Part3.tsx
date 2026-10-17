@@ -386,7 +386,7 @@ export const PART3_CUES: Cue[] = [
   c(W(32, "wind") - 0.3, "tunnel-wind", 4, 0.5),
   c(W(32, "once"), "click-synth", 0.4, 0.7),
   c(W(32, "twice"), "click-synth1", 0.4, 0.7),
-  c(W(32, "POOF") - 0.05, "power-down", 1.6, 0.8),
+  c(W(32, "POOF") - 0.05, "power-down-synth1", 1.6, 0.8),
   c(L(33).start, "gasp", 1, 0.5),
   c(L(35).start + 0.6, "squeak", 0.6, 0.8),
   c(L(35).start + 1.5, "thud-synth", 0.6, 0.5),

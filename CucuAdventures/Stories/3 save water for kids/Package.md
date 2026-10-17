@@ -11,8 +11,8 @@ channel: cucu-adventures
 ---
 
 ## 🎬 YOUTUBE · Video
-file: renders/Last-Drop-4K.mp4
-thumbnail: thumbnails/Thumb1-H-8K.png
+file: media/videos/Last-Drop-4K.mp4
+thumbnail: media/images/thumbnails/Thumb1-H-8K.png
 made-for-kids: yes
 ai-content: no
 captions: voiceover.srt
@@ -149,7 +149,7 @@ Each is an 8K PNG (16:9 = 7680×4320, 9:16 = 4320×7680).
 ---
 
 ## 📱 SHORT 1 · Last-Drop-Short-1-No-Water
-thumbnail: thumbnails/Thumb2-V-8K.png
+thumbnail: media/images/thumbnails/Thumb2-V-8K.png
 ### YouTube title
 The water is GONE?! 😱💧 #Shorts #KidsStory
 ### YouTube description
@@ -175,7 +175,7 @@ The good news? Kids are the best water heroes there are. Turning off the tap whi
 Maybe the water is sleeping? 😴💧 Where did all the water go? #savewater #kidsstories #kidscartoon #everydropcounts #fyp
 
 ## 📱 SHORT 2 · Last-Drop-Short-2-Meet-Wally
-thumbnail: thumbnails/Thumb1-V-8K.png
+thumbnail: media/images/thumbnails/Thumb1-V-8K.png
 ### YouTube title
 Meet Wally, a VERY important water drop 💧 #Shorts
 ### YouTube description
@@ -203,7 +203,7 @@ This is the heart of The Last Drop: kids don't need to feel guilty, they just ne
 "You didn't lose your water. You wasted it." 💧 Meet Wally! #savewater #kidscartoon #watercycle #kidsstories #fyp
 
 ## 📱 SHORT 3 · Last-Drop-Short-3-Bath-Monster
-thumbnail: thumbnails/Thumb3-V-8K.png
+thumbnail: media/images/thumbnails/Thumb3-V-8K.png
 ### YouTube title
 The Bath Monster's tub is OVERFLOWING! 🛁🦆 #Shorts
 ### YouTube description
@@ -229,7 +229,7 @@ This is one of our favourite moments in The Last Drop, because it shows kids tha
 The Bath Monster learns to save water… and gives the BIGGEST hug 🦆🛁 Oooof! #savewater #funnykids #kidscartoon #bathtime #fyp
 
 ## 📱 SHORT 4 · Last-Drop-Short-4-Toothbrush-Race
-thumbnail: thumbnails/Thumb4-V-8K.png
+thumbnail: media/images/thumbnails/Thumb4-V-8K.png
 ### YouTube title
 The Toothbrush Race! 🪥 3… 2… 1… GO! #Shorts
 ### YouTube description
@@ -255,7 +255,7 @@ It's the easiest water-saving habit for little ones, and it works best as a game
 3… 2… 1… GO! 🪥 Will your tap sleep while you brush tonight? 😴💧 #savewater #brushyourteeth #kidscartoon #goodhabits #fyp
 
 ## 📱 SHORT 5 · Last-Drop-Short-5-Water-Challenge
-thumbnail: thumbnails/Thumb5-V-8K.png
+thumbnail: media/images/thumbnails/Thumb5-V-8K.png
 ### YouTube title
 The Great Water Challenge! Can YOU get 5/5? 💧 #Shorts
 ### YouTube description

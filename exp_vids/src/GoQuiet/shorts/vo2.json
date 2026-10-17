@@ -1,0 +1,706 @@
+{
+ "engine": "azure",
+ "text": "[tense curiosity] Why can't you form words when you're hurt?\n[quiet intensity] Brain scans from 1996 show your brain cuts the power before you ever speak.\n[quiet intensity] You know what you want to say, but your throat locks up.\n[calm wonder] You aren't failing at communication. Your brain just turned down the power to your voice.\n[tense curiosity] At Harvard, researchers scanned trauma survivors as they relived their most painful memories.\n[quiet intensity] When the pain hit, the amygdala, the brain's smoke detector, lit up.\n[tense curiosity] At the same time, Broca's area, a region that turns thoughts into speech, went quiet.\n[thoughtful reflection] Your brain pours its energy into survival, and leaves very little for sentences.\n[calm wonder] So when someone asks, \"Why won't you just talk to me?\", the honest answer is: the part that makes words is barely online.\n[tense curiosity] Tap the related video right here to learn how to bring a frozen brain back online.",
+ "words": [
+  {
+   "word": "Why",
+   "start": 0.067,
+   "end": 0.183
+  },
+  {
+   "word": "can't",
+   "start": 0.184,
+   "end": 0.455
+  },
+  {
+   "word": "you",
+   "start": 0.456,
+   "end": 0.572
+  },
+  {
+   "word": "form",
+   "start": 0.572,
+   "end": 0.727
+  },
+  {
+   "word": "words",
+   "start": 0.728,
+   "end": 0.999
+  },
+  {
+   "word": "when",
+   "start": 1.0,
+   "end": 1.155
+  },
+  {
+   "word": "you're",
+   "start": 1.155,
+   "end": 1.388
+  },
+  {
+   "word": "hurt?",
+   "start": 1.388,
+   "end": 1.698
+  },
+  {
+   "word": "Brain",
+   "start": 1.848,
+   "end": 2.195
+  },
+  {
+   "word": "scans",
+   "start": 2.195,
+   "end": 2.499
+  },
+  {
+   "word": "from 1996",
+   "start": 2.5,
+   "end": 3.586
+  },
+  {
+   "word": "show",
+   "start": 3.587,
+   "end": 3.803
+  },
+  {
+   "word": "your",
+   "start": 3.803,
+   "end": 3.978
+  },
+  {
+   "word": "brain",
+   "start": 3.978,
+   "end": 4.369
+  },
+  {
+   "word": "cuts",
+   "start": 4.369,
+   "end": 4.672
+  },
+  {
+   "word": "the",
+   "start": 4.673,
+   "end": 4.846
+  },
+  {
+   "word": "power",
+   "start": 4.846,
+   "end": 5.237
+  },
+  {
+   "word": "before",
+   "start": 5.238,
+   "end": 5.586
+  },
+  {
+   "word": "you",
+   "start": 5.587,
+   "end": 5.759
+  },
+  {
+   "word": "ever",
+   "start": 5.759,
+   "end": 5.977
+  },
+  {
+   "word": "speak.",
+   "start": 5.978,
+   "end": 6.586
+  },
+  {
+   "word": "You",
+   "start": 6.736,
+   "end": 6.866
+  },
+  {
+   "word": "know",
+   "start": 6.867,
+   "end": 7.084
+  },
+  {
+   "word": "what",
+   "start": 7.084,
+   "end": 7.475
+  },
+  {
+   "word": "you",
+   "start": 7.476,
+   "end": 7.606
+  },
+  {
+   "word": "want",
+   "start": 7.606,
+   "end": 7.997
+  },
+  {
+   "word": "to",
+   "start": 8.147,
+   "end": 8.233
+  },
+  {
+   "word": "say,",
+   "start": 8.234,
+   "end": 8.364
+  },
+  {
+   "word": "but",
+   "start": 8.365,
+   "end": 8.495
+  },
+  {
+   "word": "your",
+   "start": 8.495,
+   "end": 8.668
+  },
+  {
+   "word": "throat",
+   "start": 8.669,
+   "end": 8.928
+  },
+  {
+   "word": "locks",
+   "start": 8.929,
+   "end": 9.19
+  },
+  {
+   "word": "up.",
+   "start": 9.191,
+   "end": 9.537
+  },
+  {
+   "word": "You",
+   "start": 9.687,
+   "end": 9.864
+  },
+  {
+   "word": "aren't",
+   "start": 9.865,
+   "end": 10.131
+  },
+  {
+   "word": "failing",
+   "start": 10.132,
+   "end": 10.487
+  },
+  {
+   "word": "at",
+   "start": 10.487,
+   "end": 10.575
+  },
+  {
+   "word": "communication.",
+   "start": 10.576,
+   "end": 11.642
+  },
+  {
+   "word": "Your",
+   "start": 11.792,
+   "end": 12.058
+  },
+  {
+   "word": "brain",
+   "start": 12.058,
+   "end": 12.413
+  },
+  {
+   "word": "just",
+   "start": 12.414,
+   "end": 12.636
+  },
+  {
+   "word": "turned",
+   "start": 12.636,
+   "end": 12.947
+  },
+  {
+   "word": "down",
+   "start": 12.947,
+   "end": 13.169
+  },
+  {
+   "word": "the",
+   "start": 13.169,
+   "end": 13.301
+  },
+  {
+   "word": "power",
+   "start": 13.302,
+   "end": 13.569
+  },
+  {
+   "word": "to",
+   "start": 13.569,
+   "end": 13.657
+  },
+  {
+   "word": "your",
+   "start": 13.658,
+   "end": 13.834
+  },
+  {
+   "word": "voice.",
+   "start": 13.835,
+   "end": 14.502
+  },
+  {
+   "word": "At",
+   "start": 14.652,
+   "end": 14.807
+  },
+  {
+   "word": "Harvard,",
+   "start": 14.807,
+   "end": 15.428
+  },
+  {
+   "word": "researchers",
+   "start": 15.428,
+   "end": 16.049
+  },
+  {
+   "word": "scanned",
+   "start": 16.05,
+   "end": 16.477
+  },
+  {
+   "word": "trauma",
+   "start": 16.477,
+   "end": 16.786
+  },
+  {
+   "word": "survivors",
+   "start": 16.787,
+   "end": 17.37
+  },
+  {
+   "word": "as",
+   "start": 17.37,
+   "end": 17.486
+  },
+  {
+   "word": "they",
+   "start": 17.487,
+   "end": 17.641
+  },
+  {
+   "word": "relived",
+   "start": 17.641,
+   "end": 18.068
+  },
+  {
+   "word": "their",
+   "start": 18.068,
+   "end": 18.262
+  },
+  {
+   "word": "most",
+   "start": 18.262,
+   "end": 18.573
+  },
+  {
+   "word": "painful",
+   "start": 18.574,
+   "end": 19.04
+  },
+  {
+   "word": "memories.",
+   "start": 19.04,
+   "end": 19.661
+  },
+  {
+   "word": "When",
+   "start": 19.811,
+   "end": 19.984
+  },
+  {
+   "word": "the",
+   "start": 19.985,
+   "end": 20.115
+  },
+  {
+   "word": "pain",
+   "start": 20.115,
+   "end": 20.419
+  },
+  {
+   "word": "hit,",
+   "start": 20.42,
+   "end": 20.767
+  },
+  {
+   "word": "the",
+   "start": 20.917,
+   "end": 21.177
+  },
+  {
+   "word": "amygdala,",
+   "start": 21.178,
+   "end": 21.873
+  },
+  {
+   "word": "the",
+   "start": 21.961,
+   "end": 22.177
+  },
+  {
+   "word": "brain's",
+   "start": 22.177,
+   "end": 22.524
+  },
+  {
+   "word": "smoke",
+   "start": 22.525,
+   "end": 22.83
+  },
+  {
+   "word": "detector,",
+   "start": 22.83,
+   "end": 23.351
+  },
+  {
+   "word": "lit",
+   "start": 23.352,
+   "end": 23.611
+  },
+  {
+   "word": "up.",
+   "start": 23.612,
+   "end": 23.96
+  },
+  {
+   "word": "At",
+   "start": 24.11,
+   "end": 24.226
+  },
+  {
+   "word": "the",
+   "start": 24.227,
+   "end": 24.343
+  },
+  {
+   "word": "same",
+   "start": 24.343,
+   "end": 24.614
+  },
+  {
+   "word": "time,",
+   "start": 24.615,
+   "end": 25.158
+  },
+  {
+   "word": "Broca's",
+   "start": 25.198,
+   "end": 25.664
+  },
+  {
+   "word": "area,",
+   "start": 25.664,
+   "end": 25.935
+  },
+  {
+   "word": "a",
+   "start": 25.936,
+   "end": 26.285
+  },
+  {
+   "word": "region",
+   "start": 26.285,
+   "end": 26.672
+  },
+  {
+   "word": "that",
+   "start": 26.673,
+   "end": 26.829
+  },
+  {
+   "word": "turns",
+   "start": 26.829,
+   "end": 27.177
+  },
+  {
+   "word": "thoughts",
+   "start": 27.177,
+   "end": 27.721
+  },
+  {
+   "word": "into",
+   "start": 27.761,
+   "end": 27.955
+  },
+  {
+   "word": "speech,",
+   "start": 27.955,
+   "end": 28.77
+  },
+  {
+   "word": "went",
+   "start": 28.771,
+   "end": 29.004
+  },
+  {
+   "word": "quiet.",
+   "start": 29.004,
+   "end": 29.47
+  },
+  {
+   "word": "Your",
+   "start": 29.62,
+   "end": 29.793
+  },
+  {
+   "word": "brain",
+   "start": 29.794,
+   "end": 30.228
+  },
+  {
+   "word": "pours",
+   "start": 30.228,
+   "end": 30.662
+  },
+  {
+   "word": "its",
+   "start": 30.663,
+   "end": 30.88
+  },
+  {
+   "word": "energy",
+   "start": 30.88,
+   "end": 31.271
+  },
+  {
+   "word": "into",
+   "start": 31.272,
+   "end": 31.445
+  },
+  {
+   "word": "survival,",
+   "start": 31.446,
+   "end": 32.227
+  },
+  {
+   "word": "and",
+   "start": 32.359,
+   "end": 32.532
+  },
+  {
+   "word": "leaves",
+   "start": 32.533,
+   "end": 32.837
+  },
+  {
+   "word": "very",
+   "start": 32.837,
+   "end": 33.14
+  },
+  {
+   "word": "little",
+   "start": 33.14,
+   "end": 33.445
+  },
+  {
+   "word": "for",
+   "start": 33.446,
+   "end": 33.576
+  },
+  {
+   "word": "sentences.",
+   "start": 33.576,
+   "end": 34.402
+  },
+  {
+   "word": "So",
+   "start": 34.552,
+   "end": 34.774
+  },
+  {
+   "word": "when",
+   "start": 34.774,
+   "end": 34.951
+  },
+  {
+   "word": "someone",
+   "start": 34.952,
+   "end": 35.307
+  },
+  {
+   "word": "asks,\"",
+   "start": 35.307,
+   "end": 36.018
+  },
+  {
+   "word": "Why",
+   "start": 36.018,
+   "end": 36.24
+  },
+  {
+   "word": "won't",
+   "start": 36.24,
+   "end": 36.505
+  },
+  {
+   "word": "you",
+   "start": 36.506,
+   "end": 36.64
+  },
+  {
+   "word": "just",
+   "start": 36.64,
+   "end": 36.905
+  },
+  {
+   "word": "talk",
+   "start": 36.906,
+   "end": 37.262
+  },
+  {
+   "word": "to",
+   "start": 37.263,
+   "end": 37.35
+  },
+  {
+   "word": "me?\",",
+   "start": 37.35,
+   "end": 37.972
+  },
+  {
+   "word": "the",
+   "start": 38.062,
+   "end": 38.329
+  },
+  {
+   "word": "honest",
+   "start": 38.329,
+   "end": 38.639
+  },
+  {
+   "word": "answer",
+   "start": 38.639,
+   "end": 39.084
+  },
+  {
+   "word": "is:",
+   "start": 39.085,
+   "end": 39.662
+  },
+  {
+   "word": "the",
+   "start": 39.707,
+   "end": 39.929
+  },
+  {
+   "word": "part",
+   "start": 39.929,
+   "end": 40.151
+  },
+  {
+   "word": "that",
+   "start": 40.152,
+   "end": 40.329
+  },
+  {
+   "word": "makes",
+   "start": 40.329,
+   "end": 40.595
+  },
+  {
+   "word": "words",
+   "start": 40.596,
+   "end": 41.173
+  },
+  {
+   "word": "is",
+   "start": 41.174,
+   "end": 41.396
+  },
+  {
+   "word": "barely",
+   "start": 41.396,
+   "end": 41.884
+  },
+  {
+   "word": "online.",
+   "start": 41.885,
+   "end": 42.596
+  },
+  {
+   "word": "Tap",
+   "start": 42.746,
+   "end": 42.979
+  },
+  {
+   "word": "the",
+   "start": 42.979,
+   "end": 43.095
+  },
+  {
+   "word": "related",
+   "start": 43.095,
+   "end": 43.444
+  },
+  {
+   "word": "video",
+   "start": 43.445,
+   "end": 43.833
+  },
+  {
+   "word": "right",
+   "start": 43.833,
+   "end": 44.104
+  },
+  {
+   "word": "here",
+   "start": 44.105,
+   "end": 44.376
+  },
+  {
+   "word": "to",
+   "start": 44.377,
+   "end": 44.492
+  },
+  {
+   "word": "learn",
+   "start": 44.492,
+   "end": 44.687
+  },
+  {
+   "word": "how",
+   "start": 44.688,
+   "end": 44.803
+  },
+  {
+   "word": "to",
+   "start": 44.803,
+   "end": 44.88
+  },
+  {
+   "word": "bring",
+   "start": 44.881,
+   "end": 45.076
+  },
+  {
+   "word": "a",
+   "start": 45.076,
+   "end": 45.114
+  },
+  {
+   "word": "frozen",
+   "start": 45.115,
+   "end": 45.503
+  },
+  {
+   "word": "brain",
+   "start": 45.503,
+   "end": 45.851
+  },
+  {
+   "word": "back",
+   "start": 45.852,
+   "end": 46.124
+  },
+  {
+   "word": "online.",
+   "start": 46.124,
+   "end": 46.706
+  }
+ ]
+}

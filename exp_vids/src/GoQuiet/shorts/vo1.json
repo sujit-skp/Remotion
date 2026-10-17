@@ -1,0 +1,646 @@
+{
+ "engine": "azure",
+ "text": "[tense curiosity] Why does your partner go silent in a fight? You think they don't care.\n[quiet intensity] But lab sensors caught their heart racing past one hundred, before they said a word.\n[calm wonder] Look at Ethan. On the outside, his face is blank. He stares at Maya's text and says nothing.\n[tense curiosity] It looks cold. Maybe even manipulative.\n[quiet intensity] Now flip on the sensors from John Gottman's famous relationship lab.\n[tense curiosity] While Ethan sits frozen like a statue, his heart rate shoots past one hundred beats a minute.\n[quiet intensity] Stress hormones flood his bloodstream. His body treats the argument like a physical threat.\n[thoughtful reflection] He isn't shutting you out to win. He's pulling the emergency brake, because his nervous system is drowning.\n[tense curiosity] Tap the related video below to see why his brain unplugs his ability to speak.",
+ "words": [
+  {
+   "word": "Why",
+   "start": 0.067,
+   "end": 0.3
+  },
+  {
+   "word": "does",
+   "start": 0.3,
+   "end": 0.999
+  },
+  {
+   "word": "your",
+   "start": 1.0,
+   "end": 1.194
+  },
+  {
+   "word": "partner",
+   "start": 1.194,
+   "end": 1.543
+  },
+  {
+   "word": "go",
+   "start": 1.543,
+   "end": 1.62
+  },
+  {
+   "word": "silent",
+   "start": 1.621,
+   "end": 1.892
+  },
+  {
+   "word": "in",
+   "start": 1.893,
+   "end": 1.969
+  },
+  {
+   "word": "a",
+   "start": 1.969,
+   "end": 2.008
+  },
+  {
+   "word": "fight?",
+   "start": 2.009,
+   "end": 2.203
+  },
+  {
+   "word": "You",
+   "start": 2.353,
+   "end": 2.469
+  },
+  {
+   "word": "think",
+   "start": 2.47,
+   "end": 2.663
+  },
+  {
+   "word": "they",
+   "start": 2.663,
+   "end": 2.819
+  },
+  {
+   "word": "don't",
+   "start": 2.819,
+   "end": 3.013
+  },
+  {
+   "word": "care.",
+   "start": 3.013,
+   "end": 3.401
+  },
+  {
+   "word": "But",
+   "start": 3.551,
+   "end": 3.724
+  },
+  {
+   "word": "lab",
+   "start": 3.725,
+   "end": 3.985
+  },
+  {
+   "word": "sensors",
+   "start": 3.986,
+   "end": 4.507
+  },
+  {
+   "word": "caught",
+   "start": 4.508,
+   "end": 4.899
+  },
+  {
+   "word": "their",
+   "start": 4.899,
+   "end": 5.116
+  },
+  {
+   "word": "heart",
+   "start": 5.117,
+   "end": 5.551
+  },
+  {
+   "word": "racing",
+   "start": 5.551,
+   "end": 6.072
+  },
+  {
+   "word": "past",
+   "start": 6.073,
+   "end": 6.463
+  },
+  {
+   "word": "one",
+   "start": 6.463,
+   "end": 6.594
+  },
+  {
+   "word": "hundred,",
+   "start": 6.595,
+   "end": 7.376
+  },
+  {
+   "word": "before",
+   "start": 7.376,
+   "end": 7.724
+  },
+  {
+   "word": "they",
+   "start": 7.725,
+   "end": 7.898
+  },
+  {
+   "word": "said",
+   "start": 7.899,
+   "end": 8.072
+  },
+  {
+   "word": "a",
+   "start": 8.073,
+   "end": 8.116
+  },
+  {
+   "word": "word.",
+   "start": 8.117,
+   "end": 8.638
+  },
+  {
+   "word": "Look",
+   "start": 8.788,
+   "end": 8.965
+  },
+  {
+   "word": "at",
+   "start": 8.966,
+   "end": 9.054
+  },
+  {
+   "word": "Ethan.",
+   "start": 9.055,
+   "end": 9.632
+  },
+  {
+   "word": "On",
+   "start": 9.782,
+   "end": 9.959
+  },
+  {
+   "word": "the",
+   "start": 9.96,
+   "end": 10.137
+  },
+  {
+   "word": "outside,",
+   "start": 10.137,
+   "end": 10.937
+  },
+  {
+   "word": "his",
+   "start": 10.937,
+   "end": 11.159
+  },
+  {
+   "word": "face",
+   "start": 11.16,
+   "end": 11.47
+  },
+  {
+   "word": "is",
+   "start": 11.47,
+   "end": 11.604
+  },
+  {
+   "word": "blank.",
+   "start": 11.604,
+   "end": 12.447
+  },
+  {
+   "word": "He",
+   "start": 12.492,
+   "end": 12.715
+  },
+  {
+   "word": "stares",
+   "start": 12.715,
+   "end": 13.07
+  },
+  {
+   "word": "at",
+   "start": 13.071,
+   "end": 13.159
+  },
+  {
+   "word": "Maya's",
+   "start": 13.16,
+   "end": 13.56
+  },
+  {
+   "word": "text",
+   "start": 13.56,
+   "end": 14.182
+  },
+  {
+   "word": "and",
+   "start": 14.182,
+   "end": 14.448
+  },
+  {
+   "word": "says",
+   "start": 14.449,
+   "end": 14.715
+  },
+  {
+   "word": "nothing.",
+   "start": 14.715,
+   "end": 15.248
+  },
+  {
+   "word": "It",
+   "start": 15.398,
+   "end": 15.475
+  },
+  {
+   "word": "looks",
+   "start": 15.476,
+   "end": 15.709
+  },
+  {
+   "word": "cold.",
+   "start": 15.709,
+   "end": 16.213
+  },
+  {
+   "word": "Maybe",
+   "start": 16.363,
+   "end": 16.79
+  },
+  {
+   "word": "even",
+   "start": 16.79,
+   "end": 16.984
+  },
+  {
+   "word": "manipulative.",
+   "start": 16.984,
+   "end": 17.682
+  },
+  {
+   "word": "Now",
+   "start": 17.832,
+   "end": 18.092
+  },
+  {
+   "word": "flip",
+   "start": 18.093,
+   "end": 18.397
+  },
+  {
+   "word": "on",
+   "start": 18.398,
+   "end": 18.528
+  },
+  {
+   "word": "the",
+   "start": 18.528,
+   "end": 18.658
+  },
+  {
+   "word": "sensors",
+   "start": 18.659,
+   "end": 19.137
+  },
+  {
+   "word": "from",
+   "start": 19.137,
+   "end": 19.31
+  },
+  {
+   "word": "John",
+   "start": 19.311,
+   "end": 19.658
+  },
+  {
+   "word": "Gottman's",
+   "start": 19.659,
+   "end": 20.179
+  },
+  {
+   "word": "famous",
+   "start": 20.179,
+   "end": 20.57
+  },
+  {
+   "word": "relationship",
+   "start": 20.571,
+   "end": 21.223
+  },
+  {
+   "word": "lab.",
+   "start": 21.223,
+   "end": 21.614
+  },
+  {
+   "word": "While",
+   "start": 21.764,
+   "end": 21.958
+  },
+  {
+   "word": "Ethan",
+   "start": 21.959,
+   "end": 22.308
+  },
+  {
+   "word": "sits",
+   "start": 22.308,
+   "end": 22.618
+  },
+  {
+   "word": "frozen",
+   "start": 22.619,
+   "end": 23.046
+  },
+  {
+   "word": "like",
+   "start": 23.046,
+   "end": 23.201
+  },
+  {
+   "word": "a",
+   "start": 23.201,
+   "end": 23.239
+  },
+  {
+   "word": "statue,",
+   "start": 23.24,
+   "end": 23.9
+  },
+  {
+   "word": "his",
+   "start": 24.05,
+   "end": 24.243
+  },
+  {
+   "word": "heart",
+   "start": 24.243,
+   "end": 24.515
+  },
+  {
+   "word": "rate",
+   "start": 24.516,
+   "end": 24.786
+  },
+  {
+   "word": "shoots",
+   "start": 24.786,
+   "end": 25.135
+  },
+  {
+   "word": "past",
+   "start": 25.136,
+   "end": 25.564
+  },
+  {
+   "word": "one",
+   "start": 25.564,
+   "end": 25.835
+  },
+  {
+   "word": "hundred",
+   "start": 25.836,
+   "end": 26.185
+  },
+  {
+   "word": "beats",
+   "start": 26.185,
+   "end": 26.418
+  },
+  {
+   "word": "a",
+   "start": 26.419,
+   "end": 26.457
+  },
+  {
+   "word": "minute.",
+   "start": 26.457,
+   "end": 26.845
+  },
+  {
+   "word": "Stress",
+   "start": 26.995,
+   "end": 27.429
+  },
+  {
+   "word": "hormones",
+   "start": 27.43,
+   "end": 27.908
+  },
+  {
+   "word": "flood",
+   "start": 27.909,
+   "end": 28.213
+  },
+  {
+   "word": "his",
+   "start": 28.213,
+   "end": 28.386
+  },
+  {
+   "word": "bloodstream.",
+   "start": 28.387,
+   "end": 29.43
+  },
+  {
+   "word": "His",
+   "start": 29.474,
+   "end": 29.647
+  },
+  {
+   "word": "body",
+   "start": 29.648,
+   "end": 29.995
+  },
+  {
+   "word": "treats",
+   "start": 29.995,
+   "end": 30.341
+  },
+  {
+   "word": "the",
+   "start": 30.342,
+   "end": 30.517
+  },
+  {
+   "word": "argument",
+   "start": 30.517,
+   "end": 30.95
+  },
+  {
+   "word": "like",
+   "start": 30.951,
+   "end": 31.169
+  },
+  {
+   "word": "a",
+   "start": 31.169,
+   "end": 31.255
+  },
+  {
+   "word": "physical",
+   "start": 31.256,
+   "end": 31.69
+  },
+  {
+   "word": "threat.",
+   "start": 31.691,
+   "end": 32.169
+  },
+  {
+   "word": "He",
+   "start": 32.319,
+   "end": 32.449
+  },
+  {
+   "word": "isn't",
+   "start": 32.449,
+   "end": 32.753
+  },
+  {
+   "word": "shutting",
+   "start": 32.753,
+   "end": 33.1
+  },
+  {
+   "word": "you",
+   "start": 33.101,
+   "end": 33.231
+  },
+  {
+   "word": "out",
+   "start": 33.232,
+   "end": 33.405
+  },
+  {
+   "word": "to",
+   "start": 33.406,
+   "end": 33.579
+  },
+  {
+   "word": "win.",
+   "start": 33.579,
+   "end": 34.1
+  },
+  {
+   "word": "He's",
+   "start": 34.25,
+   "end": 34.51
+  },
+  {
+   "word": "pulling",
+   "start": 34.51,
+   "end": 34.856
+  },
+  {
+   "word": "the",
+   "start": 34.857,
+   "end": 34.988
+  },
+  {
+   "word": "emergency",
+   "start": 34.989,
+   "end": 35.51
+  },
+  {
+   "word": "brake,",
+   "start": 35.51,
+   "end": 35.856
+  },
+  {
+   "word": "because",
+   "start": 35.857,
+   "end": 36.162
+  },
+  {
+   "word": "his",
+   "start": 36.163,
+   "end": 36.292
+  },
+  {
+   "word": "nervous",
+   "start": 36.292,
+   "end": 36.684
+  },
+  {
+   "word": "system",
+   "start": 36.684,
+   "end": 36.988
+  },
+  {
+   "word": "is",
+   "start": 36.989,
+   "end": 37.119
+  },
+  {
+   "word": "drowning.",
+   "start": 37.119,
+   "end": 37.771
+  },
+  {
+   "word": "Tap",
+   "start": 37.921,
+   "end": 38.154
+  },
+  {
+   "word": "the",
+   "start": 38.154,
+   "end": 38.27
+  },
+  {
+   "word": "related",
+   "start": 38.271,
+   "end": 38.62
+  },
+  {
+   "word": "video",
+   "start": 38.621,
+   "end": 38.931
+  },
+  {
+   "word": "below",
+   "start": 38.931,
+   "end": 39.28
+  },
+  {
+   "word": "to",
+   "start": 39.281,
+   "end": 39.358
+  },
+  {
+   "word": "see",
+   "start": 39.358,
+   "end": 39.552
+  },
+  {
+   "word": "why",
+   "start": 39.553,
+   "end": 39.747
+  },
+  {
+   "word": "his",
+   "start": 39.747,
+   "end": 39.901
+  },
+  {
+   "word": "brain",
+   "start": 39.901,
+   "end": 40.251
+  },
+  {
+   "word": "unplugs",
+   "start": 40.252,
+   "end": 40.756
+  },
+  {
+   "word": "his",
+   "start": 40.756,
+   "end": 40.91
+  },
+  {
+   "word": "ability",
+   "start": 40.911,
+   "end": 41.299
+  },
+  {
+   "word": "to",
+   "start": 41.299,
+   "end": 41.376
+  },
+  {
+   "word": "speak.",
+   "start": 41.377,
+   "end": 41.882
+  }
+ ]
+}

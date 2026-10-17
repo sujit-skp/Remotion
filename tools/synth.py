@@ -289,6 +289,33 @@ def s_tick(L):
     return reverb(pan(out, 0), 0.4, 0.1)
 
 
+def s_powerdown(L):
+    """Machine switching off: a tone gliding down (exponential), its brightness closing, a mains hum fading,
+    and a smooth cosine fade to true silence at the end (no click, no noise tail)."""
+    # each seed (--variants) picks its own pitch range, length, glide curve, colour and hum
+    f0 = rng.uniform(420, 900)
+    f1 = rng.uniform(40, 80)
+    curve = rng.uniform(0.55, 1.2)
+    harm = int(rng.integers(3, 8))
+    hum_amt = rng.uniform(0.1, 0.35)
+    wob = rng.uniform(0, 0.03)  # slight wobble, like a motor spinning down
+    L = L or rng.uniform(1.1, 1.7)
+    tt = t(L)
+    k = tt / L
+    f = f0 * (f1 / f0) ** (k**curve) * (1 + wob * np.sin(2 * np.pi * 7 * tt) * (1 - k))
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    bright = 1 - 0.85 * k  # fewer harmonics as it winds down
+    tone = sum((bright**h) * np.sin(h * ph) / h for h in range(1, harm))
+    hum = hum_amt * (np.sin(2 * np.pi * 50 * tt) + 0.5 * np.sin(2 * np.pi * 100 * tt)) * (1 - k) ** 2
+    attack = np.minimum(1, tt / 0.01)
+    fade = np.cos(np.minimum(1, np.maximum(0, (k - 0.55) / 0.45)) * np.pi / 2) ** 2
+    m = (tone + hum) * attack * fade
+    out = reverb(pan(m, 0), 0.5, 0.12)
+    tail = int(0.15 * SR)  # the reverb tail fades out cleanly too
+    out[-tail:] *= np.linspace(1, 0, tail)[:, None] ** 2
+    return out
+
+
 def s_beep(L):
     L = L or 3
     out = np.zeros(int(L * SR))
@@ -1333,6 +1360,7 @@ SOUNDS = {
     "heartbeat": (s_heartbeat, "03-impacts-tension", -30.5, "lub-dub heartbeat (length)"),
     "tick": (s_tick, "06-everyday-objects", -42.0, "clock tick-tock (length)"),
     "beep": (s_beep, "07-science-tech", -28.0, "monitor beep every second (length)"),
+    "powerdown": (s_powerdown, "07-science-tech", -28.0, "machine switching off: falling tone + hum, clean end (length)"),
     "wind": (s_wind, "08-nature-animals", -32.0, "gusting wind ambience (length)"),
     "buzz": (s_buzz, "07-science-tech", -30.0, "phone vibrating on a desk (length)"),
     "notify": (s_notify, "07-science-tech", -34.0, "two-note phone notification"),

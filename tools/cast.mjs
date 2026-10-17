@@ -18,6 +18,7 @@
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
+import { mediaFile } from "./media-path.mjs"; // voiceover.wav -> <story>/media/audio/
 import { spawnSync } from "node:child_process";
 import sdk from "microsoft-cognitiveservices-speech-sdk";
 
@@ -300,7 +301,8 @@ header.writeUInt16LE(2, 32);
 header.writeUInt16LE(16, 34);
 header.write("data", 36);
 header.writeUInt32LE(pcm.length, 40);
-fs.writeFileSync(path.join(dir, "voiceover.wav"), Buffer.concat([header, pcm]));
+const wavFile = mediaFile(path.join(dir, "voiceover.wav"));
+fs.writeFileSync(wavFile, Buffer.concat([header, pcm]));
 fs.writeFileSync(path.join(dir, "voiceover.json"), JSON.stringify({ duration: +clock.toFixed(3), sections, lines: outLines }, null, 1));
 
 const ts = (s) => {
@@ -311,4 +313,4 @@ const ts = (s) => {
 const label = (sp) => (sp === "NARRATOR" ? "" : `${sp[0]}${sp.slice(1).toLowerCase()}: `);
 fs.writeFileSync(path.join(dir, "voiceover.srt"), outLines.map((l, i) => `${i + 1}\n${ts(l.start)} --> ${ts(l.end)}\n${label(l.speaker)}${l.text}\n`).join("\n"));
 
-console.log(`\nsaved ${path.relative(process.cwd(), dir)}/voiceover.wav  ${Math.floor(Math.round(clock) / 60)}:${String(Math.round(clock) % 60).padStart(2, "0")}  (${outLines.length} lines, ${synthCount} newly synthesised)`);
+console.log(`\nsaved ${path.relative(process.cwd(), wavFile)} ${Math.floor(Math.round(clock) / 60)}:${String(Math.round(clock) % 60).padStart(2, "0")}  (${outLines.length} lines, ${synthCount} newly synthesised)`);

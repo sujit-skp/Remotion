@@ -11,8 +11,8 @@ channel: cucu-adventures
 ---
 
 ## 🎬 YOUTUBE · Video
-file: renders/Golden-Goose-4K.mp4
-thumbnail: thumbnails/Thumb1-H-8K.png
+file: media/videos/Golden-Goose-4K.mp4
+thumbnail: media/images/thumbnails/Thumb1-H-8K.png
 made-for-kids: yes
 
 ## 🏷️ YOUTUBE · Titles (4, under 60 characters)
@@ -122,7 +122,7 @@ Each is an 8K PNG (16:9 = 7680×4320, 9:16 = 4320×7680).
 ---
 
 ## 📱 SHORT 1 · Golden-Goose-Short-1-Real-Gold
-thumbnail: thumbnails/Thumb1-V-8K.png
+thumbnail: media/images/thumbnails/Thumb1-V-8K.png
 ### YouTube title
 Is it REAL gold?! 🥚✨ #Shorts #KidsStory
 ### YouTube description
@@ -133,7 +133,7 @@ Jack finds something shining in Goldie's nest… 🪿✨ Full story on our chann
 Jack finds something shining in Goldie's nest… 🪿✨ Full story on our channel! #goldengoose #kidsstories #bedtimestory
 
 ## 📱 SHORT 2 · Golden-Goose-Short-2-Are-You-Sure
-thumbnail: thumbnails/Thumb4-V-8K.png
+thumbnail: media/images/thumbnails/Thumb4-V-8K.png
 ### YouTube title
 "Are you SURE?!" 😂 #Shorts #KidsStory
 ### YouTube description
@@ -144,7 +144,7 @@ Pure gold? Pure gold. Are you very, very sure? 😂🥚 #funnykids #kidsstories 
 Pure gold? Pure gold. Are you very, very sure? 😂🥚 #funnykids #kidsstories #goldengoose
 
 ## 📱 SHORT 3 · Golden-Goose-Short-3-Count-The-Eggs
-thumbnail: thumbnails/Thumb5-V-8K.png
+thumbnail: media/images/thumbnails/Thumb5-V-8K.png
 ### YouTube title
 Count the golden eggs with me! 🥚 #Shorts
 ### YouTube description
@@ -155,7 +155,7 @@ One… two… three… four… five! Count along with your little one 🥚💛 #
 One… two… three… four… five! Count along with your little one 🥚💛 #countingforkids #kidslearning #goldengoose
 
 ## 📱 SHORT 4 · Golden-Goose-Short-4-Too-Greedy
-thumbnail: thumbnails/Thumb2-V-8K.png
+thumbnail: media/images/thumbnails/Thumb2-V-8K.png
 ### YouTube title
 Don't be TOO greedy… 😢 #Shorts #MoralStory
 ### YouTube description
@@ -166,7 +166,7 @@ Jack wanted ALL the golden eggs at once… 😢 What do you think happened next?
 Jack wanted ALL the golden eggs at once… 😢 What do you think happened next? #moralstory #aesop #kidsstories
 
 ## 📱 SHORT 5 · Golden-Goose-Short-5-Greatest-Treasure
-thumbnail: thumbnails/Thumb3-V-8K.png
+thumbnail: media/images/thumbnails/Thumb3-V-8K.png
 ### YouTube title
 The greatest treasure isn't gold 💛 #Shorts
 ### YouTube description

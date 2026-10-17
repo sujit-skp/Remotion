@@ -32,4 +32,5 @@ print(f"music-plan.json: {plan['duration']} s, {len(segs)} segments")
 if "--plan-only" not in sys.argv:
     tool = Path(__file__).resolve().parents[2] / "tools" / "kathamusic.py"
     env = {**os.environ, "PYTHONIOENCODING": "utf-8"}  # the story folder name is Hindi
-    subprocess.run([sys.executable, str(tool), "--plan", str(story / "music-plan.json"), "--out", str(story / "music.mp3")], check=True, env=env)
+    (story / "media" / "audio").mkdir(parents=True, exist_ok=True)
+    subprocess.run([sys.executable, str(tool), "--plan", str(story / "music-plan.json"), "--out", str(story / "media" / "audio" / "music.mp3")], check=True, env=env)

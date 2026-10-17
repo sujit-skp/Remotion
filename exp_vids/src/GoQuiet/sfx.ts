@@ -3,6 +3,7 @@
 import { SfxCue, SfxName, rotateVariants } from "../ExtremeWealth/lib/sfx";
 
 export const STORY05_GROUPS: readonly (readonly SfxName[])[] = [
+  ["power-down", "power-down-synth", "power-down-synth1", "power-down-synth2", "power-down-synth3"],
   ["pop", "pop-synth", "pop-synth1", "pop-synth2"],
   ["pop-small", "pop-small-synth", "pop-small-synth1", "pop-small-synth2"],
   ["click", "click-synth", "click-synth1", "click-synth2"],

@@ -12,6 +12,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
+import { mediaFile } from "./media-path.mjs"; // voiceover.wav -> <story>/media/audio/
 import sdk from "microsoft-cognitiveservices-speech-sdk";
 
 const root = path.resolve(import.meta.dirname, ".."); // the Remotion repo
@@ -186,7 +187,8 @@ header.writeUInt16LE(2, 32);
 header.writeUInt16LE(16, 34);
 header.write("data", 36);
 header.writeUInt32LE(pcm.length, 40);
-fs.writeFileSync(path.join(outDir, "voiceover.wav"), Buffer.concat([header, pcm]));
+const wavFile = mediaFile(path.join(outDir, "voiceover.wav"));
+fs.writeFileSync(wavFile, Buffer.concat([header, pcm]));
 
 fs.writeFileSync(
   path.join(outDir, "voiceover.json"),
@@ -215,4 +217,4 @@ fs.writeFileSync(
 );
 
 const m = Math.floor(clock / 60);
-console.log(`\nsaved ${path.relative(process.cwd(), outDir)}/voiceover.wav  ${m}:${String(Math.round(clock % 60)).padStart(2, "0")}  (${allWords.length} words, ${cues.length} subtitles)`);
+console.log(`\nsaved ${path.relative(process.cwd(), wavFile)} ${m}:${String(Math.round(clock % 60)).padStart(2, "0")}  (${allWords.length} words, ${cues.length} subtitles)`);

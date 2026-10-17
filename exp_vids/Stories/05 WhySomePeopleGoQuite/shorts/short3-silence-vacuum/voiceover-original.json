@@ -1,0 +1,621 @@
+{
+ "engine": "azure",
+ "text": "[tense curiosity] Why does being ignored hurt you more than a fight?\n[quiet intensity] With zero data, your brain never stops guessing what you did wrong.\n[calm wonder] In a normal fight, even an angry reply gives your brain something: data.\n[calm wonder] You know where they stand, your body peaks, and the storm passes.\n[tense curiosity] But when someone goes completely silent, it creates a vacuum.\n[quiet intensity] Staring at Seen 3:14, your brain has nothing to go on, so it invents the worst possible story.\n[tense curiosity] Meanwhile, the silent partner isn't winning either.\n[quiet intensity] Swallowing the words keeps the room quiet, but their own body absorbs the whole shockwave.\n[thoughtful reflection] One person starves for a signal, while the other drowns in noise.\n[tense curiosity] Tap the related video below to see how both sides can break the loop.",
+ "words": [
+  {
+   "word": "Why",
+   "start": 0.067,
+   "end": 0.183
+  },
+  {
+   "word": "does",
+   "start": 0.184,
+   "end": 0.33899999999999997
+  },
+  {
+   "word": "being",
+   "start": 0.339,
+   "end": 0.5720000000000001
+  },
+  {
+   "word": "ignored",
+   "start": 0.572,
+   "end": 1.038
+  },
+  {
+   "word": "hurt",
+   "start": 1.038,
+   "end": 1.3090000000000002
+  },
+  {
+   "word": "you",
+   "start": 1.31,
+   "end": 1.465
+  },
+  {
+   "word": "more",
+   "start": 1.466,
+   "end": 1.699
+  },
+  {
+   "word": "than",
+   "start": 1.699,
+   "end": 1.854
+  },
+  {
+   "word": "a",
+   "start": 1.854,
+   "end": 1.931
+  },
+  {
+   "word": "fight?",
+   "start": 1.932,
+   "end": 2.358
+  },
+  {
+   "word": "With",
+   "start": 2.652,
+   "end": 2.956
+  },
+  {
+   "word": "zero",
+   "start": 2.956,
+   "end": 3.347
+  },
+  {
+   "word": "data,",
+   "start": 3.348,
+   "end": 3.913
+  },
+  {
+   "word": "your",
+   "start": 3.956,
+   "end": 4.216
+  },
+  {
+   "word": "brain",
+   "start": 4.217,
+   "end": 4.476999999999999
+  },
+  {
+   "word": "never",
+   "start": 4.478,
+   "end": 4.782
+  },
+  {
+   "word": "stops",
+   "start": 4.782,
+   "end": 5.216
+  },
+  {
+   "word": "guessing",
+   "start": 5.217,
+   "end": 5.6499999999999995
+  },
+  {
+   "word": "what",
+   "start": 5.651,
+   "end": 5.826
+  },
+  {
+   "word": "you",
+   "start": 5.826,
+   "end": 5.9559999999999995
+  },
+  {
+   "word": "did",
+   "start": 5.956,
+   "end": 6.128
+  },
+  {
+   "word": "wrong.",
+   "start": 6.129,
+   "end": 6.521
+  },
+  {
+   "word": "In",
+   "start": 7.125,
+   "end": 7.258
+  },
+  {
+   "word": "a",
+   "start": 7.258,
+   "end": 7.302
+  },
+  {
+   "word": "normal",
+   "start": 7.303,
+   "end": 7.747
+  },
+  {
+   "word": "fight,",
+   "start": 7.747,
+   "end": 8.058
+  },
+  {
+   "word": "even",
+   "start": 8.058,
+   "end": 8.546
+  },
+  {
+   "word": "an",
+   "start": 8.547,
+   "end": 8.68
+  },
+  {
+   "word": "angry",
+   "start": 8.681,
+   "end": 9.168999999999999
+  },
+  {
+   "word": "reply",
+   "start": 9.169,
+   "end": 9.657
+  },
+  {
+   "word": "gives",
+   "start": 9.658,
+   "end": 9.879
+  },
+  {
+   "word": "your",
+   "start": 9.879,
+   "end": 10.056
+  },
+  {
+   "word": "brain",
+   "start": 10.057,
+   "end": 10.280000000000001
+  },
+  {
+   "word": "something:",
+   "start": 10.281,
+   "end": 11.035
+  },
+  {
+   "word": "data.",
+   "start": 11.035,
+   "end": 11.613
+  },
+  {
+   "word": "You",
+   "start": 11.842,
+   "end": 11.975000000000001
+  },
+  {
+   "word": "know",
+   "start": 11.976,
+   "end": 12.153
+  },
+  {
+   "word": "where",
+   "start": 12.153,
+   "end": 12.553
+  },
+  {
+   "word": "they",
+   "start": 12.553,
+   "end": 12.775
+  },
+  {
+   "word": "stand,",
+   "start": 12.776,
+   "end": 13.176
+  },
+  {
+   "word": "your",
+   "start": 13.398,
+   "end": 13.664
+  },
+  {
+   "word": "body",
+   "start": 13.665,
+   "end": 14.065
+  },
+  {
+   "word": "peaks,",
+   "start": 14.065,
+   "end": 14.863
+  },
+  {
+   "word": "and",
+   "start": 15.086,
+   "end": 15.264000000000001
+  },
+  {
+   "word": "the",
+   "start": 15.265,
+   "end": 15.398
+  },
+  {
+   "word": "storm",
+   "start": 15.398,
+   "end": 15.798
+  },
+  {
+   "word": "passes.",
+   "start": 15.798,
+   "end": 16.553
+  },
+  {
+   "word": "But",
+   "start": 16.993,
+   "end": 17.108999999999998
+  },
+  {
+   "word": "when",
+   "start": 17.11,
+   "end": 17.265
+  },
+  {
+   "word": "someone",
+   "start": 17.265,
+   "end": 17.575
+  },
+  {
+   "word": "goes",
+   "start": 17.576,
+   "end": 17.77
+  },
+  {
+   "word": "completely",
+   "start": 17.77,
+   "end": 18.391
+  },
+  {
+   "word": "silent,",
+   "start": 18.392,
+   "end": 18.973
+  },
+  {
+   "word": "it",
+   "start": 19.168,
+   "end": 19.323
+  },
+  {
+   "word": "creates",
+   "start": 19.324,
+   "end": 19.751
+  },
+  {
+   "word": "a",
+   "start": 19.751,
+   "end": 19.789
+  },
+  {
+   "word": "vacuum.",
+   "start": 19.79,
+   "end": 20.41
+  },
+  {
+   "word": "Staring",
+   "start": 20.959,
+   "end": 21.48
+  },
+  {
+   "word": "at",
+   "start": 21.481,
+   "end": 21.567
+  },
+  {
+   "word": "Seen",
+   "start": 21.568,
+   "end": 21.915000000000003
+  },
+  {
+   "word": "3:14,",
+   "start": 21.916,
+   "end": 22.959
+  },
+  {
+   "word": "your",
+   "start": 23.09,
+   "end": 23.35
+  },
+  {
+   "word": "brain",
+   "start": 23.351,
+   "end": 23.611
+  },
+  {
+   "word": "has",
+   "start": 23.612,
+   "end": 23.784
+  },
+  {
+   "word": "nothing",
+   "start": 23.784,
+   "end": 24.131999999999998
+  },
+  {
+   "word": "to",
+   "start": 24.133,
+   "end": 24.218
+  },
+  {
+   "word": "go",
+   "start": 24.219,
+   "end": 24.305
+  },
+  {
+   "word": "on,",
+   "start": 24.306,
+   "end": 24.698
+  },
+  {
+   "word": "so",
+   "start": 25.046,
+   "end": 25.306
+  },
+  {
+   "word": "it",
+   "start": 25.307,
+   "end": 25.392999999999997
+  },
+  {
+   "word": "invents",
+   "start": 25.394,
+   "end": 25.828
+  },
+  {
+   "word": "the",
+   "start": 25.829,
+   "end": 26.002
+  },
+  {
+   "word": "worst",
+   "start": 26.003,
+   "end": 26.524
+  },
+  {
+   "word": "possible",
+   "start": 26.525,
+   "end": 27.09
+  },
+  {
+   "word": "story.",
+   "start": 27.09,
+   "end": 27.698
+  },
+  {
+   "word": "Meanwhile,",
+   "start": 28.138,
+   "end": 28.759
+  },
+  {
+   "word": "the",
+   "start": 28.799,
+   "end": 28.993
+  },
+  {
+   "word": "silent",
+   "start": 28.993,
+   "end": 29.381
+  },
+  {
+   "word": "partner",
+   "start": 29.381,
+   "end": 29.847
+  },
+  {
+   "word": "isn't",
+   "start": 29.847,
+   "end": 30.117
+  },
+  {
+   "word": "winning",
+   "start": 30.118,
+   "end": 30.429
+  },
+  {
+   "word": "either.",
+   "start": 30.43,
+   "end": 30.857
+  },
+  {
+   "word": "Swallowing",
+   "start": 31.068,
+   "end": 31.633000000000003
+  },
+  {
+   "word": "the",
+   "start": 31.633,
+   "end": 31.762999999999998
+  },
+  {
+   "word": "words",
+   "start": 31.763,
+   "end": 32.197
+  },
+  {
+   "word": "keeps",
+   "start": 32.198,
+   "end": 32.502
+  },
+  {
+   "word": "the",
+   "start": 32.502,
+   "end": 32.632000000000005
+  },
+  {
+   "word": "room",
+   "start": 32.633,
+   "end": 32.893
+  },
+  {
+   "word": "quiet,",
+   "start": 32.894,
+   "end": 33.588
+  },
+  {
+   "word": "but",
+   "start": 33.763,
+   "end": 33.893
+  },
+  {
+   "word": "their",
+   "start": 33.894,
+   "end": 34.11
+  },
+  {
+   "word": "own",
+   "start": 34.11,
+   "end": 34.371
+  },
+  {
+   "word": "body",
+   "start": 34.372,
+   "end": 34.675
+  },
+  {
+   "word": "absorbs",
+   "start": 34.675,
+   "end": 35.239999999999995
+  },
+  {
+   "word": "the",
+   "start": 35.24,
+   "end": 35.458000000000006
+  },
+  {
+   "word": "whole",
+   "start": 35.459,
+   "end": 35.893
+  },
+  {
+   "word": "shockwave.",
+   "start": 35.894,
+   "end": 36.676
+  },
+  {
+   "word": "One",
+   "start": 37.144,
+   "end": 37.403999999999996
+  },
+  {
+   "word": "person",
+   "start": 37.405,
+   "end": 37.796
+  },
+  {
+   "word": "starves",
+   "start": 37.796,
+   "end": 38.448
+  },
+  {
+   "word": "for",
+   "start": 38.448,
+   "end": 38.621
+  },
+  {
+   "word": "a",
+   "start": 38.622,
+   "end": 38.665
+  },
+  {
+   "word": "signal,",
+   "start": 38.666,
+   "end": 39.36
+  },
+  {
+   "word": "while",
+   "start": 39.447,
+   "end": 39.665000000000006
+  },
+  {
+   "word": "the",
+   "start": 39.666,
+   "end": 39.882
+  },
+  {
+   "word": "other",
+   "start": 39.882,
+   "end": 40.274
+  },
+  {
+   "word": "drowns",
+   "start": 40.274,
+   "end": 40.708
+  },
+  {
+   "word": "in",
+   "start": 40.709,
+   "end": 40.839000000000006
+  },
+  {
+   "word": "noise.",
+   "start": 40.84,
+   "end": 41.579
+  },
+  {
+   "word": "Tap",
+   "start": 41.953,
+   "end": 42.263000000000005
+  },
+  {
+   "word": "the",
+   "start": 42.263,
+   "end": 42.379
+  },
+  {
+   "word": "related",
+   "start": 42.38,
+   "end": 42.729
+  },
+  {
+   "word": "video",
+   "start": 42.73,
+   "end": 43.07899999999999
+  },
+  {
+   "word": "below",
+   "start": 43.079,
+   "end": 43.506
+  },
+  {
+   "word": "to",
+   "start": 43.506,
+   "end": 43.661
+  },
+  {
+   "word": "see",
+   "start": 43.662,
+   "end": 43.856
+  },
+  {
+   "word": "how",
+   "start": 43.856,
+   "end": 44.049
+  },
+  {
+   "word": "both",
+   "start": 44.049,
+   "end": 44.399
+  },
+  {
+   "word": "sides",
+   "start": 44.399,
+   "end": 44.787
+  },
+  {
+   "word": "can",
+   "start": 44.788,
+   "end": 44.942
+  },
+  {
+   "word": "break",
+   "start": 44.942,
+   "end": 45.175
+  },
+  {
+   "word": "the",
+   "start": 45.176,
+   "end": 45.292
+  },
+  {
+   "word": "loop.",
+   "start": 45.293,
+   "end": 45.72
+  }
+ ]
+}

@@ -14,6 +14,7 @@
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
+import { mediaFile } from "./media-path.mjs"; // story WAV -> <story>/media/audio/
 import { execFileSync } from "node:child_process";
 
 const args = process.argv.slice(2);
@@ -108,7 +109,8 @@ h.writeUInt32LE(pcm.length, 40);
 
 const outBase = path.resolve(out);
 fs.mkdirSync(path.dirname(outBase), { recursive: true });
-fs.writeFileSync(`${outBase}.wav`, Buffer.concat([h, pcm]));
+const wavFile = mediaFile(`${outBase}.wav`);
+fs.writeFileSync(wavFile, Buffer.concat([h, pcm]));
 fs.writeFileSync(`${outBase}.json`, JSON.stringify({ cast, duration: +clock.toFixed(3), lines: result }, null, 1));
 
 const ts = (s) => {
@@ -121,4 +123,4 @@ fs.writeFileSync(
   result.map((r, i) => `${i + 1}\n${ts(r.start)} --> ${ts(r.end)}\n${r.speaker === "NARRATOR" ? "" : `${r.speaker}: `}${r.text}\n`).join("\n"),
 );
 fs.rmSync(tmp, { recursive: true, force: true });
-console.log(`saved ${path.relative(process.cwd(), outBase)}.wav (${clock.toFixed(2)} s, ${result.length} lines) + .json + .srt`);
+console.log(`saved ${path.relative(process.cwd(), wavFile)} (${clock.toFixed(2)} s, ${result.length} lines) + .json + .srt`);

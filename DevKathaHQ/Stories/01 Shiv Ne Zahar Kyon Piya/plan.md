@@ -30,6 +30,6 @@ Slots are `auto` (bottom) until the images are checked.
 - [x] Voiceover
 - [x] New katha SFX in the shared library (shankh, damru, gong, thunder, sea-waves, churn, hiss, poison-smoke, …)
 - [x] Remotion project + `Katha` composition (placeholders until images arrive), handwritten names, title card, end screen, logo
-- [x] Music (`music.mp3`, plan in `music-plan.json`; listen: `samples/opening-mix-90s.mp3`)
+- [x] Music (`music.mp3`, plan in `music-plan.json`; listen: `media/audio/samples/opening-mix-90s.mp3`)
 - [ ] **User: images** → download in scene order into `images/inbox/`, say "images ready"
 - [ ] prep_images.py → check images → place name slots → link_story.py → stills check → 4K render → Package.md

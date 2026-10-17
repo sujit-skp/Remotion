@@ -9,8 +9,8 @@ Pipeline: exp_vids/CLAUDE.md "The story pipeline" (Story 04 process). Code will 
   (`scripts/cap-pauses.py … --cap 0.33 --first-cap 0.2 --first-secs 60`) → **779 s (12:59)**, 2,186 words. Originals in `voiceover-original.*`.
   Hard-linked to `public/audio/go-quiet-voice.wav` and `src/GoQuiet/lib/voiceover.json`.
   (Redo: `node tools/tts.mjs --file "exp_vids/Stories/05 WhySomePeopleGoQuite/voiceover script.txt" --voice en-US-Andrew:DragonHDLatestNeural --wav --out "exp_vids/Stories/05 WhySomePeopleGoQuite/voiceover"` from repo root, then cap pauses + re-link.)
-- **2026-10-16 · Step 3 look sheet rendered, WAITING FOR THE USER'S OK**: `preview/cast-sheet.png`, `preview/ethan-poses.png`,
-  `preview/set-01…14-*.png`, `preview/sets-overview.png`. Code: `src/GoQuiet/lib/cast.tsx`, `lib/places.tsx`, `castSheet.tsx` (comps GQ-Cast, GQ-Ethan, GQ-Sets).
+- **2026-10-16 · Step 3 look sheet rendered, WAITING FOR THE USER'S OK**: `media/images/preview/cast-sheet.png`, `media/images/preview/ethan-poses.png`,
+  `preview/set-01…14-*.png`, `media/images/preview/sets-overview.png`. Code: `src/GoQuiet/lib/cast.tsx`, `lib/places.tsx`, `castSheet.tsx` (comps GQ-Cast, GQ-Ethan, GQ-Sets).
 - **2026-10-16 · look-sheet round 2** (user feedback): Story 05 now has its own `src/GoQuiet/lib/Toon.tsx` + `MindBrain.tsx`
   (copies of Story 04's, which stay unchanged): real hands with 4 fingers + thumb (`Hand`, also on Brain, Young Ethan, babies),
   proper seated pose (thighs forward, knees bent, hands on the lap; dress lap), visible neck, chin-only beard (no "hijab" look).
@@ -39,7 +39,7 @@ Pipeline: exp_vids/CLAUDE.md "The story pipeline" (Story 04 process). Code will 
     (log `renders/render-queue-log.txt`; each part's log `renders/partN-render-log.txt`). If interrupted, re-run the queue for the missing parts.
   - **STOPPED HERE (2026-10-16, user at 98% usage).** Part 6 is BUILT and registered (`src/GoQuiet/part6/body.tsx`, comp GQ-Part6),
     typecheck + lint clean, check stills rendered to `%TEMP%/gq/p6/sheet0-5.png` but NOT yet reviewed.
-    **Resume:** (1) check `renders/render-queue-log.txt` — parts 1–5 should all say `exit 0`; ffprobe each (3840×2160, audio);
+    **Resume:** (1) Parts 1–5 4K renders DONE and verified 21:56 (3840×2160 + audio; 96.6 / 106.7 / 100.4 / 138.2 / 135.9 s);
     re-run `render-queue.sh` for any missing part. (2) Review Part 6 stills (re-render them if %TEMP% was cleared:
     `npx remotion bundle --out-dir=<tmp>` then `OFFSET=577.805 SCALE=0.5 node scripts/stills.cjs <tmp> GQ-Part6 <out> 580 585 …`),
     fix crops/overlaps, then `render-queue.sh 6`. (3) Build Part 7 (699.2 → last word 779.02 + 3 s): fix 3 side-by-side
@@ -49,6 +49,30 @@ Pipeline: exp_vids/CLAUDE.md "The story pipeline" (Story 04 process). Code will 
   - Part 6 (577.8–699.2: fix 1 twenty-minute break, fix 2 name it to tame it): built (see above). Then Part 7 (fix 3 + outro, ends 3 s after the last word),
     then join-full.sh (full audio once, concat parts, 2 s fade to black) → dense stills sweep → package.
   - User: stop at 98% usage (2026-10-16).
+- **2026-10-17 · resumed (limit back):** P6 reviewed + fixed, 4K render done/running; P7 BUILT (`part7/body.tsx`, FILM_END = last word + 3 s,
+  2 s fade to black in picture) + stills-checked; `GQ-Full` registered. `renders/finish.sh` (background) waits for P6, renders P7, then
+  `renders/join-full.sh` → `media/videos/Why Some People Go Quiet - FULL-4K.mp4` (status lines in `render-queue-log.txt`, `join-log.txt`).
+  Next: verify the full film (ffprobe, joins, black end) + dense stills sweep; package (thumbnails, Package.md, community cards).
+- **2026-10-17 · package DONE:** `Package.md` (4 titles via title.py, rec. "Why You Can't Talk When Hurt: 1996 Scans" 100/100;
+  description 3,944 chars, 7 timestamps, citations, CTA last line; tags 363; pinned comment; community caption + poll; 20 comments + 20 replies),
+  thumbnails 8K PNG `thumbnails/Thumb1–4-*.png` (src `src/GoQuiet/thumbs.tsx`, comps GQ-Thumb1–4), community cards 2160²
+  `community-post/GQ-Post1–4.png` (src `community.tsx`). All 7 parts rendered 4K; join running (`renders/join-log.txt`).
+  Next: verify FULL (ffprobe 3840×2160, ~13:02, black last frame), full-film stills sweep. Shorts only when the user asks.
+- **2026-10-17 · FILM DONE:** `media/videos/Why Some People Go Quiet - FULL-4K.mp4` — 3840×2160, 30 fps, 13:02 (782.0 s), 387 MB;
+  joins checked at all 6 part boundaries, last frame black, audio silent at the end. Ready to upload with `Package.md`,
+  `thumbnails/`, `community-post/`. Not done: a frame-every-3-s sweep of the joined film (each part was stills-checked
+  before its render); 3 Shorts (only when the user asks; pattern src/WhyIgnoring/shorts/). Code not committed yet.
+- **2026-10-17 · 3 SHORTS** (user's direction: `Shorts - Why Some People Go Quiet.md`): hooks re-scored and rewritten
+  (spec 37–46 WEAK → 73 / 68 / 69), facts fixed (1996 = trauma survivors, Broca's "went quiet", not "dark"). Andrew HD VOs, pauses 0.15 s
+  (41.9 / 46.7 / 43.1 s). Code `src/GoQuiet/shorts/` (kit.tsx: captions y 1280 + yellow active word, safe zone x 80–920 / y 220–1420,
+  TOP/BOTTOM splits; Short1–3.tsx; entry.tsx; thumbs + thumbs-entry.tsx). Render: `bash "Stories/05 WhySomePeopleGoQuite/shorts/make-shorts.sh"`
+  (from exp_vids/) → `shorts/<short>/<Name>-4K.mp4`; 8K vertical thumbs `*-V-8K.png`; Package.md SHORT 1–3 (titles 98/100/94, IG captions 1,940–2,039).
+  User will watch everything together and give feedback.
+- **2026-10-17 · Shorts v2** (user feedback: characters too small, cut heads, empty space, a line at the top): characters ~1.5× bigger,
+  TopMaya/BottomEthan split helpers (head below the split line), set outline removed (SetView stroke none), captions at y 1440 / 880 in splits.
+  Re-rendered all 3 (4K). **Long film:** user reviewed it ("seems good"); dense sweep (every 3 s) found only the park tree behind Maya
+  (12:30–12:48) → trio moved along the path; Part 7 re-rendered, film re-joined 23:43 (3840×2160, 13:02).
+  Waiting for the user's feedback on the Shorts.
 - Old next-step note: Step 4 hook sample (0:00–~0:12 + "the other side" to ~0:20), 720p.
 - Music: none (user, 2026-10-16).
 

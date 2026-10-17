@@ -114,7 +114,7 @@ export const ScanBrain: React.FC<{
 // 1. Ethan's bedroom — 3:14 PM. Afternoon window, bed, nightstand, wall clock.
 // =====================================================================
 export const BED_EDGE = { x: 760, y: 905 };
-export const EthanBedroom: React.FC<Kids & { readonly time?: string; readonly dusk?: number; readonly win?: number }> = ({ children, time = "3:14", dusk = 0, win = 1 }) => (
+export const EthanBedroom: React.FC<Kids & { readonly time?: string; readonly dusk?: number; readonly win?: number; readonly clock?: boolean }> = ({ children, time = "3:14", dusk = 0, win = 1, clock = true }) => (
   <g>
     <rect width={1920} height={1080} fill="#d9e6ef" />
     <defs>
@@ -131,7 +131,7 @@ export const EthanBedroom: React.FC<Kids & { readonly time?: string; readonly du
       <rect x={1230} y={180} width={430} height={380} rx={10} fill="none" />
     </g>
     <path d="M 1240 560 L 1660 560 L 1820 900 L 1060 900 Z" fill="#fff6d6" opacity={0.35 * win} stroke="none" />
-    <Clock x={960} y={260} time={time} />
+    {clock && <Clock x={960} y={260} time={time} />}
     <Floor c="#c9a27e" />
     <g {...O}>
       {/* bed: headboard left, mustard duvet */}

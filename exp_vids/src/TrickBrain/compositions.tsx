@@ -15,6 +15,7 @@ import { VOICE } from "./voice";
 
 // Story 03 was mixed with these families only (the everyday-sound variants came later, for future stories)
 const STORY03_GROUPS: readonly (readonly SfxName[])[] = [
+  ["power-down", "power-down-synth", "power-down-synth1", "power-down-synth2", "power-down-synth3"],
   ["heavenly-shimmer", "heavenly-shimmer1", "heavenly-shimmer2"],
   ["notification", "notification1"],
   ["roar-synth", "roar-synth1"],

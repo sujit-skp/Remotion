@@ -202,16 +202,16 @@ const SceneB: React.FC<{ readonly now: number }> = ({ now }) => {
 // ---------------- C1: logic doesn't drain a flood ----------------
 const SceneC1: React.FC<{ readonly now: number }> = ({ now }) => (
   <Cam04 now={now} keys={[[T.C, 1.0, 960, 540]]}>
-    <FloodTank water={0.48} gauge={0.8}>
-      <Brain x={900} y={880} scale={1.15} mood="worried" leftArm={70} rightArm={70} />
-      <g transform="translate(900 640)">
+    <FloodTank water={0.24} gauge={0.8}>
+      <Brain x={860} y={880} scale={1.15} mood="worried" leftArm={30} rightArm={95} />
+      <g transform="translate(1130 690) rotate(-6)">
         <rect x={-110} y={-70} width={220} height={130} rx={10} fill={PAL.navy} {...O} />
         <path d="M 0 -70 L 0 60" stroke={PAL.paper} strokeWidth={4} />
         <text x={0} y={10} textAnchor="middle" fontFamily={TITLE_FONT} fontSize={40} fill={PAL.paper} stroke="none">
           LOGIC
         </text>
       </g>
-      <Mark x={1060} y={560} ok={false} s={popAt(now, T.C + 1.2)} />
+      <Mark x={1260} y={600} ok={false} s={popAt(now, T.C + 1.2)} />
       <Tag x={960} y={300} text="RESET FIRST" s={popAt(now, T.reset)} color={PAL.blue} size={44} />
     </FloodTank>
   </Cam04>
@@ -231,7 +231,7 @@ const SceneC2: React.FC<{ readonly now: number }> = ({ now }) => {
           return <path key={i} transform={`translate(${1060 + (i - 2.5) * 30 + k * 30 * (i - 2.5)} ${headY + 20 - Math.sin(k * Math.PI) * 60})`} d="M 0 -12 Q 9 2 0 8 Q -9 2 0 -12 Z" fill={PAL.sky} {...O} strokeWidth={1.6} opacity={1 - k} />;
         })}
         <Tag x={560} y={300} text="DIVE REFLEX" s={popAt(now, T.dive)} color={PAL.blue} size={40} />
-        <HeartBadge x={560} y={460} s={popAt(now, T.dive + 0.3)} text={now > T.slows ? "↓ slower" : "fast"} hot={now < T.slows} />
+        <HeartBadge x={560} y={460} s={popAt(now, T.dive + 0.3)} text={now > T.slows ? "SLOWER" : "FAST"} hot={now < T.slows} />
       </Bathroom>
     </Cam04>
   );

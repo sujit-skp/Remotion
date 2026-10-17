@@ -2,8 +2,8 @@
 channel: bazinga-reality
 
 ## YOUTUBE · Video
-file: renders/Why Ignoring Works - FULL-4K.mp4
-thumbnail: thumbnails/Thumb1-StoneAge-8K.png
+file: media/videos/Why Ignoring Works - FULL-4K.mp4
+thumbnail: media/images/thumbnails/Thumb1-StoneAge-8K.png
 made-for-kids: no
 ai-content: no
 captions: voiceover.srt
@@ -113,9 +113,9 @@ What hurts more?
 - Neither, I'm fine 😎
 
 ## SHORT 1 · Short1-Painkiller-4K
-file: shorts/short1-painkiller/Short1-Painkiller-4K.mp4
+file: media/videos/shorts/Short1-Painkiller-4K.mp4
 made-for-kids: no
-thumbnail: shorts/short1-painkiller/Short1-Painkiller-V-8K.png
+thumbnail: media/images/shorts/Short1-Painkiller-V-8K.png
 ### YouTube title
 Could a Headache Pill Stop Heartbreak? (2010 Study) #Shorts
 ### YouTube description
@@ -155,9 +155,9 @@ For education only, not medical or relationship advice.
 #Psychology #SilentTreatment #Ghosting #LeftOnSeen #MentalHealth #RelationshipAdvice #BrainScience #Neuroscience #SocialPain #Loneliness #Belonging #Overthinking #Attachment #EmotionalHealth #SelfCare #Healing #Breakup #Communication #Science #PsychologyFacts #MindsetMatters #Shorts #Reels #LearnOnInstagram #BazingaReality
 
 ## SHORT 2 · Short2-Cyberball-4K
-file: shorts/short2-cyberball/Short2-Cyberball-4K.mp4
+file: media/videos/shorts/Short2-Cyberball-4K.mp4
 made-for-kids: no
-thumbnail: shorts/short2-cyberball/Short2-Cyberball-V-8K.png
+thumbnail: media/images/shorts/Short2-Cyberball-V-8K.png
 ### YouTube title
 1 Frisbee Proved Why Being Ignored Hurts So Much #Shorts
 ### YouTube description
@@ -193,9 +193,9 @@ For education only, not medical or relationship advice.
 #Psychology #SilentTreatment #Ghosting #LeftOnSeen #MentalHealth #RelationshipAdvice #BrainScience #Neuroscience #SocialPain #Loneliness #Belonging #Overthinking #Attachment #EmotionalHealth #SelfCare #Healing #Breakup #Communication #Science #PsychologyFacts #MindsetMatters #Shorts #Reels #LearnOnInstagram #BazingaReality
 
 ## SHORT 3 · Short3-FightVsSilence-4K
-file: shorts/short3-fight-vs-silence/Short3-FightVsSilence-4K.mp4
+file: media/videos/shorts/Short3-FightVsSilence-4K.mp4
 made-for-kids: no
-thumbnail: shorts/short3-fight-vs-silence/Short3-FightVsSilence-V-8K.png
+thumbnail: media/images/shorts/Short3-FightVsSilence-V-8K.png
 ### YouTube title
 Why Silence Hurts More Than 1 Screaming Match #Shorts
 ### YouTube description

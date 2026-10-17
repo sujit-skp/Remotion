@@ -20,6 +20,7 @@ const COMPONENTS: readonly React.FC<SceneProps>[] = [S1, S2, S3, S4, S5, S6, S7,
 
 // Families rotated across the whole film (same idea as STORY03_GROUPS, plus the everyday-sound families)
 export const TB3_GROUPS: readonly (readonly SfxName[])[] = [
+  ["power-down", "power-down-synth", "power-down-synth1", "power-down-synth2", "power-down-synth3"],
   ["heavenly-shimmer", "heavenly-shimmer1", "heavenly-shimmer2"],
   ["notification", "notification1"],
   ["roar-synth", "roar-synth1"],

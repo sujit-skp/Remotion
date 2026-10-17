@@ -2,8 +2,8 @@
 channel: bazinga-reality
 
 ## YOUTUBE · Video
-file: renders/v3/How To Trick Your Brain-v3-4K.mp4
-thumbnail: thumbnails/thumb8-just-2-minutes-8K.png
+file: media/videos/v3/How To Trick Your Brain-v3-4K.mp4
+thumbnail: media/images/thumbnails/thumb8-just-2-minutes-8K.png
 made-for-kids: no
 
 ## YOUTUBE · Titles (4, under 60 characters)

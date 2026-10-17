@@ -17,6 +17,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
+import { mediaFile } from "./media-path.mjs"; // story WAV/MP3 -> <story>/media/audio/
 
 const root = path.resolve(import.meta.dirname, ".."); // the Remotion repo
 // keys live in Remotion/.env (git-ignored); CucuAdventures/.env is the old location
@@ -249,7 +250,8 @@ const { audio, words } = await (engine === "eleven" ? eleven(text) : azure(text)
 const base = path.resolve(out);
 fs.mkdirSync(path.dirname(base), { recursive: true });
 const ext = engine === "azure" && args.includes("--wav") ? "wav" : "mp3";
-fs.writeFileSync(`${base}.${ext}`, audio);
+const audioFile = mediaFile(`${base}.${ext}`); // a story-root voiceover goes to media/audio/ (json/srt stay)
+fs.writeFileSync(audioFile, audio);
 fs.writeFileSync(`${base}.json`, JSON.stringify({ engine, text, words }, null, 1));
 
 // SRT: one cue per sentence (split on । . ! ?), long sentences cut at ~8 words
@@ -274,4 +276,4 @@ fs.writeFileSync(
 );
 
 const dur = words.length ? words.at(-1).end : 0;
-console.log(`[${engine}] saved ${path.relative(process.cwd(), base)}.${ext} (${dur.toFixed(2)} s, ${words.length} words) + .json + .srt`);
+console.log(`[${engine}] saved ${path.relative(process.cwd(), audioFile)} (${dur.toFixed(2)} s, ${words.length} words) + .json + .srt`);

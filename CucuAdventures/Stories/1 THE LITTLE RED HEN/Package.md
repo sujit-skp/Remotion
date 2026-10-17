@@ -11,7 +11,7 @@ channel: cucu-adventures
 ---
 
 ## 🎬 YOUTUBE · Video
-file: renders/Little-Red-Hen-SelfOutline-4K.mp4
+file: media/videos/Little-Red-Hen-SelfOutline-4K.mp4
 made-for-kids: yes
 
 ## 🏷️ YOUTUBE · Titles (4, under 60 characters)

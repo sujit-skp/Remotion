@@ -16,6 +16,8 @@
 //   --cpu                  force the CPU path (x264)
 //   --grade "<vf>"         (with --gpu) a colour filter applied by the system ffmpeg on the way to the encoder, e.g. "eq=saturation=1.28"
 //   --list                 show the parts and exit
+//   --keep-parts           keep the pieces, audio and list in parts/ (default: removed after the join; multi-piece
+//                          renders keep their pieces so --only can re-render one)
 //
 // Parts go to <out dir>/parts/<name>-NN.mp4 and are kept, so a fix only costs the parts it touches.
 // Example:  node ../tools/render-parts.mjs Little-Red-Hen-SelfOutline "Stories/1 THE LITTLE RED HEN/renders/Red-Hen-4K.mp4" --4k --vo "Stories/1 THE LITTLE RED HEN/voiceover.json"
@@ -155,3 +157,15 @@ console.log(`\n=== joining ${parts.length} parts → ${path.relative(process.cwd
 execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", list, "-i", audio, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "320k", "-movflags", "+faststart", "-shortest", out], { stdio: "inherit" });
 const mb = (fs.statSync(out).size / 1e6).toFixed(0);
 console.log(`done: ${path.relative(process.cwd(), out)}  (${mb} MB, ${fmt(total)})`);
+
+// ---------- tidy up (user, 2026-10-17: no duplicate media): the audio + list are rebuilt on every run; a single
+// piece is the same video as the output, so it goes too. Multi-piece renders keep their pieces for --only.
+// --keep-parts keeps everything.
+if (!flag("keep-parts")) {
+  fs.rmSync(audio, { force: true });
+  fs.rmSync(list, { force: true });
+  if (parts.length === 1) fs.rmSync(file(0), { force: true });
+  try {
+    if (!fs.readdirSync(partsDir).length) fs.rmdirSync(partsDir);
+  } catch {}
+}

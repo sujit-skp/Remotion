@@ -34,7 +34,7 @@ Every Bazinga Reality story follows these steps, in order. Claude builds everyth
 6. **Dense stills check** of the whole film before the final render: a frame every ~3 s (`WI-Full`, SCALE 0.25,
    tiled sheets). Fix every crop, overlap, empty frame, and re-check those times.
 7. **4K render**: `node ../tools/render-parts.mjs <Comp>-PartN … --4k --force` for N = 1..6, then
-   `renders/join-full.sh` (full audio rendered once, parts joined `-c:v copy`, **last 2 s fade to black** with the
+   `renders/join-full.sh` (writes to `media/`; full audio rendered once, parts joined `-c:v copy`, **last 2 s fade to black** with the
    audio). Verify: ffprobe (3840×2160, 30 fps, audio, length), frames at the joins, black last frame.
 8. **YouTube package**: 4+ thumbnails (8K PNG, logo only, no 4K badge; score the user's ideas with `yt-package`
    rules), `Package.md` (rules below), 4 community-post cards.
@@ -77,6 +77,8 @@ The user does not want approval stops: make these decisions yourself from the st
 - **Characters never talk**: no `talking` mouth animation on any Figure or Brain — the narrator is the only voice. Characters react with expressions and poses instead.
 
 ## Code layout
+**Planned refactor** (approved 2026-10-16): after Story 05 ships and before Story 06 is built, run `../REUSABILITY-PLAN.md` (covers all three projects)
+(shared `src/core/`, `defineStory()`, Shorts/thumbnail kits, self-cueing beats, named spots). Pixels must not change.
 - `src/ExtremeWealth/lib/` — shared library: `theme.ts`, `draw.tsx` (Stage, Cam, Title, Bubble, Stamp, ChapterTag, Sparkle…), `Figure.tsx`, `Brain.tsx`, `backgrounds*.tsx`, `props*.tsx`, `sfx.tsx`. Keep changes backward compatible (optional props only).
 - `src/ExtremeWealth/Timeline.tsx` — plays scenes + voice + SFX for a time window; pass `voice="audio/<file>.wav"` per story.
 - `src/WhenYouDie/lib/` — reusable pieces from story 02: `camera.tsx` (`Shot`, `camAt`, `ease`), `hospital.tsx` (ER room, bed, `Patient`, `HeartMonitor`, `Medic`, OR table), `spirit.tsx` (`Soul`, `Glow`, `BeingOfLight`, `Tunnel`, `LightRealm`, `StarSky`, `GlowDoor`), `icons.tsx`, `props*.tsx`.
@@ -92,6 +94,7 @@ The user does not want approval stops: make these decisions yourself from the st
 - **Light sounds often, heavy sounds rarely** (user, 2026-10-13, after watching story 03 on YouTube): soft UI-like cues — pings, dings, ticks, clicks, pops, soft whooshes, swipes, notification blips — can run at the full density. Heavy or alarming sounds (alarms, sirens, `siren-synth`, `tension-riser`, `slam*`, `glass-shatter`, `roar*`, `boom`, `thunder*`, `heartbeat`, `beep-monitor`, `flatline`, `buzzer-wrong`, `record-scratch`) felt like too much: use at most one every ~30–45 s, only on a key story beat, never back to back.
 - Density: the user wants plenty of sound — roughly one cue every 1.5–2 s, each on an on-screen event (pop-in → pop/pop-small, slides → swipe, impacts/stamps → slam, reveals → ding/heavenly-shimmer, camera moves → whoosh/whoosh-soft, writing → marker). Too few cues felt empty; confirm with the user if unsure.
 - **Variants**: when a sound has variants (`name`, `name1`, `name2` — e.g. `heavenly-shimmer*`, `notification*`), rotate them across the whole story so the same file never plays twice in a row. Every everyday sound now has synthesised siblings (`pop`, `pop-small`, `click`, `whoosh`, `whoosh-soft`, `swipe`, `ding`, `slam` → `<name>-synth`, `-synth1`, `-synth2`, level-matched with `tools/synth.py --match`); cues just name the original and the rotation spreads them over the family. When a story leans on another sound a lot, generate siblings the same way (`python ../tools/synth.py <sound> --variants 3 --match <original> --to exp_vids`) and add the family. Do it in code: list the family in `VARIANT_GROUPS` (sfx.tsx) and pass all of the story's cues through `rotateVariants()` once (see `src/TrickBrain/compositions.tsx`), then give each part its window of the rotated list.
+- `power-down` was replaced on 2026-10-17 (the old file had hiss and a rumble after the tone ended) by `tools/synth.py powerdown` (clean fade to silence), with 4 siblings `power-down-synth`, `-synth1..3` (`POWER_DOWN_FAMILY` in sfx.tsx, also in every story's variant groups and rotated in the 01/02 Full mixes).
 - Un-mixed files that arrive much louder than their siblings get a per-file level in `FILE_LEVEL` (sfx.tsx) matched to the sibling's mean; remove the entry once the user re-mixes the file.
 - New SFX names must be added to `SfxName` (and `MAX_LENGTH` if long) in `ExtremeWealth/lib/sfx.tsx`.
 
@@ -99,8 +102,8 @@ The user does not want approval stops: make these decisions yourself from the st
 1. Read script + timestamps, compute word times, plan (see "Before building").
 2. Build part by part. For each part: `npx tsc --noEmit` (ignore old `src/WealthBuilder` errors), `npx eslint src/<Story>`, then render **stills across every sequence** (several per sequence, including mid-transition frames), tile them into contact sheets, fix overlaps/cut-offs/black edges, re-check.
    - Fast stills: `npx remotion bundle --out-dir=<tmp>/bundle` once, then `OFFSET=<PARTN_START> node scripts/stills.cjs <tmp>/bundle <CompId> <outDir> t1 t2 …` (absolute seconds), then `bash scripts/sheets.sh <outDir> <CompId>` to tile them into contact sheets and view those images. To check one part before it is in `Root.tsx`, bundle a small `partN/entry.tsx` that calls `registerRoot` with just that composition.
-3. Render each finished part **directly in 4K** (no 1080p previews), one render at a time (building the next part meanwhile is fine). A ~2-min part takes ~20–30 min. Renders go to `Stories/<story>/renders/`.
-4. Final compile: render the full audio (`npx remotion render <ID>-Full <story>/renders/full-audio.wav --codec=wav`), then join the part MP4s with ffmpeg concat (`-c:v copy`) and mux the full audio (`-c:a aac -b:a 320k`).
+3. Render each finished part **directly in 4K** (no 1080p previews), one render at a time (building the next part meanwhile is fine). A ~2-min part takes ~20–30 min. Renders go to `Stories/<story>/media/videos/` (logs and scripts stay in `renders/`).
+4. Final compile: render the full audio (`npx remotion render <ID>-Full <story>/media/audio/full-audio.wav --codec=wav`), then join the part MP4s with ffmpeg concat (`-c:v copy`) and mux the full audio (`-c:a aac -b:a 320k`).
 5. SFX-only changes: re-render the full audio and re-mux (~5 min); no picture re-render needed.
 
 ## Large jobs
@@ -116,7 +119,7 @@ The MP4 only appears when the render finishes. System ffmpeg (WinGet) has the fu
 ## Channel: Bazinga Reality
 Tagline: "Real science. Ridiculous drawings." Logos and banner are Remotion stills in `src/TrickBrain/branding.tsx` (`BR-Logo-Burst`, `BR-Logo-Brain`, `BR-Banner`, banner title inside YouTube's 1546x423 safe area); exports are in `Stories/03 How To Trick Your Brain/branding/`.
 
-**Thumbnails per video** (in the story's `thumbnails/` folder): at least 4, designed at 1920x1080, rendered with `--scale=4 --frame=15` to 8K PNG (frame 0 catches characters mid-blink; still comps are 30 frames long). Keep **only the 8K PNGs** in `thumbnails/`: no JPG or smaller copies (YouTube accepts thumbnails up to 50 MB, so the 8K PNG is uploaded directly). Rules: one big emotion, 3–4 words, high contrast, nothing important bottom-right (timestamp). **Channel branding on every thumbnail** (the user's design, 2026-10-09): the channel logo (`BR - logo transparent.png`, no background, straight on the thumbnail) top-left (no "4K" badge: dropped 2026-10-15, YouTube shows a 4K label itself). Register each thumbnail comp as `component={branded(MyThumb)}` (`src/branding/ChannelBadges.tsx`) and keep the title and the characters clear of the top-left corner.
+**Thumbnails per video** (in the story's `media/images/thumbnails/` folder): at least 4, designed at 1920x1080, rendered with `--scale=4 --frame=15` to 8K PNG (frame 0 catches characters mid-blink; still comps are 30 frames long). Keep **only the 8K PNGs** in `media/images/thumbnails/`: no JPG or smaller copies (YouTube accepts thumbnails up to 50 MB, so the 8K PNG is uploaded directly). Rules: one big emotion, 3–4 words, high contrast, nothing important bottom-right (timestamp). **Channel branding on every thumbnail** (the user's design, 2026-10-09): the channel logo (`BR - logo transparent.png`, no background, straight on the thumbnail) top-left (no "4K" badge: dropped 2026-10-15, YouTube shows a 4K label itself). Register each thumbnail comp as `component={branded(MyThumb)}` (`src/branding/ChannelBadges.tsx`) and keep the title and the characters clear of the top-left corner.
 
 **Every story ships a full YouTube package**: make all of these as part of the pipeline once the video is rendered, without being asked. Use story 03 as the template for format and length.
 1. **Thumbnails**: as above (8K PNG only).
@@ -125,4 +128,5 @@ Tagline: "Real science. Ridiculous drawings." Logos and banner are Remotion stil
 
 ## Story status
 - 01 Extreme Wealth (`src/ExtremeWealthV2/`), 02 When You Die (`src/WhenYouDie/`), 03 How To Trick Your Brain (`src/TrickBrain*`): finished.
-- 04 Why Ignoring Works (`src/WhyIgnoring/`): **done 2026-10-15** — film `Stories/04 WhyIgnoringWorks/renders/Why Ignoring Works - FULL-4K.mp4` (10:05), package, thumbnails, community post, 3 Shorts (voiced with Andrew Multilingual while Andrew HD was down). The reference for every new story.
+- 04 Why Ignoring Works (`src/WhyIgnoring/`): **done 2026-10-15** — film `Stories/04 WhyIgnoringWorks/media/videos/Why Ignoring Works - FULL-4K.mp4` (10:05), package, thumbnails, community post, 3 Shorts (voiced with Andrew Multilingual while Andrew HD was down). The reference for every new story.
+- 05 Why Some People Go Quiet (`src/GoQuiet/`, sequel to 04, reuses Ethan/Maya with its own Toon copy: hands with fingers, real seated pose): **done 2026-10-17** — film `Stories/05 WhySomePeopleGoQuite/media/videos/Why Some People Go Quiet - FULL-4K.mp4` (13:02), package, 4 thumbnails, community cards. Rule learned: `Cam04` must wrap the set too (`<Cam04><Set>…</Set></Cam04>`), or zooms slide characters off their furniture.

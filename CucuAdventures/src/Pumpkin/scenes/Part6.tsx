@@ -297,7 +297,7 @@ export const PART6_CUES: Cue[] = [
   c(W(80, "ding") - 0.05, "dingdong", 3, 1),
   c(W(80, "bounced"), "boing", 0.7, 0.6),
   c(W(80, "star"), "sparkle-synth", 1.5, 0.7),
-  c(L(82).start, "power-down", 1.2, 0.3),
+  c(L(82).start, "power-down-synth2", 1.2, 0.3),
   c(W(85, "heart"), "heavenly-shimmer1", 2.5, 0.6),
   c(W(87, "yet"), "sparkle-synth", 1.5, 0.5),
 ];

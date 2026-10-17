@@ -17,13 +17,18 @@ ap.add_argument("--tail", type=float, default=0.5)
 a = ap.parse_args()
 
 orig = a.base + "-original"
+# a story's WAVs live in <story>/media/audio/ (json/srt at the story root): use that when the WAV isn't next to the base
+_d, _n = os.path.split(os.path.abspath(a.base))
+WAV = a.base + ".wav" if os.path.exists(a.base + ".wav") or not os.path.exists(os.path.join(_d, "media", "audio", _n + ".wav")) else os.path.join(_d, "media", "audio", _n + ".wav")
+WAV_ORIG = WAV[:-4] + "-original.wav"
 for ext in (".wav", ".json", ".srt"):
-    if os.path.exists(a.base + ext) and not os.path.exists(orig + ext):
-        shutil.copy2(a.base + ext, orig + ext)
+    src_f, dst_f = (WAV, WAV_ORIG) if ext == ".wav" else (a.base + ext, orig + ext)
+    if os.path.exists(src_f) and not os.path.exists(dst_f):
+        shutil.copy2(src_f, dst_f)
 
 src = json.load(open(orig + ".json", encoding="utf-8"))
 w = src["words"]
-fr = wave.open(orig + ".wav", "rb")
+fr = wave.open(WAV_ORIG, "rb")
 sr, ch, sw = fr.getframerate(), fr.getnchannels(), fr.getsampwidth()
 pcm = fr.readframes(fr.getnframes())
 total = fr.getnframes() / sr
@@ -53,7 +58,7 @@ add(w[-1]["end"], min(w[-1]["end"] + a.tail, total))
 out = bytearray()
 for x, y in segs:
     out += pcm[int(round(x * sr)) * bpf:int(round(y * sr)) * bpf]
-fw = wave.open(a.base + ".wav", "wb"); fw.setnchannels(ch); fw.setsampwidth(sw); fw.setframerate(sr); fw.writeframes(bytes(out)); fw.close()
+fw = wave.open(WAV, "wb"); fw.setnchannels(ch); fw.setsampwidth(sw); fw.setframerate(sr); fw.writeframes(bytes(out)); fw.close()
 src["words"] = new_words
 json.dump(src, open(a.base + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 

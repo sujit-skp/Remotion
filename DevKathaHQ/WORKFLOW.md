@@ -20,8 +20,8 @@ No Shorts and no burned-in subtitles for this channel.
 | 0. Put the story in `Stories/<NN Title>/` (any file name) and say "start". **Folder names in English letters** (e.g. `02 Shiv Ne Zahar Kyon Piya`): Hindi folder names break Windows tools | User | |
 | 1–7. Refine the story, micro-beats, characters, lock strings, palette, mode map, all prompts | Claude | `prompts.txt` |
 | 8–10. Voiceover, music, SFX, video build with placeholder images | Claude (while the user does A) | `voiceover.*`, `music.mp3`, composition |
-| A. Make the images in Google Flow **in scene order** and download each one straight into `images/inbox/` (any file name); put the thumbnail in `thumbnails/`; say "images ready" | User | |
-| 11–13. Check the images, place the name cards, render 4K, write the package | Claude | `renders/<Title>-4K.mp4`, `Package.md` |
+| A. Make the images in Google Flow **in scene order** and download each one straight into `media/images/inbox/` (any file name); put the thumbnail in `media/images/thumbnails/`; say "images ready" | User | |
+| 11–13. Check the images, place the name cards, render 4K, write the package | Claude | `media/videos/<Title>-4K.mp4`, `Package.md` |
 
 No approval stops between Claude's steps (repo rule). Claude runs steps 1–10 in one go and reports what it decided at the end. The user can still edit `prompts.txt` or `story-refined.txt` and ask for changes; only the affected parts are redone.
 
@@ -36,18 +36,20 @@ DevKathaHQ/Stories/02 Shiv Ne Zahar Kyon Piya/
   prompts.txt            everything for Google Flow (see step 7)
   script.txt             voiceover script: "## Scene N" + "SPEAKER: line"
   cast.json              one Azure voice per speaker
-  voiceover.wav/.json/.srt
+  voiceover.json/.srt    (the WAV is in media/audio/)
   vo-cache/              per-line cache (git-ignored)
-  music.mp3              background score
   plan.md                decisions, effects map, name cards, status note (so work can resume after "stop")
-  images/inbox/          the Flow downloads, as they arrive (user)
-  images/                scene1.png … sceneN.png (numbered + watermark removed by prep_images.py, 2752×1536)
-  images/originals/      the untouched Flow downloads, renamed scene7__<flow name>.jpeg
-  images/order.csv       scene ↔ original file ↔ arrival time
-  community-post/        post1.png, post2.png (user, 1:1) + caption.txt
-  thumbnails/            the user's thumbnail(s)
-  renders/               <Title>-4K.mp4 (+ parts/)
   Package.md             YouTube package (publisher format, Package.txt style)
+  media/                 EVERY media file (all projects, 2026-10-17):
+    audio/               voiceover.wav, music.mp3 (background score)
+    images/inbox/        the Flow downloads, as they arrive (user)
+    images/              scene1.png … sceneN.png (numbered + watermark removed by prep_images.py, 2752×1536), 4k/
+    images/originals/    the untouched Flow downloads, renamed scene7__<flow name>.jpeg
+    images/order.csv     scene ↔ original file ↔ arrival time
+    images/namecards/    the name cards from Flow
+    images/community-post/  post1.png, post2.png (user, 1:1)
+    images/thumbnails/   the user's thumbnail(s)
+    videos/              <Title>-4K.mp4 (+ parts/, shorts/)
 ```
 
 ---
@@ -173,10 +175,10 @@ Chosen per scene in `plan.md` as an effects map (`Scene 7: push-in · embers · 
 ## Step 12 — Image check and final render
 
 When the user says "images ready":
-0. Number and clean them: `py -3.11 DevKathaHQ/prep_images.py "DevKathaHQ/Stories/<story>"` (from the repo root). It numbers `images/inbox/` by arrival time (download time), removes the Gemini sparkle (LaMa on detail, a smooth fill on plain sky, only the sparkle's own pixels are touched), saves `images/sceneN.png`, and moves the originals to `images/originals/`. `--dry-run` shows the order first. A regenerated image: put just that one in the inbox and run with `--as 12`. More images later: run again, numbering continues after the last scene. The count must equal the number of micro-beats; if not, show the user `order.csv` and fix the order before anything else.
+0. Number and clean them: `py -3.11 DevKathaHQ/prep_images.py "DevKathaHQ/Stories/<story>"` (from the repo root). It numbers `media/images/inbox/` by arrival time (download time), removes the Gemini sparkle (LaMa on detail, a smooth fill on plain sky, only the sparkle's own pixels are touched), saves `media/images/sceneN.png`, and moves the originals to `media/images/originals/`. `--dry-run` shows the order first. A regenerated image: put just that one in the inbox and run with `--as 12`. More images later: run again, numbering continues after the last scene. The count must equal the number of micro-beats; if not, show the user `order.csv` and fix the order before anything else.
 1. Check every `sceneN.png` is there, 2752×1536 (or another ~16:9 size: handled the same way), and that none are missing or misnumbered. Look at a contact sheet for wrong characters, text in the image, borders or wrong arm counts, and tell the user which scene numbers to regenerate.
 2. Place the name cards (see step 11), then one stills pass at low scale (a frame from each scene, tiled): effects, overlays and cards clear of faces, nothing cropped.
-3. Final render on the GPU: `node ../tools/render-parts.mjs Katha-<Story> "Stories/<story>/renders/<Title>-4K.mp4" --4k --vo "Stories/<story>/voiceover.json"` (parts ≤ 2.5 min; after feedback re-render only the changed parts with `--only`).
+3. Final render on the GPU: `node ../tools/render-parts.mjs Katha-<Story> "Stories/<story>/media/videos/<Title>-4K.mp4" --4k --vo "Stories/<story>/voiceover.json"` (parts ≤ 2.5 min; after feedback re-render only the changed parts with `--only`).
 4. `ffprobe` the result: 3840×2160, audio present, duration matches the voiceover.
 
 ## Step 13 — YouTube package (`Package.md`)
@@ -184,7 +186,7 @@ When the user says "images ready":
 One `Package.md` per story, in the publisher format (`publisher/PACKAGE-FORMAT.md`), with the content and tone of `DevKathaHQ/Package.txt`:
 
 - Header: `# PACKAGE — <Title>` and `channel: dev-katha-hq`.
-- `## YOUTUBE · Video`: `file: renders/<Title>-4K.mp4`, `thumbnail: thumbnails/<user's file>`, `made-for-kids: no`, `language: hi`, `category: Entertainment` (or Education), `ai-content: no` (stylized mythology is not realistic footage, so YouTube's label isn't needed).
+- `## YOUTUBE · Video`: `file: media/videos/<Title>-4K.mp4`, `thumbnail: media/images/thumbnails/<user's file>`, `made-for-kids: no`, `language: hi`, `category: Entertainment` (or Education), `ai-content: no` (stylized mythology is not realistic footage, so YouTube's label isn't needed).
 - `## YOUTUBE · Titles`: the suggested title + the 7 alternates from the Package.txt style, `recommended: 1`. Each ≤ 100 characters.
 - `## YOUTUBE · Description`: the Package.txt body: emoji header and hook lines, jaikaras, katha summary, key quotes, names/forms line, ⚡ topic list, Release Information (title, Dev Katha HQ, date, Hindi, genre, @DevKathaHQ), comment call, Like/Share/Subscribe, hashtags, keyword list, AI disclosure. ≤ 5,000 characters, no `<` or `>`, at most 15 hashtags.
 - `## YOUTUBE · Tags`: the TAGS line (≤ 500 characters as YouTube counts them).

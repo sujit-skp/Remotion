@@ -1,3 +1,5 @@
+**Uploaded + cleaned (2026-10-17):** removed the part videos (media/videos/parts), look-sheet previews, vo-cache and the th*.jpg copies (3.1 GB). Kept: film, 5 Shorts, 8K thumbnails, pins, voiceover, music, scripts. A re-render now renders the whole film (parts are gone) and the voiceover would be regenerated from Azure (no cache).
+
 # Toby the Little Pumpkin Who Saved Halloween — status
 
 ## Done (2026-10-14)

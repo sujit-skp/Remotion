@@ -2,8 +2,8 @@
 channel: dev-katha-hq
 
 ## 🎬 YOUTUBE · Video
-file: renders/Shiv-Ne-Zahar-Kyon-Piya-4K.mp4
-thumbnail: thumbnails/thumb1.png
+file: media/videos/Shiv-Ne-Zahar-Kyon-Piya-4K.mp4
+thumbnail: media/images/thumbnails/thumb1.png
 made-for-kids: no
 ai-content: no
 language: hi
