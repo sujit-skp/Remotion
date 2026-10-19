@@ -123,9 +123,13 @@ const InkName: React.FC<{ t: number; slot: string; title: string; sub: string }>
   const subIn = interpolate(t, [0.45, inDur + 0.5], [0, 1], clamp) * (1 - wipe);
   const lift = (1 - easeOut(Math.min(1, t / inDur))) * 10 + easeOut(wipe) * -10;
   const glow = 1 + 0.12 * Math.sin(t * 2.4);
-  const top = slot === "top" ? 70 : slot === "middle" ? 400 : 1080 - 250;
+  // top / middle / bottom are centred; left-*/right-* put the name over one half of the frame
+  // (right-high sits below the logo) so it can clear a character standing in the centre
+  // low slots end ~150 px above the frame edge, so the second line is never cut off or hidden by a player bar
+  const top = slot === "top" || slot === "left-high" ? 70 : slot === "right-high" ? 190 : slot === "middle" ? 400 : 1080 - 340;
+  const side = slot.startsWith("left") ? { left: 0, right: 960 } : slot.startsWith("right") ? { left: 960, right: 0 } : { left: 0, right: 0 };
   return (
-    <div style={{ position: "absolute", left: 0, right: 0, top, display: "flex", flexDirection: "column", alignItems: "center" }}>
+    <div style={{ position: "absolute", ...side, top, display: "flex", flexDirection: "column", alignItems: "center" }}>
       {/* soft shadow pool behind the words so cream reads on bright frames */}
       <div
         style={{
@@ -137,7 +141,8 @@ const InkName: React.FC<{ t: number; slot: string; title: string; sub: string }>
           opacity: Math.min(1, write * 2) * (1 - wipe),
         }}
       />
-      <div style={{ WebkitMaskImage: mask, maskImage: mask, transform: `translateY(${lift}px)`, textAlign: "center" }}>
+      {/* the mask clips to this box: pad it so matras above/below the line (ि, र्, ु) and the glow aren't cut flat */}
+      <div style={{ WebkitMaskImage: mask, maskImage: mask, transform: `translateY(${lift}px)`, textAlign: "center", padding: "48px 70px", margin: "-48px -70px" }}>
         <div style={{ fontFamily: kalam, fontWeight: 700, fontSize: 112, lineHeight: 1.2, color: CREAM, textShadow: inkGlow(glow), whiteSpace: "nowrap" }}>
           {title}
         </div>

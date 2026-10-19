@@ -128,25 +128,6 @@ const Clouds: React.FC<{ t: number; colors: string[]; opacity: number; blend: Re
   </AbsoluteFill>
 );
 
-const Rays: React.FC<{ t: number; strong?: boolean }> = ({ t, strong }) => (
-  <AbsoluteFill style={{ mixBlendMode: "screen", pointerEvents: "none", opacity: (strong ? 0.3 : 0.18) * Math.min(1, t / 0.8) }}>
-    <div
-      style={{
-        position: "absolute",
-        left: -480,
-        top: -1300,
-        width: 2880,
-        height: 2880,
-        background:
-          "repeating-conic-gradient(from 0deg at 50% 50%, rgba(255,240,200,0.55) 0deg 3deg, rgba(255,240,200,0) 3deg 11deg)",
-        transform: `rotate(${t * 1.6}deg)`,
-        WebkitMaskImage: "radial-gradient(closest-side, black 20%, transparent 75%)",
-        maskImage: "radial-gradient(closest-side, black 20%, transparent 75%)",
-      }}
-    />
-  </AbsoluteFill>
-);
-
 // Mode B: a slow glow pulse where the vortex usually sits (upper centre)
 const Glow: React.FC<{ t: number; strong: boolean }> = ({ t, strong }) => {
   const pulse = 0.5 + 0.5 * Math.sin(t * 1.4);
@@ -178,8 +159,10 @@ export const Overlays: React.FC<{ fx: string[]; mode: "A" | "B"; t: number; len:
   const has = (k: string) => fx.includes(k);
   return (
     <>
-      {mode === "B" || has("glow") ? <Glow t={t} strong={has("glow")} /> : null}
-      {has("rays") ? <Rays t={t} strong /> : mode === "B" ? <Rays t={t} /> : null}
+      {/* No automatic Mode-B glow/rays (user, 2026-10-19): the Flow images already have their own god-rays,
+          and the rotating ray overlay read as streaks over every scene. Glow only where a scene asks for it;
+          the "rays" fx is ignored. */}
+      {has("glow") ? <Glow t={t} strong /> : null}
       {has("mist") ? <Clouds t={t} seed={seed} colors={["rgba(255,255,255,0.55)", "rgba(230,240,255,0.5)", "rgba(255,250,240,0.45)"]} opacity={0.55} blend="screen" /> : null}
       {has("smoke") ? <Clouds t={t} seed={seed} colors={["rgba(40,32,48,0.7)", "rgba(70,60,70,0.6)", "rgba(30,25,35,0.6)"]} opacity={0.45} blend="multiply" /> : null}
       {has("poison") ? (

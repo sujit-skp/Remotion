@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Easing, Html5Audio, Img, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Easing, Html5Audio, Img, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { loadFont as loadTiro } from "@remotion/google-fonts/TiroDevanagariHindi";
 import type { StoryConfig } from "./types";
 import { CARD, FADE, FPS, INTRO, INTRO_FADE, TITLE_HOLD, buildTimeline } from "./timeline";
@@ -68,11 +68,17 @@ export const Katha: React.FC<{ story: StoryConfig }> = ({ story }) => {
         const len = ts.end - shownFrom;
         const fadeIn = ts.n === 1 ? interpolate(T, [0, INTRO + 0.4], [0, 1], { ...clamp, easing: Easing.inOut(Easing.sin) }) : interpolate(T, [shownFrom, ts.start], [0, 1], clamp);
         const sectionChange = ts.n > 1 && scenes.scenes[ts.n - 2].section !== sc.section;
+        const hasVideo = assets.videos?.includes(ts.n);
         const hasImg = assets.images.includes(ts.n);
         return (
           <AbsoluteFill key={ts.n} style={{ opacity: fadeIn }}>
             <AbsoluteFill style={{ transform: cameraTransform(sc.fx, t, len, ts.n), transformOrigin: "50% 45%" }}>
-              {hasImg ? (
+              {hasVideo ? (
+                <OffthreadVideo
+                  src={staticFile(`${slug}/video/scene${ts.n}.mp4`)}
+                  style={{ width: "100%", height: "100%", objectFit: "cover" }}
+                />
+              ) : hasImg ? (
                 <Img
                   src={staticFile(`${slug}/img/scene${ts.n}.jpg`)}
                   style={{ width: "100%", height: "100%", objectFit: "cover", filter: "saturate(1.08) contrast(1.03)" }}

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DevKathaHQ Flow Auto-Pilot</title>
+  <style>
+    body {
+      width: 320px;
+      margin: 0;
+      padding: 16px;
+      background: #0F172A;
+      color: #F8FAFC;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 1px solid #1E293B;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+    }
+    .header h2 {
+      margin: 0;
+      font-size: 15px;
+      color: #60A5FA;
+    }
+    .story-card {
+      background: #1E293B;
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 14px;
+      border: 1px solid #334155;
+    }
+    .story-title {
+      font-weight: 600;
+      font-size: 13px;
+      color: #F1F5F9;
+      margin-bottom: 6px;
+    }
+    .badge-row {
+      display: flex;
+      gap: 8px;
+    }
+    .badge {
+      background: #3B82F6;
+      color: white;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 10px;
+    }
+    .badge-sec {
+      background: #6366F1;
+    }
+    .info-box {
+      font-size: 12px;
+      color: #94A3B8;
+      line-height: 1.4;
+      margin-bottom: 14px;
+    }
+    .btn {
+      width: 100%;
+      background: #2563EB;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 13px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background 0.2s;
+    }
+    .btn:hover {
+      background: #1D4ED8;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <img src="icons/icon48.png" width="28" height="28" alt="Logo">
+    <h2>DevKathaHQ Auto-Pilot</h2>
+  </div>
+
+  <div class="story-card">
+    <div class="story-title" id="active-story-title">01 Shiv Ne Zahar Kyon Piya</div>
+    <div class="badge-row">
+      <span class="badge" id="active-char-count">12 Characters</span>
+      <span class="badge badge-sec" id="active-scene-count">112 Scenes</span>
+    </div>
+  </div>
+
+  <div class="info-box">
+    Open your Google Flow tab. The floating Auto-Pilot bar will appear at the top. Click <strong>Start</strong> to generate all cards sequentially with native trusted clicks!
+  </div>
+
+  <button class="btn" id="open-flow">
+    Open Google Flow Project
+  </button>
+
+  <script src="popup.js"></script>
+</body>
+</html>

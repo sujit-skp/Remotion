@@ -41,11 +41,11 @@ IMG: Foreground hero is fully opaque, {devas} clashing on a cloud battlefield wi
 
 # खंड 1 · संकट की शुरुआत | mood=calm
 
-== 8 | B | low three-quarter angle | fx=push-in,dust | sfx=bell | card=durvasa
+== 8 | B | low three-quarter angle | fx=push-in,dust | sfx=bell | card=durvasa@right-low
 NARRATOR: ये सब शुरू हुआ एक श्राप से. विष्णु पुराण जैसे ग्रंथों के अनुसार, एक बार महान ऋषि दुर्वासा देवराज इंद्र से मिलने पहुँचे.
 IMG: Foreground hero is fully opaque, {durvasa}, walking up white marble steps toward the golden gates of Amaravati, staff in hand, a fragrant divine flower garland over his arm. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent [indra] seated on his white elephant appears, sharp in detail but faded not blurred. Celestial palace, cloud gardens, volumetric god-rays.
 
-== 9 | A | eye-level side view | fx=pan-right,petals | sfx=shimmer | card=indra
+== 9 | A | eye-level side view | fx=pan-right,petals | sfx=shimmer | card=indra@top
 NARRATOR: ऋषि ने सम्मान में इंद्र को एक दिव्य माला भेंट की.
 IMG: The single hero plane: {durvasa} holding out a glowing garland of divine heavenly flowers with both hands toward {indra}, who sits high on the back of his white elephant on a palace terrace. Marble pillars, golden canopies, soft heavenly light, volumetric god-rays.
 

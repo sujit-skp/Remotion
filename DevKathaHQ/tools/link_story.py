@@ -34,7 +34,7 @@ def link(src: Path, dst: Path):
 def main():
     story, slug = Path(sys.argv[1]).resolve(), sys.argv[2]
     pub = ROOT / "public" / slug
-    assets = {"images": [], "cards": [], "music": False, "voiceover": False}
+    assets = {"images": [], "videos": [], "cards": [], "music": False, "voiceover": False}
 
     for name, key in (("voiceover.wav", "voiceover"), ("music.mp3", "music")):
         src = next((p for p in (story / "media" / "audio" / name, story / name) if p.exists()), None)
@@ -44,20 +44,58 @@ def main():
 
     imgs = story / "media" / "images" if (story / "media" / "images").is_dir() or not (story / "images").is_dir() else story / "images"
     k4 = imgs / "4k"
-    for p in sorted(imgs.glob("scene*.png"), key=lambda p: int(re.sub(r"\D", "", p.stem) or 0)):
+    
+    # Collect all 2D vector (SVG) and 3D/2D raster (PNG/JPG/WEBP) images
+    img_candidates = []
+    for ext in ("*.png", "*.jpg", "*.jpeg", "*.webp", "*.svg"):
+        img_candidates.extend(imgs.glob(ext))
+
+    seen_scenes = set()
+    for p in sorted(img_candidates, key=lambda p: int(re.sub(r"\D", "", p.stem) or 0)):
         m = re.fullmatch(r"scene(\d+)", p.stem)
         if not m:
             continue
         n = int(m[1])
+        if n in seen_scenes:
+            continue
+        seen_scenes.add(n)
+        
         out = k4 / f"scene{n}.jpg"
         if not out.exists() or out.stat().st_mtime < p.stat().st_mtime:
             k4.mkdir(exist_ok=True)
             vf = ("scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,"
                   "unsharp=5:5:0.45:5:5:0.0")
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(p), "-vf", vf, "-q:v", "2", str(out)], check=True)
-            print(f"  4K  scene{n}")
+            print(f"  4K  scene{n} (from {p.suffix})")
         link(out, pub / "img" / f"scene{n}.jpg")
         assets["images"].append(n)
+
+    # Collect all 3D CGI and 2D vector animated videos (MP4, WebM, MOV)
+    vids = story / "media" / "videos" / "scenes" if (story / "media" / "videos" / "scenes").is_dir() else (story / "media" / "videos" if (story / "media" / "videos").is_dir() else story / "videos")
+    if vids.is_dir():
+        vid_candidates = []
+        for ext in ("*.mp4", "*.webm", "*.mov"):
+            vid_candidates.extend(vids.glob(ext))
+            
+        seen_vid_scenes = set()
+        for p in sorted(vid_candidates, key=lambda p: int(re.sub(r"\D", "", p.stem) or 0)):
+            m = re.fullmatch(r"scene(\d+)", p.stem)
+            if not m:
+                continue
+            n = int(m[1])
+            if n in seen_vid_scenes:
+                continue
+            seen_vid_scenes.add(n)
+            
+            # If webm or mov, convert to standard H.264 mp4
+            target_mp4 = vids / f"scene{n}.mp4"
+            if p.suffix.lower() != ".mp4":
+                if not target_mp4.exists() or target_mp4.stat().st_mtime < p.stat().st_mtime:
+                    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(p), "-c:v", "libx264", "-pix_fmt", "yuv420p", str(target_mp4)], check=True)
+                p = target_mp4
+                
+            link(p, pub / "video" / f"scene{n}.mp4")
+            assets["videos"].append(n)
 
     cards = next((d for d in (story / "media" / "images" / "namecards", story / "namecards") if d.is_dir()), None)
     for p in sorted(cards.glob("*.png")) if cards else []:

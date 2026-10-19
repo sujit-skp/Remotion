@@ -43,13 +43,13 @@
    "title": "ऋषि दुर्वासा",
    "sub": "महान तपस्वी",
    "scene": 8,
-   "slot": "auto"
+   "slot": "right-low"
   },
   "indra": {
    "title": "देवराज इंद्र",
    "sub": "स्वर्ग के राजा",
    "scene": 9,
-   "slot": "auto"
+   "slot": "top"
   },
   "airavat": {
    "title": "ऐरावत",

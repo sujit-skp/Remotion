@@ -1,7 +1,7 @@
-// Story 02 — शिव ने ज़हर क्यों पिया और साँप को गले क्यों लगाया (Stories/02 Shiv Ne Zahar Kyon Piya/)
-import scenes from "../../Stories/02 Shiv Ne Zahar Kyon Piya/scenes.json";
-import vo from "../../Stories/02 Shiv Ne Zahar Kyon Piya/voiceover.json";
-import assets from "../../Stories/02 Shiv Ne Zahar Kyon Piya/assets.json";
+// Story 01 — शिव ने ज़हर क्यों पिया और साँप को गले क्यों लगाया (Stories/01 Shiv Ne Zahar Kyon Piya/)
+import scenes from "../../Stories/01 Shiv Ne Zahar Kyon Piya/scenes.json";
+import vo from "../../Stories/01 Shiv Ne Zahar Kyon Piya/voiceover.json";
+import assets from "../../Stories/01 Shiv Ne Zahar Kyon Piya/assets.json";
 import type { AssetsFile, ScenesFile, StoryConfig, VoiceoverFile } from "../Katha/types";
 
 export const shivVish: StoryConfig = {

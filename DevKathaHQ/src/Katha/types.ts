@@ -24,7 +24,7 @@ export type VoiceoverFile = {
   lines: { id: number; section: number; speaker: string; text: string; start: number; end: number }[];
 };
 
-export type AssetsFile = { images: number[]; cards: string[]; music: boolean; voiceover: boolean; sfx?: string[] };
+export type AssetsFile = { images: number[]; videos?: number[]; cards: string[]; music: boolean; voiceover: boolean; sfx?: string[] };
 
 export type CardStyle = "ink" | "sweep" | "unfold" | "dust";
 
