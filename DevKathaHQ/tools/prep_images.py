@@ -1,11 +1,12 @@
 """Turn Google Flow downloads into numbered, watermark-free scene images.
 
-    py -3.11 DevKathaHQ/prep_images.py "DevKathaHQ/Stories/01 Banasura Katha"            number + clean everything in media/images/inbox/
-    py -3.11 DevKathaHQ/prep_images.py "DevKathaHQ/Stories/01 Banasura Katha" --dry-run  show the order, change nothing
-    py -3.11 DevKathaHQ/prep_images.py "DevKathaHQ/Stories/01 Banasura Katha" --as 12    a regenerated image replaces scene12
-    py -3.11 DevKathaHQ/prep_images.py <story> --start 41                                 number from scene41 (default: after the last sceneN)
+    py -3.11 DevKathaHQ/tools/prep_images.py "DevKathaHQ/Stories/01 Banasura Katha"            number + clean everything in media/images/inbox/
+    py -3.11 DevKathaHQ/tools/prep_images.py "DevKathaHQ/Stories/01 Banasura Katha" --dry-run  show the order, change nothing
+    py -3.11 DevKathaHQ/tools/prep_images.py "DevKathaHQ/Stories/01 Banasura Katha" --as 12    a regenerated image replaces scene12
+    py -3.11 DevKathaHQ/tools/prep_images.py <story> --start 41                                 number from scene41 (default: after the last sceneN)
 
-1. Order: the files in media/images/inbox/ are numbered by arrival (file modified time = when Flow's download landed),
+1. Order: files named by the Flow extension (scene007__….jpg) use that scene number (newest take wins). Other files
+   in media/images/inbox/ are numbered by arrival (file modified time = when Flow's download landed),
    ties broken by the timestamp in Flow's file name (…_2K_202609062005.jpeg), then by name.
 2. Watermark: Gemini puts its sparkle in a fixed square at the bottom-right corner (96 px logo, 64 px margin when both
    sides are over 1024 px, else 48 px / 32 px). Only the sparkle's own shape (gemini-sparkle-96.png, measured from real
@@ -135,7 +136,26 @@ def main():
         sys.exit(f"no images in {inbox}")
     files.sort(key=lambda p: (p.stat().st_mtime, flow_stamp(p.name), p.name))
 
-    if a.as_ is not None:
+    # Files named by the Flow extension (scene007__….jpg) carry their scene number: use it, not the arrival
+    # order. A scene made twice: the newest take wins, older takes go to originals/older/ untouched.
+    prefixed = {p: int(m[1]) for p in files if (m := re.match(r"scene(\d+)__", p.name, re.I))}
+    older = []
+    if prefixed and a.as_ is None:
+        newest = {}
+        for p in files:  # arrival order, so later takes overwrite earlier ones
+            if p in prefixed:
+                if prefixed[p] in newest:
+                    older.append(newest[prefixed[p]])
+                newest[prefixed[p]] = p
+        loose = [p for p in files if p not in prefixed]
+        if loose:
+            sys.exit(f"the inbox mixes extension-named files (sceneNNN__…) with {len(loose)} other file(s), e.g. {loose[0].name}; "
+                     f"move those out or rename them sceneNNN__<name>")
+        files = [newest[n] for n in sorted(newest)]
+        numbers = sorted(newest)
+        if older:
+            print(f"{len(older)} older take(s) of the same scenes -> originals/older/: " + ", ".join(p.name for p in older))
+    elif a.as_ is not None:
         if len(files) != 1:
             sys.exit(f"--as needs exactly one image in the inbox, found {len(files)}")
         numbers = [a.as_]
@@ -143,7 +163,7 @@ def main():
         first = a.start or next_scene(images)
         numbers = list(range(first, first + len(files)))
 
-    print(f"{len(files)} image(s), in arrival order:")
+    print(f"{len(files)} image(s), {'by their scene prefix' if prefixed and a.as_ is None else 'in arrival order'}:")
     for n, p in zip(numbers, files):
         t = datetime.fromtimestamp(p.stat().st_mtime).strftime("%Y-%m-%d %H:%M:%S")
         flag = "  (replaces existing)" if (images / f"scene{n}.png").exists() else ""
@@ -172,6 +192,9 @@ def main():
 
     originals = images / "originals"
     originals.mkdir(parents=True, exist_ok=True)
+    for p in older:
+        (originals / "older").mkdir(exist_ok=True)
+        shutil.move(str(p), originals / "older" / p.name)
     log = images / "order.csv"
     new_log = not log.exists()
     with open(log, "a", newline="", encoding="utf-8") as fh:
@@ -181,7 +204,7 @@ def main():
         for n, p, img in zip(numbers, files, imgs):
             write_png(images / f"scene{n}.png", img)
             arrived = datetime.fromtimestamp(p.stat().st_mtime).strftime("%Y-%m-%d %H:%M:%S")
-            dest = originals / f"scene{n}__{p.name}"
+            dest = originals / (p.name if re.match(r"scene\d+__", p.name, re.I) else f"scene{n}__{p.name}")
             if dest.exists():
                 dest = originals / f"scene{n}__{datetime.now():%Y%m%d%H%M%S}__{p.name}"
             shutil.move(str(p), dest)

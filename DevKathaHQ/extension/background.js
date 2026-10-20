@@ -145,6 +145,12 @@ chrome.runtime.onMessage.addListener((msg, sender, sendResponse) => {
   const tabId = msg.tabId || sender?.tab?.id;
 
   // Real-time log streaming from content scripts to local disk logger
+  if (msg.type === "LOG_RESET") {
+    sendLogToServer({ reset: true, story: msg.story || "" });
+    sendResponse({ success: true });
+    return true;
+  }
+
   if (msg.type === "LOG") {
     sendLogToServer(msg.data || msg);
     sendResponse({ success: true });
@@ -156,6 +162,12 @@ chrome.runtime.onMessage.addListener((msg, sender, sendResponse) => {
     setTimeout(() => {
       sendResponse({ success: true });
     }, msg.ms || 1000);
+    return true;
+  }
+
+  if (msg.type === "NAME_NEXT_DOWNLOAD") {
+    nextDownloadName = msg.prefix ? { folder: msg.folder, prefix: msg.prefix, until: Date.now() + (msg.ttlMs || 300000) } : null;
+    sendResponse({ success: true });
     return true;
   }
 
@@ -227,6 +239,27 @@ function notifyFlowTabs(msg) {
   } catch (e) {}
 }
 
+// The content script announces what the NEXT download is (e.g. scene 12's video) right before it
+// clicks the upscale option. That download is saved as Downloads/DevKathaHQ/<story>/scene012-video__<Flow name>,
+// so images and videos can be matched to their scenes later without guessing from file times.
+// Flow's own name stays in the file name (the 2K check looks for "_2K_").
+let nextDownloadName = null; // { folder, prefix, until }
+
+function safePathPart(s) {
+  return String(s || '').replace(/[<>:"/\\|?*\u0000-\u001f]/g, '_').replace(/[. ]+$/, '').trim() || 'story';
+}
+
+chrome.downloads.onDeterminingFilename.addListener((item, suggest) => {
+  const n = nextDownloadName;
+  if (!n || Date.now() > n.until || !/flow\.google\.com|^blob:|^data:/i.test(item.url || item.finalUrl || '')) {
+    suggest();
+    return;
+  }
+  nextDownloadName = null;
+  const base = (item.filename || 'flow').split(/[\/\\]/).pop();
+  suggest({ filename: `DevKathaHQ/${safePathPart(n.folder)}/${n.prefix}__${base}`, conflictAction: 'uniquify' });
+});
+
 chrome.downloads.onCreated.addListener((downloadItem) => {
   const info = `📥 [Chrome Download Started] ID: ${downloadItem.id}, File: ${downloadItem.filename || downloadItem.url || 'Flow image'}`;
   console.log("[DevKathaHQ BG]", info);
@@ -244,6 +277,12 @@ chrome.downloads.onChanged.addListener((delta) => {
       console.log("[DevKathaHQ BG]", info);
       sendLogToServer({ time: new Date().toLocaleTimeString(), level: "success", msg: info });
       notifyFlowTabs({ type: "DOWNLOAD_COMPLETE", id: delta.id, filename });
+      // The local server (tools/log_server.js) moves DevKathaHQ downloads into their story's media/ folder
+      const full = items && items[0] && items[0].filename;
+      if (full && /[\/\\]DevKathaHQ[\/\\]/.test(full)) {
+        fetch("http://127.0.0.1:7890/file", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ path: full }) })
+          .catch(() => {}); // server not running: the file stays in Downloads/DevKathaHQ/<story>/
+      }
     } else {
       const reason = (items && items[0] && items[0].error) || 'unknown';
       const info = `❌ [Chrome Download Interrupted] "${filename}" (${reason})`;

@@ -8,6 +8,20 @@ const ease = Easing.inOut(Easing.sin);
 
 export const CAMERA = ["push-in", "pull-out", "pan-left", "pan-right", "rise", "drift"];
 
+// When each one-off effect fires, in scene-visible seconds `t`. Katha.tsx plays the matching sound at the same
+// moments (lightning → thunder, shake → boom, beam → whoosh + divine hit), so picture and sound always line up.
+export const SHAKE_DUR = 1.3;
+export const fxEvents = (fx: string[], len: number, n: number) => {
+  const t0 = n === 1 ? 2.0 : 0.6; // first moment the scene is fully on screen (after the intro fade / crossfade)
+  return {
+    lightning: fx.includes("lightning")
+      ? [0.22, 0.58].map((p, i) => Math.max(t0, p * len + (random(`s${n}-lt${i}`) - 0.5) * 0.4))
+      : [],
+    shake: fx.includes("shake") ? t0 : null,
+    beam: fx.includes("beam") ? Math.max(t0 + 0.3, Math.min(t0 + 1.4, len * 0.3)) : null,
+  };
+};
+
 export const cameraTransform = (fx: string[], t: number, len: number, n: number): string => {
   const p = ease(Math.min(1, Math.max(0, t / Math.max(len, 0.1))));
   const move = fx.find((f) => CAMERA.includes(f)) ?? "drift";
@@ -41,8 +55,9 @@ export const cameraTransform = (fx: string[], t: number, len: number, n: number)
   }
   let sx = 0;
   let sy = 0;
-  if (fx.includes("shake") && t < 0.9) {
-    const k = (1 - t / 0.9) * 7;
+  const shakeAt = fxEvents(fx, len, n).shake;
+  if (shakeAt !== null && t >= shakeAt && t < shakeAt + SHAKE_DUR) {
+    const k = Math.pow(1 - (t - shakeAt) / SHAKE_DUR, 1.5) * 12; // a hard hit that settles
     sx = (random(`sx${n}-${Math.round(t * 30)}`) - 0.5) * 2 * k;
     sy = (random(`sy${n}-${Math.round(t * 30)}`) - 0.5) * 2 * k;
   }
@@ -144,19 +159,108 @@ const Glow: React.FC<{ t: number; strong: boolean }> = ({ t, strong }) => {
   );
 };
 
-const Lightning: React.FC<{ t: number; len: number; seed: string }> = ({ t, len, seed }) => {
-  const hits = [0.22, 0.58].map((p, i) => p * len + (random(`${seed}-lt${i}`) - 0.5) * 0.4);
-  let o = 0;
-  for (const h of hits) {
-    const d = t - h;
-    if (d >= 0 && d < 0.35) o = Math.max(o, d < 0.05 ? 0.75 : d < 0.1 ? 0.25 : d < 0.15 ? 0.55 : 0.55 * (1 - (d - 0.15) / 0.2));
+// A jagged bolt from the top of the frame (seeded per strike) with one branch, plus a sky flash. Flickers like a
+// real strike: bright, dip, bright again, fade.
+const boltPath = (seed: string) => {
+  const pts: [number, number][] = [];
+  let x = 300 + random(`${seed}-x`) * 1320;
+  const endY = 560 + random(`${seed}-y`) * 260;
+  const steps = 11;
+  for (let i = 0; i <= steps; i++) {
+    pts.push([x, -20 + (endY + 20) * (i / steps)]);
+    x += (random(`${seed}-s${i}`) - 0.5) * 120;
   }
-  return <AbsoluteFill style={{ background: "rgba(215,225,255,1)", opacity: o, mixBlendMode: "screen", pointerEvents: "none" }} />;
+  const b0 = 4 + Math.floor(random(`${seed}-b`) * 3);
+  const dir = random(`${seed}-d`) > 0.5 ? 1 : -1;
+  const branch: [number, number][] = [pts[b0]];
+  let [bx, by] = pts[b0];
+  for (let i = 1; i <= 4; i++) {
+    bx += dir * (40 + random(`${seed}-bx${i}`) * 50);
+    by += 45 + random(`${seed}-by${i}`) * 30;
+    branch.push([bx, by]);
+  }
+  const d = (p: [number, number][]) => p.map(([a, b], i) => `${i ? "L" : "M"}${a.toFixed(0)} ${b.toFixed(0)}`).join(" ");
+  return { main: d(pts), branch: d(branch) };
+};
+
+const Lightning: React.FC<{ t: number; hits: number[]; seed: string }> = ({ t, hits, seed }) => {
+  return (
+    <>
+      {hits.map((h, i) => {
+        const d = t - h;
+        if (d < 0 || d >= 0.4) return null;
+        const o = d < 0.05 ? 1 : d < 0.1 ? 0.3 : d < 0.16 ? 0.9 : 0.9 * (1 - (d - 0.16) / 0.24);
+        const { main, branch } = boltPath(`${seed}-bolt${i}`);
+        return (
+          <AbsoluteFill key={i} style={{ pointerEvents: "none" }}>
+            <AbsoluteFill style={{ background: "rgba(205,218,255,1)", opacity: o * 0.42, mixBlendMode: "screen" }} />
+            <svg width="1920" height="1080" viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0, opacity: o, mixBlendMode: "screen" }}>
+              <defs>
+                <filter id={`glow-${seed}-${i}`} x="-20%" y="-20%" width="140%" height="140%">
+                  <feGaussianBlur stdDeviation="9" />
+                </filter>
+              </defs>
+              <g fill="none" strokeLinecap="round" strokeLinejoin="round">
+                <path d={main} stroke="rgba(150,175,255,0.9)" strokeWidth={22} filter={`url(#glow-${seed}-${i})`} />
+                <path d={branch} stroke="rgba(150,175,255,0.8)" strokeWidth={14} filter={`url(#glow-${seed}-${i})`} />
+                <path d={main} stroke="#FFFFFF" strokeWidth={4.5} />
+                <path d={branch} stroke="#F2F5FF" strokeWidth={2.5} />
+              </g>
+            </svg>
+          </AbsoluteFill>
+        );
+      })}
+    </>
+  );
+};
+
+// A one-off burst of divine energy from the hero: a pillar of light flares up the centre and a shockwave ring
+// sweeps out across the frame. Fires once per scene (not a constant overlay).
+const Beam: React.FC<{ t: number; at: number }> = ({ t, at }) => {
+  const d = t - at;
+  if (d < -0.2 || d > 1.6) return null;
+  const pillar = interpolate(d, [-0.2, 0.15, 0.9], [0, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const ring = interpolate(d, [0, 1.5], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.quad) });
+  const size = 200 + ring * 2600;
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none", mixBlendMode: "screen" }}>
+      <div
+        style={{
+          position: "absolute",
+          left: 960 - (60 + pillar * 160) / 2,
+          top: 0,
+          width: 60 + pillar * 160,
+          height: 1080,
+          opacity: pillar * 0.85,
+          background: "linear-gradient(90deg, transparent, rgba(255,236,190,0.55) 30%, rgba(255,250,235,1) 50%, rgba(255,236,190,0.55) 70%, transparent)",
+          WebkitMaskImage: "linear-gradient(180deg, transparent, black 12%, black 70%, transparent)",
+          maskImage: "linear-gradient(180deg, transparent, black 12%, black 70%, transparent)",
+          filter: "blur(6px)",
+        }}
+      />
+      {d >= 0 ? (
+        <div
+          style={{
+            position: "absolute",
+            left: 960 - size / 2,
+            top: 486 - size / 2,
+            width: size,
+            height: size,
+            borderRadius: "50%",
+            opacity: (1 - ring) * 0.9,
+            background:
+              "radial-gradient(circle, transparent 58%, rgba(255,226,160,0.0) 60%, rgba(255,236,190,0.85) 65%, rgba(170,205,255,0.55) 68%, transparent 72%)",
+          }}
+        />
+      ) : null}
+    </AbsoluteFill>
+  );
 };
 
 export const Overlays: React.FC<{ fx: string[]; mode: "A" | "B"; t: number; len: number; n: number }> = ({ fx, mode, t, len, n }) => {
   const seed = `s${n}`;
   const has = (k: string) => fx.includes(k);
+  const ev = fxEvents(fx, len, n);
   return (
     <>
       {/* No automatic Mode-B glow/rays (user, 2026-10-19): the Flow images already have their own god-rays,
@@ -174,7 +278,8 @@ export const Overlays: React.FC<{ fx: string[]; mode: "A" | "B"; t: number; len:
       {has("dust") ? <Particles kind="dust" t={t} seed={seed} /> : null}
       {has("embers") ? <Particles kind="embers" t={t} seed={seed} /> : null}
       {has("petals") ? <Particles kind="petals" t={t} seed={seed} /> : null}
-      {has("lightning") ? <Lightning t={t} len={len} seed={seed} /> : null}
+      {has("lightning") ? <Lightning t={t} hits={ev.lightning} seed={seed} /> : null}
+      {ev.beam !== null ? <Beam t={t} at={ev.beam} /> : null}
     </>
   );
 };

@@ -11,11 +11,11 @@
 
 # परिचय | mood=mystery
 
-== 1 | B | low three-quarter monumental angle | fx=push-in,poison | sfx=poison-smoke,gong
+== 1 | B | low three-quarter monumental angle | fx=push-in,poison,lightning,shake | sfx=poison-smoke,gong
 NARRATOR: जब दुनिया पर मौत बनकर ज़हर बरसा, तब एक ही गला था जिसने उसे दुनिया तक पहुँचने से रोका.
 IMG: Foreground hero is fully opaque, {shiva}, standing on a black rock above a raging ocean, head tilted back, drawing a stream of dark glowing poison from the sky into his cupped palm at his lips. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent storm of {halahal} spreads across the heavens, sharp in detail but faded not blurred. Toxic violet clouds, boiling white sea, falling ash, volumetric god-rays.
 
-== 2 | B | close low-angle portrait view | fx=rise,glow | sfx=aura-hum,shimmer
+== 2 | B | close low-angle portrait view | fx=rise,glow,beam | sfx=aura-hum,shimmer
 NARRATOR: और उसी पल, महादेव शिव हमेशा के लिए नीलकंठ बन गए.
 IMG: Foreground hero is fully opaque, {neelkanth}, shown from the chest up, eyes closed in perfect calm, the blue throat glowing softly. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent cosmic Rudra form of [neelkanth] with open flying jata and raised trishul rises, sharp in detail but faded not blurred. Night sky, stars, Himalayan silhouettes, volumetric god-rays.
 
@@ -35,7 +35,7 @@ IMG: Foreground hero is fully opaque, {neelkanth}, with a smaller form of the se
 NARRATOR: इस रहस्य को समझने के लिए, हमें पुराणों के उस दौर में लौटना होगा,
 IMG: A vast endless ocean of milk shining pearl-white under a primordial dawn sky, slow luminous waves, distant golden cloud islands of the heavens, no characters. Ancient cosmic stillness, soft mist, volumetric god-rays.
 
-== 7 | B | wide low-angle monumental view | fx=pan-left,embers | sfx=war-drums,riser | title
+== 7 | B | wide low-angle monumental view | fx=pan-left,embers,lightning | sfx=war-drums,riser | title
 NARRATOR: जब देवता और असुर, दोनों अमर होने के लिए आपस में लड़ रहे थे.
 IMG: Foreground hero is fully opaque, {devas} clashing on a cloud battlefield with {asuras}, spears and shields locked. Behind them, inside a swirling white-gold sky vortex, a giant faded semi-transparent golden kalash of amrit overflowing with light appears, sharp in detail but faded not blurred. Golden clouds, sparks, banners, volumetric god-rays.
 
@@ -69,15 +69,15 @@ IMG: Foreground hero is fully opaque, {indra}, sinking to one knee on the marble
 NARRATOR: श्राप का असर तुरंत दिखने लगा. देवताओं का तेज़ बुझने लगा, और वे कमज़ोर पड़ गए.
 IMG: The single hero plane: {devas} sitting and standing weakly in a faded celestial hall, crowns dull, shoulders slumped, the golden light gone from the palace. Grey-blue mist, wilting cloud gardens, cold light, volumetric god-rays.
 
-== 15 | B | low three-quarter monumental angle | fx=push-in,embers | sfx=war-drums | card=bali
+== 15 | B | low three-quarter monumental angle | fx=push-in,embers | sfx=war-drums | card=bali@left-low
 NARRATOR: इसी मौके का फ़ायदा उठाया दैत्यों के राजा बलि ने.
 IMG: Foreground hero is fully opaque, {bali}, standing on a dark cliff, mace on his shoulder, looking up at the dimmed heavens with a confident smile. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent army of [asuras] with raised spears appears, sharp in detail but faded not blurred. Red sunset, smoke, banners, volumetric god-rays.
 
-== 16 | A | wide side view | fx=pan-left,shake,embers | sfx=crowd-war,war-drums
+== 16 | A | wide side view | fx=pan-left,shake,embers,lightning | sfx=crowd-war,war-drums
 NARRATOR: असुरों ने हमला किया, और बड़ी आसानी से स्वर्ग पर कब्ज़ा कर लिया.
 IMG: The single hero plane: {asuras} storming through the broken golden gates of the heavenly city, banners raised, fallen deva shields on the steps. Fire glow, smoke, cracked marble, volumetric god-rays.
 
-== 17 | B | high look-down three-quarter angle | fx=rise,rays | sfx=shimmer,bell | card=vishnu
+== 17 | B | high look-down three-quarter angle | fx=rise,rays | sfx=shimmer,bell | card=vishnu@top
 NARRATOR: अपना सब कुछ खोकर, निराश देवता मदद माँगने भगवान विष्णु के पास पहुँचे.
 IMG: Foreground hero is fully opaque, {vishnu}, standing on a glowing lotus above a calm ocean, looking down with compassion at the kneeling [devas] before him. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent serene cosmic form of [vishnu] reclining on the coils of the great serpent appears, sharp in detail but faded not blurred. Vaikuntha light, pearl waves, volumetric god-rays.
 
@@ -85,7 +85,7 @@ IMG: Foreground hero is fully opaque, {vishnu}, standing on a glowing lotus abov
 NARRATOR: भगवान विष्णु ने उनकी हालत देखी, और एक ऐसा उपाय सुझाया, जो पहले कभी नहीं हुआ था.
 IMG: Foreground hero is fully opaque, {vishnu}, raising one hand as if revealing a plan, eyes wise and calm. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent vision of a vast ocean of milk swirling around a mountain appears, sharp in detail but faded not blurred. Celestial clouds, golden light, volumetric god-rays.
 
-== 19 | B | low three-quarter right angle | fx=push-in,rays | sfx=shimmer,divine-hit
+== 19 | B | low three-quarter right angle | fx=push-in,rays,beam | sfx=shimmer,divine-hit
 VISHNU: इस संकट का एक ही हल है — अमृत. वो दिव्य रस, जो अमरता देता है.
 IMG: Foreground hero is fully opaque, {vishnu}, holding out one open palm toward the viewer. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent golden kalash overflowing with glowing nectar appears, sharp in detail but faded not blurred. Radiant clouds, golden particles, volumetric god-rays.
 
@@ -111,7 +111,7 @@ IMG: Foreground hero is fully opaque, {devas} and {asuras} gathered side by side
 NARRATOR: अब मंच तैयार था. देवता और असुर, क्षीर सागर के तट पर इकट्ठा हुए.
 IMG: The single hero plane: {devas} on the left and {asuras} on the right standing along a vast white shore of the ocean of milk, waves rolling in. Pearl-white sea, golden morning light, volumetric god-rays.
 
-== 25 | A | extreme low-angle monumental view | fx=rise,dust | sfx=rumble
+== 25 | A | extreme low-angle monumental view | fx=rise,dust,shake | sfx=rumble
 NARRATOR: ये कोई मामूली मंथन नहीं था. तय हुआ कि मंदराचल पर्वत को मथनी बनाया जाएगा.
 IMG: The single hero plane: the colossal dark Mandara mountain towering into the clouds, forests on its slopes, tiny figures of [devas] and [asuras] at its foot looking up. Clouds around the summit, volumetric god-rays.
 
@@ -123,7 +123,7 @@ IMG: The single hero plane: {devas} and {asuras} together straining to carry the
 NARRATOR: लेकिन जैसे ही मंदराचल को समुद्र में उतारा गया, वो अपने ही भार से डूबने लगा.
 IMG: The single hero plane: the Mandara mountain sinking into the ocean of milk, giant waves and white spray bursting around it, its base vanishing into the depths. Churning foam, dark sky, volumetric god-rays.
 
-== 28 | B | underwater low three-quarter angle | fx=rise,rays | sfx=bubbles,divine-hit | card=kurma
+== 28 | B | underwater low three-quarter angle | fx=rise,rays,beam | sfx=bubbles,divine-hit | card=kurma@left-high
 NARRATOR: तब भगवान विष्णु ने एक और अद्भुत रूप लिया — 'कूर्म', यानी एक विशाल कछुए का अवतार.
 IMG: Foreground hero is fully opaque, {kurma}, rising out of the luminous milky deep. Behind him, inside a swirling white-gold vortex of light, a giant faded semi-transparent [vishnu] with four arms appears, sharp in detail but faded not blurred. Light shafts through water, bubbles, volumetric god-rays.
 
@@ -135,7 +135,7 @@ IMG: Foreground hero is fully opaque, {kurma}, holding the base of the Mandara m
 NARRATOR: पर अब भी एक चीज़ बाकी थी — एक रस्सी, जो इतनी विशाल और मज़बूत हो कि पूरे पर्वत को घुमा सके.
 IMG: The single hero plane: the Mandara mountain standing upright in the middle of the ocean of milk, [devas] and [asuras] on the shore looking at it, puzzled. Calm sea, clouds around the peak, volumetric god-rays.
 
-== 31 | B | low three-quarter monumental angle | fx=push-in,glow | sfx=hiss,shimmer | card=vasuki
+== 31 | B | low three-quarter monumental angle | fx=push-in,glow | sfx=hiss,shimmer | card=vasuki@left-high
 NARRATOR: तब सबकी नज़रें पड़ीं नागों के राजा, वासुकी पर. देवताओं ने उनसे रस्सी बनने की प्रार्थना की.
 IMG: Foreground hero is fully opaque, {vasuki}, rising tall from the sea with hood spread, nagamani glowing. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent host of [devas] with folded hands appears, sharp in detail but faded not blurred. Sea spray, dawn sky, volumetric god-rays.
 
@@ -155,7 +155,7 @@ IMG: The single hero plane: the Mandara mountain in the ocean of milk with {vasu
 NARRATOR: असुरों ने इसे अपना सम्मान समझा. पर वे नहीं जानते थे कि वासुकी के मुख से निकलता ज़हरीला धुआँ और आग, उन्हें ही कमज़ोर कर देगी.
 IMG: Foreground hero is fully opaque, {bali}, gripping the serpent's body near the great hood with pride. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent [vasuki] head breathing out dark smoke and sparks appears, sharp in detail but faded not blurred. Smoke drifting over the asura ranks, ocean of milk, volumetric god-rays.
 
-== 36 | B | wide low-angle monumental view | fx=rise,dust | sfx=gong,war-drums
+== 36 | B | wide low-angle monumental view | fx=rise,dust,shake | sfx=gong,war-drums
 NARRATOR: और फिर, वो ऐतिहासिक मंथन शुरू हुआ. चारों ओर "हर हर महादेव" के जयकारे गूँज उठे.
 CROWD: हर हर महादेव!
 IMG: Foreground hero is fully opaque, {devas} and {asuras} pulling the serpent rope in two great lines, the mountain beginning to turn. Behind them, inside a swirling white-gold sky vortex, a giant faded semi-transparent [shiva] in meditation on Kailash appears, sharp in detail but faded not blurred. Spray, banners, morning sun, volumetric god-rays.
@@ -164,7 +164,7 @@ IMG: Foreground hero is fully opaque, {devas} and {asuras} pulling the serpent r
 NARRATOR: देवता और असुर, अपनी पूरी ताक़त से वासुकी को खींचने लगे. मंदराचल घूमने लगा,
 IMG: The single hero plane: {devas} in the foreground straining backward, hauling the shining body of {vasuki}, feet dug into the white sand, the turning mountain behind. Flying spray, dust, volumetric god-rays.
 
-== 38 | A | high look-down view | fx=pull-out,mist | sfx=churn,whoosh
+== 38 | A | high look-down view | fx=pull-out,mist,shake | sfx=churn,whoosh
 NARRATOR: और क्षीर सागर में ऐसी हलचल मची, जैसी पहले कभी नहीं मची थी.
 IMG: The single hero plane: a gigantic whirlpool in the ocean of milk spinning around the Mandara mountain, towering waves and white spray. Swirling foam, storm light, volumetric god-rays.
 
@@ -174,23 +174,23 @@ IMG: The single hero plane: a gigantic whirlpool in the ocean of milk spinning a
 NARRATOR: मंथन तेज़ होता गया. और समुद्र से एक-एक करके कई दिव्य रत्न निकलने लगे — कामधेनु गाय, उच्चैःश्रवा घोड़ा, ऐरावत हाथी.
 IMG: Foreground hero is fully opaque, the divine wish-fulfilling cow Kamadhenu, pure white with gentle eyes and golden horns, rising from the milky waves. Behind her, inside a swirling white-gold sky vortex, a giant faded semi-transparent seven-headed white horse Uchchaihshravas and a white elephant appear, sharp in detail but faded not blurred. Glittering spray, golden light, volumetric god-rays.
 
-== 40 | B | low-angle front view | fx=rise,petals | sfx=bell,sparkle | card=lakshmi
+== 40 | B | low-angle front view | fx=rise,petals,beam | sfx=bell,sparkle | card=lakshmi@left-low
 NARRATOR: और फिर स्वयं देवी लक्ष्मी प्रकट हुईं, जिन्होंने देवताओं को चुना, और उनका खोया हुआ तेज़ लौटने लगा.
 IMG: Foreground hero is fully opaque, {lakshmi}, rising from the ocean on her lotus, gold coins flowing from her hand. Behind her, inside a swirling white-gold sky vortex, a giant faded semi-transparent host of [devas] regaining their golden glow appears, sharp in detail but faded not blurred. Lotus petals, golden waves, volumetric god-rays.
 
-== 41 | A | waterline low angle | fx=push-in,smoke | sfx=boil,riser
+== 41 | A | waterline low angle | fx=push-in,smoke,lightning | sfx=boil,riser
 NARRATOR: सब कुछ ठीक चल रहा था. लेकिन तभी, अमृत से पहले, समुद्र की गहराइयों से कुछ ऐसा निकला, जिसकी किसी ने कल्पना भी नहीं की थी.
 IMG: The single hero plane: the white ocean surface suddenly bulging and darkening, black-violet bubbles and a sickly blue-green glow rising from below. Ominous sky, still spray in the air, volumetric god-rays.
 
-== 42 | B | extreme low-angle monumental view | fx=rise,poison,lightning | sfx=poison-smoke,divine-hit | card=halahal
+== 42 | B | extreme low-angle monumental view | fx=rise,poison,lightning,shake | sfx=poison-smoke,divine-hit | card=halahal@right-low
 NARRATOR: ये कोई रत्न नहीं था. ये था 'हलाहल' — ब्रह्मांड का सबसे घातक विष.
 IMG: Foreground hero is fully opaque, {halahal}, erupting out of the ocean as a towering column. Behind it, inside a swirling white-gold sky vortex now stained violet, a giant faded semi-transparent field of stars and planets darkens, sharp in detail but faded not blurred. Purple lightning, black rain, volumetric god-rays.
 
-== 43 | A | wide eye-level view | fx=pan-left,poison | sfx=boil,wind
+== 43 | A | wide eye-level view | fx=pan-left,poison,lightning | sfx=boil,wind
 NARRATOR: जैसे ही ये विष सतह पर आया, उसका काला धुआँ आसमान में फैल गया. हवा ज़हरीली हो गई, और पानी उबलने लगा.
 IMG: The single hero plane: black-violet smoke spreading across the whole sky over the ocean, the milky sea boiling and steaming in dark patches. Toxic green glow, empty darkened sky, volumetric god-rays.
 
-== 44 | B | high bird's-eye divine view | fx=pull-out,poison | sfx=rumble,poison-smoke
+== 44 | B | high bird's-eye divine view | fx=pull-out,poison,lightning,shake | sfx=rumble,poison-smoke
 NARRATOR: कहा जाता है कि इसकी ज़रा सी मात्रा भी, पूरी सृष्टि को तबाह कर सकती थी.
 IMG: Foreground hero is fully opaque, {halahal}, swirling over the curve of the earth seen from high above. Behind it, inside a swirling white-gold sky vortex, a giant faded semi-transparent vision of the three worlds — heavens, earth and underworld — darkening appears, sharp in detail but faded not blurred. Cosmic darkness, volumetric god-rays.
 
@@ -208,7 +208,7 @@ IMG: Foreground hero is fully opaque, {indra} and {bali} standing side by side o
 
 # खंड 4 · केवल एक ही उम्मीद | mood=mystery
 
-== 48 | B | low three-quarter angle | fx=rise,rays | sfx=bowl,whoosh-soft | card=brahma
+== 48 | B | low three-quarter angle | fx=rise,rays | sfx=bowl,whoosh-soft | card=brahma@top
 NARRATOR: जब विनाश सामने खड़ा था, तब सभी देवता और असुर, सृष्टि के रचयिता ब्रह्मा जी के पास दौड़े.
 IMG: Foreground hero is fully opaque, {brahma}, seated on a giant lotus in Brahmaloka, [devas] and [asuras] bowing before him. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent [halahal] storm appears far away, sharp in detail but faded not blurred. Golden clouds, lotus pond, volumetric god-rays.
 
@@ -224,7 +224,7 @@ IMG: Foreground hero is fully opaque, {brahma}, pointing one hand toward distant
 NARRATOR: तुरंत, सभी देवता कैलाश पर्वत की ओर भागे.
 IMG: The single hero plane: [devas] flying swiftly across a blue twilight sky toward the snow-covered pyramid peak of Mount Kailash. Clouds, snow ridges, volumetric god-rays.
 
-== 52 | B | low three-quarter monumental angle | fx=push-in,mist | sfx=bowl,aura-hum | card=shiva
+== 52 | B | low three-quarter monumental angle | fx=push-in,mist | sfx=bowl,aura-hum | card=shiva@left-high
 NARRATOR: वहाँ उन्होंने भगवान शिव को समाधि में लीन देखा — शांत, स्थिर, बाहर मचे कोहराम से बिल्कुल दूर.
 IMG: Foreground hero is fully opaque, {shiva}, sitting in padmasana on a high Kailash rock at blue hour, eyes closed in deep samadhi. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent cosmic Rudra form of [shiva] with open jata appears, sharp in detail but faded not blurred. Himalayan peaks, snow, crescent moon, volumetric god-rays.
 
@@ -236,7 +236,7 @@ IMG: The single hero plane: {devas} kneeling in the snow at the foot of the medi
 DEVAS: हे महादेव! इस भयंकर विष से तीनों लोकों को बचाइए. हम आपकी शरण में हैं.
 IMG: Foreground hero is fully opaque, {indra}, kneeling with folded hands and tearful pleading eyes. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent [shiva] in meditation appears, sharp in detail but faded not blurred. Snow, blue twilight, volumetric god-rays.
 
-== 55 | B | close front view | fx=push-in,flash | sfx=gong,divine-hit
+== 55 | B | close front view | fx=push-in,flash,shake,beam | sfx=gong,divine-hit
 NARRATOR: उनकी पुकार सुनकर, भगवान शिव ने अपनी आँखें खोलीं.
 IMG: Foreground hero is fully opaque, {shiva}, close on his face as his eyes open with a soft white glow. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent cosmic Rudra form of [shiva] appears, sharp in detail but faded not blurred. Snow flurries, moonlight, volumetric god-rays.
 
@@ -244,7 +244,7 @@ IMG: Foreground hero is fully opaque, {shiva}, close on his face as his eyes ope
 NARRATOR: उन आँखों में गुस्सा नहीं था. उनमें करुणा थी — अपने बच्चों को दर्द में देखकर उमड़ी करुणा.
 IMG: Foreground hero is fully opaque, {shiva}, looking down with deep compassion, one hand raised in abhaya mudra. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent crowd of suffering [devas] and [asuras] appears, sharp in detail but faded not blurred. Kailash snow, warm light, volumetric god-rays.
 
-== 57 | B | over-shoulder angle | fx=pan-right,poison | sfx=rumble
+== 57 | B | over-shoulder angle | fx=pan-right,poison,lightning | sfx=rumble
 NARRATOR: उन्होंने सब कुछ देख लिया — हलाहल का विनाश, देवताओं का डर, और सृष्टि का अंत.
 IMG: Foreground hero is fully opaque, {shiva}, seen over the shoulder standing on the Kailash summit. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent [halahal] storm over the distant ocean appears, sharp in detail but faded not blurred. Darkening horizon, volumetric god-rays.
 
@@ -256,13 +256,13 @@ IMG: Foreground hero is fully opaque, {shiva}, standing thoughtfully with trishu
 NARRATOR: इसका एक ही समाधान था — कोई ऐसा इसे ग्रहण करे, जो इसकी विनाशकारी शक्ति को सह सके.
 IMG: Foreground hero is fully opaque, {shiva}, in side profile, rising from his seat, calm and resolved. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent [halahal] appears, sharp in detail but faded not blurred. Snow peaks, moon, volumetric god-rays.
 
-== 60 | B | extreme low-angle monumental view | fx=rise,rays | sfx=divine-hit,shankh
+== 60 | B | extreme low-angle monumental view | fx=rise,rays,beam | sfx=divine-hit,shankh
 NARRATOR: और पूरे ब्रह्मांड में, ये क्षमता केवल महादेव में थी.
 IMG: Foreground hero is fully opaque, {shiva}, standing tall on the Kailash summit with trishul raised, damru at the hip. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent cosmic Rudra form of [shiva] fills the sky, sharp in detail but faded not blurred. Galaxies, aurora, volumetric god-rays.
 
 # खंड 5 · नीलकंठ का बलिदान | mood=sorrow
 
-== 61 | B | low three-quarter right angle | fx=push-in,mist | sfx=bell | card=parvati
+== 61 | B | low three-quarter right angle | fx=push-in,mist | sfx=bell | card=parvati@left-low
 NARRATOR: लोकप्रिय कथाओं के अनुसार, उस पल माँ पार्वती ने चिंता से शिव से पूछा,
 IMG: Foreground hero is fully opaque, {parvati}, stepping close with one hand at her heart, eyes full of concern. Behind her, inside a swirling white-gold sky vortex, a giant faded semi-transparent [shiva] appears, sharp in detail but faded not blurred. Kailash snow, soft dusk, volumetric god-rays.
 
@@ -286,7 +286,7 @@ IMG: Foreground hero is fully opaque, {shiva}, calm resolve in his eyes, a faint
 NARRATOR: ये कहकर, शिव ने उस भयानक विष का सामना किया.
 IMG: Foreground hero is fully opaque, {shiva}, standing alone on a rock at the dark shore, facing the storm. Behind him, inside a swirling violet-and-white-gold sky vortex, a giant faded semi-transparent [halahal] towers, sharp in detail but faded not blurred. Lightning, boiling sea, volumetric god-rays.
 
-== 67 | B | low three-quarter angle | fx=push-in,poison,glow | sfx=poison-smoke,whoosh
+== 67 | B | low three-quarter angle | fx=push-in,poison,glow,beam | sfx=poison-smoke,whoosh
 NARRATOR: अपनी योग-शक्ति से उन्होंने फैलते हुए हलाहल को इकट्ठा किया, और अपनी हथेली में समेट लिया.
 IMG: Foreground hero is fully opaque, {shiva}, one palm raised, the spreading black-violet poison spiralling down from the sky and gathering into a small glowing sphere above his palm. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent [halahal] storm being pulled inward appears, sharp in detail but faded not blurred. Clearing sky edges, volumetric god-rays.
 
@@ -294,7 +294,7 @@ IMG: Foreground hero is fully opaque, {shiva}, one palm raised, the spreading bl
 NARRATOR: एक पल के लिए, पूरे ब्रह्मांड की साँसें थम गईं.
 IMG: The single hero plane: [devas] and [asuras] frozen still on the shore, all faces turned toward a tiny glowing figure on a distant rock. Stilled waves, silent sky, volumetric god-rays.
 
-== 69 | B | close low-angle portrait view | fx=push-in,flash,glow | sfx=divine-hit,gong
+== 69 | B | close low-angle portrait view | fx=push-in,flash,glow,shake,beam | sfx=divine-hit,gong
 NARRATOR: और फिर, शिव ने उस विष को पी लिया.
 IMG: Foreground hero is fully opaque, {shiva}, head tilted back, drinking the glowing dark poison from his palm. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent cosmic Rudra form of [shiva] appears, sharp in detail but faded not blurred. Blinding white-gold light breaking through the storm, volumetric god-rays.
 
@@ -302,7 +302,7 @@ IMG: Foreground hero is fully opaque, {shiva}, head tilted back, drinking the gl
 NARRATOR: जैसे ही विष उनके गले तक पहुँचा, उसकी जलन ने असर दिखाना शुरू किया. उनका गला जलने लगा, और नीला पड़ने लगा.
 IMG: The single hero plane: {shiva}, in close side profile, eyes shut in endurance, his throat beginning to glow deep blue from within. Dark backdrop, blue inner light, volumetric god-rays.
 
-== 71 | B | eye-level three-quarter right angle | fx=push-in,glow | sfx=aura-hum,shimmer
+== 71 | B | eye-level three-quarter right angle | fx=push-in,glow,beam | sfx=aura-hum,shimmer
 NARRATOR: कहा जाता है, उसी पल देवी पार्वती ने अपनी योग-शक्ति से, विष को गले से नीचे उतरने से रोक दिया.
 IMG: Foreground hero is fully opaque, {parvati}, her hand gently placed on the throat of [shiva], a ring of golden shakti light around it. Behind her, inside a swirling white-gold sky vortex, a giant faded semi-transparent Adi-Shakti form of [parvati] radiating light appears, sharp in detail but faded not blurred. Night sky, golden particles, volumetric god-rays.
 
@@ -310,7 +310,7 @@ IMG: Foreground hero is fully opaque, {parvati}, her hand gently placed on the t
 NARRATOR: इसके पीछे एक गहरा आध्यात्मिक रहस्य भी है. एक व्याख्या के अनुसार, शिव का पेट पूरे ब्रह्मांड का प्रतीक है.
 IMG: Foreground hero is fully opaque, {neelkanth}, seated in meditation. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent spiral galaxy with countless stars appears, sharp in detail but faded not blurred. Cosmic night, nebula colours, volumetric god-rays.
 
-== 73 | B | eye-level front angle | fx=pull-out,poison | sfx=rumble,whoosh
+== 73 | B | eye-level front angle | fx=pull-out,poison,lightning | sfx=rumble,whoosh
 NARRATOR: अगर विष पेट में चला जाता, तो ब्रह्मांड नष्ट हो जाता. और अगर इसे बाहर थूक दिया जाता, तो बाहरी दुनिया ख़त्म हो जाती.
 IMG: Foreground hero is fully opaque, {neelkanth}, eyes closed, holding perfectly still. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent vision of a galaxy on one side and the green earth on the other, both trembling, appears, sharp in detail but faded not blurred. Cosmic darkness, volumetric god-rays.
 
@@ -326,7 +326,7 @@ IMG: Foreground hero is fully opaque, {neelkanth} seated beside {parvati}, her h
 NARRATOR: उन्होंने उस असहनीय पीड़ा को अपने भीतर रोक लिया, पर उनके चेहरे पर शांति बनी रही.
 IMG: The single hero plane: {neelkanth}, seated alone in side profile on a snowy ledge, eyes closed, face serene. Dawn mist, soft light, volumetric god-rays.
 
-== 77 | B | extreme low-angle monumental view | fx=rise,rays,flash | sfx=shankh,divine-hit | card=neelkanth
+== 77 | B | extreme low-angle monumental view | fx=rise,rays,flash,shake,beam | sfx=shankh,divine-hit | card=neelkanth@left-low
 NARRATOR: उसी पल से, महादेव का एक नया नाम पड़ा — 'नीलकंठ', यानी जिसका कंठ नीला हो.
 IMG: Foreground hero is fully opaque, {neelkanth}, standing majestic on the Kailash summit, trishul planted, blue throat shining. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent cosmic Rudra form of [neelkanth] fills the sky, sharp in detail but faded not blurred. Sunrise over the Himalayas, volumetric god-rays.
 
@@ -426,7 +426,7 @@ IMG: Foreground hero is fully opaque, {neelkanth}, with a smaller form of the se
 NARRATOR: योग में सर्प कुंडलिनी शक्ति का प्रतीक है — वो ऊर्जा, जो हर इंसान के भीतर सोई रहती है.
 IMG: Foreground hero is fully opaque, {neelkanth}, seated in padmasana, a soft line of golden light running up his spine with seven small glowing chakra lotuses. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent coiled serpent of golden light rising upward appears, sharp in detail but faded not blurred. Night sky, volumetric god-rays.
 
-== 101 | B | low-angle front view | fx=rise,rays | sfx=shimmer,gong
+== 101 | B | low-angle front view | fx=rise,rays,beam | sfx=shimmer,gong
 NARRATOR: आदियोगी शिव इस शक्ति के स्वामी हैं, और उनके गले का सर्प, इसी जागी हुई ऊर्जा का प्रतीक है.
 IMG: Foreground hero is fully opaque, {neelkanth}, with a smaller form of the serpent king [vasuki] around his neck, eyes open and luminous. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent golden serpent of light encircling the sky appears, sharp in detail but faded not blurred. Stars, aurora, volumetric god-rays.
 
@@ -464,7 +464,7 @@ IMG: Foreground hero is fully opaque, a serene Shiva temple sanctum with a blue-
 NARRATOR: शिव के गले का सर्प, भय का चिह्न नहीं, बलिदान का मुकुट है.
 IMG: Foreground hero is fully opaque, {neelkanth}, with a smaller form of the serpent king [vasuki] around his neck, the nagamani shining like a crown jewel. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent [vasuki] crowned with golden light appears, sharp in detail but faded not blurred. Golden dawn, volumetric god-rays.
 
-== 110 | B | extreme low-angle monumental view | fx=rise,rays,flash | sfx=shankh,divine-hit
+== 110 | B | extreme low-angle monumental view | fx=rise,rays,flash,beam | sfx=shankh,divine-hit
 NARRATOR: और उनका नीला कंठ कहता है — अगर दुनिया को बचाना है, तो कभी-कभी विष पीना ही पड़ता है.
 IMG: Foreground hero is fully opaque, {neelkanth}, with a smaller form of the serpent king [vasuki] around his neck, standing monumental on the Kailash summit, trishul raised to the sky. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent cosmic Rudra form of [neelkanth] fills the heavens, sharp in detail but faded not blurred. Sunrise, clouds, volumetric god-rays.
 

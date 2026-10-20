@@ -7,7 +7,7 @@ Reference files in this folder:
 - `DevKatha_wf.txt` (SceneForge V5.1): the rule book for **image prompts** (lock strings, Mode A/B, camera law, zero-text law, style suffix). This document **overrides** it where "Changes to SceneForge V5.1" (below) says so.
 - `example-prompts.txt`: the user's approved lock strings, palette and scene prompts. **Copy its grammar exactly.**
 - `Package.txt`: the user's package style. Its content goes into each story's `Package.md` (publisher format).
-- `logo Transparent.png`: the channel logo (1024×1024, transparent corners), used as the video watermark.
+- `../brand/logo Transparent.png`: the channel logo (1024×1024, transparent corners), used as the video watermark.
 
 No Shorts and no burned-in subtitles for this channel.
 
@@ -20,7 +20,7 @@ No Shorts and no burned-in subtitles for this channel.
 | 0. Put the story in `Stories/<NN Title>/` (any file name) and say "start". **Folder names in English letters** (e.g. `02 Shiv Ne Zahar Kyon Piya`): Hindi folder names break Windows tools | User | |
 | 1–7. Refine the story, micro-beats, characters, lock strings, palette, mode map, all prompts | Claude | `prompts.txt` |
 | 8–10. Voiceover, music, SFX, video build with placeholder images | Claude (while the user does A) | `voiceover.*`, `music.mp3`, composition |
-| A. Make the images in Google Flow **in scene order** and download each one straight into `media/images/inbox/` (any file name); put the thumbnail in `media/images/thumbnails/`; say "images ready" | User | |
+| A. Run the Flow extension on the story's prompts (images in 2K + the scene videos in 1080p); the helper server moves each download into the story's `media/` (images → `media/images/inbox/`, videos → `media/videos/scenes/`); put the thumbnail in `media/images/thumbnails/`; say "images ready" | User | |
 | 11–13. Check the images, place the name cards, render 4K, write the package | Claude | `media/videos/<Title>-4K.mp4`, `Package.md` |
 
 No approval stops between Claude's steps (repo rule). Claude runs steps 1–10 in one go and reports what it decided at the end. The user can still edit `prompts.txt` or `story-refined.txt` and ask for changes; only the affected parts are redone.
@@ -42,14 +42,15 @@ DevKathaHQ/Stories/02 Shiv Ne Zahar Kyon Piya/
   Package.md             YouTube package (publisher format, Package.txt style)
   media/                 EVERY media file (all projects, 2026-10-17):
     audio/               voiceover.wav, music.mp3 (background score)
-    images/inbox/        the Flow downloads, as they arrive (user)
-    images/              scene1.png … sceneN.png (numbered + watermark removed by prep_images.py, 2752×1536), 4k/
+    images/inbox/        the Flow image downloads (scene007__….jpg, moved here by tools/log_server.js)
+    images/              scene1.png … sceneN.png (numbered + watermark removed by tools/prep_images.py, 2752×1536), 4k/
     images/originals/    the untouched Flow downloads, renamed scene7__<flow name>.jpeg
     images/order.csv     scene ↔ original file ↔ arrival time
     images/namecards/    the name cards from Flow
     images/community-post/  post1.png, post2.png (user, 1:1)
     images/thumbnails/   the user's thumbnail(s)
     videos/              <Title>-4K.mp4 (+ parts/, shorts/)
+    videos/scenes/       scene7.mp4 … the Veo scene clips (1080p, 8 s) for the animated scenes; older takes in replaced/
 ```
 
 ---
@@ -132,8 +133,18 @@ Plain text, no markdown tables, a blank line between blocks (SceneForge copy law
    - The angle changes from scene to scene (SceneForge camera law).
    - Scenes where a name is written get "keep the bottom fifth of the frame calm" added automatically.
 9. `COMMUNITY POST PROMPTS` — 2 images, **1:1**: post 1 = the story's emotional key image, post 2 = the climax or the two gods together. Same lock strings and style suffix, with "1:1 square composition" instead of "16:9 widescreen composition". No text in the image; the caption goes in `community-post/caption.txt` and in `Package.md`.
+10. `THUMBNAIL PROMPTS` — **always the last section of `prompts.txt`, never a separate file** (user, 2026-10-20). Written by Claude at package time: 4 text-free 16:9 Flow prompts, each paired with one of the 4 titles (`title.py`, thumbnail words never repeat the title), each leaving an empty side for the words; the full lock strings of the characters shown. `build_story.py` keeps this section when it regenerates `prompts.txt`. The user makes the art; Claude removes the watermark and lays it out with `src/Katha/Thumbnail.tsx` (see CLAUDE.md → Thumbnails).
 
-No thumbnail prompts (the user makes thumbnails) and no Animation/video prompts (motion is added in Remotion).
+No thumbnail prompts (the user makes thumbnails).
+
+### Scene animation — `Video:` prompts (user, 2026-10-19)
+
+Stills alone get boring, so **50–60 % of the scenes are animated** in Flow with **Veo 3.1 Lite, 8 s** (~10 credits each; the user has 1,000 credits a month, so a 112-scene story is about 56–67 videos ≈ 560–670 credits). The rest stay stills with Remotion's camera moves.
+
+- In `scenes.txt` an animated scene gets a `VID: <motion>` line after its `IMG:` line (`[key]` = Hindi name). `build_story.py` turns it into a `Video:` line under that scene's `Image:` prompt (fixed wording: "Animate the attached image … 8-second video with the Google Veo 3.1 Lite model … locked camera, no zoom … very minimal, gentle motion only: <motion>") and prints a note when the share is outside 50–60 %.
+- **Which scenes**: the hook and title scenes, emotional peaks, close-ups of a god's face, the climax, and scenes with something that naturally moves (water, mist, smoke, the poison storm, fire, petals, hair and cloth in wind). Keep stills for explanation-heavy beats and very short scenes. Spread them out: at most 3 animated scenes in a row and at most 2 stills in a row.
+- **How they move**: very minimal. Hair, jata, sashes and saree edges sway; slow breathing; a slow blink; a faint smile or softening of the eyes; glows pulse; mist, water, petals, embers, snow drift. **Never** walking, fighting, big gestures, lip movement or talking (the Hindi voiceover would not match), and no camera moves (Remotion adds those).
+- **The extension** (`DevKathaHQ/extension/`, `🎬 Anim: ON`): after a scene's image is made and saved in 2K, it right-clicks that image → **Add to prompt**, sends the `Video:` prompt, waits for the video (up to 10 min), then right-clicks the video → Download → **1080p Upscaled** (~1 min) and checks the file arrived. A video that never appears stops the run instead of re-sending (credits). Downloads are named `Downloads/DevKathaHQ/<story>/scene007__….jpg` and `scene007-video__….mp4`, and the helper server (`tools/log_server.js`, started by `tools/start-flow-chrome.cmd`) moves each one into the story as it lands: images → `media/images/inbox/`, videos → `media/videos/scenes/scene7.mp4`, character sheets → `media/images/characters/`. If the server wasn't running, `py -3.11 DevKathaHQ/tools/flow_helper.py --story "<story>" --import-inbox --slug <slug>` moves what's left, runs `prep_images.py` and `link_story.py`. The live log is `logs/extension_live.log`, fresh on every Start (the previous run is kept as `extension_live.prev.log`). Jump `12v` restarts at scene 12's video step. Test story: `Stories/00 Sample Test` (3 scenes, 2 animated).
 
 ## Steps 8–10 — Audio and build (while the user makes images)
 
@@ -154,6 +165,7 @@ SHIVA: माँगो बाणासुर, क्या वर चाहि�
 **Video build** — `DevKathaHQ` becomes a Remotion project like the others (npm workspace, same `@remotion/*` version, 1920×1080 at 30 fps, rendered with `--scale=2` → 3840×2160).
 - One generic composition `Katha` reads the story's `voiceover.json` and a `scenes.json` made from `plan.md` (effects, name cards, music moods), so each new story is mostly data, not new code.
 - Scene N's image is on screen from its narration start to the next scene's start; cuts land on the voice.
+- An animated scene keeps its still underneath and plays its Veo clip over it from the moment the scene shows, muted, under the same camera move. A scene longer than the clip slows it (never below 70 %); past that the clip fades into the still (the motion is minimal, so they look almost the same). `link_story.py` records each clip's length in `assets.json` (`videoDur`).
 - Until images arrive, each scene shows a placeholder card (scene number + beat text) so timing, music and SFX can be checked early.
 
 **Images (2752×1536)** — slightly wider than 16:9. Each one is upscaled once with ffmpeg (Lanczos + light sharpen) to 3870×2160 and centre-cropped to 3840×2160 (about 15 px lost per side, never anything important), saved in `public/<story>/` for the render. The originals in `images/` are never changed. That is a 1.4× upscale, so the 4K video is a little softer than true 4K art; camera moves stay small (scale ≤ 1.06) so it doesn't get worse.
@@ -167,7 +179,7 @@ Chosen per scene in `plan.md` as an effects map (`Scene 7: push-in · embers · 
 - **Transitions**: short crossfade by default; white flash for divine moments; dip to black between chapters.
 - **Title card**: after the hook, the story title in Yatra One gold with a glow, ~3 s.
 - **Character names**: the first time a character appears on screen (and the first time a new form appears, e.g. Neelkanth), their name is **written on in a handwritten brush-pen Devanagari style** (Kalam font, cream with a soft amber glow) at the bottom centre, with a short title line under it ("वासुकी" / "नागों के राजा"). It writes on left → right like a pen (~1.2 s), holds ~3 s with a gently breathing glow, then wipes off the same way. Drawn in code, so the spelling is always right and the user makes no extra images. The image prompts of those scenes ask Flow to keep the bottom fifth of the frame calm; after the images arrive Claude checks each one and moves the name (`card=<key>@top` or `@middle` in `scenes.txt`) if it would cover a face or hands. Other styles exist in `src/Katha/Cards.tsx` (`sweep`, `unfold`, `dust`) for image-based cards if ever wanted.
-- **Watermark**: the round logo in the top-right corner, about 96 px of the 1080-px frame (192 px at 4K), 85 % opacity, on every frame. Name cards and the title stay out of that corner.
+- **Watermark**: the round logo in the top-right corner, about 96 px of the 1080-px frame (192 px at 4K, drawn from the pre-sized `public/brand/logo-192.png` so it stays sharp), 95 % opacity, on every frame. Name cards and the title stay out of that corner.
 - **End**: the last image held with "Like · Share · Subscribe" and the logo, synced to the CTA line.
 - No subtitles on screen.
 - A light colour grade keeps everything bright; the user's images are never darkened or desaturated.
@@ -175,7 +187,7 @@ Chosen per scene in `plan.md` as an effects map (`Scene 7: push-in · embers · 
 ## Step 12 — Image check and final render
 
 When the user says "images ready":
-0. Number and clean them: `py -3.11 DevKathaHQ/prep_images.py "DevKathaHQ/Stories/<story>"` (from the repo root). It numbers `media/images/inbox/` by arrival time (download time), removes the Gemini sparkle (LaMa on detail, a smooth fill on plain sky, only the sparkle's own pixels are touched), saves `media/images/sceneN.png`, and moves the originals to `media/images/originals/`. `--dry-run` shows the order first. A regenerated image: put just that one in the inbox and run with `--as 12`. More images later: run again, numbering continues after the last scene. The count must equal the number of micro-beats; if not, show the user `order.csv` and fix the order before anything else.
+0. Number and clean them: `py -3.11 DevKathaHQ/tools/prep_images.py "DevKathaHQ/Stories/<story>"` (from the repo root). It numbers `media/images/inbox/` by the extension's scene prefix (`scene007__…`; older takes of a scene go to `originals/older/`), or by arrival time for files without one, removes the Gemini sparkle (LaMa on detail, a smooth fill on plain sky, only the sparkle's own pixels are touched), saves `media/images/sceneN.png`, and moves the originals to `media/images/originals/`. `--dry-run` shows the order first. A regenerated image: put just that one in the inbox and run with `--as 12`. More images later: run again, numbering continues after the last scene. The count must equal the number of micro-beats; if not, show the user `order.csv` and fix the order before anything else.
 1. Check every `sceneN.png` is there, 2752×1536 (or another ~16:9 size: handled the same way), and that none are missing or misnumbered. Look at a contact sheet for wrong characters, text in the image, borders or wrong arm counts, and tell the user which scene numbers to regenerate.
 2. Place the name cards (see step 11), then one stills pass at low scale (a frame from each scene, tiled): effects, overlays and cards clear of faces, nothing cropped.
 3. Final render on the GPU: `node ../tools/render-parts.mjs Katha-<Story> "Stories/<story>/media/videos/<Title>-4K.mp4" --4k --vo "Stories/<story>/voiceover.json"` (parts ≤ 2.5 min; after feedback re-render only the changed parts with `--only`).
@@ -205,7 +217,7 @@ The publisher app lists `DevKathaHQ` as the library "Dev Katha HQ" (source id `d
 2. **Bigger beats**: 10–25 words, not 6–14 / max 16; count ≈ words ÷ 15–18.
 3. **Mode map ~75 % B** (user: "mostly B"), still never under two-thirds.
 4. **No step-by-step confirmations or batches of 10**: everything goes into one `prompts.txt`.
-5. **No Animation/video prompts**: motion, effects, voice, music and SFX are made in Remotion.
+5. **Video prompts for 50–60 % of the scenes only** (Veo 3.1 Lite, 8 s, minimal motion; see "Scene animation" in step 7). Camera moves, effects, voice, music and SFX are made in Remotion.
 6. Extra outputs: character reference prompts and 2 community-post prompts (1:1).
 7. "No zoom" stays in the image prompts (a stable still); the video adds its own slow camera moves.
 8. The only text in the video is added by Remotion: the title card, name cards and end CTA. The images stay text-free.

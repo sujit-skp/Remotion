@@ -96,6 +96,13 @@ def main():
                 
             link(p, pub / "video" / f"scene{n}.mp4")
             assets["videos"].append(n)
+            # clip length, so Katha can slow a short clip to fill its scene and then fade into the still
+            r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)],
+                               capture_output=True, text=True)
+            try:
+                assets.setdefault("videoDur", {})[str(n)] = round(float(r.stdout.strip()), 3)
+            except ValueError:
+                pass
 
     cards = next((d for d in (story / "media" / "images" / "namecards", story / "namecards") if d.is_dir()), None)
     for p in sorted(cards.glob("*.png")) if cards else []:

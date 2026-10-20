@@ -24,7 +24,15 @@ export type VoiceoverFile = {
   lines: { id: number; section: number; speaker: string; text: string; start: number; end: number }[];
 };
 
-export type AssetsFile = { images: number[]; videos?: number[]; cards: string[]; music: boolean; voiceover: boolean; sfx?: string[] };
+export type AssetsFile = {
+  images: number[];
+  videos?: number[]; // scenes animated in Flow (Veo, 8 s): played over their still
+  videoDur?: Record<string, number>; // clip length in seconds, by scene number
+  cards: string[];
+  music: boolean;
+  voiceover: boolean;
+  sfx?: string[];
+};
 
 export type CardStyle = "ink" | "sweep" | "unfold" | "dust";
 

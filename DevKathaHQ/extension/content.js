@@ -8,6 +8,10 @@
 // 3. Automated 2K Upscale & Image Download (Card Menu -> Download -> 2K Upscaled)
 // 4. Batch 2K Downloader for all existing cards on canvas
 // 5. Automatic Download Routing to Downloads/DevKathaHQ/ without prompts
+// 6. Scene animation: a scene with a "Video:" prompt gets a second step after its image:
+//    image card -> right-click -> "Add to prompt", send the Video: prompt (Veo 3.1 Lite, 8 s),
+//    wait for the video card, then right-click -> Download -> "1080p Upscaled" (verified).
+//    Downloads are named Downloads/DevKathaHQ/<story>/scene007__… / scene007-video__…
 // ============================================================================
 
 (function() {
@@ -17,14 +21,25 @@
   const MAX_RETRIES = 3;
   const WAIT_SEC = 70;
 
+  // How the video step hands the scene's image to Flow before the Video: prompt is sent.
+  // 'add to prompt' = right-click the image card -> "Add to prompt" (the agent animates exactly that image).
+  // 'animate'       = right-click -> "Animate" (Flow's own image-to-video entry), if Add to prompt doesn't work.
+  // 'none'          = text only (the prompt says "the image you just created").
+  const VIDEO_ATTACH = 'add to prompt';
+  const VIDEO_MIN_WAIT_SEC = 30;   // Veo never finishes faster than this
+  const VIDEO_MAX_WAIT_SEC = 600;  // after this, stop for the user (no blind re-submit: each video costs credits)
+
   let state = {
     running: false,
     paused: false,
     phase: 'scenes',
     charIndex: 12,
     sceneIndex: 17,
+    sceneStep: 'image',   // 'image' | 'video' (the video step of the current scene)
+    animImgSrc: null,     // src of the current scene's image card, to find it again for the video step
     currentRetry: 0,
-    autoDownload2k: true
+    autoDownload2k: true,
+    autoAnimate: true     // run the video step for scenes that have a Video: prompt
   };
 
   let isLoopActive = false;
@@ -139,13 +154,19 @@
           return;
         }
 
-        // If story_data.js defines a story and it differs from cached storage, adopt story_data.js
-        if (window.DEVKATHA_STORY_TITLE && (!res.devkatha_active_story || res.devkatha_active_story.title !== window.DEVKATHA_STORY_TITLE)) {
+        // If story_data.js defines a story and it differs from cached storage (other title, or the same title
+        // re-synced with different prompts), adopt story_data.js and start it from the beginning
+        const storyChanged = !!window.DEVKATHA_STORY_TITLE && (!res.devkatha_active_story ||
+          res.devkatha_active_story.title !== window.DEVKATHA_STORY_TITLE ||
+          JSON.stringify(res.devkatha_active_story.scenes || []) !== JSON.stringify(window.DEVKATHA_SCENES || []) ||
+          JSON.stringify(res.devkatha_active_story.characters || []) !== JSON.stringify(window.DEVKATHA_CHARS || []));
+        if (storyChanged) {
           storyTitle = window.DEVKATHA_STORY_TITLE;
           CHARACTERS = window.DEVKATHA_CHARS || [];
           SCENES = window.DEVKATHA_SCENES || [];
           state.charIndex = 0;
           state.sceneIndex = 0;
+          state.sceneStep = 'image';
           state.phase = CHARACTERS.length > 0 ? 'chars' : 'scenes';
           state.currentRetry = 0;
           try {
@@ -169,7 +190,7 @@
           SCENES = window.DEVKATHA_SCENES || [];
         }
 
-        if (res.devkatha_flow_state && (!window.DEVKATHA_STORY_TITLE || res.devkatha_active_story?.title === window.DEVKATHA_STORY_TITLE)) {
+        if (res.devkatha_flow_state && !storyChanged) {
           state = Object.assign(state, res.devkatha_flow_state);
           console.log(`[DevKathaHQ Extension] Active Story: "${storyTitle}", Phase ${state.phase}, Char ${state.charIndex}, Scene ${state.sceneIndex}`);
         }
@@ -182,6 +203,7 @@
             state.phase = 'scenes';
             state.charIndex = 12;
             state.sceneIndex = 17;
+            state.sceneStep = 'image';
             saveState();
           }
         }
@@ -196,6 +218,7 @@
           console.log(`[DevKathaHQ Extension] Story was finished or out of bounds. Resetting to beginning of ${storyTitle}.`);
           state.charIndex = 0;
           state.sceneIndex = 0;
+          state.sceneStep = 'image';
           state.phase = CHARACTERS.length > 0 ? 'chars' : 'scenes';
           state.currentRetry = 0;
           saveState();
@@ -204,6 +227,8 @@
         if (state.autoDownload2k === undefined) {
           state.autoDownload2k = true;
         }
+        if (state.autoAnimate === undefined) state.autoAnimate = true;
+        if (state.sceneStep !== 'video') state.sceneStep = 'image';
 
         initHUD();
       });
@@ -222,7 +247,10 @@
           phase: state.phase,
           charIndex: state.charIndex,
           sceneIndex: state.sceneIndex,
-          autoDownload2k: state.autoDownload2k
+          sceneStep: state.sceneStep,
+          animImgSrc: state.animImgSrc,
+          autoDownload2k: state.autoDownload2k,
+          autoAnimate: state.autoAnimate
         }
       });
     } catch (e) {}
@@ -231,7 +259,7 @@
   // -------------------------------------------------------------
   // VISUAL FLOATING HUD & LIVE ACTION LOGGER (ON-DISPLAY)
   // -------------------------------------------------------------
-  let hud, titleDiv, statusDiv, toggleBtn, run5Btn, jumpBtn, auto2kBtn, dl5Btn, dlAllBtn, storyBtn, resetBtn, logBtn;
+  let hud, titleDiv, statusDiv, toggleBtn, run5Btn, jumpBtn, auto2kBtn, animBtn, dl5Btn, dlAllBtn, storyBtn, resetBtn, logBtn;
   let logDrawer = null;
   let logHistory = [];
   let isLogDrawerOpen = true; // OPEN BY DEFAULT ON DISPLAY
@@ -273,7 +301,7 @@
       <div style="font-weight: 700; color: #60A5FA; display: flex; align-items: center; gap: 8px; font-size: 12px;">
         <span style="display:inline-block; width:8px; height:8px; border-radius:50%; background:#10B981; box-shadow: 0 0 6px #10B981;"></span>
         <span>📋</span> DevKathaHQ Live Action Stream
-        <span style="font-size: 10px; color: #94A3B8; font-weight: normal; margin-left: 6px;">(Auto-logging to extension_live.log)</span>
+        <span style="font-size: 10px; color: #94A3B8; font-weight: normal; margin-left: 6px;">(Auto-logging to DevKathaHQ/logs/extension_live.log, fresh each Start)</span>
       </div>
       <div style="display: flex; gap: 6px; align-items: center;">
         <button id="devkatha-clear-logs" style="background: #334155; border: none; color: #CBD5E1; padding: 3px 8px; border-radius: 6px; cursor: pointer; font-size: 10px;">🗑️ Clear</button>
@@ -430,8 +458,8 @@
           updateHud(`📥 Download Started: ${msg.item?.filename || 'Image'}`, '#10B981');
         } else if (msg.type === "DOWNLOAD_COMPLETE") {
           const fn = msg.filename ? ` "${msg.filename}"` : ` (ID: ${msg.id})`;
-          log(`✨ [Chrome Download Complete] 2K Image${fn} successfully saved in your Downloads folder!`, 'success');
-          updateHud(`✨ 2K Image Saved: ${msg.filename || 'in Downloads!'}`, '#10B981');
+          log(`✨ [Chrome Download Complete]${fn} saved in your Downloads folder`, 'success');
+          updateHud(`✨ Saved: ${msg.filename || 'in Downloads!'}`, '#10B981');
         }
       });
     }
@@ -475,7 +503,7 @@
     statusDiv.style.cssText = 'color: #E2E8F0; font-weight: 500; min-width: 170px; max-width: 280px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer;';
     statusDiv.title = 'Click to jump directly to any scene';
     const initCharName = CHARACTERS[state.charIndex]?.name || (CHARACTERS[0]?.name || '');
-    statusDiv.textContent = state.phase === 'chars' ? `Ready: Char ${state.charIndex + 1} (${initCharName})` : `Ready: Scene ${state.sceneIndex + 1}`;
+    statusDiv.textContent = state.phase === 'chars' ? `Ready: Char ${state.charIndex + 1} (${initCharName})` : `Ready: Scene ${state.sceneIndex + 1}${state.sceneStep === 'video' ? ' video' : ''}`;
     statusDiv.onclick = () => {
       if (jumpBtn) jumpBtn.click();
     };
@@ -508,6 +536,12 @@
     auto2kBtn.id = 'devkatha-ext-auto2k';
     auto2kBtn.title = "Automatically upscale each image to 2K and download after generation";
     updateAuto2kBtnStyle();
+
+    // 4b. Scene animation toggle (Video: prompts -> Veo 8 s video -> 1080p download)
+    animBtn = document.createElement('button');
+    animBtn.id = 'devkatha-ext-anim';
+    animBtn.title = "After the image of a scene that has a Video: prompt, animate it (Veo 3.1 Lite, 8 s) and download the video in 1080p";
+    updateAnimBtnStyle();
 
     // 5. Download 5 Cards in 2K
     dl5Btn = document.createElement('button');
@@ -548,11 +582,12 @@
     btnGroup.appendChild(run5Btn);
     btnGroup.appendChild(jumpBtn);
     btnGroup.appendChild(auto2kBtn);
+    btnGroup.appendChild(animBtn);
     const dlLatestBtn = document.createElement('button');
     dlLatestBtn.id = 'devkatha-ext-dllatest';
     dlLatestBtn.style.cssText = 'background: #A21CAF; border: none; color: white; padding: 4px 9px; border-radius: 12px; cursor: pointer; font-size: 11px; font-weight: 600; white-space: nowrap; transition: all 0.2s;';
-    dlLatestBtn.textContent = '⬇ 2K Latest';
-    dlLatestBtn.title = "Upscale + download the newest card (top-left) in 2K, verified";
+    dlLatestBtn.textContent = '⬇ Latest';
+    dlLatestBtn.title = "Upscale + download the newest card (top-left), verified: 2K for an image, 1080p for a video";
     dlLatestBtn.onclick = () => {
       if (isLoopActive) { updateHud("Pause the auto-pilot first", "#F59E0B"); return; }
       downloadLatestCardIn2K().catch(e => log(`❌ [2K Latest] ${e.message}`, 'error'));
@@ -595,15 +630,23 @@
 
     jumpBtn.onclick = () => {
       const defaultVal = state.phase === 'chars' ? (state.charIndex + 1) : (state.sceneIndex + 1);
-      const input = prompt(`Jump directly to Scene Number (1 to ${SCENES.length}):`, defaultVal >= 1 ? defaultVal : 15);
+      const input = prompt(`Jump directly to Scene Number (1 to ${SCENES.length}).\nAdd "v" (e.g. 12v) to start at that scene's VIDEO step: it animates the newest image card on the canvas.`, defaultVal >= 1 ? defaultVal : 15);
       if (!input) return;
       const num = parseInt(input.trim(), 10);
+      const toVideo = /v\s*$/i.test(input.trim());
       if (isNaN(num) || num < 1 || num > SCENES.length) {
         alert(`Invalid scene number! Please enter a number between 1 and ${SCENES.length}.`);
         return;
       }
+      if (toVideo && !SCENES[num - 1].video) {
+        alert(`Scene ${num} has no Video: prompt (it stays a still image).`);
+        return;
+      }
       state.phase = 'scenes';
       state.sceneIndex = num - 1;
+      state.sceneStep = toVideo ? 'video' : 'image';
+      state.animImgSrc = null;
+      animSourceCard = null;
       state.currentRetry = 0;
       state.running = false;
       state.paused = false;
@@ -616,8 +659,16 @@
         run5Btn.style.background = '#D97706';
       }
       saveState();
-      updateHud(`Ready: Scene ${num} (Jumped)`, '#10B981');
-      log(`🎯 Jumped directly to Scene ${num} of ${SCENES.length}`, 'success');
+      updateHud(`Ready: Scene ${num}${toVideo ? ' video' : ''} (Jumped)`, '#10B981');
+      log(`🎯 Jumped directly to Scene ${num}${toVideo ? ' (video step)' : ''} of ${SCENES.length}`, 'success');
+    };
+
+    animBtn.onclick = () => {
+      state.autoAnimate = !state.autoAnimate;
+      updateAnimBtnStyle();
+      saveState();
+      const n = SCENES.filter(s => s.video).length;
+      updateHud(`Scene animation: ${state.autoAnimate ? `ON (${n}/${SCENES.length} scenes get an 8 s Veo video)` : 'OFF (stills only)'}`, state.autoAnimate ? '#10B981' : '#94A3B8');
     };
 
     auto2kBtn.onclick = () => {
@@ -647,6 +698,10 @@
       state.phase = CHARACTERS.length > 0 ? 'chars' : 'scenes';
       state.charIndex = 0;
       state.sceneIndex = 0;
+      state.sceneStep = 'image';
+      state.animImgSrc = null;
+      animSourceCard = null;
+      pendingDownload = null;
       state.currentRetry = 0;
       state.running = false;
       state.paused = false;
@@ -679,6 +734,13 @@
     }
   }
 
+  function updateAnimBtnStyle() {
+    if (!animBtn) return;
+    const on = state.autoAnimate;
+    animBtn.style.cssText = `background: ${on ? '#DB2777' : '#475569'}; border: none; color: ${on ? 'white' : '#CBD5E1'}; padding: 4px 9px; border-radius: 12px; cursor: pointer; font-size: 11px; font-weight: 600; white-space: nowrap; transition: all 0.2s;`;
+    animBtn.textContent = `🎬 Anim: ${on ? 'ON' : 'OFF'}`;
+  }
+
   function startAutoPilot(limit = null) {
     if (isLoopActive) return;
 
@@ -687,6 +749,7 @@
       console.log(`[DevKathaHQ Extension] Previous run was completed. Restarting from Scene 1 of "${storyTitle}"...`);
       state.charIndex = 0;
       state.sceneIndex = 0;
+      state.sceneStep = 'image';
       state.phase = CHARACTERS.length > 0 ? 'chars' : 'scenes';
       state.currentRetry = 0;
       completedDownloadKeys.clear();
@@ -699,6 +762,9 @@
       completedDownloadKeys.clear();
       last2KClickTimestamp = 0;
     }
+
+    // Each Start / Run 5 begins a fresh log file (the server keeps the previous run as extension_live.prev.log)
+    sendBackgroundMessage({ type: "LOG_RESET", story: storyTitle });
 
     runLimitRemaining = limit;
     isLoopActive = true;
@@ -756,7 +822,7 @@
       titleDiv.title = `Active Story: ${storyTitle} (Click to change)`;
     }
     const initCharName = CHARACTERS[state.charIndex]?.name || (CHARACTERS[0]?.name || '');
-    updateHud(state.phase === 'chars' ? `Ready: Char ${state.charIndex + 1} (${initCharName})` : `Ready: Scene ${state.sceneIndex + 1}`);
+    updateHud(state.phase === 'chars' ? `Ready: Char ${state.charIndex + 1} (${initCharName})` : `Ready: Scene ${state.sceneIndex + 1}${state.sceneStep === 'video' ? ' video' : ''}`);
   }
 
   // -------------------------------------------------------------
@@ -810,9 +876,12 @@
     let sm;
     while ((sm = sceneRegex.exec(content)) !== null) {
       const num = parseInt(sm[1], 10);
-      const prompt = sm[2].replace(/\s+/g, ' ').trim();
+      // An optional "Video:" line after the image prompt = this scene is animated (Veo, 8 s)
+      const [imgPart, ...vidParts] = sm[2].split(/\r?\n\s*Video:\s*/i);
+      const prompt = imgPart.replace(/\s+/g, ' ').trim();
+      const video = vidParts.join(' ').replace(/\s+/g, ' ').trim();
       if (num && prompt && prompt.length > 10) {
-        scenes.push({ scene: num, prompt });
+        scenes.push(video.length > 10 ? { scene: num, prompt, video } : { scene: num, prompt });
       }
     }
 
@@ -871,7 +940,7 @@
           <div style="font-weight: 700; color: #38BDF8; font-size: 14px;">${storyTitle}</div>
           <div style="color: #CBD5E1; margin-top: 4px; display: flex; gap: 12px;">
             <span><strong>${CHARACTERS.length}</strong> Characters</span>
-            <span><strong>${SCENES.length}</strong> Scenes</span>
+            <span><strong>${SCENES.length}</strong> Scenes (${SCENES.filter(s => s.video).length} animated)</span>
             <span>Progress: ${state.phase === 'chars' ? `Char ${state.charIndex + 1}` : `Scene ${state.sceneIndex + 1}`}</span>
           </div>
         `;
@@ -927,7 +996,7 @@
       <div style="font-weight: 700; color: #38BDF8; font-size: 14px;">${storyTitle}</div>
       <div style="color: #CBD5E1; margin-top: 4px; display: flex; gap: 12px;">
         <span><strong>${CHARACTERS.length}</strong> Characters</span>
-        <span><strong>${SCENES.length}</strong> Scenes</span>
+        <span><strong>${SCENES.length}</strong> Scenes (${SCENES.filter(s => s.video).length} animated)</span>
         <span>Progress: ${state.phase === 'chars' ? `Char ${state.charIndex + 1}` : `Scene ${state.sceneIndex + 1}`}</span>
       </div>
     `;
@@ -1012,7 +1081,7 @@
         const parsed = parseStoryText(text, file.name.replace(/\.[^/.]+$/, ""));
         nameInput.value = parsed.title;
         feedback.style.color = '#10B981';
-        feedback.textContent = `✓ Parsed "${file.name}": Found ${parsed.characters.length} Characters & ${parsed.scenes.length} Scenes!`;
+        feedback.textContent = `✓ Parsed "${file.name}": Found ${parsed.characters.length} Characters & ${parsed.scenes.length} Scenes (${parsed.scenes.filter(s => s.video).length} animated)!`;
       };
       reader.readAsText(file);
     };
@@ -1023,7 +1092,7 @@
         const parsed = parseStoryText(text, nameInput.value || "Custom Story");
         nameInput.value = parsed.title;
         feedback.style.color = '#10B981';
-        feedback.textContent = `✓ Detected ${parsed.characters.length} Characters & ${parsed.scenes.length} Scenes!`;
+        feedback.textContent = `✓ Detected ${parsed.characters.length} Characters & ${parsed.scenes.length} Scenes (${parsed.scenes.filter(s => s.video).length} animated)!`;
       }
     };
 
@@ -1055,6 +1124,7 @@
           state.phase = 'chars';
           state.charIndex = 0;
           state.sceneIndex = 0;
+          state.sceneStep = 'image';
           saveState();
           updateHUDStoryInfo();
           modal.style.display = 'none';
@@ -1085,6 +1155,10 @@
       state.phase = CHARACTERS.length > 0 ? 'chars' : 'scenes';
       state.charIndex = 0;
       state.sceneIndex = 0;
+      state.sceneStep = 'image';
+      state.animImgSrc = null;
+      animSourceCard = null;
+      pendingDownload = null;
       state.currentRetry = 0;
       state.running = false;
       state.paused = false;
@@ -1280,13 +1354,13 @@
     return null;
   }
 
-  async function submitPrompt(text) {
+  async function submitPrompt(text, { keepAttachments = false } = {}) {
     await dismissForeignOverlays();
     const input = await findOrOpenChatInput();
     if (!input) throw new Error("Chat input box not found. Please click into the 'What do you want to create?' box!");
 
-    // Dismiss any residual attached image chip in the chat bar
-    const closeBtns = Array.from(document.querySelectorAll('button, [role="button"], span, svg')).filter(el => {
+    // Dismiss any residual attached image chip in the chat bar (not for a video step: its image was just attached)
+    const closeBtns = keepAttachments ? [] : Array.from(document.querySelectorAll('button, [role="button"], span, svg')).filter(el => {
       const r = el.getBoundingClientRect();
       if (r.width === 0 || r.height === 0 || r.width > 40 || r.height > 40) return false;
       if (r.bottom < window.innerHeight * 0.65 || r.left < window.innerWidth * 0.6) return false;
@@ -1488,6 +1562,8 @@
     if (cards.length === 0) return null;
 
     for (const card of cards) {
+      // A finished video card (its poster may load late) is never the new IMAGE
+      if (isVideoCard(card)) continue;
       // 1. Spinner / busy indicator check
       const isBusy = card.querySelector('mat-progress-spinner, mat-spinner, [role="progressbar"], .loading, .generating') ||
                      card.getAttribute('aria-busy') === 'true' ||
@@ -1515,6 +1591,113 @@
     }
 
     return null;
+  }
+
+  // -------------------------------------------------------------
+  // VIDEO CARDS (Veo scene animation)
+  // -------------------------------------------------------------
+  function videoSrcsIn(root) {
+    return Array.from(root.querySelectorAll('video')).flatMap(v =>
+      [v.currentSrc, v.src, v.poster, ...Array.from(v.querySelectorAll('source')).map(s => s.src)]).filter(s => s && s.length > 5);
+  }
+
+  function imgSrcsIn(root) {
+    return Array.from(root.querySelectorAll('img')).map(i => i.src).filter(s => s && s.length > 5);
+  }
+
+  // Flow video cards hold a <video> (or show a play icon on the thumbnail until hovered)
+  function isVideoCard(card) {
+    if (card.querySelector('video')) return true;
+    if (card.querySelector('[aria-label*="play" i], [aria-label*="video" i]')) return true;
+    // icon ligature runs straight into the prompt text ("play_circleAnimate the…"), so no trailing \b
+    return /\b(play_circle|play_arrow|videocam)/.test(card.textContent || '');
+  }
+
+  function cardIsBusy(card) {
+    return !!(card.querySelector('mat-progress-spinner, mat-spinner, [role="progressbar"], .loading, .generating') ||
+              card.getAttribute('aria-busy') === 'true' ||
+              /\b(?:generating|creating)\b/i.test(card.innerText || ''));
+  }
+
+  // The new, finished video card. Flow's finished video card often has no <video> until hovered (just a
+  // thumbnail <img>), so "is it a video card" can't be required: in the video step the only new media
+  // on the canvas IS the video. New = a video/poster src or a thumbnail src that wasn't there before.
+  // (The download then proves it: only a video's Download flyout has "1080p Upscaled".)
+  function findFinishedNewVideoCard(beforeVidSrcs, beforeImgSrcs) {
+    // newest cards are top-left; only look there so a lazy-loading old thumbnail further down never matches
+    for (const card of getAllMediaCards().slice(0, 4)) {
+      if (cardIsBusy(card)) continue;
+      const newVid = videoSrcsIn(card).some(s => !beforeVidSrcs.has(s));
+      const newImg = imgSrcsIn(card).some(s => !beforeImgSrcs.has(s));
+      if (newVid || (newImg && findCardMoreButton(card))) return card;
+    }
+    return null;
+  }
+
+  // One log line per card (first 3 on the canvas), so a missed video can be diagnosed from the log
+  function describeCards(beforeVidSrcs, beforeImgSrcs) {
+    const cards = getAllMediaCards().slice(0, 3);
+    const parts = cards.map((c, i) => {
+      const r = c.getBoundingClientRect();
+      const vids = videoSrcsIn(c), imgs = imgSrcsIn(c);
+      const txt = (c.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 40);
+      return `#${i + 1} @${Math.round(r.left)},${Math.round(r.top)} img:${imgs.length}${imgs.some(s => !beforeImgSrcs.has(s)) ? '(new)' : ''}` +
+             ` video:${c.querySelectorAll('video').length}${vids.some(s => !beforeVidSrcs.has(s)) ? '(new)' : ''}` +
+             ` canvas:${c.querySelectorAll('canvas').length} busy:${cardIsBusy(c) ? 'y' : 'n'} more:${findCardMoreButton(c) ? 'y' : 'n'}` +
+             ` videoCard:${isVideoCard(c) ? 'y' : 'n'} text:"${txt}"`;
+    });
+    const loose = videoSrcsIn(document).filter(s => !beforeVidSrcs.has(s)).length;
+    return `${getAllMediaCards().length} cards; new <video> srcs on page: ${loose} | ${parts.join(' | ')}`;
+  }
+
+  function findCardMenuItem(re) {
+    const items = Array.from(document.querySelectorAll('.cdk-overlay-pane [role="menuitem"], [role="menu"] [role="menuitem"]'));
+    return items.find(el => {
+      if (el.closest('#devkatha-ext-hud, #devkatha-log-drawer, #devkatha-story-modal')) return false;
+      const r = el.getBoundingClientRect();
+      return r.width > 0 && r.height > 0 && re.test((el.textContent || '').replace(/\s+/g, ' '));
+    }) || null;
+  }
+
+  // Hand the scene's image to Flow before the Video: prompt: right-click the image card -> "Add to prompt"
+  // (or "Animate", see VIDEO_ATTACH). Throws if the menu item can't be clicked, so nothing is sent blind.
+  async function attachSceneImage(sceneItem) {
+    if (VIDEO_ATTACH === 'none') return;
+    const label = `Scene ${sceneItem.scene} image`;
+    let card = (animSourceCard && animSourceCard.isConnected) ? animSourceCard : findCardByImgSrc(state.animImgSrc);
+    if (!card) {
+      card = getAllMediaCards().find(c => !isVideoCard(c)) || null;
+      if (card) log(`⚠️ [🎬] Scene ${sceneItem.scene}'s own image card isn't known (reload or 🎯 Jump). Using the NEWEST image card on the canvas.`, 'warn');
+    }
+    if (!card) throw new Error(`No image card on the canvas to animate for Scene ${sceneItem.scene}`);
+
+    const re = VIDEO_ATTACH === 'animate' ? /\banimate\b/i : /add to prompt/i;
+    const drawerWasOpen = isLogDrawerOpen;
+    if (logDrawer) logDrawer.style.display = 'none';
+    try {
+      for (let attempt = 1; attempt <= 3; attempt++) {
+        const menuReady = await openCardMenu(card, label); // resolves once the card's menu is open
+        const item = menuReady ? findCardMenuItem(re) : null;
+        if (!item) {
+          log(`⚠️ [🎬] "${VIDEO_ATTACH}" not in the card menu (attempt ${attempt}/3).`, 'warn');
+          await closeAllMenus();
+          await unthrottledSleep(800);
+          continue;
+        }
+        const r = (await waitForStableRect(item)) || item.getBoundingClientRect();
+        const x = r.left + Math.min(60, r.width / 2), y = r.top + r.height / 2;
+        await nativeMoveTo(x, y, 4);
+        await unthrottledSleep(150);
+        await nativeClickAt(x, y);
+        await unthrottledSleep(900);
+        if (isMenuOpen()) await closeAllMenus();
+        log(`📎 [🎬] ${label} attached with "${(item.textContent || '').replace(/\s+/g, ' ').trim()}".`, 'success');
+        return;
+      }
+      throw new Error(`Could not "${VIDEO_ATTACH}" the ${label} after 3 attempts`);
+    } finally {
+      if (logDrawer && drawerWasOpen) { logDrawer.style.display = 'flex'; renderLogs(); }
+    }
   }
 
   async function waitForElement(finder, timeoutMs = 2000, stepMs = 100) {
@@ -1558,7 +1741,8 @@
             text.includes('cover') || text.includes('bin') || text.includes('flag')) {
           continue;
         }
-        if (text.includes('1k') || text.includes('2k') || text.includes('4k') || text.includes('upscaled') || text.includes('original')) {
+        if (text.includes('1k') || text.includes('2k') || text.includes('4k') || text.includes('upscaled') || text.includes('original') ||
+            text.includes('270p') || text.includes('720p') || text.includes('1080p') || text.includes('gif')) {
           continue;
         }
 
@@ -1568,7 +1752,14 @@
     return null;
   }
 
-  function find2KMenuItem() {
+  // Download qualities. Images: "2K Upscaled". Videos (Download flyout: 270p GIF / 720p Original /
+  // 1080p Upscaled / 4K Upgrade): "1080p Upscaled", which takes ~1 min to upscale before the file arrives.
+  const Q_IMAGE = { tag: '2K', label: '2K Upscaled', match: '2k', others: ['1k', '4k'], timeoutMs: 120000,
+                    fileOk: (f) => /2k/i.test(f), prefix: (n) => `scene${String(n).padStart(3, '0')}` };
+  const Q_VIDEO = { tag: '1080p', label: '1080p Upscaled', match: '1080p', others: ['270p', '720p', '4k'], timeoutMs: 300000,
+                    fileOk: (f) => /\.(mp4|webm|mov)$/i.test(f), prefix: (n) => `scene${String(n).padStart(3, '0')}-video` };
+
+  function find2KMenuItem(q = Q_IMAGE) {
     // Only search open overlay panes (the flyout lives in the CDK overlay container).
     // Scanning the whole page with innerText every 100ms forces layout on 50+ cards and makes menus sluggish.
     const panes = Array.from(document.querySelectorAll('.cdk-overlay-container .cdk-overlay-pane, [role="menu"]')).filter(p => {
@@ -1582,19 +1773,19 @@
 
     for (const el of candidateNodes) {
       const text = (el.textContent || '').trim().toLowerCase();
-      // Must contain '2k', and must NOT contain '4k' or '1k'
-      if (!text.includes('2k') || text.includes('4k') || text.includes('1k')) continue;
+      // Must contain the wanted quality (e.g. '2k'), and none of the other options (e.g. '1k', '4k')
+      if (!text.includes(q.match) || q.others.some(o => text.includes(o))) continue;
 
       const r = el.getBoundingClientRect();
       if (r.width < 10 || r.height < 10 || r.width > 500 || r.height > 120) continue;
       if (r.bottom < 50 || r.right < 50 || r.left < 150) continue;
 
-      // Find the specific 2K card/option container (must NOT encompass 1K or 4K!)
+      // Find the specific option container (must NOT encompass the other options!)
       let target = el;
       let curr = el;
       while (curr && curr !== document.body && !curr.classList.contains('cdk-overlay-pane')) {
         const cText = (curr.textContent || '').trim().toLowerCase();
-        if (cText.includes('1k') || cText.includes('4k')) {
+        if (q.others.some(o => cText.includes(o))) {
           break;
         }
         target = curr;
@@ -1747,44 +1938,46 @@
   // Open the "Download >" flyout. Hover first; click ONCE only if hover didn't open it.
   // (The old code did a native click AND element.click() back to back. The flyout trigger toggles,
   //  so the second click often closed it again -> intermittent "2K Upscaled not found".)
-  async function openDownloadFlyout(downloadItem) {
+  async function openDownloadFlyout(downloadItem, q = Q_IMAGE) {
     const dRect = await waitForStableRect(downloadItem);
     if (!dRect) return null;
     const dX = dRect.left + dRect.width / 2;
     const dY = dRect.top + dRect.height / 2;
-    log(`📋 [2K] Found 'Download >' at (${Math.round(dX)}, ${Math.round(dY)}). Opening flyout...`, 'info');
+    const findQ = () => find2KMenuItem(q);
+    log(`📋 [${q.tag}] Found 'Download >' at (${Math.round(dX)}, ${Math.round(dY)}). Opening flyout...`, 'info');
 
     // Enter the item from its left edge and glide to the centre / chevron (stays inside the item)
     await nativeMoveTo(dRect.left + 12, dY, 4);
     await nativeMoveTo(dX, dY, 3);
-    let item = await waitForElement(find2KMenuItem, 1500, 100);
+    let item = await waitForElement(findQ, 1500, 100);
     if (!item) {
       await nativeMoveTo(dRect.right - 14, dY, 3);
-      item = await waitForElement(find2KMenuItem, 1500, 100);
+      item = await waitForElement(findQ, 1500, 100);
     }
-    if (!item && !find2KMenuItem()) {
-      log(`🖱️ [2K] Hover didn't open flyout. Clicking 'Download >' once...`, 'info');
+    if (!item && !findQ()) {
+      log(`🖱️ [${q.tag}] Hover didn't open flyout. Clicking 'Download >' once...`, 'info');
       await nativeClickAt(dX, dY);
-      item = await waitForElement(find2KMenuItem, 3500, 100);
+      item = await waitForElement(findQ, 3500, 100);
     }
     return item ? { item, dY } : null;
   }
 
-  // Returns true ONLY when Chrome confirms a "*2K*" file finished downloading after our click.
-  async function downloadCardIn2K(cardEl, cardName = 'card', uniqueKey = null) {
+  // Returns true ONLY when Chrome confirms the file finished downloading after our click:
+  // a "*2K*" image (Q_IMAGE) or a video file (Q_VIDEO). fileTag (e.g. "scene007-video") names the download.
+  async function downloadCardIn2K(cardEl, cardName = 'card', uniqueKey = null, q = Q_IMAGE, fileTag = null) {
     if (uniqueKey && completedDownloadKeys.has(uniqueKey)) {
-      log(`ℹ️ [2K] "${cardName}" (${uniqueKey}) already downloaded in 2K. Skipping duplicate.`, 'info');
+      log(`ℹ️ [${q.tag}] "${cardName}" (${uniqueKey}) already downloaded in 2K. Skipping duplicate.`, 'info');
       return true;
     }
 
     // Cooldown: wait it out (the old code returned "success" here, which could silently lose a scene)
     const wait = 8000 - (Date.now() - last2KClickTimestamp);
     if (wait > 0) {
-      log(`⏳ [2K] Cooldown ${Math.ceil(wait / 1000)}s before "${cardName}"...`, 'info');
+      log(`⏳ [${q.tag}] Cooldown ${Math.ceil(wait / 1000)}s before "${cardName}"...`, 'info');
       await unthrottledSleep(wait);
     }
 
-    log(`🎯 [2K] Starting upscale & download for: "${cardName}"`, 'info');
+    log(`🎯 [${q.tag}] Starting upscale & download for: "${cardName}"`, 'info');
 
     // Hide log drawer so it never obstructs cards, menus or CDP clicks
     const drawerWasOpen = isLogDrawerOpen;
@@ -1794,14 +1987,14 @@
       await dismissForeignOverlays();
 
       for (let attempt = 1; attempt <= 3; attempt++) {
-        if (attempt > 1) log(`🔄 [2K] Attempt ${attempt}/3 for "${cardName}" (re-hovering card, re-opening menu)...`, 'info');
+        if (attempt > 1) log(`🔄 [${q.tag}] Attempt ${attempt}/3 for "${cardName}" (re-hovering card, re-opening menu)...`, 'info');
 
         const downloadItem = await openCardMenu(cardEl, cardName);
         if (!downloadItem) { await unthrottledSleep(800); continue; }
 
-        const flyout = await openDownloadFlyout(downloadItem);
+        const flyout = await openDownloadFlyout(downloadItem, q);
         if (!flyout) {
-          log(`⚠️ [2K] '2K Upscaled' flyout did not appear (attempt ${attempt}/3).`, 'warn');
+          log(`⚠️ [${q.tag}] '${q.label}' flyout did not appear (attempt ${attempt}/3).`, 'warn');
           continue;
         }
 
@@ -1818,9 +2011,9 @@
         await unthrottledSleep(300);
 
         // Re-find in case the flyout re-rendered while moving
-        if (!target.isConnected || target.getBoundingClientRect().width === 0) target = find2KMenuItem();
+        if (!target.isConnected || target.getBoundingClientRect().width === 0) target = find2KMenuItem(q);
         if (!target) {
-          log(`⚠️ [2K] Flyout closed while moving into it (attempt ${attempt}/3).`, 'warn');
+          log(`⚠️ [${q.tag}] Flyout closed while moving into it (attempt ${attempt}/3).`, 'warn');
           continue;
         }
         uRect = (await waitForStableRect(target, 1000)) || target.getBoundingClientRect();
@@ -1828,7 +2021,8 @@
         const clickY = uRect.top + uRect.height / 2;
         const targetText = (target.textContent || '').trim().replace(/\s+/g, ' ');
 
-        log(`⚡ [2K] Clicking "${targetText}" at (${Math.round(clickX)}, ${Math.round(clickY)}). Waiting for download...`, 'success');
+        log(`⚡ [${q.tag}] Clicking "${targetText}" at (${Math.round(clickX)}, ${Math.round(clickY)}). Waiting for download...`, 'success');
+        if (fileTag) await sendBackgroundMessage({ type: "NAME_NEXT_DOWNLOAD", folder: storyTitle, prefix: fileTag, ttlMs: q.timeoutMs + 30000 });
         const clickTs = Date.now();
         last2KClickTimestamp = clickTs;
         await nativeClickAt(clickX, clickY);
@@ -1836,27 +2030,27 @@
         await closeAllMenus();
 
         // Verify with Chrome that the file actually downloaded
-        const ev = await waitForDownloadComplete(clickTs, 120000); // Flow upscales can take 60s+
-        if (ev && ev.type === 'complete' && /2k/i.test(ev.filename)) {
-          log(`✅ [2K] "${cardName}" saved as "${ev.filename}"`, 'success');
+        const ev = await waitForDownloadComplete(clickTs, q.timeoutMs); // Flow upscales can take 60s+
+        if (ev && ev.type === 'complete' && q.fileOk(ev.filename)) {
+          log(`✅ [${q.tag}] "${cardName}" saved as "${ev.filename}"`, 'success');
           if (uniqueKey) completedDownloadKeys.add(uniqueKey);
           return true;
         }
         if (ev && ev.type === 'complete') {
-          log(`❌ [2K] Download for "${cardName}" finished but is not 2K: "${ev.filename}". Not accepting it.`, 'error');
+          log(`❌ [${q.tag}] Download for "${cardName}" finished but is not ${q.tag}: "${ev.filename}". Not accepting it.`, 'error');
           return false; // a file was saved; don't click again blindly, let the user decide
         }
         if (ev && ev.type === 'failed') {
-          log(`⚠️ [2K] Chrome download interrupted for "${cardName}". Retrying...`, 'warn');
+          log(`⚠️ [${q.tag}] Chrome download interrupted for "${cardName}". Retrying...`, 'warn');
           continue;
         }
-        log(`❌ [2K] No download arrived within 120s for "${cardName}".`, 'error');
+        log(`❌ [${q.tag}] No download arrived within ${Math.round(q.timeoutMs / 1000)}s for "${cardName}".`, 'error');
         return false; // the upscale may still be running in Flow; clicking again could duplicate it
       }
 
       const visibleMenuItems = Array.from(document.querySelectorAll('.cdk-overlay-pane [role="menuitem"], [role="menu"] [role="menuitem"]'))
         .map(el => (el.textContent || '').trim().replace(/\s+/g, ' ')).filter(Boolean);
-      log(`❌ [2K] Could not reach '2K Upscaled' for "${cardName}" after 3 attempts. Visible menu items: [${visibleMenuItems.join(' | ')}]`, 'error');
+      log(`❌ [${q.tag}] Could not reach '${q.label}' for "${cardName}" after 3 attempts. Visible menu items: [${visibleMenuItems.join(' | ')}]`, 'error');
       await closeAllMenus();
       return false;
     } finally {
@@ -1961,14 +2155,21 @@
     }
 
     await sendBackgroundMessage({ type: "ATTACH" });
-    updateHud("Upscaling Latest Card in 2K...", "#38BDF8");
     // In Google Flow gallery, the latest card is always prepended to index 0!
     const latestCard = cards[0];
-    const ok = await downloadCardIn2K(latestCard, "Latest Card", `latest_${Date.now()}`);
+    // A video card can look like an image card until hovered: try the likely quality, then the other one
+    let q = isVideoCard(latestCard) ? Q_VIDEO : Q_IMAGE;
+    updateHud(`Upscaling Latest Card in ${q.tag}...`, "#38BDF8");
+    let ok = await downloadCardIn2K(latestCard, "Latest Card", `latest_${Date.now()}`, q);
+    if (!ok) {
+      q = q === Q_VIDEO ? Q_IMAGE : Q_VIDEO;
+      log(`🔁 [Latest] Trying ${q.tag} instead...`, 'info');
+      ok = await downloadCardIn2K(latestCard, "Latest Card", `latest_${Date.now()}`, q);
+    }
     if (ok) {
-      updateHud("✅ Latest card saved in 2K", "#10B981");
+      updateHud(`✅ Latest card saved in ${q.tag}`, "#10B981");
     } else {
-      updateHud("⚠️ 2K download of latest card failed (see log)", "#EF4444");
+      updateHud(`⚠️ ${q.tag} download of latest card failed (see log)`, "#EF4444");
     }
   }
 
@@ -1977,7 +2178,8 @@
   // -------------------------------------------------------------
   // A generated card whose 2K download failed. The index is NOT advanced; on Resume the loop
   // retries the 2K download of this same card first, so no scene is ever lost or regenerated.
-  let pendingDownload = null; // { phase, index, name, key, imgSrc, card }
+  let pendingDownload = null; // { phase, step, index, name, key, imgSrc, card, q, fileTag }
+  let animSourceCard = null;   // the current scene's image card (for its video step)
 
   function newImgSrcOf(card, beforeImgSrcs) {
     const img = Array.from(card.querySelectorAll('img')).find(i => i.src && !beforeImgSrcs.has(i.src));
@@ -1986,7 +2188,8 @@
 
   function findCardByImgSrc(src) {
     if (!src) return null;
-    const img = Array.from(document.querySelectorAll('img')).find(i => i.src === src);
+    const img = Array.from(document.querySelectorAll('img')).find(i => i.src === src) ||
+                Array.from(document.querySelectorAll('video')).find(v => videoSrcsIn(v.parentElement || v).includes(src));
     if (!img) return null;
     img.scrollIntoView({ behavior: 'auto', block: 'center', inline: 'nearest' });
     return getAllMediaCards().find(c => c.contains(img)) || null;
@@ -2008,16 +2211,55 @@
     saveState();
   }
 
-  function advanceAfterSuccess(phase) {
-    if (phase === 'chars') state.charIndex++; else state.sceneIndex++;
+  // Move on after a successful step. A scene with a Video: prompt goes image -> video -> next scene.
+  // Returns true when the item is fully done (counts toward "Run 5"), false when its video step is next.
+  function advanceAfterSuccess(phase, sourceCard = null, imgSrc = null) {
     state.currentRetry = 0;
+    if (phase === 'chars') {
+      state.charIndex++;
+    } else if (state.sceneStep !== 'video' && state.autoAnimate && SCENES[state.sceneIndex]?.video) {
+      state.sceneStep = 'video';
+      state.animImgSrc = imgSrc;
+      animSourceCard = sourceCard;
+      saveState();
+      log(`🎬 Scene ${SCENES[state.sceneIndex].scene} image done. Next: its 8 s video.`, 'info');
+      return false;
+    } else {
+      state.sceneIndex++;
+      state.sceneStep = 'image';
+      state.animImgSrc = null;
+      animSourceCard = null;
+    }
     saveState();
+    return true;
+  }
+
+  // "Run 5": count one finished item; true = the test run is over (UI reset, loop must stop)
+  function countRunLimit() {
+    if (runLimitRemaining === null) return false;
+    runLimitRemaining--;
+    log(`[DevKathaHQ] 5-scene test run: ${runLimitRemaining} remaining`, 'info');
+    if (runLimitRemaining > 0) return false;
+    state.running = false;
+    state.paused = false;
+    isLoopActive = false;
+    runLimitRemaining = null;
+    toggleBtn.textContent = 'Start';
+    toggleBtn.style.background = '#2563EB';
+    if (run5Btn) {
+      run5Btn.textContent = '▶️ Run 5';
+      run5Btn.style.background = '#D97706';
+    }
+    updateHud("🎉 Completed 5 items test run! (Auto-paused)", "#10B981");
+    document.title = "🎉 5 Items Complete - DevKathaHQ";
+    saveState();
+    return true;
   }
 
   async function retryPendingDownload() {
     const p = pendingDownload;
     const curIndex = p.phase === 'chars' ? state.charIndex : state.sceneIndex;
-    if (p.phase !== state.phase || p.index !== curIndex) { pendingDownload = null; return true; } // user jumped away
+    if (p.phase !== state.phase || p.index !== curIndex || (p.step || 'image') !== (state.phase === 'scenes' ? state.sceneStep : 'image')) { pendingDownload = null; return true; } // user jumped away
 
     const card = (p.card && p.card.isConnected) ? p.card : findCardByImgSrc(p.imgSrc);
     if (!card) {
@@ -2025,11 +2267,12 @@
       haltForUser(`⚠️ ${p.name}: card not found. Download 2K manually, then Jump.`);
       return false;
     }
-    log(`🔁 [2K] Resuming: retrying 2K download for "${p.name}" (no regeneration)...`, 'info');
-    updateHud(`🔁 Retrying 2K for ${p.name}...`, "#A78BFA");
+    const qTag = (p.q || Q_IMAGE).tag;
+    log(`🔁 [${qTag}] Resuming: retrying ${qTag} download for "${p.name}" (no regeneration)...`, 'info');
+    updateHud(`🔁 Retrying ${qTag} for ${p.name}...`, "#A78BFA");
     let ok = false;
     try {
-      ok = await downloadCardIn2K(card, p.name, p.key);
+      ok = await downloadCardIn2K(card, p.name, p.key, p.q || Q_IMAGE, p.fileTag || null);
     } catch (e) {
       log(`❌ [2K] Error retrying "${p.name}": ${e.message}`, 'error');
     }
@@ -2046,23 +2289,8 @@
       return true; // loop comes back here, still on the same scene
     }
     pendingDownload = null;
-    advanceAfterSuccess(p.phase);
-
     // Count toward a "Run 5" test like a normal success
-    if (runLimitRemaining !== null) {
-      runLimitRemaining--;
-      if (runLimitRemaining <= 0) {
-        state.running = false;
-        state.paused = false;
-        runLimitRemaining = null;
-        toggleBtn.textContent = 'Start';
-        toggleBtn.style.background = '#2563EB';
-        updateHud("🎉 Completed 5 images test run! (Auto-paused)", "#10B981");
-        document.title = "🎉 5 Images Complete - DevKathaHQ";
-        saveState();
-        return false;
-      }
-    }
+    if (advanceAfterSuccess(p.phase, card, p.imgSrc) && countRunLimit()) return false;
     return true;
   }
 
@@ -2183,12 +2411,12 @@
             let ok = false;
             try {
               log(`[DevKathaHQ 2K] Auto-upscaling newly generated card for "${charItem.name}"...`, 'info');
-              ok = await downloadCardIn2K(newCardFound, charItem.name, `char_${state.charIndex}`);
+              ok = await downloadCardIn2K(newCardFound, charItem.name, `char_${state.charIndex}`, Q_IMAGE, `char${String(state.charIndex + 1).padStart(2, '0')}`);
             } catch (dlErr) {
               log(`❌ [DevKathaHQ 2K] Auto-download error on "${charItem.name}": ${dlErr.message}`, 'error');
             }
             if (!ok) {
-              pendingDownload = { phase: 'chars', index: state.charIndex, name: charItem.name, key: `char_${state.charIndex}`, imgSrc: newImgSrcOf(newCardFound, beforeImgSrcs), card: newCardFound, tries: 1 };
+              pendingDownload = { phase: 'chars', step: 'image', index: state.charIndex, name: charItem.name, key: `char_${state.charIndex}`, imgSrc: newImgSrcOf(newCardFound, beforeImgSrcs), card: newCardFound, tries: 1, q: Q_IMAGE, fileTag: `char${String(state.charIndex + 1).padStart(2, '0')}` };
               log(`🔁 [${charItem.name}] 2K not confirmed. Retrying the 2K download of this same card in 5s (no skip, no regeneration)...`, 'warn');
               await unthrottledSleep(5000);
               continue;
@@ -2253,6 +2481,14 @@
         }
 
         const sceneItem = SCENES[state.sceneIndex];
+
+        // VIDEO STEP of this scene (its image is already done and downloaded)
+        if (state.sceneStep === 'video') {
+          const r = await runVideoStep(sceneItem);
+          if (r === 'halt' || r === 'stopped' || r === 'limit') return;
+          continue;
+        }
+
         const progressStr = `[Scene ${sceneItem.scene}/${SCENES.length}]`;
         updateHud(`${progressStr} - Generating (Attempt ${state.currentRetry + 1}/${MAX_RETRIES})...`, "#38BDF8");
         document.title = `⏳ Scene ${sceneItem.scene}/${SCENES.length} - DevKathaHQ`;
@@ -2260,6 +2496,7 @@
 
         const prompt = sceneItem.prompt;
         let success = false;
+        let doneCard = null, doneImgSrc = null;
 
         // Snapshot current canvas state before submission
         completedDownloadKeys.delete(`scene_${sceneItem.scene}`);
@@ -2342,18 +2579,20 @@
             let ok = false;
             try {
               log(`[DevKathaHQ 2K] Auto-upscaling newly generated card for Scene ${sceneItem.scene}...`, 'info');
-              ok = await downloadCardIn2K(newCardFound, `Scene ${sceneItem.scene}`, `scene_${sceneItem.scene}`);
+              ok = await downloadCardIn2K(newCardFound, `Scene ${sceneItem.scene}`, `scene_${sceneItem.scene}`, Q_IMAGE, Q_IMAGE.prefix(sceneItem.scene));
             } catch (dlErr) {
               log(`❌ Auto-download error on Scene ${sceneItem.scene}: ${dlErr.message}`, 'error');
             }
             if (!ok) {
-              pendingDownload = { phase: 'scenes', index: state.sceneIndex, name: `Scene ${sceneItem.scene}`, key: `scene_${sceneItem.scene}`, imgSrc: newImgSrcOf(newCardFound, beforeImgSrcs), card: newCardFound, tries: 1 };
+              pendingDownload = { phase: 'scenes', step: 'image', index: state.sceneIndex, name: `Scene ${sceneItem.scene}`, key: `scene_${sceneItem.scene}`, imgSrc: newImgSrcOf(newCardFound, beforeImgSrcs), card: newCardFound, tries: 1, q: Q_IMAGE, fileTag: Q_IMAGE.prefix(sceneItem.scene) };
               log(`🔁 [Scene ${sceneItem.scene}] 2K not confirmed. Retrying the 2K download of this same card in 5s (no skip, no regeneration)...`, 'warn');
               await unthrottledSleep(5000);
               continue;
             }
           }
 
+          doneCard = newCardFound;
+          doneImgSrc = newImgSrcOf(newCardFound, beforeImgSrcs);
           success = true;
         } catch (err) {
           log(`❌ Error on Scene ${sceneItem.scene}: ${err.message}`, 'error');
@@ -2370,33 +2609,111 @@
           continue;
         }
 
-        if (success) {
-          state.sceneIndex++;
-          state.currentRetry = 0;
-          saveState();
+        if (success && advanceAfterSuccess('scenes', doneCard, doneImgSrc) && countRunLimit()) break;
+      }
+    }
+  }
 
-          if (runLimitRemaining !== null) {
-            runLimitRemaining--;
-            console.log(`[DevKathaHQ] 5-image test: ${runLimitRemaining} remaining`);
-            if (runLimitRemaining <= 0) {
-              state.running = false;
-              state.paused = false;
-              isLoopActive = false;
-              runLimitRemaining = null;
-              toggleBtn.textContent = 'Start';
-              toggleBtn.style.background = '#2563EB';
-              if (run5Btn) {
-                run5Btn.textContent = '▶️ Run 5';
-                run5Btn.style.background = '#D97706';
-              }
-              updateHud("🎉 Completed 5 images test run! (Auto-paused)", "#10B981");
-              document.title = "🎉 5 Images Complete - DevKathaHQ";
-              saveState();
-              break;
-            }
+  // The video step of one scene: attach its image, send the Video: prompt (Veo 3.1 Lite, 8 s), wait for the
+  // video card, download it in 1080p. Returns 'done' | 'retry' | 'halt' | 'stopped' | 'limit'.
+  // A timeout STOPS instead of re-sending (each video costs ~10 credits and may still be rendering).
+  async function runVideoStep(sceneItem) {
+    const n = sceneItem.scene;
+    const name = `Scene ${n} video`;
+    const progressStr = `[Scene ${n}/${SCENES.length} 🎬]`;
+    if (!state.autoAnimate || !sceneItem.video) {
+      return advanceAfterSuccess('scenes') && countRunLimit() ? 'limit' : 'done';
+    }
+    updateHud(`${progressStr} Animating (Attempt ${state.currentRetry + 1}/${MAX_RETRIES})...`, "#F472B6");
+    document.title = `🎬 Scene ${n}/${SCENES.length} video - DevKathaHQ`;
+
+    completedDownloadKeys.delete(`video_${n}`);
+    const beforeVidSrcs = new Set(videoSrcsIn(document));
+    const beforeImgSrcs = new Set(imgSrcsIn(document));
+    const quotaBefore = quotaHits();
+
+    try {
+      await attachSceneImage(sceneItem);
+      log(`🚀 Submitting ${name} (Veo 3.1 Lite, 8 s)...`, 'info');
+      await submitPrompt(sceneItem.video, { keepAttachments: VIDEO_ATTACH !== 'none' });
+
+      await unthrottledSleep(1500);
+      const inputEl = await findOrOpenChatInput();
+      const rem = inputEl ? ((inputEl.value !== undefined ? inputEl.value : inputEl.innerText) || '').trim() : '';
+      if (rem.length > 50) {
+        log(`🔄 Text still in box for ${name}, sending Enter key retry...`, 'warn');
+        await sendBackgroundMessage({ type: "NATIVE_ENTER" });
+        await unthrottledSleep(1500);
+      }
+      log(`✨ Submitted ${name}. Waiting for Veo (usually 1–3 min)...`, 'info');
+
+      let card = null;
+      for (let elapsed = 0; elapsed < VIDEO_MAX_WAIT_SEC; elapsed++) {
+        if (!state.running) { log(`⏸️ Auto-pilot stopped.`, 'info'); return 'stopped'; }
+        if (state.paused) {
+          updateHud("Paused", "#F59E0B");
+          await unthrottledSleep(1000);
+          elapsed--; // don't count while paused
+          continue;
+        }
+        updateHud(`${progressStr} Generating video (${elapsed}s)...`, "#F9A8D4");
+        document.title = `[🎬 ${elapsed}s] Scene ${n}/${SCENES.length} - DevKathaHQ`;
+        await unthrottledSleep(1000);
+
+        const errMsg = checkForErrorToast();
+        if (errMsg) throw new Error(errMsg);
+        if (quotaHits() > quotaBefore) {
+          log(`⏹️ Flow quota limit reached on ${name}. Stopped here (not skipped). Resume when quota is back.`, 'error');
+          haltForUser(`⏹️ Flow quota limit reached. Resume later`);
+          return 'halt';
+        }
+        if (elapsed % 20 === 0) log(`🔎 [🎬 ${elapsed}s] ${describeCards(beforeVidSrcs, beforeImgSrcs)}`, 'info');
+        if (elapsed >= VIDEO_MIN_WAIT_SEC) {
+          card = findFinishedNewVideoCard(beforeVidSrcs, beforeImgSrcs);
+          if (card) {
+            log(`✨ ${name} finished generating in ${elapsed}s! (${describeCards(beforeVidSrcs, beforeImgSrcs)})`, 'success');
+            await unthrottledSleep(2500);
+            break;
           }
         }
       }
+
+      if (!card) {
+        log(`⏹️ No finished video card for ${name} after ${VIDEO_MAX_WAIT_SEC}s. NOT re-sending (credits). If the video is on the canvas: ⬇ Latest, then 🎯 Jump to scene ${n + 1}. If it failed: press Resume to send it again.`, 'error');
+        haltForUser(`⏹️ ${name}: no video after ${Math.round(VIDEO_MAX_WAIT_SEC / 60)} min. See log`);
+        return 'halt';
+      }
+
+      if (state.autoDownload2k) {
+        updateHud(`⚡ ${name} ready! Upscaling to 1080p & downloading (~1 min)...`, "#A78BFA");
+        document.title = `⚡ 1080p: Scene ${n}`;
+        let ok = false;
+        try {
+          ok = await downloadCardIn2K(card, name, `video_${n}`, Q_VIDEO, Q_VIDEO.prefix(n));
+        } catch (dlErr) {
+          log(`❌ [1080p] Download error on ${name}: ${dlErr.message}`, 'error');
+        }
+        if (!ok) {
+          pendingDownload = { phase: 'scenes', step: 'video', index: state.sceneIndex, name, key: `video_${n}`,
+                              imgSrc: videoSrcsIn(card)[0] || imgSrcsIn(card)[0] || null, card, tries: 1, q: Q_VIDEO, fileTag: Q_VIDEO.prefix(n) };
+          log(`🔁 [${name}] 1080p not confirmed. Retrying the download of this same video in 5s (no regeneration)...`, 'warn');
+          await unthrottledSleep(5000);
+          return 'retry';
+        }
+      }
+      return advanceAfterSuccess('scenes') && countRunLimit() ? 'limit' : 'done';
+    } catch (err) {
+      log(`❌ Error on ${name}: ${err.message}`, 'error');
+      try { await closeAllMenus(); } catch (e) {}
+      state.currentRetry++;
+      if (state.currentRetry >= MAX_RETRIES) {
+        log(`⏹️ ${name} failed ${MAX_RETRIES} times. Stopped here (not skipped). Fix it on screen, then press Resume.`, 'warn');
+        haltForUser(`⏹️ ${name}: failed ${MAX_RETRIES}x, stopped. Resume = retry`);
+        return 'halt';
+      }
+      updateHud(`Retrying ${name} in 6s (${state.currentRetry + 1}/${MAX_RETRIES})...`, "#EF4444");
+      await unthrottledSleep(6000);
+      return 'retry';
     }
   }
 })();

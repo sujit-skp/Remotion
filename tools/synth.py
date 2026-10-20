@@ -163,8 +163,10 @@ def s_ding(L):
 
 
 def s_bell(L):
-    f = rng.uniform(300, 360)
-    s = bell_partials(f, L or 8, [(0.5, 1, 7), (1, 0.8, 5), (1.183, 0.5, 4), (1.506, 0.45, 3.2), (2, 0.4, 2.6), (2.514, 0.3, 2), (3.011, 0.2, 1.4), (4.166, 0.12, 0.9)])
+    # variants: a different temple-bell size (pitch over ~1.5 octaves) and ring length per seed
+    f = rng.choice([196, 220, 247, 262, 294, 330, 349, 392]) * rng.uniform(0.98, 1.02)
+    k = rng.uniform(0.75, 1.3)
+    s = bell_partials(f, L or 8, [(0.5, 1, 7 * k), (1, 0.8, 5 * k), (1.183, 0.5, 4 * k), (1.506, 0.45, 3.2 * k), (2, 0.4, 2.6 * k), (2.514, 0.3, 2 * k), (3.011, 0.2, 1.4 * k), (4.166, 0.12, 0.9 * k)])
     s += noise(len(s)) * env_ad(len(s), 0.0001, 0.004) * 0.4
     return reverb(pan(s, 0), 4, 0.4)
 
@@ -187,7 +189,7 @@ def s_dingdong(L):
 
 def s_bowl(L):
     L = L or 10
-    f = rng.uniform(200, 240)
+    f = rng.uniform(150, 320)  # variants: small to large bowls
     tt = t(L)
     s = sum(a * (np.sin(2 * np.pi * f * r * tt) + np.sin(2 * np.pi * (f * r + 1.3 * r) * tt)) / 2 for r, a in [(1, 1), (2.71, 0.45), (5.15, 0.2), (8.4, 0.08)])
     s *= np.minimum(1, tt / 0.5) * np.exp(-tt / (L / 2.2))
@@ -195,16 +197,26 @@ def s_bowl(L):
 
 
 def s_shimmer(L):
-    L = L or 2.4
+    # each seed (--variants) is its own character, so a story can rotate them without the repeats being obvious
+    # (user, 2026-10-20): its own register, density, length, tremolo, swell shape, and sometimes tuned chime notes
+    lo, hi = [(900, 3200), (1500, 5000), (1800, 6500), (2600, 7800), (1200, 4200)][int(rng.integers(0, 5))]
+    L = (L or 2.4) * rng.uniform(0.8, 1.35)
     tt = t(L)
     s = np.zeros_like(tt)
-    for _ in range(26):
-        f = rng.uniform(1800, 6500)
-        on = rng.uniform(0, L * 0.6)
-        e = np.clip((tt - on) / 0.05, 0, 1) * np.exp(-np.maximum(tt - on, 0) / rng.uniform(0.3, 0.9))
-        s += np.sin(2 * np.pi * f * tt) * e * (1 + 0.3 * np.sin(2 * np.pi * 9 * tt))
-    swell = np.sin(np.pi * np.clip(tt / L, 0, 1)) ** 0.7
-    return reverb(pan(s * swell, np.sin(2 * np.pi * tt / L) * 0.5), 2, 0.4)
+    trem = rng.uniform(5, 12)
+    for _ in range(int(rng.integers(14, 32))):
+        f = rng.uniform(lo, hi)
+        on = rng.uniform(0, L * rng.uniform(0.45, 0.7))
+        e = np.clip((tt - on) / 0.05, 0, 1) * np.exp(-np.maximum(tt - on, 0) / rng.uniform(0.25, 1.0))
+        s += np.sin(2 * np.pi * f * tt) * e * (1 + 0.3 * np.sin(2 * np.pi * trem * tt))
+    if rng.uniform() < 0.5:  # a few tuned chime notes (pentatonic) on top
+        root = rng.uniform(700, 1100)
+        for k in rng.choice([1, 9 / 8, 5 / 4, 3 / 2, 5 / 3, 2], size=int(rng.integers(3, 6)), replace=False):
+            on = rng.uniform(0, L * 0.5)
+            e = np.clip((tt - on) / 0.004, 0, 1) * np.exp(-np.maximum(tt - on, 0) / rng.uniform(0.5, 1.1))
+            s += 0.6 * (np.sin(2 * np.pi * root * k * tt) + 0.3 * np.sin(2 * np.pi * root * k * 2.76 * tt)) * e
+    swell = np.sin(np.pi * np.clip(tt / L, 0, 1)) ** rng.uniform(0.5, 1.1)
+    return reverb(pan(s * swell, np.sin(2 * np.pi * tt / L * rng.uniform(0.5, 1.5)) * 0.5), 2, 0.4)
 
 
 def s_sparkle(L):
@@ -235,9 +247,11 @@ def s_riser(L):
 def s_boom(L):
     L = L or 4
     tt = t(L)
-    f = 32 + 45 * np.exp(-tt / 0.25)
-    sub = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-tt / (L / 3))
-    thump = shaped_noise(L, 2.0) * np.exp(-tt / 0.12)
+    # variants: each seed has its own drop (start/end pitch, speed), body length and thump colour
+    lo, drop, spd = rng.uniform(26, 40), rng.uniform(30, 70), rng.uniform(0.15, 0.4)
+    f = lo + drop * np.exp(-tt / spd)
+    sub = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-tt / (L / rng.uniform(2.5, 4.5)))
+    thump = shaped_noise(L, rng.uniform(1.4, 2.8)) * np.exp(-tt / rng.uniform(0.08, 0.18))
     return reverb(pan(sub + 0.5 * thump, 0), 3, 0.35)
 
 
@@ -267,9 +281,10 @@ def s_bonk(L):
 def s_heartbeat(L, bpm=64):
     L = L or 3.5
     out = np.zeros(int(L * SR))
-    beat = 60 / bpm
+    beat = 60 / (bpm * rng.uniform(0.85, 1.25))  # variants: each seed its own pulse and lub-dub spacing
+    gap = rng.uniform(0.13, 0.2)
     for k in np.arange(0.05, L - 0.4, beat):
-        for off, g in ((0, 1), (0.16, 0.7)):  # lub-dub
+        for off, g in ((0, 1), (gap, rng.uniform(0.55, 0.8))):  # lub-dub
             th = s_thud(0.35)[:, 0] * g
             i = int((k + off) * SR)
             j = min(len(out), i + len(th))

@@ -2,7 +2,7 @@
 
 - `exp_vids/` — 2D stick-figure explainer videos for the YouTube channel **Bazinga Reality** (the main project). **Read `exp_vids/CLAUDE.md` before doing any work there** — it holds the full style contract and workflow.
 - `CucuAdventures/` — second channel (**Cucu Adventures**; the folder was called `myth3d` before 2026-10-04): Hindu mythology videos in Hindi, now made in **flat 2D SVG vector** style (not 3D), plus kids'-story samples. **Read `CucuAdventures/CLAUDE.md` before working there.** Never put this work in `exp_vids`.
-- `DevKathaHQ/` — third channel (**Dev Katha HQ**): Hindi mythological katha videos made from 3D CGI stills the user generates in Google Flow from Claude's prompts, plus Claude's voiceover, music, SFX and motion. **Read `DevKathaHQ/CLAUDE.md` and `DevKathaHQ/WORKFLOW.md` before working there.**
+- `DevKathaHQ/` — third channel (**Dev Katha HQ**): Hindi mythological katha videos made from 3D CGI stills the user generates in Google Flow from Claude's prompts, plus Claude's voiceover, music, SFX and motion. **Read `DevKathaHQ/CLAUDE.md` and `DevKathaHQ/docs/WORKFLOW.md` before working there.**
 
 - `tools/` — shared by every project. Keys go in `Remotion/.env` (git-ignored); never print or commit them.
   - `tts.mjs` — Azure (default) / ElevenLabs voiceover → WAV/MP3 + word-timing JSON + SRT.

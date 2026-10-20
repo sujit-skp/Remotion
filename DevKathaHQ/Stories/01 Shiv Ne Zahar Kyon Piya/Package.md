@@ -2,7 +2,7 @@
 channel: dev-katha-hq
 
 ## 🎬 YOUTUBE · Video
-file: media/videos/Shiv-Ne-Zahar-Kyon-Piya-4K.mp4
+file: media/videos/ShivNeZaharKyonPiya-4K.mp4
 thumbnail: media/images/thumbnails/thumb1.png
 made-for-kids: no
 ai-content: no
@@ -11,13 +11,10 @@ category: Entertainment
 playlist: शिव कथा
 
 ## 🏷️ YOUTUBE · Titles
-1. शिव ने ज़हर क्यों पिया? और साँप को गले क्यों लगाया? | नीलकंठ कथा | Samudra Manthan
-2. नीलकंठ का रहस्य | हलाहल विष और वासुकी का बलिदान | Shiv Katha
-3. जब ज़हर से ब्रह्मांड जलने लगा… तब महादेव ने क्या किया? | Neelkanth Story
-4. शिव के गले का साँप कौन है? | वासुकी की अनसुनी कथा | Samudra Manthan
-5. माँ पार्वती ने शिव का गला क्यों पकड़ा? | नीलकंठ की पूरी कथा
-6. समुद्र मंथन की पूरी कथा | हलाहल, कूर्म अवतार और वासुकी | Dev Katha HQ
-7. दो नायक, एक मंथन | नीलकंठ महादेव और नागराज वासुकी | Har Har Mahadev
+1. शिव ने विष निगला क्यों नहीं? | नीलकंठ का असली रहस्य
+2. महादेव का गला नीला क्यों है? | हलाहल विष की पूरी कथा
+3. शिव के गले में साँप क्यों है? | वासुकी का बलिदान
+4. नीलकंठ का रहस्य | हलाहल विष और वासुकी का बलिदान | Shiv Katha
 recommended: 1
 
 ## 📝 YOUTUBE · Description

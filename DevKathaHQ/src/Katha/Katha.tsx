@@ -3,7 +3,8 @@ import { AbsoluteFill, Easing, Html5Audio, Img, OffthreadVideo, Sequence, interp
 import { loadFont as loadTiro } from "@remotion/google-fonts/TiroDevanagariHindi";
 import type { StoryConfig } from "./types";
 import { CARD, FADE, FPS, INTRO, INTRO_FADE, TITLE_HOLD, buildTimeline } from "./timeline";
-import { Flash, Overlays, cameraTransform } from "./Effects";
+import { Flash, Overlays, cameraTransform, fxEvents } from "./Effects";
+import { rotateCues } from "./sfxVariants";
 import { EndScreen, NameCard, TitleCard } from "./Cards";
 
 const tiro = loadTiro("normal", { subsets: ["devanagari", "latin"] }).fontFamily;
@@ -25,11 +26,11 @@ const SFX_ALIAS: Record<string, string> = {
   tick: "clock-tick",
   wind: "tunnel-wind",
 };
-const SFX_VOL = 0.75; // library files are pre-mixed quiet
+const SFX_VOL = 0.85; // level-matched copies (public/sfx/norm, -14 dB peak): the originals sat 20-30 dB under the voice
 const MUSIC_VOL = 0.55;
 const MUSIC_DUCK = 0.3; // under the voice
 
-export const WATERMARK = { size: 96, margin: 26, opacity: 0.85 }; // px of the 1080-px frame
+export const WATERMARK = { size: 96, margin: 26, opacity: 0.95 }; // px of the 1080-px frame
 
 const Placeholder: React.FC<{ n: number; text: string; mode: string }> = ({ n, text, mode }) => (
   <AbsoluteFill
@@ -45,16 +46,86 @@ const Placeholder: React.FC<{ n: number; text: string; mode: string }> = ({ n, t
   </AbsoluteFill>
 );
 
+// An animated scene (Flow/Veo, ~8 s, minimal motion) plays over its own still, from the moment the scene
+// shows, muted (the film has its own voice, music and SFX). A scene longer than the clip gets the clip slowed
+// (never below MIN_RATE); past that, the clip fades into the still, which looks almost the same as its frames.
+const MIN_RATE = 0.7;
+const SceneVideo: React.FC<{ slug: string; n: number; from: number; t: number; len: number; dur?: number; overStill: boolean }> = ({
+  slug, n, from, t, len, dur = 8, overStill,
+}) => {
+  const rate = Math.max(MIN_RATE, Math.min(1, dur / len));
+  const end = dur / rate; // seconds after the scene shows
+  const opacity = overStill && end < len ? interpolate(t, [end - 0.7, end - 0.05], [1, 0], clamp) : 1;
+  if (opacity <= 0) return null;
+  return (
+    <Sequence from={f(from)} layout="none">
+      <AbsoluteFill style={{ opacity }}>
+        <OffthreadVideo
+          src={staticFile(`${slug}/video/scene${n}.mp4`)}
+          muted
+          playbackRate={rate}
+          style={{ width: "100%", height: "100%", objectFit: "cover", filter: "saturate(1.08) contrast(1.03)" }}
+        />
+      </AbsoluteFill>
+    </Sequence>
+  );
+};
+
 export const Katha: React.FC<{ story: StoryConfig }> = ({ story }) => {
   const frame = useCurrentFrame();
   const T = frame / FPS;
   const tl = React.useMemo(() => buildTimeline(story), [story]);
   const { scenes, assets, slug } = { scenes: story.scenes, assets: story.assets, slug: story.slug };
   const sfxHave = new Set(assets.sfx ?? []);
-  const sfxFile = (name: string) => {
-    const n = SFX_ALIAS[name] ?? name;
-    return sfxHave.size && !sfxHave.has(n) ? null : staticFile(`sfx/${n}.mp3`);
-  };
+  const have = (n: string) => !sfxHave.size || sfxHave.has(n);
+
+  // Every sound effect of the film as one list, so repeats can be rotated across variants in time order
+  // (user, 2026-10-20). Times are frames; `env` picks the volume shape.
+  type Play = { key: string; from: number; dur: number; name: string; gain: number; env: "scene" | "fx" | "title" | "flat" };
+  const plays = React.useMemo(() => {
+    const ps: Play[] = [];
+    for (const ts of tl.scenes) {
+      const sc = scenes.scenes[ts.n - 1];
+      // sounds tied to one-off effects, on the same frames as the visuals (Effects.tsx fxEvents)
+      const shownFrom = ts.n === 1 ? 0 : ts.start - FADE;
+      const ev = fxEvents(sc.fx, ts.end - shownFrom, ts.n);
+      const fx: [number, string, number][] = [
+        ...ev.lightning.map((h): [number, string, number] => [h, "thunder", 0.95]),
+        ...(ev.shake !== null ? [[ev.shake, "boom", 0.9] as [number, string, number]] : []),
+        ...(ev.beam !== null ? [[ev.beam - 0.35, "whoosh", 0.7] as [number, string, number], [ev.beam, "divine-hit", 0.85] as [number, string, number]] : []),
+      ];
+      fx.forEach(([at, name, vol], i) => ps.push({ key: `fx-${ts.n}-${i}`, from: f(shownFrom + Math.max(0, at)), dur: f(6), name, gain: vol * SFX_VOL, env: "fx" }));
+
+      // the scene's own sounds; a hand-placed sound the effect now plays itself would double up, so drop it
+      const auto = new Set([
+        ...(sc.fx.includes("lightning") ? ["thunder"] : []),
+        ...(sc.fx.includes("shake") ? ["boom"] : []),
+        ...(sc.fx.includes("beam") ? ["divine-hit"] : []),
+      ]);
+      const len = ts.end - ts.start;
+      const at = [0.1, 0.45, 0.72];
+      sc.sfx
+        .filter((name) => !auto.has(name))
+        .forEach((name, i) => {
+          const from = f(ts.start + (ts.n === 1 ? INTRO * 0.6 : 0) + at[Math.min(i, 2)] * (i ? len : 1));
+          const dur = Math.max(f(1.2), f(ts.end + 1.0) - from); // let tails ring a little past the cut
+          ps.push({ key: `${ts.n}-${i}`, from, dur, name, gain: SFX_VOL, env: "scene" });
+        });
+    }
+    // name-card shimmer, title conch, end bell
+    for (const [k, c] of Object.entries(scenes.cards)) {
+      const ts = tl.scenes[c.scene - 1];
+      const idx = scenes.scenes[c.scene - 1].cards.indexOf(k);
+      ps.push({ key: `card-${k}`, from: f(ts.start + CARD.delay + Math.max(0, idx) * 0.5), dur: f(3), name: "shimmer", gain: 0.5, env: "flat" });
+    }
+    if (tl.titleAt !== null) ps.push({ key: "title", from: f(tl.titleAt), dur: f(TITLE_HOLD + 2), name: "shankh", gain: 0.8, env: "title" });
+    ps.push({ key: "end", from: f(tl.endAt), dur: f(4), name: "bell", gain: 0.7, env: "flat" });
+
+    const real = ps.map((p) => ({ ...p, name: SFX_ALIAS[p.name] ?? p.name })).filter((p) => have(p.name));
+    const pick = rotateCues(real.map((p) => ({ key: p.key, at: p.from, name: p.name })), have);
+    return real.map((p) => ({ ...p, name: pick.get(p.key) ?? p.name }));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [tl, scenes, assets]);
 
   // which scenes are on screen now (current + the one fading in)
   const visible = tl.scenes.filter((s, i) => T >= s.start - (i ? FADE : 0) && T < s.end);
@@ -73,19 +144,15 @@ export const Katha: React.FC<{ story: StoryConfig }> = ({ story }) => {
         return (
           <AbsoluteFill key={ts.n} style={{ opacity: fadeIn }}>
             <AbsoluteFill style={{ transform: cameraTransform(sc.fx, t, len, ts.n), transformOrigin: "50% 45%" }}>
-              {hasVideo ? (
-                <OffthreadVideo
-                  src={staticFile(`${slug}/video/scene${ts.n}.mp4`)}
-                  style={{ width: "100%", height: "100%", objectFit: "cover" }}
-                />
-              ) : hasImg ? (
+              {hasImg ? (
                 <Img
                   src={staticFile(`${slug}/img/scene${ts.n}.jpg`)}
                   style={{ width: "100%", height: "100%", objectFit: "cover", filter: "saturate(1.08) contrast(1.03)" }}
                 />
-              ) : (
+              ) : hasVideo ? null : (
                 <Placeholder n={ts.n} text={sc.text} mode={sc.mode} />
               )}
+              {hasVideo ? <SceneVideo slug={slug} n={ts.n} from={shownFrom} t={t} len={len} dur={assets.videoDur?.[String(ts.n)]} overStill={hasImg} /> : null}
             </AbsoluteFill>
             <Overlays fx={sc.fx} mode={sc.mode} t={t} len={len} n={ts.n} />
             {sc.fx.includes("flash") ? <Flash t={T - ts.start} /> : null}
@@ -125,9 +192,10 @@ export const Katha: React.FC<{ story: StoryConfig }> = ({ story }) => {
 
       {T >= tl.endAt ? <EndScreen t={T - tl.endAt} /> : null}
 
-      {/* channel logo */}
+      {/* channel logo: a 192-px Lanczos copy, drawn 1:1 in the 4K render (Chrome's own 5x downscale of the
+          1024-px original blurred the mandala and the "devkathaHQ" text) */}
       <Img
-        src={staticFile("brand/logo.png")}
+        src={staticFile("brand/logo-192.png")}
         style={{
           position: "absolute",
           top: WATERMARK.margin,
@@ -175,45 +243,21 @@ export const Katha: React.FC<{ story: StoryConfig }> = ({ story }) => {
         />
       ) : null}
 
-      {tl.scenes.map((ts) => {
-        const sc = scenes.scenes[ts.n - 1];
-        const len = ts.end - ts.start;
-        const at = [0.1, 0.45, 0.72];
-        return sc.sfx.map((name, i) => {
-          const src = sfxFile(name);
-          if (!src) return null;
-          const from = f(ts.start + (ts.n === 1 ? INTRO * 0.6 : 0) + at[Math.min(i, 2)] * (i ? len : 1));
-          const dur = Math.max(f(1.2), f(ts.end + 1.0) - from); // let tails ring a little past the cut
-          return (
-            <Sequence key={`${ts.n}-${i}`} from={from} durationInFrames={dur} layout="none">
-              <Html5Audio src={src} volume={(fr) => SFX_VOL * swell((from + fr) / FPS) * interpolate(fr, [dur - f(0.8), dur], [1, 0], clamp)} />
-            </Sequence>
-          );
-        });
-      })}
-
-      {/* name-card and title sounds */}
-      {Object.entries(scenes.cards).map(([k, c]) => {
-        const ts = tl.scenes[c.scene - 1];
-        const idx = scenes.scenes[c.scene - 1].cards.indexOf(k);
-        const at = ts.start + CARD.delay + Math.max(0, idx) * 0.5;
-        const src = sfxFile("shimmer");
-        return src ? (
-          <Sequence key={`card-${k}`} from={f(at)} durationInFrames={f(3)} layout="none">
-            <Html5Audio src={src} volume={0.5} />
-          </Sequence>
-        ) : null;
-      })}
-      {tl.titleAt !== null && sfxFile("shankh") ? (
-        <Sequence from={f(tl.titleAt)} durationInFrames={f(TITLE_HOLD + 2)} layout="none">
-          <Html5Audio src={sfxFile("shankh")!} volume={(fr) => 0.8 * interpolate(fr, [f(TITLE_HOLD), f(TITLE_HOLD + 2)], [1, 0], clamp)} />
+      {/* every sound effect of the film, variant-rotated (see the `plays` list above) */}
+      {plays.map((p) => (
+        <Sequence key={p.key} from={p.from} durationInFrames={p.dur} layout="none">
+          <Html5Audio
+            src={staticFile(`sfx/norm/${p.name}.mp3`)}
+            volume={(fr) =>
+              p.env === "scene"
+                ? p.gain * swell((p.from + fr) / FPS) * interpolate(fr, [p.dur - f(0.8), p.dur], [1, 0], clamp)
+                : p.env === "title"
+                  ? p.gain * interpolate(fr, [f(TITLE_HOLD), f(TITLE_HOLD + 2)], [1, 0], clamp)
+                  : p.gain * interpolate(fr, [p.dur - f(1), p.dur], [1, 0], clamp)
+            }
+          />
         </Sequence>
-      ) : null}
-      {sfxFile("bell") ? (
-        <Sequence from={f(tl.endAt)} durationInFrames={f(4)} layout="none">
-          <Html5Audio src={sfxFile("bell")!} volume={0.7} />
-        </Sequence>
-      ) : null}
+      ))}
     </AbsoluteFill>
   );
 };

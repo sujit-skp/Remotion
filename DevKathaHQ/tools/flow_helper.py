@@ -5,7 +5,8 @@ Features:
 - Parses Characters & Scenes from any story's prompts.txt
 - --story <name or number>: Switch between stories
 - --sync-extension: Syncs story prompts directly into the Chrome Extension
-- --import-inbox: Automatically routes 2K downloaded images from Downloads/DevKathaHQ/<Story>/
+- --import-inbox [--slug <slug>]: routes the downloads from Downloads/DevKathaHQ/<Story>/ into the story
+  (extension-named scene007__….jpg -> media/images/scene7.jpg, scene007-video__….mp4 -> media/videos/scenes/scene7.mp4)
 - Copies complete script to clipboard automatically
 """
 import argparse
@@ -72,14 +73,18 @@ def parse_characters(prompts_file: Path) -> list[dict]:
     return chars
 
 
-def parse_prompts(prompts_file: Path) -> dict[int, str]:
+def parse_prompts(prompts_file: Path) -> dict[int, dict]:
+    """Scene number -> {"prompt": image prompt, "video": Video: prompt (animated scenes only)}."""
     content = prompts_file.read_text(encoding="utf-8")
     pattern = r"Scene\s+(\d+)\s*\nImage:\s*(.*?)(?=(?:\nScene\s+\d+\s*\nImage:)|\nCOMMUNITY|\Z)"
     matches = re.findall(pattern, content, re.DOTALL)
     prompts = {}
-    for num_str, prompt_text in matches:
-        clean = " ".join(prompt_text.strip().split())
-        prompts[int(num_str)] = clean
+    for num_str, block in matches:
+        img, *vid = re.split(r"\n\s*Video:\s*", block, maxsplit=1)
+        entry = {"prompt": " ".join(img.split())}
+        if vid and vid[0].strip():
+            entry["video"] = " ".join(vid[0].split())
+        prompts[int(num_str)] = entry
     return prompts
 
 
@@ -91,7 +96,8 @@ window.DEVKATHA_CHARS = {json.dumps(chars, ensure_ascii=False, indent=2)};
 window.DEVKATHA_SCENES = {json.dumps(scenes, ensure_ascii=False, indent=2)};
 """
     out_file.write_text(js_content, encoding="utf-8")
-    print(f"✓ Synchronized story '{story_dir.name}' to Chrome Extension ({len(chars)} Chars, {len(scenes)} Scenes)!")
+    nv = sum("video" in s for s in scenes)
+    print(f"✓ Synchronized story '{story_dir.name}' to Chrome Extension ({len(chars)} Chars, {len(scenes)} Scenes, {nv} animated)!")
 
 
 def build_full_autopilot_js(
@@ -130,7 +136,57 @@ def copy_to_clipboard(file_path: Path):
         return False
 
 
-def import_inbox(story_dir: Path):
+IMG_EXT = (".png", ".jpg", ".jpeg", ".webp")
+VID_EXT = (".mp4", ".webm", ".mov")
+
+
+def move(src: Path, dst: Path):
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    shutil.move(str(src), str(dst))
+
+
+def import_named(story_dir: Path, slug: str | None) -> bool:
+    """Extension-named downloads -> the story (same rules as tools/log_server.js, which does this live while the
+    extension runs; this catches anything left in Downloads/DevKathaHQ/<story>/ when the server wasn't running):
+      scene007__….jpg       -> media/images/inbox/, then prep_images.py numbers them by prefix -> media/images/scene7.png
+      scene007-video__….mp4 -> media/videos/scenes/scene7.mp4 (an older take -> scenes/replaced/)
+      char03__….jpg         -> media/images/characters/
+    Returns False when there is nothing extension-named (then the old by-time import runs)."""
+    src_dir = Path(os.environ.get("USERPROFILE", "")) / "Downloads" / "DevKathaHQ" / story_dir.name
+    inbox = story_dir / "media" / "images" / "inbox"
+    vids = story_dir / "media" / "videos" / "scenes"
+    pending = sorted((f for f in src_dir.iterdir() if f.is_file()), key=lambda x: x.stat().st_mtime) if src_dir.is_dir() else []
+    moved = 0
+    for f in pending:
+        if (m := re.match(r"scene(\d+)-video__", f.name, re.I)) and f.suffix.lower() in VID_EXT:
+            dst = vids / f"scene{int(m[1])}{f.suffix.lower()}"
+            if dst.exists():
+                move(dst, vids / "replaced" / f"scene{int(m[1])}__{int(dst.stat().st_mtime)}{dst.suffix}")
+        elif re.match(r"scene\d+__", f.name, re.I) and f.suffix.lower() in IMG_EXT:
+            dst = inbox / f.name
+        elif re.match(r"char\d+__", f.name, re.I) and f.suffix.lower() in IMG_EXT:
+            dst = story_dir / "media" / "images" / "characters" / f.name
+        else:
+            continue
+        move(f, dst)
+        moved += 1
+        print(f"  {f.name} -> {dst.relative_to(story_dir)}")
+    named_inbox = [f for f in inbox.iterdir() if re.match(r"scene\d+__", f.name, re.I)] if inbox.is_dir() else []
+    if not moved and not named_inbox:
+        return False
+    print(f"✓ moved {moved} file(s) from Downloads; {len(named_inbox)} named image(s) in the inbox")
+    if named_inbox:
+        subprocess.run(["py", "-3.11", str(ROOT / "tools" / "prep_images.py"), str(story_dir)], check=True)
+    if slug:
+        subprocess.run(["py", "-3.11", str(ROOT / "tools" / "link_story.py"), str(story_dir), slug], check=True)
+    else:
+        print("(no --slug given, so link_story.py was not run)")
+    return True
+
+
+def import_inbox(story_dir: Path, slug: str | None = "shivvish"):
+    if import_named(story_dir, slug):
+        return
     inbox_dir = story_dir / "media" / "images" / "inbox"
     images_dir = story_dir / "media" / "images"
     inbox_dir.mkdir(parents=True, exist_ok=True)
@@ -166,7 +222,10 @@ def import_inbox(story_dir: Path):
         print(f"  [{idx}/{len(files)}] {f.name} -> scene{idx}.png")
 
     print(f"\nRunning link_story.py to generate 4K upscaled frames for '{story_dir.name}'...")
-    subprocess.run(["py", "-3.11", str(ROOT / "tools" / "link_story.py"), str(story_dir), "shivvish"], check=True)
+    if not slug:
+        print("(no --slug given, so link_story.py was not run)")
+        return
+    subprocess.run(["py", "-3.11", str(ROOT / "tools" / "link_story.py"), str(story_dir), slug], check=True)
     print("\nAll imported scenes are now live in DevKathaHQ Remotion!")
 
 
@@ -180,19 +239,22 @@ def main():
     parser.add_argument("--to-scene", type=int, default=999, help="End scene")
     parser.add_argument("--retries", type=int, default=3, help="Max retries on failure (default: 3)")
     parser.add_argument("--wait", type=int, default=40, help="Seconds between generations (default: 40)")
-    parser.add_argument("--import-inbox", action="store_true", help="Import downloaded images from inbox")
+    parser.add_argument("--import-inbox", action="store_true", help="Import downloaded images (and scene videos) from Downloads/DevKathaHQ/<story>/")
+    parser.add_argument("--slug", type=str, default=None, help="Remotion slug for link_story.py after --import-inbox (e.g. shivvish)")
     args = parser.parse_args()
 
     story_dir = resolve_story(args.story)
-    prompts_file = story_dir / "prompts_only.txt" if (story_dir / "prompts_only.txt").exists() else story_dir / "prompts.txt"
+    # one prompt file per story: the parsers pick the Character:/Scene N blocks out of the full prompts.txt
+    # (planning sections, community posts and the closing THUMBNAIL PROMPTS section are skipped)
+    prompts_file = story_dir / "prompts.txt"
 
     if args.import_inbox:
-        import_inbox(story_dir)
+        import_inbox(story_dir, args.slug)
         return
 
     chars = parse_characters(prompts_file)
     prompts = parse_prompts(prompts_file)
-    scenes_list = [{"scene": n, "prompt": prompts[n]} for n in sorted(prompts.keys()) if args.from_scene <= n <= args.to_scene]
+    scenes_list = [{"scene": n, **prompts[n]} for n in sorted(prompts.keys()) if args.from_scene <= n <= args.to_scene]
 
     if args.sync_extension:
         sync_to_extension(story_dir, chars, scenes_list)

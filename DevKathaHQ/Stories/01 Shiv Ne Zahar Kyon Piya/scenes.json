@@ -61,61 +61,61 @@
    "title": "राजा बलि",
    "sub": "दैत्यों के राजा",
    "scene": 15,
-   "slot": "auto"
+   "slot": "left-low"
   },
   "vishnu": {
    "title": "भगवान विष्णु",
    "sub": "सृष्टि के पालनहार",
    "scene": 17,
-   "slot": "auto"
+   "slot": "top"
   },
   "kurma": {
    "title": "कूर्म अवतार",
    "sub": "भगवान विष्णु का कछुआ रूप",
    "scene": 28,
-   "slot": "auto"
+   "slot": "left-high"
   },
   "vasuki": {
    "title": "वासुकी",
    "sub": "नागों के राजा",
    "scene": 31,
-   "slot": "auto"
+   "slot": "left-high"
   },
   "lakshmi": {
    "title": "देवी लक्ष्मी",
    "sub": "श्री और समृद्धि की देवी",
    "scene": 40,
-   "slot": "auto"
+   "slot": "left-low"
   },
   "halahal": {
    "title": "हलाहल",
    "sub": "ब्रह्मांड का सबसे घातक विष",
    "scene": 42,
-   "slot": "auto"
+   "slot": "right-low"
   },
   "brahma": {
    "title": "ब्रह्मा जी",
    "sub": "सृष्टि के रचयिता",
    "scene": 48,
-   "slot": "auto"
+   "slot": "top"
   },
   "shiva": {
    "title": "महादेव शिव",
    "sub": "कैलाशपति · आदियोगी",
    "scene": 52,
-   "slot": "auto"
+   "slot": "left-high"
   },
   "parvati": {
    "title": "माँ पार्वती",
    "sub": "आदिशक्ति",
    "scene": 61,
-   "slot": "auto"
+   "slot": "left-low"
   },
   "neelkanth": {
    "title": "नीलकंठ",
    "sub": "जिसका कंठ नीला हो",
    "scene": 77,
-   "slot": "auto"
+   "slot": "left-low"
   }
  },
  "scenes": [
@@ -124,7 +124,9 @@
    "mode": "B",
    "fx": [
     "push-in",
-    "poison"
+    "poison",
+    "lightning",
+    "shake"
    ],
    "sfx": [
     "poison-smoke",
@@ -140,7 +142,8 @@
    "mode": "B",
    "fx": [
     "rise",
-    "glow"
+    "glow",
+    "beam"
    ],
    "sfx": [
     "aura-hum",
@@ -218,7 +221,8 @@
    "mode": "B",
    "fx": [
     "pan-left",
-    "embers"
+    "embers",
+    "lightning"
    ],
    "sfx": [
     "war-drums",
@@ -365,7 +369,8 @@
    "fx": [
     "pan-left",
     "shake",
-    "embers"
+    "embers",
+    "lightning"
    ],
    "sfx": [
     "crowd-war",
@@ -414,7 +419,8 @@
    "mode": "B",
    "fx": [
     "push-in",
-    "rays"
+    "rays",
+    "beam"
    ],
    "sfx": [
     "shimmer",
@@ -507,7 +513,8 @@
    "mode": "A",
    "fx": [
     "rise",
-    "dust"
+    "dust",
+    "shake"
    ],
    "sfx": [
     "rumble"
@@ -555,7 +562,8 @@
    "mode": "B",
    "fx": [
     "rise",
-    "rays"
+    "rays",
+    "beam"
    ],
    "sfx": [
     "bubbles",
@@ -684,7 +692,8 @@
    "mode": "B",
    "fx": [
     "rise",
-    "dust"
+    "dust",
+    "shake"
    ],
    "sfx": [
     "gong",
@@ -716,7 +725,8 @@
    "mode": "A",
    "fx": [
     "pull-out",
-    "mist"
+    "mist",
+    "shake"
    ],
    "sfx": [
     "churn",
@@ -748,7 +758,8 @@
    "mode": "B",
    "fx": [
     "rise",
-    "petals"
+    "petals",
+    "beam"
    ],
    "sfx": [
     "bell",
@@ -766,7 +777,8 @@
    "mode": "A",
    "fx": [
     "push-in",
-    "smoke"
+    "smoke",
+    "lightning"
    ],
    "sfx": [
     "boil",
@@ -783,7 +795,8 @@
    "fx": [
     "rise",
     "poison",
-    "lightning"
+    "lightning",
+    "shake"
    ],
    "sfx": [
     "poison-smoke",
@@ -801,7 +814,8 @@
    "mode": "A",
    "fx": [
     "pan-left",
-    "poison"
+    "poison",
+    "lightning"
    ],
    "sfx": [
     "boil",
@@ -817,7 +831,9 @@
    "mode": "B",
    "fx": [
     "pull-out",
-    "poison"
+    "poison",
+    "lightning",
+    "shake"
    ],
    "sfx": [
     "rumble",
@@ -994,7 +1010,9 @@
    "mode": "B",
    "fx": [
     "push-in",
-    "flash"
+    "flash",
+    "shake",
+    "beam"
    ],
    "sfx": [
     "gong",
@@ -1025,7 +1043,8 @@
    "mode": "B",
    "fx": [
     "pan-right",
-    "poison"
+    "poison",
+    "lightning"
    ],
    "sfx": [
     "rumble"
@@ -1071,7 +1090,8 @@
    "mode": "B",
    "fx": [
     "rise",
-    "rays"
+    "rays",
+    "beam"
    ],
    "sfx": [
     "divine-hit",
@@ -1182,7 +1202,8 @@
    "fx": [
     "push-in",
     "poison",
-    "glow"
+    "glow",
+    "beam"
    ],
    "sfx": [
     "poison-smoke",
@@ -1213,7 +1234,9 @@
    "fx": [
     "push-in",
     "flash",
-    "glow"
+    "glow",
+    "shake",
+    "beam"
    ],
    "sfx": [
     "divine-hit",
@@ -1245,7 +1268,8 @@
    "mode": "B",
    "fx": [
     "push-in",
-    "glow"
+    "glow",
+    "beam"
    ],
    "sfx": [
     "aura-hum",
@@ -1277,7 +1301,8 @@
    "mode": "B",
    "fx": [
     "pull-out",
-    "poison"
+    "poison",
+    "lightning"
    ],
    "sfx": [
     "rumble",
@@ -1340,7 +1365,9 @@
    "fx": [
     "rise",
     "rays",
-    "flash"
+    "flash",
+    "shake",
+    "beam"
    ],
    "sfx": [
     "shankh",
@@ -1712,7 +1739,8 @@
    "mode": "B",
    "fx": [
     "rise",
-    "rays"
+    "rays",
+    "beam"
    ],
    "sfx": [
     "shimmer",
@@ -1853,7 +1881,8 @@
    "fx": [
     "rise",
     "rays",
-    "flash"
+    "flash",
+    "beam"
    ],
    "sfx": [
     "shankh",

@@ -81,7 +81,14 @@ const pct = (n) => `${n >= 0 ? "+" : ""}${n}%`;
 // Pronunciations: words Azure says wrong, spoken as an alias while the subtitles keep the real spelling.
 // Built-in defaults (Azure says "Cucu" as "chuchu"), plus a story's own in cast.json: "say": { "Word": "how to say it" }.
 const SAY = { Cucu: "Koo koo", ...(cast.say ?? {}) };
-const sayAs = (text) => Object.entries(SAY).reduce((t, [word, alias]) => t.replace(new RegExp(`\\b${word}\\b`, "g"), `<sub alias="${alias}">${word}</sub>`), text);
+// Whole-word match that works for Devanagari too: JS `\b` only knows ASCII letters, so `\bपार्वती\b` never matched.
+// A word edge = not next to a letter, combining mark (matras, virama, nukta) or digit.
+const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const sayAs = (text) =>
+  Object.entries(SAY).reduce(
+    (t, [word, alias]) => t.replace(new RegExp(`(?<![\\p{L}\\p{M}\\p{N}])${reEsc(word)}(?![\\p{L}\\p{M}\\p{N}])`, "gu"), `<sub alias="${alias}">${word}</sub>`),
+    text,
+  );
 // Azure reports an alias as its spoken words plus a stray '">Word' token; merge them back into the real word for the timings
 const unAlias = (words) => {
   const out = [];

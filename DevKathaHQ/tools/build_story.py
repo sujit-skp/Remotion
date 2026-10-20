@@ -13,6 +13,8 @@ Reads (story folder):
                                    slot = left-low, right-low, left-high, right-high, top, bottom (auto until images are checked)
                      NARRATOR: <exact narration>          (any SPEAKER: line, one or more)
                      IMG: <scene description>             {key} = full lock string, [key] = Hindi name only
+                     VID: <gentle motion>                 optional: this scene is animated (Veo 3.1 Lite, 8 s) after its
+                                                          image; give 50–60 % of the scenes a VID line (see docs/WORKFLOW.md)
 Writes (story folder):
   story-refined.txt   the narration, section by section
   script.txt          voiceover script for tools/cast.mjs (## Scene N + SPEAKER: lines)
@@ -34,6 +36,12 @@ SUFFIX = ("high-quality stylized 3D cinematic CGI, clearly computer-generated, n
           "Exact correct number of arms as stated, anatomically perfect symmetrical hands. No text, lettering, captions or "
           "watermarks of any kind. No border, no black bars, no frame, pure full-bleed edge-to-edge. A single full-bleed frame, "
           "not a grid or multi-panel layout. {aspect} composition. No zoom. Still image only.")
+# The Video: prompt the Flow extension sends right after attaching the scene's image (8 s, Veo 3.1 Lite).
+# Motion stays minimal so the clip matches the still and the film's calm katha pace.
+VIDEO = ("Animate the attached image (the scene image you just created) into one 8-second video with the Google Veo 3.1 Lite "
+         "model, 16:9 widescreen. Keep the exact same frame, characters, faces, costumes, colours, lighting and composition "
+         "as the image; locked camera, no zoom, no pan, no cuts, no new characters or objects. Very minimal, gentle motion "
+         "only, no fast or hard action: {motion}. Slow, smooth, natural movement throughout. No text or captions, no speech.")
 def parse_characters(path: Path):
     chars = {}
     for block in re.split(r"^## ", path.read_text(encoding="utf-8"), flags=re.M)[1:]:
@@ -70,7 +78,7 @@ def parse_scenes(path: Path):
             sections.append({"name": name, "mood": a.get("mood", "calm")})
         elif l.startswith("=="):
             parts = [x.strip() for x in l[2:].split("|")]
-            cur = {"n": int(parts[0]), "mode": parts[1], "angle": parts[2], "lines": [], "img": "",
+            cur = {"n": int(parts[0]), "mode": parts[1], "angle": parts[2], "lines": [], "img": "", "vid": "",
                    "fx": [], "sfx": [], "cards": [], "title": False, "section": len(sections) - 1}
             for x in parts[3:]:
                 if x == "title":
@@ -81,6 +89,8 @@ def parse_scenes(path: Path):
             scenes.append(cur)
         elif l.startswith("IMG:"):
             cur["img"] = l[4:].strip()
+        elif l.startswith("VID:"):
+            cur["vid"] = l[4:].strip().rstrip(".")
         else:
             m = re.match(r"^([A-Z][A-Z_]*)\s*(?:\(([^)]+)\))?\s*:\s*(.+)$", l)
             if not m:
@@ -184,13 +194,29 @@ def main():
               f"soft even lighting with a gentle rim light, no props other than those in the description, no other characters. "
               + SUFFIX.format(aspect="16:9 widescreen"), ""]
     P += ["", "SCENE PROMPTS", ""]
+    nv = sum(bool(s["vid"]) for s in scenes)
+    P += [f"Animated scenes (Video: prompt, 8 s Veo 3.1 Lite): {nv} / {len(scenes)} ({round(100 * nv / len(scenes))} %), "
+          f"about {nv * 10} Flow credits", ""]
+    if not 0.5 <= nv / len(scenes) <= 0.6:
+        print(f"note: {nv}/{len(scenes)} scenes animated ({round(100 * nv / len(scenes))} %); the target is 50–60 %")
     for s in scenes:
-        P += [f"Scene {s['n']}", f"Image: {image_prompt(s, chars)}", ""]
+        P += [f"Scene {s['n']}", f"Image: {image_prompt(s, chars)}"]
+        if s["vid"]:
+            P.append(f"Video: {VIDEO.format(motion=expand(s['vid'], chars))}")
+        P.append("")
     P += ["", "COMMUNITY POST PROMPTS (1:1)", ""]
     for i, c in enumerate(meta.get("community", "").split(" || "), 1):
         if c.strip():
             fake = {"img": c.strip(), "angle": "locked low three-quarter monumental angle", "mode": "B"}
             P += [f"Post {i}", f"Image: {image_prompt(fake, chars, aspect='1:1 square')}", ""]
+    # The THUMBNAIL PROMPTS section is written by Claude at package time (user, 2026-10-20: thumbnail prompts go at
+    # the end of prompts.txt, no separate file). It is not generated here, so keep it across rebuilds.
+    old = story / "prompts.txt"
+    if old.exists():
+        prev = old.read_text(encoding="utf-8").split("\n")
+        at = next((i for i, l in enumerate(prev) if l.startswith("THUMBNAIL PROMPTS")), None)
+        if at is not None:
+            P += [""] + prev[at:]
     (story / "prompts.txt").write_text("\n".join(P), encoding="utf-8")
 
     # scenes.json

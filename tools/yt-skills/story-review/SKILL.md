@@ -22,7 +22,7 @@ Tools live in `tools/yt-skills/` under the repo root (`Remotion/`). Run them wit
 - The user's story file, untouched.
 - The channel's voice file: `tools/yt-skills/voices/bazinga-reality.md` (exp_vids),
   `cucu-adventures.md` (CucuAdventures) or `dev-katha-hq.md` (DevKathaHQ).
-- The project's `CLAUDE.md` (and `DevKathaHQ/WORKFLOW.md`): their story rules win over this skill.
+- The project's `CLAUDE.md` (and `DevKathaHQ/docs/WORKFLOW.md`): their story rules win over this skill.
 - `tools/yt-skills/yt-script/SKILL.md` and `hooks.json` (the 21 formulas + their rules).
 
 ## 2. Score the original (out of 100)

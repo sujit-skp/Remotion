@@ -4,6 +4,8 @@ import { Katha, kathaDuration } from "./Katha/Katha";
 import { FPS } from "./Katha/timeline";
 import { shivVish } from "./stories/shivvish";
 import { MahakalSong, MAHAKAL_DURATION_FRAMES } from "./stories/mahakal";
+import { Thumbnail } from "./Katha/Thumbnail";
+import { SHIVVISH_THUMBS } from "./stories/shivvish-thumbs";
 
 const STORIES = [shivVish];
 
@@ -20,6 +22,9 @@ export const RemotionRoot: React.FC = () => (
         height={1080}
         defaultProps={{ story: s }}
       />
+    ))}
+    {SHIVVISH_THUMBS.map((t) => (
+      <Composition key={t.id} id={t.id} component={Thumbnail} durationInFrames={1} fps={FPS} width={1920} height={1080} defaultProps={t.props} />
     ))}
     <Composition
       id="Mahakal-Song"

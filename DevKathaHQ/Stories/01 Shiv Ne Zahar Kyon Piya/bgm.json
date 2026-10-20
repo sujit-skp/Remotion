@@ -1,0 +1,17 @@
+{
+  "lufs": -24,
+  "tracks": {
+    "cello": "bgm/cello bgm.mp3",
+    "temple": "bgm/temple-calm-instrumental.mp3",
+    "krishna": "bgm/hindu-krishna-music-429048.mp3",
+    "standoff": "bgm/Standoff - Density & Time.mp3"
+  },
+  "moods": {
+    "mystery": "cello",
+    "calm": "temple",
+    "bhakti": "krishna",
+    "tension": "standoff",
+    "sorrow": "cello",
+    "divine": "cello"
+  }
+}
