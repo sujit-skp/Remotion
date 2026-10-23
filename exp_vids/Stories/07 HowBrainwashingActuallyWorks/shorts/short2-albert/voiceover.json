@@ -1,0 +1,336 @@
+{
+ "engine": "eleven",
+ "text": "A baby is shown a white rat, and he reaches out to touch it. But every time he does, a steel bar is struck right behind his head. The bang makes him scream. After a few tries, the rat alone makes him cry. Then a rabbit. A dog. A fur coat. Even a Santa Claus mask. And he left the hospital before anyone could undo it.",
+ "words": [
+  {
+   "word": "A",
+   "start": 0,
+   "end": 0.104
+  },
+  {
+   "word": "baby",
+   "start": 0.221,
+   "end": 0.511
+  },
+  {
+   "word": "is",
+   "start": 0.557,
+   "end": 0.639
+  },
+  {
+   "word": "shown",
+   "start": 0.673,
+   "end": 0.871
+  },
+  {
+   "word": "a",
+   "start": 0.906,
+   "end": 0.929
+  },
+  {
+   "word": "white",
+   "start": 0.975,
+   "end": 1.173
+  },
+  {
+   "word": "rat,",
+   "start": 1.219,
+   "end": 1.672
+  },
+  {
+   "word": "and",
+   "start": 1.997,
+   "end": 2.148
+  },
+  {
+   "word": "he",
+   "start": 2.194,
+   "end": 2.252
+  },
+  {
+   "word": "reaches",
+   "start": 2.334,
+   "end": 2.659
+  },
+  {
+   "word": "out",
+   "start": 2.705,
+   "end": 2.856
+  },
+  {
+   "word": "to",
+   "start": 2.891,
+   "end": 2.949
+  },
+  {
+   "word": "touch",
+   "start": 3.019,
+   "end": 3.262
+  },
+  {
+   "word": "it.",
+   "start": 3.309,
+   "end": 3.529
+  },
+  {
+   "word": "But",
+   "start": 3.855,
+   "end": 4.04
+  },
+  {
+   "word": "every",
+   "start": 4.098,
+   "end": 4.331
+  },
+  {
+   "word": "time",
+   "start": 4.377,
+   "end": 4.598
+  },
+  {
+   "word": "he",
+   "start": 4.632,
+   "end": 4.69
+  },
+  {
+   "word": "does,",
+   "start": 4.76,
+   "end": 5.143
+  },
+  {
+   "word": "a",
+   "start": 5.178,
+   "end": 5.213
+  },
+  {
+   "word": "steel",
+   "start": 5.422,
+   "end": 5.747
+  },
+  {
+   "word": "bar",
+   "start": 5.817,
+   "end": 6.002
+  },
+  {
+   "word": "is",
+   "start": 6.06,
+   "end": 6.118
+  },
+  {
+   "word": "struck",
+   "start": 6.142,
+   "end": 6.397
+  },
+  {
+   "word": "right",
+   "start": 6.513,
+   "end": 6.734
+  },
+  {
+   "word": "behind",
+   "start": 6.78,
+   "end": 7.024
+  },
+  {
+   "word": "his",
+   "start": 7.07,
+   "end": 7.152
+  },
+  {
+   "word": "head.",
+   "start": 7.198,
+   "end": 7.605
+  },
+  {
+   "word": "The",
+   "start": 8.301,
+   "end": 8.44
+  },
+  {
+   "word": "bang",
+   "start": 8.557,
+   "end": 8.847
+  },
+  {
+   "word": "makes",
+   "start": 8.916,
+   "end": 9.102
+  },
+  {
+   "word": "him",
+   "start": 9.137,
+   "end": 9.23
+  },
+  {
+   "word": "scream.",
+   "start": 9.3,
+   "end": 9.938
+  },
+  {
+   "word": "After",
+   "start": 10.263,
+   "end": 10.588
+  },
+  {
+   "word": "a",
+   "start": 10.658,
+   "end": 10.693
+  },
+  {
+   "word": "few",
+   "start": 10.762,
+   "end": 10.937
+  },
+  {
+   "word": "tries,",
+   "start": 10.983,
+   "end": 11.482
+  },
+  {
+   "word": "the",
+   "start": 11.517,
+   "end": 11.598
+  },
+  {
+   "word": "rat",
+   "start": 11.68,
+   "end": 11.877
+  },
+  {
+   "word": "alone",
+   "start": 11.923,
+   "end": 12.202
+  },
+  {
+   "word": "makes",
+   "start": 12.249,
+   "end": 12.434
+  },
+  {
+   "word": "him",
+   "start": 12.469,
+   "end": 12.562
+  },
+  {
+   "word": "cry.",
+   "start": 12.62,
+   "end": 13.166
+  },
+  {
+   "word": "Then",
+   "start": 13.491,
+   "end": 13.665
+  },
+  {
+   "word": "a",
+   "start": 13.711,
+   "end": 13.746
+  },
+  {
+   "word": "rabbit.",
+   "start": 13.827,
+   "end": 14.327
+  },
+  {
+   "word": "A",
+   "start": 14.536,
+   "end": 14.617
+  },
+  {
+   "word": "dog.",
+   "start": 14.698,
+   "end": 15.267
+  },
+  {
+   "word": "A",
+   "start": 15.546,
+   "end": 15.627
+  },
+  {
+   "word": "fur",
+   "start": 15.709,
+   "end": 15.883
+  },
+  {
+   "word": "coat.",
+   "start": 15.964,
+   "end": 16.452
+  },
+  {
+   "word": "Even",
+   "start": 16.777,
+   "end": 17.02
+  },
+  {
+   "word": "a",
+   "start": 17.055,
+   "end": 17.079
+  },
+  {
+   "word": "Santa",
+   "start": 17.16,
+   "end": 17.438
+  },
+  {
+   "word": "Claus",
+   "start": 17.485,
+   "end": 17.752
+  },
+  {
+   "word": "mask.",
+   "start": 17.822,
+   "end": 18.298
+  },
+  {
+   "word": "And",
+   "start": 18.623,
+   "end": 18.774
+  },
+  {
+   "word": "he",
+   "start": 18.82,
+   "end": 18.866
+  },
+  {
+   "word": "left",
+   "start": 18.925,
+   "end": 19.11
+  },
+  {
+   "word": "the",
+   "start": 19.145,
+   "end": 19.215
+  },
+  {
+   "word": "hospital",
+   "start": 19.273,
+   "end": 19.749
+  },
+  {
+   "word": "before",
+   "start": 19.807,
+   "end": 20.062
+  },
+  {
+   "word": "anyone",
+   "start": 20.097,
+   "end": 20.376
+  },
+  {
+   "word": "could",
+   "start": 20.411,
+   "end": 20.562
+  },
+  {
+   "word": "undo",
+   "start": 20.608,
+   "end": 20.887
+  },
+  {
+   "word": "it.",
+   "start": 20.956,
+   "end": 21.409
+  }
+ ]
+}

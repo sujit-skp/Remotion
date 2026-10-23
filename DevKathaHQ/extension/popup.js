@@ -1,7 +1,7 @@
 // Populate dynamic active story info
 chrome.storage.local.get(['devkatha_active_story'], (res) => {
   if (res.devkatha_active_story) {
-    const title = res.devkatha_active_story.title || "01 Shiv Ne Zahar Kyon Piya";
+    const title = res.devkatha_active_story.title || "(no story loaded)";
     const chars = res.devkatha_active_story.characters?.length || 0;
     const scenes = res.devkatha_active_story.scenes?.length || 0;
 

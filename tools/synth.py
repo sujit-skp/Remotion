@@ -292,6 +292,90 @@ def s_heartbeat(L, bpm=64):
     return reverb(pan(out, 0), 0.6, 0.15)
 
 
+def s_shutter(L):
+    # mechanical camera shutter: mirror slap + first curtain click, (gap) second curtain click, sometimes a short
+    # film-advance whirr. Each seed (--variants) gets its own gap, click tone, thunk weight and whirr.
+    gap = rng.uniform(0.035, 0.11)
+    tone = rng.uniform(2600, 5200)
+    thunk = rng.uniform(0.25, 0.8)
+    whirr = rng.random() < 0.5
+    ln = 0.25 + gap + (0.32 if whirr else 0)
+    out = np.zeros(int(ln * SR))
+
+    def clack(at, g, f):
+        tt = t(0.035)
+        c = np.sin(2 * np.pi * f * tt) * env_ad(len(tt), 0.0002, 0.004) * 0.6
+        c += noise(len(tt)) * env_ad(len(tt), 0.0001, rng.uniform(0.003, 0.007))
+        body = np.sin(2 * np.pi * rng.uniform(140, 260) * tt) * env_ad(len(tt), 0.0005, 0.012) * thunk
+        i = int(at * SR)
+        out[i : i + len(tt)] += (c + body) * g
+
+    clack(0.01, 1.0, tone)
+    clack(0.01 + gap, rng.uniform(0.6, 0.9), tone * rng.uniform(0.8, 1.15))
+    if whirr:
+        n = int(0.28 * SR)
+        tt = np.arange(n) / SR
+        buzz = np.sign(np.sin(2 * np.pi * rng.uniform(55, 90) * tt)) * 0.15 + noise(n) * 0.25
+        buzz *= np.minimum(1, tt / 0.02) * np.minimum(1, (0.28 - tt) / 0.06) * 0.35
+        i = int((0.06 + gap) * SR)
+        out[i : i + n] += buzz[: len(out) - i]
+    return reverb(pan(out, rng.uniform(-0.15, 0.15)), 0.3, 0.08)
+
+
+def s_marker(L):
+    # felt-tip marker drawing a ring or underline: 2–4 squeaky strokes of band-passed friction noise.
+    # Each seed its own stroke count, speed, pitch and pressure.
+    strokes = int(rng.integers(2, 5))
+    ln = L or rng.uniform(0.6, 1.1)
+    out = np.zeros(int(ln * SR))
+    pos = 0.0
+    for _ in range(strokes):
+        d = rng.uniform(0.12, 0.3)
+        n = int(d * SR)
+        if int(pos * SR) + n > len(out):
+            break
+        tt = np.arange(n) / SR
+        x = moving_band(noise(n), np.linspace(rng.uniform(2200, 3200), rng.uniform(3200, 4800), n), 0.5)
+        squeak = np.sin(2 * np.pi * np.cumsum(np.full(n, rng.uniform(1800, 2600)) * (1 + 0.04 * np.sin(2 * np.pi * 9 * tt))) / SR) * 0.15
+        envl = np.sin(np.pi * np.clip(tt / d, 0, 1)) ** 0.6 * rng.uniform(0.7, 1.0)
+        i = int(pos * SR)
+        out[i : i + n] += (x + squeak) * envl
+        pos += d + rng.uniform(0.02, 0.08)
+    return reverb(pan(out, rng.uniform(-0.2, 0.2)), 0.3, 0.06)
+
+
+def s_zap(L):
+    # electric zap / spark: crackling buzz that drops in pitch, with random arcs. Each seed its own pitch, length, grit.
+    ln = L or rng.uniform(0.35, 0.7)
+    n = int(ln * SR)
+    tt = np.arange(n) / SR
+    f = rng.uniform(90, 160) * (1 + rng.uniform(0.5, 1.5) * np.exp(-tt / 0.05))
+    buzz = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.4
+    crackle = noise(n) * (rng.random(n) < rng.uniform(0.02, 0.06)) * 1.5
+    hiss = moving_band(noise(n), np.full(n, rng.uniform(3000, 6000)), 1.2) * 0.4
+    envl = np.minimum(1, tt / 0.003) * np.exp(-tt / (ln * 0.45))
+    return reverb(pan((buzz + crackle + hiss) * envl, rng.uniform(-0.2, 0.2)), 0.3, 0.1)
+
+
+def s_steps(L):
+    # 3–5 soft footsteps on a hard floor (heel + toe). Each seed its own pace, weight and floor colour.
+    ln = L or 1.6
+    out = np.zeros(int(ln * SR))
+    pace = rng.uniform(0.32, 0.5)
+    tone = rng.uniform(90, 160)
+    k = 0.03
+    while k < ln - 0.2:
+        for off, g in ((0, 1.0), (rng.uniform(0.04, 0.07), 0.55)):
+            tt = t(0.12)
+            hit = np.sin(2 * np.pi * tone * tt) * env_ad(len(tt), 0.001, 0.025)
+            hit += moving_band(noise(len(tt)), np.full(len(tt), rng.uniform(900, 1800)), 1.0) * env_ad(len(tt), 0.0005, 0.012) * 0.6
+            i = int((k + off) * SR)
+            j = min(len(out), i + len(tt))
+            out[i:j] += hit[: j - i] * g * rng.uniform(0.75, 1.0)
+        k += pace * rng.uniform(0.92, 1.08)
+    return reverb(pan(out, rng.uniform(-0.3, 0.3)), 0.4, 0.1)
+
+
 def s_tick(L):
     L = L or 2
     out = np.zeros(int(L * SR))
@@ -1357,6 +1441,10 @@ SOUNDS = {
     "pop": (lambda L: s_pop(L), "01-ui-motion", -30.5, "bubbly pop for pop-ins"),
     "pop-small": (lambda L: s_pop(L, small=True), "01-ui-motion", -30.0, "small, higher pop"),
     "click": (s_click, "01-ui-motion", -35.0, "short UI click"),
+    "marker": (s_marker, "01-ui-motion", -28.0, "felt-tip marker strokes (ring / underline)"),
+    "zap": (s_zap, "03-impacts-tension", -24.0, "electric zap / spark, crackling buzz"),
+    "steps": (s_steps, "06-everyday-objects", -28.0, "soft footsteps on a hard floor (length)"),
+    "shutter": (s_shutter, "06-everyday-objects", -24.0, "mechanical camera shutter (each variant its own gap/tone, some with film advance)"),
     "whoosh": (lambda L: s_whoosh(L), "01-ui-motion", -23.5, "camera move / fast slide (length)"),
     "whoosh-soft": (lambda L: s_whoosh(L, soft=True), "01-ui-motion", -30.0, "gentle long whoosh (length)"),
     "swipe": (s_swipe, "01-ui-motion", -24.5, "very short swipe for slides"),

@@ -1,0 +1,52 @@
+# Story 07 skits for tools/dialogue.mjs (voices chosen at the voiceover step; gaps 50-100 ms)
+@ETHAN <voice-tbd>
+@BRAIN <voice-tbd>
+
+# SKIT 1
+ETHAN: [wry humor] Why are we scared of a cotton ball? It doesn't even have legs.
+BRAIN: [urgent] Look at it, Ethan! It's white! It's fluffy! It's ninety percent rat!
+ETHAN: [wry humor] And the guy in the Santa beard?
+BRAIN: [urgent] That's not Santa. That's a rat in a holiday costume. Evacuate the mattress!
+
+# SKIT 2
+BRAIN: [urgent] Ethan, put the pen down! Two weeks ago you only said the bus in Ohio was sometimes late!
+ETHAN: [wry humor] Relax. I'm just being polite so he gives us another plum.
+BRAIN: [urgent] You've written forty pages blaming the Ohio bus service for world hunger!
+ETHAN: [wry humor] The plum was really good. And if I take it back now, I'll look inconsistent.
+
+# SKIT 3
+BRAIN: [wry humor] Day nine. The tape says you are calm, you are calm, you are calm.
+ETHAN: [wry humor] Am I calm?
+BRAIN: [urgent] No! I've heard it four thousand times and now I'm furious at the word calm!
+ETHAN: [wry humor] Unplug it.
+BRAIN: [playful] Unplugging it. That felt calm.
+
+# SKIT 4
+ETHAN: [wry humor] That line is two inches long. I can measure it.
+BRAIN: [urgent] Put the ruler down. Seven people said it's ten feet.
+ETHAN: [wry humor] They're wrong.
+BRAIN: [urgent] They're the tribe, Ethan. The tribe is never wrong. The ruler is wrong. Break the ruler.
+
+# SKIT 5
+ETHAN: [wry humor] Should we stop? The man's gone quiet.
+BRAIN: [playful] Don't worry. I've handed the steering wheel to the guy in the grey coat.
+ETHAN: [wry humor] Why him?
+BRAIN: [playful] He has a clipboard. Nobody with a clipboard has ever been wrong.
+
+# SKIT 6
+ETHAN: [wry humor] They're four-dollar sunglasses.
+BRAIN: [confident] We are no longer Kevin. We are The Sunglasses.
+ETHAN: [wry humor] My name is Ethan.
+BRAIN: [confident] The Sunglasses do not have names. The Sunglasses have a schedule.
+
+# SKIT 7
+ETHAN: [wry humor] It's half past midnight. There's no spaceship.
+BRAIN: [playful] Correct. Because we saved the galaxy by sitting here.
+ETHAN: [wry humor] We gave away the car.
+BRAIN: [urgent] Exactly! Which is why this has to be true. Clap for the galaxy, Ethan.
+
+# SKIT 8
+ETHAN: [wry humor] How long have you been pecking that key?
+BRAIN: [wry humor] He's been at it since 1953. You've been at that screen since 11 p.m.
+ETHAN: [wry humor] Fair. One more scroll.
+BRAIN: [playful] That's exactly what the pigeon said.

@@ -1,0 +1,396 @@
+{
+ "engine": "eleven",
+ "text": "A man sits at a machine with thirty switches. Every time the stranger next door gets an answer wrong, he has to give him a shock, a little stronger each time. At 300 volts, the stranger pounds on the wall. Then he goes silent. The man wants to stop, but a calm voice behind him says, please continue. So he keeps going, all the way to 450. But the stranger was an actor. The real experiment was him.",
+ "words": [
+  {
+   "word": "A",
+   "start": 0,
+   "end": 0.104
+  },
+  {
+   "word": "man",
+   "start": 0.186,
+   "end": 0.36
+  },
+  {
+   "word": "sits",
+   "start": 0.43,
+   "end": 0.627
+  },
+  {
+   "word": "at",
+   "start": 0.662,
+   "end": 0.72
+  },
+  {
+   "word": "a",
+   "start": 0.755,
+   "end": 0.778
+  },
+  {
+   "word": "machine",
+   "start": 0.824,
+   "end": 1.126
+  },
+  {
+   "word": "with",
+   "start": 1.161,
+   "end": 1.289
+  },
+  {
+   "word": "thirty",
+   "start": 1.324,
+   "end": 1.567
+  },
+  {
+   "word": "switches.",
+   "start": 1.614,
+   "end": 2.194
+  },
+  {
+   "word": "Every",
+   "start": 2.705,
+   "end": 2.949
+  },
+  {
+   "word": "time",
+   "start": 2.995,
+   "end": 3.204
+  },
+  {
+   "word": "the",
+   "start": 3.239,
+   "end": 3.309
+  },
+  {
+   "word": "stranger",
+   "start": 3.344,
+   "end": 3.68
+  },
+  {
+   "word": "next",
+   "start": 3.762,
+   "end": 3.947
+  },
+  {
+   "word": "door",
+   "start": 3.982,
+   "end": 4.156
+  },
+  {
+   "word": "gets",
+   "start": 4.214,
+   "end": 4.365
+  },
+  {
+   "word": "an",
+   "start": 4.4,
+   "end": 4.458
+  },
+  {
+   "word": "answer",
+   "start": 4.505,
+   "end": 4.748
+  },
+  {
+   "word": "wrong,",
+   "start": 4.795,
+   "end": 5.213
+  },
+  {
+   "word": "he",
+   "start": 5.457,
+   "end": 5.538
+  },
+  {
+   "word": "has",
+   "start": 5.619,
+   "end": 5.77
+  },
+  {
+   "word": "to",
+   "start": 5.828,
+   "end": 5.875
+  },
+  {
+   "word": "give",
+   "start": 5.933,
+   "end": 6.072
+  },
+  {
+   "word": "him",
+   "start": 6.095,
+   "end": 6.177
+  },
+  {
+   "word": "a",
+   "start": 6.223,
+   "end": 6.246
+  },
+  {
+   "word": "shock,",
+   "start": 6.327,
+   "end": 6.885
+  },
+  {
+   "word": "a",
+   "start": 7.163,
+   "end": 7.245
+  },
+  {
+   "word": "little",
+   "start": 7.314,
+   "end": 7.546
+  },
+  {
+   "word": "stronger",
+   "start": 7.57,
+   "end": 7.964
+  },
+  {
+   "word": "each",
+   "start": 8.011,
+   "end": 8.173
+  },
+  {
+   "word": "time.",
+   "start": 8.22,
+   "end": 8.673
+  },
+  {
+   "word": "At",
+   "start": 9.114,
+   "end": 9.276
+  },
+  {
+   "word": "300",
+   "start": 9.334,
+   "end": 9.81
+  },
+  {
+   "word": "volts,",
+   "start": 9.868,
+   "end": 10.182
+  },
+  {
+   "word": "the",
+   "start": 10.205,
+   "end": 10.286
+  },
+  {
+   "word": "stranger",
+   "start": 10.321,
+   "end": 10.67
+  },
+  {
+   "word": "pounds",
+   "start": 10.739,
+   "end": 11.006
+  },
+  {
+   "word": "on",
+   "start": 11.041,
+   "end": 11.111
+  },
+  {
+   "word": "the",
+   "start": 11.146,
+   "end": 11.215
+  },
+  {
+   "word": "wall.",
+   "start": 11.25,
+   "end": 11.68
+  },
+  {
+   "word": "Then",
+   "start": 11.958,
+   "end": 12.121
+  },
+  {
+   "word": "he",
+   "start": 12.156,
+   "end": 12.202
+  },
+  {
+   "word": "goes",
+   "start": 12.249,
+   "end": 12.411
+  },
+  {
+   "word": "silent.",
+   "start": 12.446,
+   "end": 12.969
+  },
+  {
+   "word": "The",
+   "start": 13.352,
+   "end": 13.468
+  },
+  {
+   "word": "man",
+   "start": 13.514,
+   "end": 13.642
+  },
+  {
+   "word": "wants",
+   "start": 13.7,
+   "end": 13.874
+  },
+  {
+   "word": "to",
+   "start": 13.898,
+   "end": 13.956
+  },
+  {
+   "word": "stop,",
+   "start": 14.002,
+   "end": 14.362
+  },
+  {
+   "word": "but",
+   "start": 14.385,
+   "end": 14.49
+  },
+  {
+   "word": "a",
+   "start": 14.524,
+   "end": 14.548
+  },
+  {
+   "word": "calm",
+   "start": 14.606,
+   "end": 14.861
+  },
+  {
+   "word": "voice",
+   "start": 14.919,
+   "end": 15.14
+  },
+  {
+   "word": "behind",
+   "start": 15.186,
+   "end": 15.453
+  },
+  {
+   "word": "him",
+   "start": 15.5,
+   "end": 15.581
+  },
+  {
+   "word": "says,",
+   "start": 15.627,
+   "end": 16.011
+  },
+  {
+   "word": "please",
+   "start": 16.452,
+   "end": 16.707
+  },
+  {
+   "word": "continue.",
+   "start": 16.754,
+   "end": 17.357
+  },
+  {
+   "word": "So",
+   "start": 17.74,
+   "end": 17.88
+  },
+  {
+   "word": "he",
+   "start": 17.949,
+   "end": 18.007
+  },
+  {
+   "word": "keeps",
+   "start": 18.065,
+   "end": 18.286
+  },
+  {
+   "word": "going,",
+   "start": 18.333,
+   "end": 18.82
+  },
+  {
+   "word": "all",
+   "start": 19.064,
+   "end": 19.319
+  },
+  {
+   "word": "the",
+   "start": 19.366,
+   "end": 19.435
+  },
+  {
+   "word": "way",
+   "start": 19.482,
+   "end": 19.586
+  },
+  {
+   "word": "to",
+   "start": 19.633,
+   "end": 19.679
+  },
+  {
+   "word": "450.",
+   "start": 19.737,
+   "end": 20.771
+  },
+  {
+   "word": "But",
+   "start": 21.154,
+   "end": 21.305
+  },
+  {
+   "word": "the",
+   "start": 21.34,
+   "end": 21.409
+  },
+  {
+   "word": "stranger",
+   "start": 21.467,
+   "end": 21.908
+  },
+  {
+   "word": "was",
+   "start": 21.978,
+   "end": 22.106
+  },
+  {
+   "word": "an",
+   "start": 22.164,
+   "end": 22.233
+  },
+  {
+   "word": "actor.",
+   "start": 22.315,
+   "end": 22.884
+  },
+  {
+   "word": "The",
+   "start": 23.162,
+   "end": 23.278
+  },
+  {
+   "word": "real",
+   "start": 23.371,
+   "end": 23.615
+  },
+  {
+   "word": "experiment",
+   "start": 23.673,
+   "end": 24.242
+  },
+  {
+   "word": "was",
+   "start": 24.288,
+   "end": 24.428
+  },
+  {
+   "word": "him.",
+   "start": 24.509,
+   "end": 25.171
+  }
+ ]
+}

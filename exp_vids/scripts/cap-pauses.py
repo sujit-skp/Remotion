@@ -40,6 +40,29 @@ def add(x, y):
     global t
     if y > x:
         segs.append((x, y)); t += y - x
+# Azure sometimes reports a word (often the last of a sentence) with zero length; its sound then sits in the "gap"
+# after it and would be cut. Give such words their real end: where the audio actually falls silent (RMS < -42 dBFS
+# for 80 ms), never past the next word. (Story 07: "since", "thought", "prisons", "wrong", "eyes" were clipped.)
+import array
+_s = array.array("h", pcm[: len(pcm) - len(pcm) % 2]) if sw == 2 else None
+def _rms(t0, dur):
+    if _s is None: return 1.0
+    i0 = int(t0 * sr) * ch; i1 = min(len(_s), int((t0 + dur) * sr) * ch)
+    if i1 <= i0: return 0.0
+    seg = _s[i0:i1]
+    return (sum(v * v for v in seg) / len(seg)) ** 0.5 / 32768
+w = [dict(x) for x in w]
+for i, x in enumerate(w):
+    # only when the next word starts later: words sharing one start time ("a single thought") are left alone,
+    # the last of the run gets the real end (repairing the others would duplicate ~20 ms of audio)
+    nxt = w[i + 1]["start"] if i + 1 < len(w) else total
+    if x["end"] - x["start"] < 0.03 and nxt - x["start"] > 0.05:
+        limit = nxt - 0.02
+        t_ = x["start"] + 0.12
+        quiet = 10 ** (-42 / 20)
+        while t_ < limit and not (_rms(t_, 0.08) < quiet):
+            t_ += 0.01
+        x["end"] = round(min(limit, t_ + 0.03), 3)
 add(0.0, w[0]["start"])
 for i, x in enumerate(w):
     st = t

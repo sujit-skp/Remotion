@@ -1,0 +1,40 @@
+# BGM zones for Story 07 (scripts/build-bgm.py). One line per zone change: <spoken phrase> | <mood>
+# mood = drone (openers, archive photos) · pulse (explanations) · cello (dark reveals) · none (silence)
+# The phrase is found in voiceover.json (first match after the previous zone). Skits are always silent.
+You'd never be brainwashed | drone
+It starts with a bell | pulse
+In September 1924, the Neva | cello
+Keep that in your pocket | pulse
+Then, at around eleven months | cello
+Five days later came | pulse
+And the same trick works for hate | cello
+That's backdoor one | pulse
+In September 1950, a journalist | drone
+During the Korean War | drone
+People wanted to know | pulse
+Lifton found a third step | cello
+So did it work | pulse
+In April 1953, CIA Director | drone
+MKUltra was run by | cello
+At McGill University | pulse
+Dr Ewen Cameron ran | cello
+Here's the lesson MKUltra | pulse
+So far, every story has needed | drone
+In 1951, at Swarthmore | pulse
+In 1961, a young Yale | drone
+Thirty switches | cello
+Then Milgram changed the setup | pulse
+In August 1971 | drone
+Within days it went bad | cello
+For decades this was told | pulse
+In 1954, a woman in the suburbs | drone
+Midnight came | none
+Around a quarter to five | cello
+Festinger's book opens | pulse
+In 1978, members of a group | cello
+But the most widespread | drone
+Remember the Wire | pulse
+So here's the honest answer | drone
+Which means you've just had | pulse
+Pavlov's dogs. Little Albert | cello
+Now you know where yours are | pulse

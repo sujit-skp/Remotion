@@ -13,6 +13,7 @@
 //                 spoken with that delivery and the tag itself is not read.
 // --out, --file and --ssml are relative to the folder you run from (or absolute); --out has no extension.
 // Eleven options: --voice <id>  --model (default eleven_multilingual_v2)  --format (default mp3_44100_128)
+//   --key-var <name>: which .env key to use (default ELEVENLABS_API_KEY; the paid Creator plan is ELEVENLABS_API_KEY2)
 //                 --stability 0-1 (0.5)  --style 0-1 (0.3)  --speed 0.7-1.2 (1)
 
 import fs from "node:fs";
@@ -191,7 +192,7 @@ const eleven = async (text) => {
   const api = async (url, init = {}) => {
     const res = await fetch(`https://api.elevenlabs.io${url}`, {
       ...init,
-      headers: { "xi-api-key": env("ELEVENLABS_API_KEY"), "content-type": "application/json", ...init.headers },
+      headers: { "xi-api-key": env(opt("key-var", "ELEVENLABS_API_KEY")), "content-type": "application/json", ...init.headers },
     });
     if (!res.ok) throw new Error(`${res.status} ${await res.text()}`);
     return res.json();

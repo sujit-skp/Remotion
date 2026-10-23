@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:01,567
+A man sits at a machine with thirty
+
+2
+00:00:01,614 --> 00:00:02,194
+switches.
+
+3
+00:00:02,705 --> 00:00:04,458
+Every time the stranger next door gets an
+
+4
+00:00:04,505 --> 00:00:06,246
+answer wrong, he has to give him a
+
+5
+00:00:06,327 --> 00:00:08,673
+shock, a little stronger each time.
+
+6
+00:00:09,114 --> 00:00:11,215
+At 300 volts, the stranger pounds on the
+
+7
+00:00:11,250 --> 00:00:11,680
+wall.
+
+8
+00:00:11,958 --> 00:00:12,969
+Then he goes silent.
+
+9
+00:00:13,352 --> 00:00:14,861
+The man wants to stop, but a calm
+
+10
+00:00:14,919 --> 00:00:17,357
+voice behind him says, please continue.
+
+11
+00:00:17,740 --> 00:00:19,679
+So he keeps going, all the way to
+
+12
+00:00:19,737 --> 00:00:20,771
+450.
+
+13
+00:00:21,154 --> 00:00:22,884
+But the stranger was an actor.
+
+14
+00:00:23,162 --> 00:00:25,171
+The real experiment was him.

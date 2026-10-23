@@ -1,0 +1,3271 @@
+1
+00:00:00,071 --> 00:00:01,417
+You'd never be brainwashed.
+
+2
+00:00:01,617 --> 00:00:08,053
+But in 1961, 26 of 40 ordinary men shocked a stranger at 450
+
+3
+00:00:08,054 --> 00:00:08,697
+volts.
+
+4
+00:00:08,897 --> 00:00:09,672
+How?
+
+5
+00:00:09,872 --> 00:00:11,993
+And would you stop before 450?
+
+6
+00:00:12,193 --> 00:00:13,510
+The shocks were fake.
+
+7
+00:00:13,710 --> 00:00:16,344
+The man in the next room was an actor.
+
+8
+00:00:16,391 --> 00:00:18,933
+But the men flipping the switches didn't know that.
+
+9
+00:00:19,133 --> 00:00:23,454
+Eight years earlier, the CIA had approved a secret program to answer
+
+10
+00:00:23,455 --> 00:00:24,879
+a darker question.
+
+11
+00:00:25,079 --> 00:00:28,572
+Could a human mind be wiped clean and written again?
+
+12
+00:00:28,772 --> 00:00:29,914
+They tried drugs.
+
+13
+00:00:30,114 --> 00:00:31,296
+They tried shocks.
+
+14
+00:00:31,496 --> 00:00:34,557
+They tried tapes that played the same sentence for weeks.
+
+15
+00:00:34,757 --> 00:00:35,998
+It mostly failed.
+
+16
+00:00:36,198 --> 00:00:41,117
+What worked was much smaller, much quieter, and it works on you.
+
+17
+00:00:41,317 --> 00:00:45,221
+Over seventy years, from a dog lab in Russia to a basement
+
+18
+00:00:45,222 --> 00:00:50,634
+at Stanford, scientists kept finding the same four backdoors into the human
+
+19
+00:00:50,635 --> 00:00:51,104
+brain.
+
+20
+00:00:51,304 --> 00:00:52,119
+The Wire.
+
+21
+00:00:52,319 --> 00:00:53,338
+The Wipe.
+
+22
+00:00:53,461 --> 00:00:54,563
+The Tribe.
+
+23
+00:00:54,687 --> 00:00:56,686
+And the Small Yes.
+
+24
+00:00:56,886 --> 00:01:00,721
+By the end, you'll know all four, you'll know who used them,
+
+25
+00:01:00,721 --> 00:01:03,146
+and you'll have a three-step way to shut each one.
+
+26
+00:01:03,476 --> 00:01:04,793
+It starts with a bell.
+
+27
+00:01:05,123 --> 00:01:07,757
+Well, actually, a metronome.
+
+28
+00:01:08,087 --> 00:01:13,781
+In 1904, Ivan Pavlov won the Nobel Prize for his work on digestion.
+
+29
+00:01:14,111 --> 00:01:18,110
+But in his lab in St Petersburg, he had noticed something odd.
+
+30
+00:01:18,440 --> 00:01:21,565
+His dogs started drooling before the food arrived.
+
+31
+00:01:21,895 --> 00:01:23,350
+At the sound of footsteps.
+
+32
+00:01:23,592 --> 00:01:24,964
+At the rattle of a bowl.
+
+33
+00:01:25,289 --> 00:01:27,996
+At the sight of the assistant who usually fed them.
+
+34
+00:01:28,326 --> 00:01:29,631
+Here's why that matters.
+
+35
+00:01:29,961 --> 00:01:32,165
+Drooling isn't a choice.
+
+36
+00:01:32,451 --> 00:01:34,492
+A dog can't decide to salivate.
+
+37
+00:01:34,819 --> 00:01:37,798
+It's a reflex, wired deep below thought.
+
+38
+00:01:38,128 --> 00:01:39,822
+So Pavlov tested it.
+
+39
+00:01:40,058 --> 00:01:45,516
+He paired a neutral sound, like a ticking metronome, with food, again
+
+40
+00:01:45,564 --> 00:01:46,316
+and again.
+
+41
+00:01:46,646 --> 00:01:49,450
+Soon the tick alone made the dog drool.
+
+42
+00:01:49,772 --> 00:01:54,323
+The brain had soldered a new wire, from a meaningless sound straight
+
+43
+00:01:54,324 --> 00:01:55,840
+into a body reflex.
+
+44
+00:01:56,170 --> 00:01:59,352
+Whoever controls the signal now controls the reaction.
+
+45
+00:01:59,682 --> 00:02:03,822
+Twenty years later, a disaster handed Pavlov a second clue.
+
+46
+00:02:04,152 --> 00:02:08,473
+In September 1924, the Neva River flooded Leningrad.
+
+47
+00:02:08,803 --> 00:02:11,883
+Water poured into the lab where his dogs were kept in their
+
+48
+00:02:11,884 --> 00:02:12,527
+cages.
+
+49
+00:02:12,857 --> 00:02:15,431
+Lab workers pulled them out alive.
+
+50
+00:02:15,523 --> 00:02:19,752
+But when Pavlov tested some of those dogs afterward, the habits they
+
+51
+00:02:19,753 --> 00:02:21,867
+had learned over months were gone.
+
+52
+00:02:22,197 --> 00:02:26,441
+Pavlov's explanation was that a nervous system pushed past its limit shuts
+
+53
+00:02:26,442 --> 00:02:28,156
+down to protect itself.
+
+54
+00:02:28,238 --> 00:02:30,440
+He called it transmarginal inhibition.
+
+55
+00:02:30,770 --> 00:02:35,643
+Decades later, a British psychiatrist named William Sargant argued this was the
+
+56
+00:02:35,644 --> 00:02:38,034
+first half of brainwashing.
+
+57
+00:02:38,034 --> 00:02:41,942
+Overload the nervous system, and its old wiring loosens.
+
+58
+00:02:42,272 --> 00:02:43,824
+Keep that in your pocket.
+
+59
+00:02:44,013 --> 00:02:46,600
+Overload, then rewire.
+
+60
+00:02:46,790 --> 00:02:51,260
+Because across the ocean, someone had already tried the rewiring part on
+
+61
+00:02:51,260 --> 00:02:52,295
+a human baby.
+
+62
+00:02:52,625 --> 00:02:57,155
+In 1920, at Johns Hopkins University, the psychologist John B.
+
+63
+00:02:57,155 --> 00:02:59,359
+Watson asked a dark question.
+
+64
+00:02:59,689 --> 00:03:03,158
+If a dog can be wired to drool, can a person be
+
+65
+00:03:03,159 --> 00:03:04,383
+wired to fear?
+
+66
+00:03:04,713 --> 00:03:08,994
+He and his graduate student Rosalie Rayner brought in a calm, healthy
+
+67
+00:03:08,994 --> 00:03:10,736
+baby they called Albert B.
+
+68
+00:03:10,737 --> 00:03:13,042
+History calls him Little Albert.
+
+69
+00:03:13,372 --> 00:03:15,532
+First they showed him things.
+
+70
+00:03:15,862 --> 00:03:16,874
+A white rat.
+
+71
+00:03:17,204 --> 00:03:17,939
+A rabbit.
+
+72
+00:03:18,269 --> 00:03:19,142
+A dog.
+
+73
+00:03:19,472 --> 00:03:20,252
+A monkey.
+
+74
+00:03:20,582 --> 00:03:21,500
+Masks.
+
+75
+00:03:21,830 --> 00:03:22,750
+Cotton wool.
+
+76
+00:03:23,080 --> 00:03:24,776
+Albert wasn't afraid of any of it.
+
+77
+00:03:25,099 --> 00:03:27,120
+He reached for the rat like it was a toy.
+
+78
+00:03:27,450 --> 00:03:31,219
+Then, at around eleven months old, the experiment began.
+
+79
+00:03:31,549 --> 00:03:35,594
+Each time Albert reached for the rat, Watson struck a steel bar
+
+80
+00:03:35,595 --> 00:03:37,754
+with a hammer, right behind his head.
+
+81
+00:03:38,084 --> 00:03:39,308
+Why a loud noise?
+
+82
+00:03:39,638 --> 00:03:44,251
+Watson believed babies are born afraid of just two things: sudden loud
+
+83
+00:03:44,251 --> 00:03:45,760
+sounds, and falling.
+
+84
+00:03:46,090 --> 00:03:50,410
+He paired the rat with the noise seven times, across two sessions
+
+85
+00:03:50,411 --> 00:03:51,423
+a week apart.
+
+86
+00:03:51,753 --> 00:03:53,997
+Then he showed Albert the rat on its own.
+
+87
+00:03:54,327 --> 00:03:55,185
+No noise.
+
+88
+00:03:55,515 --> 00:03:59,759
+Albert cried, rolled over, and crawled away so fast they had to
+
+89
+00:03:59,759 --> 00:04:02,004
+catch him before he reached the edge of the table.
+
+90
+00:04:02,334 --> 00:04:06,992
+Inside his head, the brain had done exactly what Pavlov's dogs did.
+
+91
+00:04:07,087 --> 00:04:11,509
+It soldered a wire from white fur straight to terror.
+
+92
+00:04:11,839 --> 00:04:14,939
+Five days later came the part that matters for every piece of
+
+93
+00:04:14,940 --> 00:04:15,791
+propaganda since.
+
+94
+00:04:16,121 --> 00:04:18,143
+Watson showed Albert a rabbit.
+
+95
+00:04:18,473 --> 00:04:19,713
+Albert cried.
+
+96
+00:04:19,991 --> 00:04:20,864
+A dog.
+
+97
+00:04:21,140 --> 00:04:22,151
+He cried.
+
+98
+00:04:22,336 --> 00:04:23,622
+A sealskin coat.
+
+99
+00:04:23,952 --> 00:04:24,917
+Cotton wool.
+
+100
+00:04:25,247 --> 00:04:29,293
+And finally, Watson himself, wearing a Santa Claus mask.
+
+101
+00:04:29,623 --> 00:04:33,245
+Watson's own report shows Albert crawling away from it.
+
+102
+00:04:33,340 --> 00:04:37,811
+The caption says: now he fears even Santa Claus.
+
+103
+00:04:38,141 --> 00:04:41,543
+Psychologists call this stimulus generalization.
+
+104
+00:04:41,680 --> 00:04:44,899
+A fear learned under stress doesn't stay narrow.
+
+105
+00:04:44,991 --> 00:04:48,026
+It spreads to anything that looks a bit like it.
+
+106
+00:04:48,548 --> 00:04:50,131
+Why are we scared of a cotton ball?
+
+107
+00:04:50,173 --> 00:04:51,589
+It doesn't even have legs.
+
+108
+00:04:51,716 --> 00:04:52,531
+Look at it, Ethan!
+
+109
+00:04:52,605 --> 00:04:53,382
+It's white!
+
+110
+00:04:53,420 --> 00:04:54,307
+It's fluffy!
+
+111
+00:04:54,308 --> 00:04:55,753
+It's ninety percent rat!
+
+112
+00:04:55,918 --> 00:04:58,375
+And the guy in the Santa beard?
+
+113
+00:04:58,540 --> 00:04:59,651
+That's not Santa.
+
+114
+00:04:59,763 --> 00:05:01,687
+That's a rat in a holiday costume.
+
+115
+00:05:02,095 --> 00:05:03,503
+Evacuate the mattress!
+
+116
+00:05:04,025 --> 00:05:05,358
+It's funny in a cartoon.
+
+117
+00:05:05,634 --> 00:05:08,437
+It's less funny when you hear what happened next.
+
+118
+00:05:08,767 --> 00:05:13,042
+Albert left the hospital before Watson ever tried to undo the fear.
+
+119
+00:05:13,319 --> 00:05:15,571
+Nobody knows for certain what became of it.
+
+120
+00:05:15,901 --> 00:05:19,532
+That same year, Watson was forced out of Johns Hopkins after an
+
+121
+00:05:19,532 --> 00:05:20,798
+affair with Rayner.
+
+122
+00:05:21,044 --> 00:05:24,145
+So where did he take his discovery that feelings could be wired
+
+123
+00:05:24,145 --> 00:05:25,124
+from the outside?
+
+124
+00:05:25,454 --> 00:05:26,301
+Advertising.
+
+125
+00:05:26,631 --> 00:05:29,389
+Watson was never short on confidence.
+
+126
+00:05:29,710 --> 00:05:32,837
+He later wrote that if you gave him a dozen healthy infants,
+
+127
+00:05:32,838 --> 00:05:36,147
+he could train any one of them to become anything.
+
+128
+00:05:36,477 --> 00:05:40,522
+A doctor, a lawyer, an artist, even a thief.
+
+129
+00:05:40,852 --> 00:05:43,401
+He admitted he was going beyond his facts.
+
+130
+00:05:43,708 --> 00:05:46,434
+He said so in the very next sentence.
+
+131
+00:05:46,764 --> 00:05:47,457
+He joined the J.
+
+132
+00:05:47,458 --> 00:05:51,253
+Walter Thompson agency, and within a few years he was a vice
+
+133
+00:05:51,254 --> 00:05:51,866
+president.
+
+134
+00:05:52,196 --> 00:05:53,667
+His idea was simple.
+
+135
+00:05:53,805 --> 00:05:56,287
+Stop selling soap with facts.
+
+136
+00:05:56,517 --> 00:05:58,172
+Sell it with feelings.
+
+137
+00:05:58,502 --> 00:06:04,201
+Pair the product with fear, with love, with status, until people reach
+
+138
+00:06:04,202 --> 00:06:05,582
+for it without thinking.
+
+139
+00:06:05,912 --> 00:06:07,933
+And the same trick works for hate.
+
+140
+00:06:08,263 --> 00:06:13,919
+In 1940, a Nazi propaganda film cut images of Jewish people together with
+
+141
+00:06:13,920 --> 00:06:15,207
+swarming rats.
+
+142
+00:06:15,537 --> 00:06:19,719
+Pair a group with disgust often enough, and people feel the disgust
+
+143
+00:06:19,720 --> 00:06:21,513
+before they've had a single thought.
+
+144
+00:06:21,843 --> 00:06:23,190
+That's backdoor one.
+
+145
+00:06:23,231 --> 00:06:24,210
+The Wire.
+
+146
+00:06:24,495 --> 00:06:27,925
+But a wire can make you fear something, or crave something.
+
+147
+00:06:28,129 --> 00:06:31,271
+It can't make a loyal soldier turn against his own country and
+
+148
+00:06:31,272 --> 00:06:32,578
+thank his captors for it.
+
+149
+00:06:32,908 --> 00:06:36,341
+For that, the world needed a new word.
+
+150
+00:06:36,671 --> 00:06:38,929
+And it arrived in 1950.
+
+151
+00:06:39,259 --> 00:06:43,993
+In September 1950, a journalist named Edward Hunter, who had worked for American
+
+152
+00:06:43,994 --> 00:06:47,666
+intelligence in the Second World War, published a story in the Miami
+
+153
+00:06:47,666 --> 00:06:48,197
+News.
+
+154
+00:06:48,527 --> 00:06:52,338
+It was about how China's new government was reshaping how its own
+
+155
+00:06:52,339 --> 00:06:53,326
+people thought.
+
+156
+00:06:53,656 --> 00:06:57,231
+And it used a word nobody in English had printed before.
+
+157
+00:06:57,561 --> 00:06:58,526
+Brainwashing.
+
+158
+00:06:58,856 --> 00:07:04,886
+Hunter made it sound like dark magic: drugs, hypnosis, a person turned
+
+159
+00:07:04,887 --> 00:07:06,587
+into a robot overnight.
+
+160
+00:07:06,917 --> 00:07:08,617
+The word stuck.
+
+161
+00:07:08,756 --> 00:07:10,731
+Then a war made it famous.
+
+162
+00:07:11,061 --> 00:07:15,510
+During the Korean War, thousands of American soldiers were captured and marched
+
+163
+00:07:15,510 --> 00:07:18,040
+north to prison camps near the Yalu River.
+
+164
+00:07:18,370 --> 00:07:23,565
+When the war ended in 1953, what came back shocked America.
+
+165
+00:07:23,895 --> 00:07:27,405
+Captured airmen had confessed on the radio to dropping germ bombs on
+
+166
+00:07:27,405 --> 00:07:28,139
+Korea.
+
+167
+00:07:28,344 --> 00:07:32,547
+Many prisoners had signed peace petitions and written for camp newspapers praising
+
+168
+00:07:32,548 --> 00:07:33,404
+their captors.
+
+169
+00:07:33,734 --> 00:07:37,273
+And twenty-one American prisoners refused to come home at all.
+
+170
+00:07:37,603 --> 00:07:40,707
+People wanted to know how tough soldiers had been flipped.
+
+171
+00:07:41,037 --> 00:07:43,297
+Most of them had no broken bones.
+
+172
+00:07:43,580 --> 00:07:46,120
+So the military sent experts to find out.
+
+173
+00:07:46,450 --> 00:07:51,736
+A young psychologist, Edgar Schein, interviewed returning prisoners on the ship home.
+
+174
+00:07:52,066 --> 00:07:58,410
+A military psychiatrist, Robert Jay Lifton, interviewed people released from Chinese prisons.
+
+175
+00:07:58,740 --> 00:08:00,208
+They found no magic drug.
+
+176
+00:08:00,538 --> 00:08:01,598
+No hypnosis.
+
+177
+00:08:01,928 --> 00:08:05,274
+What they found was a method, and it works in any room,
+
+178
+00:08:05,479 --> 00:08:06,620
+without leaving a mark.
+
+179
+00:08:06,950 --> 00:08:09,820
+The camps called it the Lenient Policy.
+
+180
+00:08:10,150 --> 00:08:12,456
+Step one was to break the group.
+
+181
+00:08:12,786 --> 00:08:17,199
+Prisoners who stick together protect each other's sense of what's real.
+
+182
+00:08:17,529 --> 00:08:21,483
+So the camps took the officers and sergeants away and put them
+
+183
+00:08:21,483 --> 00:08:22,769
+in separate camps.
+
+184
+00:08:23,099 --> 00:08:26,225
+Then they made sure nobody could trust anybody.
+
+185
+00:08:26,409 --> 00:08:29,949
+A guard might call Ethan in for a long, friendly chat about
+
+186
+00:08:29,949 --> 00:08:33,075
+nothing, then send him back with a cigarette in his hand.
+
+187
+00:08:33,405 --> 00:08:35,158
+Ethan hadn't said a word.
+
+188
+00:08:35,201 --> 00:08:38,343
+But to the men in his hut, it looked like he'd informed
+
+189
+00:08:38,344 --> 00:08:38,955
+on someone.
+
+190
+00:08:39,037 --> 00:08:42,262
+Informers were real, and nobody knew who they were.
+
+191
+00:08:42,592 --> 00:08:45,946
+Within weeks, every prisoner was alone in a crowd.
+
+192
+00:08:46,178 --> 00:08:48,063
+That's backdoor three.
+
+193
+00:08:48,155 --> 00:08:49,258
+The Tribe.
+
+194
+00:08:49,588 --> 00:08:52,483
+Take away the group, and a person will look for a new
+
+195
+00:08:52,484 --> 00:08:52,852
+one.
+
+196
+00:08:53,182 --> 00:08:58,405
+Then came hours of lectures and study groups, day after day, cold
+
+197
+00:08:58,406 --> 00:08:59,394
+and hungry.
+
+198
+00:08:59,582 --> 00:09:00,852
+And then the clever part.
+
+199
+00:09:01,182 --> 00:09:04,853
+A crude interrogator puts a gun to Ethan's head and says, sign
+
+200
+00:09:04,854 --> 00:09:07,141
+this paper saying your country is evil.
+
+201
+00:09:07,471 --> 00:09:08,666
+Ethan might sign.
+
+202
+00:09:08,996 --> 00:09:13,455
+But afterwards he'll think, I only signed because they forced me.
+
+203
+00:09:13,456 --> 00:09:15,110
+His mind stays his own.
+
+204
+00:09:15,440 --> 00:09:17,764
+So the instructors didn't ask for anything big.
+
+205
+00:09:18,094 --> 00:09:20,052
+They asked for something tiny and true.
+
+206
+00:09:20,382 --> 00:09:21,935
+Is America perfect?
+
+207
+00:09:22,217 --> 00:09:23,439
+No country is, right?
+
+208
+00:09:23,769 --> 00:09:26,310
+There's unemployment sometimes.
+
+209
+00:09:26,451 --> 00:09:27,674
+There's some crime.
+
+210
+00:09:28,004 --> 00:09:29,291
+It sounds harmless.
+
+211
+00:09:29,567 --> 00:09:31,406
+Every country has problems.
+
+212
+00:09:31,589 --> 00:09:32,923
+So Ethan agrees.
+
+213
+00:09:33,253 --> 00:09:35,990
+Then: would you write those down?
+
+214
+00:09:35,990 --> 00:09:37,338
+Just a short list, for your study group.
+
+215
+00:09:37,583 --> 00:09:39,664
+Then: would you read it out to them?
+
+216
+00:09:39,994 --> 00:09:44,638
+Then: would you write a short essay about it, maybe for the
+
+217
+00:09:44,638 --> 00:09:45,281
+camp newspaper?
+
+218
+00:09:45,281 --> 00:09:46,798
+Sometimes there was a prize.
+
+219
+00:09:46,982 --> 00:09:48,177
+A few cigarettes.
+
+220
+00:09:48,408 --> 00:09:49,051
+Some fruit.
+
+221
+00:09:49,381 --> 00:09:51,770
+Each step is only a little bigger than the last.
+
+222
+00:09:51,770 --> 00:09:53,794
+That's backdoor four.
+
+223
+00:09:54,025 --> 00:09:55,173
+The Small Yes.
+
+224
+00:09:55,503 --> 00:09:58,073
+And here's why the prize is tiny on purpose.
+
+225
+00:09:58,319 --> 00:10:02,074
+Ethan can't tell himself, I did it for a big reward.
+
+226
+00:10:02,115 --> 00:10:03,950
+Or, they forced me.
+
+227
+00:10:04,033 --> 00:10:05,828
+So his brain needs another reason.
+
+228
+00:10:06,158 --> 00:10:09,358
+And the easiest reason is: maybe I meant it.
+
+229
+00:10:09,688 --> 00:10:13,779
+Psychologists call that discomfort cognitive dissonance.
+
+230
+00:10:13,780 --> 00:10:17,319
+When what you do and what you believe don't match, the brain
+
+231
+00:10:17,320 --> 00:10:19,297
+quietly edits the belief.
+
+232
+00:10:19,853 --> 00:10:21,186
+Ethan, put the pen down!
+
+233
+00:10:21,631 --> 00:10:24,297
+Two weeks ago you only said the bus in Ohio was sometimes
+
+234
+00:10:24,298 --> 00:10:24,742
+late!
+
+235
+00:10:24,880 --> 00:10:25,630
+Relax.
+
+236
+00:10:25,714 --> 00:10:28,337
+I'm just being polite so he gives us another plum.
+
+237
+00:10:28,478 --> 00:10:32,145
+You've written forty pages blaming the Ohio bus service for world hunger!
+
+238
+00:10:32,284 --> 00:10:33,701
+The plum was really good.
+
+239
+00:10:33,993 --> 00:10:36,951
+And if I take it back now, I'll look inconsistent.
+
+240
+00:10:37,483 --> 00:10:41,626
+Lifton found a third step in the Chinese prisons he studied: the
+
+241
+00:10:41,627 --> 00:10:42,455
+confession.
+
+242
+00:10:42,785 --> 00:10:46,967
+The prisoner had to confess his wrong thoughts again and again, to
+
+243
+00:10:46,968 --> 00:10:47,934
+the group.
+
+244
+00:10:47,980 --> 00:10:51,428
+And the group was told it would be judged by his progress,
+
+245
+00:10:51,474 --> 00:10:54,049
+so his cellmates pushed him for hours.
+
+246
+00:10:54,379 --> 00:10:56,868
+Now the pressure isn't coming from the guards.
+
+247
+00:10:56,869 --> 00:10:58,991
+It's coming from the only people he has left.
+
+248
+00:10:59,321 --> 00:11:04,262
+And the moment he finally gives in and confesses, the shouting stops.
+
+249
+00:11:04,592 --> 00:11:05,721
+They smile.
+
+250
+00:11:06,050 --> 00:11:07,320
+They welcome him back.
+
+251
+00:11:07,650 --> 00:11:11,188
+When the people causing your pain are also the only ones who
+
+252
+00:11:11,189 --> 00:11:14,500
+can end it, relief can feel a lot like love.
+
+253
+00:11:14,830 --> 00:11:18,186
+Lifton described it as a kind of death and rebirth.
+
+254
+00:11:18,516 --> 00:11:19,699
+So did it work?
+
+255
+00:11:19,945 --> 00:11:21,618
+Here's the part that surprised everyone.
+
+256
+00:11:21,948 --> 00:11:26,276
+Schein found that very few prisoners truly believed in communism when they
+
+257
+00:11:26,276 --> 00:11:26,889
+came home.
+
+258
+00:11:27,219 --> 00:11:31,501
+Most had collaborated in small ways to survive, and dropped it the
+
+259
+00:11:31,502 --> 00:11:32,818
+moment they were free.
+
+260
+00:11:33,148 --> 00:11:37,837
+Schein later described the process in three stages, borrowed from the psychologist
+
+261
+00:11:37,838 --> 00:11:38,480
+Kurt Lewin.
+
+262
+00:11:38,810 --> 00:11:43,591
+First, unfreeze a person's old beliefs by shaking their certainty and their
+
+263
+00:11:43,591 --> 00:11:44,280
+support.
+
+264
+00:11:44,602 --> 00:11:49,844
+Then, change them, step by step, with a new group around them.
+
+265
+00:11:49,936 --> 00:11:54,211
+Then, refreeze the new beliefs, by rewarding them every day.
+
+266
+00:11:54,541 --> 00:11:56,541
+The camps were good at the first two.
+
+267
+00:11:56,623 --> 00:11:59,193
+They couldn't do the third once the prisoners went home.
+
+268
+00:11:59,523 --> 00:12:02,050
+The method was great at getting people to go along.
+
+269
+00:12:02,050 --> 00:12:06,373
+It was bad at changing who they really were, unless it had
+
+270
+00:12:06,373 --> 00:12:08,120
+them for a very long time.
+
+271
+00:12:08,450 --> 00:12:12,448
+Even the twenty-one who stayed behind mostly didn't stay.
+
+272
+00:12:12,680 --> 00:12:16,035
+Over the following years, most of them came back to the United
+
+273
+00:12:16,036 --> 00:12:16,725
+States.
+
+274
+00:12:17,055 --> 00:12:19,169
+Which tells you something important.
+
+275
+00:12:19,170 --> 00:12:22,755
+The Tribe and the Small Yes are strongest while you're inside the
+
+276
+00:12:22,756 --> 00:12:23,629
+group.
+
+277
+00:12:23,768 --> 00:12:26,525
+Step outside, and they start to fade.
+
+278
+00:12:26,855 --> 00:12:29,959
+But that wasn't the story America heard.
+
+279
+00:12:30,289 --> 00:12:37,111
+In 1959, a novel called The Manchurian Candidate imagined a captured soldier brainwashed
+
+280
+00:12:37,112 --> 00:12:38,806
+into a sleeper assassin.
+
+281
+00:12:39,136 --> 00:12:42,242
+In 1962 it became a hit film.
+
+282
+00:12:42,572 --> 00:12:45,512
+The idea of a hidden switch in the brain that someone could
+
+283
+00:12:45,513 --> 00:12:49,008
+flip by remote control became one of the great fears of the
+
+284
+00:12:49,009 --> 00:12:49,789
+Cold War.
+
+285
+00:12:50,119 --> 00:12:52,608
+But the CIA didn't believe Schein and Lifton.
+
+286
+00:12:52,853 --> 00:12:55,506
+They were sure the communists had found a hidden switch in the
+
+287
+00:12:55,507 --> 00:12:57,224
+brain, something faster.
+
+288
+00:12:57,554 --> 00:13:02,840
+In April 1953, CIA Director Allen Dulles warned of a new kind of
+
+289
+00:13:02,841 --> 00:13:03,990
+brain warfare.
+
+290
+00:13:04,313 --> 00:13:08,863
+Days later, he approved a secret program to find that switch first.
+
+291
+00:13:09,193 --> 00:13:10,866
+They called it MKUltra.
+
+292
+00:13:11,196 --> 00:13:15,287
+MKUltra was run by a CIA chemist named Sidney Gottlieb.
+
+293
+00:13:15,517 --> 00:13:18,735
+Over the next decade it paid for more than a hundred projects
+
+294
+00:13:18,736 --> 00:13:24,712
+at universities, hospitals and even prisons, often through front organizations, so many
+
+295
+00:13:24,713 --> 00:13:27,149
+researchers never knew where the money came from.
+
+296
+00:13:27,479 --> 00:13:31,315
+They tested LSD, sometimes on people who had no idea they'd been
+
+297
+00:13:31,316 --> 00:13:31,805
+given it.
+
+298
+00:13:32,135 --> 00:13:37,513
+In 1953, a government scientist named Frank Olson was secretly dosed at a
+
+299
+00:13:37,514 --> 00:13:38,341
+work retreat.
+
+300
+00:13:38,671 --> 00:13:41,980
+Days later, he fell to his death from a hotel window in
+
+301
+00:13:41,981 --> 00:13:42,992
+New York.
+
+302
+00:13:43,084 --> 00:13:46,854
+His family wasn't told about the LSD for more than twenty years.
+
+303
+00:13:47,184 --> 00:13:50,326
+But the drugs didn't give anyone reliable control of another person.
+
+304
+00:13:50,656 --> 00:13:54,125
+So the program also looked at the other half of Pavlov's idea.
+
+305
+00:13:54,411 --> 00:13:55,471
+Not the wire.
+
+306
+00:13:55,716 --> 00:13:56,369
+The wipe.
+
+307
+00:13:56,699 --> 00:14:01,405
+At McGill University in Montreal, a psychologist named Donald Hebb ran a
+
+308
+00:14:01,405 --> 00:14:04,322
+study funded by Canada's defence research board.
+
+309
+00:14:04,652 --> 00:14:07,560
+He paid students twenty dollars a day to do nothing.
+
+310
+00:14:07,561 --> 00:14:09,459
+Lie on a bed in a small room.
+
+311
+00:14:09,541 --> 00:14:10,995
+Wear frosted goggles.
+
+312
+00:14:11,237 --> 00:14:13,177
+Put your arms in cardboard tubes.
+
+313
+00:14:13,419 --> 00:14:14,954
+Listen to the hum of a fan.
+
+314
+00:14:15,284 --> 00:14:17,404
+It sounds like the easiest job in the world.
+
+315
+00:14:17,734 --> 00:14:19,980
+Most students quit within two or three days.
+
+316
+00:14:20,310 --> 00:14:23,435
+With nothing coming in, their thinking got foggy.
+
+317
+00:14:23,712 --> 00:14:25,964
+Many saw things that weren't there.
+
+318
+00:14:26,294 --> 00:14:30,476
+And in one test, students who'd been isolated were more swayed by
+
+319
+00:14:30,477 --> 00:14:34,937
+a recording about ghosts and the supernatural than students who hadn't.
+
+320
+00:14:35,267 --> 00:14:38,042
+A starved brain grabs at whatever it's given.
+
+321
+00:14:38,368 --> 00:14:40,735
+That's the wipe, at its gentlest.
+
+322
+00:14:41,042 --> 00:14:43,122
+A doctor was trying the brutal version.
+
+323
+00:14:43,452 --> 00:14:49,005
+Dr Ewen Cameron ran the Allan Memorial Institute, a psychiatric hospital in
+
+324
+00:14:49,005 --> 00:14:51,640
+an old mansion on a hill in Montreal.
+
+325
+00:14:51,970 --> 00:14:55,168
+He was one of the most respected psychiatrists of his time.
+
+326
+00:14:55,498 --> 00:14:59,589
+Many of his patients came in for things like anxiety, or depression
+
+327
+00:14:59,590 --> 00:15:00,693
+after having a baby.
+
+328
+00:15:01,023 --> 00:15:04,246
+Cameron believed he could wipe a troubled mind clean and then write
+
+329
+00:15:04,246 --> 00:15:05,920
+a healthy one in its place.
+
+330
+00:15:06,043 --> 00:15:07,961
+He called the first part depatterning.
+
+331
+00:15:08,291 --> 00:15:11,829
+Patients were put into drug-induced sleep for days or weeks at a
+
+332
+00:15:11,830 --> 00:15:17,254
+time, and given electroconvulsive shocks far more often and more intensely than
+
+333
+00:15:17,255 --> 00:15:18,267
+the usual treatment.
+
+334
+00:15:18,597 --> 00:15:22,412
+Some came out unable to remember their own children, or whole years
+
+335
+00:15:22,413 --> 00:15:23,286
+of their lives.
+
+336
+00:15:23,616 --> 00:15:28,360
+One patient, Velma Orlikow, went to Cameron for depression after the birth
+
+337
+00:15:28,360 --> 00:15:29,324
+of her daughter.
+
+338
+00:15:29,555 --> 00:15:33,139
+She was given LSD and made to listen to recordings of her
+
+339
+00:15:33,140 --> 00:15:34,565
+own words for hours.
+
+340
+00:15:34,895 --> 00:15:38,387
+Years later, she became one of the patients who took the United
+
+341
+00:15:38,388 --> 00:15:39,814
+States government to court.
+
+342
+00:15:40,144 --> 00:15:41,572
+Then came part two.
+
+343
+00:15:41,776 --> 00:15:43,204
+Psychic driving.
+
+344
+00:15:43,409 --> 00:15:47,205
+Patients heard the same short recorded message, over and over, for up
+
+345
+00:15:47,205 --> 00:15:50,225
+to sixteen hours a day, sometimes for weeks.
+
+346
+00:15:50,555 --> 00:15:54,325
+Some wore football helmets with speakers built in, so they couldn't get
+
+347
+00:15:54,325 --> 00:15:55,474
+away from the voice.
+
+348
+00:15:55,804 --> 00:16:00,509
+From 1957, part of the money came from the CIA, through a front
+
+349
+00:16:00,510 --> 00:16:03,945
+called the Society for the Investigation of Human Ecology.
+
+350
+00:16:04,509 --> 00:16:05,176
+Day nine.
+
+351
+00:16:05,468 --> 00:16:09,509
+The tape says you are calm, you are calm, you are calm.
+
+352
+00:16:09,746 --> 00:16:10,537
+Am I calm?
+
+353
+00:16:10,703 --> 00:16:11,295
+No!
+
+354
+00:16:12,000 --> 00:16:15,222
+I've heard it four thousand times and now I'm furious at the
+
+355
+00:16:15,222 --> 00:16:15,999
+word calm!
+
+356
+00:16:16,134 --> 00:16:16,801
+Unplug it.
+
+357
+00:16:16,930 --> 00:16:17,622
+Unplugging it.
+
+358
+00:16:18,199 --> 00:16:19,160
+That felt calm.
+
+359
+00:16:19,672 --> 00:16:21,051
+So did it work?
+
+360
+00:16:21,097 --> 00:16:22,797
+The wipe, yes.
+
+361
+00:16:23,074 --> 00:16:25,189
+Cameron could destroy memories.
+
+362
+00:16:25,519 --> 00:16:27,181
+The rewrite, no.
+
+363
+00:16:27,511 --> 00:16:30,408
+Erasing a mind turned out to be possible.
+
+364
+00:16:30,638 --> 00:16:33,948
+Writing a new person into the empty space was not.
+
+365
+00:16:34,278 --> 00:16:40,441
+In 1973, with Watergate making headlines and questions starting, CIA director Richard Helms
+
+366
+00:16:40,441 --> 00:16:43,337
+ordered most of the MKUltra files destroyed.
+
+367
+00:16:43,667 --> 00:16:50,287
+In 1975, government investigations into the CIA's secret activities brought the first pieces
+
+368
+00:16:50,288 --> 00:16:53,596
+into the open, including what had happened to Frank Olson.
+
+369
+00:16:53,926 --> 00:17:00,702
+Then, in 1977, thousands of pages of old financial records turned up, stored
+
+370
+00:17:00,703 --> 00:17:01,690
+somewhere else.
+
+371
+00:17:02,020 --> 00:17:03,807
+That's how we know most of this.
+
+372
+00:17:04,137 --> 00:17:09,285
+In 1988, the US government settled a lawsuit with nine of Cameron's former
+
+373
+00:17:09,286 --> 00:17:10,067
+patients.
+
+374
+00:17:10,344 --> 00:17:13,652
+Canada later paid compensation to dozens more.
+
+375
+00:17:13,982 --> 00:17:17,002
+Here's the lesson MKUltra spent millions to learn.
+
+376
+00:17:17,332 --> 00:17:20,107
+You can't force a new mind into a person.
+
+377
+00:17:20,434 --> 00:17:23,167
+But you can get a person to build one themselves.
+
+378
+00:17:23,497 --> 00:17:25,802
+And you don't need a secret lab for that.
+
+379
+00:17:25,802 --> 00:17:29,520
+Sometimes all you need is a room full of people saying something
+
+380
+00:17:29,520 --> 00:17:30,586
+obviously wrong.
+
+381
+00:17:30,854 --> 00:17:34,240
+So far, every story has needed something extreme.
+
+382
+00:17:34,527 --> 00:17:35,425
+A war.
+
+383
+00:17:35,670 --> 00:17:36,976
+A secret lab.
+
+384
+00:17:37,099 --> 00:17:38,037
+A hospital.
+
+385
+00:17:38,364 --> 00:17:39,833
+The next one needs none of that.
+
+386
+00:17:40,163 --> 00:17:43,756
+Just a room full of strangers, and a very easy question.
+
+387
+00:17:44,086 --> 00:17:51,474
+In 1951, at Swarthmore College in Pennsylvania, a psychologist named Solomon Asch invited
+
+388
+00:17:51,474 --> 00:17:53,261
+students to a vision test.
+
+389
+00:17:53,591 --> 00:17:56,055
+The task was almost insultingly easy.
+
+390
+00:17:56,385 --> 00:17:57,192
+Here's a line.
+
+391
+00:17:57,522 --> 00:17:59,744
+Which of these three lines is the same length?
+
+392
+00:18:00,074 --> 00:18:03,290
+On their own, people almost never got it wrong.
+
+393
+00:18:03,620 --> 00:18:05,048
+But Ethan isn't alone.
+
+394
+00:18:05,252 --> 00:18:08,068
+Everyone else in the room is working with the experimenter.
+
+395
+00:18:08,150 --> 00:18:10,803
+And on certain rounds they've been told to give the same wrong
+
+396
+00:18:10,804 --> 00:18:14,148
+answer, out loud, one by one, before Ethan.
+
+397
+00:18:14,478 --> 00:18:14,891
+A.
+
+398
+00:18:15,221 --> 00:18:15,680
+A.
+
+399
+00:18:16,010 --> 00:18:16,055
+A.
+
+400
+00:18:16,148 --> 00:18:16,469
+A.
+
+401
+00:18:16,790 --> 00:18:16,837
+A.
+
+402
+00:18:16,884 --> 00:18:17,158
+A.
+
+403
+00:18:17,488 --> 00:18:19,162
+Now it's Ethan's turn.
+
+404
+00:18:19,447 --> 00:18:20,835
+His eyes say C.
+
+405
+00:18:20,998 --> 00:18:22,304
+The room says A.
+
+406
+00:18:22,634 --> 00:18:25,896
+On those rounds, people went along with the wrong answer about a
+
+407
+00:18:25,897 --> 00:18:27,323
+third of the time.
+
+408
+00:18:27,370 --> 00:18:30,587
+About three out of four went along at least once.
+
+409
+00:18:30,917 --> 00:18:33,552
+And about a quarter never gave in at all.
+
+410
+00:18:33,882 --> 00:18:35,214
+Asch kept tweaking it.
+
+411
+00:18:35,537 --> 00:18:39,904
+With just one actor giving the wrong answer, people hardly budged.
+
+412
+00:18:40,181 --> 00:18:43,904
+With three, the pressure was nearly as strong as with a whole
+
+413
+00:18:43,905 --> 00:18:44,594
+row of them.
+
+414
+00:18:44,924 --> 00:18:48,971
+And when people could write their answer down privately instead of saying
+
+415
+00:18:48,971 --> 00:18:51,888
+it out loud, the pressure dropped sharply.
+
+416
+00:18:52,218 --> 00:18:54,624
+So why would anyone deny something they can see?
+
+417
+00:18:54,954 --> 00:18:56,700
+Asch asked them afterwards.
+
+418
+00:18:56,977 --> 00:19:00,471
+A few said they had honestly seen it the group's way.
+
+419
+00:19:00,563 --> 00:19:03,643
+More said they'd started to doubt their own eyes.
+
+420
+00:19:03,735 --> 00:19:07,092
+And many said they knew the group was wrong, but didn't want
+
+421
+00:19:07,092 --> 00:19:08,056
+to stand out.
+
+422
+00:19:08,386 --> 00:19:13,764
+In 2005, at Emory University, Gregory Berns and his team ran a version
+
+423
+00:19:13,765 --> 00:19:16,017
+of this inside a brain scanner.
+
+424
+00:19:16,347 --> 00:19:19,447
+When people went along with the group, the scans showed changes in
+
+425
+00:19:19,448 --> 00:19:23,815
+areas involved in seeing and judging shapes, not just in the decision-making
+
+426
+00:19:23,816 --> 00:19:24,427
+areas.
+
+427
+00:19:24,757 --> 00:19:29,556
+That suggests the group may change what people actually see, not only
+
+428
+00:19:29,557 --> 00:19:31,156
+what they're willing to say.
+
+429
+00:19:31,486 --> 00:19:34,796
+And when people stood up for the right answer against the group,
+
+430
+00:19:34,842 --> 00:19:38,980
+the amygdala, a part of the brain tied to fear and emotion,
+
+431
+00:19:39,026 --> 00:19:40,588
+became more active.
+
+432
+00:19:40,865 --> 00:19:42,796
+Standing alone had a cost.
+
+433
+00:19:43,126 --> 00:19:47,354
+Other research found that being left out, even in a simple computer
+
+434
+00:19:47,355 --> 00:19:51,355
+game of catch, lights up a brain region tied to the distress
+
+435
+00:19:51,356 --> 00:19:52,458
+of physical pain.
+
+436
+00:19:52,788 --> 00:19:55,727
+For most of human history, being cast out of your group could
+
+437
+00:19:55,727 --> 00:19:56,541
+get you killed.
+
+438
+00:19:56,706 --> 00:19:58,747
+Your brain still treats it like a threat.
+
+439
+00:19:59,285 --> 00:20:01,493
+That line is two inches long.
+
+440
+00:20:01,494 --> 00:20:02,493
+I can measure it.
+
+441
+00:20:02,632 --> 00:20:03,632
+Put the ruler down.
+
+442
+00:20:04,446 --> 00:20:06,186
+Seven people said it's ten feet.
+
+443
+00:20:06,301 --> 00:20:06,843
+They're wrong.
+
+444
+00:20:06,996 --> 00:20:08,033
+They're the tribe, Ethan.
+
+445
+00:20:08,367 --> 00:20:09,699
+The tribe is never wrong.
+
+446
+00:20:09,995 --> 00:20:11,181
+The ruler is wrong.
+
+447
+00:20:11,811 --> 00:20:12,811
+Break the ruler.
+
+448
+00:20:13,313 --> 00:20:17,123
+But Asch found one thing that broke the spell almost completely.
+
+449
+00:20:17,453 --> 00:20:19,412
+One other person giving the right answer.
+
+450
+00:20:19,533 --> 00:20:20,513
+Just one ally.
+
+451
+00:20:20,843 --> 00:20:25,118
+With a single partner who saw what he saw, wrong answers dropped
+
+452
+00:20:25,119 --> 00:20:27,325
+to a small fraction of what they'd been.
+
+453
+00:20:27,655 --> 00:20:28,528
+Remember this one.
+
+454
+00:20:28,850 --> 00:20:29,999
+You'll need it later.
+
+455
+00:20:30,329 --> 00:20:33,062
+Asch showed that a group can bend what you say you see.
+
+456
+00:20:33,392 --> 00:20:36,821
+Ten years later, a young psychologist who had worked with him asked
+
+457
+00:20:36,821 --> 00:20:38,003
+something far more frightening.
+
+458
+00:20:38,333 --> 00:20:41,761
+What will a person do, just because someone in charge tells them
+
+459
+00:20:41,762 --> 00:20:42,046
+to?
+
+460
+00:20:42,376 --> 00:20:47,740
+In 1961, a young Yale psychologist named Stanley Milgram put an ad in
+
+461
+00:20:47,741 --> 00:20:49,011
+the local newspaper.
+
+462
+00:20:49,341 --> 00:20:51,361
+People needed for a study of memory.
+
+463
+00:20:51,644 --> 00:20:53,744
+Four dollars for one hour of your time.
+
+464
+00:20:54,074 --> 00:20:57,935
+Mailmen, teachers, salesmen, factory workers.
+
+465
+00:20:58,165 --> 00:21:00,050
+Ordinary men from New Haven.
+
+466
+00:21:00,380 --> 00:21:04,378
+Each one met a friendly middle-aged man, Mr Wallace, and they drew
+
+467
+00:21:04,379 --> 00:21:07,441
+slips of paper to see who'd be the teacher and who'd be
+
+468
+00:21:07,441 --> 00:21:08,094
+the learner.
+
+469
+00:21:08,424 --> 00:21:09,343
+It was rigged.
+
+470
+00:21:09,673 --> 00:21:13,259
+The volunteer was always the teacher.
+
+471
+00:21:13,259 --> 00:21:15,052
+Mr Wallace was an actor.
+
+472
+00:21:15,382 --> 00:21:18,581
+The learner was strapped into a chair in the next room with
+
+473
+00:21:18,581 --> 00:21:20,276
+an electrode on his wrist.
+
+474
+00:21:20,606 --> 00:21:22,770
+The teacher sat in front of a machine.
+
+475
+00:21:23,100 --> 00:21:27,875
+Thirty switches, from 15 volts up to 450, in steps of fifteen.
+
+476
+00:21:28,120 --> 00:21:32,609
+The labels went from slight shock, to danger, severe shock, and then
+
+477
+00:21:32,609 --> 00:21:34,078
+just three letters.
+
+478
+00:21:34,323 --> 00:21:35,630
+X, X, X.
+
+479
+00:21:35,960 --> 00:21:39,314
+To make it feel real, each teacher got a sample shock of
+
+480
+00:21:39,315 --> 00:21:40,925
+45 volts first.
+
+481
+00:21:41,255 --> 00:21:42,082
+It hurt.
+
+482
+00:21:42,412 --> 00:21:45,391
+Every time the learner got an answer wrong, the teacher had to
+
+483
+00:21:45,391 --> 00:21:48,207
+give a shock, one switch higher than the last.
+
+484
+00:21:48,537 --> 00:21:49,593
+Notice how it's built.
+
+485
+00:21:49,923 --> 00:21:51,669
+Fifteen volts is nothing.
+
+486
+00:21:51,670 --> 00:21:55,669
+And if 90 was okay, how can 105 be wrong?
+
+487
+00:21:55,999 --> 00:21:59,032
+There's never a clear line where yes turns into no.
+
+488
+00:21:59,362 --> 00:22:01,568
+That's the Small Yes again.
+
+489
+00:22:01,898 --> 00:22:04,426
+The same staircase the prison camps used.
+
+490
+00:22:04,756 --> 00:22:07,530
+At 300 volts, the learner pounded on the wall.
+
+491
+00:22:07,860 --> 00:22:10,391
+After 315, he went silent.
+
+492
+00:22:10,721 --> 00:22:11,782
+No more answers.
+
+493
+00:22:12,112 --> 00:22:16,770
+When teachers hesitated, the experimenter, a calm man in a grey lab
+
+494
+00:22:16,771 --> 00:22:21,147
+coat, used four set phrases, one after another.
+
+495
+00:22:21,477 --> 00:22:22,350
+Please continue.
+
+496
+00:22:22,680 --> 00:22:25,116
+The experiment requires that you continue.
+
+497
+00:22:25,446 --> 00:22:28,617
+It is absolutely essential that you continue.
+
+498
+00:22:28,848 --> 00:22:31,882
+You have no other choice, you must go on.
+
+499
+00:22:32,212 --> 00:22:36,901
+Many teachers sweated, trembled, argued, or laughed nervously.
+
+500
+00:22:37,085 --> 00:22:39,659
+Some begged him to check on the man next door.
+
+501
+00:22:39,989 --> 00:22:43,499
+Before the study, Milgram asked a group of psychiatrists to predict the
+
+502
+00:22:43,499 --> 00:22:44,029
+result.
+
+503
+00:22:44,359 --> 00:22:47,338
+They guessed only about one in a thousand people would go all
+
+504
+00:22:47,338 --> 00:22:47,869
+the way.
+
+505
+00:22:48,199 --> 00:22:51,600
+In fact, 26 of the 40 men went all the way to
+
+506
+00:22:51,601 --> 00:22:53,210
+450 volts.
+
+507
+00:22:53,540 --> 00:22:55,241
+Sixty-five percent.
+
+508
+00:22:55,571 --> 00:22:58,581
+And remember, no one was actually shocked.
+
+509
+00:22:58,911 --> 00:23:00,888
+Mr Wallace was fine.
+
+510
+00:23:01,449 --> 00:23:02,490
+Should we stop?
+
+511
+00:23:02,574 --> 00:23:03,781
+The man's gone quiet.
+
+512
+00:23:03,928 --> 00:23:04,620
+Don't worry.
+
+513
+00:23:04,736 --> 00:23:07,157
+I've handed the steering wheel to the guy in the grey coat.
+
+514
+00:23:07,324 --> 00:23:08,074
+Why him?
+
+515
+00:23:08,219 --> 00:23:09,257
+He has a clipboard.
+
+516
+00:23:09,757 --> 00:23:12,027
+Nobody with a clipboard has ever been wrong.
+
+517
+00:23:12,934 --> 00:23:15,324
+Milgram called it the agentic state.
+
+518
+00:23:15,599 --> 00:23:19,646
+Once you feel you're only carrying out someone else's plan, you stop
+
+519
+00:23:19,647 --> 00:23:21,531
+feeling responsible for the result.
+
+520
+00:23:21,861 --> 00:23:23,101
+It's his experiment.
+
+521
+00:23:23,333 --> 00:23:24,573
+His decision.
+
+522
+00:23:24,803 --> 00:23:26,367
+You're just the hands.
+
+523
+00:23:26,697 --> 00:23:30,901
+Then Milgram changed the setup, again and again, to see what made
+
+524
+00:23:30,901 --> 00:23:31,676
+people stop.
+
+525
+00:23:32,006 --> 00:23:35,582
+When the experimenter gave his orders by phone instead of in the
+
+526
+00:23:35,582 --> 00:23:39,253
+room, obedience fell to about one in five.
+
+527
+00:23:39,583 --> 00:23:43,489
+When the teacher had to press the learner's hand onto a shock
+
+528
+00:23:43,629 --> 00:23:45,513
+plate himself, it fell to thirty percent.
+
+529
+00:23:45,843 --> 00:23:49,289
+When he ran it with forty women instead of men, the result
+
+530
+00:23:49,290 --> 00:23:50,440
+was the same.
+
+531
+00:23:50,487 --> 00:23:52,095
+Sixty-five percent.
+
+532
+00:23:52,425 --> 00:23:55,411
+When he moved it out of Yale, to a shabby office in
+
+533
+00:23:55,412 --> 00:23:59,459
+the nearby town of Bridgeport, it still came out close to half.
+
+534
+00:23:59,789 --> 00:24:02,522
+And when two other teachers in the room refused to go on,
+
+535
+00:24:02,728 --> 00:24:04,727
+only about one in ten kept going.
+
+536
+00:24:05,057 --> 00:24:05,930
+There it is again.
+
+537
+00:24:06,260 --> 00:24:07,179
+The ally.
+
+538
+00:24:07,509 --> 00:24:09,578
+Asch's lone partner.
+
+539
+00:24:09,579 --> 00:24:11,141
+Milgram's two rebels.
+
+540
+00:24:11,471 --> 00:24:16,665
+Researchers still argue about Milgram's methods, and some volunteers didn't fully believe
+
+541
+00:24:16,666 --> 00:24:17,217
+the setup.
+
+542
+00:24:17,547 --> 00:24:22,970
+But in 2009, a psychologist named Jerry Burger repeated it up to 150
+
+543
+00:24:22,971 --> 00:24:26,695
+volts, the point where the learner first cries out to stop.
+
+544
+00:24:27,025 --> 00:24:30,104
+Seventy percent of his volunteers were ready to keep going.
+
+545
+00:24:30,434 --> 00:24:33,413
+Obey a person in a lab coat, one small step at a
+
+546
+00:24:33,413 --> 00:24:34,146
+time.
+
+547
+00:24:34,230 --> 00:24:37,577
+That's how ordinary men did something they believed could kill.
+
+548
+00:24:37,907 --> 00:24:41,334
+But what happens when nobody gives orders at all, and people are
+
+549
+00:24:41,334 --> 00:24:42,722
+just handed a role to play?
+
+550
+00:24:43,052 --> 00:24:47,662
+In August 1971, a newspaper in California ran a small ad.
+
+551
+00:24:47,992 --> 00:24:52,321
+Male college students needed for a psychological study of prison life.
+
+552
+00:24:52,414 --> 00:24:54,155
+Fifteen dollars a day.
+
+553
+00:24:54,485 --> 00:24:57,518
+The psychologist behind it was Philip Zimbardo.
+
+554
+00:24:57,848 --> 00:25:02,031
+He picked two dozen healthy young men and split them into guards
+
+555
+00:25:02,032 --> 00:25:04,054
+and prisoners by the flip of a coin.
+
+556
+00:25:04,384 --> 00:25:07,935
+The prisoners were arrested at home by real Palo Alto police, in
+
+557
+00:25:07,935 --> 00:25:08,955
+front of their neighbors.
+
+558
+00:25:09,285 --> 00:25:12,639
+In the basement of the psychology building, they were stripped of their
+
+559
+00:25:12,640 --> 00:25:13,191
+names.
+
+560
+00:25:13,521 --> 00:25:17,245
+Each got a smock with a number, a stocking cap, and a
+
+561
+00:25:17,246 --> 00:25:18,716
+chain around one ankle.
+
+562
+00:25:19,046 --> 00:25:24,693
+The guards got khaki uniforms, wooden batons, and mirrored sunglasses, so no
+
+563
+00:25:24,693 --> 00:25:25,973
+one could see their eyes.
+
+564
+00:25:26,303 --> 00:25:28,302
+The study was planned for two weeks.
+
+565
+00:25:28,506 --> 00:25:30,097
+Within days it went bad.
+
+566
+00:25:30,427 --> 00:25:33,919
+Guards woke prisoners in the night for head counts, made them do
+
+567
+00:25:33,920 --> 00:25:36,173
+push-ups, and took away their beds.
+
+568
+00:25:36,450 --> 00:25:38,288
+Some prisoners rebelled.
+
+569
+00:25:38,473 --> 00:25:41,229
+One broke down and was let go after about a day and
+
+570
+00:25:41,230 --> 00:25:41,735
+a half.
+
+571
+00:25:42,065 --> 00:25:47,168
+Zimbardo, who was playing the prison superintendent himself, got pulled in too.
+
+572
+00:25:47,306 --> 00:25:49,834
+He was running the prison instead of watching it.
+
+573
+00:25:50,164 --> 00:25:54,776
+Then a young psychologist named Christina Maslach came to help, saw what
+
+574
+00:25:54,776 --> 00:25:57,176
+was happening, and was horrified.
+
+575
+00:25:57,506 --> 00:25:59,153
+She told him this was wrong.
+
+576
+00:25:59,483 --> 00:26:03,619
+Zimbardo later said that dozens of people had visited during the study.
+
+577
+00:26:03,759 --> 00:26:06,793
+Parents, a priest, other psychologists.
+
+578
+00:26:06,931 --> 00:26:08,998
+She was the only one who objected.
+
+579
+00:26:09,328 --> 00:26:11,613
+Zimbardo stopped the study the next day.
+
+580
+00:26:11,736 --> 00:26:13,123
+Day six of fourteen.
+
+581
+00:26:13,453 --> 00:26:17,038
+She was the outsider who could still see the room clearly.
+
+582
+00:26:17,176 --> 00:26:18,924
+The ally, again.
+
+583
+00:26:19,254 --> 00:26:21,744
+For decades this was told as a simple story.
+
+584
+00:26:21,988 --> 00:26:24,682
+Put on a uniform, and you turn cruel.
+
+585
+00:26:24,968 --> 00:26:26,397
+But here's the strange part.
+
+586
+00:26:26,727 --> 00:26:31,599
+Recordings and interviews released later showed that the guards were told at
+
+587
+00:26:31,600 --> 00:26:34,872
+the start to make the prisoners feel powerless.
+
+588
+00:26:34,873 --> 00:26:37,263
+One of the harshest guards said he was acting a part he'd
+
+589
+00:26:37,263 --> 00:26:38,457
+copied from a prison movie.
+
+590
+00:26:38,458 --> 00:26:41,997
+One prisoner later said he'd partly faked his breakdown to get out.
+
+591
+00:26:42,327 --> 00:26:48,073
+In 2002, two psychologists, Alex Haslam and Stephen Reicher, ran a new prison
+
+592
+00:26:48,074 --> 00:26:49,683
+study for the BBC.
+
+593
+00:26:49,913 --> 00:26:54,372
+Without anyone pushing them, their guards did not simply turn into tyrants.
+
+594
+00:26:54,702 --> 00:26:56,865
+Their conclusion was more unsettling.
+
+595
+00:26:57,195 --> 00:27:00,337
+People do cruel things when they come to believe in the group
+
+596
+00:27:00,337 --> 00:27:03,806
+and its leader, and believe the cruelty serves a good cause.
+
+597
+00:27:04,136 --> 00:27:05,877
+Anonymity helps too.
+
+598
+00:27:06,207 --> 00:27:10,960
+In a Halloween study from 1976, more than half of the children in
+
+599
+00:27:10,960 --> 00:27:14,301
+costume who came in groups, and who no one had asked for
+
+600
+00:27:14,301 --> 00:27:18,442
+their names, took extra candy when the adult left the room.
+
+601
+00:27:18,772 --> 00:27:22,959
+When children came alone and had given their names, fewer than one
+
+602
+00:27:22,960 --> 00:27:23,995
+in ten did.
+
+603
+00:27:24,325 --> 00:27:30,025
+Mirrored sunglasses, numbers instead of names, a team you believe in.
+
+604
+00:27:30,355 --> 00:27:33,801
+Each one makes it a little easier to stop being you.
+
+605
+00:27:34,335 --> 00:27:36,169
+They're four-dollar sunglasses.
+
+606
+00:27:36,316 --> 00:27:37,596
+We are no longer Kevin.
+
+607
+00:27:37,676 --> 00:27:39,075
+We are The Sunglasses.
+
+608
+00:27:39,248 --> 00:27:40,457
+My name is Ethan.
+
+609
+00:27:40,608 --> 00:27:42,688
+The Sunglasses do not have names.
+
+610
+00:27:43,088 --> 00:27:44,768
+The Sunglasses have a schedule.
+
+611
+00:27:45,309 --> 00:27:48,043
+A uniform, a number, a cause.
+
+612
+00:27:48,373 --> 00:27:51,353
+Now put all four backdoors in one living room.
+
+613
+00:27:51,558 --> 00:27:53,271
+And add a date for the end of the world.
+
+614
+00:27:53,601 --> 00:27:58,259
+In 1954, a woman in the suburbs of Chicago began to believe she
+
+615
+00:27:58,260 --> 00:28:01,365
+was receiving messages from beings on another planet.
+
+616
+00:28:01,695 --> 00:28:04,593
+The messages warned that a great flood would destroy much of the
+
+617
+00:28:04,593 --> 00:28:07,165
+world before dawn on December 21st.
+
+618
+00:28:07,328 --> 00:28:10,225
+But true believers would be picked up by a flying saucer at
+
+619
+00:28:10,226 --> 00:28:10,756
+midnight.
+
+620
+00:28:11,086 --> 00:28:13,154
+A small group gathered around her.
+
+621
+00:28:13,201 --> 00:28:14,763
+Some quit their jobs.
+
+622
+00:28:15,040 --> 00:28:17,568
+Some gave away their money and their things.
+
+623
+00:28:17,898 --> 00:28:20,932
+A doctor among them lost his position at a college.
+
+624
+00:28:21,262 --> 00:28:26,015
+Inside the group were a few new members who weren't believers at
+
+625
+00:28:26,015 --> 00:28:26,156
+all.
+
+626
+00:28:26,156 --> 00:28:29,920
+They were psychologists, led by Leon Festinger, quietly taking notes.
+
+627
+00:28:30,250 --> 00:28:32,289
+Festinger wanted to know one thing.
+
+628
+00:28:32,453 --> 00:28:35,270
+What happens to a belief when the prophecy fails?
+
+629
+00:28:35,600 --> 00:28:40,197
+On the night of December 20th, the believers removed every bit of metal
+
+630
+00:28:40,198 --> 00:28:44,335
+from their clothes, because they'd been told metal wasn't safe aboard the
+
+631
+00:28:44,335 --> 00:28:45,069
+saucer.
+
+632
+00:28:45,399 --> 00:28:46,318
+Zippers.
+
+633
+00:28:46,594 --> 00:28:47,559
+Buttons.
+
+634
+00:28:47,889 --> 00:28:49,221
+Bra wires.
+
+635
+00:28:49,551 --> 00:28:50,775
+Midnight came.
+
+636
+00:28:50,979 --> 00:28:51,590
+Nothing.
+
+637
+00:28:51,920 --> 00:28:53,069
+Hours passed.
+
+638
+00:28:53,399 --> 00:28:57,215
+Someone noticed a second clock that said it was still before midnight.
+
+639
+00:28:57,545 --> 00:28:58,418
+It wasn't.
+
+640
+00:28:58,748 --> 00:29:02,194
+Around a quarter to five in the morning, a new message arrived.
+
+641
+00:29:02,518 --> 00:29:06,103
+The little group had spread so much light that God had saved
+
+642
+00:29:06,104 --> 00:29:07,620
+the world from destruction.
+
+643
+00:29:07,950 --> 00:29:10,235
+And here's what Festinger saw next.
+
+644
+00:29:10,358 --> 00:29:13,255
+Before that night, the group had avoided reporters.
+
+645
+00:29:13,585 --> 00:29:17,135
+Now they started calling the newspapers themselves, to spread the word.
+
+646
+00:29:17,465 --> 00:29:22,500
+The prophecy failed, and many of them believed more strongly, not less.
+
+647
+00:29:22,830 --> 00:29:24,806
+Festinger noticed something else.
+
+648
+00:29:25,136 --> 00:29:28,860
+The believers who spent that night alone at home, away from the
+
+649
+00:29:28,861 --> 00:29:31,435
+group, mostly let the belief go.
+
+650
+00:29:31,765 --> 00:29:35,340
+Festinger's book opens with a line that sums it up.
+
+651
+00:29:35,670 --> 00:29:39,154
+A man with a conviction is a hard man to change.
+
+652
+00:29:39,484 --> 00:29:43,620
+His explanation became one of the most famous ideas in psychology.
+
+653
+00:29:43,950 --> 00:29:45,420
+Cognitive dissonance.
+
+654
+00:29:45,750 --> 00:29:49,137
+If you've quit your job and given away your savings, admitting it
+
+655
+00:29:49,138 --> 00:29:51,626
+was all for nothing hurts too much.
+
+656
+00:29:51,627 --> 00:29:53,260
+So the brain finds the other way out.
+
+657
+00:29:53,260 --> 00:29:55,181
+It wasn't for nothing.
+
+658
+00:29:55,426 --> 00:29:56,609
+We saved the world.
+
+659
+00:29:56,939 --> 00:29:59,951
+Festinger tested the same idea in the lab.
+
+660
+00:29:59,998 --> 00:30:05,033
+In a 1959 study, students did a boring task, then were paid
+
+661
+00:30:05,033 --> 00:30:06,962
+to tell the next person it was fun.
+
+662
+00:30:07,292 --> 00:30:08,562
+Some got twenty dollars.
+
+663
+00:30:08,563 --> 00:30:10,349
+Some got one dollar.
+
+664
+00:30:10,679 --> 00:30:14,147
+Afterwards, the ones paid a single dollar rated the task as more
+
+665
+00:30:14,148 --> 00:30:15,250
+enjoyable.
+
+666
+00:30:15,291 --> 00:30:17,658
+A dollar wasn't a good enough reason to lie.
+
+667
+00:30:17,988 --> 00:30:20,762
+So they quietly decided they hadn't been lying.
+
+668
+00:30:21,092 --> 00:30:23,896
+Just like the prisoner with his tiny prize.
+
+669
+00:30:23,987 --> 00:30:26,654
+Just like the teacher at 300 volts.
+
+670
+00:30:26,655 --> 00:30:29,781
+The more you put in, the harder it is to walk away.
+
+671
+00:30:30,111 --> 00:30:34,984
+In 1959, another study found that students who went through an embarrassing test
+
+672
+00:30:34,984 --> 00:30:38,982
+to join a discussion group rated that group as more interesting than
+
+673
+00:30:38,983 --> 00:30:43,305
+students who joined easily, even though the discussion was deliberately dull.
+
+674
+00:30:43,862 --> 00:30:45,154
+It's half past midnight.
+
+675
+00:30:45,154 --> 00:30:46,445
+There's no spaceship.
+
+676
+00:30:46,574 --> 00:30:47,074
+Correct.
+
+677
+00:30:47,228 --> 00:30:49,496
+Because we saved the galaxy by sitting here.
+
+678
+00:30:49,613 --> 00:30:50,696
+We gave away the car.
+
+679
+00:30:50,829 --> 00:30:51,791
+Exactly!
+
+680
+00:30:51,866 --> 00:30:53,531
+Which is why this has to be true.
+
+681
+00:30:53,792 --> 00:30:55,421
+Clap for the galaxy, Ethan.
+
+682
+00:30:55,963 --> 00:31:00,192
+Robert Jay Lifton, who studied the Chinese prisons, later wrote a list
+
+683
+00:31:00,193 --> 00:31:02,951
+of eight signs of what he called thought reform.
+
+684
+00:31:03,281 --> 00:31:04,797
+You'll recognize most of them.
+
+685
+00:31:05,127 --> 00:31:07,942
+Control what people hear and who they talk to.
+
+686
+00:31:08,272 --> 00:31:11,538
+A special language that makes outsiders hard to understand.
+
+687
+00:31:11,702 --> 00:31:13,130
+Constant confession.
+
+688
+00:31:13,457 --> 00:31:17,130
+And the idea that the group's doctrine matters more than the person.
+
+689
+00:31:17,460 --> 00:31:21,412
+Modern high-control groups add a warm welcome at the start.
+
+690
+00:31:21,600 --> 00:31:26,119
+Lots of attention, lots of love, from people who seem to really
+
+691
+00:31:26,119 --> 00:31:26,824
+get you.
+
+692
+00:31:27,154 --> 00:31:29,035
+Some call it love bombing.
+
+693
+00:31:29,365 --> 00:31:32,950
+Then the slow pull away from old friends and family.
+
+694
+00:31:33,180 --> 00:31:34,882
+Then the small commitments.
+
+695
+00:31:35,158 --> 00:31:35,985
+A weekend.
+
+696
+00:31:36,307 --> 00:31:37,456
+A donation.
+
+697
+00:31:37,687 --> 00:31:38,973
+Then a bigger one.
+
+698
+00:31:39,203 --> 00:31:43,800
+Each yes makes the next one easier, and walking away harder.
+
+699
+00:31:44,130 --> 00:31:49,600
+In 1978, members of a group called the Peoples Temple had followed their
+
+700
+00:31:49,647 --> 00:31:54,106
+leader, Jim Jones, from California to a remote settlement in Guyana, cut
+
+701
+00:31:54,107 --> 00:31:55,714
+off from the outside world.
+
+702
+00:31:56,044 --> 00:31:59,491
+On November 18th, more than nine hundred people died there.
+
+703
+00:31:59,821 --> 00:32:02,441
+Every one of the four backdoors was there.
+
+704
+00:32:02,533 --> 00:32:04,740
+Isolation and exhaustion.
+
+705
+00:32:05,070 --> 00:32:07,139
+A tribe that was everything.
+
+706
+00:32:07,323 --> 00:32:09,667
+Small steps that became huge ones.
+
+707
+00:32:09,997 --> 00:32:13,138
+But the most widespread use of these ideas today isn't in a
+
+708
+00:32:13,139 --> 00:32:13,874
+cult.
+
+709
+00:32:13,956 --> 00:32:15,099
+It's in your pocket.
+
+710
+00:32:15,429 --> 00:32:16,747
+Remember the Wire?
+
+711
+00:32:16,888 --> 00:32:18,581
+In the 1950s, B.
+
+712
+00:32:18,628 --> 00:32:18,722
+F.
+
+713
+00:32:18,722 --> 00:32:20,793
+Skinner was wiring pigeons.
+
+714
+00:32:21,123 --> 00:32:23,708
+He put a hungry pigeon in a box with a little key.
+
+715
+00:32:24,038 --> 00:32:27,270
+Peck the key, and sometimes a grain of food dropped out.
+
+716
+00:32:27,600 --> 00:32:29,232
+Here's the important part.
+
+717
+00:32:29,232 --> 00:32:33,273
+If every peck gave food, the pigeon pecked when it was hungry
+
+718
+00:32:33,314 --> 00:32:35,272
+and stopped when food stopped coming.
+
+719
+00:32:35,602 --> 00:32:40,291
+But if food came at random, sometimes after two pecks, sometimes after
+
+720
+00:32:40,291 --> 00:32:44,337
+fifty, the pigeon pecked fast and nonstop.
+
+721
+00:32:44,566 --> 00:32:48,427
+And when the food was stopped completely, it kept pecking for a
+
+722
+00:32:48,428 --> 00:32:51,831
+long time, sometimes thousands of times.
+
+723
+00:32:52,161 --> 00:32:55,103
+Skinner called it a variable ratio schedule.
+
+724
+00:32:55,424 --> 00:32:57,907
+And he pointed out that it's how slot machines work.
+
+725
+00:32:58,237 --> 00:32:59,543
+Now think about your phone.
+
+726
+00:32:59,869 --> 00:33:01,502
+Pull down to refresh.
+
+727
+00:33:01,543 --> 00:33:03,951
+Sometimes there's something new.
+
+728
+00:33:03,951 --> 00:33:04,727
+Sometimes there isn't.
+
+729
+00:33:04,849 --> 00:33:05,746
+A like.
+
+730
+00:33:05,829 --> 00:33:06,643
+A message.
+
+731
+00:33:06,973 --> 00:33:08,524
+A video that's actually good.
+
+732
+00:33:08,854 --> 00:33:11,106
+You never know which pull pays off.
+
+733
+00:33:11,152 --> 00:33:12,346
+So you keep pulling.
+
+734
+00:33:12,888 --> 00:33:14,638
+How long have you been pecking that key?
+
+735
+00:33:14,786 --> 00:33:18,827
+He's been at it since 1953.
+
+736
+00:33:18,827 --> 00:33:18,827
+You've been at that screen since 11 p.m.
+
+737
+00:33:19,058 --> 00:33:19,266
+Fair.
+
+738
+00:33:19,683 --> 00:33:20,558
+One more scroll.
+
+739
+00:33:20,692 --> 00:33:22,345
+That's exactly what the pigeon said.
+
+740
+00:33:22,876 --> 00:33:26,262
+So here's the honest answer to the question we started with.
+
+741
+00:33:26,310 --> 00:33:28,616
+Would you stop before 450?
+
+742
+00:33:28,946 --> 00:33:31,658
+Probably not, if you never saw the switches.
+
+743
+00:33:31,988 --> 00:33:35,667
+Brainwashing isn't a ray gun that erases your mind.
+
+744
+00:33:35,989 --> 00:33:40,034
+The CIA spent years trying to build one, and couldn't.
+
+745
+00:33:40,364 --> 00:33:45,834
+It's four ordinary backdoors, pressed in small steps, often by people you
+
+746
+00:33:45,835 --> 00:33:46,938
+want to belong to.
+
+747
+00:33:47,268 --> 00:33:49,796
+And you agree to every step along the way.
+
+748
+00:33:50,126 --> 00:33:56,337
+In 1961, a psychologist named William McGuire had an idea borrowed from medicine.
+
+749
+00:33:56,667 --> 00:34:00,242
+A vaccine works by showing your body a weak version of a
+
+750
+00:34:00,242 --> 00:34:02,878
+germ, so it's ready for the real one.
+
+751
+00:34:02,973 --> 00:34:04,759
+Could you do the same for persuasion?
+
+752
+00:34:05,089 --> 00:34:06,560
+He found you could.
+
+753
+00:34:06,560 --> 00:34:10,145
+People who first heard a weak version of an argument against their
+
+754
+00:34:10,146 --> 00:34:14,973
+beliefs, and practiced answering it, held up better against a strong attack
+
+755
+00:34:14,974 --> 00:34:15,479
+later.
+
+756
+00:34:15,809 --> 00:34:19,645
+Modern researchers have tested the same idea on manipulation tricks.
+
+757
+00:34:19,975 --> 00:34:21,607
+They call it prebunking.
+
+758
+00:34:21,771 --> 00:34:26,219
+In 2022, a team showed short videos about manipulation tricks to people as
+
+759
+00:34:26,220 --> 00:34:30,056
+ads on YouTube, and afterwards those viewers were better at spotting the
+
+760
+00:34:30,056 --> 00:34:30,627
+tricks.
+
+761
+00:34:30,957 --> 00:34:34,310
+Which means you've just had about forty minutes of the strongest version
+
+762
+00:34:34,311 --> 00:34:34,632
+there is.
+
+763
+00:34:34,714 --> 00:34:35,724
+Here's how to use it.
+
+764
+00:34:36,008 --> 00:34:36,815
+Three steps.
+
+765
+00:34:37,145 --> 00:34:37,945
+Step one.
+
+766
+00:34:38,156 --> 00:34:39,292
+Name the door.
+
+767
+00:34:39,622 --> 00:34:45,033
+When you feel a sudden pull, to buy, to agree, to hate,
+
+768
+00:34:45,316 --> 00:34:48,844
+to stay, ask which door is being pushed.
+
+769
+00:34:49,174 --> 00:34:52,937
+Is this a wire, a feeling paired with a product or a
+
+770
+00:34:52,938 --> 00:34:53,926
+group?
+
+771
+00:34:54,020 --> 00:34:55,714
+Am I being worn down?
+
+772
+00:34:56,044 --> 00:34:57,880
+Is this about belonging?
+
+773
+00:34:58,210 --> 00:35:00,233
+Or is this one more small step?
+
+774
+00:35:00,563 --> 00:35:03,641
+Just naming it puts the thinking part of your brain back in
+
+775
+00:35:03,642 --> 00:35:04,055
+the room.
+
+776
+00:35:04,385 --> 00:35:05,016
+Step two.
+
+777
+00:35:05,016 --> 00:35:07,155
+Look at the whole staircase.
+
+778
+00:35:07,485 --> 00:35:12,056
+Before the next small yes, ask: if they'd asked for all of
+
+779
+00:35:12,056 --> 00:35:14,260
+it on day one, would I have said yes?
+
+780
+00:35:14,590 --> 00:35:17,242
+If the answer is no, you're on the staircase.
+
+781
+00:35:17,572 --> 00:35:22,307
+And don't make big decisions when you're exhausted, scared, or starving.
+
+782
+00:35:22,445 --> 00:35:26,628
+That's the Wipe, and it's exactly when people are easiest to move.
+
+783
+00:35:26,958 --> 00:35:27,799
+Step three.
+
+784
+00:35:28,010 --> 00:35:30,241
+Keep one ally outside the room.
+
+785
+00:35:30,571 --> 00:35:32,547
+One partner in Asch's room.
+
+786
+00:35:32,642 --> 00:35:34,477
+Two rebels in Milgram's.
+
+787
+00:35:34,711 --> 00:35:37,065
+The believers who spent the night at home.
+
+788
+00:35:37,112 --> 00:35:41,440
+Again and again, one outside voice was what broke the spell.
+
+789
+00:35:41,770 --> 00:35:44,671
+So keep someone who isn't in the group, and who will tell
+
+790
+00:35:44,672 --> 00:35:47,309
+you honestly when something looks off.
+
+791
+00:35:47,353 --> 00:35:49,418
+And be that person for someone else.
+
+792
+00:35:49,748 --> 00:35:51,630
+So, one last time.
+
+793
+00:35:51,866 --> 00:35:56,713
+The Wire: a feeling paired with a signal until it fires on
+
+794
+00:35:56,713 --> 00:35:57,371
+its own.
+
+795
+00:35:57,701 --> 00:36:00,194
+Notice what you've been trained to feel.
+
+796
+00:36:00,524 --> 00:36:07,065
+The Wipe: a tired, scared, isolated brain is easy to move.
+
+797
+00:36:07,160 --> 00:36:09,229
+Rest before you decide.
+
+798
+00:36:09,559 --> 00:36:13,559
+The Tribe: the pull to belong can bend what you see.
+
+799
+00:36:13,889 --> 00:36:16,006
+Keep one ally outside.
+
+800
+00:36:16,336 --> 00:36:20,710
+The Small Yes: every step feels too small to refuse.
+
+801
+00:36:21,040 --> 00:36:22,875
+Look at the whole staircase.
+
+802
+00:36:23,205 --> 00:36:24,584
+Pavlov's dogs.
+
+803
+00:36:24,914 --> 00:36:25,833
+Little Albert.
+
+804
+00:36:26,163 --> 00:36:27,772
+The prisoners on the Yalu.
+
+805
+00:36:28,102 --> 00:36:29,573
+Cameron's patients.
+
+806
+00:36:29,849 --> 00:36:31,779
+The students at Swarthmore.
+
+807
+00:36:31,825 --> 00:36:33,205
+The teachers at Yale.
+
+808
+00:36:33,535 --> 00:36:35,098
+The guards at Stanford.
+
+809
+00:36:35,419 --> 00:36:37,167
+The believers in Chicago.
+
+810
+00:36:37,497 --> 00:36:40,273
+None of them were weak or stupid.
+
+811
+00:36:40,273 --> 00:36:44,321
+They were ordinary people, with ordinary brains, and somebody had found the
+
+812
+00:36:44,321 --> 00:36:45,215
+backdoors.
+
+813
+00:36:45,545 --> 00:36:46,995
+Now you know where yours are.
+
+814
+00:36:47,325 --> 00:36:49,426
+If you want to see what your brain does in its very
+
+815
+00:36:49,426 --> 00:36:52,739
+last moments, our video on what happens in your brain when you
+
+816
+00:36:52,739 --> 00:36:54,315
+die is right here.
+
+817
+00:36:54,645 --> 00:36:57,985
+And if this was worth your time, subscribe to Bazinga Reality.
+
+818
+00:36:58,250 --> 00:37:01,502
+Real science, ridiculous drawings, every week.

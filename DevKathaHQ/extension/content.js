@@ -15,7 +15,7 @@
 // ============================================================================
 
 (function() {
-  let storyTitle = window.DEVKATHA_STORY_TITLE || "01 Shiv Ne Zahar Kyon Piya";
+  let storyTitle = window.DEVKATHA_STORY_TITLE || "(no story loaded: run tools/flow-load.mjs)";
   let CHARACTERS = window.DEVKATHA_CHARS || [];
   let SCENES = window.DEVKATHA_SCENES || [];
   const MAX_RETRIES = 3;
@@ -193,19 +193,6 @@
         if (res.devkatha_flow_state && !storyChanged) {
           state = Object.assign(state, res.devkatha_flow_state);
           console.log(`[DevKathaHQ Extension] Active Story: "${storyTitle}", Phase ${state.phase}, Char ${state.charIndex}, Scene ${state.sceneIndex}`);
-        }
-
-        // For "01 Shiv Ne Zahar Kyon Piya": Characters 1-12 and Scenes 1-17 are already downloaded on disk!
-        // Prevent accidental restart from beginning:
-        if (storyTitle === "01 Shiv Ne Zahar Kyon Piya") {
-          if (state.phase === 'chars' || (state.phase === 'scenes' && state.sceneIndex < 17)) {
-            console.log(`[DevKathaHQ Extension] Preserving progress: "${storyTitle}" has 12 Chars & 17 Scenes complete. Resuming at Scene 18.`);
-            state.phase = 'scenes';
-            state.charIndex = 12;
-            state.sceneIndex = 17;
-            state.sceneStep = 'image';
-            saveState();
-          }
         }
 
         // If story has no characters, phase MUST be 'scenes'
@@ -1039,8 +1026,8 @@
     
     const resetDefaultBtn = document.createElement('button');
     resetDefaultBtn.style.cssText = 'background: #334155; border: none; color: #CBD5E1; padding: 7px 12px; border-radius: 8px; cursor: pointer; font-size: 11px; margin-right: auto;';
-    resetDefaultBtn.textContent = '↺ Default Story 1';
-    resetDefaultBtn.title = "Revert to pre-bundled Story 1 (Shiv Ne Zahar Kyon Piya)";
+    resetDefaultBtn.textContent = '↺ Reload story';
+    resetDefaultBtn.title = "Reload the story from story_data.js (set by tools/flow-load.mjs)";
 
     const cancelBtn = document.createElement('button');
     cancelBtn.style.cssText = 'background: #1E293B; border: 1px solid #475569; color: #94A3B8; padding: 7px 14px; border-radius: 8px; cursor: pointer; font-size: 12px;';
@@ -1116,9 +1103,9 @@
     };
 
     resetDefaultBtn.onclick = () => {
-      if (confirm("Reset to pre-bundled Story 1 (Shiv Ne Zahar Kyon Piya)?")) {
+      if (confirm("Reload the story from story_data.js?")) {
         const resetCb = () => {
-          storyTitle = window.DEVKATHA_STORY_TITLE || "01 Shiv Ne Zahar Kyon Piya";
+          storyTitle = window.DEVKATHA_STORY_TITLE || "(no story loaded)";
           CHARACTERS = window.DEVKATHA_CHARS || [];
           SCENES = window.DEVKATHA_SCENES || [];
           state.phase = 'chars';
@@ -1128,7 +1115,7 @@
           saveState();
           updateHUDStoryInfo();
           modal.style.display = 'none';
-          updateHud("Reset to Story 1 (Shiv Ne Zahar Kyon Piya)", "#10B981");
+          updateHud(`Reloaded: ${storyTitle}`, "#10B981");
         };
         if (isExtensionValid()) {
           try {
@@ -1453,7 +1440,9 @@
         return false;
       }
       const r = el.getBoundingClientRect();
-      return r.top >= 65 && r.width >= 120 && r.height >= 80 && r.left >= 70 && r.right <= maxRight && r.width < window.innerWidth * 0.65 && r.height < window.innerHeight * 0.85;
+      // landscape cards (>= 120x80) and portrait 9:16 cards, which Flow's grid shows narrow (~110 px wide)
+      const bigEnough = (r.width >= 120 && r.height >= 80) || (r.width >= 70 && r.height >= 120);
+      return r.top >= 65 && bigEnough && r.left >= 70 && r.right <= maxRight && r.width < window.innerWidth * 0.65 && r.height < window.innerHeight * 0.85;
     });
 
     for (const el of mediaElements) {
@@ -1472,7 +1461,7 @@
           break;
         }
         
-        if (pr.width >= 160 && pr.height >= 100) {
+        if ((pr.width >= 160 && pr.height >= 100) || (pr.width >= 80 && pr.height >= 140)) {
           card = p;
           // If p contains buttons/icons or role="article" or card class, this is the card container
           if (p.querySelector('button, [role="button"], mat-icon, svg') || p.classList.contains('card') || p.getAttribute('role') === 'article') {
@@ -2566,6 +2555,13 @@
 
           // STRICT GUARD: Never download an old card if generation failed/timed out!
           if (!newCardFound) {
+            // Debug: what images does the page have, and why weren't they accepted as a finished card?
+            try {
+              const dump = Array.from(document.querySelectorAll('img')).map(im => { const r = im.getBoundingClientRect(); return { r, im }; })
+                .filter(o => o.r.width >= 40 && o.r.height >= 40).slice(0, 12)
+                .map(o => `${Math.round(o.r.left)},${Math.round(o.r.top)} ${Math.round(o.r.width)}x${Math.round(o.r.height)} nat ${o.im.naturalWidth}x${o.im.naturalHeight} new=${!beforeImgSrcs.has(o.im.src)}`);
+              log(`🔎 [debug] cards found: ${getAllMediaCards().length}; imgs: ${dump.join(' | ')}`, 'warn');
+            } catch (e) { log(`🔎 [debug] dump failed: ${e.message}`, 'warn'); }
             throw new Error(`Generation timed out: No new card appeared on canvas for Scene ${sceneItem.scene} after ${MAX_GEN_WAIT_SEC}s!`);
           }
 

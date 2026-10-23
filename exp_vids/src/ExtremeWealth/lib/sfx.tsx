@@ -9,7 +9,7 @@ export type SfxName =
   | "gasp" | "crickets" | "sad-trombone" | "heartbeat" | "tension-riser" | "boom"
   | "cash-register" | "coins" | "money-count" | "jackpot" | "forklift" | "ship-horn"
   | "clock-tick" | "car-horn" | "car-zoom" | "helicopter" | "plane"
-  | "phone-hold" | "dice" | "candy-jar" | "camera-shutter" | "treadmill" | "thermostat"
+  | "phone-hold" | "dice" | "candy-jar" | "camera-shutter" | "camera-shutter-synth" | "camera-shutter-synth1" | "camera-shutter-synth2" | "camera-shutter-synth3" | "marker-synth" | "marker-synth1" | "marker-synth2" | "neuron-zap-synth" | "neuron-zap-synth1" | "neuron-zap-synth2" | "clock-tick-synth" | "clock-tick-synth1" | "clock-tick-synth2" | "footsteps-synth" | "footsteps-synth1" | "footsteps-synth2" | "pop-small-v" | "pop-small-v1" | "pop-small-v2" | "pop-small-v3" | "pop-small-v4" | "click-v" | "click-v1" | "click-v2" | "click-v3" | "clank-synth" | "clank-synth1" | "clank-synth2" | "scrub-synth" | "scrub-synth1" | "scrub-synth2" | "dingdong-synth" | "dingdong-synth1" | "dingdong-synth2" | "swipe-v" | "swipe-v1" | "swipe-v2" | "swipe-v3" | "squeak-synth" | "squeak-synth1" | "squeak-synth2" | "pop-v" | "pop-v1" | "pop-v2" | "pop-v3" | "treadmill" | "thermostat"
   | "neuron-zap" | "power-down" | "power-down-synth" | "power-down-synth1" | "power-down-synth2" | "power-down-synth3" | "glitch" | "beep-monitor" | "baboon" | "savanna"
   | "flatline" | "tunnel-wind" | "glass-shatter" | "heavenly-shimmer" | "heavenly-shimmer1" | "heavenly-shimmer2" | "footsteps" | "door-light"
   // variant families made 2026-10-20 (synth.py --variants) for DevKathaHQ story 01, so repeats rotate
