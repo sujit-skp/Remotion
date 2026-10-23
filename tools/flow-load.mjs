@@ -2,10 +2,13 @@
 // Point the Flow extension (DevKathaHQ/extension) at any story's prompts — no story is hard-coded in the extension.
 //   node tools/flow-load.mjs "<story folder>"            reads <story folder>/prompts.txt
 //   node tools/flow-load.mjs "<path to some prompts.txt>" reads that file; the story name is its folder's name
+//   node tools/flow-load.mjs "<story folder>" --to media/images/originals/shorts   (where the images go; default media/images/inbox)
 //   node tools/flow-load.mjs --reset                     empties the extension (nothing loaded)
 // Or set FLOW_PROMPTS=<folder or file> in Remotion/.env and run it with no argument.
-// Then reload the extension (chrome://extensions → ↻), refresh the Flow tab and press Start. Downloads go to
-// Downloads/DevKathaHQ/<story name>/sceneNNN__… (the story name is the folder name).
+// Then reload the extension (chrome://extensions → ↻), refresh the Flow tab and press Start.
+// Chrome can only save inside Downloads/, so the extension saves to Downloads/DevKathaHQ/<story name>/ and the Flow helper
+// server (DevKathaHQ/tools/log_server.js, started with the Flow Chrome) moves each finished file into THIS story's folder:
+// it reads DevKathaHQ/extension/flow_target.json, written here ({story, dir, images}; git-ignored, absolute path).
 // prompts.txt format: optional "Character: <name>\nImage: <prompt>" blocks, then "Scene <n>\nImage: <prompt>" blocks,
 // each optionally followed by "Video: <prompt>" (DevKatha animated scenes). Everything else is ignored.
 import fs from "node:fs";
@@ -14,6 +17,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "DevKathaHQ", "extension", "story_data.js");
+const TARGET = path.join(ROOT, "DevKathaHQ", "extension", "flow_target.json");
 
 const envVar = (name) => {
   const f = path.join(ROOT, ".env");
@@ -31,13 +35,17 @@ window.DEVKATHA_SCENES = ${JSON.stringify(scenes, null, 2)};
   fs.writeFileSync(OUT, js, "utf8");
 };
 
-const arg = process.argv[2] ?? process.env.FLOW_PROMPTS ?? envVar("FLOW_PROMPTS");
+const argv = process.argv.slice(2);
+const toAt = argv.indexOf("--to");
+const imagesSub = toAt >= 0 ? argv.splice(toAt, 2)[1] : "media/images/inbox";
+const arg = argv[0] ?? process.env.FLOW_PROMPTS ?? envVar("FLOW_PROMPTS");
 if (!arg) {
   console.error('Usage: node tools/flow-load.mjs "<story folder | prompts file>"  (or --reset, or FLOW_PROMPTS in .env)');
   process.exit(1);
 }
 if (arg === "--reset") {
   write("", [], []);
+  fs.rmSync(TARGET, { force: true });
   console.log("Extension reset: no story loaded.");
   process.exit(0);
 }
@@ -67,7 +75,10 @@ if (!chars.length && !scenes.length) {
   process.exit(1);
 }
 write(title, chars, scenes);
+const storyDir = path.dirname(file);
+fs.writeFileSync(TARGET, JSON.stringify({ story: title, dir: storyDir, images: imagesSub }, null, 2), "utf8");
 const nv = scenes.filter((s) => s.video).length;
 console.log(`Loaded "${title}" into the Flow extension: ${chars.length} characters, ${scenes.length} scenes (${nv} animated).`);
 console.log(`Source: ${file}`);
-console.log(`Downloads will land in Downloads/DevKathaHQ/${title}/. Reload the extension, refresh Flow, press Start.`);
+console.log(`Images will be moved into ${path.join(storyDir, imagesSub)} (needs the Flow helper server running).`);
+console.log("Reload the extension, refresh Flow, press Start.");

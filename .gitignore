@@ -64,3 +64,6 @@ __pycache__/
 *-log.txt
 **/renders/**/parts/
 **/code-backup-*/
+
+# Flow extension: the loaded story's folder (absolute path, per machine), written by tools/flow-load.mjs
+DevKathaHQ/extension/flow_target.json

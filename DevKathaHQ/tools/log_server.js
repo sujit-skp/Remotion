@@ -9,6 +9,8 @@
 //      scene007__….jpg        -> Stories/<story>/media/images/inbox/   (tools/prep_images.py numbers it as scene 7)
 //      scene007-video__….mp4  -> Stories/<story>/media/videos/scenes/scene7.mp4 (an older take -> scenes/replaced/)
 //      char03__….jpg          -> Stories/<story>/media/images/characters/
+//    A story loaded with tools/flow-load.mjs can live anywhere: extension/flow_target.json ({story, dir, images}) says
+//    where its folder is, and its scene images go to <dir>/<images>/ (default media/images/inbox/).
 //    Files for a story folder that doesn't exist stay in Downloads (flow_helper.py --import-inbox moves them later).
 const http = require('http');
 const fs = require('fs');
@@ -20,6 +22,18 @@ const LOG_DIR = path.join(ROOT, 'logs');
 const LOG_FILE = path.join(LOG_DIR, 'extension_live.log');
 const PREV_LOG = path.join(LOG_DIR, 'extension_live.prev.log');
 const DL_ROOT = path.join(os.homedir(), 'Downloads', 'DevKathaHQ');
+const TARGET_FILE = path.join(ROOT, 'extension', 'flow_target.json');
+
+// The story folder for a download: Stories/<story> here, or the folder tools/flow-load.mjs recorded for that story
+function storyFolder(story) {
+  const own = path.join(ROOT, 'Stories', story);
+  if (fs.existsSync(own)) return { dir: own, images: path.join('media', 'images', 'inbox') };
+  try {
+    const t = JSON.parse(fs.readFileSync(TARGET_FILE, 'utf8'));
+    if (t.story === story && t.dir && fs.existsSync(t.dir)) return { dir: t.dir, images: t.images || path.join('media', 'images', 'inbox') };
+  } catch (e) {}
+  return null;
+}
 
 fs.mkdirSync(LOG_DIR, { recursive: true });
 
@@ -53,8 +67,9 @@ function routeDownload(file) {
   const parts = rel.split(path.sep);
   if (rel.startsWith('..') || path.isAbsolute(rel) || parts.length !== 2) return `left in Downloads (not a DevKathaHQ story download)`;
   const [story, name] = parts;
-  const storyDir = path.join(ROOT, 'Stories', story);
-  if (!fs.existsSync(storyDir)) return `left in Downloads (no folder Stories/${story})`;
+  const target = storyFolder(story);
+  if (!target) return `left in Downloads (no folder for story "${story}")`;
+  const storyDir = target.dir;
 
   let m;
   if ((m = name.match(/^scene(\d+)-video__/i))) {
@@ -63,14 +78,14 @@ function routeDownload(file) {
     const dst = path.join(dir, `scene${n}${path.extname(name).toLowerCase()}`);
     if (fs.existsSync(dst)) moveFile(dst, path.join(dir, 'replaced', `scene${n}__${stamp()}${path.extname(dst)}`));
     moveFile(file, dst);
-    return `-> ${path.relative(ROOT, dst)}`;
+    return `-> ${dst}`;
   }
   let dst = null;
-  if (/^scene\d+__/i.test(name)) dst = path.join(storyDir, 'media', 'images', 'inbox', name);
+  if (/^scene\d+__/i.test(name)) dst = path.join(storyDir, target.images, name);
   else if (/^char\d+__/i.test(name)) dst = path.join(storyDir, 'media', 'images', 'characters', name);
   if (!dst) return `left in Downloads (no scene/char prefix)`;
   moveFile(file, dst);
-  return `-> ${path.relative(ROOT, dst)}`;
+  return `-> ${dst}`;
 }
 
 // Chrome may still hold the file for a moment after "complete"
@@ -126,5 +141,5 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(7890, '127.0.0.1', () => {
-  console.log(`[DevKathaHQ server] http://127.0.0.1:7890 -> ${LOG_FILE}; moves ${DL_ROOT}\\<story>\\ files into Stories\\<story>\\media\\`);
+  console.log(`[DevKathaHQ server] http://127.0.0.1:7890 -> ${LOG_FILE}; moves ${DL_ROOT}\\<story>\\ files into the story's folder`);
 });
