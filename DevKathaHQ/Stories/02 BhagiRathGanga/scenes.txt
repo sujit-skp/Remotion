@@ -1,0 +1,420 @@
+// Story 02 — source of story-refined.txt, script.txt, prompts.txt and scenes.json (run DevKathaHQ/tools/build_story.py).
+// == n | mode | angle | fx=camera,overlays | sfx=library sounds | card=character key (name card) | title (title card after this scene)
+// {key} = full lock string, [key] = Hindi name only.
+
+@title भगीरथ और गंगा अवतरण का रहस्य
+@register Sacred epic of unwavering determination, divine grace, and supreme surrender — the celestial torrent of river Ganga transforming into serene, maternal compassion within the locks of Mahadev Shiva; Mahadev is monumental, calm and unshakable; Bhagirath is humble, steadfast and resolute.
+@palette Primary: Sacred Celestial Water (Cyan-Aquamarine, Crystalline Silver-White, Himalayan Indigo)
+@palette Secondary: Ascetic Ochre (Sacred Saffron, Himalayan Earth, Weathered Bronze)
+@palette Accent: Divine Radiance (Celestial Gold, Amber Halo, Volumetric White-Gold Light)
+@community Foreground hero is fully opaque, {shiva}, standing monumental upon the highest snow-crowned pinnacle of Mount Kailash with thick matted jata locks spread across the cosmic sky, calmly absorbing the colossal roaring cascade of {ganga} falling from the celestial heavens into his hair without a single drop disturbing the earth. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of {bhagirath} with folded hands in awe-struck devotion appears, sharp in detail but faded not blurred. Himalayan peaks at twilight, swirling celestial mist, volumetric god-rays. || Foreground hero is fully opaque, {bhagirath}, riding a resplendent golden chariot across a wide pristine riverbank at dawn, looking back with serene joy as the crystal-clear turquoise waters of {ganga} flow gracefully behind his path. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent divine vision of [shiva] smiling with calm benevolence over the liberated sixty thousand souls ascending in golden light appears, sharp in detail but faded not blurred. Ancient banyan trees, blooming lotus flowers, morning golden mist, volumetric god-rays.
+
+# परिचय · हुक और संकल्प | mood=mystery
+
+== 1 | B | low three-quarter monumental angle | fx=push-in,lightning,shake | sfx=thunder
+NARRATOR: क्या आप जानते हैं कि साठ हज़ार पूर्वजों के उद्धार और पृथ्वी की रक्षा के लिए गंगा को महादेव शिव ने जटाओं में क्यों धारण किया?
+IMG: Foreground hero is fully opaque, {shiva}, standing monumental on a jagged snowy Himalayan crag, eyes focused upward as a colossal deluge of roaring celestial water plunges toward his head. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent cosmic storm of the descending river {ganga} fills the heavens, sharp in detail but faded not blurred. Crashing white foam, dark storm clouds, lightning arcing across the sky, volumetric god-rays.
+VID: Snow and matted jata locks whip gently in the cosmic wind, small droplets of water drift slowly in the air, the crescent moon on Shiva's crown pulses with a calm silver glow.
+
+== 2 | B | eye-level dynamic angle | fx=drift,glow,beam | sfx=divine-hit,shimmer | title
+NARRATOR: यह कथा है राजा भगीरथ के उस अटूट संकल्प की, जिसने स्वर्ग की प्रलयंकारी शक्ति को धरती का पावन जीवन बना दिया.
+IMG: Foreground hero is fully opaque, {bhagirath}, standing tall with hands folded in deep reverence on a mountain ledge, looking out over the misty valleys below. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [shiva] holding his trishul appears in blessing, sharp in detail but faded not blurred. Golden sunrise over snow peaks, sacred morning mist, volumetric god-rays.
+VID: Saffron angavastra sways softly in the mountain breeze, gentle breathing, morning mist rolls slowly across the distant valley, soft golden light shimmers on the hero's face.
+
+== 3 | B | high look-down three-quarter angle | fx=pull-out,dust | sfx=whoosh-soft,rumble
+NARRATOR: एक ऐसा प्रसंग जिसने अयोध्या के साठ हज़ार राजकुमारों को एक ही क्षण में पाताल की राख बना दिया.
+IMG: Foreground hero is fully opaque, {kapil}, sitting in supreme stillness with blazing eyes in a subterranean cavern, surrounded by glowing embers. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent mountain of consecrated grey ash of the fallen princes rises, sharp in detail but faded not blurred. Deep cavern stalactites, glowing embers, volumetric god-rays.
+
+== 4 | B | wide low-angle monumental view | fx=pan-right,mist | sfx=sea-waves,aura-hum
+NARRATOR: जहाँ मुक्ति का केवल एक ही मार्ग था — स्वर्ग की उस पावन नदी को पृथ्वी पर लाना, जिसके वेग को थामना किसी मनुष्य के वश में नहीं था.
+IMG: Foreground hero is fully opaque, {ganga}, manifesting as a luminous celestial river goddess standing upon celestial clouds, gazing downward with regal grace as waters swirl around her feet. Behind her, inside a swirling white-gold sky vortex, a giant faded semi-transparent vision of planet earth fragile in space appears, sharp in detail but faded not blurred. Celestial starry clouds, iridescent waves, volumetric god-rays.
+VID: Shimmering watery robes ripple gently like flowing water, crystalline hair drifts gracefully, celestial mist rolls slowly beneath her lotus feet.
+
+== 5 | B | close portrait angle | fx=push-in,glow | sfx=bell,sparkle
+NARRATOR: आखिर कैसे एक राजा की तपस्या ने महादेव को कैलाश पर अपनी विशाल जटाएं फैलाने पर विवश किया?
+IMG: Foreground hero is fully opaque, {bhagirath}, shown from the chest up, eyes closed in profound dhyana meditation, beads of perspiration glowing like pearls on his brow. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent visage of [shiva] with serene half-closed eyes appears, sharp in detail but faded not blurred. Himalayan snow crags, floating golden dust, volumetric god-rays.
+
+# खंड 1 · सगर-पुत्रों का प्रसंग और महर्षि कपिल | mood=tension
+
+== 6 | A | wide eye-level view | fx=pan-left,dust | sfx=war-drums,bell
+NARRATOR: यह कथा आरंभ होती है सत्ययुग में, जब इक्ष्वाकु वंश के चक्रवर्ती सम्राट सगर ने एक विशाल अश्वमेध यज्ञ का अनुष्ठान किया.
+IMG: The single hero plane: King Sagar seated on a high golden dais in royal Ayodhya, surrounded by sages chanting around a blazing sacred yajna fire altar, while royal courtiers stand with folded hands. Carved stone palace pillars, fragrant smoke rising to the gilded ceiling, ceremonial banners, volumetric god-rays.
+
+== 7 | B | low side-profile angle | fx=drift,mist | sfx=whoosh,wind | card=indra@right-low
+NARRATOR: सम्राट सगर के बढ़ते प्रभाव को देखकर, देवराज इंद्र ने अश्वमेध के नियमों की परीक्षा के लिए उस दिव्य अश्व को गुप्त रूप से पाताल पहुँचा दिया.
+IMG: Foreground hero is fully opaque, {indra}, leading a majestic glowing horse by a golden tether through a portal of churning twilight clouds with dignified celestial authority. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent golden palace of Amaravati shines softly, sharp in detail but faded not blurred. Glowing clouds, soft mist, golden chariot silhouette, volumetric god-rays.
+VID: Royal robes flutter gently, the white horse shakes its head slowly, dark storm clouds drift smoothly in the background.
+
+== 8 | A | wide low-angle view | fx=pull-out,shadow | sfx=cave-drone,stone-grind
+NARRATOR: और उस अश्व को पाताल लोक में, गहरे ध्यान में लीन महर्षि कपिल के आश्रम के पास चुपचाप बांध दिया.
+IMG: The single hero plane: {ashva}, tied securely to an ancient roots of a subterranean tree in a vast underground cavern, while in the background deep in the cave an ascetic sits motionless in silent meditation. Massive stone pillars, glowing subterranean crystals, damp stone floor, volumetric god-rays.
+
+== 9 | B | eye-level three-quarter angle | fx=push-in,embers | sfx=war-drums | card=sagar_sons@left-low
+NARRATOR: जब अश्व नहीं लौटा, तो सम्राट सगर ने अपने साठ हज़ार वीर पुत्रों को संपूर्ण पृथ्वी छान मारने का आदेश दिया.
+IMG: Foreground hero is fully opaque, {sagar_sons}, armed with gleaming golden swords and axes, marching across an arid plain with focused warrior determination. Behind them, inside a swirling white-gold sky vortex, a giant faded semi-transparent royal banner of Ayodhya flutters under a bright sun, sharp in detail but faded not blurred. Dust plumes, barren rocks, distant war chariots, volumetric god-rays.
+
+== 10 | A | ground-level low angle | fx=shake,dust | sfx=thud,stone-grind
+NARRATOR: अपने बल के विश्वास में, राजकुमारों ने धरती की खोज शुरू कर दी और पाताल लोक तक जा पहुँचे.
+IMG: The single hero plane: {sagar_sons}, digging through cracked earth with heavy iron spades and glowing weapons, opening a massive passage toward the subterranean depths. Flying stones, fissures ripping through soil, dust clouds, volumetric god-rays.
+VID: Heavy dust motes rise slowly from the deep crater, fierce torch flames flicker on the warriors' faces, loose gravel trickles down the dark crevasse.
+
+== 11 | B | low three-quarter monumental angle | fx=pan-right,glow | sfx=aura-hum | card=ashva@right-low
+NARRATOR: वहाँ पाताल के अंधकार में, उन्होंने महर्षि कपिल के आश्रम में यज्ञ के उस दिव्य अश्व को बंधा पाया.
+IMG: Foreground hero is fully opaque, {ashva}, standing proud with glowing silver mane in the subterranean light, looking toward the cavern entrance. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of the meditating [kapil] seated in lotus posture appears, sharp in detail but faded not blurred. Crystalline stalactites, soft blue cave glow, volumetric god-rays.
+
+== 12 | A | eye-level dynamic angle | fx=shake,shadow | sfx=angry-grumble,clank
+NARRATOR: राजकुमारों ने समझा कि इसी संन्यासी ने अश्व छिपाया है, और वे अज्ञानवश महर्षि के सम्मुख कटु वचन बोलने लगे.
+IMG: The single hero plane: {sagar_sons}, shouting in misunderstanding as they approach a quiet ascetic seated beside a dim cavern fire. Flashing blades, harsh shadows cast upon stone walls, dust swirling around boots, volumetric god-rays.
+VID: Raised swords shimmer with fiery reflections, warriors take cautious steps forward, torch smoke drifts across the jagged cavern ceiling.
+
+== 13 | B | close low-angle portrait view | fx=push-in,fire | sfx=fire-synth,boom | card=kapil@right-low
+NARRATOR: हजारों वर्षों की अखंड समाधि भंग होते ही, महर्षि कपिल ने धीरे से अपने नेत्र खोले.
+IMG: Foreground hero is fully opaque, {kapil}, his weathered face framed by silver jata, opening his intense blazing eyes that emanate radiant divine golden fire. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent cosmic firestorm of ascetic power ignites, sharp in detail but faded not blurred. Deep cavern background, glowing embers, rising heat waves, volumetric god-rays.
+
+== 14 | B | extreme low-angle monumental view | fx=shake,fire,lightning | sfx=divine-hit,boom-synth
+NARRATOR: उनकी दृष्टि से क्रोध नहीं, बल्कि युगों की तपोऊर्जा का ऐसा प्रचंड तेज निकला कि पूरा पाताल दहल उठा.
+IMG: Foreground hero is fully opaque, {kapil}, his outstretched palms and fiery gaze projecting a blinding pillar of golden-white ascetic energy. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent wheel of cosmic fire expands, sharp in detail but faded not blurred. Rock ceiling splintering, volcanic cracks glowing orange, volumetric god-rays.
+VID: Blinding golden rays pulse outward in waves, long white beard and jata sway in the heat blast, glowing sparks drift upward in slow motion.
+
+== 15 | A | wide eye-level view | fx=drift,smoke | sfx=whoosh-soft,thud
+NARRATOR: उस दिव्य ऊर्जा के स्पर्श मात्र से, साठ हज़ार राजकुमार एक ही पल में भस्म होकर राख का विशाल ढेर बन गए.
+IMG: The single hero plane: a massive cavern floor covered in towering mounds of smoldering grey and black ash, where empty golden helmets, scorched breastplates and broken swords lie scattered in silence. Lingering smoke ribbons, silent stone arches, dying ember sparks, volumetric god-rays.
+
+== 16 | B | eye-level three-quarter angle | fx=push-in,dust | sfx=footsteps,bell | card=anshuman@left-low
+NARRATOR: कई वर्षों तक जब कोई न लौटा, तब सम्राट सगर के विनम्र पौत्र अंशुमान अपने पूर्वजों की खोज में पाताल पहुँचे.
+IMG: Foreground hero is fully opaque, {anshuman}, walking carefully through the dark subterranean cavern with hands folded in deep sorrow and humility. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of the venerable sage [kapil] seated peacefully appears, sharp in detail but faded not blurred. Sombre cavern walls, scattered ashes, volumetric god-rays.
+VID: Pious prince steps slowly forward, gentle sorrowful expression, golden sash sways with every step, cavern mist drifts low around his feet.
+
+== 17 | B | low three-quarter angle | fx=rise,rays | sfx=shimmer,bowl
+NARRATOR: महर्षि कपिल ने सत्य बताया और कहा कि इन आत्माओं को तब तक मुक्ति नहीं मिलेगी, जब तक स्वर्ग की गंगा आकर इस राख को स्पर्श न करे.
+IMG: Foreground hero is fully opaque, {kapil}, pointing a calm finger toward the heavens, his voice carrying divine truth. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent cascade of heavenly turquoise water descending from paradise appears, sharp in detail but faded not blurred. Sacred cavern sanctuary, glowing kamandalu, volumetric god-rays.
+
+# खंड 2 · पीढ़ियों की तपस्या और भगीरथ का प्रण | mood=calm
+
+== 18 | A | wide eye-level view | fx=pan-right,petals | sfx=temple-bell,cheer
+NARRATOR: अंशुमान अश्व लेकर अयोध्या लौटे और यज्ञ पूर्ण कराया, परंतु पूर्वजों की मुक्ति की चिंता उनके हृदय में बस गई.
+IMG: The single hero plane: {anshuman}, bowing before an elderly King Sagar in the majestic royal court of Ayodhya, presenting the sacred white stallion while priests blow conch shells. Flower garlands, cheering citizens behind golden railings, royal palace architecture, volumetric god-rays.
+
+== 19 | B | wide low-angle view | fx=push-in,snow | sfx=wind-synth,bowl
+NARRATOR: अंशुमान ने जीवन के कई दशक हिमालय में गंगा को धरती पर लाने के लिए घोर तपस्या में बिताए, पर वे सफल न हो सके.
+IMG: Foreground hero is fully opaque, {anshuman}, now an older ascetic in bark cloth, meditating seated upon a snowy ridge of the Himalayas amid swirling blizzards. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent vision of the heavenly river [ganga] eluding his reach appears, sharp in detail but faded not blurred. Freezing mountain crags, drifting snow, volumetric god-rays.
+VID: Heavy snow falls slowly past the motionless ascetic, cold wind rustles the frozen hemlock branches, breath rises in faint warm mist.
+
+== 20 | B | eye-level side-profile view | fx=drift,mist | sfx=whoosh-soft,bell
+NARRATOR: अपना अधूरा संकल्प अपने पुत्र दिलीप को सौंपकर, अंशुमान भी इस संसार से विदा हो गए.
+IMG: Foreground hero is fully opaque, {dilip}, bowing with tear-filled eyes before the tranquil resting bed of his aging father in a sacred hermitage. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent golden aura of an ascending soul rises toward heaven, sharp in detail but faded not blurred. Hermitage wooden pillars, oil lamps flickering, volumetric god-rays.
+
+== 21 | B | low three-quarter monumental angle | fx=rise,snow | sfx=aura-hum,wind | card=dilip@right-low
+NARRATOR: राजा दिलीप ने भी पूर्वजों के उद्धार का भार अपने कंधों पर लिया और वर्षों तक कठोर तप किया, परंतु गंगा अप्रसन्न ही रहीं.
+IMG: Foreground hero is fully opaque, {dilip}, standing resolute on a high windswept Himalayan cliff with arms raised toward the sky, enduring rain and bitter frost. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent unreachable realm of celestial clouds shines, sharp in detail but faded not blurred. Towering grey peaks, mountain storm clouds, volumetric god-rays.
+
+== 22 | A | wide eye-level view | fx=pull-out,mist | sfx=bowl,wind
+NARRATOR: इस प्रकार इक्ष्वाकु वंश की दो पीढ़ियाँ अपने पूर्वजों को सद्गति दिलाने के प्रयास में समर्पित होकर समाप्त हो गईं.
+IMG: The single hero plane: two ancient stone memorial chhatris standing solemnly on a quiet Himalayan bluff overlooking misty valleys at sunset, dedicated to the ancestral kings. Golden twilight sky, quiet pine trees, distant snow-clad summits, volumetric god-rays.
+VID: Twilight shadows lengthen across the valley, soft evening breeze sways the mountain grass, golden sunset light fades gently over the peaks.
+
+== 23 | B | low three-quarter monumental angle | fx=push-in,rays | sfx=shankh,cheer | card=bhagirath@right-low
+NARRATOR: अब इस वंश की आशा की अंतिम किरण थे राजा दिलीप के तेजस्वी पुत्र, भगीरथ.
+IMG: Foreground hero is fully opaque, {bhagirath}, crowned as the sovereign king of Ayodhya on a gleaming white marble balcony, holding a golden bow, looking out with deep thoughtful eyes. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent sun-emblem of the Ikshvaku solar dynasty radiates, sharp in detail but faded not blurred. Palatial towers, fluttering royal silk banners, volumetric god-rays.
+
+== 24 | B | close portrait angle | fx=drift,shadow | sfx=heartbeat,bowl
+NARRATOR: भगीरथ ने बचपन से अपने पिता और दादा को पूर्वजों की मुक्ति के लिए तड़पते देखा था.
+IMG: Foreground hero is fully opaque, {bhagirath}, seen close in profile, looking down at the sacred ancestral genealogical scrolls in his quiet palace chamber at night. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent memory vision of his father [dilip] in penance appears, sharp in detail but faded not blurred. Brass oil lamp flame, carved teakwood chamber, volumetric god-rays.
+VID: Oil lamp flame flickers gently casting warm light, hero slowly blinks with profound sorrow, quiet shadows breathe on the stone wall.
+
+== 25 | A | wide eye-level view | fx=pan-left,petals | sfx=temple-bell
+NARRATOR: जब वे राजा बने, तो उन्होंने राज-सुख और वैभव का त्याग करने का निर्णय लिया.
+IMG: The single hero plane: {bhagirath}, setting his jewel-encrusted golden crown upon the vacant royal throne of Ayodhya, standing dressed in simple unstitched ascetic silk beside his astonished ministers. Marble throne room, ornate gold pillars, morning sunlight streaming through lattices, volumetric god-rays.
+
+== 26 | B | wide low-angle view | fx=pan-right,dust | sfx=footsteps,whoosh | card=bhagirath@left-low
+NARRATOR: "जब तक मेरे साठ हज़ार पूर्वज पाताल में तड़प रहे हैं, तब तक मेरे लिए इस राजसिंहासन का कोई मोल नहीं."
+IMG: Foreground hero is fully opaque, {bhagirath}, walking barefoot out of the massive golden gates of Ayodhya with a single wooden kamandalu in hand, turning his back on royal luxury. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent vast city of Ayodhya glitters in the morning sun, sharp in detail but faded not blurred. Cobblestone road, city walls, distant mountains, volumetric god-rays.
+VID: Hero walks steadily forward, coarse ascetic cloth ripples in the wind, small pebbles tumble underfoot on the dusty path.
+
+== 27 | B | eye-level dynamic angle | fx=push-in,glow | sfx=bell-synth,aura-hum
+NARRATOR: उन्होंने अटूट प्रण लिया: "या तो मैं माँ गंगा को पृथ्वी पर लाऊँगा, या इसी प्रयास में अपने प्राण त्याग दूँगा."
+IMG: Foreground hero is fully opaque, {bhagirath}, standing atop a rugged mountain pass, looking up at the high Himalayan glaciers with unyielding fire in his eyes and palms pressed together. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent celestial current of pure white water cascades through the clouds, sharp in detail but faded not blurred. Dramatic sky, granite ridges, volumetric god-rays.
+
+# खंड 3 · ब्रह्मा का वरदान और नया महासंकट | mood=divine
+
+== 28 | B | low three-quarter monumental angle | fx=rise,snow | sfx=wind-synth,bowl
+NARRATOR: भगीरथ ने हिमालय के दुर्गम शिखरों पर बैठकर सृष्टि के रचयिता भगवान ब्रह्मा की घोर तपस्या आरंभ की.
+IMG: Foreground hero is fully opaque, {bhagirath}, seated in padmasana upon an icy pinnacle, untouched by freezing blizzards or scorching sun, entirely absorbed in divine remembrance. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent cosmic lotus mandala of [brahma] glows with warm saffron light, sharp in detail but faded not blurred. Sheer glacial precipices, swirling snow, volumetric god-rays.
+VID: Snowflakes drift past the tranquil meditating king, a soft golden warmth envelops his chest, gentle breathing beneath the frost.
+
+== 29 | A | eye-level side view | fx=drift,mist | sfx=aura-hum
+NARRATOR: अन्न और जल का त्याग कर, केवल वायु पीकर हजारों वर्षों तक उनका अटूट संकल्प अडिग रहा.
+IMG: The single hero plane: {bhagirath}, his body lean and radiant with spiritual ascetic heat, seated motionless as seasons change around him from blooming rhododendrons to thick winter snow. Changing Himalayan panorama, passing cloud shadows over peaks, volumetric god-rays.
+
+== 30 | B | extreme low-angle monumental view | fx=rise,glow,beam | sfx=divine-hit,shimmer | card=brahma@top
+NARRATOR: अंततः, भगीरथ की तपस्या के ताप से प्रसन्न होकर, स्वयं परमपिता ब्रह्मा उनके सम्मुख प्रकट हुए.
+IMG: Foreground hero is fully opaque, {bhagirath}, kneeling with folded hands and tears of devotion upon the snow. Behind him, inside a swirling white-gold sky vortex, a colossal radiant form of {brahma} emerges seated upon a luminous swan, holding the sacred Vedas and kamandalu, sharp in detail but faded not blurred. Blinding golden-saffron light, celestial clouds parting, volumetric god-rays.
+VID: Golden halo of Brahma pulses with sacred warmth, swan feathers shimmer softly, celestial petals drift through the golden light.
+
+== 31 | B | eye-level three-quarter angle | fx=push-in,glow | sfx=bell,sparkle
+BRAHMA: भगीरथ! तुम्हारी तपस्या से संपूर्ण ब्रह्मांड प्रसन्न है. मांगो, क्या वरदान चाहते हो?
+IMG: Foreground hero is fully opaque, {brahma}, his four heads smiling with profound paternal grace and benevolence, raising his right hand in the varada boon-granting gesture. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent golden aura of the creator illuminates the mountain crest, sharp in detail but faded not blurred. Saffron clouds, divine lotus emblems, volumetric god-rays.
+
+== 32 | B | close portrait angle | fx=drift,rays | sfx=bowl,shimmer
+BHAGIRATH: हे जगतपिता! मेरे साठ हज़ार पूर्वज पाताल में मुक्ति की प्रतीक्षा में हैं. कृपा करके माँ गंगा को पृथ्वी पर भेजने की आज्ञा दें.
+IMG: Foreground hero is fully opaque, {bhagirath}, shown close with hands raised in fervent prayer, eyes shining with boundless hope and filial devotion. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent cascade of pure turquoise heavenly water descending toward dark caverns appears, sharp in detail but faded not blurred. Snowy crags, golden morning glow, volumetric god-rays.
+VID: Single tear of devotion rolls slowly down the hero's cheek, hands steady in prayer, soft golden aura illuminates his brow.
+
+== 33 | B | eye-level dynamic angle | fx=glow,petals | sfx=divine-hit,sparkle
+BRAHMA: तथास्तु! तुम्हारी निःस्वार्थ भक्ति से हम अत्यंत संतुष्ट हैं. गंगा अवश्य पृथ्वी पर उतरेंगी.
+IMG: Foreground hero is fully opaque, {brahma}, pouring sacred water from his golden kamandalu in blessing. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent vision of {ganga} bowing with folded hands before the creator appears, sharp in detail but faded not blurred. Radiant celestial ether, swirling golden light particles, volumetric god-rays.
+
+== 34 | B | low side-profile angle | fx=push-in,shadow | sfx=riser,thunder
+NARRATOR: परंतु इस वरदान के तुरंत बाद, ब्रह्मा जी के मुखमंडल पर एक गंभीर चिंता की रेखाएं उभर आईं.
+IMG: Foreground hero is fully opaque, {brahma}, lowering his hand as his expression turns grave and thoughtful, gazing out toward the fragile mortal world. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent sphere of earth trembling under colossal dark waves appears, sharp in detail but faded not blurred. Darkening skies, deep clouds, volumetric god-rays.
+VID: Grave divine expression, white beards drift slowly in a sudden chill breeze, dark clouds gather in the upper heavens.
+
+== 35 | B | wide low-angle monumental view | fx=shake,lightning | sfx=boom,sea-waves
+BRAHMA: किंतु भगीरथ, क्या तुमने सोचा है कि जब गंगा स्वर्ग से प्रचंड वेग से गिरेंगी, तो उनके इस प्रलयंकारी प्रवाह को कौन संभालेगा?
+IMG: Foreground hero is fully opaque, {brahma}, pointing upward toward the cosmic vault where infinite torrential rivers rage in the celestial firmament. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent cataclysmic tidal wave of water crashing from space appears, sharp in detail but faded not blurred. Cosmic lightning, celestial ether, volumetric god-rays.
+
+== 36 | A | high look-down three-quarter angle | fx=shake,shadow | sfx=stone-grind,rumble
+NARRATOR: गंगा का वेग इतना विनाशकारी होगा कि पृथ्वी उसके आघात को सह नहीं पाएगी और पाताल में विदीर्ण हो जाएगी.
+IMG: The single hero plane: a vision of continents cracking apart under a monumental falling pillar of water, mountain ranges shattering into the ocean, and deep fissures opening into the abyss. Dark cosmic sky, shattered earth crust, boiling waters, volumetric god-rays.
+VID: Earth fissure slowly widens spewing steam and magma, falling torrent crashes against rocks in the distance, dark clouds churn violently.
+
+== 37 | B | close low-angle portrait view | fx=push-in,shadow | sfx=heartbeat,thud
+NARRATOR: यह सुनकर भगीरथ का हृदय कांप उठा — क्या उनके पूर्वजों की मुक्ति का प्रयास पूरे संसार के संकट का कारण बन जाएगा?
+IMG: Foreground hero is fully opaque, {bhagirath}, holding his head with trembling hands in agony and awe, staring in shock at the cosmic dilemma. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent colossal wave threatening to cover the earth appears, sharp in detail but faded not blurred. Cold mountain crags, gathering gloom, volumetric god-rays.
+
+== 38 | B | eye-level three-quarter angle | fx=rise,beam,glow | sfx=divine-hit,shimmer
+BRAHMA: इस संपूर्ण ब्रह्मांड में केवल एक ही हैं जो इस वेग को अपनी जटाओं में थाम सकते हैं — देवों के देव महादेव. जाओ, और शिव को प्रसन्न करो.
+IMG: Foreground hero is fully opaque, {brahma}, placing a reassuring hand near the hero's shoulder, pointing toward the eternal snowy heights of Kailash. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent monumental form of {shiva} with crescent moon and glowing trishul rises, sharp in detail but faded not blurred. Kailash silhouette, divine golden radiance, volumetric god-rays.
+VID: Brahma's reassuring hand glows with divine warmth, Mount Kailash in the distance pulses with tranquil blue-white light, soft clouds part.
+
+# खंड 4 · कैलाश पर तपस्या और गंगा का असीम वेग | mood=bhakti
+
+== 39 | B | wide low-angle view | fx=pan-left,snow | sfx=wind-synth,footsteps
+NARRATOR: भगीरथ ने बिना एक क्षण गंवाए, अपनी यात्रा का रुख कैलाश पर्वत की ओर मोड़ दिया.
+IMG: Foreground hero is fully opaque, {bhagirath}, climbing a sheer snow-covered Himalayan ridge toward the luminous pyramid peak of Mount Kailash gleaming against a turquoise sky. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent silhouette of Kailash crowned by the crescent moon shines, sharp in detail but faded not blurred. Ice bridges, crystalline glaciers, volumetric god-rays.
+
+== 40 | B | low three-quarter monumental angle | fx=push-in,snow | sfx=aura-hum,bowl
+NARRATOR: इस बार उनकी तपस्या पहले से भी अधिक कठोर थी — वे केवल अपने पैर के एक अंगूठे पर खड़े हो गए.
+IMG: Foreground hero is fully opaque, {bhagirath}, balancing with absolute supernatural poise upon a single toe on a knife-edge mountain spire above sea of clouds. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent glowing golden lingam of light pulsates, sharp in detail but faded not blurred. Endless cloud sea below, crisp azure sky, volumetric god-rays.
+VID: Single toe planted firmly on cold granite, heroic posture utterly still, clouds below roll slowly like ocean waves.
+
+== 41 | B | eye-level dynamic angle | fx=drift,glow | sfx=om-mantra,bell
+NARRATOR: दोनों भुजाएं आकाश की ओर उठाए, वे निरंतर भगवान शिव के पंचाक्षरी मंत्र "ॐ नमः शिवाय" का जाप करने लगे.
+IMG: Foreground hero is fully opaque, {bhagirath}, arms raised high in total surrender, lips softly moving as glowing Sanskrit syllables of 'ॐ नमः शिवाय' form in shimmering gold light around his brow. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent meditative face of [shiva] appears, sharp in detail but faded not blurred. Alpenglow on snow, sacred resonance, volumetric god-rays.
+
+== 42 | A | wide eye-level view | fx=pull-out,snow | sfx=wind,bowl
+NARRATOR: सैकड़ों वर्ष बीत गए; ग्रीष्म की तपन और शीतकाल के हिमपात भी उनकी एकाग्रता को डिगा न सके.
+IMG: The single hero plane: {bhagirath}, encrusted with glistening rime and snow, standing like an ancient sacred tree upon the cliff as blizzards sweep around him under the midnight stars. Starry Milky Way arched over Kailash, frozen crags, soft lunar light, volumetric god-rays.
+VID: Northern lights dance softly in the deep night sky, faint falling snow sparkles in starlight, unwavering ascetic stance holds motionless.
+
+== 43 | B | high look-down three-quarter angle | fx=pan-right,rays | sfx=water-flow,shimmer | card=ganga@right-low
+NARRATOR: उधर स्वर्गलोक में, जब माँ गंगा को ज्ञात हुआ कि उन्हें पृथ्वी के उद्धार के लिए नीचे उतरना है, तो उनके दिव्य स्वरूप में स्वर्ग का अदम्य, असीम वेग उमड़ पड़ा.
+IMG: Foreground hero is fully opaque, {ganga}, standing upon the celestial crystal banks of the heavenly river in majestic divine beauty, celestial waters radiating in dazzling rainbows around her. Behind her, inside a swirling white-gold sky vortex, a giant faded semi-transparent roaring celestial waterfall cascading across the cosmos appears, sharp in detail but faded not blurred. Celestial palaces, diamond spray, volumetric god-rays.
+
+== 44 | B | close portrait angle | fx=push-in,water | sfx=sea-waves,riser
+NARRATOR: माँ गंगा का वेग इतना प्रचंड और अलौकिक था कि तीनों लोकों में उसे थामने की शक्ति किसी में नहीं मानी जाती थी.
+IMG: Foreground hero is fully opaque, {ganga}, shown close with majestic divine countenance, her crystalline hair flowing like powerful celestial currents in the heavenly ether. Behind her, inside a swirling white-gold sky vortex, a giant faded semi-transparent colossal deluge of sparkling water appears, sharp in detail but faded not blurred. Iridescent turquoise waters, spray particles, volumetric god-rays.
+VID: Liquid hair swirls and ripples like ocean currents, eyes shine with divine celestial brilliance, shimmering watery jewelry sparkles under heavenly radiance.
+
+== 45 | B | wide low-angle monumental view | fx=shake,lightning | sfx=thunder,riser
+NARRATOR: गंगा का वह स्वर्गिक प्रवाह इतना अगाध था कि यह प्रश्न उठ खड़ा हुआ कि क्या साक्षात महादेव भी इस महावेग को संभाल पाएंगे?
+IMG: Foreground hero is fully opaque, {ganga}, gathering the celestial waters into an enormous swirling vortex of light above the heavenly rim, poised for the sacred descent. Behind her, inside a swirling white-gold sky vortex, a giant faded semi-transparent vision of [shiva] standing upon Kailash appears, sharp in detail but faded not blurred. Cosmic lightning, celestial storm, volumetric god-rays.
+
+== 46 | B | eye-level three-quarter angle | fx=rise,glow,beam | sfx=divine-hit,shimmer | card=shiva@top
+NARRATOR: परंतु सर्वज्ञानी महादेव शिव भगीरथ की निष्काम भक्ति और माँ गंगा के उस अगाध वेग, दोनों को अपने ध्यान में जान चुके थे.
+IMG: Foreground hero is fully opaque, {shiva}, opening his calm lotus eyes on Mount Kailash, an enigmatic, knowing gentle smile touching his lips. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent vision of [bhagirath] in prayer and the celestial river [ganga] above appears, sharp in detail but faded not blurred. Kailash summit, twilight glow, volumetric god-rays.
+VID: Shiva's third eye mark shines with a warm sapphire pulse, rudraksha malas rest calmly on his bare chest, sacred ash on his skin glimmers gently.
+
+== 47 | B | low three-quarter monumental angle | fx=push-in,rays | sfx=bell-synth,shimmer
+NARRATOR: आशुतोष महादेव भगीरथ के समक्ष प्रकट हुए और उनकी अटूट तपस्या से प्रसन्न होकर उन्हें वरदान दिया.
+IMG: Foreground hero is fully opaque, {bhagirath}, collapsing to his knees in joyous weeping at the feet of the towering, luminous {shiva}. Behind them, inside a swirling white-gold sky vortex, a giant faded semi-transparent radiant trident and crescent moon emblem fills the sky, sharp in detail but faded not blurred. Snow peaks bathed in divine warmth, volumetric god-rays.
+
+== 48 | B | close portrait angle | fx=drift,glow | sfx=bowl,aura-hum
+SHIVA: उठो भगीरथ! तुम्हारी भक्ति ने हमें जीत लिया है. हम गंगा के समस्त वेग को अपनी जटाओं में धारण करेंगे.
+IMG: Foreground hero is fully opaque, {shiva}, placing a massive, compassionate hand in blessing above the bowed head of the devotee. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent vision of a peaceful crystal stream nourishing green plains appears, sharp in detail but faded not blurred. Golden alpenglow, sacred calm, volumetric god-rays.
+VID: Shiva's blessing hand emanates a gentle golden light, devotee's shoulders rise and fall with quiet relief, soft mountain mist drifts behind.
+
+== 49 | A | high bird's-eye divine view | fx=pan-left,dust | sfx=shankh,cheer
+NARRATOR: यह सुनकर समस्त देवता, गंधर्व और सप्तर्षि इस अभूतपूर्व ब्रह्मांडीय दृश्य के साक्षी बनने के लिए आकाश में एकत्रित हो गए.
+IMG: The single hero plane: thousands of radiant celestial gods in golden chariots, apsaras with flowers, and ancient sages assembling upon glowing clouds in the heavens, gazing down in awe toward Mount Kailash. Golden cloud canopies, divine instruments, shining heavenly halos, volumetric god-rays.
+
+== 50 | B | wide low-angle monumental view | fx=drift,mist | sfx=cave-drone,riser
+NARRATOR: संपूर्ण सृष्टि थम-सी गई; एक तरफ थी वेग की पराकाष्ठा, और दूसरी तरफ स्थिरता के साक्षात ईश्वर.
+IMG: Foreground hero is fully opaque, {bhagirath}, standing with folded hands on a lower terrace, gazing up in breathless anticipation. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent dual balance of [ganga] roaring above and [shiva] poised below appears, sharp in detail but faded not blurred. Dark purple horizon, hushed cosmic silence, volumetric god-rays.
+VID: Low clouds drift slowly across the dark valley, distant stars twinkle in anticipation, hero's silhouette stands motionless against the vast sky.
+
+# खंड 5 · वेग और स्थिरता का महामिलन | mood=tension
+
+== 51 | B | extreme low-angle monumental view | fx=rise,shake | sfx=damru,boom | card=shiva@top
+NARRATOR: वह महान क्षण आ ही गया. भगवान शिव कैलाश के सर्वोच्च शिखर पर अपने दोनों चरण दृढ़ता से जमाकर खड़े हो गए.
+IMG: Foreground hero is fully opaque, {shiva}, standing monumental like an unyielding mountain of cosmic consciousness, legs braced, bare chest broad and fearless against the celestial void. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent cosmic pillar of fire and ice rises into infinity, sharp in detail but faded not blurred. Craggy peak, howling upper winds, volumetric god-rays.
+VID: Tiger skin sash sways slightly in the high-altitude gale, damru ribbons flutter, Shiva's gaze remains locked on the zenith with serene authority.
+
+== 52 | B | low three-quarter monumental angle | fx=pan-right,lightning | sfx=wind-synth,whoosh
+NARRATOR: उन्होंने अपनी घनी, विशाल जटाओं के बंधनों को खोल दिया, और वे जटाएं संपूर्ण आकाश में एक अनंत महाजाल की भांति फैल गईं.
+IMG: Foreground hero is fully opaque, {shiva}, untying the sacred knot of his matted hair; thick black-brown jata locks billow outward, expanding across the horizon like dense thunderclouds spanning miles. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent cosmic mandala of tangled locks eclipses the stars, sharp in detail but faded not blurred. Midnight sky, celestial lightning, volumetric god-rays.
+VID: Vast matted jata locks billow and spread outward across the frame in majestic slow motion, starry sky peeks between the strands.
+
+== 53 | B | high look-down three-quarter angle | fx=shake,water,lightning | sfx=thunder,sea-waves
+NARRATOR: उधर स्वर्ग के द्वारों से, अपने समस्त दिव्य वेग और अलौकिक शक्ति के साथ, माँ गंगा ने पृथ्वी की ओर पावन अवतरण आरंभ किया.
+IMG: Foreground hero is fully opaque, {ganga}, transformed into a colossal, radiant living deluge of turquoise and white foaming waters, plunging downward from the heavenly clouds in majestic power. Behind her, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of the goddess glowing with celestial splendor appears, sharp in detail but faded not blurred. Shattered celestial clouds, spray rainbows, volumetric god-rays.
+VID: Torrential waters plunge downward in terrifying power, frothing spray rolls outward in waves, lightning illuminates the cascading waterfall.
+
+== 54 | A | wide low-angle monumental view | fx=shake,water | sfx=water-fall,boom
+NARRATOR: उनका प्रवाह ऐसा था मानो आकाश से जल का कोई विशाल पर्वत ही नीचे गिर रहा हो.
+IMG: The single hero plane: a monumental, apocalyptic vertical column of roaring water, miles wide, crashing down from the highest heavens toward the tiny crags of earth below. Sky obscured by white torrents, shockwaves rippling through the atmosphere, volumetric god-rays.
+
+== 55 | B | eye-level dynamic angle | fx=shake,lightning | sfx=thunder,riser
+NARRATOR: गंगा की गर्जना से दसों दिशाएं कांप उठीं; देवता भयभीत होकर पीछे हट गए कि कहीं यह प्रलय पूरी पृथ्वी को बहा न ले जाए.
+IMG: Foreground hero is fully opaque, {bhagirath}, shielding his face with one arm as violent wind and mist lash the mountain, standing ground only through sheer devotion. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent host of devas in awe appears, sharp in detail but faded not blurred. Flying spray, roaring tempest, volumetric god-rays.
+
+== 56 | B | extreme low-angle monumental view | fx=shake,beam,glow | sfx=divine-hit,boom-synth
+NARRATOR: और फिर, स्वर्ग का वह असीम जलप्रपात सीधे महादेव शिव के मस्तक पर आ गिरा!
+IMG: Foreground hero is fully opaque, {shiva}, standing immovable as the colossal cosmic waterfall strikes the center of his brow and open jata with earth-shattering force. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent shockwave of white-gold divine light explodes across the heavens, sharp in detail but faded not blurred. Blinding foam, explosive water spray, volumetric god-rays.
+VID: The cosmic impact erupts in slow motion with glowing white-gold ripples, Shiva's head remains entirely unmoved, divine shockwaves radiate outward.
+
+== 57 | B | low three-quarter monumental angle | fx=push-in,water | sfx=aura-hum,water-swirl
+NARRATOR: परंतु जैसे ही गंगा शिव के मस्तक से टकराईं, एक अद्‍भुत चमत्कार घटित हुआ.
+IMG: Foreground hero is fully opaque, {shiva}, absorbing the endless deluge; his matted jata strands act like an infinite labyrinth, wrapping around the roaring waters. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent maze of dark hair absorbing an ocean appears, sharp in detail but faded not blurred. Vanishing cataracts, swirling water ribbons, volumetric god-rays.
+
+== 58 | A | close dynamic view | fx=drift,water | sfx=water-flow,whoosh-soft
+NARRATOR: शिव की जटाएं किसी अथाह महासागर की तरह फैल गईं और माँ गंगा की समूची धारा को अपने भीतर समेटने लगीं.
+IMG: The single hero plane: detailed close view of thick, sacred matted jata locks, where torrential rivers of foaming white and crystal-blue water flow inward and circle endlessly through dark coiled strands without escaping. Sacred rudraksha beads, glinting crescent moon, volumetric god-rays.
+VID: Crystal-clear water spirals smoothly through the dense matted locks, frothing foam calms into smooth ripples, gentle blue luminescence.
+
+== 59 | B | eye-level three-quarter angle | fx=push-in,mist | sfx=sea-waves,cave-drone
+NARRATOR: माँ गंगा का वह असीम महाप्रवाह, जिसे संभालना असंभव था, देवाधिदेव महादेव की जटाओं के अनंत विस्तार में समा गया.
+IMG: Foreground hero is fully opaque, {ganga}, her form nestled within swirling watery spirals inside the dark thickets of jata, her countenance tranquil and reverently awestruck. Behind her, inside a swirling white-gold sky vortex, a giant faded semi-transparent serene face of [shiva] smiling gently appears, sharp in detail but faded not blurred. Dense hair labyrinth, peaceful water ripples, volumetric god-rays.
+
+== 60 | B | wide low-angle monumental view | fx=drift,rays | sfx=shimmer,bowl
+NARRATOR: पृथ्वी पर संकट की एक बूँद भी नहीं गिरी; माँ गंगा का वह प्रचंड वेग महादेव के शांत और अनंत स्वरूप में समाकर पूर्णतः शांत हो चुका था.
+IMG: Foreground hero is fully opaque, {shiva}, standing serene and peaceful upon the snowy crag, hair gathered softly around his shoulders, breathing quietly as the sky clears to gold. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent tranquil blue sky free of storm clouds opens, sharp in detail but faded not blurred. Quiet snow peaks, golden dawn light, volumetric god-rays.
+VID: Shiva stands in sublime peace, peaceful golden rays wash over the snow, gentle water droplets glisten on his forehead like pearls.
+
+== 61 | B | close low-angle portrait view | fx=push-in,shadow | sfx=heartbeat,bowl
+NARRATOR: यह देखकर भगीरथ की चिंता फिर बढ़ गई — पृथ्वी तो बच गई, परंतु माँ गंगा तो महादेव की विशाल जटाओं में ही समाकर रह गईं!
+IMG: Foreground hero is fully opaque, {bhagirath}, looking up at the serene Mahadev with wide, pleading eyes and folded hands. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent vision of the unredeemed ashes of his ancestors in the dark underworld appears, sharp in detail but faded not blurred. Still mountain air, melting snow, volumetric god-rays.
+VID: Hero's chest heaves with nervous anxiety, hands tremble slightly in prayer, soft mountain breeze rustles his saffron robes.
+
+# खंड 6 · महादेव की कृपा और सात पावन धाराएं | mood=divine
+
+== 62 | B | eye-level dynamic angle | fx=drift,glow | sfx=bell,bowl
+NARRATOR: भगीरथ ने अश्रुपूर्ण नेत्रों से एक बार फिर देवाधिदेव शिव की स्तुति की और गंगा को मुक्त करने की प्रार्थना की.
+IMG: Foreground hero is fully opaque, {bhagirath}, prostrating before the feet of Mahadev upon the cold Himalayan granite, his forehead touching the sacred ground. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent golden aura of sincere prayer ascends toward the deity, sharp in detail but faded not blurred. Mountain wildflowers, peaceful granite ledge, volumetric god-rays.
+
+== 63 | B | low side-profile angle | fx=push-in,rays | sfx=aura-hum,shimmer
+NARRATOR: महादेव ने देखा कि माँ गंगा का प्रचंड वेग अब शांत हो चुका है और वे जगत-कल्याण के लिए एक अत्यंत सौम्य, पावन रूप धारण कर चुकी हैं.
+IMG: Foreground hero is fully opaque, {shiva}, looking down into the strands of his hair with deep fatherly compassion and a tender divine smile. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of {ganga} with hands folded in reverent grace and humble devotion appears, sharp in detail but faded not blurred. Golden morning radiance, Himalayan silence, volumetric god-rays.
+VID: Shiva's smile deepens with cosmic love, subtle nod of divine approval, soft golden light illuminates the snow around his feet.
+
+== 64 | B | close portrait angle | fx=drift,water | sfx=water-flow,sparkle
+NARRATOR: माँ गंगा के पावन स्वरूप में अब केवल संपूर्ण सृष्टि और प्राणियों के उद्धार की असीम करुणा थी.
+IMG: Foreground hero is fully opaque, {ganga}, her divine face now serene, eyes filled with soft tears of maternal love and benevolence, glowing with pure crystalline brilliance. Behind her, inside a swirling white-gold sky vortex, a giant faded semi-transparent lotus of pure white light blossoms, sharp in detail but faded not blurred. Crystalline water reflections, soft cyan glow, volumetric god-rays.
+
+== 65 | B | extreme low-angle monumental view | fx=rise,glow,beam | sfx=divine-hit,shimmer
+NARRATOR: महादेव मुस्कुराए, और उन्होंने अपनी जटाओं की एक छोटी-सी लट को हल्के से निचोड़कर एक सिरा खोल दिया.
+IMG: Foreground hero is fully opaque, {shiva}, delicately loosening a single slender coil of his dark matted jata with his graceful fingers. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent beam of crystalline light piercing the earth appears, sharp in detail but faded not blurred. Brilliant blue Himalayan sky, radiant sunbeams, volumetric god-rays.
+VID: Shiva's fingers gently release the single lock of hair, a brilliant silver droplet forms at the tip, slow drop of pure nectar falls.
+
+== 66 | B | eye-level dynamic angle | fx=push-in,water,rays | sfx=water-flow,sparkle
+NARRATOR: उस लट से अमृत के समान शीतल, शांत और निर्मल जल की पावन धारा कलकल करती हुई धरती पर प्रवाहित हो उठी.
+IMG: Foreground hero is fully opaque, {bhagirath}, looking in awe as a sparkling turquoise-silver stream cascades gently down the rocky slopes of Gangotri like liquid light. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent vision of [shiva] smiling in benediction appears, sharp in detail but faded not blurred. Sparkling granite boulders, alpine grass, volumetric god-rays.
+VID: Pristine crystal water ripples over smooth stones in mesmerizing clarity, sunbeams glint off small splashes, fresh green moss glistens.
+
+== 67 | A | high bird's-eye divine view | fx=pan-right,rays | sfx=water-flow,shankh
+NARRATOR: वाल्मीकि रामायण के अनुसार, भगवान शिव ने गंगा को एक ही धारा में नहीं छोड़ा, बल्कि उन्हें सात पवित्र धाराओं में विभाजित कर दिया.
+IMG: The single hero plane: a breathtaking high panoramic view of seven luminous silver rivers fanning out across the vast topography of the subcontinent from the snowline of the Himalayas. Green valleys, winding blue ribbons, golden morning sunlight, volumetric god-rays.
+
+== 68 | A | wide eye-level view | fx=pan-left,mist | sfx=water-fall,bowl
+NARRATOR: तीन पावन धाराएं पूर्व की ओर बहीं, और तीन धाराएं पश्चिम की ओर; जिससे संपूर्ण पृथ्वी धन्य हो गई.
+IMG: The single hero plane: majestic parallel rivers winding through fertile plains and ancient cedar forests, watering dry earth and creating lush green riverbanks under clear blue skies. Distant mountain ranges, blooming river valleys, morning mist, volumetric god-rays.
+VID: River currents flow smoothly past ancient forests, birds soar lazily across the wide sky, golden morning mist lifts off the water surface.
+
+== 69 | B | low three-quarter monumental angle | fx=push-in,dust | sfx=horse-run,water-flow
+NARRATOR: और सातवीं परम पावन धारा राजा भगीरथ के रथ के पीछे-पीछे चलने लगी.
+IMG: Foreground hero is fully opaque, {bhagirath}, standing resolute on a magnificent golden chariot pulled by white steeds, holding the reins with calm majesty. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent river of swirling turquoise water following his chariot wheels appears, sharp in detail but faded not blurred. Riverbank sands, morning breeze, volumetric god-rays.
+VID: Chariot wheels roll smoothly across golden sand, horses' white manes sway rhythmically, clear turquoise river follows faithfully behind.
+
+== 70 | B | eye-level side-profile view | fx=drift,glow | sfx=bell-synth,shimmer
+NARRATOR: भगीरथ द्वारा पृथ्वी पर लाई जाने के कारण ही, माँ गंगा का यह पावन स्वरूप 'भागीरथी' कहलाया.
+IMG: Foreground hero is fully opaque, {bhagirath}, turning back from his chariot with a peaceful smile to look at the living goddess {ganga} flowing lovingly behind him. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent celestial crown of Ganga shines, sharp in detail but faded not blurred. Verdant plains, blooming lotus blossoms, volumetric god-rays.
+
+# खंड 7 · महर्षि जह्नु और जाह्नवी का रहस्य | mood=bhakti
+
+== 71 | B | wide low-angle view | fx=pan-right,dust | sfx=chariot,water-flow
+NARRATOR: राजा भगीरथ अपने दिव्य रथ पर आगे-आगे मार्गदर्शन करते हुए चले, और भागीरथी गंगा उनके पीछे-पीछे कलकल नाद करती आगे बढ़ीं.
+IMG: Foreground hero is fully opaque, {bhagirath}, driving his chariot along a winding dirt road through ancient Indian villages, where joyous villagers line the paths with flowers. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent river of shimmering blue waters nourishing the dry land appears, sharp in detail but faded not blurred. Thriving fields, banyan groves, volumetric god-rays.
+VID: Villagers shower flower petals from riverbanks, chariot moves forward with steady grace, shimmering river water laps against the sandy shore.
+
+== 72 | A | wide eye-level view | fx=pan-left,petals | sfx=temple-bell,cheer
+NARRATOR: जहाँ-जहाँ से गंगा गुजरीं, वहाँ की बंजर धरती हरी-भरी हो गई और युगों-युगों की प्यास शांत हो गई.
+IMG: The single hero plane: parched cracked desert soil transforming before the viewer's eyes into emerald green wheat fields, blooming lotus ponds and shady groves as the holy river touches the land. Flocks of white cranes, blooming kadamba trees, warm golden sunlight, volumetric god-rays.
+
+== 73 | B | low three-quarter angle | fx=push-in,smoke | sfx=fire-synth,chant | card=jahnu@left-low
+NARRATOR: किंतु अपनी इस लंबी यात्रा में, गंगा की तीव्र धारा महान तपस्वी महर्षि जह्नु के शांत आश्रम में जा पहुँची.
+IMG: Foreground hero is fully opaque, {jahnu}, seated beside his sacred sacrificial yajna altar under a giant banyan tree, chanting mantras in deep yogic focus. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent surge of rapid river water approaching the hermitage boundary appears, sharp in detail but faded not blurred. Ascetic huts, deer grazing peacefully, fragrant sacred smoke, volumetric god-rays.
+
+== 74 | A | eye-level dynamic angle | fx=shake,water | sfx=water-fall,thud
+NARRATOR: गंगा के उन्मुक्त प्रवाह ने महर्षि के यज्ञ मंडप, समिधा और पूजन सामग्री को अपने साथ बहा दिया.
+IMG: The single hero plane: rushing clear waters sweeping through the thatched hermitage courtyard, extinguishing sacred fire embers with a hiss, and carrying away wooden ladles, kusha grass mats and earthen bowls. Floating ritual items, swirling ripples around tree trunks, volumetric god-rays.
+VID: Water currents sweep across the hermitage ground in swift motion, sacrificial smoke hisses as water touches the fire altar, tree leaves tremble.
+
+== 75 | B | extreme low-angle monumental view | fx=shake,fire,glow | sfx=divine-hit,boom | card=jahnu@left-low
+NARRATOR: यज्ञ में इस अप्रत्याशित विघ्न को देखकर, महान तपस्वी महर्षि जह्नु ने अपनी असीम योग-शक्ति से गंगा की संपूर्ण धारा का आचमन कर लिया!
+IMG: Foreground hero is fully opaque, {jahnu}, standing towering with intense ascetic majesty, lifting his cupped palm to his mouth as the entire river transforms into a glowing funnel of water entering his lips. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent dry riverbed appearing instantly appears, sharp in detail but faded not blurred. Astonished forest hermitage, sudden silence, volumetric god-rays.
+VID: The entire river water funnels smoothly into the sage's hand and mouth, the sage's ascetic aura blazes with intense orange light, absolute stillness settles.
+
+== 76 | B | close portrait angle | fx=push-in,shadow | sfx=heartbeat,bowl
+NARRATOR: गंगा के अचानक लुप्त हो जाने से भगीरथ स्तब्ध रह गए; उन्होंने देवताओं सहित हाथ जोड़कर महर्षि जह्नु की विनम्र स्तुति की.
+IMG: Foreground hero is fully opaque, {bhagirath}, kneeling before the formidable sage with folded hands and bowed head, explaining the sacred mission of his ancestors' salvation. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent host of devas offering flowers from above appears, sharp in detail but faded not blurred. Dry riverbed stones, quiet hermitage, volumetric god-rays.
+
+== 77 | B | eye-level dynamic angle | fx=rise,rays,glow | sfx=divine-hit,sparkle
+NARRATOR: भगीरथ की धर्मनिष्ठा और प्रार्थना से प्रसन्न होकर, महर्षि जह्नु ने गंगा को अपनी पुत्री मानकर अपने कान के मार्ग से पुनः बाहर प्रवाहित कर दिया.
+IMG: Foreground hero is fully opaque, {jahnu}, with a calm, paternal smile of approval, gently tilting his head as a thin, brilliant crystalline stream of water emerges from his ear and expands back into the river. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of {ganga} bowing with daughterly affection appears, sharp in detail but faded not blurred. Golden morning light, revitalized hermitage, volumetric god-rays.
+VID: Pure crystalline stream flows gracefully from the sage's ear expanding into a broad river, sage's eyes crinkle with gentle paternal affection, golden light blossoms.
+
+== 78 | B | low side-profile angle | fx=drift,petals | sfx=bell,shimmer
+NARRATOR: महर्षि जह्नु की कन्या बनने के कारण ही, माँ गंगा का एक और अमर नाम 'जाह्नवी' पड़ा.
+IMG: Foreground hero is fully opaque, {ganga}, wearing a delicate garland of forest jasmine, flowing forward with renewed grace, humility and maternal tenderness. Behind her, inside a swirling white-gold sky vortex, a giant faded semi-transparent silhouette of the venerable sage [jahnu] raising his hand in blessing appears, sharp in detail but faded not blurred. Flourishing riverbanks, drifting white petals, volumetric god-rays.
+
+# खंड 8 · पाताल में भस्म-स्पर्श और पूर्वजों की मुक्ति | mood=bhakti
+
+== 79 | B | wide low-angle view | fx=pan-right,shadow | sfx=water-flow,cave-drone
+NARRATOR: अनेक बाधाओं को पार करते हुए, अंततः भगीरथ गंगा को उस पाताल गुफा तक ले आए, जहाँ उनके पूर्वजों की भस्म पड़ी थी.
+IMG: Foreground hero is fully opaque, {bhagirath}, leading the crystal-blue river down the massive chasm into the subterranean netherworld, torchlight and divine river glow illuminating the dark cavern. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent golden path descending into darkness appears, sharp in detail but faded not blurred. Cavern stalactites, glowing water reflections on damp rock, volumetric god-rays.
+VID: Turquoise river waters rush smoothly down the stone subterranean channel, water reflections dance across ancient cave walls, hero leads forward calmly.
+
+== 80 | A | wide eye-level view | fx=pull-out,shadow | sfx=bowl,wind
+NARRATOR: वहाँ साठ हज़ार राजकुमारों की शापित राख का एक विशाल पर्वत अंधकार में युगों से अपनी मुक्ति की प्रतीक्षा कर रहा था.
+IMG: The single hero plane: a colossal, desolate mountain of grey ash filling a vast subterranean amphitheatre, where faint ghostly silhouettes of the trapped princes linger in silent torment. Dim stalactites, silent cavern shadows, cold stone floor, volumetric god-rays.
+
+== 81 | B | low three-quarter monumental angle | fx=push-in,water,glow | sfx=water-flow,shimmer
+NARRATOR: जैसे ही भागीरथी गंगा की पहली पावन लहर ने उस राख के ढेर को स्पर्श किया, पाताल में एक दिव्य प्रकाश फैल गया.
+IMG: Foreground hero is fully opaque, {bhagirath}, watching with breathless awe as the crystalline turquoise water surges over the base of the massive ash mound, turning the grey ash into glowing golden light. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent smiling form of [ganga] embracing the fallen souls appears, sharp in detail but faded not blurred. Blinding golden water ripples, dissolving shadows, volumetric god-rays.
+VID: Crystalline water laps gently over the consecrated ash, golden embers spark and dissolve into pure light, darkness melts into warm golden illumination.
+
+== 82 | B | extreme low-angle monumental view | fx=rise,beam,glow | sfx=divine-hit,bell-synth
+NARRATOR: एक क्षण में सारा शाप मिट गया, और साठ हज़ार राजकुमार दिव्य रूप धारण कर प्रकाशपुंज बन गए!
+IMG: Foreground hero is fully opaque, {sagar_sons}, now transformed into radiant celestial beings with golden crowns and glowing white-gold silk robes, their faces shining with supreme peace and gratitude. Behind them, inside a swirling white-gold sky vortex, a giant faded semi-transparent open portal to the highest heavenly realms radiates, sharp in detail but faded not blurred. Ascending pillars of light, showering golden petals, volumetric god-rays.
+VID: Thousands of luminous divine spirits ascend gracefully toward the heavenly portal, radiant smiles of gratitude, golden beams illuminate the cavern.
+
+== 83 | B | eye-level dynamic angle | fx=drift,petals | sfx=shankh,cheer
+NARRATOR: दिव्य विमानों में बैठकर, पूर्वजों ने भगीरथ को कोटि-कोटि आशीर्वाद दिया और स्वर्गारोहण किया — पीढ़ियों का संकल्प आज सिद्ध हुआ.
+IMG: Foreground hero is fully opaque, {bhagirath}, weeping tears of divine fulfillment as he looks upward, watching hundreds of glowing celestial vimana chariots ascending into the open heavens. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent image of his ancestors [dilip] and [anshuman] smiling in eternal peace shines, sharp in detail but faded not blurred. Shower of heavenly parijata flowers, golden dawn breaking, volumetric god-rays.
+
+# निष्कर्ष · अटूट संकल्प और महामंत्र | mood=calm
+
+== 84 | B | close portrait angle | fx=push-in,glow | sfx=om-mantra,bowl
+NARRATOR: यह पावन कथा हमें सिखाती है कि सच्ची शक्ति प्रलयंकारी वेग में नहीं, बल्कि शिव जैसी धैर्यवान स्थिरता और भगीरथ जैसी निष्काम भक्ति में है.
+IMG: Foreground hero is fully opaque, {shiva}, seated in eternal padmasana on Kailash, the small crescent moon and the gentle stream of Ganga resting peacefully upon his brow. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent radiant lotus of cosmic dharma blossoms, sharp in detail but faded not blurred. Pure Himalayan twilight, transcendent stillness, volumetric god-rays.
+VID: Shiva's serene face radiates calm cosmic consciousness, faint river ribbon in his jata glitters like liquid diamond, crescent moon pulses gently.
+
+== 85 | B | wide low-angle monumental view | fx=pan-right,rays | sfx=shimmer,temple-bell
+NARRATOR: राजा भगीरथ का यह 'भगीरथ प्रयास' युगों-युगों तक मानव जाति को सिखाता रहेगा कि अटूट संकल्प के आगे स्वयं ईश्वर को भी झुकना पड़ता है.
+IMG: Foreground hero is fully opaque, {bhagirath}, standing peacefully on the banks of the sacred river at Haridwar as evening diyas float on the golden waters, looking up with folded hands. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent vision of [shiva] raising his hand in eternal protection appears, sharp in detail but faded not blurred. Floating oil lamps, sacred river ghats, sunset glow, volumetric god-rays.
+VID: Little brass diyas with flickering flames drift slowly across the golden water, evening bells ring in the distance, river ripples reflect the temple lights.
+
+== 86 | B | eye-level dynamic angle | fx=rise,glow,beam | sfx=bell-synth,shankh
+NARRATOR: बोलिए, हर हर गंगे! हर हर महादेव! अगर आपको यह दिव्य कथा पसंद आई हो, तो वीडियो को लाइक करें, शेयर करें और चैनल को सब्सक्राइब अवश्य करें.
+IMG: Foreground hero is fully opaque, {shiva}, standing alongside the resplendent goddess {ganga} on the sacred heights of the Himalayas, both hands raised in universal blessing over all living beings. Behind them, inside a swirling white-gold sky vortex, a giant faded semi-transparent glowing golden emblem of the channel mandala radiates, sharp in detail but faded not blurred. Radiant golden-orange sunset, showering celestial blossoms, volumetric god-rays.
+VID: Divine smiles of Mahadev and Devi Ganga radiate infinite warmth, golden blossoms drift softly down through the air, sacred halo pulses with light.

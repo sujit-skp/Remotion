@@ -70,6 +70,19 @@ def main():
         link(out, pub / "img" / f"scene{n}.jpg")
         assets["images"].append(n)
 
+    # Also include existing 4K images if intermediate PNGs were cleaned up
+    if k4.is_dir():
+        for p in sorted(k4.glob("scene*.jpg"), key=lambda p: int(re.sub(r"\D", "", p.stem) or 0)):
+            m = re.fullmatch(r"scene(\d+)", p.stem)
+            if not m:
+                continue
+            n = int(m[1])
+            if n in seen_scenes:
+                continue
+            seen_scenes.add(n)
+            link(p, pub / "img" / f"scene{n}.jpg")
+            assets["images"].append(n)
+
     # Collect all 3D CGI and 2D vector animated videos (MP4, WebM, MOV)
     vids = story / "media" / "videos" / "scenes" if (story / "media" / "videos" / "scenes").is_dir() else (story / "media" / "videos" if (story / "media" / "videos").is_dir() else story / "videos")
     if vids.is_dir():

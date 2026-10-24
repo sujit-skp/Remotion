@@ -1,0 +1,53 @@
+# Story 08 skits for tools/dialogue.mjs (voices chosen at the voiceover step; gaps 50-100 ms)
+@ETHAN <voice-tbd>
+@BRAIN <voice-tbd>
+
+# SKIT 1
+ETHAN: [wry humor] We walked in eleven seconds ago. Can we just eat a chip like a normal person?
+BRAIN: [urgent] Negative. Kevin blinked three times when he said he liked your jacket, and someone in the kitchen just sighed.
+ETHAN: [wry humor] Kevin has dry eyes. And that sigh was the espresso machine.
+BRAIN: [urgent] That's exactly what an angry espresso machine wants you to think.
+
+# SKIT 2
+ETHAN: [wry humor] Why are my palms sweating? Why do I feel like I forgot to pay a bill from 2019?
+BRAIN: [playful] Great news! I scanned the woman next to us, and I downloaded her whole mood into your stomach.
+ETHAN: [wry humor] Why would you download a stranger's mood into my stomach?
+BRAIN: [playful] It's called empathy. Now clench your jaw so we match.
+
+# SKIT 3
+BRAIN: [urgent] Breaking news. Hurricane Thanks is heading straight for us.
+ETHAN: [wry humor] It's a period. People use periods.
+BRAIN: [urgent] Yesterday it was "Thanks!" with an exclamation mark. Today, a period. Pack the car.
+ETHAN: [wry humor] Or he typed it with one hand while holding a coffee.
+BRAIN: [playful] Interesting theory. Anyway, I've started drafting your resignation letter.
+
+# SKIT 4
+ETHAN: [wry humor] She's telling the best part of her story. Can I please hear it?
+BRAIN: [playful] Absolutely. But first, a crouton, six tables away, in full surround sound.
+ETHAN: [wry humor] Why is the crouton louder than my date?
+BRAIN: [playful] Because it's crunchy. Turning it up.
+
+# SKIT 5
+ETHAN: [wry humor] My stomach made one noise. One.
+BRAIN: [urgent] Code red. We have a gurgle. This could be anything.
+ETHAN: [wry humor] It's iced coffee. I drank it in four sips.
+BRAIN: [urgent] Exactly. A cold liquid, entering a warm body. Nobody panic. I'm panicking.
+
+# SKIT 6
+ETHAN: [wry humor] We sat on a couch for two hours. We did nothing.
+BRAIN: [playful] Nothing? Here's the itemized bill. Three hundred eyebrows decoded. Eight moods copied. Forty sighs analyzed.
+ETHAN: [wry humor] And what's this last line?
+BRAIN: [playful] Smiling while dying inside. That one's extra.
+
+# SKIT 7
+BRAIN: [urgent] Ethan. She yawned. At ten thirty.
+ETHAN: [wry humor] People yawn at ten thirty. It's ten thirty.
+BRAIN: [urgent] Follow the yarn. In April 2022, you told a joke about her cat. The cat looked offended. The yawn is revenge.
+ETHAN: [wry humor] She's yawning because she has work in the morning.
+BRAIN: [playful] That's what the cat wants you to think.
+
+# SKIT 8
+ETHAN: [wry humor] Ethan's radar is at full power right now. That's data, not danger.
+BRAIN: [urgent] Wait. You named it. And you said it like a narrator. I can't work under these conditions.
+ETHAN: [wry humor] You can keep watching. Just stop pressing the button.
+BRAIN: [playful] Fine. I'll be a calm, creative radar. Does it come with snacks?

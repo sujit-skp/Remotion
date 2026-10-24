@@ -99,7 +99,11 @@ const gpuPart = async (i, s, e) => {
   fs.rmSync(frames, { recursive: true, force: true });
   const scale = quality.find((x) => x.startsWith("--scale")) ?? "--scale=1";
   run(["remotion", "render", comp, frames, `--frames=${s}-${e}`, "--sequence", "--image-format=jpeg", "--jpeg-quality=95", "--gl=angle", scale, ...extra]);
-  const first = fs.readdirSync(frames).filter((f) => f.endsWith(".jpeg")).sort()[0];
+  const first = fs.readdirSync(frames).filter((f) => f.endsWith(".jpeg")).sort((a, b) => {
+    const na = parseInt(a.replace(/\D/g, "") || 0, 10);
+    const nb = parseInt(b.replace(/\D/g, "") || 0, 10);
+    return na - nb;
+  })[0];
   const m = first.match(/^(.*?)(\d+)\.jpeg$/);
   const pattern = path.join(frames, `${m[1]}%0${m[2].length}d.jpeg`);
   const start = String(Number(m[2]));
@@ -144,7 +148,26 @@ for (const [i, [s, e]] of parts.entries()) {
   else run(["remotion", "render", comp, file(i), `--frames=${s}-${e}`, "--muted", ...quality, ...extra]);
 }
 const missing = parts.map((_, i) => i).filter((i) => !fs.existsSync(file(i)));
-if (missing.length) throw new Error(`missing parts: ${missing.map((i) => i + 1).join(", ")}`);
+if (missing.length) {
+  if (only) {
+    console.log(`\nPart(s) ${only.map((n) => n + 1).join(", ")} rendered in parts/!`);
+    for (const i of only) {
+      if (fs.existsSync(file(i))) {
+        const [s, e] = parts[i];
+        const partAudio = path.join(partsDir, `${name}-${String(i + 1).padStart(2, "0")}-audio.wav`);
+        const partPreview = path.join(path.dirname(out), `${name.replace("-4K", "")}-Part${i + 1}-4K.mp4`);
+        console.log(`\nMuxing audio for Part ${i + 1} (${fmt(s)}–${fmt(e + 1)}) → ${path.relative(process.cwd(), partPreview)}...`);
+        run(["remotion", "render", comp, partAudio, `--frames=${s}-${e}`, "--codec=wav", ...extra]);
+        execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", file(i), "-i", partAudio, "-c:v", "copy", "-c:a", "aac", "-b:a", "320k", "-movflags", "+faststart", "-shortest", partPreview], { stdio: "inherit" });
+        fs.rmSync(partAudio, { force: true });
+        console.log(`Part ${i + 1} complete with audio: ${partPreview}`);
+      }
+    }
+    console.log(`Remaining parts to render before joining: ${missing.map((i) => i + 1).join(", ")}`);
+    process.exit(0);
+  }
+  throw new Error(`missing parts: ${missing.map((i) => i + 1).join(", ")}`);
+}
 
 // ---------- audio once, for the whole film (fast: no frames are screenshotted)
 const audio = path.join(partsDir, `${name}-audio.wav`);

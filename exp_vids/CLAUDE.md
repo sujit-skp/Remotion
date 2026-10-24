@@ -86,7 +86,10 @@ User feedback after a render: fix in code, stills-check the changed times, re-re
 Reference build: `src/Brainwash/` + `Stories/07 HowBrainwashingActuallyWorks/` (its `plan.md` logs every decision).
 - **Hybrid documentary look** (when the topic has real history): ~90 % our 2D drawings, real archive photos (Wikimedia Commons PD/CC,
   credits in `media/archival-credits.json` and the description), a few Flow AI stills (captioned "Illustration · AI image"; then the
-  package gets `ai-content: yes`). **No AI video.** Photo shots 3–6 s with a slow zoom; handwritten key-phrase captions typed as spoken.
+  package gets `ai-content: yes`). **No AI video** (user, 2026-10-24, Story 08: "lets drop the video plan, have only images" —
+  the masked-video idea from earlier that day is dropped): Flow `prompts.txt` gets `Image:` lines only. Flow stills may sit
+  masked inside a shaped frame in our 2D sets (round lens, monitor, wall frame, window; `src/Aware/lib/clip.tsx` MaskedClip),
+  captioned "Illustration · AI image", generic people only. Photo shots 3–6 s with a slow zoom; handwritten key-phrase captions typed as spoken.
 - **Long-form scenes the Story 03 way** (user, 2026-10-23: "for the long video also create scenes like story 03"; reference
   `src/TrickBrain3/` + its `README.md`): each part is built from a few big **wide sets** (worlds wider than the frame, e.g. 2600–7800
   px, rooms side by side) that hold everything the beat needs from the start; the camera (`SafeShot`, keys `[t, zoom, fx, fy]`,
@@ -156,6 +159,20 @@ The user does not want approval stops: make these decisions yourself from the st
 - **Own setup per story**: every story gets its own newly designed sets/environments (not reused sets from earlier stories, not generic dark rooms); bright and detailed.
 - **Fresh lead per story**: define the story's lead in `src/<Story>/lib/cast.tsx` as a `Figure` wrapper with its own shirt colour, hair and accessories (story 03 used `Hero`: teal shirt `#12a39a`, messy brown hair, round glasses). Don't reuse Everyman or a previous lead; the Brain mascot and Scientist may recur.
 - **Characters never talk**: no `talking` mouth animation on any Figure or Brain — the narrator is the only voice. Characters react with expressions and poses instead.
+  **One exception, the on-screen HOST** (user, 2026-10-24, after `Stories/08 WhyBeingToAwareHurts/media/refVid/`): "Bazi",
+  `src/core/Host.tsx`, is the narrator's face and the only character whose mouth moves, and only while the narrator speaks
+  (`talk` 0–1 from the voiceover word timings). Cute chibi look; hair and face give "a glance of" Trump (user's request: a
+  caricature-style nod, not a copy — swept golden swoop, warm tan, slightly hooded eyes, small pursed mouth; never named, no
+  flag colours). **Draft 5 (user, 2026-10-24, after the hook sample: "too big", "reduce the tummy", "not that cute —
+  take the inspiration from the ref video")**: a pure stick figure like the reference host — one thin body line, thin limbs
+  with line hands (4 fingers + thumb), a big round light-peach face (dot eyes, cheeks, small smile; a small round "o" when
+  talking), the golden swoop as his signature, a slim red tie as the accent, a small navy hip piece, a tall star staff held
+  upright. Scale ~0.66–0.7 in 1080p scenes (~400 px tall). Put him on light/mid backgrounds (his black lines vanish on dark
+  navy). He stands at the side of maps and scenes; presents with the staff upright and the other arm open.
+  **Bazi is in (nearly) every scene** (user, 2026-10-24: "without host sometimes it feels boring … place the host anywhere,
+  not only at right side"): give him a spot per shot — left, middle, among the characters, inside a set — pointing at the
+  beat; no stretch longer than ~15–20 s without him; never over faces or labels.
+  Sheet: `media/images/preview/host-sheet.svg` (made without Remotion by `scripts/host-svg.tsx`).
 
 ## Code layout
 **Planned refactor** (approved 2026-10-16): after Story 05 ships and before Story 06 is built, run `../REUSABILITY-PLAN.md` (covers all three projects)

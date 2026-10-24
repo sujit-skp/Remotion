@@ -1,0 +1,70 @@
+// Characters of story 02. Lock strings are pasted verbatim into every prompt by tools/build_story.py.
+// card: <name on the name card> | <short title under it>
+
+## राजा भगीरथ
+key: bhagirath
+role: King of Ayodhya, supreme devotee and ascetic of the Ikshvaku dynasty | Male
+card: राजा भगीरथ | इक्ष्वाकु कुलभूषण · तपस्वी राजा
+lock: a high-quality stylized 3D cinematic CGI character of a noble devoted royal male ascetic king, age 32, tall heroic height, stylized luminous wheat-golden skin, long dark hair tied in a neat ascetic-royal topknot, determined calm brown eyes, with exactly two arms, wearing stylized CGI saffron and cream ascetic-royal silk dhoti with an angavastra, rudraksha malas and gold wristbands, serene resolute expression of unwavering devotion and supreme willpower, clearly computer-generated, not photorealistic, not live-action
+
+## भगवान शिव
+key: shiva
+role: Mahadev, supreme ascetic deity of Kailash | Male
+card: महादेव शिव | कैलाशपति · आदियोगी
+lock: a high-quality stylized 3D cinematic CGI character of a powerful male supreme ascetic deity, age 32, monumental towering height, stylized ash-grey-blue skin, thick matted jata locks adorned with crescent moon and ribbon of river Ganga, third eye mark on the forehead, with exactly two arms, wearing stylized CGI tiger-skin garments and saffron sash, sacred rudraksha malas around a bare neck, glowing trishul and damru, serene compassionate cosmic expression, clearly computer-generated, not photorealistic, not live-action
+
+## माँ गंगा
+key: ganga
+role: Goddess Ganga, the sacred celestial mother river descending from the heavens | Female
+card: माँ गंगा | पतित-पावनी · देवनदी
+lock: a high-quality stylized 3D cinematic CGI character of a majestic divine female water goddess, age 26, graceful tall height, stylized radiant pearl-white skin with soft aquatic luminescence, long flowing crystalline iridescent hair cascading like liquid water, adorned with a delicate white-gold lotus crown, with exactly two arms, wearing stylized CGI shimmering turquoise and crystalline-white watery silk robes with silver waves, pearl necklaces and glowing silver ornaments, regal, serene and benevolent divine expression, clearly computer-generated, not photorealistic, not live-action
+
+## ब्रह्मा जी
+key: brahma
+role: The creator deity | Male
+card: ब्रह्मा जी | सृष्टि के रचयिता
+lock: a high-quality stylized 3D cinematic CGI character of an ancient male creator deity, age 70, tall dignified height, stylized warm golden-saffron skin, four bearded heads facing four directions with long white beards and golden crowns, with exactly four arms, wearing stylized CGI white and saffron silk garments with gold borders, holding palm-leaf Vedas, a lotus, a kamandalu and a japa mala, wise thoughtful expression, clearly computer-generated, not photorealistic, not live-action
+
+## महर्षि कपिल
+key: kapil
+role: The venerable sage meditating in the netherworld, incarnation of Lord Vishnu | Male
+card: महर्षि कपिल | महान तपस्वी · सांख्य ऋषि
+lock: a high-quality stylized 3D cinematic CGI character of an ancient venerable male sage, age 70, tall lean height, stylized weathered golden-bronze skin, long flowing white jata locks and long white beard, blazing piercing meditative eyes with divine inner fire, tripundra mark on forehead, with exactly two arms, wearing stylized CGI bark and ochre ascetic cloth, rudraksha malas, wooden kamandalu beside him, profound ascetic gravity and immense spiritual stillness, clearly computer-generated, not photorealistic, not live-action
+
+## सगर-पुत्र
+key: sagar_sons
+role: The sixty thousand princes of King Sagar (group) | Male
+card: सगर-पुत्र | अयोध्या के साठ हज़ार राजकुमार
+lock: a group of high-quality stylized 3D cinematic CGI characters, warrior princes, stylized fair-golden skin, dark warrior hair under ornate golden helmets, wearing stylized CGI rich crimson and gold royal armor plates, each with exactly two arms, holding golden swords, spades and axes, bold intense warrior expressions, clearly computer-generated, not photorealistic, not live-action
+ref: no
+
+## देवराज इंद्र
+key: indra
+role: King of the devas | Male
+card: देवराज इंद्र | स्वर्ग के राजा
+lock: a high-quality stylized 3D cinematic CGI character of a regal male king of the devas, age 35, tall royal height, stylized fair golden skin, black hair and neat black beard under a tall golden crown, with exactly two arms, wearing stylized CGI white-and-gold royal silk garments, jewelled armlets and necklaces, holding a golden vajra thunderbolt, dignified, majestic royal expression, clearly computer-generated, not photorealistic, not live-action
+
+## अंशुमान
+key: anshuman
+role: Grandson of King Sagar, pious and humble prince | Male
+card: राजकुमार अंशुमान | धर्मनिष्ठ इक्ष्वाकु राजकुमार
+lock: a high-quality stylized 3D cinematic CGI character of a virtuous young male prince, age 24, athletic royal height, stylized fair-wheatish skin, dark wavy hair under a modest golden coronet, gentle humble eyes, with exactly two arms, wearing stylized CGI amber-yellow silk tunic and white dhoti with gold borders, gold torque and pearl amulets, reverent respectful expression, clearly computer-generated, not photorealistic, not live-action
+
+## राजा दिलीप
+key: dilip
+role: Father of Bhagirath, devout king who spent life in penance | Male
+card: राजा दिलीप | धर्मपरायण चक्रवर्ती नरेश
+lock: a high-quality stylized 3D cinematic CGI character of a mature noble male king, age 48, tall dignified height, stylized warm-wheatish skin, dark hair with streaks of silver tied under a golden mukut, with exactly two arms, wearing stylized CGI deep saffron royal robes with gold filigree, pearl malas, weary yet devoted and resolute expression, clearly computer-generated, not photorealistic, not live-action
+
+## महर्षि जह्नु
+key: jahnu
+role: The revered ascetic sage who adopts Ganga as his daughter | Male
+card: महर्षि जह्नु | जाह्नवी के पिता
+lock: a high-quality stylized 3D cinematic CGI character of a formidable elderly male ascetic sage, age 65, tall powerful height, stylized sun-browned ascetic skin, high topknot of grey jata and long grey beard, commanding spiritual eyes, with exactly two arms, wearing stylized CGI dark ochre cloth and deer skin over shoulder, holding a carved wooden staff, aura of immense yogic power and divine discipline, clearly computer-generated, not photorealistic, not live-action
+
+## यज्ञ का अश्व
+key: ashva
+role: The sacred sacrificial stallion of the Ashvamedha | —
+card: यज्ञ का अश्व | अश्वमेध यज्ञ का दिव्य अश्व
+lock: a high-quality stylized 3D cinematic CGI creature of a magnificent celestial white stallion, monumental muscular height, stylized luminous snow-white coat with silver sheen, flowing silky white mane and tail, golden hoofs, adorned with an ornate golden saddle and gem-encrusted ceremonial bridle, spirited noble eyes, clearly computer-generated, not photorealistic, not live-action
+ref: no

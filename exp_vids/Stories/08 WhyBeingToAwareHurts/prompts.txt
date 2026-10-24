@@ -1,0 +1,22 @@
+TITLE
+08 WhyBeingToAwareHurts
+
+(Bazinga Reality story 08 · Flow batch 2 = Parts 1–2. Images only (user, 2026-10-24: video plan dropped). The stills are NOT shown full screen: Remotion shows them small, masked inside a shape in our 2D sets (a round lens,
+a wall monitor, three small picture frames), captioned "Illustration · AI image". Generic people only — no real
+person, no real building, no logos. Keep the subject centred with calm margins (the mask crops the edges and the corner
+watermark). Set Flow's aspect ratio to 16:9 (it overrides the prompt). 5 scenes.)
+
+Scene 1
+Image: Photorealistic cinematic extreme close-up of the eyes of a man in his early thirties at a warm, busy evening house party, seen from the side and slightly in front, his eyes quickly scanning across the room, tiny warm string lights and blurred faces reflected in his eyes, shallow depth of field, soft golden tungsten light, natural skin texture, rich warm colour. The eyes fill the centre of the frame with calm soft margins around them. No text, lettering, captions, labels, logos or watermarks of any kind. A single full-bleed frame, not a grid. 16:9 widescreen composition.
+
+Scene 2
+Image: Photorealistic photograph of a quiet, empty university computer room from the early 2000s, nobody in the room: two beige desks side by side, each with a boxy beige monitor showing a simple blue square and a yellow circle on a white screen, a pair of large over-ear headphones resting on each desk next to the keyboard and mouse. Soft daylight and fluorescent ceiling light, pale walls, a plain cork board, potted plant, muted early-2000s colours, calm and tidy. The two desks in the centre of the frame with calm margins around them. No people, no readable text, no logos, no brand names, no watermarks. A single full-bleed frame, not a grid. 16:9 widescreen composition.
+
+Scene 3
+Image: Photorealistic close-up of a novelist's hands typing on a vintage typewriter at night, a small stack of handwritten pages beside it, warm desk-lamp light, shallow depth of field, rich warm colour, the hands and keys in the centre of the frame with calm margins. No readable words on any paper, no text, no logos, no watermarks. A single full-bleed frame, not a grid. 16:9 widescreen composition.
+
+Scene 4
+Image: Photorealistic close-up of an inventor's hands sketching a small brass gear mechanism on blueprint paper with a pencil, a few real brass gears and a caliper on the workbench, cool daylight from a window, shallow depth of field, rich colour, the hands and sketch in the centre of the frame with calm margins. No readable words or numbers on the paper, no text, no logos, no watermarks. A single full-bleed frame, not a grid. 16:9 widescreen composition.
+
+Scene 5
+Image: Photorealistic close-up of a painter's hand adding a bright stroke of colour to a vivid abstract canvas on an easel in a sunlit studio, paint tubes and brushes in a jar nearby, shallow depth of field, rich saturated colour, the hand and canvas in the centre of the frame with calm margins. No text, no signature, no logos, no watermarks. A single full-bleed frame, not a grid. 16:9 widescreen composition.

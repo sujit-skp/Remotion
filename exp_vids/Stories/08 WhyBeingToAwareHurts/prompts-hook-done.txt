@@ -1,0 +1,11 @@
+TITLE
+08 WhyBeingToAwareHurts
+
+(Bazinga Reality story 08, AI image for the hook (FLOW 1 in script-beats.md). Remotion adds the motion (slow push-in)
+and the dashed target rings on the smile, the couple and the bulb, so all three must be clearly visible and separate.
+It returns at the very end of the film (the payoff). Generic people only: no real person. Shown with the caption
+"Illustration · AI image"; the package gets ai-content: yes. Set Flow's aspect ratio to 16:9 (it overrides the prompt).
+1 image.)
+
+Scene 1
+Image: Photorealistic cinematic photograph from the point of view of a guest standing in the open front doorway of a warm, cosy apartment dinner party on a Friday evening, looking into the living room. In the centre-left, a friendly host in his thirties with sandy hair, round glasses and a coral apron smiles at the camera with his mouth only: his lips smile but his eyes stay flat and tired. In the centre-right, by a large window with orange evening city light, a young couple stands a little too far apart, both holding wine glasses, not looking at each other. In the upper right, a single bare bulb hangs from the hallway ceiling, glowing slightly unevenly. A few other relaxed guests chat softly in the background near a snack table with bowls of guacamole and chips. Warm golden tungsten light, rich saturated colour, gentle depth of field, 35mm lens, ultra-detailed faces. The host's face, the couple and the bulb are each clearly visible and well separated in the frame. Nothing important in the top-left corner or the bottom-right corner. No text, lettering, captions, labels, logos or watermarks of any kind. No border, no black bars, pure full-bleed edge-to-edge. A single full-bleed frame, not a grid or multi-panel layout. 16:9 widescreen composition. Still image only.

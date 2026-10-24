@@ -7,7 +7,7 @@ const fam = (...names: string[]) => names;
 const seq = (base: string, n: number, first = base) => [first, ...Array.from({ length: n - 1 }, (_, i) => `${base}${i + 1}`)];
 
 export const SFX_FAMILIES: string[][] = [
-  fam("heavenly-shimmer", "heavenly-shimmer1", "heavenly-shimmer2", ...seq("heavenly-shimmer-synth", 6)),
+  fam("heavenly-shimmer1", "heavenly-shimmer2", ...seq("heavenly-shimmer-synth", 6)),
   fam("bell-synth", ...seq("temple-bell", 4)),
   fam("bowl-synth", ...seq("singing-bowl", 3)),
   fam("boom", ...seq("boom-synth", 4)),
@@ -22,7 +22,7 @@ export const SFX_FAMILIES: string[][] = [
   fam("heartbeat", ...seq("heartbeat-synth", 3)),
   fam("shankh", ...seq("shankh-synth", 2)),
   fam("war-drums", ...seq("war-drums-synth", 2)),
-  fam("tension-riser", ...seq("riser-synth", 2)),
+  fam(...seq("riser-synth", 2)),
   fam("gong", "gong1", ...seq("gong-synth", 2)),
   fam("divine-hit", "divine-hit1", ...seq("divine-hit-synth", 3)),
   fam("thunder", "thunder1"),

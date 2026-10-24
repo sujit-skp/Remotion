@@ -160,12 +160,13 @@
           res.devkatha_active_story.title !== window.DEVKATHA_STORY_TITLE ||
           JSON.stringify(res.devkatha_active_story.scenes || []) !== JSON.stringify(window.DEVKATHA_SCENES || []) ||
           JSON.stringify(res.devkatha_active_story.characters || []) !== JSON.stringify(window.DEVKATHA_CHARS || []));
+        const defaultStart = (typeof window.DEVKATHA_START_SCENE === 'number' && window.DEVKATHA_START_SCENE >= 1) ? Math.min(window.DEVKATHA_START_SCENE - 1, Math.max(0, (window.DEVKATHA_SCENES?.length || 1) - 1)) : 0;
         if (storyChanged) {
           storyTitle = window.DEVKATHA_STORY_TITLE;
           CHARACTERS = window.DEVKATHA_CHARS || [];
           SCENES = window.DEVKATHA_SCENES || [];
           state.charIndex = 0;
-          state.sceneIndex = 0;
+          state.sceneIndex = defaultStart;
           state.sceneStep = 'image';
           state.phase = CHARACTERS.length > 0 ? 'chars' : 'scenes';
           state.currentRetry = 0;
@@ -193,6 +194,15 @@
         if (res.devkatha_flow_state && !storyChanged) {
           state = Object.assign(state, res.devkatha_flow_state);
           console.log(`[DevKathaHQ Extension] Active Story: "${storyTitle}", Phase ${state.phase}, Char ${state.charIndex}, Scene ${state.sceneIndex}`);
+        }
+
+        if (typeof window.DEVKATHA_START_SCENE === 'number' && window.DEVKATHA_START_SCENE >= 1) {
+          const reqIndex = Math.min(window.DEVKATHA_START_SCENE - 1, Math.max(0, SCENES.length - 1));
+          if (state.sceneIndex < reqIndex) {
+            state.sceneIndex = reqIndex;
+            state.sceneStep = 'image';
+            saveState();
+          }
         }
 
         // If story has no characters, phase MUST be 'scenes'
@@ -490,7 +500,8 @@
     statusDiv.style.cssText = 'color: #E2E8F0; font-weight: 500; min-width: 170px; max-width: 280px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer;';
     statusDiv.title = 'Click to jump directly to any scene';
     const initCharName = CHARACTERS[state.charIndex]?.name || (CHARACTERS[0]?.name || '');
-    statusDiv.textContent = state.phase === 'chars' ? `Ready: Char ${state.charIndex + 1} (${initCharName})` : `Ready: Scene ${state.sceneIndex + 1}${state.sceneStep === 'video' ? ' video' : ''}`;
+    const curSceneNum = SCENES[state.sceneIndex]?.scene || (state.sceneIndex + 1);
+    statusDiv.textContent = state.phase === 'chars' ? `Ready: Char ${state.charIndex + 1} (${initCharName})` : `Ready: Scene ${curSceneNum}${state.sceneStep === 'video' ? ' video' : ''}`;
     statusDiv.onclick = () => {
       if (jumpBtn) jumpBtn.click();
     };
@@ -684,7 +695,8 @@
     resetBtn.onclick = () => {
       state.phase = CHARACTERS.length > 0 ? 'chars' : 'scenes';
       state.charIndex = 0;
-      state.sceneIndex = 0;
+      const defaultStart = (typeof window.DEVKATHA_START_SCENE === 'number' && window.DEVKATHA_START_SCENE >= 1) ? Math.min(window.DEVKATHA_START_SCENE - 1, Math.max(0, SCENES.length - 1)) : 0;
+      state.sceneIndex = defaultStart;
       state.sceneStep = 'image';
       state.animImgSrc = null;
       animSourceCard = null;
@@ -704,7 +716,7 @@
       last2KClickTimestamp = 0;
       saveState();
       updateHUDStoryInfo();
-      const firstTarget = state.phase === 'chars' ? `Char 1 (${CHARACTERS[0]?.name || ''})` : 'Scene 1';
+      const firstTarget = state.phase === 'chars' ? `Char 1 (${CHARACTERS[0]?.name || ''})` : `Scene ${state.sceneIndex + 1}`;
       updateHud(`Ready: ${firstTarget} (Reset to beginning of "${storyTitle}")`, "#60A5FA");
       console.log(`[DevKathaHQ Extension] Progress reset to beginning of "${storyTitle}". Ready: ${firstTarget}.`);
     };
@@ -809,7 +821,8 @@
       titleDiv.title = `Active Story: ${storyTitle} (Click to change)`;
     }
     const initCharName = CHARACTERS[state.charIndex]?.name || (CHARACTERS[0]?.name || '');
-    updateHud(state.phase === 'chars' ? `Ready: Char ${state.charIndex + 1} (${initCharName})` : `Ready: Scene ${state.sceneIndex + 1}${state.sceneStep === 'video' ? ' video' : ''}`);
+    const curSceneNum = SCENES[state.sceneIndex]?.scene || (state.sceneIndex + 1);
+    updateHud(state.phase === 'chars' ? `Ready: Char ${state.charIndex + 1} (${initCharName})` : `Ready: Scene ${curSceneNum}${state.sceneStep === 'video' ? ' video' : ''}`);
   }
 
   // -------------------------------------------------------------
@@ -2077,7 +2090,8 @@
       updateHud("⚠️ No completed cards found on canvas to download!", "#EF4444");
       setTimeout(() => {
         const initCharName = CHARACTERS[state.charIndex]?.name || 'भगवान शिव';
-        updateHud(state.phase === 'chars' ? `Ready: Char ${state.charIndex + 1} (${initCharName})` : `Ready: Scene ${state.sceneIndex + 1}`);
+        const curSceneNum = SCENES[state.sceneIndex]?.scene || (state.sceneIndex + 1);
+        updateHud(state.phase === 'chars' ? `Ready: Char ${state.charIndex + 1} (${initCharName})` : `Ready: Scene ${curSceneNum}`);
       }, 4000);
       return;
     }

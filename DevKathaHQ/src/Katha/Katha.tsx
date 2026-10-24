@@ -21,14 +21,14 @@ const SFX_ALIAS: Record<string, string> = {
   thud: "thud-synth",
   rumble: "rumble-synth",
   fire: "fire-synth",
-  riser: "tension-riser",
-  shimmer: "heavenly-shimmer",
+  riser: "riser-synth",
+  shimmer: "heavenly-shimmer1",
   tick: "clock-tick",
   wind: "tunnel-wind",
 };
-const SFX_VOL = 0.85; // level-matched copies (public/sfx/norm, -14 dB peak): the originals sat 20-30 dB under the voice
-const MUSIC_VOL = 0.55;
-const MUSIC_DUCK = 0.3; // under the voice
+const SFX_VOL = 0.60; // level-matched copies (public/sfx/norm, -14 dB peak): slightly lowered for smooth cinematic mix
+const MUSIC_VOL = 0.50;
+const MUSIC_DUCK = 0.25; // under the voice
 
 export const WATERMARK = { size: 96, margin: 26, opacity: 0.95 }; // px of the 1080-px frame
 
@@ -90,9 +90,9 @@ export const Katha: React.FC<{ story: StoryConfig }> = ({ story }) => {
       const shownFrom = ts.n === 1 ? 0 : ts.start - FADE;
       const ev = fxEvents(sc.fx, ts.end - shownFrom, ts.n);
       const fx: [number, string, number][] = [
-        ...ev.lightning.map((h): [number, string, number] => [h, "thunder", 0.95]),
-        ...(ev.shake !== null ? [[ev.shake, "boom", 0.9] as [number, string, number]] : []),
-        ...(ev.beam !== null ? [[ev.beam - 0.35, "whoosh", 0.7] as [number, string, number], [ev.beam, "divine-hit", 0.85] as [number, string, number]] : []),
+        ...ev.lightning.map((h): [number, string, number] => [h, "thunder", 0.65]),
+        ...(ev.shake !== null ? [[ev.shake, "boom", 0.6] as [number, string, number]] : []),
+        ...(ev.beam !== null ? [[ev.beam - 0.35, "whoosh", 0.5] as [number, string, number], [ev.beam, "divine-hit", 0.6] as [number, string, number]] : []),
       ];
       fx.forEach(([at, name, vol], i) => ps.push({ key: `fx-${ts.n}-${i}`, from: f(shownFrom + Math.max(0, at)), dur: f(6), name, gain: vol * SFX_VOL, env: "fx" }));
 
@@ -116,10 +116,10 @@ export const Katha: React.FC<{ story: StoryConfig }> = ({ story }) => {
     for (const [k, c] of Object.entries(scenes.cards)) {
       const ts = tl.scenes[c.scene - 1];
       const idx = scenes.scenes[c.scene - 1].cards.indexOf(k);
-      ps.push({ key: `card-${k}`, from: f(ts.start + CARD.delay + Math.max(0, idx) * 0.5), dur: f(3), name: "shimmer", gain: 0.5, env: "flat" });
+      ps.push({ key: `card-${k}`, from: f(ts.start + CARD.delay + Math.max(0, idx) * 0.5), dur: f(3), name: "shimmer", gain: 0.35, env: "flat" });
     }
-    if (tl.titleAt !== null) ps.push({ key: "title", from: f(tl.titleAt), dur: f(TITLE_HOLD + 2), name: "shankh", gain: 0.8, env: "title" });
-    ps.push({ key: "end", from: f(tl.endAt), dur: f(4), name: "bell", gain: 0.7, env: "flat" });
+    if (tl.titleAt !== null) ps.push({ key: "title", from: f(tl.titleAt), dur: f(TITLE_HOLD + 2), name: "shankh", gain: 0.55, env: "title" });
+    ps.push({ key: "end", from: f(tl.endAt), dur: f(4), name: "bell", gain: 0.5, env: "flat" });
 
     const real = ps.map((p) => ({ ...p, name: SFX_ALIAS[p.name] ?? p.name })).filter((p) => have(p.name));
     const pick = rotateCues(real.map((p) => ({ key: p.key, at: p.from, name: p.name })), have);

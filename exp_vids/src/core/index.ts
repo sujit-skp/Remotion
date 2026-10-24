@@ -6,3 +6,5 @@ export { MindBrain } from "./MindBrain";
 export type { BrainMood } from "./MindBrain";
 export { PAL } from "./palette";
 export { Cam04, Stage04 } from "../WhyIgnoring/lib/places";
+export { Host, hostHandAt } from "./Host";
+export type { HostMood, HostProps } from "./Host";

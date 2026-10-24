@@ -1,0 +1,42 @@
+# BGM zones for Story 08 (Story 07's scripts/build-bgm.py pattern + tools/docmusic.py). One line per zone change: <spoken phrase> | <mood>
+# mood = drone (hook, openers, archive photos) · pulse (explanations) · cello (dark reveals) · none (silence)
+# The phrase is found in voiceover.json (first match after the previous zone). Skits are always silent.
+# PREPARED ONLY — the music files are not generated yet (user, 2026-10-24: render/generate only when asked).
+You clock one fake smile | drone
+Meet Ethan | pulse
+At eight seconds, someone by the snacks | cello
+In 2003, at Harvard | drone
+Here's the idea | pulse
+Moments like that teach your brain | cello
+So Ethan tries the classic escape | pulse
+To understand that, we have to go back to 1992 | drone
+So when your radar spots a tiny pinch | pulse
+And here's the catch | cello
+Researchers have watched this happen | pulse
+Now put Chapter One and Chapter Two | pulse
+Which brings us to the big question | cello
+Imagine being seven | cello
+Psychologists sometimes call this walking on eggshells | pulse
+Then, in 2011, a team at University College London | drone
+Here's the problem | cello
+Take a message from your boss | pulse
+Ethan is at a restaurant with a date | pulse
+Scientists have a test that measures that button | drone
+And stress makes the gate leak more | cello
+For some people, certain sounds | pulse
+Lying there, Ethan notices his heartbeat | cello
+In 2004, Hugo Critchley | drone
+Now, noticing your heartbeat isn't a problem | cello
+That's the trap of a radar turned inward | pulse
+Here's the question highly aware people hear | pulse
+Your brain is about two percent | drone
+Now think back to the party | pulse
+And here's the strangest part of the bill | pulse
+And when the bill lands | cello
+Remember the radar angels | drone
+In 2015, Andrea Goldstein-Piekarski | pulse
+This is where being aware turns against you | cello
+First, the good news | pulse
+Move two | pulse
+Move three | pulse
+So let's go back to the question | drone
