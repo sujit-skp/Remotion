@@ -21,6 +21,7 @@ export type ThumbProps = {
   main: string; // the big hook line
   sub?: string; // the smaller subtitle
   glow?: string; // neon glow colour (default the reference's red)
+  noLogo?: boolean; // omit channel logo for third-party / other channels
 };
 
 const GOLD = "#E9C46A";
@@ -80,7 +81,18 @@ const Badge4K: React.FC = () => (
 const neon = (c: string, k = 1) =>
   `0 0 ${4 * k}px #fff, 0 0 ${12 * k}px ${c}, 0 0 ${26 * k}px ${c}, 0 0 ${48 * k}px ${c}, 0 4px 6px rgba(0,0,0,0.85)`;
 
-export const Thumbnail: React.FC<ThumbProps> = ({ image, mirror, focus = "50% 40%", shift = 0, dark = 0, side = "left", main, sub, glow = "#FF1F3D" }) => {
+export const Thumbnail: React.FC<ThumbProps> = ({
+  image,
+  mirror,
+  focus = "50% 40%",
+  shift = 0,
+  dark = 0,
+  side = "left",
+  main,
+  sub,
+  glow = "#FF1F3D",
+  noLogo,
+}) => {
   const shade =
     side === "left"
       ? `linear-gradient(90deg, rgba(20,4,6,${0.78 + dark * 0.15}) 0%, rgba(40,6,10,${0.5 + dark * 0.2}) 30%, rgba(20,4,6,0) 52%)`
@@ -131,7 +143,19 @@ export const Thumbnail: React.FC<ThumbProps> = ({ image, mirror, focus = "50% 40
       </div>
 
       {/* small logo top-left (full-size source: the thumbnail renders at 8K) */}
-      <Img src={staticFile("brand/logo.png")} style={{ position: "absolute", left: 46, top: 40, width: 128, height: 128, filter: "drop-shadow(0 2px 8px rgba(0,0,0,0.7))" }} />
+      {!noLogo && (
+        <Img
+          src={staticFile("brand/logo.png")}
+          style={{
+            position: "absolute",
+            left: 46,
+            top: 40,
+            width: 128,
+            height: 128,
+            filter: "drop-shadow(0 2px 8px rgba(0,0,0,0.7))",
+          }}
+        />
+      )}
       <Badge4K />
     </AbsoluteFill>
   );

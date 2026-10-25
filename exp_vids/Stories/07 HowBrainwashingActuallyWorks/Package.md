@@ -240,6 +240,109 @@ The full story, plus the other backdoors in your brain, is on our YouTube channe
 
 #psychology #cognitivedissonance #festinger #whenprophecyfails #cults #socialpsychology #brainwashing #mindcontrol #humanbehavior #psychologyfacts #darkpsychology #history #science #brain #beliefs #manipulation #didyouknow #explained #education #bazingareality
 
+## EXTRAS · Comments (20 — 5 one-liners, 10 two-liners, 5 three-liners)
+
+### 5 ONE-LINERS
+1. the calm "please continue" guy is scarier than any villain 😶
+2. Santa mask. Of all things. A Santa mask 🎅
+3. "keep one ally outside the room" is going on a sticky note 📝
+4. my phone and Skinner's pigeons, name a more iconic duo 🐦📱
+5. the Small Yes is literally how I ended up with 4 streaming subscriptions 🪜
+
+### 10 TWO-LINERS
+1. I was 100% sure I'd stop at the first scream
+then the video showed every switch is only a tiny bit higher than the last 😬
+
+2. the Asch lines part got me
+I'd like to think I'd say "C" but I'd probably just agree with the room 👥
+
+3. didn't know the CIA actually funded those experiments in Montreal
+that part was genuinely chilling 🏚️
+
+4. the doomsday group calling the newspapers after nothing happened
+I have never felt cognitive dissonance this clearly 🛸
+
+5. the word "brainwashing" only showing up in 1950 is wild
+I assumed it was way older 📰
+
+6. "nobody in these studies was weak or stupid"
+that line changed how I think about people in cults 🧠
+
+7. so the scary part isn't mind control rays
+it's just being tired, lonely and asked for one small thing at a time 😴
+
+8. the 2009 replication is what got me
+we didn't get less obedient, we just learned about Milgram in school ⚡
+
+9. the "one honest ally breaks the spell" result is weirdly hopeful
+one person can change the whole room 🙌
+
+10. "look at the whole staircase" is such a good test
+would I have said yes if they asked for all of it on day one? 🪜
+
+### 5 THREE-LINERS
+1. I watched this thinking it was about cults.
+Halfway through I realised it was about my group chats.
+The Tribe door is wide open in my brain 👥
+
+2. The Little Albert part made me so sad.
+He left before anyone could undo it.
+Nobody would ever get away with that today 😢
+
+3. The Wipe explains my 2 a.m. online shopping.
+Tired brain, one click at a time.
+I'm not weak, I'm just a pigeon with a credit card 🐦
+
+4. My dad was in the army and always said
+"people don't break, they get worn down."
+This video is basically that sentence with evidence 🎖️
+
+5. Prebunking is the thing I didn't know I needed.
+Learning the trick before someone uses it on you.
+Sending this to my whole family 📤
+
+## EXTRAS · Replies (20 two-liners)
+1. That calm voice was the whole experiment 😶
+No shouting, no threats, just four polite phrases.
+2. Right?! The fear spread to anything white and fluffy 🎅
+That's how far one paired feeling can travel.
+3. Love that 📝
+In Asch's room, one honest partner was enough to break the spell.
+4. Variable rewards: sometimes yes, sometimes no 🐦
+That's exactly what keeps both of them pecking.
+5. One tiny "yes" at a time 🪜
+Each one felt too small to refuse.
+6. Almost everyone thinks that 😬
+That's what makes the staircase work: no step feels like the big one.
+7. Most of us would, at least sometimes 👥
+About three in four people went along with the wrong answer at least once.
+8. It's in declassified records 🏚️
+Dr Cameron's work at the Allan Memorial got CIA money from 1957.
+9. Festinger's team was right there taking notes 🛸
+The prophecy failed, and many of them believed more, not less.
+10. Journalist Edward Hunter made it popular in 1950 📰
+The idea is old; the word is surprisingly young.
+11. That's the line we most wanted people to keep 🧠
+Ordinary brains, ordinary backdoors.
+12. Exactly 😴
+No ray gun, just pressure on very normal weak spots.
+13. Burger's 2009 study found 70% ready to go past 150 volts ⚡
+Knowing the story doesn't automatically make us immune.
+14. It's the most hopeful result in the whole video 🙌
+Be that one person for someone else, too.
+15. That question is the whole test 🪜
+If the full ask sounds like a no, so does the next small step.
+16. Group chats count 😂👥
+The pull to belong works anywhere there's a "room."
+17. It's a hard one to watch 😢
+It's a big part of why research ethics rules exist now.
+18. A pigeon with a credit card is a mood 🐦
+Noticing the tired-brain moment is half the fix.
+19. Your dad nailed it 🎖️
+Lifton and Schein found much the same thing: exhaustion, not magic.
+20. Thank you for sharing it 📤
+Spotting the trick early is exactly what prebunking is about.
+
 ## EXTRAS · Notes
 - ai-content: yes — the film uses a few AI-generated illustration stills (Google Flow), each captioned "Illustration · AI image" in the film. No AI video.
 - Thumbnails: 5 in media/images/thumbnails (8K PNG), each paired with a title in YOUTUBE · Titles. Swap the `thumbnail:` line (and the title) to use another pair.

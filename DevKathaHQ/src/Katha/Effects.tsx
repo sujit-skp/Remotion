@@ -257,7 +257,7 @@ const Beam: React.FC<{ t: number; at: number }> = ({ t, at }) => {
   );
 };
 
-export const Overlays: React.FC<{ fx: string[]; mode: "A" | "B"; t: number; len: number; n: number }> = ({ fx, mode, t, len, n }) => {
+export const Overlays: React.FC<{ fx: string[]; mode: "A" | "B"; t: number; len: number; n: number }> = ({ fx, t, len, n }) => {
   const seed = `s${n}`;
   const has = (k: string) => fx.includes(k);
   const ev = fxEvents(fx, len, n);

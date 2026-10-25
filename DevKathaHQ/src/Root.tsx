@@ -8,9 +8,19 @@ import { MahakalSong, MAHAKAL_DURATION_FRAMES } from "./stories/mahakal";
 import { Thumbnail } from "./Katha/Thumbnail";
 import { SHIVVISH_THUMBS } from "./stories/shivvish-thumbs";
 import { BHAGIRATH_THUMBS } from "./stories/bhagirath-thumbs";
+import { SANKATMOCHAN_THUMBS } from "./stories/sankatmochan-thumbs";
+import {
+  SankatMochanPart1Video,
+  SankatMochanPart2Video,
+  PART_DURATION_FRAMES,
+} from "./stories/sankatmochan";
 
 const STORIES = [shivVish, bhagirathGanga];
-const ALL_THUMBS = [...SHIVVISH_THUMBS, ...BHAGIRATH_THUMBS];
+const ALL_THUMBS = [
+  ...SHIVVISH_THUMBS,
+  ...BHAGIRATH_THUMBS,
+  ...SANKATMOCHAN_THUMBS,
+];
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -41,6 +51,30 @@ export const RemotionRoot: React.FC = () => (
       id="Katha-Mahakal"
       component={MahakalSong}
       durationInFrames={MAHAKAL_DURATION_FRAMES}
+      fps={FPS}
+      width={1920}
+      height={1080}
+    />
+    <Composition
+      id="SankatMochan-Demo-15s"
+      component={SankatMochanPart1Video}
+      durationInFrames={15 * FPS}
+      fps={FPS}
+      width={1920}
+      height={1080}
+    />
+    <Composition
+      id="SankatMochanBhajan-Part1-4K"
+      component={SankatMochanPart1Video}
+      durationInFrames={PART_DURATION_FRAMES}
+      fps={FPS}
+      width={1920}
+      height={1080}
+    />
+    <Composition
+      id="SankatMochanBhajan-Part2-4K"
+      component={SankatMochanPart2Video}
+      durationInFrames={PART_DURATION_FRAMES}
       fps={FPS}
       width={1920}
       height={1080}

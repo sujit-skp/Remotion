@@ -51,6 +51,10 @@ exp_vids/public/sfx/category/
 # ...and the Cucu Adventures channel logo used as the kids-video watermark (small, ~260 KB)
 !CucuAdventures/Stories/cucu-logo-watermark.png
 
+# ...and the sUjIt P (@skpsd) channel logo (small, ~64 KB)
+!skpsd/skp-logo.png
+!DevKathaHQ/public/brand/skp-logo.png
+
 # Publisher: personal posting progress per story
 publish-log.json
 
