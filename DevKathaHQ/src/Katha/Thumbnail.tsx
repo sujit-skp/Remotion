@@ -22,6 +22,7 @@ export type ThumbProps = {
   sub?: string; // the smaller subtitle
   glow?: string; // neon glow colour (default the reference's red)
   noLogo?: boolean; // omit channel logo for third-party / other channels
+  logo?: string; // custom logo path under public/ (e.g. "brand/skp-logo.png")
 };
 
 const GOLD = "#E9C46A";
@@ -92,6 +93,7 @@ export const Thumbnail: React.FC<ThumbProps> = ({
   sub,
   glow = "#FF1F3D",
   noLogo,
+  logo,
 }) => {
   const shade =
     side === "left"
@@ -145,13 +147,13 @@ export const Thumbnail: React.FC<ThumbProps> = ({
       {/* small logo top-left (full-size source: the thumbnail renders at 8K) */}
       {!noLogo && (
         <Img
-          src={staticFile("brand/logo.png")}
+          src={staticFile(logo ?? "brand/logo.png")}
           style={{
             position: "absolute",
             left: 46,
             top: 40,
             width: 128,
-            height: 128,
+            height: "auto",
             filter: "drop-shadow(0 2px 8px rgba(0,0,0,0.7))",
           }}
         />

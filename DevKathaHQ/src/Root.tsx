@@ -9,17 +9,23 @@ import { Thumbnail } from "./Katha/Thumbnail";
 import { SHIVVISH_THUMBS } from "./stories/shivvish-thumbs";
 import { BHAGIRATH_THUMBS } from "./stories/bhagirath-thumbs";
 import { SANKATMOCHAN_THUMBS } from "./stories/sankatmochan-thumbs";
+import { JAIJAIJAI_THUMBS } from "./stories/jaijaijai-thumbs";
 import {
   SankatMochanPart1Video,
   SankatMochanPart2Video,
   PART_DURATION_FRAMES,
 } from "./stories/sankatmochan";
+import {
+  JaiJaiJaiBajrangbaliVideo,
+  SONG_DURATION_FRAMES as JAIJAIJAI_DURATION_FRAMES,
+} from "./stories/jaijaijai";
 
 const STORIES = [shivVish, bhagirathGanga];
 const ALL_THUMBS = [
   ...SHIVVISH_THUMBS,
   ...BHAGIRATH_THUMBS,
   ...SANKATMOCHAN_THUMBS,
+  ...JAIJAIJAI_THUMBS,
 ];
 
 export const RemotionRoot: React.FC = () => (
@@ -75,6 +81,14 @@ export const RemotionRoot: React.FC = () => (
       id="SankatMochanBhajan-Part2-4K"
       component={SankatMochanPart2Video}
       durationInFrames={PART_DURATION_FRAMES}
+      fps={FPS}
+      width={1920}
+      height={1080}
+    />
+    <Composition
+      id="JaiJaiJaiBajrangbali-4K"
+      component={JaiJaiJaiBajrangbaliVideo}
+      durationInFrames={JAIJAIJAI_DURATION_FRAMES}
       fps={FPS}
       width={1920}
       height={1080}
