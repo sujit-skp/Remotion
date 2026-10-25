@@ -112,42 +112,42 @@ export const CommunityPost: React.FC<CommunityPostProps> = ({
         }}
       />
 
-      {/* Top subtle vignette */}
+      {/* Top soft vignette */}
       <AbsoluteFill
         style={{
-          background: "linear-gradient(180deg, rgba(6,2,4,0.75) 0%, rgba(6,2,4,0.3) 14%, rgba(6,2,4,0) 25%)",
+          background: "linear-gradient(180deg, rgba(6,2,4,0.45) 0%, rgba(6,2,4,0.15) 12%, rgba(6,2,4,0) 22%)",
         }}
       />
 
-      {/* Bottom deep dark directional shadow protecting the text plaque */}
+      {/* Bottom soft translucent warm darkening protecting the text (temple floor & petals remain visible) */}
       <AbsoluteFill
         style={{
           background:
-            "linear-gradient(0deg, rgba(6,2,4,0.98) 0%, rgba(10,3,6,0.94) 18%, rgba(16,4,8,0.82) 32%, rgba(20,5,10,0.45) 45%, rgba(20,5,10,0) 58%)",
+            "linear-gradient(0deg, rgba(16,6,10,0.65) 0%, rgba(24,8,12,0.42) 20%, rgba(24,8,12,0.18) 32%, rgba(20,5,10,0) 44%)",
         }}
       />
 
-      {/* Dedicated radial dark pocket behind the lower text block */}
+      {/* Dedicated soft radial warm pocket directly behind the lower text block */}
       <AbsoluteFill
         style={{
           background:
-            "radial-gradient(ellipse 70% 36% at 50% 84%, rgba(0,0,0,0.92) 0%, rgba(14,3,6,0.70) 50%, transparent 85%)",
+            "radial-gradient(ellipse 65% 30% at 50% 86%, rgba(10,2,4,0.50) 0%, rgba(18,4,8,0.22) 50%, transparent 75%)",
         }}
       />
 
       {/* Warm ambient neon glow breath */}
       <AbsoluteFill
         style={{
-          background: `radial-gradient(ellipse 50% 25% at 50% 84%, ${glow}35, transparent 75%)`,
+          background: `radial-gradient(ellipse 48% 22% at 50% 86%, ${glow}25, transparent 72%)`,
           mixBlendMode: "screen",
         }}
       />
 
-      {/* Overall cinematic frame vignette */}
+      {/* Overall cinematic soft vignette */}
       <AbsoluteFill
         style={{
           background:
-            "radial-gradient(ellipse 95% 95% at 50% 50%, transparent 60%, rgba(0,0,0,0.65) 100%)",
+            "radial-gradient(ellipse 95% 95% at 50% 50%, transparent 70%, rgba(0,0,0,0.45) 100%)",
         }}
       />
 

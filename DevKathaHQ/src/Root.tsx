@@ -102,7 +102,7 @@ export const RemotionRoot: React.FC = () => (
       width={2048}
       height={2048}
       defaultProps={{
-        image: "jaijaijai/img/scene6.png",
+        image: "jaijaijai/img/community_flow.png",
         logo: "brand/skp-logo.png",
         main: "जय जय जय बजरंगबली",
         sub: "नाच रहे हैं वीर हनुमान",
