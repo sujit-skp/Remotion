@@ -4,12 +4,13 @@ import type { ThumbProps } from "../Katha/Thumbnail";
 
 export const JAIJAIJAI_THUMBS: { id: string; props: ThumbProps }[] = [
   {
-    // Thumbnail 1: नाच रहे हैं वीर हनुमान (Hero Dancing Form on Right)
+    // Thumbnail 1: नाच रहे हैं वीर हनुमान (Hero Dancing Form on Right, Pristine Uncropped)
     id: "Thumb-JaiJaiJai-Dancing",
     props: {
-      image: "jaijaijai/img/scene4_thumb_base.png",
+      image: "jaijaijai/img/scene4.png",
       side: "left",
       shift: 0,
+      scale: 1.0,
       main: "नाच रहे हैं",
       sub: "वीर हनुमान",
       glow: "#FF3B00", // radiant vermilion-amber neon glow
@@ -17,12 +18,13 @@ export const JAIJAIJAI_THUMBS: { id: string; props: ThumbProps }[] = [
     },
   },
   {
-    // Thumbnail 2: जय जय जय बजरंगबली (Hridaya Darshan Form on Right)
+    // Thumbnail 2: जय जय जय बजरंगबली (Hridaya Darshan Form, Full Mukut Crown Preserved)
     id: "Thumb-JaiJaiJai-Darshan",
     props: {
-      image: "jaijaijai/img/scene5_thumb_base.png",
+      image: "jaijaijai/img/scene5.png",
       side: "left",
-      shift: 0,
+      shift: 60,
+      scale: 1.0,
       main: "जय जय जय",
       sub: "बजरंगबली",
       glow: "#FF1F3D", // radiant sacred red neon glow (exact match to reference)
@@ -30,12 +32,14 @@ export const JAIJAIJAI_THUMBS: { id: string; props: ThumbProps }[] = [
     },
   },
   {
-    // Thumbnail 3: हे महावीर हे बलवान (Protective Mahabali Form on Right)
+    // Thumbnail 3: हे महावीर हे बलवान (Protective Mahabali Mirrored: Hanuman on Right, Open Sky on Left)
     id: "Thumb-JaiJaiJai-Protector",
     props: {
-      image: "jaijaijai/img/scene3_thumb_base.png",
+      image: "jaijaijai/img/scene3.png",
+      mirror: true, // Hanuman moves to the RIGHT side; divine sunbeam & ocean on the LEFT
       side: "left",
       shift: 0,
+      scale: 1.0,
       main: "हे महावीर",
       sub: "हे बलवान",
       glow: "#FF5100", // warm divine vermilion neon glow

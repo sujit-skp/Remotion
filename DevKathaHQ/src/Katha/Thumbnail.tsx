@@ -99,22 +99,21 @@ export const Thumbnail: React.FC<ThumbProps> = ({
   logo,
   logoTopLeft = false,
 }) => {
-  // Compute safe scale so shifting character right/left never exposes empty canvas edges
-  const effectiveScale =
-    scale ?? (shift ? Math.max(1, 1 + (Math.abs(shift) * 2) / 1920 + 0.12) : 1);
+  // Safe minimal scale so character crown & feet are NEVER cropped off
+  const effectiveScale = scale ?? (shift ? 1.04 : 1.0);
 
-  // Deep dark shadow across the text half of the screen
-  const darkAlpha1 = Math.min(1, Math.max(0, 0.95 + dark * 0.05));
-  const darkAlpha2 = Math.min(1, Math.max(0, 0.90 + dark * 0.08));
-  const darkAlpha3 = Math.min(1, Math.max(0, 0.78 + dark * 0.12));
-  const darkAlpha4 = Math.min(1, Math.max(0, 0.40 + dark * 0.15));
+  // Translucent warm atmospheric darkening behind text (NOT an opaque black wall)
+  // Background details, temple architecture and lighting remain gracefully visible
+  const alpha1 = Math.min(0.80, Math.max(0.35, 0.65 + dark * 0.15));
+  const alpha2 = Math.min(0.65, Math.max(0.20, 0.44 + dark * 0.12));
+  const alpha3 = Math.min(0.35, Math.max(0.05, 0.18 + dark * 0.08));
 
   const shade =
     side === "left"
-      ? `linear-gradient(90deg, rgba(8,3,5,${darkAlpha1}) 0%, rgba(12,4,7,${darkAlpha2}) 28%, rgba(18,5,10,${darkAlpha3}) 45%, rgba(20,5,10,${darkAlpha4}) 56%, rgba(20,5,10,0) 68%)`
+      ? `linear-gradient(90deg, rgba(16,6,10,${alpha1}) 0%, rgba(24,8,12,${alpha2}) 32%, rgba(24,8,12,${alpha3}) 48%, rgba(20,5,10,0) 60%)`
       : side === "right"
-        ? `linear-gradient(270deg, rgba(8,3,5,${darkAlpha1}) 0%, rgba(12,4,7,${darkAlpha2}) 28%, rgba(18,5,10,${darkAlpha3}) 45%, rgba(20,5,10,${darkAlpha4}) 56%, rgba(20,5,10,0) 68%)`
-        : `linear-gradient(0deg, rgba(8,3,5,${darkAlpha1}) 0%, rgba(14,4,7,${darkAlpha2}) 24%, rgba(20,5,10,${darkAlpha4}) 42%, rgba(20,5,10,0) 54%)`;
+        ? `linear-gradient(270deg, rgba(16,6,10,${alpha1}) 0%, rgba(24,8,12,${alpha2}) 32%, rgba(24,8,12,${alpha3}) 48%, rgba(20,5,10,0) 60%)`
+        : `linear-gradient(0deg, rgba(16,6,10,${alpha1}) 0%, rgba(24,8,12,${alpha2}) 24%, rgba(20,5,10,0) 45%)`;
 
   const block: React.CSSProperties =
     side === "left"
@@ -127,7 +126,7 @@ export const Thumbnail: React.FC<ThumbProps> = ({
 
   return (
     <AbsoluteFill style={{ background: "#060304", overflow: "hidden" }}>
-      {/* Background / Character picture */}
+      {/* Background / Character picture with top-anchored origin to preserve Mukut crown */}
       <Img
         src={staticFile(image)}
         style={{
@@ -137,20 +136,21 @@ export const Thumbnail: React.FC<ThumbProps> = ({
           height: "100%",
           objectFit: "cover",
           objectPosition: focus,
+          transformOrigin: "center top",
           transform: `translateX(${shift}px) scale(${effectiveScale})${mirror ? " scaleX(-1)" : ""}`,
-          filter: "saturate(1.10) contrast(1.08)",
+          filter: "saturate(1.08) contrast(1.06)",
         }}
       />
 
-      {/* Layer 1: Deep directional shadow protecting the text half */}
+      {/* Layer 1: Translucent warm directional shadow protecting text half */}
       <AbsoluteFill style={{ background: shade }} />
 
-      {/* Layer 2: Deep radial core dark pocket directly behind the text & dividers */}
+      {/* Layer 2: Soft radial warm pocket directly behind the text & dividers */}
       <AbsoluteFill
         style={{
-          background: `radial-gradient(ellipse 65% 55% at ${
+          background: `radial-gradient(ellipse 55% 45% at ${
             side === "left" ? "27% 50%" : side === "right" ? "73% 50%" : "50% 80%"
-          }, rgba(0,0,0,0.88) 0%, rgba(12,3,6,0.65) 45%, transparent 80%)`,
+          }, rgba(10,2,4,0.52) 0%, rgba(18,4,8,0.22) 50%, transparent 78%)`,
         }}
       />
 
@@ -159,7 +159,7 @@ export const Thumbnail: React.FC<ThumbProps> = ({
         style={{
           background: `radial-gradient(ellipse 42% 35% at ${
             side === "left" ? "27% 50%" : side === "right" ? "73% 50%" : "50% 80%"
-          }, ${glow}30, transparent 75%)`,
+          }, ${glow}25, transparent 72%)`,
           mixBlendMode: "screen",
         }}
       />
@@ -167,7 +167,7 @@ export const Thumbnail: React.FC<ThumbProps> = ({
       {/* Layer 4: Cinematic outer vignette */}
       <AbsoluteFill
         style={{
-          background: "radial-gradient(ellipse 95% 95% at 50% 50%, transparent 60%, rgba(0,0,0,0.65) 100%)",
+          background: "radial-gradient(ellipse 95% 95% at 50% 50%, transparent 68%, rgba(0,0,0,0.50) 100%)",
         }}
       />
 
