@@ -409,7 +409,7 @@ wrong/unsourced science replaced with real studies, ~35 min instead of 41.
      `public/audio/aware-bgm.wav`; skits fade to silence); `src/Aware/music.tsx` (copy of Story 07's: ducks to 0.11 under speech,
      0.21 in gaps); `src/Aware/voice.ts` exports `BGM`. eslint + tsc clean. NOT done yet:
      **UPDATE 2026-10-26: a) DONE (bgm-full.wav 1948.6 s, 31 zones found) · b) DONE (Music wired in compositions.tsx, eslint +
-     tsc clean) · d) RE-JOIN STARTED in the background (overwrites the FULL-4K.mp4; log renders/join-log.txt). NOT done: c) the
+     tsc clean) · d) RE-JOIN DONE (join-log `done:`; FULL-4K.mp4 3840×2160, AAC, 1947.17 s, 973 MB, -24.1 LUFS, peak -4.8 dBFS). NOT done: c) the
      listening check — do it on the NEW full film: music under the voice in speech + in pauses, skits silent, ebur128, ffprobe,
      black end. If join-log.txt has no `done:` line → re-run join-full.sh (nothing else running).** Remaining after that: 2–8.
      a) `py -3.11 -X utf8 "Stories/08 WhyBeingToAwareHurts/scripts/build-bgm.py"` (from exp_vids/) — check every zone phrase is
@@ -439,7 +439,7 @@ wrong/unsourced science replaced with real studies, ~35 min instead of 41.
      (pattern `src/TrickBrain/community.tsx`; card 1 hook, 2–3 takeaways, 4 takeaway + "Full video on the channel now ▶";
      big title, story characters (Ethan, Brain, Bazi), caption strip, BAZINGA REALITY tag, n/4), + "YouTube Community Post"
      section at the end of Package.md (order, caption, poll).
-  4–7. **3 Shorts** (Story 07 lessons in exp_vids/CLAUDE.md; reference `src/Brainwash/shorts/Short1–3.tsx` +
+  4–7. **3 Shorts — EXACTLY the Story 07 way (user, 2026-10-26: "the way we created shorts for story 7, same way here")**: copy its process step by step from `Stories/07 HowBrainwashingActuallyWorks/plan.md` (Shorts v2 entries) + `Stories/07 …/shorts/` scripts + `src/Brainwash/shorts/` (Story 07 lessons in exp_vids/CLAUDE.md; reference `src/Brainwash/shorts/Short1–3.tsx` +
      `Stories/07 …/shorts/`): topics = (1) the 10-second room scan, (2) the double-click brain test (P50 gating), (3) happy now,
      tired 3 hours later (Leikas & Ilmarinen 2017). Each ≤ 30 s, one straight story ending on a twist, hook scored with
      `tools/yt-skills/yt-script/hookscore.py`, voice ElevenLabs Brian (`--key-var ELEVENLABS_API_KEY2`), ONE continuous vertical
