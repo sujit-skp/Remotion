@@ -52,6 +52,12 @@ TIMESTAMPS:
 20:42 - The Small Yes: Milgram, Stanford and a doomsday cult
 32:09 - Your phone, and three steps to protect yourself
 
+━━━━━━━━━━━━━━
+🎬 WANT VIDEOS LIKE THIS FOR YOUR CHANNEL?
+Animated explainers, stories and Shorts at friendly, affordable rates.
+💬 Comment below and we'll reach out!
+━━━━━━━━━━━━━━
+
 THE KEY RESEARCH:
 
 The Wire — Ivan Pavlov's conditioning work, and John B. Watson and Rosalie Rayner's 1920 "Little Albert" study, showed fear can be trained into a person by pairing a harmless thing with a frightening one.
@@ -77,7 +83,7 @@ PHOTO CREDITS (via Wikimedia Commons): Five dogs on Pavlov's apparatus, Wellcome
 
 None of the people in these studies were weak or stupid. They were ordinary people with ordinary brains, and somebody had found the backdoors. Now you know where yours are.
 
-For education and entertainment only, not medical or psychological advice.
+For education only, not medical advice.
 
 Subscribe to Bazinga Reality for real science and ridiculous drawings every week.
 

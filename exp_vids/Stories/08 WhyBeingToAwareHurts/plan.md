@@ -266,7 +266,214 @@ wrong/unsourced science replaced with real studies, ~35 min instead of 41.
      in the presenting pose, every beat anchored to its words, register in compositions/check-sfx/list-cues, tsc/eslint,
      check-sfx, stills every 3 s + inside each wipe + full-size crops of new props, fixes, log here, then wait for "render".
      Then Parts 9, 10, 11 (table in PARTS above), then join + 2 s fade, package, Shorts.
-- **2026-10-24 · NEWEST — RESUME HERE.**
+- **2026-10-25 · NEWEST — Part 8 BUILT + gate passed, NOT RENDERED** (user: build Part 8, then wait for "render"; user is
+  reviewing Parts 5–7). `src/Aware/part8/ch8.tsx` (PART8_START 1239.184 → PART8_END 1414.037, comp `AW-Part8`, 174.85 s;
+  registered in compositions.tsx, check-sfx.tsx, list-cues.tsx; exports `Part8End` = the two-doors frame for Part 9).
+  Part 7 change = `export` added to Heart / LIE / Dish / LyingEthan only (pixels unchanged).
+  VO window checked: no dropouts; skit 5 "I'm panicking" is spoken (voice at 1314.2–1314.9 s) but missing from the
+  word list — harmless, the bubble shows the full line.
+  **Real photos (Commons, licences from the file pages, 2026-10-25):** Marcus Raichle (Per Henning/NTNU, CC BY 2.0) and
+  Mathias Pessiglione (Librairie Mollat video still, CC BY 3.0) → `media/images/archival/people/raichle-2014-ntnu.jpg`,
+  `pessiglione-2023.jpg` (head-and-shoulders crops; originals in `media/images/originals/people/`), hard-linked into
+  `public/aware/people/`, credited on screen + `media/archival-credits.json`. **No free photo → name cards:** Hugo
+  Critchley, David M. Clark (Commons "David M. Clark.jpg" is an 1880s Iowa senator, NOT him), Antonius Wiehler.
+  Scenes (MatchFill wipes between them, opening on Part7End): A Critchley 2004 scanner (volunteer in the bore, ♥ vs ♪
+  in/out of time, card, screen → brain seen from the RIGHT side with the right anterior insula glowing + grey-matter ring,
+  "…and more negative feelings") · B insula hub (COUCH ch. 2 · CHEWING ch. 4 · HEARTBEAT ch. 5, "the center of the
+  whole story") · C bedroom 11:52: NOTICING IT: FINE ✓, a "thump" note flies to the Brain's desk in an IN HIS HEAD inset,
+  OLD ALARM clock + DANGER? · D Clark 1986 panic circle (FEEL IT → DANGER? → FEAR → HEART SPEEDS UP → FEEL MORE → round,
+  dot speeds up, dish aimed at a heart, INSIDE needle climbs, "it can feed itself") · E SKIT 5 (Ethan + iced coffee, Brain
+  in surgical cap + mask pulls a FIRE alarm; bubbles) · F harmless signals (Ethan with his radar aimed down at himself, six
+  grey icons, A GURGLE / A SKIPPED BEAT / A WARM FACE, GATE: OPEN · ALARM: OLD SETTINGS, four URGENT stamps) · G bedroom
+  11:58, "after a long, crowded day", receipt slides under the door, THE BILL · on its way card · H Ch 6 party, daytime:
+  Ethan on the couch, Mark shrugs with the quoted line in a bubble, a receipt unrolls from the ceiling · I energy budget
+  (2002 · ST. LOUIS; body diagram, BODY WEIGHT brain ≈ 2% / ENERGY USED brain ≈ 20%; Brain at a POWER meter, "not really";
+  Raichle photo → RAICHLE & GUSNARD 2002 · PNAS card; ALWAYS ON + HARD THINKING: SMALL; "?" on the receipt, SOMETHING ELSE
+  BUILDS UP) · J 2022 · PARIS BRAIN INSTITUTE (Wiehler name card → Pessiglione photo; HARD vs EASY desks, clock, 6+ HOURS) ·
+  K scanner chemical readout (GLU peak grows from "glutamate", card WIEHLER ET AL. 2022 · CURRENT BIOLOGY, glutamate dots pile
+  up in the front of the brain, SELF-CONTROL · CAREFUL CHOICES) · L EASY NOW vs WORTH IT LATER doors, the volunteers walk to
+  EASY NOW, ONE STUDY · SMALL, "a real clue". Bazi in every scene (left/right/middle; in a moonbeam in the dark bedroom so
+  his lines read; mute in the skit). Clocks 10:31 / 10:36 (Part 9 says "at half past ten, lying in bed"; Part 7 still shows 11:48 — flagged to the user).
+  Gate: tsc (only the old WealthBuilder/TrickBrain3 errors) + eslint clean; all phrase anchors resolve; check-sfx 525 cues
+  OK (Part 8 adds 89; one heavy cue = heartbeat at "speeds up your heart", ~76 s after Part 7's; one-offs gurgle / cash-register /
+  footsteps at gain 0.5). Stills every 3 s + 2 inside each wipe (84 at half size, two sweeps), 3 fix rounds: monitor label
+  on the brain stem, cards over the scanner top, hub label at the frame edge, Brain's face behind its desk + thump note
+  touching it, Clark arrows under the wide chips (per-node gaps), faint dish, radar drawn over Ethan's face, labels far
+  from their icons, receipt unrolled only 0.3 s before the wipe, body diagram without arms, seated volunteers' arms
+  spread, HARD/EASY chips on the monitors, Bazi's staff on the desk end, EASY NOW door frame + light spill, cup not in the
+  hand (now fingers round it, straw inside), bubble tails into heads, floor receipt over the nightstand, caption above a
+  head, GLU peak growing only during the switch (now from "glutamate"). Full-size (1920) stills of every new prop/beat
+  looked at (scanner + volunteer, ♥/♪ screen, right-side brain, hub icons, bedroom inset, panic circle, cup + fire alarm,
+  signal icons + stamps, door + receipt, party bubble, body diagram + bars, meter + card, both photo intros, work desks,
+  GLU screen + dots, doors). NOT checked yet: SFX levels in a rendered mix (after the render).
+  Render on the user's word: `node ../tools/render-parts.mjs AW-Part8 "Stories/08 WhyBeingToAwareHurts/media/videos/parts/Aware-Part8-4K.mp4" --4k --max 185`
+  → then ffprobe (~174.85 s), ebur128, SFX vs voice (list-cues 1239.18 1414.04; OFFSET = first frame ÷ 30 = 37176/30 =
+  1239.2 — verify the frame in the log; sub-sample shift search, gain ≈ 0.999), frames + seam with Part 7.
+  NEXT after that: Part 9 (1414.04 → 1594.63, "Hard mental control seems to leave"; skit 6 at 1456.9–1472.6), opening on
+  `Part8End`.
+- **2026-10-25 · Part 8 RENDERED 4K + final gate passed** (user: "render and prepare for next part"). First start stopped
+  after a minute: Part 9 says "at half past ten, lying in bed", so the Part 8 bedroom clocks became 10:31 / 10:36 (were
+  11:52 / 11:58); re-stilled, then re-rendered `--force`. `media/videos/parts/Aware-Part8-4K.mp4` (log `renders/part8-4k.log`):
+  h264 3840×2160, 30 fps, AAC, 174.83 s, 52 MB, -24.1 LUFS. SFX vs voice (offset 1239.2 = frame 37176 ÷ 30; shift 0,
+  gain 0.9991): all 89 cues below the voice, closest 9.3 dB (clock-tick at 1334.6), median 22.9 dB. Frames looked at in
+  the MP4 (0, 0.3, 36, 69, 113, 174.8 s): seam with Part 7 = same picture (Bazi's usual scene-start blink), clock 10:31.
+  **OPEN for the user: Part 7's bedroom clock shows 11:48** (rendered) — contradicts "half past ten"; one-word fix in
+  ch7.tsx BedView (`time="11:48"` → e.g. "10:27") + re-render Part 7, only if the user wants it.
+- **2026-10-25 · Part 9 BUILT + gate passed, NOT RENDERED** (user: "prepare for next part"). `src/Aware/part9/ch9.tsx`
+  (PART9_START 1414.037 → PART9_END 1594.631, comp `AW-Part9`, 180.6 s; registered in compositions / check-sfx / list-cues;
+  exports `Part9End` = the READING → OVER-READING slider). VO window: no dropouts (the gaps in "Every item… is work. Quiet,
+  invisible" are ~0.5 s pauses with voice either side).
+  **Photos:** Isabel Dziobek REAL PHOTO (Commons, Marlenski.peters, CC BY-SA 4.0 → `media/images/archival/people/dziobek-2024.jpg`,
+  top crop; hard-linked; credited on screen + archival-credits.json). No free photos → name cards: Ute Hülsheger, Anna Schewe,
+  Sointu Leikas, Ville-Juhani Ilmarinen, Carla Sharp (searched 2026-10-25).
+  Scenes: broom sweeps glutamate dots (NEEDS CLEARING) · party + THE BILL receipt (SORTING THE ROOM · 8 MOODS COPIED ·
+  SMALL REPAIRS · SMILING ANYWAY; "11 repairs" in the script is not spoken → no number) · surface acting (smiling mask on a
+  stick raised over his tired face, Hülsheger & Schewe card, EMOTIONAL EXHAUSTION battery) · items glow gold (QUIET,
+  INVISIBLE, SELF-CONTROL WORK) · SKIT 6 (couch in socks, Brain's long receipt along the floor) · clock spins, 2017 ·
+  HELSINKI, Leikas & Ilmarinen card (48 · 12 days · 5 a day), phone survey · graph (illustration): mood/tiredness now vs ≈3 h
+  later, "happy now, tired later", LEIKAS 2020 · HELIYON 2–3 h, INTROVERT/EXTRAVERT same dip · 8:00 PM party / 10:00 PM car /
+  10:30 PM bed panels, receipt lands · own one-screen radar room (dim, wobble, ghost dots; STILL ON / LESS ACCURATE / SEES
+  THINGS THAT AREN'T THERE) · the hook's 1945 IWM photo ("angels") → 2D radar BIRDS / NOT A PLANE · Brain draws angry brows
+  on a neutral face card · HYPER-MENTALIZING card, 2006 · MASC TEST, Dziobek photo + card · the film test (pause, WHAT IS
+  SHE THINKING? TOO LITTLE / JUST RIGHT / TOO MUCH, SECRET INSULT?) · Sharp 2011 card (111 teens), bars (illustration),
+  "over-reading", A CLINICAL GROUP, Ethan walks under a READING → OVER-READING slider with a 1-cell battery. Bazi everywhere.
+  Gate: tsc (only old WealthBuilder/TrickBrain3 errors) + eslint clean; all anchors resolve; check-sfx 601 cues OK (Part 9
+  adds 76; heavy-ish: thud-synth gain 0.5 as the bill lands; one-offs scrub / thud-synth / glitch). Stills every 3 s + 2 in
+  each wipe (90), fix round: mask hidden behind his head when raised (now drawn over it), Ilmarinen tag on her face, Brain in
+  front of the easel, Brain's arm at Bazi, HYPER title only 0.9 s (now from the definition), Bazi's staff on the quiz box,
+  SECRET INSULT on her hair, battery on Ethan's face, slider knob on his hair, HeadHQ radar shot cut set labels at BOTH
+  frame edges at any camera → its own one-screen radar room. Full-size stills of every new prop/beat looked at.
+  NOT checked: SFX levels (after render). Render on the user's word: `node ../tools/render-parts.mjs AW-Part9
+  "Stories/08 WhyBeingToAwareHurts/media/videos/parts/Aware-Part9-4K.mp4" --4k --max 185` → gate with OFFSET = first
+  frame ÷ 30 (1414.037·30 → 42421 → 1414.0333), list-cues 1414.04 1594.64.
+- **2026-10-25 · Part 9 RENDERED 4K (first pass) — gate passed except the seam → RE-RENDER RUNNING.** First file:
+  3840×2160, 30 fps, AAC, 180.60 s, 60 MB, -24.0 LUFS; SFX vs voice (offset 1414.0333, shift -2 samples, gain 0.9989): all
+  76 cues below the voice, closest 8.5 dB (camera-shutter at 1554.0), median 23.1 dB. Frames looked at (0, 19.5, 77, 107,
+  150, 180.5 s). **Seam fault found:** Part 8's last frame shows "ONE STUDY · SMALL" + "a real clue" (drawn by ChoiceScene),
+  Part 9's first frame didn't (Part8End = ChoiceView only) → they blinked off. Fixed: `Part8End` now draws both (only
+  Part 9 uses it; Part 8 pixels unchanged); checked: Part 9 still at 1414.04 = Part 8 MP4 last frame. Re-render `--force`
+  (audio unchanged → SFX margins hold), then Part 10 renders in the same job (user: "once 9 finished render 10").
+  Part 9 SECRET INSULT label moved above her head (it overhung the film frame) before this render.
+- **2026-10-25 · Part 10 BUILT + gate passed, RENDER QUEUED after Part 9** (user: "render 10 and prepare for 11").
+  `src/Aware/part10/ch10.tsx` (PART10_START 1594.631 → PART10_END 1763.431, comp `AW-Part10`, 168.8 s; registered; exports
+  `Part10End` = the couch with the MOVE 2 · NAME IT card). **Photo:** Matthew Walker (Commons, Remdreamer, CC BY-SA 4.0,
+  `media/images/archival/people/walker-2018.jpg`, top crop; credited). Name cards: Andrea Goldstein-Piekarski (no free photo),
+  Tania Singer (photo already shown in Part 4). Scenes: faces friendly→threatening, 18 YOUNG ADULTS, FULL NIGHT'S SLEEP vs
+  24 H AWAKE, card, middle faces grey-orange · radar face grows a frown (INVENTS THINGS) · late party, clock 10:30, a friend
+  yawns · SKIT 7 corkboard (yawn photo, HER CAT, APRIL 2022, red yarn, REVENGE?) · Sarah's 2 DAYS LATER text ✓ REAL vs two
+  identical radar dots REAL? / INVENTED? · "k." / "ok" / a glance yarn-threaded to the board, padlocked dial MAX, THE STORY
+  FEELS TRUE · the four doors light/open with what each does · CAN YOU TURN IT DOWN? (hand reaches for the dial) · Ch 8 good
+  news: Ethan calm with a small steady radar, KEEP THE RADAR, friend's bad night ✓ / pattern / idea, CARSON 2003 · ZABELINA
+  2015 · padlocked dial → VOLUME knob, cards 1 · 2 · 3 · MOVE 1 NOT MY WEATHER on the couch (sun over Ethan, cloud over Sarah,
+  knot, WHAT DID I NOTICE? ✓ / IS IT MINE TO FIX? ✗, thermostat OFF) · Klimecki et al. 2014 bars (illustration) · Ethan hands
+  Sarah water (fingers round the glass), CARE ✓ / DON'T CARRY IT, MOVE 2 · NAME IT card. Bazi everywhere.
+  Gate: tsc + eslint clean; anchors resolve; check-sfx 679 cues OK (Part 10 adds 78; no heavy cue; one-off clank gain 0.5);
+  stills every 3 s + 2 per wipe (83) + full-size checks; fixes: battery over the window/heads (×2), Bazi touching the
+  corkboard (moved left, dial shifted), thermostat above Bazi's staff (moved onto the wall). After render: gate with offset
+  = round(1594.631·30)/30 = 1594.6333, list-cues 1594.63 1763.44.
+- **2026-10-25 · Part 11 (LAST) BUILT + gate passed, NOT RENDERED** (user: "prepare for 11"). `src/Aware/part11/ch11.tsx`
+  (PART11_START 1763.431 → PART11_END 1947.177 = voice end 1945.58 + 1.6 s; comp `AW-Part11` with the 2 s fade to black;
+  also `AW-Full` (0 → end, fade) for the full-audio render at the join — FadeOut added to compositions.tsx as Story 07).
+  **Photo:** Matthew Lieberman (Commons, TEDx StLouis, CC BY 2.0, head crop; credited). Name cards: Ethan Kross, Marc
+  Berman (Wikipedia's "Marc Berman" image is a politician), John Jonides, Stephen Kaplan. "585 people" (review.md) not on
+  screen (not spoken). Scenes: NAME IT · Lieberman 2007 (brain from the right, angry face ANGRY/SCARED, amygdala light dims,
+  RIGHT VLPFC ↑ + brake pedal) · Kross 2014 podium ("I'm freaking out…" ✗ / "Ethan, you can do this." ✓, RATED BETTER, LESS
+  DISTRESS) · the line at the party + INSIDE needle eases · SKIT 8 (big red button, plush brake pad, CREATIVE RADAR badge) ·
+  MOVE 3 QUIET REFILL (phone pocketed, NO FACES/VOICES/FEEDS) · Berman, Jonides & Kaplan 2008 split arboretum/downtown, digit
+  test 7 2 9 4 1 → 1 4 9 2 7 (example) · park walk, dish slows · LONG WAY HOME / LIGHTS LOW / SLEEP panels · hook Flow still +
+  MOUTH ONLY ring "why can't your brain stop?" · four doors close · Ethan calm, dots drift past · 1·2·3 cards into his pocket,
+  dial MAX → middle, padlock off · doctor/therapist note + "For education, not medical advice." · end card (Story 04 tile
+  Maya "Seen 3:14 PM", WATCH NEXT, logo, SUBSCRIBE, Ethan + Brain wave). Bazi everywhere.
+  Gate: tsc + eslint clean; anchors resolve; check-sfx 755 cues OK (Part 11 adds 76; no heavy cues); stills every 3 s + 2 per
+  wipe (90) + full-size checks; fixes: podium mic over his mouth, Brain standing on the skit desk, BETTER AFTER chip on the
+  walker, digits run together (SVG drops spaces → drawn one by one) + card on Bazi's staff, Bazi under the "tired radar"
+  caption, caption on the host's apron in the Flow still, end card (Bazi/Ethan touching the tile, wave over SUBSCRIBE).
+  Render on the user's word: `node ../tools/render-parts.mjs AW-Part11 "Stories/08 WhyBeingToAwareHurts/media/videos/parts/Aware-Part11-4K.mp4" --4k --max 190`
+  → gate (offset round(1763.431·30)/30 = 1763.4333; list-cues 1763.43 1947.2), last frame black.
+  **JOIN** (after all 11): copy Story 07 `renders/join-full.sh` → `Stories/08 …/renders/join-full.sh` with AW-Full, parts
+  Aware-Part1…11-4K.mp4, OUT "Why Being Too Aware Exhausts Your Nervous System - FULL-4K.mp4" (full audio WAV render ~5–10 min,
+  concat -c:v copy ~1–2 min, audio 2 s fade); then ffprobe/ebur128, frames at all 10 joins, black last frame.
+- **2026-10-25 · Part 9 RE-RENDERED + Part 10 RENDERED 4K, both gates passed.** Part 9 (seam fix): 60 MB, picture-only
+  change; its first frame now shows Part 8's ONE STUDY · SMALL + "a real clue" (seam continuous). Part 10:
+  `media/videos/parts/Aware-Part10-4K.mp4` h264 3840×2160, 30 fps, AAC, 168.80 s, 48 MB, -24.0 LUFS; SFX vs voice (offset
+  1594.6333, shift -2 samples, gain 0.9990): all 78 cues below the voice, closest 8.8 dB (swipe at 1744.1), median 22.5 dB;
+  frames + seam with Part 9 looked at. User: render one part at a time (no parallel renders: 8 GB RAM, ~2.5 GB free).
+  **Part 11 4K render queued/started** right after Part 10 (log `renders/part11-4k.log`). Join script ready:
+  `renders/join-full.sh` (run from exp_vids/).
+- **2026-10-26 · SESSION END — NEW SESSION STARTS HERE.** Film FINISHED (FULL-4K.mp4, gate passed, see below) + 4 long-form
+  8K thumbnails DONE. User decided: do items 1–8 below; **do NOT fix Part 7's 11:48 clock** (leave it).
+  **Rules (this machine, 8 GB RAM):** run ONE heavy job at a time (render / join / rembg / stills) — two at once crashed the first
+  join with 0xC000012D. Text writing and small ffmpeg checks are fine alongside a render.
+  1. **Background music (STARTED).** Done: `tools/docmusic.py` loops in `media/audio/bgm/` (drone 64 s, pulse 40 s, cello 64 s,
+     each -24 LUFS); `scripts/build-bgm.py` (copied from Story 07, output `media/audio/bgm/bgm-full.wav`, hard link
+     `public/audio/aware-bgm.wav`; skits fade to silence); `src/Aware/music.tsx` (copy of Story 07's: ducks to 0.11 under speech,
+     0.21 in gaps); `src/Aware/voice.ts` exports `BGM`. eslint + tsc clean. NOT done yet:
+     **UPDATE 2026-10-26: a) DONE (bgm-full.wav 1948.6 s, 31 zones found) · b) DONE (Music wired in compositions.tsx, eslint +
+     tsc clean) · d) RE-JOIN STARTED in the background (overwrites the FULL-4K.mp4; log renders/join-log.txt). NOT done: c) the
+     listening check — do it on the NEW full film: music under the voice in speech + in pauses, skits silent, ebur128, ffprobe,
+     black end. If join-log.txt has no `done:` line → re-run join-full.sh (nothing else running).** Remaining after that: 2–8.
+     a) `py -3.11 -X utf8 "Stories/08 WhyBeingToAwareHurts/scripts/build-bgm.py"` (from exp_vids/) — check every zone phrase is
+        found (it errors on a missing one) and the file length ≈ voice + 3 s;
+     b) wire it: in `src/Aware/compositions.tsx` import `{ Music } from "./music"` and add `<Music start={start} end={end} />`
+        inside `part()` (as src/Brainwash/compositions.tsx line 42);
+     c) a 30–60 s listening sample: `npx remotion render AW-Full <scratch>.wav --codec=wav --frames=<f>-<f>` around a zone change
+        + a skit, check music never louder than the voice (Story 07 rule: BGM ducked; voice ≈ -24 LUFS);
+     d) re-join: `bash "Stories/08 WhyBeingToAwareHurts/renders/join-full.sh"` (re-renders ONLY the full audio and re-muxes with the
+        part videos `-c:v copy`; NO part re-render needed; ~35 min) → ffprobe, ebur128 (~-24/-23 LUFS), music under voice
+        (sfxvoice-style check or volumedetect in quiet gaps), listen to 3 spots, black end.
+  2. **Package.md** (format: `publisher/PACKAGE-FORMAT.md`; template: Story 07's Package.md): channel bazinga-reality,
+     `## YOUTUBE · Video` naming the FULL-4K file + thumbnail, `ai-content: yes` (Flow stills), no AI-disclaimer paragraph;
+     5 titles (< 60 chars) each PAIRED with a thumbnail — lint with `python -I -X utf8 ../tools/yt-skills/yt-package/title.py
+     --title … --thumb …` (no shared words, ≤ 3 thumb words); thumbnails: Thumb1-TooAware (ONE FAKE SMILE), Thumb2-CantSwitchOff
+     (TIRED 3 HOURS LATER), Thumb3-TooLoud (THE GATE WON'T CLOSE), Thumb4-11Million (YOU NOTICE < 50) — pair the 5th title with
+     the best one; description ≤ 5,000 chars: hashtags first, hook, 5–7 chapter timestamps from the FINAL film (chapters =
+     Hook 0:00 · Ch1 Open Gate ≈1:04 · Ch2 Mirror · Ch3 Old Alarm · Ch4 Gate part 2 · Ch5 Inside · Ch6 Bill · Ch7 Invents ·
+     Ch8 Three moves — group into 5–7, each ≥ 10 s; take times from voiceover.json phrase starts), breakdown, citations from
+     review.md (VERIFY the 2016 "Okay." texting study author list — review.md line ~96 — before listing it; if unsure cite
+     without the author list), photo credits from `media/archival-credits.json`, "For education, not medical advice.", last line
+     word for word: "Subscribe to Bazinga Reality for real science and ridiculous drawings every week."; tags < 500 chars;
+     20 comments (5 one-line, 10 two-line, 5 three-line, casual, emojis); 20 two-line replies. Do NOT reuse the bible's SEO
+     section (contains claims cut in review: cortisol tipping point, Max Planck, etc.). Every chip/claim = what the film says.
+     **USER ADDITION (2026-10-26):** the editing-service block right below the TIMESTAMPS — exact text in exp_vids/CLAUDE.md (YouTube package rules; same as Story 07). Keep the description ≤ 5,000 chars (emoji = 2).
+  3. **4 community-post cards** 1080×1080 → `--scale=2 --frame=15` → 2160×2160 PNG in `media/images/community-post/`
+     (pattern `src/TrickBrain/community.tsx`; card 1 hook, 2–3 takeaways, 4 takeaway + "Full video on the channel now ▶";
+     big title, story characters (Ethan, Brain, Bazi), caption strip, BAZINGA REALITY tag, n/4), + "YouTube Community Post"
+     section at the end of Package.md (order, caption, poll).
+  4–7. **3 Shorts** (Story 07 lessons in exp_vids/CLAUDE.md; reference `src/Brainwash/shorts/Short1–3.tsx` +
+     `Stories/07 …/shorts/`): topics = (1) the 10-second room scan, (2) the double-click brain test (P50 gating), (3) happy now,
+     tired 3 hours later (Leikas & Ilmarinen 2017). Each ≤ 30 s, one straight story ending on a twist, hook scored with
+     `tools/yt-skills/yt-script/hookscore.py`, voice ElevenLabs Brian (`--key-var ELEVENLABS_API_KEY2`), ONE continuous vertical
+     scene each (1080×1920 set, zoom-1 opening wide, glide, pull back), no captions, Bazi in it, render `--scale=2` → 2160×3840,
+     dense still check every ~1.5 s, SFX below voice. Files → `media/videos/shorts/`, audio → `media/audio/shorts/<short>/`.
+     **Shorts thumbnails:** Flow images READY (vertical): `media/images/flow/thumb-s005-CLEAN.png` (Ethan at the party door → Short 1),
+     `thumb-s006` (woman in EEG cap + headphones → Short 2), `thumb-s007` (Ethan slumped on the bed → Short 3); rembg cutouts in
+     `media/images/preview/cutout-s00{5,6,7}.png` (s007's cutout loses the bed — use the full photo for Short 3); all hard-linked in
+     `public/aware/thumbsrc/`. Build them in `src/Aware/thumbs.tsx` (th_new1 style, vertical 1080×1920, title in the top 30 %,
+     nothing important in the bottom 20 %) → `--scale=4` → 4320×7680 PNG in `media/images/shorts/`.
+  8. **Package `## SHORT n` sections** (YouTube + Instagram caption 1,900–2,100 chars each).
+  Last: status note here; commit only when the user asks.
+- **2026-10-25 23:10 · NEWEST — RESUME HERE (user went to sleep).**
+  - **All 11 parts rendered 4K + gated.** Part 11: 3840×2160, 30 fps, AAC, 183.73 s, 99 MB, -23.8 LUFS; SFX vs voice (offset
+    1763.4333, shift -2, gain 0.9990): all 76 cues below the voice, closest 9.8 dB, median 23.3 dB; seam with Part 10 continuous;
+    last frame black.
+  - **Full film join**: `renders/join-full.sh` → `media/videos/Why Being Too Aware Exhausts Your Nervous System - FULL-4K.mp4`.
+    First run crashed (Windows 0xC000012D out of memory while rembg ran at the same time — never run heavy jobs in parallel on
+    this 8 GB laptop). **Second run DONE + gate passed:** h264 3840×2160, 30 fps, AAC, 1947.17 s (32:27), 958 MB, -24.1 LUFS,
+    LRA 4.6, peak -4.8 dBFS; frames either side of all 10 part joins looked at (continuous, same picture + the next wipe);
+    fade to black at the end (luma 221 → 72 → 10 in the last 3 s). The film is FINISHED (pending the two open decisions).
+  - **Long-form thumbnails DONE** (user's reference: Stories/07 …/thumbnails/th_new1.png — big photoreal face right, tilted
+    evidence print left with a red ring, white arrow, white title in a black box, red fact chip, logo): `src/Aware/thumbs.tsx` +
+    `thumbs-entry.tsx`; Flow images (originals `media/images/originals/thumbs/`, cleaned `media/images/flow/thumb-s00N-CLEAN.png`,
+    rembg cutouts `media/images/preview/cutout-s00N.png`, film frames `preview/print-bill.png` / `print-p50.png`, all hard-linked
+    in `public/aware/thumbsrc/`). 8K PNGs in `media/images/thumbnails/`: Thumb1-TooAware (ONE FAKE SMILE), Thumb2-CantSwitchOff
+    (TIRED 3 HOURS LATER), Thumb3-TooLoud (THE GATE WON'T CLOSE), Thumb4-11Million (YOU NOTICE < 50). Previews looked at.
+  - Shorts thumbnail images ready (Flow Scenes 5–7, vertical; cutouts made) — build after the Shorts scripts exist.
+  - **NEXT:** Package.md (5 titles paired with the 4 thumbnails + description w/ 5–7 chapters from the final film, tags, 20
+    comments + 20 replies, `ai-content: yes`), 4 community cards, then 3 Shorts (scripts → hookscore → ElevenLabs Brian →
+    one-scene vertical sets → 4K) + their 8K thumbnails.
+  - **OPEN for the user:** (1) background music — plan said ON (Story 07 style) but never generated; film has voice + SFX only.
+    (2) Part 7 bedroom clock shows 11:48 vs "half past ten" in Part 9 (fix = 1 word in ch7.tsx + re-render Part 7 + re-join).
+- **2026-10-24 · RESUME HERE (older).**
   - **Part 5 RENDERED 4K + gate passed**: `media/videos/parts/Aware-Part5-4K.mp4` 3840×2160, 30 fps, AAC, 173.23 s,
     69 MB, -23.7 LUFS; SFX vs voice: all 54 cues below the voice, closest 11.7 dB (camera-shutter at 840.9/860.2),
     median 22.3 dB. NOTE for the measurement: this part needed a 2-sample voice shift (first pass without it showed a

@@ -174,7 +174,7 @@ const Battery: React.FC<{ readonly x: number; readonly y: number; readonly cells
   </g>
 );
 /** Small heart icon, centre (x, y). */
-const Heart: React.FC<{ readonly x: number; readonly y: number; readonly s?: number; readonly fill?: string; readonly opacity?: number }> = ({ x, y, s = 1, fill = PAL.bad, opacity = 1 }) => (
+export const Heart: React.FC<{ readonly x: number; readonly y: number; readonly s?: number; readonly fill?: string; readonly opacity?: number }> = ({ x, y, s = 1, fill = PAL.bad, opacity = 1 }) => (
   <path
     transform={`translate(${x} ${y}) scale(${s})`}
     d="M 0 18 C -30 -4 -28 -26 -14 -28 C -6 -29 -1 -22 0 -16 C 1 -22 6 -29 14 -28 C 28 -26 30 -4 0 18 Z"
@@ -742,7 +742,7 @@ const InsulaScene: React.FC<SceneProps> = ({ t0 }) => {
 
 // ================================================================ I · the bedroom: the radar turns inward
 const BED_X = BEDROOM.bed;
-const LIE = { x: BED_X - 410 + 135, y: FEET - 200 }; // head on the pillow
+export const LIE = { x: BED_X - 410 + 135, y: FEET - 200 }; // head on the pillow
 const LIE_S = 1.2;
 const B_KEYS: CamKey[] = [
   [B8, 1.0, 960, 540],
@@ -751,7 +751,7 @@ const B_KEYS: CamKey[] = [
   [B9 + 2, 1.6, 700, 640],
 ];
 /** A small radar dish; `aim` = degrees it points (0 = up). */
-const Dish: React.FC<{ readonly x: number; readonly y: number; readonly aim: number; readonly s?: number; readonly stem?: boolean }> = ({ x, y, aim, s = 1, stem = true }) => (
+export const Dish: React.FC<{ readonly x: number; readonly y: number; readonly aim: number; readonly s?: number; readonly stem?: boolean }> = ({ x, y, aim, s = 1, stem = true }) => (
   <g transform={`translate(${x} ${y}) scale(${s}) rotate(${aim})`} {...O}>
     {stem && <path d="M 0 0 L 0 -40" strokeWidth={4} />}
     <g transform={stem ? undefined : "translate(0 40)"}>
@@ -760,7 +760,7 @@ const Dish: React.FC<{ readonly x: number; readonly y: number; readonly aim: num
     </g>
   </g>
 );
-const LyingEthan: React.FC<{ readonly now: number }> = ({ now }) => {
+export const LyingEthan: React.FC<{ readonly now: number }> = ({ now }) => {
   const turn = smooth(ramp(now, T.turns, T.pointsAt + 0.6));
   const sweep = Math.sin(now * 2) * 35 * (1 - turn);
   // Ethan lies on his back, head on the pillow: the standing figure (feet at the origin, head 318·s above) turned −90°
