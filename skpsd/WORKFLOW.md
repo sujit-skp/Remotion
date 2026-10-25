@@ -322,3 +322,118 @@ flowchart TD
 | YouTube upload | Manual — you upload the files with the Package.md metadata |
 | Music creation / mixing | You bring the finished audio |
 
+---
+
+## 📜 Complete Case Study: The "Jai Jai Jai Bajrangbali" Production Blueprint
+
+This is the exact step-by-step story of how **Song 02 (`skpsd/02 JaiJaiJaiBajarangBali`)** was produced from a single WAV audio file into a full YouTube 4K package. **Follow this exact blueprint for Song 03 and every future song:**
+
+```mermaid
+flowchart TD
+    A["1. Audio Drop & Intake\n(Jai Jai Bajrangbali.wav)"] --> B["2. Whisper Alignment\n(lyrics_timed.txt)"]
+    B --> C["3. Flow Prompts Created\n(5x 16:9 Scenes + 1x 1:1 Card)"]
+    C --> D["4. Flow Generation\n(2K Stills + Veo Clips)"]
+    D --> E["5. Composition Code\n(WritingLyrics + Pure Full-Screen)"]
+    E --> F["6. 4K Master Video Render\n(3840x2160, CRF 14, 30 FPS)"]
+    F --> G["7. Thumbnail Calibration\n(Right-Aligned, Uncropped, Soft Shadow)"]
+    G --> H["8. Community Post Edit\n(Direct Edit of Flow 1:1 Image)"]
+    H --> I["9. YouTube Package & Scripts\n(Package.md + 1-Click .cmd)"]
+```
+
+---
+
+### Step 1: Audio Drop & Ingestion
+- **What Happened:** You dropped `Jai Jai Bajrangbali.wav` into `skpsd/02 JaiJaiJaiBajarangBali`.
+- **What I Did:**
+  - Ran `ffprobe` to inspect duration (120.48s / 3,615 frames @ 30 FPS), sample rate (48 kHz stereo), and audio integrity.
+  - Normalized and copied audio to `media/audio/song.wav` and mirrored to `DevKathaHQ/public/jaijaijai/audio/song.wav`.
+  - Extracted embedded album artwork to `cover_art_original.jpg` for character reference.
+
+---
+
+### Step 2: Lyrics Alignment & Vocal Synchronization
+- **What Happened:** Clean Hindi lyrics were provided in `lyrics.txt`.
+- **What I Did:**
+  - Used Whisper (`py -3.11 -X utf8`) to extract precise word-level and phrase-level timestamps.
+  - Formatted synchronous lyric cues into `lyrics_timed.txt` and mapped them into Remotion's `JAIJAIJAI_LYRICS` array.
+  - Output reference `.srt`, `.vtt`, and `.json` files.
+
+---
+
+### Step 3: Google Flow Media Planning & Prompts
+- **What Happened:** Visual storyboard was planned verse-by-verse.
+- **What I Did:**
+  - Designed 5 new 16:9 widescreen scenes for the main story arc in Google Flow.
+  - Designed 1 dedicated 1:1 square prompt specifically for the YouTube Community Post (`scene006`).
+  - Identified 4 high-value assets from Song 01 (temple altar, Sanjeevani flight, Ram Darbar) for cross-song reuse, saving generation time and Flow credits.
+  - Loaded all prompts into `prompts.txt` and pushed them to the DevKathaHQ Flow automation extension via `node tools/flow-load.mjs "skpsd/02 JaiJaiJaiBajarangBali"`.
+
+---
+
+### Step 4: Flow Generation & Automated Ingestion
+- **What Happened:** You generated the cards in Google Flow and clicked 2K upscale.
+- **What I Did:**
+  - Background daemon `log_server.js` (port 7890) intercepted the completed upscales.
+  - Auto-renamed and cleaned watermarks into `scene1.png` … `scene5.png` (16:9) and `scene6.png` (1:1 square).
+  - Transcoded all Veo video clips to **30.0 FPS CFR All-Intra (`-g 1`)** using ffmpeg for perfectly smooth playback inside Remotion.
+
+---
+
+### Step 5: Remotion 4K Composition Code (`jaijaijai.tsx`)
+- **What Happened:** Wrote the cinematic Remotion composition.
+- **Key Technical Standards Enforced:**
+  1. **Writing-Along Lyrics (`WritingLyrics`):** Characters reveal progressively in real-time as sung. **Zero static boxes or subtitle cards.**
+  2. **Channel Watermark:** Subtle `@skpsd` channel logo (`skp-logo.png`) in the top-left corner (~110px, 88% opacity, soft drop shadow).
+  3. **Full-Screen Motion:** Pure edge-to-edge playback with 600ms crossfades between Veo motion loops and razor-sharp stills.
+  4. **Atmospheric FX:** Subtle floating rose/marigold petals, god-rays, and sacred temple smoke.
+
+---
+
+### Step 6: 4K Master Video Rendering
+- **Execution:**
+  ```powershell
+  Set-Location "DevKathaHQ"
+  npx remotion render src/index.ts JaiJaiJaiBajrangbali-4K "skpsd/02 JaiJaiJaiBajarangBali/media/videos/JaiJaiJaiBajrangbali-4K.mp4" --scale=2 --crf=14 --gl=angle
+  ```
+- **Result:** 3840×2160 True 4K UHD, 30.0 FPS CFR, CRF 14, 48 kHz stereo AAC (909.6 MB, broadcast grade). Verified with `ffprobe`.
+
+---
+
+### Step 7: Thumbnail Calibration (The Channel Benchmark Rules)
+- **The Problem Faced:** Initial attempts applied aggressive 1.45× zoom that chopped off Hanuman's Mukut crown jewels, sliced his feet, and created an opaque pitch-black wall on the left.
+- **The Proven Formula Applied:**
+  1. **Character on the RIGHT (`x ≈ 70%–75%`):** Centered on the right half, looking towards the text on the left.
+  2. **Mirror Left-Facing Images (`mirror: true`):** When the raw image has the character on the left facing right (e.g. Scene 3), **flip horizontally** so the character moves to the right and open sky moves to the left.
+  3. **Zero Cropping (`scale = 1.0`):** Use `transformOrigin: "center top"` to anchor the top edge. The sacred Mukut crown, hands, weapons, and dancing feet remain 100% uncropped and intact.
+  4. **Soft Translucent Warm Shadow (NOT Pitch Black):** Left-side shadow is kept at `0.45–0.65` opacity. Temple pillars, golden lighting, and falling flower petals stay gracefully visible through the shadow.
+  5. **Logo Centered Above Divider:** Channel logo (`skp-logo.png`) placed directly above the top gold divider, centered with the text block.
+  6. **Calligraphy & Neon Glow:** White Kalam font + dark edge occlusion (`0 4px 14px rgba(0,0,0,0.95), 0 2px 4px rgba(0,0,0,1)`) + radiant neon bloom (`#FF1F3D` / `#FF3B00`), framed between gold filigree dividers.
+  7. **4K Badge:** Bottom-left corner badge.
+
+---
+
+### Step 8: Community Post Direct Edit Workflow
+- **The Problem Faced:** Initially, Remotion mistakenly pulled a leftover 16:9 altar image instead of editing the user's authentic Flow 1:1 image.
+- **The Proven Formula Applied:**
+  1. **Directly Edit the Flow Artwork:** Take the exact 2048×2048 square image generated in Google Flow (`scene6.png`) as the base. Never replace it.
+  2. **Header Logo:** `@skpsd` channel logo centered at top.
+  3. **Unobstructed Deity:** Hanuman's face, smile, crown, and dancing hands remain 100% unobstructed in the center and upper half.
+  4. **Footer Plaque:** Soft, translucent warm shadow at the bottom (`0.45–0.65` opacity, floor and petals visible), gold filigree dividers, and title calligraphy (*जय जय जय बजरंगबली*).
+  5. **4K Badge:** Anchored at bottom-left corner.
+  6. **Output:** `skpsd/XX/media/images/community_post.png`.
+
+---
+
+### Step 9: YouTube Package Metadata & 1-Click Scripts
+- **Created `Package.md`:**
+  - 4 CTR-optimized titles (Hindi & English).
+  - Complete devotional description with exact timestamps & full Hindi lyrics.
+  - Community post copy-paste caption.
+  - Devanagari and Romanized tags & long-tail search keywords.
+  - Pinned comment with call-to-action.
+- **Created 1-Click Scripts:**
+  - `Render-Video-4K.cmd`
+  - `Render-Thumbnails.cmd`
+  - `Render-CommunityPost.cmd`
+
+
