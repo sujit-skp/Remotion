@@ -119,21 +119,6 @@
 
 ────────────────────────────────────────
 
-⏱️ समय सारणी (Timestamps):
-0:00 - दिव्य मंदिर प्रांगण व वाद्य संगीत (Temple Awakening)
-0:14 - मुखड़ा: जय जय जय बजरंगबली (Ram Naam Dhun)
-0:23 - लाल लंगोट गदा है हाथ में (Devotees Protector)
-0:32 - नाच रहे हैं वीर हनुमान (Hero Dancing Form)
-0:41 - हे महावीर हे बलवान चरणों में प्रणाम (Abhay Charan)
-0:49 - बाँसुरी व करताल अंतर संगीत (Sacred Flute Interlude)
-1:01 - संजीवनी बूटी तुम लाये (Sanjeevani Parvat Utsav)
-1:09 - लंका जला दी पूंछ घुमा के (Lanka Dahan Parakram)
-1:18 - नाच रहे हैं वीर हनुमान (Divine Celebration)
-1:36 - जय श्री राम, जय हनुमान (Grand Celestial Chanting)
-2:00 - सम्पूर्ण समर्पण व समापन
-
-────────────────────────────────────────
-
 📖 भजन के पावन बोल (Complete Lyrics):
 
 [मुखड़ा]
@@ -187,6 +172,84 @@
 वीडियो को Like करें • अपने प्रियजनों के साथ Share करें • और चैनल को Subscribe करना न भूलें!
 
 #JaiJaiJaiBajrangbali #HanumanBhajan #JaiShreeRam #Bajrangbali #VeerHanuman #SankatMochan #Pawanputra #BhaktiSong #4KBhajan #HindiBhajan #skpsd #DevotionalMusic #जयश्रीराम #हनुमानभजन #बजरंगबली
+
+────────────────────────────────────────
+
+Jai Jai Jai Bajrangbali
+Jai Jai Jai Bajrangbali song
+Jai Jai Jai Bajrangbali bhajan
+Jai Jai Jai Bajrangbali 4K
+Nach Rahe Hain Veer Hanuman
+Nach Rahe Hain Veer Hanuman song
+Nach Rahe Hain Veer Hanuman bhajan
+Gate Gate Shri Ram Ka Naam
+He Mahaveer He Balwan
+Charano Me Tere Mera Pranam
+Lal Langot Gada Hai Hath Me
+Bhakto Ki Naiya Tere Sath Me
+Sanjeevani Booti Tum Laye
+Lakshman Ji Ke Pran Bachaye
+Lanka Jala Di Poonch Ghuma Ke
+Ram Siya Ko Man Me Basa Ke
+Jai Shree Ram Jai Hanuman
+Hanuman Bhajan 4K
+Hanuman Ji Ka Bhajan
+Bajrangbali song
+Bajrangbali 4K video
+Sankat Mochan Hanuman bhajan
+Pawanputra Hanuman song
+Mahabali Hanuman bhajan
+Powerful Hanuman bhajan 2026
+Morning Hanuman bhajan
+Tuesday special Hanuman bhajan
+Mangalwar Hanuman bhajan
+Hanuman chalisa vibes
+Hanuman status song 4K
+Devotional song Hindi
+Bhakti song 4K
+Fast energetic Hanuman bhajan
+Dholak manjira Hanuman song
+skpsd Hanuman song
+Sujit P Hanuman bhajan
+Lord Hanuman dance song
+Ayodhya Ram Mandir Hanuman bhajan
+Hanuman Ji ki kripa
+Shri Ram Bhakt Hanuman song
+
+जय जय जय बजरंगबली
+जय जय जय बजरंगबली सॉन्ग
+जय जय जय बजरंगबली भजन
+जय जय जय बजरंगबली 4K
+नाच रहे हैं वीर हनुमान
+नाच रहे हैं वीर हनुमान भजन
+नाच रहे हैं वीर हनुमान गाना
+गाते गाते श्री राम का नाम
+हे महावीर हे बलवान
+चरणों में तेरे मेरा प्रणाम
+लाल लंगोट गदा है हाथ में
+भक्तों की नैया तेरे साथ में
+संजीवनी बूटी तुम लाये
+लक्ष्मण जी के प्राण बचाये
+लंका जला दी पूंछ घुमा के
+राम सिया को मन में बसा के
+जय श्री राम जय हनुमान
+हनुमान भजन
+बजरंगबली भजन
+संकटमोचन हनुमान भजन
+महाबली हनुमान गाना
+पवनपुत्र हनुमान भजन
+हनुमान जी का नया भजन 2026
+मंगलवार हनुमान भजन
+हनुमान चालीसा धुन
+सुबह का हनुमान भजन
+भक्ति गीत 4K
+हनुमान जी का शक्तिशाली भजन
+अयोध्या राम भक्त हनुमान
+हनुमान स्टेटस वीडियो 2026
+हनुमान जी की कृपा
+संकट कटे मिटे सब पीरा
+मारुति नंदन हनुमान
+केसरी नंदन बजरंगबली
 ```
 
 ---
@@ -228,6 +291,16 @@ Jai Jai Jai Bajrangbali, Nach Rahe Hain Veer Hanuman, Gate Gate Shri Ram Ka Naam
 - Ram siya ko man me basa ke hanuman ji
 - Sanjeevani booti tum laye lakshman ji ke pran bachaye
 - Fast energetic Hanuman devotional song
+- Hanuman ji ka naya bhajan 2026
+- Mangalwar special Hanuman bhajan 4K
+- Sankat mochan naam tiharo full song
+- Veer hanuman bhajan dj beat 4k
+- Ayodhya Ram Mandir Hanuman ji song
+- Maruti nandan pawan sut hanuman song
+- Hanuman ji ki aarti aur bhajan
+- Mahabali hanuman powerful stuti 4k
+- Kesari nandan hanuman bhajan
+- Jai bajrangbali bhakti gana 2026
 
 ---
 

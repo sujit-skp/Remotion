@@ -74,3 +74,16 @@ All thumbnails MUST strictly follow this proven channel benchmark:
    - All Veo video clips transcoded to **30.0 FPS CFR All-Intra (`-g 1`)** before composition.
 4. **Master Resolution:**
    - **3840×2160 True 4K UHD** (`--scale=2`, `--crf=14`, `--gl=angle`).
+
+---
+
+## 📝 4. YouTube Package (`Package.md`) & SEO Keywords
+
+1. **NO Timestamps in Song Descriptions:**
+   - Songs are continuous musical listening experiences. **Never include timestamp breakdowns** (e.g. `0:14 - मुखड़ा`) in devotional song descriptions.
+2. **Exhaustive SEO Keyword Blocks Embedded in Description:**
+   - Always append large, comprehensive blocks of **English (Romanized)** and **Hindi (Devanagari)** search keywords directly at the bottom of the YouTube description (mirroring the reference benchmark in `package ref.txt`).
+   - Include specific song line variations, title variations, and broad devotional search queries so the video ranks across all YouTube search surfaces.
+3. **Tags & Pinned Comments:**
+   - Both Devanagari and English tags.
+   - Pinned comment ready to paste with devotional CTA.

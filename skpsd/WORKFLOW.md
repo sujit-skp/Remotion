@@ -243,7 +243,7 @@ I write `Package.md` in the song folder following the format from [`package ref.
 | **Video Deliverable** | File path, resolution, duration, category, language |
 | **Titles** | 3–4 CTR-optimized title options (Hindi + English, SEO keywords) |
 | **Thumbnail Spec** | Composition details, hook lines |
-| **Description** | Full Hindi devotional description, lyrics with timestamps, release info, copyright |
+| **Description** | Full Hindi devotional description, full lyrics (NO timestamps), production info, embedded SEO keyword blocks (English + Hindi) |
 | **Tags** | Hindi + English tags (both Devanagari and transliterated) |
 | **Search Keywords** | Extended long-tail keyword list |
 | **Pinned Comment** | Ready-to-paste comment with emojis and CTA |
