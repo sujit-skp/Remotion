@@ -201,18 +201,36 @@ Once you tell me the images are ready, I:
 
 | Deliverable | Source / Generation | Format | Processing / Render |
 |-------------|--------------------|--------|---------------------|
-| **YouTube Thumbnail(s)** | Rendered from 16:9 hero scenes via Remotion | 3840×2160 (16:9) PNG | `npx remotion still <ThumbId> <output> --scale=4` |
-| **Community Post Image** | **Generated in Google Flow (1:1 Prompt)** | 2160×2160 or 1080×1080 (1:1 Square) PNG | Watermark cleaned, upscaled, formatted with `@skpsd` branding/calligraphy |
+| **YouTube Thumbnail(s)** | Rendered from 16:9 hero scenes via Remotion | 3840×2160 (16:9) PNG | `npx remotion still <ThumbId> <output> --scale=2` |
+| **Community Post Image** | **Direct edit of Flow 1:1 image (`scene6.png`)** | 2048×2048 (1:1 Square) PNG | Formatted with `@skpsd` branding, typography & soft atmospheric shadow |
+
+> [!IMPORTANT]
+> **Strict Rules for YouTube Thumbnails (Channel Standard):**
+> 1. **Character on the RIGHT:** Hero character / deity must be positioned on the right half (centered around `x ≈ 70%–75%`), facing left towards the text.
+> 2. **Mirror Left-Facing Characters:** If the raw image has the character on the left facing right, **MIRROR the image (`mirror: true`)** so the character moves to the right and open sky/background moves to the left. Never place text on top of the character.
+> 3. **Zero Cropping (Scale = 1.0):** Never apply aggressive zoom or scaling. Keep the sacred Mukut crown at the top, weapons/hands, and feet 100% intact with `transformOrigin: "center top"`.
+> 4. **Soft Translucent Atmospheric Shadow (NOT Pitch Black):** Left-side shadow must be translucent warm darkening (`0.45–0.65` max opacity). Temple architecture, lights, and petals must remain gracefully visible.
+> 5. **Channel Logo Position:** Official `@skpsd` logo centered horizontally **directly above the top gold divider**.
+> 6. **Calligraphy & Dividers:** Pure white Kalam font + dark edge occlusion + radiant neon glow (`#FF1F3D` / `#FF3B00`), framed above and below by gold filigree dividers.
+> 7. **4K Badge:** Gold rounded badge anchored bottom-left.
+
+> [!IMPORTANT]
+> **Strict Rules for Community Post (1:1 Square):**
+> 1. **Direct Edit of Flow 1:1 Image:** Never substitute or replace the user's Flow 1:1 image. Always edit that exact image directly (`scene6.png` -> `community_post.png`).
+> 2. **Header:** Official `@skpsd` channel logo centered at the top.
+> 3. **Unobstructed Deity:** Hanuman's face, crown, smiling expression, and aura in the center/upper half must remain 100% unobstructed.
+> 4. **Footer Plaque:** Soft, translucent warm darkening at the bottom (`0.45–0.65` opacity, floor and petals visible), gold filigree dividers, and title typography.
+> 5. **4K Badge:** Anchored at bottom-left corner.
 
 **Community Post Image Workflow (Google Flow 1:1):**
 1. **Flow Prompt:** Generated in Phase 3 specifically for square framing (balanced central subject, high impact on mobile feed).
-2. **Generation:** You generate the 1:1 card in Google Flow and drop it in `media/images/originals/`.
-3. **Automated Finishing:** I clean watermarks, apply `@skpsd` channel logo ([`skp-logo.png`](file:///C:/Users/Sujit%20Prasad/Documents/Remotion/skpsd/skp-logo.png)) and stylized title typography via Remotion (or direct compositing), outputting to `media/images/community_post.png`.
+2. **Generation:** You generate the 1:1 card in Google Flow (`scene6.png`).
+3. **Automated Finishing:** I directly take that exact 1:1 Flow image, apply `@skpsd` channel logo, Kalam title calligraphy, and soft atmospheric shadow via Remotion, outputting to `media/images/community_post.png`.
 4. **Community Caption:** Formatted in `Package.md` ready to copy-paste alongside this 1:1 image.
 
 **Output:** 
-- `media/images/thumbnails/thumb1.png` (and thumb2 if multi-part)
-- `media/images/community_post.png` (1:1 Square, upload-ready for YouTube Community tab)
+- `media/images/thumbnails/thumb1.png`, `thumb2.png`, `thumb3.png` (3840×2160 UHD)
+- `media/images/community_post.png` (2048×2048 1:1 Square, upload-ready for YouTube Community tab)
 
 ---
 
