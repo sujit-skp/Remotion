@@ -70,7 +70,14 @@
 ### Image Asset:
 - **File:** `media/images/community_post.png`
 - **Aspect Ratio:** 1:1 Square (2048×2048)
-- **Origin:** Generated in Google Flow with tailored mobile composition, upscaled, cleaned, and stamped with the official `@skpsd` channel insignia.
+- **Visual Composition:** 
+  - Centered hero portrait of joyous Mahabali Hanuman dancing with golden Gada and manjira cymbals amidst swirling flower petals and celestial temple arches.
+  - Header: Official `@skpsd` channel logo (`skp-logo.png`) centered at the top with golden ambient glow.
+  - Footer Plaque: Deep dark shadow pocket with gold filigree ornamental dividers framing:
+    - Status Tag: `🚩 NEW 4K BHAJAN OUT NOW 🚩`
+    - Main Hook: **जय जय जय बजरंगबली** (White calligraphy + radiant vermilion glow `#FF2A00`)
+    - Sub Hook: **नाच रहे हैं वीर हनुमान**
+  - Badge: Gold 4K Ultra HD badge anchored bottom-left.
 
 ### Copy-Paste Caption for Community Post:
 ```text

@@ -6,6 +6,7 @@ import { shivVish } from "./stories/shivvish";
 import { bhagirathGanga } from "./stories/bhagirath";
 import { MahakalSong, MAHAKAL_DURATION_FRAMES } from "./stories/mahakal";
 import { Thumbnail } from "./Katha/Thumbnail";
+import { CommunityPost } from "./Katha/CommunityPost";
 import { SHIVVISH_THUMBS } from "./stories/shivvish-thumbs";
 import { BHAGIRATH_THUMBS } from "./stories/bhagirath-thumbs";
 import { SANKATMOCHAN_THUMBS } from "./stories/sankatmochan-thumbs";
@@ -92,6 +93,22 @@ export const RemotionRoot: React.FC = () => (
       fps={FPS}
       width={1920}
       height={1080}
+    />
+    <Composition
+      id="CommunityPost-JaiJaiJai"
+      component={CommunityPost}
+      durationInFrames={1}
+      fps={FPS}
+      width={2048}
+      height={2048}
+      defaultProps={{
+        image: "jaijaijai/img/scene6.png",
+        logo: "brand/skp-logo.png",
+        main: "जय जय जय बजरंगबली",
+        sub: "नाच रहे हैं वीर हनुमान",
+        tag: "🚩 NEW 4K BHAJAN OUT NOW 🚩",
+        glow: "#FF2A00",
+      }}
     />
   </>
 );
