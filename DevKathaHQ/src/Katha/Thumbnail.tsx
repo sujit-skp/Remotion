@@ -16,6 +16,7 @@ export type ThumbProps = {
   mirror?: boolean; // flip the picture so the subject sits away from the text
   focus?: string; // CSS object-position of the picture
   shift?: number; // px to slide the picture left (-) / right (+) so the subject clears the text
+  scale?: number; // custom zoom/scale factor
   dark?: number; // -1..1 more (or less) darkening behind the text
   side?: "left" | "right" | "bottom"; // where the open part of the picture is: the text goes there
   main: string; // the big hook line
@@ -23,6 +24,7 @@ export type ThumbProps = {
   glow?: string; // neon glow colour (default the reference's red)
   noLogo?: boolean; // omit channel logo for third-party / other channels
   logo?: string; // custom logo path under public/ (e.g. "brand/skp-logo.png")
+  logoTopLeft?: boolean; // if true, pin logo to top-left corner instead of above divider
 };
 
 const GOLD = "#E9C46A";
@@ -31,7 +33,7 @@ const GOLD = "#E9C46A";
 const Divider: React.FC<{ width: number; flip?: boolean }> = ({ width, flip }) => {
   const c = width / 2;
   return (
-    <svg width={width} height={70} viewBox={`0 0 ${width} 70`} style={{ transform: flip ? "scaleY(-1)" : undefined, filter: "drop-shadow(0 0 4px rgba(255,200,90,0.55))", overflow: "visible" }}>
+    <svg width={width} height={70} viewBox={`0 0 ${width} 70`} style={{ transform: flip ? "scaleY(-1)" : undefined, filter: "drop-shadow(0 0 6px rgba(255,200,90,0.65))", overflow: "visible" }}>
       <g fill="none" stroke={GOLD} strokeLinecap="round">
         <line x1={14} y1={46} x2={c - 70} y2={46} strokeWidth={3} />
         <line x1={c + 70} y1={46} x2={width - 14} y2={46} strokeWidth={3} />
@@ -60,17 +62,17 @@ const Badge4K: React.FC = () => (
       position: "absolute",
       left: 54,
       bottom: 64,
-      width: 150,
-      height: 120,
-      borderRadius: 22,
+      width: 140,
+      height: 110,
+      borderRadius: 20,
       background: "linear-gradient(180deg, #FFE48A 0%, #F5C02E 45%, #D69410 100%)",
-      boxShadow: "0 4px 14px rgba(0,0,0,0.55), inset 0 2px 0 rgba(255,255,255,0.6), inset 0 -3px 0 rgba(120,70,0,0.5)",
+      boxShadow: "0 6px 18px rgba(0,0,0,0.7), inset 0 2px 0 rgba(255,255,255,0.65), inset 0 -3px 0 rgba(120,70,0,0.5)",
       display: "flex",
       alignItems: "center",
       justifyContent: "center",
       fontFamily: "Arial Black, Arial, sans-serif",
       fontWeight: 900,
-      fontSize: 70,
+      fontSize: 66,
       color: "#141006",
       letterSpacing: -1,
     }}
@@ -79,14 +81,15 @@ const Badge4K: React.FC = () => (
   </div>
 );
 
-const neon = (c: string, k = 1) =>
-  `0 0 ${4 * k}px #fff, 0 0 ${12 * k}px ${c}, 0 0 ${26 * k}px ${c}, 0 0 ${48 * k}px ${c}, 0 4px 6px rgba(0,0,0,0.85)`;
+const neonGlow = (c: string) =>
+  `0 4px 14px rgba(0,0,0,0.95), 0 2px 4px rgba(0,0,0,1), 0 0 10px #FFFFFF, 0 0 24px ${c}, 0 0 52px ${c}, 0 0 85px ${c}99`;
 
 export const Thumbnail: React.FC<ThumbProps> = ({
   image,
   mirror,
-  focus = "50% 40%",
+  focus = "50% 50%",
   shift = 0,
+  scale,
   dark = 0,
   side = "left",
   main,
@@ -94,22 +97,37 @@ export const Thumbnail: React.FC<ThumbProps> = ({
   glow = "#FF1F3D",
   noLogo,
   logo,
+  logoTopLeft = false,
 }) => {
+  // Compute safe scale so shifting character right/left never exposes empty canvas edges
+  const effectiveScale =
+    scale ?? (shift ? Math.max(1, 1 + (Math.abs(shift) * 2) / 1920 + 0.12) : 1);
+
+  // Deep dark shadow across the text half of the screen
+  const darkAlpha1 = Math.min(1, Math.max(0, 0.95 + dark * 0.05));
+  const darkAlpha2 = Math.min(1, Math.max(0, 0.90 + dark * 0.08));
+  const darkAlpha3 = Math.min(1, Math.max(0, 0.78 + dark * 0.12));
+  const darkAlpha4 = Math.min(1, Math.max(0, 0.40 + dark * 0.15));
+
   const shade =
     side === "left"
-      ? `linear-gradient(90deg, rgba(20,4,6,${0.78 + dark * 0.15}) 0%, rgba(40,6,10,${0.5 + dark * 0.2}) 30%, rgba(20,4,6,0) 52%)`
+      ? `linear-gradient(90deg, rgba(8,3,5,${darkAlpha1}) 0%, rgba(12,4,7,${darkAlpha2}) 28%, rgba(18,5,10,${darkAlpha3}) 45%, rgba(20,5,10,${darkAlpha4}) 56%, rgba(20,5,10,0) 68%)`
       : side === "right"
-        ? `linear-gradient(270deg, rgba(20,4,6,${0.78 + dark * 0.15}) 0%, rgba(40,6,10,${0.5 + dark * 0.2}) 30%, rgba(20,4,6,0) 52%)`
-        : `linear-gradient(0deg, rgba(20,4,6,${0.85 + dark * 0.1}) 0%, rgba(40,6,10,${0.55 + dark * 0.2}) 26%, rgba(20,4,6,0) 46%)`;
+        ? `linear-gradient(270deg, rgba(8,3,5,${darkAlpha1}) 0%, rgba(12,4,7,${darkAlpha2}) 28%, rgba(18,5,10,${darkAlpha3}) 45%, rgba(20,5,10,${darkAlpha4}) 56%, rgba(20,5,10,0) 68%)`
+        : `linear-gradient(0deg, rgba(8,3,5,${darkAlpha1}) 0%, rgba(14,4,7,${darkAlpha2}) 24%, rgba(20,5,10,${darkAlpha4}) 42%, rgba(20,5,10,0) 54%)`;
+
   const block: React.CSSProperties =
     side === "left"
-      ? { left: 40, width: 900, top: 0, bottom: 0, justifyContent: "center" }
+      ? { left: 40, width: 880, top: 0, bottom: 0, justifyContent: "center" }
       : side === "right"
-        ? { right: 40, width: 900, top: 0, bottom: 0, justifyContent: "center" }
+        ? { right: 40, width: 880, top: 0, bottom: 0, justifyContent: "center" }
         : { left: 420, right: 420, bottom: 30, height: 420, justifyContent: "flex-end" };
-  const divW = side === "bottom" ? 900 : 720;
+
+  const divW = side === "bottom" ? 900 : 800;
+
   return (
-    <AbsoluteFill style={{ background: "#0A0506", overflow: "hidden" }}>
+    <AbsoluteFill style={{ background: "#060304", overflow: "hidden" }}>
+      {/* Background / Character picture */}
       <Img
         src={staticFile(image)}
         style={{
@@ -119,33 +137,108 @@ export const Thumbnail: React.FC<ThumbProps> = ({
           height: "100%",
           objectFit: "cover",
           objectPosition: focus,
-          transform: `translateX(${shift}px) scale(${shift ? 1.14 : 1})${mirror ? " scaleX(-1)" : ""}`,
-          filter: "saturate(1.08) contrast(1.06)",
+          transform: `translateX(${shift}px) scale(${effectiveScale})${mirror ? " scaleX(-1)" : ""}`,
+          filter: "saturate(1.10) contrast(1.08)",
         }}
       />
+
+      {/* Layer 1: Deep directional shadow protecting the text half */}
       <AbsoluteFill style={{ background: shade }} />
-      {/* a breath of warm red smoke behind the words, like the reference */}
+
+      {/* Layer 2: Deep radial core dark pocket directly behind the text & dividers */}
       <AbsoluteFill
         style={{
-          background: `radial-gradient(ellipse 32% 30% at ${side === "left" ? "24% 50%" : side === "right" ? "76% 50%" : "50% 80%"}, rgba(150,20,30,0.28), transparent 70%)`,
+          background: `radial-gradient(ellipse 65% 55% at ${
+            side === "left" ? "27% 50%" : side === "right" ? "73% 50%" : "50% 80%"
+          }, rgba(0,0,0,0.88) 0%, rgba(12,3,6,0.65) 45%, transparent 80%)`,
+        }}
+      />
+
+      {/* Layer 3: Ambient warm glow breath matching the divine neon aura */}
+      <AbsoluteFill
+        style={{
+          background: `radial-gradient(ellipse 42% 35% at ${
+            side === "left" ? "27% 50%" : side === "right" ? "73% 50%" : "50% 80%"
+          }, ${glow}30, transparent 75%)`,
           mixBlendMode: "screen",
         }}
       />
-      <AbsoluteFill style={{ background: "radial-gradient(ellipse 90% 90% at 50% 50%, transparent 62%, rgba(0,0,0,0.45) 100%)" }} />
 
-      <div style={{ position: "absolute", ...block, display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center" }}>
+      {/* Layer 4: Cinematic outer vignette */}
+      <AbsoluteFill
+        style={{
+          background: "radial-gradient(ellipse 95% 95% at 50% 50%, transparent 60%, rgba(0,0,0,0.65) 100%)",
+        }}
+      />
+
+      {/* Text, Dividers & Logo Block */}
+      <div
+        style={{
+          position: "absolute",
+          ...block,
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "center",
+          textAlign: "center",
+        }}
+      >
+        {/* Channel Logo centered above the top divider (Reference Style) */}
+        {!noLogo && !logoTopLeft && (
+          <Img
+            src={staticFile(logo ?? "brand/logo.png")}
+            style={{
+              width: 146,
+              height: "auto",
+              marginBottom: 16,
+              filter: "drop-shadow(0 4px 14px rgba(0,0,0,0.9)) drop-shadow(0 0 10px rgba(233,196,106,0.45))",
+            }}
+          />
+        )}
+
+        {/* Top Gold Ornamental Divider */}
         <Divider width={divW} />
-        <div style={{ fontFamily: kalam, fontWeight: 700, fontSize: main.length > 12 ? 114 : 150, lineHeight: 1.25, color: "#FFFFFF", textShadow: neon(glow), whiteSpace: "nowrap", marginTop: 8 }}>
+
+        {/* Main Hook Line */}
+        <div
+          style={{
+            fontFamily: kalam,
+            fontWeight: 700,
+            fontSize: main.length > 14 ? 106 : main.length > 9 ? 122 : 142,
+            lineHeight: 1.25,
+            color: "#FFFFFF",
+            textShadow: neonGlow(glow),
+            whiteSpace: "nowrap",
+            marginTop: 8,
+            marginBottom: sub ? 4 : 8,
+          }}
+        >
           {main}
         </div>
+
+        {/* Subtitle Line (if present) */}
         {sub ? (
-          <div style={{ fontFamily: kalam, fontWeight: 700, fontSize: 92, lineHeight: 1.25, color: "#FFFFFF", textShadow: neon(glow, 0.8), whiteSpace: "nowrap" }}>{sub}</div>
+          <div
+            style={{
+              fontFamily: kalam,
+              fontWeight: 700,
+              fontSize: sub.length > 14 ? 86 : 98,
+              lineHeight: 1.25,
+              color: "#FFFFFF",
+              textShadow: neonGlow(glow),
+              whiteSpace: "nowrap",
+              marginBottom: 8,
+            }}
+          >
+            {sub}
+          </div>
         ) : null}
+
+        {/* Bottom Gold Ornamental Divider (Flipped) */}
         <Divider width={divW} flip />
       </div>
 
-      {/* small logo top-left (full-size source: the thumbnail renders at 8K) */}
-      {!noLogo && (
+      {/* Fallback corner logo if logoTopLeft requested */}
+      {!noLogo && logoTopLeft && (
         <Img
           src={staticFile(logo ?? "brand/logo.png")}
           style={{
@@ -158,6 +251,8 @@ export const Thumbnail: React.FC<ThumbProps> = ({
           }}
         />
       )}
+
+      {/* 4K Badge anchored bottom-left */}
       <Badge4K />
     </AbsoluteFill>
   );
