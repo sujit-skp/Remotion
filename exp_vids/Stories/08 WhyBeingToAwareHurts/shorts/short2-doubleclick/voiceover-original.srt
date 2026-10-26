@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:01,393
+Your brain hears two clicks.
+
+2
+00:00:01,776 --> 00:00:03,611
+Why can't you stop hearing the second one,
+
+3
+00:00:03,889 --> 00:00:05,085
+when most brains can?
+
+4
+00:00:05,468 --> 00:00:06,885
+Put on a cap of electrodes.
+
+5
+00:00:07,326 --> 00:00:07,779
+Click.
+
+6
+00:00:08,475 --> 00:00:10,263
+Half a second later, click again.
+
+7
+00:00:10,646 --> 00:00:12,864
+After each click, the brain makes a tiny
+
+8
+00:00:12,934 --> 00:00:13,862
+electrical wave.
+
+9
+00:00:14,303 --> 00:00:16,196
+In most people, the second wave is much
+
+10
+00:00:16,231 --> 00:00:16,730
+smaller.
+
+11
+00:00:17,055 --> 00:00:18,541
+Heard it already, turn it down.
+
+12
+00:00:18,867 --> 00:00:20,736
+But in some brains, more of that second
+
+13
+00:00:20,794 --> 00:00:21,665
+click gets through.
+
+14
+00:00:21,990 --> 00:00:23,046
+And here's the twist.
+
+15
+00:00:23,290 --> 00:00:26,692
+In a 2015 study, people with leakier gates
+
+16
+00:00:26,738 --> 00:00:28,514
+had more creative achievements.

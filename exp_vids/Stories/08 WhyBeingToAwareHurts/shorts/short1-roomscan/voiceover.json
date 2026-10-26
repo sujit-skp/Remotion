@@ -1,0 +1,401 @@
+{
+ "engine": "eleven",
+ "text": "Your brain can read a whole party in ten seconds. But why can't you ever stop? Ethan walks in. Two seconds: the host smiles with his mouth, but not his eyes. Five seconds: a bulb flickering in the hallway. Eight seconds: someone pauses a beat before saying, work's going great. His chest tightens. Nothing here is dangerous. His brain's filter just lets it all in. And his friend, who walked in right behind him? He only noticed the guacamole.",
+ "words": [
+  {
+   "word": "Your",
+   "start": 0.0,
+   "end": 0.221
+  },
+  {
+   "word": "brain",
+   "start": 0.279,
+   "end": 0.522
+  },
+  {
+   "word": "can",
+   "start": 0.58,
+   "end": 0.697
+  },
+  {
+   "word": "read",
+   "start": 0.755,
+   "end": 0.894
+  },
+  {
+   "word": "a",
+   "start": 0.929,
+   "end": 0.964
+  },
+  {
+   "word": "whole",
+   "start": 1.01,
+   "end": 1.231
+  },
+  {
+   "word": "party",
+   "start": 1.277,
+   "end": 1.533
+  },
+  {
+   "word": "in",
+   "start": 1.579,
+   "end": 1.649
+  },
+  {
+   "word": "ten",
+   "start": 1.707,
+   "end": 1.881
+  },
+  {
+   "word": "seconds.",
+   "start": 1.962,
+   "end": 2.508
+  },
+  {
+   "word": "But",
+   "start": 2.658,
+   "end": 2.82
+  },
+  {
+   "word": "why",
+   "start": 2.855,
+   "end": 2.995
+  },
+  {
+   "word": "can't",
+   "start": 3.053,
+   "end": 3.227
+  },
+  {
+   "word": "you",
+   "start": 3.262,
+   "end": 3.343
+  },
+  {
+   "word": "ever",
+   "start": 3.401,
+   "end": 3.563
+  },
+  {
+   "word": "stop?",
+   "start": 3.645,
+   "end": 4.19
+  },
+  {
+   "word": "Ethan",
+   "start": 4.34,
+   "end": 4.63
+  },
+  {
+   "word": "walks",
+   "start": 4.688,
+   "end": 4.955
+  },
+  {
+   "word": "in.",
+   "start": 5.013,
+   "end": 5.362
+  },
+  {
+   "word": "Two",
+   "start": 5.512,
+   "end": 5.709
+  },
+  {
+   "word": "seconds:",
+   "start": 5.779,
+   "end": 6.371
+  },
+  {
+   "word": "the",
+   "start": 6.521,
+   "end": 6.625
+  },
+  {
+   "word": "host",
+   "start": 6.695,
+   "end": 6.95
+  },
+  {
+   "word": "smiles",
+   "start": 6.997,
+   "end": 7.415
+  },
+  {
+   "word": "with",
+   "start": 7.45,
+   "end": 7.589
+  },
+  {
+   "word": "his",
+   "start": 7.624,
+   "end": 7.717
+  },
+  {
+   "word": "mouth,",
+   "start": 7.786,
+   "end": 8.158
+  },
+  {
+   "word": "but",
+   "start": 8.228,
+   "end": 8.379
+  },
+  {
+   "word": "not",
+   "start": 8.425,
+   "end": 8.587
+  },
+  {
+   "word": "his",
+   "start": 8.646,
+   "end": 8.773
+  },
+  {
+   "word": "eyes.",
+   "start": 8.843,
+   "end": 9.307
+  },
+  {
+   "word": "Five",
+   "start": 9.457,
+   "end": 9.801
+  },
+  {
+   "word": "seconds:",
+   "start": 9.847,
+   "end": 10.416
+  },
+  {
+   "word": "a",
+   "start": 10.566,
+   "end": 10.647
+  },
+  {
+   "word": "bulb",
+   "start": 10.74,
+   "end": 10.984
+  },
+  {
+   "word": "flickering",
+   "start": 11.054,
+   "end": 11.437
+  },
+  {
+   "word": "in",
+   "start": 11.472,
+   "end": 11.53
+  },
+  {
+   "word": "the",
+   "start": 11.553,
+   "end": 11.623
+  },
+  {
+   "word": "hallway.",
+   "start": 11.657,
+   "end": 12.249
+  },
+  {
+   "word": "Eight",
+   "start": 12.399,
+   "end": 12.642
+  },
+  {
+   "word": "seconds:",
+   "start": 12.701,
+   "end": 13.339
+  },
+  {
+   "word": "someone",
+   "start": 13.489,
+   "end": 13.907
+  },
+  {
+   "word": "pauses",
+   "start": 13.965,
+   "end": 14.452
+  },
+  {
+   "word": "a",
+   "start": 14.511,
+   "end": 14.545
+  },
+  {
+   "word": "beat",
+   "start": 14.615,
+   "end": 14.824
+  },
+  {
+   "word": "before",
+   "start": 14.882,
+   "end": 15.149
+  },
+  {
+   "word": "saying,",
+   "start": 15.196,
+   "end": 15.66
+  },
+  {
+   "word": "work's",
+   "start": 15.81,
+   "end": 16.112
+  },
+  {
+   "word": "going",
+   "start": 16.158,
+   "end": 16.391
+  },
+  {
+   "word": "great.",
+   "start": 16.449,
+   "end": 16.855
+  },
+  {
+   "word": "His",
+   "start": 17.005,
+   "end": 17.179
+  },
+  {
+   "word": "chest",
+   "start": 17.226,
+   "end": 17.504
+  },
+  {
+   "word": "tightens.",
+   "start": 17.539,
+   "end": 18.085
+  },
+  {
+   "word": "Nothing",
+   "start": 18.235,
+   "end": 18.635
+  },
+  {
+   "word": "here",
+   "start": 18.704,
+   "end": 18.855
+  },
+  {
+   "word": "is",
+   "start": 18.89,
+   "end": 18.96
+  },
+  {
+   "word": "dangerous.",
+   "start": 19.006,
+   "end": 19.598
+  },
+  {
+   "word": "His",
+   "start": 19.748,
+   "end": 19.91
+  },
+  {
+   "word": "brain's",
+   "start": 19.968,
+   "end": 20.258
+  },
+  {
+   "word": "filter",
+   "start": 20.305,
+   "end": 20.641
+  },
+  {
+   "word": "just",
+   "start": 20.758,
+   "end": 20.955
+  },
+  {
+   "word": "lets",
+   "start": 21.013,
+   "end": 21.21
+  },
+  {
+   "word": "it",
+   "start": 21.257,
+   "end": 21.315
+  },
+  {
+   "word": "all",
+   "start": 21.35,
+   "end": 21.501
+  },
+  {
+   "word": "in.",
+   "start": 21.57,
+   "end": 21.919
+  },
+  {
+   "word": "And",
+   "start": 22.069,
+   "end": 22.209
+  },
+  {
+   "word": "his",
+   "start": 22.255,
+   "end": 22.348
+  },
+  {
+   "word": "friend,",
+   "start": 22.406,
+   "end": 22.963
+  },
+  {
+   "word": "who",
+   "start": 23.113,
+   "end": 23.263
+  },
+  {
+   "word": "walked",
+   "start": 23.322,
+   "end": 23.577
+  },
+  {
+   "word": "in",
+   "start": 23.612,
+   "end": 23.693
+  },
+  {
+   "word": "right",
+   "start": 23.786,
+   "end": 23.972
+  },
+  {
+   "word": "behind",
+   "start": 24.018,
+   "end": 24.343
+  },
+  {
+   "word": "him?",
+   "start": 24.401,
+   "end": 24.645
+  },
+  {
+   "word": "He",
+   "start": 24.795,
+   "end": 24.911
+  },
+  {
+   "word": "only",
+   "start": 24.969,
+   "end": 25.155
+  },
+  {
+   "word": "noticed",
+   "start": 25.225,
+   "end": 25.503
+  },
+  {
+   "word": "the",
+   "start": 25.527,
+   "end": 25.596
+  },
+  {
+   "word": "guacamole.",
+   "start": 25.631,
+   "end": 26.653
+  }
+ ]
+}

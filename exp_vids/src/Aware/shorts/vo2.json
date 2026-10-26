@@ -1,0 +1,416 @@
+{
+ "engine": "eleven",
+ "text": "Your brain hears two clicks. Why can't you stop hearing the second one, when most brains can? Put on a cap of electrodes. Click. Half a second later, click again. After each click, the brain makes a tiny electrical wave. In most people, the second wave is much smaller. Heard it already, turn it down. But in some brains, more of that second click gets through. And here's the twist. In a 2015 study, people with leakier gates had more creative achievements.",
+ "words": [
+  {
+   "word": "Your",
+   "start": 0.0,
+   "end": 0.209
+  },
+  {
+   "word": "brain",
+   "start": 0.244,
+   "end": 0.43
+  },
+  {
+   "word": "hears",
+   "start": 0.488,
+   "end": 0.662
+  },
+  {
+   "word": "two",
+   "start": 0.697,
+   "end": 0.824
+  },
+  {
+   "word": "clicks.",
+   "start": 0.882,
+   "end": 1.393
+  },
+  {
+   "word": "Why",
+   "start": 1.543,
+   "end": 1.741
+  },
+  {
+   "word": "can't",
+   "start": 1.799,
+   "end": 1.985
+  },
+  {
+   "word": "you",
+   "start": 2.019,
+   "end": 2.089
+  },
+  {
+   "word": "stop",
+   "start": 2.124,
+   "end": 2.333
+  },
+  {
+   "word": "hearing",
+   "start": 2.391,
+   "end": 2.588
+  },
+  {
+   "word": "the",
+   "start": 2.623,
+   "end": 2.693
+  },
+  {
+   "word": "second",
+   "start": 2.739,
+   "end": 3.018
+  },
+  {
+   "word": "one,",
+   "start": 3.087,
+   "end": 3.378
+  },
+  {
+   "word": "when",
+   "start": 3.528,
+   "end": 3.702
+  },
+  {
+   "word": "most",
+   "start": 3.749,
+   "end": 3.923
+  },
+  {
+   "word": "brains",
+   "start": 3.97,
+   "end": 4.225
+  },
+  {
+   "word": "can?",
+   "start": 4.283,
+   "end": 4.724
+  },
+  {
+   "word": "Put",
+   "start": 4.874,
+   "end": 5.06
+  },
+  {
+   "word": "on",
+   "start": 5.106,
+   "end": 5.188
+  },
+  {
+   "word": "a",
+   "start": 5.234,
+   "end": 5.284
+  },
+  {
+   "word": "cap",
+   "start": 5.304,
+   "end": 5.478
+  },
+  {
+   "word": "of",
+   "start": 5.524,
+   "end": 5.583
+  },
+  {
+   "word": "electrodes.",
+   "start": 5.641,
+   "end": 6.291
+  },
+  {
+   "word": "Click.",
+   "start": 6.441,
+   "end": 6.894
+  },
+  {
+   "word": "Half",
+   "start": 7.044,
+   "end": 7.276
+  },
+  {
+   "word": "a",
+   "start": 7.335,
+   "end": 7.384
+  },
+  {
+   "word": "second",
+   "start": 7.404,
+   "end": 7.648
+  },
+  {
+   "word": "later,",
+   "start": 7.694,
+   "end": 7.996
+  },
+  {
+   "word": "click",
+   "start": 8.054,
+   "end": 8.275
+  },
+  {
+   "word": "again.",
+   "start": 8.333,
+   "end": 8.832
+  },
+  {
+   "word": "After",
+   "start": 8.982,
+   "end": 9.284
+  },
+  {
+   "word": "each",
+   "start": 9.377,
+   "end": 9.574
+  },
+  {
+   "word": "click,",
+   "start": 9.644,
+   "end": 10.05
+  },
+  {
+   "word": "the",
+   "start": 10.2,
+   "end": 10.305
+  },
+  {
+   "word": "brain",
+   "start": 10.351,
+   "end": 10.549
+  },
+  {
+   "word": "makes",
+   "start": 10.607,
+   "end": 10.781
+  },
+  {
+   "word": "a",
+   "start": 10.827,
+   "end": 10.889
+  },
+  {
+   "word": "tiny",
+   "start": 10.909,
+   "end": 11.199
+  },
+  {
+   "word": "electrical",
+   "start": 11.269,
+   "end": 11.698
+  },
+  {
+   "word": "wave.",
+   "start": 11.756,
+   "end": 12.197
+  },
+  {
+   "word": "In",
+   "start": 12.347,
+   "end": 12.51
+  },
+  {
+   "word": "most",
+   "start": 12.603,
+   "end": 12.824
+  },
+  {
+   "word": "people,",
+   "start": 12.882,
+   "end": 13.172
+  },
+  {
+   "word": "the",
+   "start": 13.195,
+   "end": 13.277
+  },
+  {
+   "word": "second",
+   "start": 13.346,
+   "end": 13.648
+  },
+  {
+   "word": "wave",
+   "start": 13.706,
+   "end": 13.915
+  },
+  {
+   "word": "is",
+   "start": 13.95,
+   "end": 14.02
+  },
+  {
+   "word": "much",
+   "start": 14.078,
+   "end": 14.24
+  },
+  {
+   "word": "smaller.",
+   "start": 14.275,
+   "end": 14.774
+  },
+  {
+   "word": "Heard",
+   "start": 14.924,
+   "end": 15.133
+  },
+  {
+   "word": "it",
+   "start": 15.18,
+   "end": 15.249
+  },
+  {
+   "word": "already,",
+   "start": 15.296,
+   "end": 15.656
+  },
+  {
+   "word": "turn",
+   "start": 15.679,
+   "end": 15.853
+  },
+  {
+   "word": "it",
+   "start": 15.888,
+   "end": 15.946
+  },
+  {
+   "word": "down.",
+   "start": 15.993,
+   "end": 16.41
+  },
+  {
+   "word": "But",
+   "start": 16.56,
+   "end": 16.71
+  },
+  {
+   "word": "in",
+   "start": 16.757,
+   "end": 16.815
+  },
+  {
+   "word": "some",
+   "start": 16.908,
+   "end": 17.14
+  },
+  {
+   "word": "brains,",
+   "start": 17.175,
+   "end": 17.546
+  },
+  {
+   "word": "more",
+   "start": 17.593,
+   "end": 17.744
+  },
+  {
+   "word": "of",
+   "start": 17.779,
+   "end": 17.825
+  },
+  {
+   "word": "that",
+   "start": 17.86,
+   "end": 17.988
+  },
+  {
+   "word": "second",
+   "start": 18.08,
+   "end": 18.429
+  },
+  {
+   "word": "click",
+   "start": 18.487,
+   "end": 18.719
+  },
+  {
+   "word": "gets",
+   "start": 18.765,
+   "end": 18.928
+  },
+  {
+   "word": "through.",
+   "start": 18.963,
+   "end": 19.358
+  },
+  {
+   "word": "And",
+   "start": 19.508,
+   "end": 19.693
+  },
+  {
+   "word": "here's",
+   "start": 19.74,
+   "end": 19.926
+  },
+  {
+   "word": "the",
+   "start": 19.949,
+   "end": 20.018
+  },
+  {
+   "word": "twist.",
+   "start": 20.053,
+   "end": 20.564
+  },
+  {
+   "word": "In",
+   "start": 20.714,
+   "end": 20.853
+  },
+  {
+   "word": "a",
+   "start": 20.9,
+   "end": 20.984
+  },
+  {
+   "word": "2015",
+   "start": 21.004,
+   "end": 22.072
+  },
+  {
+   "word": "study,",
+   "start": 22.142,
+   "end": 22.63
+  },
+  {
+   "word": "people",
+   "start": 22.78,
+   "end": 23.058
+  },
+  {
+   "word": "with",
+   "start": 23.093,
+   "end": 23.233
+  },
+  {
+   "word": "leakier",
+   "start": 23.314,
+   "end": 23.732
+  },
+  {
+   "word": "gates",
+   "start": 23.801,
+   "end": 24.092
+  },
+  {
+   "word": "had",
+   "start": 24.138,
+   "end": 24.277
+  },
+  {
+   "word": "more",
+   "start": 24.359,
+   "end": 24.568
+  },
+  {
+   "word": "creative",
+   "start": 24.626,
+   "end": 25.02
+  },
+  {
+   "word": "achievements.",
+   "start": 25.055,
+   "end": 25.914
+  }
+ ]
+}

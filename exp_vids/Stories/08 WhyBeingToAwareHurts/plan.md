@@ -400,6 +400,74 @@ wrong/unsourced science replaced with real studies, ~35 min instead of 41.
   frames + seam with Part 9 looked at. User: render one part at a time (no parallel renders: 8 GB RAM, ~2.5 GB free).
   **Part 11 4K render queued/started** right after Part 10 (log `renders/part11-4k.log`). Join script ready:
   `renders/join-full.sh` (run from exp_vids/).
+- **2026-10-26 (new session) · STEP 1 DONE — music film gate.** join-log ends `done:`. FULL-4K.mp4: h264 3840×2160,
+  30 fps, AAC 48 kHz stereo, 1947.17 s, 973 MB; ebur128 -24.1 LUFS, LRA 4.5, true peak -4.8 dBFS. Music vs voice (scratchpad
+  musiccheck.py: bgm-full × the music.tsx ducking vs voiceover.wav): 369 speech spans, voice above music min 15.0 dB, median
+  19.9 dB; 96 pauses, min 13.2 / median 18.0 dB; film mix in pauses -41.7 dBFS vs predicted music -41.9 (music present);
+  all 8 skits: bed -180 dBFS (silent). Two 1-s windows flagged (264 s, 1042 s) = mostly-pause windows with a word tail, fine.
+  End: luma 220 (−3 s) → 108 (−1 s) → 52 (−0.5) → 19 (−0.2) → ~11–14 on the last frame (very dark; end card faintly
+  visible, not pure black — left as is, a fix needs a Part 11 re-render + re-join). NOT done by Claude: listening by ear —
+  clips for the user in the scratchpad (listen1-zone+skit1, listen2-p50, listen3-ending).
+- **2026-10-26 · STEP 2 DONE — Package.md** (YouTube · Video/Titles/Description/Tags/Pinned/Comments/Replies/Notes).
+  Gunraj et al. 2016 author list VERIFIED (web: SUNY research page + coverage: Gunraj, Drumm-Hewitt, Dashow, Upadhyay & Klin,
+  Computers in Human Behavior 55, 1067–1075). Chapters from voiceover.json phrase starts: 00:00 · 01:04 · 07:00 · 13:19 ·
+  16:40 · 22:21 · 28:17. 5 titles, each linted with title.py vs its thumbnail label (98/98/100/98/94; no shared words with
+  label or chip); pair 1 = Thumb2-CantSwitchOff (the `thumbnail:` line). Description 4,794 chars (4,835 with every non-ASCII
+  char counted as 2), no < >, editing-service block under the timestamps, last line the subscribe CTA. References in
+  short form (author, year, journal; no page numbers written from memory). Tags 330 chars.
+- **2026-10-26 · STEP 3 DONE — 4 community cards** (`src/Aware/community.tsx`, own entry, comps AW-Post1–4; tsc + eslint
+  clean). 1 hook (Ethan + radar dish, FAKE SMILE · 2 s / FLICKERING BULB · 5 s / A PAUSE · 8 s, Bazi), 2 four doors + Bazi,
+  3 THE BILL ARRIVES 3 HOURS LATER (8:00 full battery → 10:30 one cell, Bazi), 4 the three moves + Brain + Bazi + "Full video
+  on the channel now ▶". Previews looked at at 1080, one fix round (chip near the right edge, empty card 2 + no character,
+  Ethan's arm/arrow over Bazi, Brain on Bazi's staff), re-checked. Final PNGs 2160×2160 (ffprobe) in
+  media/images/community-post/AW-Post1–4.png. "YouTube · Community Post" section (order, caption, poll) in Package.md.
+- **2026-10-26 · STEP 4 (Shorts) — scripts + VO DONE, scenes next.** Scripts in `shorts/<short>/script.txt` (79/82/85 words):
+  short1-roomscan hook "Your brain can read a whole party in ten seconds. But why can't you ever stop?" (hookscore 72 STRONG; twist:
+  Mark only noticed the guacamole) · short2-doubleclick "Your brain hears two clicks. Why can't you stop hearing the second
+  one, when most brains can?" (69 WORKABLE; the 70 version said "never" = overclaim, dropped; twist: Zabelina 2015 leakier gates
+  ↔ more creative achievements) · short3-threehours "Why do you feel great at the party, but crash three hours later, before
+  bed?" (74 STRONG; Leikas & Ilmarinen 2017, 48 people, 5×/day, 12 days; twist: the bill arrives in bed). VO ElevenLabs Brian
+  (KEY2): 30.00/28.51/28.93 s → word edges snapped to the real sound (alignment had "five" 0.1 s late) → cap-pauses 0.15 s →
+  26.65/25.91/26.93 s; removed audio ≤ -41 dBFS (no word cut), no zero-length words. WAVs in media/audio/shorts/<short>/
+  (voiceover.wav + -original.wav; mp3 deleted), hard links public/audio/aw-short1–3.wav, src/Aware/shorts/vo1–3.json.
+- **2026-10-26 · STEP 4 — Shorts BUILT, 4K RENDER STARTED** (`src/Aware/shorts/`: kit, Short1–3, entry; comps AW-Short1–3;
+  tsc + eslint clean; `scripts/check-sfx-shorts.tsx` passes). One continuous vertical set each: 1 two-floor apartment (hallway
+  bulb + Bazi upstairs; door, Ethan with radar dish, Mark, Kevin, guest + guacamole downstairs; lock-on rings 2 s / 5 s / 8 s;
+  twist = Mark's guacamole thought) · 2 lab (wall monitor with MOST PEOPLE / SOME BRAINS P50 rows, volunteer EEG cap +
+  headphones, scientist, Bazi, shelf of creative work glows at "leakier gates") · 3 the evening stacked: party 8:00 (bottom),
+  street + car 10:00 (Bazi), bedroom 10:30 (top), batteries, check-in phone, the BILL receipt lands on the bed. Stills every
+  1.5 s + fix rounds (Short 1: Kevin's arm into the guest, Mark/Ethan hands; Short 2: label over title, monitor/shelf cut,
+  stamps over the monitor; Short 3: close-ups at 1.9 cut people/clocks → 1.5, clock on Ethan's head, hands touching, clock
+  cut, phone on clock). Render: `bash "Stories/08 WhyBeingToAwareHurts/shorts/make-shorts.sh"` (log renders/shorts-4k.log)
+  → media/videos/shorts/Short1-RoomScan / Short2-DoubleClick / Short3-TiredLater -4K.mp4. If the log has no "ALL DONE",
+  re-run for the missing numbers. Then: ffprobe, ebur128, SFX below voice, frame sheet of the final files.
+- **2026-10-26 · STEP 6 DONE — `## SHORT 1–3` in Package.md** (titles linted with title.py vs thumb text: 98/98/98;
+  YouTube titles 55/57/62 chars; Instagram captions 1,985/1,957/1,929 chars, 20/18/19 hashtags; every fact = what the film
+  says). Shorts thumbnails CODED, not rendered yet (`src/Aware/shorts/thumbs.tsx`, comps AW-ShortThumb1–3: TOO AWARE? ·
+  NOTICES EVERYTHING / CAN'T TUNE OUT · THE 2-CLICK TEST (red ring on the monitor wave) / CRASHED · AFTER THE PARTY (full
+  photo); files Short1-RoomScan / Short2-DoubleClick / Short3-TiredLater -V-8K.png). Render them AFTER the Shorts renders finish.
+- **2026-10-26 · Shorts thumbnails moved** (user: "put shorts video and thumbnails into same folder"): the three -V-8K.png
+  now sit next to the MP4s in media/videos/shorts/ (moved, not copied; media/images/shorts/ removed); Package.md
+  `thumbnail:` lines and the thumbs.tsx output note updated.
+- **2026-10-26 · Shorts v2 (user: "Short 2 after 20 s has only one frame").** Cause: held camera keys = a frozen picture
+  (Short 2 twist shot 20.3–25.6 s, only stamps changing; shorter holds in Shorts 1 + 3). Fix: kit `makeCam` turns every hold
+  (two identical keys) into a slow +7 % push-in; Short 2 twist animated (painting / books / trophy light up gold on "2015
+  study" / "leakier gates" / "creative achievements", rising sparkles, ding; shelf moved to x 70, framing fx 290 so the knees
+  aren't cut); Short 3 close-ups start at zoom 1.4 (push ends ≈ 1.5, no edge crops). Stills every 1.5 s re-checked; all three
+  re-rendered: 27.93 / 27.18 / 28.18 s, -24.2 / -24.3 / -24.5 LUFS, SFX closest 14.9 / 16.7 / 8.9 dB under the voice;
+  ffmpeg freezedetect (≥ 1 s, n 0.0005): no frozen spans in any Short; Short 2 20–26 s frames looked at in the MP4.
+- **2026-10-26 · STORY 08 COMPLETE — all items done (NEWEST — resume here).** Not committed (user: commit only when asked).
+  - Shorts 4K FINAL (media/videos/shorts/): Short1-RoomScan-4K 27.93 s -24.2 LUFS peak -8.5 · Short2-DoubleClick-4K 27.18 s
+    -24.3 / -6.8 · Short3-TiredLater-4K 28.18 s -24.5 / -8.4; all h264 2160×3840 30 fps + AAC. SFX vs voice (mix − voice,
+    aligned by cross-correlation: AAC delay 2048 samples, gain ≈ 0.998): every cue below the voice peak, closest 14.9 / 16.7 /
+    8.9 dB (Short 3 power-down lowered to gain 0.5 after a first render at 3.0 dB), medians 22–25 dB. Frame sheets (every
+    1.5 s) of the final MP4s looked at; one fix round re-rendered Shorts 2 + 3 (Short 2 MORE CREATIVE stamp over the monitor
+    labels during the pull-back; Short 3 parked car cut at the left edge before it drives in, bedroom window cut in the bed
+    shots); fixed moments re-checked in the MP4s.
+  - Shorts thumbnails 8K DONE (media/images/shorts/Short1-RoomScan / Short2-DoubleClick / Short3-TiredLater -V-8K.png,
+    4320×7680, 15–22 MB): previews looked at, fix: Short 2 label wrapped under the chip (nowrap, size 92) + chip text.
+  - NOT checked by ear: no listening done by Claude (clips for the user in the session scratchpad). Film's last frame is very
+    dark, not pure black (see Step 1). Part 7's 11:48 clock left as the user decided.
 - **2026-10-26 · SESSION END — NEW SESSION STARTS HERE.** Film FINISHED (FULL-4K.mp4, gate passed, see below) + 4 long-form
   8K thumbnails DONE. User decided: do items 1–8 below; **do NOT fix Part 7's 11:48 clock** (leave it).
   **Rules (this machine, 8 GB RAM):** run ONE heavy job at a time (render / join / rembg / stills) — two at once crashed the first
