@@ -165,7 +165,8 @@ export const Pig: React.FC<PigProps> = ({ t, who, s = 1, mood = "smile", talk = 
   const legC = { pip: "#4a6fe0", puddles: G.pudShorts, penny: G.dungaree, mama: G.mamaDress }[who];
   const happyEyes = mood === "laugh";
   return (
-    <g transform={`scale(${k}) translate(0 ${-hop}) rotate(${tilt} 0 -120)`}>
+    <g transform={`scale(${k}) translate(0 ${-hop}) rotate(${tilt} 0 -120)`} filter={POP}>
+      <PopDefs />
       {shadowEl(70, 2 + hop)}
       {/* curly tail, peeking out at the hip */}
       <path d="M 52 -66 q 26 -6 24 -26 q -2 -14 -14 -10 q -10 6 0 14 q 12 6 22 -6" fill="none" stroke={G.pigShade} strokeWidth={7} strokeLinecap="round" />
@@ -357,11 +358,14 @@ export const Barnaby: React.FC<WolfProps> = ({ t, s = 1, face = "smile", talk = 
   const eyeMood: Mood = face === "laugh" ? "laugh" : face === "sad" ? "sad" : face === "wow" ? "wow" : "smile";
   const mouthMood: Mood = face === "sad" ? "sad" : face === "wow" ? "wow" : face === "laugh" ? "laugh" : face === "sniffly" ? "think" : "smile";
   return (
-    <g transform={`scale(${s}) rotate(${tilt} 0 -200)`}>
+    <g transform={`scale(${s}) rotate(${tilt} 0 -200)`} filter={POP}>
+      <PopDefs />
       {shadowEl(96)}
-      {/* bushy tail */}
-      <path d={`M 66 ${-120 + sitDrop} Q 150 ${-150 + sitDrop} 150 ${-240 + sitDrop} Q 128 ${-196 + sitDrop} 118 ${-214 + sitDrop} Q 120 ${-160 + sitDrop} 60 ${-150 + sitDrop} Z`} fill={G.wolf} {...ol(G.wolf)} />
-      <path d={`M 150 ${-240 + sitDrop} Q 140 ${-214 + sitDrop} 128 ${-212 + sitDrop} Q 138 ${-236 + sitDrop} 150 ${-240 + sitDrop} Z`} fill={G.wolfLight} />
+      {/* big bushy tail with a light tip */}
+      <g transform={`translate(0 ${sitDrop}) rotate(${Math.sin(t * 2.2) * 4} 62 -140)`}>
+        <path d="M 58 -118 Q 150 -108 172 -200 Q 182 -250 150 -284 Q 148 -250 128 -238 Q 136 -176 56 -156 Z" fill={G.wolf} {...ol(G.wolf)} />
+        <path d="M 150 -284 Q 182 -250 174 -214 Q 160 -226 140 -236 Q 152 -256 150 -284 Z" fill={G.wolfLight} {...ol(G.wolfLight, 2)} />
+      </g>
       {/* legs: trousers + big paws */}
       {sit ? (
         [-1, 1].map((sd) => (
@@ -383,14 +387,10 @@ export const Barnaby: React.FC<WolfProps> = ({ t, s = 1, face = "smile", talk = 
         })
       )}
       <g transform={`translate(0 ${bob + sitDrop})`}>
-        {/* body: light-blue baker's shirt + white apron with a pocket and flour dust */}
+        {/* body: light-blue baker's shirt + plain white apron */}
         <path d="M -78 -272 Q -110 -150 -86 -96 Q 0 -78 86 -96 Q 110 -150 78 -272 Q 0 -300 -78 -272 Z" fill="#a8dcff" {...ol("#a8dcff")} />
         <path d="M -54 -230 L 54 -230 L 60 -170 Q 86 -130 74 -92 Q 0 -78 -74 -92 Q -86 -130 -60 -170 Z" fill={G.bakerApron} {...ol(G.bakerApron)} />
         <path d="M -54 -230 L -66 -272 M 54 -230 L 66 -272" stroke={G.bakerApron} strokeWidth={8} strokeLinecap="round" />
-        <path d="M -78 -170 Q 0 -160 78 -170" fill="none" stroke="#ffb0c6" strokeWidth={8} strokeLinecap="round" />
-        <rect x={-26} y={-150} width={52} height={36} rx={8} fill="#fff4e0" {...ol("#fff4e0", 2)} />
-        <circle cx={-34} cy={-200} r={5} fill="#f3e6d6" />
-        <circle cx={30} cy={-118} r={6} fill="#f3e6d6" />
         {blanket && <path d="M -112 -250 Q -130 -150 -96 -70 L 96 -70 Q 130 -150 112 -250 Q 0 -230 -112 -250 Z" fill="#ffcf2e" opacity={0.96} {...ol("#ffcf2e")} />}
         {blanket && [-60, -20, 20, 60].map((x) => <path key={x} d={`M ${x} -240 L ${x} -78`} stroke="#ff8a3a" strokeWidth={6} opacity={0.7} />)}
         {/* arms (shirt sleeve rolled up, furry forearm, paw) */}
@@ -403,56 +403,57 @@ export const Barnaby: React.FC<WolfProps> = ({ t, s = 1, face = "smile", talk = 
             {it && <g transform={`translate(0 114) rotate(${-a})`}><HeldItem item={it} t={t} /></g>}
           </g>
         ))}
-        {/* head */}
-        <g transform={`translate(0 -356) scale(1.16) rotate(${achoo ? -6 : 0})`}>
-          {/* ears */}
+        {/* head: a real wolf face — tall pointed ears, white cheek ruff, long snout with the nose at its tip */}
+        <g transform={`translate(0 -388) scale(1.16) rotate(${achoo ? -6 : 0})`}>
           {[-1, 1].map((sd) => (
             <g key={sd} transform={`scale(${sd} 1)`}>
-              <path d="M -30 -66 Q -60 -150 -86 -60 Z" fill={G.wolf} {...ol(G.wolf)} />
-              <path d="M -40 -70 Q -60 -122 -74 -66 Z" fill="#ffb0c6" />
+              <path d="M -22 -64 Q -40 -122 -64 -170 Q -96 -112 -88 -34 Z" fill={G.wolf} {...ol(G.wolf)} />
+              <path d="M -38 -66 Q -52 -112 -64 -140 Q -80 -100 -76 -52 Z" fill={G.wolfEar} />
             </g>
           ))}
-          {/* fluffy cheek tufts */}
-          {[-1, 1].map((sd) => <path key={sd} d={`M ${sd * 70} -30 L ${sd * 102} -8 L ${sd * 82} 4 L ${sd * 104} 22 L ${sd * 76} 30 Z`} fill={G.wolf} {...ol(G.wolf)} />)}
-          <ellipse cx={0} cy={0} rx={86} ry={80} fill={G.wolf} {...ol(G.wolf)} />
-          {/* cream muzzle */}
-          <ellipse cx={0} cy={34} rx={56} ry={42} fill={G.wolfLight} {...ol(G.wolfLight)} />
-          {/* puffed cheeks before a sneeze */}
-          {puff > 0 && [-1, 1].map((sd) => <circle key={sd} cx={sd * 56} cy={36} r={30} fill={G.wolfLight} {...ol(G.wolfLight)} />)}
-          {[-1, 1].map((sd) => <ellipse key={sd} cx={sd * 58} cy={28} rx={15} ry={9} fill={P.cheek} opacity={0.45 + cold * 0.3 + puff * 0.2} />)}
-          {/* eyes: open and friendly, squeezed shut for puff/achoo */}
+          {[-1, 1].map((sd) => <path key={sd} d={`M ${sd * 58} -28 L ${sd * 110} -6 L ${sd * 92} 10 L ${sd * 114} 30 L ${sd * 86} 40 L ${sd * 98} 60 L ${sd * 48} 56 Z`} fill={G.wolfLight} {...ol(G.wolfLight)} />)}
+          <path d="M -84 -10 Q -88 -84 0 -88 Q 88 -84 84 -10 Q 80 46 0 54 Q -80 46 -84 -10 Z" fill={G.wolf} {...ol(G.wolf)} />
+          {/* light face mask under the eyes, grey forehead coming down between them */}
+          <path d="M -72 12 Q -62 -12 -38 -4 Q -20 2 -12 -20 L 0 -6 L 12 -20 Q 20 2 38 -4 Q 62 -12 72 12 Q 60 50 0 54 Q -60 50 -72 12 Z" fill={G.wolfLight} />
+          {puff > 0 && [-1, 1].map((sd) => <circle key={sd} cx={sd * 50} cy={40} r={30} fill={G.wolfLight} {...ol(G.wolfLight)} />)}
+          {[-1, 1].map((sd) => <ellipse key={sd} cx={sd * 58} cy={22} rx={13} ry={8} fill={P.cheek} opacity={0.3 + cold * 0.2 + puff * 0.2} />)}
+          {/* the snout */}
+          <path d="M -26 -14 Q 0 -22 26 -14 Q 40 30 40 56 Q 38 86 0 88 Q -38 86 -40 56 Q -40 30 -26 -14 Z" fill={G.wolfLight} {...ol(G.wolfLight)} />
+          <path d="M -14 -16 Q 0 -20 14 -16 L 9 24 Q 0 28 -9 24 Z" fill={G.wolf} />
           {puff || achoo ? (
-            [-1, 1].map((sd) => <path key={sd} d={`M ${sd * 18} -24 L ${sd * 42} -16 L ${sd * 18} -8`} fill="none" stroke={P.eye} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round" />)
+            [-1, 1].map((sd) => <path key={sd} d={`M ${sd * 22} -30 L ${sd * 46} -22 L ${sd * 22} -14`} fill="none" stroke={P.eye} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round" />)
           ) : (
             <>
-              <Eye x={-32} y={-18} r={14} open={face === "sniffly" ? Math.min(open, 0.62) : open} look={look} happy={eyeMood === "laugh"} />
-              <Eye x={32} y={-18} r={14} open={face === "sniffly" ? Math.min(open, 0.62) : open} look={look} happy={eyeMood === "laugh"} />
+              <Eye x={-36} y={-24} r={13} open={face === "sniffly" ? Math.min(open, 0.62) : open} look={look} happy={eyeMood === "laugh"} />
+              <Eye x={36} y={-24} r={13} open={face === "sniffly" ? Math.min(open, 0.62) : open} look={look} happy={eyeMood === "laugh"} />
             </>
           )}
-          {/* brows: kind and slightly worried when sniffly/sad */}
           {[-1, 1].map((sd) => (
-            <path key={sd} d={`M ${sd * 16} ${face === "sad" || face === "sniffly" ? -42 : -46} Q ${sd * 32} ${face === "sad" || face === "sniffly" ? -50 : -54} ${sd * 48} ${face === "sad" || face === "sniffly" ? -40 : -48}`} fill="none" stroke={G.wolfDark} strokeWidth={6} strokeLinecap="round" />
+            <path key={sd} d={`M ${sd * 20} ${face === "sad" || face === "sniffly" ? -46 : -50} Q ${sd * 36} ${face === "sad" || face === "sniffly" ? -54 : -60} ${sd * 52} ${face === "sad" || face === "sniffly" ? -44 : -52}`} fill="none" stroke={G.wolfDark} strokeWidth={6} strokeLinecap="round" />
           ))}
-          {/* big round nose: pinker with the cold */}
-          <ellipse cx={0} cy={12} rx={22 + puff * 4 + cold * 2} ry={17 + puff * 3 + cold * 2} fill={nose} {...ol(nose)} />
-          <ellipse cx={-7} cy={6} rx={7} ry={4.5} fill="#ffffff" opacity={0.7} />
-          {cold > 0.5 && !achoo && <path d="M 14 28 q 4 10 0 16 q -5 -6 0 -16 Z" fill="#bfe8ff" opacity={0.85} />}
-          {/* mouth */}
+          {/* big nose at the tip of the snout: pink with the cold */}
+          <g transform={`translate(0 44) scale(${1 + puff * 0.15 + cold * 0.06})`}>
+            <path d="M -27 -10 Q 0 -20 27 -10 Q 27 8 0 16 Q -27 8 -27 -10 Z" fill={nose} {...ol(nose)} />
+            <ellipse cx={-9} cy={-8} rx={8} ry={4} fill="#ffffff" opacity={0.65} />
+          </g>
+          {cold > 0.5 && !achoo && <path d="M 18 60 q 4 10 0 16 q -5 -6 0 -16 Z" fill="#bfe8ff" opacity={0.85} />}
           {achoo ? (
-            <ellipse cx={0} cy={58} rx={26} ry={18} fill={P.mouth} {...ol(P.mouth, 1.6)} />
+            <ellipse cx={0} cy={72} rx={22} ry={12} fill={P.mouth} {...ol(P.mouth, 1.6)} />
           ) : puff ? (
-            <path d="M -10 58 Q 0 54 10 58" fill="none" stroke={P.mouth} strokeWidth={4} strokeLinecap="round" />
+            <path d="M -9 72 Q 0 69 9 72" fill="none" stroke={P.mouth} strokeWidth={4} strokeLinecap="round" />
           ) : (
-            <Mouth x={0} y={56} w={36} mood={mouthMood} talk={talk} />
+            <>
+              <path d="M 0 60 L 0 66" stroke={P.mouth} strokeWidth={3} strokeLinecap="round" />
+              <Mouth x={0} y={70} w={30} mood={mouthMood} talk={talk} />
+            </>
           )}
         </g>
         {/* long striped scarf round the neck, one end hanging down */}
         <g transform="translate(0 -278)">
           <path d="M -76 -14 Q 0 12 76 -14 L 74 14 Q 0 40 -74 14 Z" fill={G.scarfA} {...ol(G.scarfA)} />
-          {[-48, -16, 16, 48].map((x) => <path key={x} d={`M ${x} ${-6 + Math.abs(x) * -0.05} l 0 ${30 - Math.abs(x) * 0.12}`} stroke={G.scarfB} strokeWidth={12} />)}
+          {[-40, 0, 40].map((x) => <path key={x} d={`M ${x} ${-6 + Math.abs(x) * -0.05} l 0 ${30 - Math.abs(x) * 0.12}`} stroke={G.scarfB} strokeWidth={12} />)}
           <path d={`M -50 14 L -70 ${118 + Math.sin(t * 2) * 3} L -36 ${122 + Math.sin(t * 2 + 1) * 3} L -22 20 Z`} fill={G.scarfA} {...ol(G.scarfA)} />
-          {[44, 76, 104].map((y) => <path key={y} d={`M ${-62 + (y - 44) * 0.03} ${y} L ${-32 + (y - 44) * 0.02} ${y + 2}`} stroke={G.scarfB} strokeWidth={10} />)}
-          {[-66, -56, -46, -38].map((x) => <path key={x} d={`M ${x} ${122} l -2 14`} stroke={G.scarfA} strokeWidth={4} strokeLinecap="round" />)}
+          {[60, 96].map((y) => <path key={y} d={`M ${-62 + (y - 44) * 0.03} ${y} L ${-32 + (y - 44) * 0.02} ${y + 2}`} stroke={G.scarfB} strokeWidth={10} />)}
         </g>
       </g>
     </g>
@@ -461,6 +462,23 @@ export const Barnaby: React.FC<WolfProps> = ({ t, s = 1, face = "smile", talk = 
 
 // ---------------------------------------------------------------- Bumble the bee (origin under his body; he flies)
 
+// A soft white rim round every character so it always stands out from the scenery (user, 2026-10-27)
+const POP = "url(#pg-pop)";
+const PopDefs: React.FC = () => (
+  <defs>
+    <filter id="pg-pop" x="-25%" y="-25%" width="150%" height="150%">
+      <feMorphology in="SourceAlpha" operator="dilate" radius={5} result="grow" />
+      <feGaussianBlur in="grow" stdDeviation={1.5} result="soft" />
+      <feFlood floodColor="#ffffff" floodOpacity={0.9} />
+      <feComposite in2="soft" operator="in" result="rim" />
+      <feMerge>
+        <feMergeNode in="rim" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+);
+
 export const Bumble: React.FC<{ t: number; s?: number; mood?: Mood; talk?: number; look?: Pt; tilt?: number; carry?: "fluff" | null }> = ({ t, s = 1, mood = "happy", talk = 0, look = [0, 0], tilt = 0, carry = null }) => {
   const hidden = React.useContext(HideCtx);
   if (hidden) return null;
@@ -468,11 +486,16 @@ export const Bumble: React.FC<{ t: number; s?: number; mood?: Mood; talk?: numbe
   const flap = Math.sin(t * 40) * 18;
   const hover = Math.sin(t * 4) * 5;
   return (
-    <g transform={`scale(${s}) translate(0 ${hover}) rotate(${tilt} 0 -60)`}>
+    <g transform={`scale(${s}) translate(0 ${hover}) rotate(${tilt} 0 -60)`} filter={POP}>
+      <PopDefs />
       {/* wings (flapping) */}
       {[-1, 1].map((sd) => (
-        <ellipse key={sd} cx={sd * 44} cy={-122} rx={30} ry={44} fill={G.wing} opacity={0.85} transform={`rotate(${sd * (30 + flap)} ${sd * 20} -100)`} {...ol(G.wing, 2)} stroke="#8fc8e8" />
+        <g key={sd} transform={`rotate(${sd * (30 + flap)} ${sd * 20} -100)`}>
+          <ellipse cx={sd * 44} cy={-122} rx={32} ry={46} fill="#ffffff" stroke="#3f97d8" strokeWidth={3.4} />
+          <path d={`M ${sd * 44} -150 Q ${sd * 52} -122 ${sd * 44} -96`} fill="none" stroke="#9fd2f5" strokeWidth={4} strokeLinecap="round" />
+        </g>
       ))}
+      <path d="M -10 2 L 0 22 L 10 2 Z" fill={G.beeStripe} />
       {/* round striped body */}
       <circle cx={0} cy={-62} r={60} fill={G.bee} {...ol(G.bee)} />
       <path d="M -54 -40 Q 0 -26 54 -40 L 50 -24 Q 0 -10 -50 -24 Z" fill={G.beeStripe} />
@@ -525,7 +548,8 @@ export const Scooter: React.FC<{ t: number; s?: number; mood?: Mood; talk?: numb
   const b = Math.sin(t * 3.2) * 2;
   const swish = Math.sin(t * 2.4) * 4;
   return (
-    <g transform={`scale(${s}) translate(0 ${-hop}) rotate(${tilt} 0 -100)`}>
+    <g transform={`scale(${s}) translate(0 ${-hop}) rotate(${tilt} 0 -100)`} filter={POP}>
+      <PopDefs />
       {shadowEl(56)}
       {/* big fluffy tail, behind */}
       <g transform={`rotate(${swish} 30 -40)`}>
@@ -538,7 +562,9 @@ export const Scooter: React.FC<{ t: number; s?: number; mood?: Mood; talk?: numb
         {/* body + cream belly */}
         <path d="M -40 -118 Q -60 -40 -32 -14 Q 0 -6 32 -14 Q 60 -40 40 -118 Q 0 -134 -40 -118 Z" fill={G.squirrel} {...ol(G.squirrel)} />
         <ellipse cx={0} cy={-58} rx={26} ry={40} fill={G.squirrelLight} {...ol(G.squirrelLight)} />
-        {/* head */}
+        {/* bright teal vest so he stands out among the orange leaves */}
+        {[-1, 1].map((sd) => <path key={sd} d={`M ${sd * 22} -122 Q ${sd * 44} -118 ${sd * 46} -100 Q ${sd * 52} -60 ${sd * 36} -24 L ${sd * 22} -26 Q ${sd * 30} -70 ${sd * 20} -120 Z`} fill={G.squirrelVest} {...ol(G.squirrelVest)} />)}
+        {[-80, -56].map((y) => <circle key={y} cx={-27} cy={y} r={4} fill="#ffe14a" />)}
         {/* arms */}
         {([[-1, armL, null], [1, armR, hold]] as const).map(([sd, a, it]) => (
           <g key={sd} transform={`translate(${sd * 46} -96) rotate(${a})`}>
@@ -597,14 +623,15 @@ export const Tilly: React.FC<{ t: number; s?: number; mood?: Mood; talk?: number
   const open = blink(t, 41);
   const step = walk === undefined ? 0 : Math.sin(walk);
   return (
-    <g transform={`scale(${s})`}>
+    <g transform={`scale(${s})`} filter={POP}>
+      <PopDefs />
       {shadowEl(120)}
       {barrow && <g transform="translate(330 0)"><Wheelbarrow bricks={bricks} glow={glowBricks} t={t} /></g>}
       {/* far legs (darker) */}
       {[-60, 60].map((x, i) => <rect key={x} x={x - 4 - step * 6 * (i ? 1 : -1)} y={-50} width={36} height={50} rx={14} fill={ink(G.turtle, 0.85)} {...ol(G.turtle)} />)}
       {/* neck + head (pushing forward to the right) */}
-      <path d="M 70 -80 Q 130 -110 160 -116 L 168 -84 Q 130 -70 86 -48 Z" fill={G.turtle} {...ol(G.turtle)} />
-      <g transform="translate(192 -118) scale(1.3)">
+      <path d="M 70 -84 Q 130 -124 172 -142 L 182 -100 Q 132 -74 86 -48 Z" fill={G.turtle} {...ol(G.turtle)} />
+      <g transform="translate(212 -150) scale(1.6)">
         <ellipse cx={0} cy={0} rx={48} ry={40} fill={G.turtle} {...ol(G.turtle)} />
         {/* flowery headscarf over the top and back of her head, knot behind (the eye stays clear) */}
         <path d="M -46 -2 Q -44 -50 4 -44 Q 34 -40 40 -26 Q 0 -30 -26 -10 Q -34 6 -46 -2 Z" fill={G.scarfTilly} {...ol(G.scarfTilly)} />

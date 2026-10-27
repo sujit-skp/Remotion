@@ -33,11 +33,12 @@ export const G = {
   mamaDress: "#b77bff",
   apron: "#fff4e0",
   // Barnaby the baker wolf
-  wolf: "#b3aee6",
-  wolfDark: "#8f88cc",
-  wolfLight: "#fff1dc",
-  wolfNose: "#ff7aa0",
-  wolfNoseCold: "#ff4f7f",
+  wolf: "#9fb0dc", // blue-grey fur (was lavender, read as a cat)
+  wolfDark: "#6f82b8",
+  wolfLight: "#fff6ea",
+  wolfEar: "#ffd6e2",
+  wolfNose: "#4a3f66",
+  wolfNoseCold: "#ff5a82", // pink with the cold
   bakerApron: "#ffffff",
   scarfA: "#ff4f5e",
   scarfB: "#ffd23f",
@@ -50,7 +51,8 @@ export const G = {
   goggle: "#9a5a2c",
   lens: "#9ff0ff",
   // Scooter the squirrel
-  squirrel: "#ff8a2a",
+  squirrel: "#e2622a", // deeper rust: the woods are orange
+  squirrelVest: "#22c4c4",
   squirrelLight: "#ffe2bf",
   glasses: "#3a2a5c",
   jam: "#9b3fd8",
@@ -119,10 +121,11 @@ export const GGROUND: Record<GSkyName, { grass: string; grassFar: string; hillA:
 // Backgrounds sit back: soft hazy blues/mints far away, fresh greens near, never big pink/orange/lavender areas behind
 // the cast. Characters get a crisper self-coloured line (ol, overrides the Pumpkin one); backgrounds a softer one (olBg).
 import { blend as mixHex, ink as deeper } from "../Pumpkin/theme";
-export const ol = (fill: string, w = 3) => {
+// character outline: a darker shade of the fill, strong enough to read on any background (2026-10-27: 0.6 → 0.48, 3 → 3.4 px)
+export const ol = (fill: string, w = 3.4) => {
   const n = parseInt(fill.slice(1), 16);
   const lo = Math.min(n >> 16, (n >> 8) & 255, n & 255);
-  return { stroke: lo > 215 ? "#b39c88" : deeper(fill, 0.6), strokeWidth: w, strokeLinejoin: "round" as const, strokeLinecap: "round" as const };
+  return { stroke: lo > 215 ? "#9c8670" : deeper(fill, 0.48), strokeWidth: w, strokeLinejoin: "round" as const, strokeLinecap: "round" as const };
 };
 export const olBg = (fill: string, w = 2) => ({ stroke: deeper(fill, 0.84), strokeWidth: w, strokeLinejoin: "round" as const, strokeLinecap: "round" as const });
 export const BG = {
@@ -130,18 +133,18 @@ export const BG = {
   skyMid: "#a6e0ff",
   skyLow: "#eaf9ff",
   haze: "#e4f5ff",
-  farA: "#b4dcf5", // hazy blue hills
-  farB: "#a8e6d4", // hazy mint hills
-  midA: "#9fe28a",
-  midB: "#b6ea96",
+  farA: "#86c8f2", // far blue hills (2026-10-27: brighter, the user found the backdrop dull)
+  farB: "#7fd9bd", // far mint hills
+  midA: "#82d86a",
+  midB: "#98e276",
   grass: "#6fcf5a",
   grassDark: "#5bbd4a",
   path: "#fff0c8",
   pathEdge: "#f2d79a",
-  woodsBack: "#b4cbff",
-  woodsTrunkFar: "#93a8f2",
+  woodsBack: "#9cb8ff",
+  woodsTrunkFar: "#7f96ee",
   woodsFloor: "#b2ea6e",
   sunPool: "#fff6c0",
 };
 // push a colour back into the distance (still bright, just lighter and cooler)
-export const hazed = (col: string, k = 0.45) => mixHex(col, BG.haze, k);
+export const hazed = (col: string, k = 0.22) => mixHex(col, BG.haze, k);

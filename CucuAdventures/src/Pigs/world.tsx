@@ -113,13 +113,23 @@ export const AppleTree: React.FC<{ x: number; y: number; s?: number; t?: number 
   </g>
 );
 
-export const Bush: React.FC<{ x: number; y: number; s?: number; col?: string; berry?: string }> = ({ x, y, s = 1, col = "#3ec96a", berry = "#ff4f6e" }) => (
-  <g transform={`translate(${x} ${y}) scale(${s})`}>
-    {[[-60, -40, 54], [0, -64, 66], [60, -38, 52]].map(([cx, cy, r], i) => <circle key={i} cx={cx} cy={cy} r={r} fill={i === 1 ? blend(col, "#ffffff", 0.1) : col} {...ol(col)} />)}
-    <rect x={-110} y={-30} width={220} height={30} fill={col} />
-    {[[-50, -60], [10, -90], [50, -50], [-10, -40], [70, -70]].map(([bx, by], i) => <circle key={i} cx={bx} cy={by} r={8} fill={berry} {...ol(berry, 1.6)} />)}
-  </g>
-);
+// Three round clumps with a flat outlined base; the base fill stays inside the clumps (a wider fill showed as a rectangle)
+export const Bush: React.FC<{ x: number; y: number; s?: number; col?: string; berry?: string }> = ({ x, y, s = 1, col = "#3ec96a", berry = "#ff4f6e" }) => {
+  const clip = `bush-${Math.round(x)}-${Math.round(y)}`;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      <clipPath id={clip}>
+        <rect x={-130} y={-150} width={260} height={150} />
+      </clipPath>
+      <g clipPath={`url(#${clip})`}>
+        {[[-60, -40, 54], [0, -64, 66], [60, -38, 52]].map(([cx, cy, r], i) => <circle key={i} cx={cx} cy={cy} r={r} fill={i === 1 ? blend(col, "#ffffff", 0.1) : col} {...ol(col)} />)}
+        <rect x={-88} y={-34} width={176} height={34} fill={col} />
+      </g>
+      <path d="M -96 0 L 95 0" {...ol(col)} />
+      {[[-50, -60], [10, -90], [50, -50], [-10, -40], [70, -70]].map(([bx, by], i) => <circle key={i} cx={bx} cy={by} r={8} fill={berry} {...ol(berry, 1.6)} />)}
+    </g>
+  );
+};
 
 const FLOWER_COLS = ["#ff4f8a", "#ffcf2e", "#b77bff", "#ff8a3a", "#4fb3ff", "#ffffff"];
 export const FlowerClump: React.FC<{ x: number; y: number; s?: number; seed?: number; t?: number }> = ({ x, y, s = 1, seed = 0, t = 0 }) => (

@@ -1,0 +1,97 @@
+{
+  "lang": "en-US",
+  "gaps": {
+    "line": 0.2,
+    "sameSpeaker": 0.15,
+    "section": 0.3,
+    "lead": 0.05,
+    "tail": 0.9
+  },
+  "voices": {
+    "NARRATOR": {
+      "voice": "en-US-AriaNeural",
+      "styles": true,
+      "style": "friendly",
+      "rate": 0,
+      "pitch": 0,
+      "styleMap": {
+        "sad": "friendly",
+        "scared": "terrified",
+        "friendly": "cheerful"
+      },
+      "styledegrees": {
+        "cheerful": 1
+      }
+    },
+    "PIP": {
+      "voice": "en-US-JasonNeural",
+      "styles": true,
+      "style": "cheerful",
+      "rate": 0,
+      "pitch": 12,
+      "styleMap": {
+        "sad": "hopeful",
+        "scared": "terrified"
+      }
+    },
+    "PUDDLES": {
+      "voice": "en-US-TonyNeural",
+      "styles": true,
+      "style": "cheerful",
+      "rate": 0,
+      "pitch": 10,
+      "styleMap": {
+        "sad": "friendly",
+        "scared": "terrified"
+      }
+    },
+    "PENNY": {
+      "voice": "en-US-SaraNeural",
+      "styles": true,
+      "style": "friendly",
+      "rate": 0,
+      "pitch": 8,
+      "styleMap": {
+        "sad": "friendly",
+        "scared": "terrified"
+      }
+    },
+    "BARNABY": {
+      "voice": "en-US-DavisNeural",
+      "styles": true,
+      "style": "friendly",
+      "rate": 0,
+      "pitch": -4,
+      "styleMap": {
+        "sad": "friendly",
+        "scared": "terrified"
+      }
+    },
+    "BUMBLE": {
+      "voice": "en-GB-MaisieNeural",
+      "rate": 0,
+      "pitch": 10
+    },
+    "SCOOTER": {
+      "voice": "en-US-AnaNeural",
+      "rate": 0,
+      "pitch": 6
+    },
+    "TILLY": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": 0,
+      "pitch": -2
+    }
+  },
+  "groups": {
+    "PIGS": [
+      "PIP",
+      "PUDDLES",
+      "PENNY"
+    ],
+    "PIP & PUDDLES": [
+      "PIP",
+      "PUDDLES"
+    ]
+  }
+}

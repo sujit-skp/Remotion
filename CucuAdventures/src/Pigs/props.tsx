@@ -269,7 +269,7 @@ export const Bakery: React.FC<{ s?: number; t?: number; lit?: number }> = ({ s =
       <path d="M -32 8 Q -34 -30 0 -32 Q 34 -30 32 8 Z" fill="#c47a3a" {...ol("#c47a3a", 2)} />
       {[[-12, -14], [8, -20], [14, -6]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={3.4} fill="#ffe14a" />)}
     </g>
-    <text x={0} y={-240} textAnchor="middle" fontFamily={TITLE_FONT} fontWeight={800} fontSize={36} fill="#c2456c" stroke="none">
+    <text x={0} y={-212} textAnchor="middle" fontFamily={TITLE_FONT} fontWeight={800} fontSize={36} fill="#c2456c" stroke="none">
       PINEBERRY BAKERY
     </text>
     {/* display window with muffins */}

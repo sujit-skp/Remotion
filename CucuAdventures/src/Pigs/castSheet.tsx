@@ -44,7 +44,7 @@ export const CastSheet: React.FC = () => {
           {at(xs[2], g(r1), <Penny t={T} s={1.0} mood="happy" hold="trowel" armR={-40} />)}
         </Card>
         <Card x={xs[3]} y={r1} name="BARNABY" role="the sneezy baker wolf" color="#ece6ff">
-          {at(xs[3], g(r1), <Barnaby t={T} s={0.74} face="sniffly" hold="teacup" armR={-40} />)}
+          {at(xs[3], g(r1), <Barnaby t={T} s={0.68} face="sniffly" hold="teacup" armR={-40} />)}
         </Card>
 
         <Card x={xs[0]} y={r2} name="BUMBLE" role="giggly bee · goggles up" color="#fff6d0">

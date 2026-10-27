@@ -1,0 +1,333 @@
+{
+ "duration": 26.157,
+ "sections": [
+  {
+   "n": 1,
+   "title": "Short 3 · The brick house",
+   "start": 0,
+   "end": 26.157
+  }
+ ],
+ "lines": [
+  {
+   "id": 0,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": "excited",
+   "text": "Could you help Penny before her house is lost? The biggest sneeze is coming, but 3 last bricks might work. Ready?",
+   "start": 0.05,
+   "end": 8.243,
+   "words": [
+    {
+     "w": "Could",
+     "s": 0.05,
+     "e": 0.225
+    },
+    {
+     "w": "you",
+     "s": 0.238,
+     "e": 0.363
+    },
+    {
+     "w": "help",
+     "s": 0.375,
+     "e": 0.613
+    },
+    {
+     "w": "Penny",
+     "s": 0.625,
+     "e": 0.925
+    },
+    {
+     "w": "before",
+     "s": 0.938,
+     "e": 1.288
+    },
+    {
+     "w": "her",
+     "s": 1.3,
+     "e": 1.413
+    },
+    {
+     "w": "house",
+     "s": 1.425,
+     "e": 1.688
+    },
+    {
+     "w": "is",
+     "s": 1.7,
+     "e": 1.825
+    },
+    {
+     "w": "lost?",
+     "s": 1.838,
+     "e": 2.363
+    },
+    {
+     "w": "The",
+     "s": 3.225,
+     "e": 3.388
+    },
+    {
+     "w": "biggest",
+     "s": 3.4,
+     "e": 3.788
+    },
+    {
+     "w": "sneeze",
+     "s": 3.8,
+     "e": 4.125
+    },
+    {
+     "w": "is",
+     "s": 4.138,
+     "e": 4.263
+    },
+    {
+     "w": "coming,",
+     "s": 4.275,
+     "e": 4.713
+    },
+    {
+     "w": "but",
+     "s": 4.988,
+     "e": 5.163
+    },
+    {
+     "w": "3",
+     "s": 5.175,
+     "e": 5.425
+    },
+    {
+     "w": "last",
+     "s": 5.438,
+     "e": 5.813
+    },
+    {
+     "w": "bricks",
+     "s": 5.825,
+     "e": 6.113
+    },
+    {
+     "w": "might",
+     "s": 6.125,
+     "e": 6.388
+    },
+    {
+     "w": "work.",
+     "s": 6.4,
+     "e": 6.85
+    },
+    {
+     "w": "Ready?",
+     "s": 7.713,
+     "e": 8.2
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": "cheerful",
+   "text": "One brick! Two bricks! And the golden third! Clunk!",
+   "start": 8.393,
+   "end": 14.592,
+   "words": [
+    {
+     "w": "One",
+     "s": 8.393,
+     "e": 8.744
+    },
+    {
+     "w": "brick!",
+     "s": 8.756,
+     "e": 9.256
+    },
+    {
+     "w": "Two",
+     "s": 10.119,
+     "e": 10.394
+    },
+    {
+     "w": "bricks!",
+     "s": 10.406,
+     "e": 10.981
+    },
+    {
+     "w": "And",
+     "s": 11.844,
+     "e": 12.031
+    },
+    {
+     "w": "the",
+     "s": 12.044,
+     "e": 12.156
+    },
+    {
+     "w": "golden",
+     "s": 12.169,
+     "e": 12.556
+    },
+    {
+     "w": "third!",
+     "s": 12.569,
+     "e": 13.094
+    },
+    {
+     "w": "Clunk!",
+     "s": 13.956,
+     "e": 14.569
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "section": 1,
+   "speaker": "BARNABY",
+   "style": "friendly",
+   "text": "Ah... ah... achoo!",
+   "start": 14.792,
+   "end": 16.135,
+   "words": [
+    {
+     "w": "Ah...",
+     "s": 14.792,
+     "e": 15.061
+    },
+    {
+     "w": "ah...",
+     "s": 15.236,
+     "e": 15.423
+    },
+    {
+     "w": "achoo!",
+     "s": 15.586,
+     "e": 16.111
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": "cheerful",
+   "text": "The weathervane spun like a pinwheel! But not one single brick wiggled!",
+   "start": 16.335,
+   "end": 21.335,
+   "words": [
+    {
+     "w": "The",
+     "s": 16.335,
+     "e": 16.511
+    },
+    {
+     "w": "weathervane",
+     "s": 16.524,
+     "e": 17.149
+    },
+    {
+     "w": "spun",
+     "s": 17.161,
+     "e": 17.486
+    },
+    {
+     "w": "like",
+     "s": 17.499,
+     "e": 17.661
+    },
+    {
+     "w": "a",
+     "s": 17.674,
+     "e": 17.749
+    },
+    {
+     "w": "pinwheel!",
+     "s": 17.761,
+     "e": 18.411
+    },
+    {
+     "w": "But",
+     "s": 19.274,
+     "e": 19.474
+    },
+    {
+     "w": "not",
+     "s": 19.486,
+     "e": 19.774
+    },
+    {
+     "w": "one",
+     "s": 19.786,
+     "e": 20.099
+    },
+    {
+     "w": "single",
+     "s": 20.111,
+     "e": 20.499
+    },
+    {
+     "w": "brick",
+     "s": 20.511,
+     "e": 20.736
+    },
+    {
+     "w": "wiggled!",
+     "s": 20.749,
+     "e": 21.311
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "section": 1,
+   "speaker": "PENNY",
+   "style": "friendly",
+   "text": "Come in, Barnaby! We made you honey tea!",
+   "start": 21.535,
+   "end": 25.257,
+   "words": [
+    {
+     "w": "Come",
+     "s": 21.535,
+     "e": 21.769
+    },
+    {
+     "w": "in,",
+     "s": 21.781,
+     "e": 22.081
+    },
+    {
+     "w": "Barnaby!",
+     "s": 22.281,
+     "e": 22.994
+    },
+    {
+     "w": "We",
+     "s": 23.856,
+     "e": 24.031
+    },
+    {
+     "w": "made",
+     "s": 24.044,
+     "e": 24.331
+    },
+    {
+     "w": "you",
+     "s": 24.344,
+     "e": 24.469
+    },
+    {
+     "w": "honey",
+     "s": 24.481,
+     "e": 24.781
+    },
+    {
+     "w": "tea!",
+     "s": 24.794,
+     "e": 25.194
+    }
+   ]
+  }
+ ]
+}

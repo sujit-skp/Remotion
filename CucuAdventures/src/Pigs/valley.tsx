@@ -42,6 +42,7 @@ export type VState = {
   hayLit?: number[];
   hayNums?: boolean;
   lit?: number;
+  seams?: boolean; // false = no seam trees (films that cut between places instead of travelling)
 };
 
 type Place = {
@@ -85,7 +86,7 @@ const GrassGround: React.FC<{ w: number; feet: (x: number) => number; col?: stri
   );
 };
 const FarTrees: React.FC<{ xs: number[]; y: number; s?: number; pals?: number[] }> = ({ xs, y, s = 0.45, pals = [4, 2, 0, 4] }) => (
-  <g opacity={0.5}>
+  <g>
     {xs.map((x, i) => <AutumnTree key={i} x={x} y={y} s={s} pal={pals[i % pals.length]} />)}
   </g>
 );
@@ -195,7 +196,7 @@ const CROSS: Place = {
     <g>
       <FarHills w={w} base={660} seed={3} />
       {/* Red Clay Hill far away on the horizon, with a tiny brick house (where the story is heading) */}
-      <g opacity={0.75}>
+      <g>
         <path d="M 2050 700 Q 2250 560 2450 560 Q 2650 560 2850 700 Z" fill={hazed(G.clay, 0.35)} {...olBg(G.clay)} />
         <rect x={2420} y={526} width={44} height={34} fill={hazed(G.brick, 0.3)} />
         <path d="M 2412 528 L 2442 504 L 2472 528 Z" fill={hazed("#3f8cff", 0.3)} />
@@ -218,6 +219,7 @@ const CROSS: Place = {
       <GrassGround w={w} feet={() => FEET} />
       <g transform={`translate(1520 ${FEET - 40})`}>
         <Signpost
+          s={0.85}
           boards={[
             { text: "PINEBERRY BAKERY", dir: 1, col: "#ff6f9a" },
             { text: "SUNNY STRAW FIELD", dir: 1, col: "#f0a81c" },
@@ -260,7 +262,7 @@ const STRAW: Place = {
   Mid: ({ w }) => (
     <g>
       <path d={hillPath(-1400, w + 1400, 830, 60, 340, 0.2)} fill={BG.midA} {...olBg(BG.midA)} />
-      <g opacity={0.65}>
+      <g>
         {[200, 900, 2750, 3300].map((x, i) => <Haystack key={x} x={x} y={815 + (i % 2) * 8} s={0.6} />)}
       </g>
     </g>
@@ -317,9 +319,9 @@ const WOODS: Place = {
       {Array.from({ length: Math.floor((w + 2800) / 90) }, (_, i) => {
         const x = -1400 + i * 90 + rnd(i) * 40;
         const tw = 22 + rnd(i + 4) * 16;
-        return <rect key={i} x={x} y={-100} width={tw} height={900} fill={BG.woodsTrunkFar} opacity={0.75} />;
+        return <rect key={i} x={x} y={-100} width={tw} height={900} fill={BG.woodsTrunkFar} />;
       })}
-      {Array.from({ length: 30 }, (_, i) => <circle key={i} cx={-1400 + i * 200 + rnd(i) * 80} cy={60 + rnd(i + 8) * 120} r={150} fill={hazed(["#ff9a1f", "#ffcf1f", "#b05cf0", "#ff4f3a"][i % 4], 0.42)} />)}
+      {Array.from({ length: 30 }, (_, i) => <circle key={i} cx={-1400 + i * 200 + rnd(i) * 80} cy={60 + rnd(i + 8) * 120} r={150} fill={hazed(["#ff9a1f", "#ffcf1f", "#b05cf0", "#ff4f3a"][i % 4], 0.2)} />)}
     </g>
   ),
   Mid: ({ st, w }) => (
@@ -381,10 +383,10 @@ const HILL: Place = {
     <g>
       <FarHills w={w} base={560} seed={7} />
       {/* the valley far below: patchwork fields, the twig woods, a speck of straw */}
-      <path d={`M -1400 640 L ${w + 1400} 640 L ${w + 1400} ${H} L -1400 ${H} Z`} fill={hazed("#9be36a", 0.45)} />
-      {Array.from({ length: 22 }, (_, i) => <rect key={i} x={-1200 + i * 260} y={650 + (i % 3) * 40} width={220} height={34} rx={10} fill={hazed([G.hay, "#7ed957", "#ffb38a"][i % 3], 0.45)} />)}
-      <g opacity={0.6}>
-        {Array.from({ length: 10 }, (_, i) => <circle key={i} cx={300 + i * 70} cy={640 + (i % 2) * 10} r={40} fill={hazed(["#ff9a1f", "#b05cf0", "#ffcf1f"][i % 3], 0.4)} />)}
+      <path d={`M -1400 640 L ${w + 1400} 640 L ${w + 1400} ${H} L -1400 ${H} Z`} fill={hazed("#9be36a", 0.2)} />
+      {Array.from({ length: 22 }, (_, i) => <rect key={i} x={-1200 + i * 260} y={650 + (i % 3) * 40} width={220} height={34} rx={10} fill={hazed([G.hay, "#7ed957", "#ffb38a"][i % 3], 0.2)} />)}
+      <g>
+        {Array.from({ length: 10 }, (_, i) => <circle key={i} cx={300 + i * 70} cy={640 + (i % 2) * 10} r={40} fill={hazed(["#ff9a1f", "#b05cf0", "#ffcf1f"][i % 3], 0.2)} />)}
       </g>
     </g>
   ),
@@ -505,7 +507,7 @@ export const Valley: React.FC<{ st: VState; children?: React.ReactNode }> = ({ s
       );
     })}
     {children}
-    {OFFSET.slice(1).map((ox, i) => <SeamTree key={ox} x={ox} k={i} t={st.t} />)}
+    {st.seams !== false && OFFSET.slice(1).map((ox, i) => <SeamTree key={ox} x={ox} k={i} t={st.t} />)}
     {PLACES.map((p, i) =>
       p.Fore ? (
         <g key={p.name} transform={`translate(${OFFSET[i]} 0)`}>
