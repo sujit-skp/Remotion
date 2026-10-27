@@ -7,7 +7,7 @@ import { Badge, Button, CheckList, Field, IconButton, IconTile, Input, Segmented
 import { FacebookIcon, InstagramIcon } from './brand.tsx';
 import { KIND } from './VideoRow.tsx';
 import { InstagramScheduleGuide } from './InstagramScheduleGuide.tsx';
-import { api, fileUrl, posterUrl } from '../lib/api.ts';
+import { api, fileUrl, previewUrl, posterUrl } from '../lib/api.ts';
 import { copyText, toast } from '../lib/toast.tsx';
 import { fmtBytes, fmtDuration, fmtResolution, storyName } from '../lib/format.ts';
 
@@ -150,7 +150,7 @@ export function InstagramPanel({ video, story, previous, onClose }: { video: Vid
   return (
     <div className="fixed inset-0 z-50 flex justify-end">
       <div className="animate-fade-in absolute inset-0 bg-navy/55 backdrop-blur-[3px] dark:bg-black/60" onClick={onClose} />
-      <div className="animate-slide-in relative flex h-full w-[min(1100px,100vw)] flex-col bg-canvas shadow-drawer">
+      <div className="animate-slide-in relative flex h-full overflow-hidden rounded-l-[32px] w-[min(1100px,100vw)] flex-col bg-canvas shadow-drawer">
         <div className={cn('flex items-center gap-4 px-7 py-4 text-white', IG_GRADIENT)}>
           <span className="grid size-10 place-items-center rounded-xl bg-white/20 ring-1 ring-white/30">
             <InstagramIcon className="size-6" />
@@ -209,7 +209,7 @@ export function InstagramPanel({ video, story, previous, onClose }: { video: Vid
                   <>
                     <div className="flex gap-3">
                       <div className="relative aspect-[9/16] w-28 shrink-0 overflow-hidden rounded-lg bg-navy-soft ring-1 ring-line">
-                        {selectedCover ? <img src={fileUrl(selectedCover.token)} alt="" className="size-full object-cover" /> : <div className="grid size-full place-items-center p-2 text-center text-[11.5px] text-muted">No image chosen</div>}
+                        {selectedCover ? <img src={previewUrl(selectedCover.token)} alt="" className="size-full object-cover" /> : <div className="grid size-full place-items-center p-2 text-center text-[11.5px] text-muted">No image chosen</div>}
                       </div>
                       <div className="min-w-0 flex-1 text-[12.5px] leading-snug text-muted">
                         {selectedCover ? (
@@ -228,7 +228,7 @@ export function InstagramPanel({ video, story, previous, onClose }: { video: Vid
                         {covers.map((c) => (
                           <Tooltip key={c.token} text={c.name}>
                             <button onClick={() => setCoverToken(c.token)} className={cn('relative w-full overflow-hidden rounded-md ring-2 transition-all', coverToken === c.token ? 'ring-[#dd2a7b]' : 'ring-transparent opacity-75 hover:opacity-100')}>
-                              <img src={fileUrl(c.token)} alt="" loading="lazy" className="aspect-[9/16] w-full bg-navy-soft object-cover" />
+                              <img src={previewUrl(c.token)} alt="" loading="lazy" className="aspect-[9/16] w-full bg-navy-soft object-cover" />
                             </button>
                           </Tooltip>
                         ))}

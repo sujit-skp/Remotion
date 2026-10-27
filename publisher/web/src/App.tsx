@@ -41,9 +41,9 @@ export function App() {
 
   return (
     <div className="flex h-full">
-      <aside className="flex w-[248px] shrink-0 flex-col bg-side text-white">
+      <aside className="m-3 mr-0 flex w-[248px] shrink-0 flex-col rounded-[28px] bg-side text-white shadow-clay-side">
         <div className="flex items-center gap-3 px-5 pb-7 pt-6">
-          <Logo className="size-9" />
+          <Logo className="size-10 rounded-[12px] shadow-clay-btn" />
           <div className="leading-tight">
             <div className="text-[16px] font-semibold tracking-tight">Publisher</div>
             <div className="text-[12px] text-slate">Video publishing studio</div>
@@ -59,16 +59,15 @@ export function App() {
                 key={n.id}
                 href={`#/${n.id}`}
                 className={cn(
-                  'relative flex h-10 items-center gap-3 rounded-lg px-3 text-[14px] font-medium transition-colors',
-                  active ? 'bg-white/[0.08] text-white' : 'text-slate hover:bg-white/[0.04] hover:text-white',
+                  'relative flex h-11 items-center gap-3 rounded-2xl px-3.5 text-[14px] font-semibold transition-all',
+                  active ? 'bg-coral text-navy shadow-clay-btn' : 'text-slate hover:bg-white/[0.06] hover:text-white',
                 )}
               >
-                {active && <span className="absolute left-0 top-2 h-6 w-[3px] rounded-r-full bg-coral" />}
-                <n.icon className={cn('size-[18px]', active ? 'text-coral' : 'text-slate')} />
+                <n.icon className={cn('size-[18px]', active ? 'text-navy' : 'text-slate')} />
                 {n.label}
-                {n.id === 'library' && videoCount != null && <span className="ml-auto rounded-md bg-white/10 px-1.5 text-[11.5px] tabular-nums text-white/80">{videoCount}</span>}
+                {n.id === 'library' && videoCount != null && <span className={cn('ml-auto rounded-full px-2 text-[11.5px] tabular-nums', active ? 'bg-navy/15 text-navy' : 'bg-white/10 text-white/80')}>{videoCount}</span>}
                 {n.id === 'uploads' && ups.active > 0 && (
-                  <span className="ml-auto flex items-center gap-1 rounded-md bg-coral px-1.5 text-[11.5px] font-semibold tabular-nums text-navy">
+                  <span className={cn('ml-auto flex items-center gap-1 rounded-full px-2 text-[11.5px] font-semibold tabular-nums', active ? 'bg-navy text-coral' : 'bg-coral text-navy')}>
                     <span className="size-1.5 animate-pulse rounded-full bg-navy" />
                     {ups.active}
                   </span>
@@ -104,7 +103,7 @@ function ScanCard({ scan, scannedAt, onRescan }: { scan: ScanState; scannedAt: s
   }, []);
   const pct = scan.total ? Math.round((scan.done / scan.total) * 100) : 0;
   return (
-    <div className="rounded-xl border border-side-line bg-side-2 p-3.5">
+    <div className="rounded-2xl bg-side-2 p-3.5 shadow-[inset_0_3px_8px_rgb(0_0_0/0.3),inset_0_-1px_2px_rgb(255_255_255/0.06)]">
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-2 text-[13px] font-medium">
           <span className="relative flex size-2.5">
@@ -140,13 +139,13 @@ function ThemeSwitch({ theme, onChange }: { theme: Theme; onChange: (t: Theme) =
     { v: 'dark', icon: Moon, label: 'Dark' },
   ];
   return (
-    <div className="flex rounded-lg border border-side-line bg-side-2 p-0.5">
+    <div className="flex rounded-2xl bg-side-2 p-1 shadow-[inset_0_3px_8px_rgb(0_0_0/0.3),inset_0_-1px_2px_rgb(255_255_255/0.06)]">
       {opts.map((o) => (
         <button
           key={o.v}
           onClick={() => onChange(o.v)}
           aria-label={`${o.label} theme`}
-          className={cn('flex h-8 flex-1 items-center justify-center gap-1.5 rounded-md text-[12px] font-medium transition-colors', theme === o.v ? 'bg-white/10 text-white' : 'text-slate hover:text-white')}
+          className={cn('flex h-8 flex-1 items-center justify-center gap-1.5 rounded-xl text-[12px] font-semibold transition-all', theme === o.v ? 'bg-navy-2 text-white shadow-[0_4px_10px_-4px_rgb(0_0_0/0.6),inset_0_1px_2px_rgb(255_255_255/0.14)]' : 'text-slate hover:text-white')}
         >
           <o.icon className="size-3.5" />
           {o.label}

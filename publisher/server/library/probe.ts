@@ -63,3 +63,24 @@ export function poster(abs: string, size: number, modified: number, duration: nu
   inflight.set(key, job);
   return job;
 }
+
+/** A small JPG copy (max 640 px wide) of a library image, made once and cached next to the posters.
+ *  Package thumbnails are 8K PNGs; showing those at card size made the library stutter while scrolling. */
+export function imagePreview(abs: string): Promise<string | null> {
+  let st: fs.Stats;
+  try {
+    st = fs.statSync(abs);
+  } catch {
+    return Promise.resolve(null);
+  }
+  const key = crypto.createHash('sha1').update(`img|${abs}|${st.size}|${st.mtimeMs}`).digest('hex');
+  const out = path.join(POSTER_DIR, `${key}.jpg`);
+  if (fs.existsSync(out)) return Promise.resolve(out);
+  if (inflight.has(key)) return inflight.get(key)!;
+  const job = run('ffmpeg', ['-v', 'error', '-y', '-i', abs, '-frames:v', '1', '-vf', "scale='min(640,iw)':-2", '-q:v', '3', out], 60_000)
+    .then(() => (fs.existsSync(out) ? out : null))
+    .catch(() => null)
+    .finally(() => inflight.delete(key));
+  inflight.set(key, job);
+  return job;
+}

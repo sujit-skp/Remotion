@@ -135,13 +135,13 @@ export function LibraryPage({ lib, uploads }: { lib: ReturnType<typeof useLibrar
             {library.sources.map((s, i) => (
               <FolderChip key={s.id} active={source === s.id} color={sourceColor(i)} label={s.name} count={listable.filter(({ s: st }) => st.sourceId === s.id).length} onClick={() => setSource(s.id)} missing={!s.exists} title={s.resolved} />
             ))}
-            <button onClick={() => setAddingFolder(true)} className="flex h-10 items-center gap-2 rounded-xl border border-dashed border-line-strong px-3.5 text-[13.5px] font-medium text-muted transition-colors hover:border-coral hover:bg-coral-soft hover:text-coral-ink">
+            <button onClick={() => setAddingFolder(true)} className="flex h-10 items-center gap-2 rounded-2xl border-2 border-dashed border-line-strong px-3.5 text-[13.5px] font-semibold text-muted transition-colors hover:border-coral hover:bg-coral-soft hover:text-coral-ink">
               <Plus className="size-4" /> Add folder
             </button>
           </div>
 
           {/* Toolbar */}
-          <div className="sticky top-0 z-20 -mx-10 mb-6 flex flex-wrap items-center gap-3 border-y border-line bg-slate-soft/90 px-10 py-3 backdrop-blur-md">
+          <div className="sticky top-3 z-20 mb-7 flex flex-wrap items-center gap-3 rounded-3xl border border-white/70 bg-surface px-4 py-3 shadow-card dark:border-white/[0.04]">
             <div className="relative w-80">
               <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-slate" />
               <Input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search videos, stories, files…" className="pl-9 pr-8" />
@@ -174,7 +174,7 @@ export function LibraryPage({ lib, uploads }: { lib: ReturnType<typeof useLibrar
           {library.sources
             .filter((s) => !s.exists)
             .map((s) => (
-              <div key={s.id} className="mb-4 flex items-center gap-2 rounded-xl bg-warn-soft px-4 py-3 text-[13.5px] font-medium text-warn ring-1 ring-warn/25">
+              <div key={s.id} className="mb-4 flex items-center gap-2 rounded-2xl bg-warn-soft px-4 py-3 text-[13.5px] font-medium text-warn shadow-clay-sm">
                 <AlertTriangle className="size-4" /> Library folder “{s.name}” was not found at {s.resolved}
               </div>
             ))}
@@ -216,19 +216,19 @@ export function LibraryPage({ lib, uploads }: { lib: ReturnType<typeof useLibrar
 }
 
 const STAT_TINT: Partial<Record<Tone, string>> = {
-  navy: 'from-navy-soft border-t-navy dark:border-t-[#6f8cb8]',
-  ok: 'from-ok-soft border-t-ok',
-  coral: 'from-coral-soft border-t-coral',
-  slate: 'from-slate-soft border-t-slate',
+  navy: 'from-navy-soft',
+  ok: 'from-ok-soft',
+  coral: 'from-coral-soft',
+  slate: 'from-slate-soft',
 };
 
 function Stat({ icon, label, value, tone, children }: { icon: ReactNode; label: string; value: ReactNode; tone: Tone; children: ReactNode }) {
   return (
-    <Card className={cn('border-t-[3px] bg-gradient-to-b to-surface to-70% p-5', STAT_TINT[tone])}>
+    <Card className={cn('bg-gradient-to-br to-surface to-75% p-5 transition-transform hover:-translate-y-0.5', STAT_TINT[tone])}>
       <div className="flex items-start justify-between">
         <div>
           <div className="text-[13px] font-medium text-muted">{label}</div>
-          <div className="mt-1 text-[30px] font-semibold leading-none tabular-nums tracking-tight">{value}</div>
+          <div className="mt-1.5 text-[32px] font-bold leading-none tabular-nums tracking-tight">{value}</div>
         </div>
         <IconTile tone={tone}>{icon}</IconTile>
       </div>
@@ -243,14 +243,14 @@ function FolderChip({ active, color, label, count, onClick, missing, title }: { 
       onClick={onClick}
       title={title}
       className={cn(
-        'flex h-10 items-center gap-2.5 rounded-xl border px-3.5 text-[13.5px] font-medium shadow-card transition-all',
-        active ? 'border-navy bg-navy text-white dark:border-coral dark:bg-coral-soft dark:text-coral-ink' : 'border-line bg-surface text-fg hover:border-line-strong',
+        'flex h-10 items-center gap-2.5 rounded-2xl px-4 text-[13.5px] font-semibold transition-all hover:-translate-y-px',
+        active ? 'bg-navy text-white shadow-clay-btn dark:bg-coral dark:text-navy' : 'bg-surface text-fg shadow-clay-sm',
       )}
     >
-      {color ? <span className="size-2.5 rounded-full" style={{ background: color }} /> : <Layers className={cn('size-4', active ? 'text-coral' : 'text-slate')} />}
+      {color ? <span className="size-2.5 rounded-full" style={{ background: color }} /> : <Layers className={cn('size-4', active ? 'text-coral dark:text-navy' : 'text-slate')} />}
       {label}
       {missing && <AlertTriangle className="size-3.5 text-warn" />}
-      <span className={cn('rounded-md px-1.5 text-[12px] tabular-nums', active ? 'bg-white/15 text-white dark:bg-coral/20 dark:text-coral-ink' : 'bg-sunken text-muted')}>{count}</span>
+      <span className={cn('rounded-full px-2 text-[12px] tabular-nums', active ? 'bg-white/15 text-white dark:bg-navy/20 dark:text-navy' : 'bg-sunken text-muted')}>{count}</span>
     </button>
   );
 }
@@ -272,13 +272,23 @@ function SourceHeader({ source, color, stories }: { source: SourceStatus; color:
 }
 
 function StoryCard({ story, videos, color, onYouTube, onInstagram, onFacebook, onTikTok, onAdd, onScheduleShorts, uploads }: { story: Story; videos: Video[]; color: string; onYouTube: (v: Video) => void; onInstagram: (v: Video) => void; onFacebook: (v: Video) => void; onTikTok: (v: Video) => void; onAdd: () => void; onScheduleShorts: () => void; uploads: Uploads }) {
+  const listed = videos.filter((v) => v.kind !== 'part');
+  const allReady = listed.length > 0 && listed.every(isReady);
   return (
     <Card className="overflow-hidden">
-      <div className="flex items-center gap-4 border-b border-line px-5 py-3.5" style={{ boxShadow: `inset 4px 0 0 ${color}`, background: `linear-gradient(90deg, ${color}26, ${color}0a 45%, transparent 75%)` }}>
+      <div
+        className={cn('flex items-center gap-4 border-b border-line px-6 py-4', allReady && 'bg-gradient-to-r from-ok-soft via-ok-soft/60 to-ok-soft/10 shadow-[inset_5px_0_0_var(--ok)]')}
+        style={allReady ? undefined : { background: `linear-gradient(90deg, ${color}30, ${color}0c 45%, transparent 75%)` }}
+      >
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-2">
-            <h3 className="truncate text-[16px] font-semibold tracking-tight">{storyName(story.name)}</h3>
+            <h3 className="truncate text-[16px] font-bold tracking-tight">{storyName(story.name)}</h3>
             {story.channel && <Badge tone="coral">{channelName(story.channel)}</Badge>}
+            {allReady && (
+              <span className="inline-flex h-[22px] shrink-0 items-center gap-1 whitespace-nowrap rounded-full bg-ok px-2 text-[12px] font-semibold text-white shadow-clay-btn dark:text-[#0f1624]">
+                <CheckCircle2 className="size-3.5" /> All ready
+              </span>
+            )}
             {story.packageFile ? (
               <Tooltip text="Titles, descriptions and tags come from this file">
                 <Badge tone="ok">
@@ -307,7 +317,7 @@ function StoryCard({ story, videos, color, onYouTube, onInstagram, onFacebook, o
         </span>
         {story.videos.some((v) => v.kind === 'short') && (
           <Tooltip text="Schedule all of this story's Shorts as Instagram Reels">
-            <Button size="sm" onClick={onScheduleShorts} className="border-0 bg-gradient-to-r from-[#f58529] via-[#dd2a7b] to-[#8134af] text-white hover:brightness-110">
+            <Button size="sm" onClick={onScheduleShorts} className="border-0 bg-gradient-to-r from-[#f58529] via-[#dd2a7b] to-[#8134af] text-white shadow-clay-btn hover:brightness-110">
               <CalendarRange className="size-4" /> Schedule Shorts
             </Button>
           </Tooltip>

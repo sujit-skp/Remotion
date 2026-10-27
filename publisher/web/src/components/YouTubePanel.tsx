@@ -6,7 +6,7 @@ import { Badge, Button, CheckList, Field, IconButton, IconTile, Input, Select, S
 import { YouTubeIcon } from './brand.tsx';
 import { TagInput } from './TagInput.tsx';
 import { KIND } from './VideoRow.tsx';
-import { api, fileUrl, posterUrl } from '../lib/api.ts';
+import { api, fileUrl, previewUrl, posterUrl } from '../lib/api.ts';
 import { copyText, toast } from '../lib/toast.tsx';
 import { channelName, fmtBytes, fmtDuration, fmtResolution, storyName } from '../lib/format.ts';
 
@@ -168,7 +168,7 @@ export function YouTubePanel({ video, story, previous, onClose }: { video: Video
   return (
     <div className="fixed inset-0 z-50 flex justify-end">
       <div className="animate-fade-in absolute inset-0 bg-navy/55 backdrop-blur-[3px] dark:bg-black/60" onClick={onClose} />
-      <div className="animate-slide-in relative flex h-full w-[min(1200px,100vw)] flex-col bg-canvas shadow-drawer">
+      <div className="animate-slide-in relative flex h-full overflow-hidden rounded-l-[32px] w-[min(1200px,100vw)] flex-col bg-canvas shadow-drawer">
         {/* Header */}
         <div className="flex items-center gap-4 bg-navy px-7 py-4 text-white dark:bg-side">
           <span className="grid size-10 place-items-center rounded-xl bg-white">
@@ -235,7 +235,7 @@ export function YouTubePanel({ video, story, previous, onClose }: { video: Video
                     <div className="relative overflow-hidden rounded-xl bg-sunken ring-1 ring-line">
                       {selectedThumb ? (
                         <div className="relative aspect-video w-full">
-                          <img src={fileUrl(selectedThumb.token)} alt="" className="absolute inset-0 size-full scale-110 object-cover opacity-60 blur-xl" />
+                          <img src={previewUrl(selectedThumb.token)} alt="" className="absolute inset-0 size-full scale-110 object-cover opacity-60 blur-xl" />
                           <img src={fileUrl(selectedThumb.token)} alt="" className="relative size-full object-contain" />
                         </div>
                       ) : (
@@ -261,7 +261,7 @@ export function YouTubePanel({ video, story, previous, onClose }: { video: Video
                               onClick={() => set('thumbnail', t.token)}
                               className={cn('relative w-full overflow-hidden rounded-lg ring-2 transition-all', d.thumbnail === t.token ? 'ring-coral' : 'ring-transparent opacity-80 hover:opacity-100 hover:ring-line-strong')}
                             >
-                              <img src={fileUrl(t.token)} alt="" loading="lazy" className="aspect-video w-full bg-navy-soft object-contain" />
+                              <img src={previewUrl(t.token)} alt="" loading="lazy" className="aspect-video w-full bg-navy-soft object-contain" />
                               {d.thumbnail === t.token && (
                                 <span className="absolute right-1 top-1 grid size-4 place-items-center rounded-full bg-coral text-navy">
                                   <Check className="size-2.5" strokeWidth={3} />

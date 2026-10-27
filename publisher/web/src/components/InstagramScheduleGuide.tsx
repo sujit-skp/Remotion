@@ -4,7 +4,7 @@ import type { Account, Story, Video } from '../../../shared/types.ts';
 import { Badge, Button, Dialog, cn } from './ui.tsx';
 import { InstagramIcon } from './brand.tsx';
 import { Poster } from './VideoRow.tsx';
-import { api, fileUrl } from '../lib/api.ts';
+import { api, previewUrl } from '../lib/api.ts';
 import { copyText, toast } from '../lib/toast.tsx';
 
 export interface GuideItem {
@@ -177,7 +177,7 @@ export function InstagramScheduleGuide({ items, account, onClose }: { items: Gui
           <Poster video={item.video} className="w-full" />
           {item.cover ? (
             <div className="flex items-center gap-2.5 rounded-xl border border-line bg-surface p-2">
-              <img src={fileUrl(item.cover)} alt="" className="aspect-[9/16] w-12 rounded-md object-cover ring-1 ring-line" />
+              <img src={previewUrl(item.cover)} alt="" className="aspect-[9/16] w-12 rounded-md object-cover ring-1 ring-line" />
               <span className="text-[12.5px] leading-snug text-muted">
                 <span className="font-semibold text-fg">cover.jpg</span>
                 <br />

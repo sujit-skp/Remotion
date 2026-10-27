@@ -98,7 +98,7 @@ export function ConnectionsPage() {
 
       {/* YouTube: the live one */}
       <Card className="relative mb-4 overflow-hidden">
-        <div className="absolute inset-x-0 top-0 h-1 bg-youtube" />
+        <div className="pointer-events-none absolute inset-x-0 top-0 h-28 opacity-[0.14] [mask-image:linear-gradient(to_bottom,black,transparent)] bg-youtube" />
         <div className="pointer-events-none absolute -right-16 -top-16 size-52 rounded-full bg-youtube opacity-[0.07] blur-3xl" />
         <div className="relative flex items-start gap-4 p-6">
           <div className="grid size-14 shrink-0 place-items-center rounded-2xl bg-white text-youtube shadow-sm ring-1 ring-line">
@@ -153,7 +153,7 @@ export function ConnectionsPage() {
 
       {/* Instagram */}
       <Card className="relative mb-4 overflow-hidden">
-        <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#f58529] via-[#dd2a7b] to-[#8134af]" />
+        <div className="pointer-events-none absolute inset-x-0 top-0 h-28 opacity-[0.14] [mask-image:linear-gradient(to_bottom,black,transparent)] bg-gradient-to-r from-[#f58529] via-[#dd2a7b] to-[#8134af]" />
         <div className="pointer-events-none absolute -right-16 -top-16 size-52 rounded-full bg-[#dd2a7b] opacity-[0.08] blur-3xl" />
         <div className="relative flex items-start gap-4 p-6">
           <div className="grid size-14 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-[#f58529] via-[#dd2a7b] to-[#8134af] text-white shadow-sm">
@@ -193,7 +193,7 @@ export function ConnectionsPage() {
 
       {/* Facebook */}
       <Card className="relative mb-4 overflow-hidden">
-        <div className="absolute inset-x-0 top-0 h-1 bg-[#1877F2]" />
+        <div className="pointer-events-none absolute inset-x-0 top-0 h-28 opacity-[0.14] [mask-image:linear-gradient(to_bottom,black,transparent)] bg-[#1877F2]" />
         <div className="pointer-events-none absolute -right-16 -top-16 size-52 rounded-full bg-[#1877F2] opacity-[0.08] blur-3xl" />
         <div className="relative flex items-start gap-4 p-6">
           <div className="grid size-14 shrink-0 place-items-center rounded-2xl bg-[#1877F2] text-white shadow-sm">
@@ -233,7 +233,7 @@ export function ConnectionsPage() {
 
       {/* TikTok */}
       <Card className="relative mb-4 overflow-hidden">
-        <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#25F4EE] via-[#111827] to-[#FE2C55]" />
+        <div className="pointer-events-none absolute inset-x-0 top-0 h-28 opacity-[0.14] [mask-image:linear-gradient(to_bottom,black,transparent)] bg-gradient-to-r from-[#25F4EE] via-[#111827] to-[#FE2C55]" />
         <div className="relative flex items-start gap-4 p-6">
           <div className="grid size-14 shrink-0 place-items-center rounded-2xl bg-[#111827] text-white shadow-sm">
             <TikTokIcon className="size-7" />
@@ -275,7 +275,7 @@ export function ConnectionsPage() {
         {SOON.map((p) => (
           <Card key={p.name} className="relative overflow-hidden p-5">
             <div className="pointer-events-none absolute -right-10 -top-10 size-36 rounded-full opacity-[0.09] blur-2xl" style={{ background: p.color }} />
-            <div className="absolute inset-x-0 top-0 h-1" style={{ background: p.color }} />
+            <div className="pointer-events-none absolute inset-x-0 top-0 h-28 opacity-[0.14] [mask-image:linear-gradient(to_bottom,black,transparent)]" style={{ background: p.color }} />
             <div className="relative flex items-start gap-4">
               <div className="grid size-14 shrink-0 place-items-center rounded-2xl text-white shadow-sm" style={{ background: p.color }}>
                 {p.icon}

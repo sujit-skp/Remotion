@@ -4,7 +4,7 @@ import type { Account, FileRef, Story, UploadJob, Video } from '../../../shared/
 import { chars } from '../../../shared/youtube.ts';
 import { Badge, Button, CheckList, Field, IconButton, IconTile, Input, Segmented, Textarea, Tooltip, cn } from './ui.tsx';
 import { FacebookIcon } from './brand.tsx';
-import { api, fileUrl, posterUrl } from '../lib/api.ts';
+import { api, fileUrl, previewUrl, posterUrl } from '../lib/api.ts';
 import { copyText, toast } from '../lib/toast.tsx';
 import { fmtBytes, fmtDuration, fmtResolution, storyName } from '../lib/format.ts';
 
@@ -120,7 +120,7 @@ export function FacebookPanel({ video, story, previous, onClose }: { video: Vide
   return (
     <div className="fixed inset-0 z-50 flex justify-end">
       <div className="animate-fade-in absolute inset-0 bg-navy/55 backdrop-blur-[3px] dark:bg-black/60" onClick={onClose} />
-      <div className="animate-slide-in relative flex h-full w-[min(1100px,100vw)] flex-col bg-canvas shadow-drawer">
+      <div className="animate-slide-in relative flex h-full overflow-hidden rounded-l-[32px] w-[min(1100px,100vw)] flex-col bg-canvas shadow-drawer">
         <div className="flex items-center gap-4 px-7 py-4 text-white" style={{ background: FB }}>
           <span className="grid size-10 place-items-center rounded-xl bg-white">
             <FacebookIcon className="size-7 text-[#1877F2]" />
@@ -172,7 +172,7 @@ export function FacebookPanel({ video, story, previous, onClose }: { video: Vide
               <Section title="Thumbnail" icon={<ImageIcon className="size-4" />}>
                 <div className="flex gap-3">
                   <div className={cn('relative shrink-0 overflow-hidden rounded-lg bg-navy-soft ring-1 ring-line', kind === 'reel' ? 'aspect-[9/16] w-24' : 'aspect-video w-40')}>
-                    {selectedThumb ? <img src={fileUrl(selectedThumb.token)} alt="" className="size-full object-cover" /> : <div className="grid size-full place-items-center p-2 text-center text-[11.5px] text-muted">Facebook picks a frame</div>}
+                    {selectedThumb ? <img src={previewUrl(selectedThumb.token)} alt="" className="size-full object-cover" /> : <div className="grid size-full place-items-center p-2 text-center text-[11.5px] text-muted">Facebook picks a frame</div>}
                   </div>
                   <p className="text-[12.5px] leading-snug text-muted">{selectedThumb ? <><span className="font-semibold text-fg">{selectedThumb.name}</span> is set as the thumbnail after the upload.</> : 'No thumbnail chosen; Facebook uses a frame from the video.'}</p>
                 </div>
@@ -181,7 +181,7 @@ export function FacebookPanel({ video, story, previous, onClose }: { video: Vide
                     {thumbs.map((t) => (
                       <Tooltip key={t.token} text={t.name}>
                         <button onClick={() => setThumb(t.token)} className={cn('relative w-full overflow-hidden rounded-md ring-2', thumb === t.token ? 'ring-[#1877F2]' : 'ring-transparent opacity-75 hover:opacity-100')}>
-                          <img src={fileUrl(t.token)} alt="" loading="lazy" className="aspect-square w-full bg-navy-soft object-cover" />
+                          <img src={previewUrl(t.token)} alt="" loading="lazy" className="aspect-square w-full bg-navy-soft object-cover" />
                         </button>
                       </Tooltip>
                     ))}

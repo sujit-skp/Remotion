@@ -58,7 +58,7 @@ export function SettingsPage({ onSaved }: { onSaved: () => void }) {
       <PageHeader eyebrow="Preferences" icon={<Settings2 className="size-3.5" />} title="Settings" subtitle="Where Publisher finds your videos, where new ones go, and the defaults used when a package doesn’t say." />
 
       {/* Where new videos go */}
-      <Card className="flex items-center gap-4 border-l-4 border-l-coral bg-gradient-to-r from-coral-soft to-surface to-50% p-5">
+      <Card className="flex items-center gap-4 bg-gradient-to-r from-coral-soft to-surface to-50% p-5">
         <IconTile tone="coral" size="lg">
           <Inbox className="size-5" />
         </IconTile>
@@ -94,7 +94,7 @@ export function SettingsPage({ onSaved }: { onSaved: () => void }) {
         {draft.sources.length === 0 && <p className="rounded-2xl border border-dashed border-line-strong px-4 py-10 text-center text-[13.5px] text-muted">No library folders yet. Add the folders that hold your videos.</p>}
         {draft.sources.map((s, i) => (
           <Card key={i} className="overflow-hidden">
-            <div className="flex items-center gap-3 border-b border-line px-5 py-3" style={{ boxShadow: `inset 4px 0 0 ${sourceColor(i)}` }}>
+            <div className="flex items-center gap-3 border-b border-line px-5 py-3" style={{ background: `linear-gradient(90deg, ${sourceColor(i)}30, ${sourceColor(i)}0c 45%, transparent 75%)` }}>
               <span className="size-3 rounded-full" style={{ background: sourceColor(i) }} />
               <span className="flex-1 text-[15px] font-semibold">{s.name || 'New folder'}</span>
               {draft.inbox === s.id && s.id && (

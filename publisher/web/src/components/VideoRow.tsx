@@ -1,9 +1,9 @@
 import { useState, type ComponentType } from 'react';
-import { AlignLeft, Captions, Clock, Film, FolderOpen, HardDrive, ImageIcon, ImageOff, Layers, MonitorPlay, Smartphone, Tag, Type } from 'lucide-react';
+import { AlignLeft, Captions, CheckCircle2, Clock, Film, FolderOpen, HardDrive, ImageIcon, ImageOff, Layers, MonitorPlay, Smartphone, Tag, Type } from 'lucide-react';
 import type { Check, Story, UploadJob, Video } from '../../../shared/types.ts';
 import { Badge, Button, IconButton, Tooltip, cn, type Tone } from './ui.tsx';
 import { FacebookIcon, InstagramIcon, TikTokIcon, YouTubeIcon } from './brand.tsx';
-import { api, fileUrl, posterUrl } from '../lib/api.ts';
+import { api, posterUrl, previewUrl } from '../lib/api.ts';
 import { fmtBytes, fmtDuration, fmtResolution } from '../lib/format.ts';
 
 export const KIND: Record<Video['kind'], { label: string; tone: Tone; icon: ComponentType<{ className?: string }> }> = {
@@ -17,10 +17,10 @@ export const KIND: Record<Video['kind'], { label: string; tone: Tone; icon: Comp
 export function Poster({ video, className }: { video: Video; className?: string }) {
   const [failed, setFailed] = useState(false);
   const useThumb = video.kind === 'main' && !!video.youtube?.thumbnail;
-  const src = useThumb ? fileUrl(video.youtube!.thumbnail!.token) : posterUrl(video.id);
+  const src = useThumb ? previewUrl(video.youtube!.thumbnail!.token) : posterUrl(video.id);
   const portrait = video.orientation === 'portrait' && !useThumb;
   return (
-    <div className={cn('relative aspect-video shrink-0 overflow-hidden rounded-xl bg-sunken ring-1 ring-line', className)}>
+    <div className={cn('relative aspect-video shrink-0 overflow-hidden rounded-2xl bg-sunken shadow-clay-sm', className)}>
       {failed ? (
         <div className="grid h-full place-items-center text-faint">
           <ImageOff className="size-5" />
@@ -31,8 +31,8 @@ export function Poster({ video, className }: { video: Video; className?: string 
           <img src={src} alt="" loading="lazy" onError={() => setFailed(true)} className={cn('relative size-full', portrait ? 'object-contain' : 'object-cover')} />
         </>
       )}
-      {video.probe && <span className="absolute bottom-1.5 right-1.5 rounded-md bg-navy/85 px-1.5 py-px text-[11.5px] font-semibold tabular-nums text-white backdrop-blur-sm">{fmtDuration(video.probe.duration)}</span>}
-      {video.kind === 'short' && <span className="absolute left-1.5 top-1.5 rounded-md bg-coral px-1.5 py-px text-[10.5px] font-bold uppercase tracking-wide text-navy">Short</span>}
+      {video.probe && <span className="absolute bottom-1.5 right-1.5 rounded-full bg-navy/85 px-2 py-px text-[11.5px] font-semibold tabular-nums text-white backdrop-blur-sm">{fmtDuration(video.probe.duration)}</span>}
+      {video.kind === 'short' && <span className="absolute left-1.5 top-1.5 rounded-full bg-coral px-2 py-px text-[10.5px] font-bold uppercase tracking-wide text-navy shadow-clay-btn">Short</span>}
     </div>
   );
 }
@@ -81,7 +81,7 @@ function MetaIndicators({ video }: { video: Video }) {
               </span>
             }
           >
-            <span className={cn('grid size-[22px] place-items-center rounded-md ring-1 ring-inset', LEVEL_STYLE[it.lvl])}>
+            <span className={cn('grid size-6 place-items-center rounded-lg ring-1 ring-inset', LEVEL_STYLE[it.lvl])}>
               <it.icon className="size-3" />
             </span>
           </Tooltip>
@@ -171,14 +171,27 @@ function StatusPill({ video }: { video: Video }) {
   const errors = video.checks.filter((c) => c.level === 'error');
   if (errors.length) return <Badge tone="bad">{errors.length} to fix</Badge>;
   if (!video.hasMetadata) return <Badge tone="warn">No metadata</Badge>;
-  return <Badge tone="ok">Ready</Badge>;
+  return (
+    <span className="inline-flex h-[22px] shrink-0 items-center gap-1 whitespace-nowrap rounded-full bg-ok px-2 text-[12px] font-semibold text-white shadow-clay-btn dark:text-[#0f1624]">
+      <CheckCircle2 className="size-3.5" /> Ready to upload
+    </span>
+  );
 }
+
+/** Ready = can go to YouTube as it is: package metadata found and no blocking problems. */
+const isReady = (v: Video) => v.kind !== 'part' && v.hasMetadata && !v.checks.some((c) => c.level === 'error');
 
 export function VideoRow({ video, upload, igUpload, fbUpload, ttUpload, onYouTube, onInstagram, onFacebook, onTikTok }: { video: Video; story: Story; upload?: UploadJob; igUpload?: UploadJob; fbUpload?: UploadJob; ttUpload?: UploadJob; onYouTube: () => void; onInstagram: () => void; onFacebook: () => void; onTikTok: () => void }) {
   const p = video.probe;
   const kind = KIND[video.kind];
   return (
-    <div className={cn('group flex items-center gap-5 px-5 py-4 transition-colors hover:bg-sunken/40', video.kind === 'part' && 'opacity-70')}>
+    <div
+      className={cn(
+        'group flex items-center gap-5 px-6 py-4 transition-colors [contain-intrinsic-size:auto_140px] [content-visibility:auto]',
+        isReady(video) ? 'bg-gradient-to-r from-ok-soft via-ok-soft/60 to-ok-soft/10 shadow-[inset_5px_0_0_var(--ok)] hover:via-ok-soft/90' : 'hover:bg-raised/70',
+        video.kind === 'part' && 'opacity-70',
+      )}
+    >
       <Poster video={video} className="w-40" />
       <div className="min-w-0 flex-1">
         <div className="flex items-center gap-2">

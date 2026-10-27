@@ -6,7 +6,7 @@ import { Badge, Button, CheckList, Dialog, Field, Input, Select, Textarea, cn } 
 import { InstagramIcon } from './brand.tsx';
 import { Poster } from './VideoRow.tsx';
 import { InstagramScheduleGuide } from './InstagramScheduleGuide.tsx';
-import { api, fileUrl } from '../lib/api.ts';
+import { api, previewUrl } from '../lib/api.ts';
 import { storyName } from '../lib/format.ts';
 
 const IG_GRADIENT = 'bg-gradient-to-r from-[#f58529] via-[#dd2a7b] to-[#8134af]';
@@ -179,7 +179,7 @@ export function ScheduleShortsDialog({ story, previous, onClose }: { story: Stor
                   <input type="checkbox" checked={r.include} onChange={(e) => set(i, { include: e.target.checked })} className="size-4 accent-[#dd2a7b]" aria-label="Include" />
                   <Poster video={r.video} className="w-24" />
                   <div className="aspect-[9/16] w-11 shrink-0 overflow-hidden rounded-md bg-navy-soft ring-1 ring-line" title="Cover">
-                    {r.cover ? <img src={fileUrl(r.cover)} alt="" className="size-full object-cover" /> : <ImageIcon className="m-auto mt-4 size-4 text-slate" />}
+                    {r.cover ? <img src={previewUrl(r.cover)} alt="" className="size-full object-cover" /> : <ImageIcon className="m-auto mt-4 size-4 text-slate" />}
                   </div>
                   <div className="min-w-0 flex-1">
                     <div className="flex items-center gap-2">
@@ -203,7 +203,7 @@ export function ScheduleShortsDialog({ story, previous, onClose }: { story: Stor
                       <div className="grid grid-cols-6 gap-1">
                         {covers.map((c) => (
                           <button key={c.token} title={c.name} onClick={() => set(i, { cover: c.token })} className={cn('relative overflow-hidden rounded ring-2', r.cover === c.token ? 'ring-[#dd2a7b]' : 'ring-transparent opacity-70 hover:opacity-100')}>
-                            <img src={fileUrl(c.token)} alt="" loading="lazy" className="aspect-[9/16] w-full object-cover" />
+                            <img src={previewUrl(c.token)} alt="" loading="lazy" className="aspect-[9/16] w-full object-cover" />
                             {r.cover === c.token && <Check className="absolute right-0.5 top-0.5 size-3 rounded-full bg-[#dd2a7b] text-white" strokeWidth={3} />}
                           </button>
                         ))}

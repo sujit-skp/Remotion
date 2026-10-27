@@ -150,7 +150,7 @@ export function TikTokPanel({ video, story, previous, onClose }: { video: Video;
   return (
     <div className="fixed inset-0 z-50 flex justify-end">
       <div className="animate-fade-in absolute inset-0 bg-navy/55 backdrop-blur-[3px] dark:bg-black/60" onClick={onClose} />
-      <div className="animate-slide-in relative flex h-full w-[min(1080px,100vw)] flex-col bg-canvas shadow-drawer">
+      <div className="animate-slide-in relative flex h-full overflow-hidden rounded-l-[32px] w-[min(1080px,100vw)] flex-col bg-canvas shadow-drawer">
         <div className={cn('flex items-center gap-4 px-7 py-4 text-white', TT_BG)}>
           <span className="grid size-10 place-items-center rounded-xl bg-white text-[#111827]">
             <TikTokIcon className="size-6" />

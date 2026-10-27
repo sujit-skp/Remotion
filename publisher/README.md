@@ -10,7 +10,7 @@ A local video publishing platform. It lists every rendered video in your library
 ## Status
 | Phase | What | State |
 |---|---|---|
-| 1 | Foundation, design system (coral / navy / slate, IBM Plex), library scan + watch, YouTube review panel, "+ Add" (video with metadata from anywhere, library folders anywhere), settings | built; user wants more changes before phase 2 |
+| 1 | Foundation, design system (coral / navy / slate, IBM Plex; claymorphism look since 2026-10-27), library scan + watch, YouTube review panel, "+ Add" (video with metadata from anywhere, library folders anywhere), settings | built; user wants more changes before phase 2 |
 | 2 | Google sign-in, connect several channels, encrypted token storage (DPAPI master key + AES-GCM) | done; Cucu Adventures connected 2026-10-04 |
 | 3 | Upload engine (`server/uploads/engine.ts`): queue in SQLite, resumable 8 MB chunks with retry and auto-resume after restart; always private (optional publishAt schedule); thumbnail, captions, playlist; processing status; quota estimate; Uploads page | built and tested against a fake YouTube (drop + resume); first real upload pending |
 | 4 | Visibility and scheduling, upload history, processing status | |
@@ -25,7 +25,7 @@ YouTube rules to keep in mind: an API project that hasn't passed YouTube's API a
 ## Layout
 - `server/` (TypeScript, run directly by Node 24): `index.ts` routes, `library/` scan, watch, ffprobe + posters, package parser; `settings.ts`, `files.ts` (file tokens, streaming with range requests, Explorer, folder picker), `db.ts` (SQLite via `node:sqlite`).
 - `shared/`: types and YouTube rules, used by both server and UI, so checks always match.
-- `web/`: React + Tailwind UI. `components/ui.tsx` is the component kit and `styles.css` holds the design tokens (light and dark).
+- `web/`: React + Tailwind UI. `components/ui.tsx` is the component kit and `styles.css` holds the design tokens (light and dark), including the clay shadows (`shadow-card`, `shadow-clay-sm`, `shadow-clay-btn`, `shadow-clay-press`, `shadow-clay-inset`); `bg-sunken` wells get the pressed-in shadow automatically.
 - `server/importer.ts`: "Add a video" — files a video from anywhere into a library folder as `<story>/renders/(shorts/)<file>` (hard link on the same drive, else copy), writes or copies its Package.md and copies thumbnails.
 - `data/` (git-ignored): `settings.json` (library folders anywhere on the computer, their defaults, and `inbox` = where new videos go), `publisher.db` (probe cache), `posters/`.
 - `PACKAGE-FORMAT.md`: the headings `Package.md` must use.

@@ -40,6 +40,8 @@ export const api = {
 };
 
 export const fileUrl = (token: string) => `/api/file/${token}`;
+/** A small (≤ 640 px) JPG of a library image, for cards and pickers; fileUrl for the original. */
+export const previewUrl = (token: string) => `/api/preview/${token}`;
 export const posterUrl = (videoId: string) => `/api/poster/${videoId}`;
 export const pickedUrl = (token: string) => `/api/picked/${token}`;
 

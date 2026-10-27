@@ -12,7 +12,7 @@ Include all 9 sections below inside that single Markdown file:
    - 5 high-CTR SEO titles (strictly between 50–60 characters).
    - A 3,500 to 4,500-character SEO & GEO-optimized YouTube description (with narrative hook, chapter timestamps, breakdown of the 4 lab studies, actionable steps, peer-reviewed citations, and comment question).
    - Hashtags and a 450–500 character comma-separated search tag block.
-3. **FULL PRODUCTION STORY SCRIPT (8–12 Minute Pacing / ~1,700–1,900 Spoken Words):**
+3. **FULL PRODUCTION STORY SCRIPT (15-20 Minute Pacing / ~1,700–1,900 Spoken Words):**
    - Anchored around **Ethan** and the **Pink Brain Mascot**.
    - Broken into Acts with frame-by-frame `[REMOTION SCENE XX | ComponentName.tsx]` visual directions and `[SFX_...]` cues.
    - Built around 4 real peer-reviewed psychology/neuroscience lab studies for UI Cards.
@@ -99,9 +99,9 @@ Include all 9 sections below in full detail inside that single Markdown file (DO
 
 Act as a Master YouTube Strategist, Behavioral Psychology & Dark History Researcher, and Technical Director for my animated documentary channel, Bazinga Reality.
 
-Here is the topic and blueprint for my next 41-minute mega-documentary:
-- **Title / Topic:** How Brainwashing Actually Works: Every Dark Experiment in 41 Minutes
-- **Target Runtime:** ~41 Minutes (~6,400 to 6,800 Spoken Words across 8 Chapters at 150–160 WPM + visual pauses)
+Here is the topic and blueprint for my next 40+-minute mega-documentary:
+- **Title / Topic:** How Brainwashing Actually Works: Every Dark Experiment in 40+ Minutes
+- **Target Runtime:** ~40+ Minutes (~6,400 to 6,800 Spoken Words across 8 Chapters at 150–160 WPM + visual pauses)
 - **8-Chapter Chronological Arc & Core Lab Studies:**
   1. **Chapter 1 (0:00–5:00 | Era Badge: `1904 & 1920`):** *The Conditioning Switch* — Ivan Pavlov’s Classical Conditioning Lab & John B. Watson’s "Little Albert" Experiment (Johns Hopkins, 1920: wiring a 9-month-old baby to fear a white rat in 7 days).
   2. **Chapter 2 (5:00–10:30 | Era Badge: `1950–1953`):** *The Birth of "Brainwashing" (Xǐnǎo)* — Korean War POW Camps & Edward Hunter (1950): how Chinese camps rewired American soldiers without physical torture using "struggle sessions," sleep deprivation, and tiny micro-commitments.

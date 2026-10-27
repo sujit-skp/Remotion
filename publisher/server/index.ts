@@ -15,7 +15,7 @@ import * as instagram from './auth/instagram.ts';
 import * as facebook from './auth/facebook.ts';
 import * as tiktok from './auth/tiktok.ts';
 import { library } from './library/service.ts';
-import { poster, probe } from './library/probe.ts';
+import { imagePreview, poster, probe } from './library/probe.ts';
 import { pathOf, pickFiles, pickFolder, picked, reveal, sendFile, tokenOf, type PickKind } from './files.ts';
 import { addThumbnail, importVideo } from './importer.ts';
 import { loadSettings, saveSettings } from './settings.ts';
@@ -67,6 +67,13 @@ app.get<{ Params: { id: string } }>('/api/poster/:id', async (req, reply) => {
   if (!video) return reply.code(404).send({ error: 'Unknown video' });
   const out = await poster(video.file.path, video.file.size, video.modified, video.probe?.duration || 0);
   if (!out) return reply.code(404).send({ error: 'No frame' });
+  reply.header('Cache-Control', 'max-age=86400');
+  return sendFile(req, reply, out);
+});
+
+app.get<{ Params: { token: string } }>('/api/preview/:token', async (req, reply) => {
+  const out = await imagePreview(pathOf(req.params.token, library.roots()));
+  if (!out) return reply.code(404).send({ error: 'No preview' });
   reply.header('Cache-Control', 'max-age=86400');
   return sendFile(req, reply, out);
 });

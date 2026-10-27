@@ -6,7 +6,9 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /* Design tokens. Palette: coral #DB8084, navy #23314A, slate #8FA1B1.
-   Components only use these names (bg-surface, text-muted, bg-coral…), never raw colours. */
+   Components only use these names (bg-surface, text-muted, bg-coral…), never raw colours.
+   Look: claymorphism — soft pastel surfaces, big radii, puffy shadows (a soft drop plus an inner
+   highlight on top and an inner shade at the bottom); wells (bg-sunken, inputs) are pressed in. */
 @theme {
   --font-sans: 'IBM Plex Sans Variable', 'Segoe UI', system-ui, sans-serif;
   --font-mono: 'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace;
@@ -44,10 +46,25 @@
   --color-side: var(--side);
   --color-side-2: var(--side-2);
   --color-side-line: var(--side-line);
+  --color-field: var(--field);
 
-  --shadow-card: 0 1px 2px rgb(35 49 74 / 0.06), 0 1px 1px rgb(35 49 74 / 0.03);
-  --shadow-pop: 0 2px 4px rgb(35 49 74 / 0.08), 0 12px 32px -8px rgb(35 49 74 / 0.28);
-  --shadow-drawer: -24px 0 70px -12px rgb(15 22 36 / 0.45);
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1.125rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+
+  /* clay shadows; the values switch with the theme below */
+  --shadow-card: var(--clay-card);
+  --shadow-pop: var(--clay-pop);
+  --shadow-sm: var(--clay-btn);
+  --shadow-drawer: var(--clay-drawer);
+  --shadow-clay-sm: var(--clay-sm);
+  --shadow-clay-btn: var(--clay-btn);
+  --shadow-clay-press: var(--clay-press);
+  --shadow-clay-inset: var(--clay-inset);
+  --shadow-clay-side: var(--clay-side);
 
   --animate-fade-in: fade-in 0.18s ease-out;
   --animate-slide-in: slide-in 0.3s cubic-bezier(0.22, 1, 0.36, 1);
@@ -61,12 +78,13 @@
 @keyframes toast-in { from { transform: translateY(12px); opacity: 0; } }
 
 :root {
-  --canvas: #f3f5f8;
-  --surface: #ffffff;
-  --raised: #ffffff;
-  --sunken: #edf0f4;
-  --line: #e0e5ec;
-  --line-strong: #c9d2dd;
+  --canvas: #e9edf4;
+  --surface: #f8fafd;
+  --raised: #fbfcfe;
+  --sunken: #e4e9f1;
+  --field: #edf1f7;
+  --line: #dfe5ee;
+  --line-strong: #c6d0dc;
   --fg: #1b2639;
   --muted: #4f5d70;
   --faint: #738396;
@@ -88,16 +106,28 @@
   --side: #23314a;
   --side-2: #2b3b58;
   --side-line: #34466a;
+
+  --clay-card: 0 18px 36px -16px rgb(35 49 74 / 0.26), 0 4px 10px -4px rgb(35 49 74 / 0.08), inset 0 -5px 10px rgb(35 49 74 / 0.06), inset 0 4px 8px rgb(255 255 255 / 0.95);
+  --clay-sm: 0 6px 12px -6px rgb(35 49 74 / 0.32), inset 0 -3px 0 rgb(35 49 74 / 0.06), inset 0 2px 0 rgb(255 255 255 / 0.95);
+  --clay-btn: 0 6px 12px -6px rgb(35 49 74 / 0.5), inset 0 -3px 0 rgb(0 0 0 / 0.14), inset 0 2px 0 rgb(255 255 255 / 0.3);
+  --clay-press: inset 0 3px 6px rgb(0 0 0 / 0.18), inset 0 -1px 2px rgb(255 255 255 / 0.3);
+  --clay-inset: inset 0 3px 6px rgb(35 49 74 / 0.11), inset 0 -2px 4px rgb(255 255 255 / 0.85);
+  --clay-pop: 0 30px 60px -20px rgb(35 49 74 / 0.4), 0 8px 18px -8px rgb(35 49 74 / 0.14), inset 0 -5px 10px rgb(35 49 74 / 0.06), inset 0 4px 8px rgb(255 255 255 / 0.95);
+  --clay-drawer: -30px 0 70px -20px rgb(15 22 36 / 0.45), inset 4px 0 8px rgb(255 255 255 / 0.7);
+  --clay-side: 0 24px 48px -18px rgb(35 49 74 / 0.6), inset 0 -6px 14px rgb(0 0 0 / 0.25), inset 0 4px 10px rgb(255 255 255 / 0.1);
+  --blob-a: rgb(219 128 132 / 0.2);
+  --blob-b: rgb(143 161 177 / 0.28);
   color-scheme: light;
 }
 
 .dark {
-  --canvas: #0f1624;
-  --surface: #151f31;
-  --raised: #1a263b;
-  --sunken: #111a2a;
-  --line: #233148;
-  --line-strong: #32435f;
+  --canvas: #111a2b;
+  --surface: #1a2539;
+  --raised: #1f2b41;
+  --sunken: #131c2d;
+  --field: #141e30;
+  --line: #26344c;
+  --line-strong: #34466a;
   --fg: #e8edf4;
   --muted: #a3b1c1;
   --faint: #74859a;
@@ -119,16 +149,51 @@
   --side: #0b111c;
   --side-2: #152034;
   --side-line: #1e2a40;
+
+  --clay-card: 0 18px 36px -16px rgb(0 0 0 / 0.6), 0 4px 10px -4px rgb(0 0 0 / 0.3), inset 0 -5px 10px rgb(0 0 0 / 0.25), inset 0 3px 7px rgb(255 255 255 / 0.06);
+  --clay-sm: 0 6px 12px -6px rgb(0 0 0 / 0.65), inset 0 -3px 0 rgb(0 0 0 / 0.22), inset 0 2px 0 rgb(255 255 255 / 0.06);
+  --clay-btn: 0 6px 12px -6px rgb(0 0 0 / 0.7), inset 0 -3px 0 rgb(0 0 0 / 0.2), inset 0 2px 0 rgb(255 255 255 / 0.2);
+  --clay-press: inset 0 3px 6px rgb(0 0 0 / 0.35), inset 0 -1px 2px rgb(255 255 255 / 0.06);
+  --clay-inset: inset 0 3px 7px rgb(0 0 0 / 0.4), inset 0 -2px 4px rgb(255 255 255 / 0.04);
+  --clay-pop: 0 30px 60px -20px rgb(0 0 0 / 0.75), inset 0 -5px 10px rgb(0 0 0 / 0.25), inset 0 3px 7px rgb(255 255 255 / 0.07);
+  --clay-drawer: -30px 0 70px -20px rgb(0 0 0 / 0.7), inset 3px 0 8px rgb(255 255 255 / 0.04);
+  --clay-side: 0 24px 48px -18px rgb(0 0 0 / 0.8), inset 0 -6px 14px rgb(0 0 0 / 0.35), inset 0 3px 8px rgb(255 255 255 / 0.06);
+  --blob-a: rgb(219 128 132 / 0.1);
+  --blob-b: rgb(143 161 177 / 0.1);
   color-scheme: dark;
 }
 
 html, body, #root { height: 100%; }
 body {
   @apply bg-canvas font-sans text-fg antialiased;
+
   font-size: 14px;
   letter-spacing: -0.003em;
+}
+/* The soft pastel glow sits on its own fixed, composited layer, so scrolling never repaints it
+   (background-attachment: fixed repainted the whole page on every scroll frame). */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  will-change: transform;
+  background-image: radial-gradient(60rem 36rem at 88% -8%, var(--blob-a), transparent 65%), radial-gradient(52rem 40rem at 18% 112%, var(--blob-b), transparent 65%);
 }
 ::selection { background: color-mix(in srgb, var(--color-coral) 35%, transparent); }
 * { scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
 :focus { outline: none; }
 :focus-visible { outline: 2px solid var(--color-coral); outline-offset: 2px; }
+
+/* Clay wells: anything on the sunken colour reads as pressed into the surface.
+   In the components layer, so an explicit shadow-* utility still wins. */
+@layer base {
+  /* Tailwind's reset gives buttons the arrow cursor; anything clickable shows the hand */
+  button:not(:disabled), [role='button']:not([aria-disabled='true']), [role='switch'], select, summary, label:has(input[type='checkbox']), input[type='checkbox'], input[type='radio'], input[type='range'] { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+}
+
+@layer components {
+  [class~='bg-sunken'] { box-shadow: var(--clay-inset); }
+}
