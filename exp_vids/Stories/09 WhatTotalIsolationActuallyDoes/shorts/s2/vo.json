@@ -1,0 +1,471 @@
+{
+ "engine": "azure",
+ "text": "[urgent] You get paid twenty dollars a day to do nothing, and you still quit in three days. Why? And why does your brain start seeing squirrels before you go?\n[calm wonder] In the 1950s, at McGill University, students lay in a room built to be boring. Frosted goggles. Cardboard tubes on their arms.\n[tense curiosity] Then they started seeing things. Dots. Lines. Then a parade of squirrels, with sacks over their shoulders.\n[thoughtful reflection] Starve your brain of input, and it makes up its own show.\n[excited] Follow Bazinga Reality on Instagram, and subscribe on YouTube for the full story.",
+ "words": [
+  {
+   "word": "You",
+   "start": 0.027,
+   "end": 0.138
+  },
+  {
+   "word": "get",
+   "start": 0.138,
+   "end": 0.249
+  },
+  {
+   "word": "paid",
+   "start": 0.249,
+   "end": 0.471
+  },
+  {
+   "word": "twenty",
+   "start": 0.472,
+   "end": 0.768
+  },
+  {
+   "word": "dollars",
+   "start": 0.768,
+   "end": 1.064
+  },
+  {
+   "word": "a",
+   "start": 1.064,
+   "end": 1.175
+  },
+  {
+   "word": "day",
+   "start": 1.175,
+   "end": 1.397
+  },
+  {
+   "word": "to",
+   "start": 1.398,
+   "end": 1.472
+  },
+  {
+   "word": "do",
+   "start": 1.472,
+   "end": 1.6199999999999999
+  },
+  {
+   "word": "nothing,",
+   "start": 1.62,
+   "end": 2.2110000000000003
+  },
+  {
+   "word": "and",
+   "start": 2.249,
+   "end": 2.435
+  },
+  {
+   "word": "you",
+   "start": 2.435,
+   "end": 2.5460000000000003
+  },
+  {
+   "word": "still",
+   "start": 2.546,
+   "end": 2.8049999999999997
+  },
+  {
+   "word": "quit",
+   "start": 2.805,
+   "end": 3.1
+  },
+  {
+   "word": "in",
+   "start": 3.1,
+   "end": 3.249
+  },
+  {
+   "word": "three",
+   "start": 3.249,
+   "end": 3.507
+  },
+  {
+   "word": "days.",
+   "start": 3.508,
+   "end": 3.953
+  },
+  {
+   "word": "Why?",
+   "start": 4.324,
+   "end": 4.952999999999999
+  },
+  {
+   "word": "And",
+   "start": 5.212,
+   "end": 5.434
+  },
+  {
+   "word": "why",
+   "start": 5.435,
+   "end": 5.582999999999999
+  },
+  {
+   "word": "does",
+   "start": 5.583,
+   "end": 5.731
+  },
+  {
+   "word": "your",
+   "start": 5.731,
+   "end": 5.9159999999999995
+  },
+  {
+   "word": "brain",
+   "start": 5.916,
+   "end": 6.212000000000001
+  },
+  {
+   "word": "start",
+   "start": 6.212,
+   "end": 6.471
+  },
+  {
+   "word": "seeing",
+   "start": 6.472,
+   "end": 6.768000000000001
+  },
+  {
+   "word": "squirrels",
+   "start": 6.768,
+   "end": 7.212
+  },
+  {
+   "word": "before",
+   "start": 7.212,
+   "end": 7.47
+  },
+  {
+   "word": "you",
+   "start": 7.471,
+   "end": 7.582
+  },
+  {
+   "word": "go?",
+   "start": 7.582,
+   "end": 7.989
+  },
+  {
+   "word": "In",
+   "start": 8.66,
+   "end": 8.748
+  },
+  {
+   "word": "the",
+   "start": 8.749,
+   "end": 8.882000000000001
+  },
+  {
+   "word": "1950s,",
+   "start": 8.882,
+   "end": 9.993
+  },
+  {
+   "word": "at",
+   "start": 9.993,
+   "end": 10.17
+  },
+  {
+   "word": "McGill",
+   "start": 10.171,
+   "end": 10.568999999999999
+  },
+  {
+   "word": "University,",
+   "start": 10.57,
+   "end": 11.503
+  },
+  {
+   "word": "students",
+   "start": 11.503,
+   "end": 12.036
+  },
+  {
+   "word": "lay",
+   "start": 12.037,
+   "end": 12.260000000000002
+  },
+  {
+   "word": "in",
+   "start": 12.26,
+   "end": 12.347999999999999
+  },
+  {
+   "word": "a",
+   "start": 12.349,
+   "end": 12.437
+  },
+  {
+   "word": "room",
+   "start": 12.438,
+   "end": 12.793000000000001
+  },
+  {
+   "word": "built",
+   "start": 12.793,
+   "end": 13.148
+  },
+  {
+   "word": "to",
+   "start": 13.149,
+   "end": 13.282
+  },
+  {
+   "word": "be",
+   "start": 13.282,
+   "end": 13.504
+  },
+  {
+   "word": "boring.",
+   "start": 13.504,
+   "end": 14.347999999999999
+  },
+  {
+   "word": "Frosted",
+   "start": 14.393,
+   "end": 14.926
+  },
+  {
+   "word": "goggles.",
+   "start": 14.927,
+   "end": 15.727
+  },
+  {
+   "word": "Cardboard",
+   "start": 15.949,
+   "end": 16.571
+  },
+  {
+   "word": "tubes",
+   "start": 16.571,
+   "end": 16.926000000000002
+  },
+  {
+   "word": "on",
+   "start": 16.927,
+   "end": 17.015
+  },
+  {
+   "word": "their",
+   "start": 17.016,
+   "end": 17.237
+  },
+  {
+   "word": "arms.",
+   "start": 17.237,
+   "end": 17.86
+  },
+  {
+   "word": "Then",
+   "start": 18.392,
+   "end": 18.741
+  },
+  {
+   "word": "they",
+   "start": 18.741,
+   "end": 18.974
+  },
+  {
+   "word": "started",
+   "start": 18.974,
+   "end": 19.362000000000002
+  },
+  {
+   "word": "seeing",
+   "start": 19.363,
+   "end": 19.634
+  },
+  {
+   "word": "things.",
+   "start": 19.635,
+   "end": 20.023000000000003
+  },
+  {
+   "word": "Dots.",
+   "start": 20.138,
+   "end": 20.799000000000003
+  },
+  {
+   "word": "Lines.",
+   "start": 21.032,
+   "end": 21.732
+  },
+  {
+   "word": "Then",
+   "start": 22.002,
+   "end": 22.197
+  },
+  {
+   "word": "a",
+   "start": 22.198,
+   "end": 22.275000000000002
+  },
+  {
+   "word": "parade",
+   "start": 22.275,
+   "end": 22.584999999999997
+  },
+  {
+   "word": "of",
+   "start": 22.586,
+   "end": 22.663
+  },
+  {
+   "word": "squirrels,",
+   "start": 22.664,
+   "end": 23.285
+  },
+  {
+   "word": "with",
+   "start": 23.324,
+   "end": 23.557000000000002
+  },
+  {
+   "word": "sacks",
+   "start": 23.557,
+   "end": 23.945
+  },
+  {
+   "word": "over",
+   "start": 23.945,
+   "end": 24.1
+  },
+  {
+   "word": "their",
+   "start": 24.101,
+   "end": 24.294999999999998
+  },
+  {
+   "word": "shoulders.",
+   "start": 24.295,
+   "end": 24.955000000000002
+  },
+  {
+   "word": "Starve",
+   "start": 25.297,
+   "end": 25.862000000000002
+  },
+  {
+   "word": "your",
+   "start": 25.862,
+   "end": 26.034999999999997
+  },
+  {
+   "word": "brain",
+   "start": 26.036,
+   "end": 26.296000000000003
+  },
+  {
+   "word": "of",
+   "start": 26.297,
+   "end": 26.383
+  },
+  {
+   "word": "input,",
+   "start": 26.384,
+   "end": 26.992
+  },
+  {
+   "word": "and",
+   "start": 27.08,
+   "end": 27.252999999999997
+  },
+  {
+   "word": "it",
+   "start": 27.254,
+   "end": 27.297
+  },
+  {
+   "word": "makes",
+   "start": 27.297,
+   "end": 27.601
+  },
+  {
+   "word": "up",
+   "start": 27.601,
+   "end": 27.730999999999998
+  },
+  {
+   "word": "its",
+   "start": 27.732,
+   "end": 27.904
+  },
+  {
+   "word": "own",
+   "start": 27.905,
+   "end": 28.080000000000002
+  },
+  {
+   "word": "show.",
+   "start": 28.08,
+   "end": 28.732
+  },
+  {
+   "word": "Follow",
+   "start": 29.165,
+   "end": 29.497999999999998
+  },
+  {
+   "word": "Bazinga",
+   "start": 29.499,
+   "end": 29.869
+  },
+  {
+   "word": "Reality",
+   "start": 29.869,
+   "end": 30.313
+  },
+  {
+   "word": "on",
+   "start": 30.314,
+   "end": 30.462
+  },
+  {
+   "word": "Instagram,",
+   "start": 30.462,
+   "end": 31.054
+  },
+  {
+   "word": "and",
+   "start": 31.091,
+   "end": 31.238
+  },
+  {
+   "word": "subscribe",
+   "start": 31.239,
+   "end": 31.646
+  },
+  {
+   "word": "on",
+   "start": 31.646,
+   "end": 31.795
+  },
+  {
+   "word": "YouTube",
+   "start": 31.795,
+   "end": 32.127
+  },
+  {
+   "word": "for",
+   "start": 32.127,
+   "end": 32.239000000000004
+  },
+  {
+   "word": "the",
+   "start": 32.239,
+   "end": 32.349999999999994
+  },
+  {
+   "word": "full",
+   "start": 32.351,
+   "end": 32.535
+  },
+  {
+   "word": "story.",
+   "start": 32.535,
+   "end": 33.090999999999994
+  }
+ ]
+}

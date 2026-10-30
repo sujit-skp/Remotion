@@ -1,0 +1,396 @@
+{
+ "engine": "azure",
+ "text": "[urgent] You spend two months in a cave, lose twenty-five days, and your brain never tells you. Why? And what else does isolation steal from you?\n[calm wonder] In 1962, Michel Siffre lived alone on a glacier, deep under a mountain. No clock. No sunlight.\n[tense curiosity] Then the phone rang. It's over.\n[quiet intensity] He was sure it was August twentieth. But it was September fourteenth.\n[thoughtful reflection] His brain had lost twenty-five days.\n[excited] Follow Bazinga Reality on Instagram, and subscribe on YouTube for the full story.",
+ "words": [
+  {
+   "word": "You",
+   "start": 0.027,
+   "end": 0.138
+  },
+  {
+   "word": "spend",
+   "start": 0.138,
+   "end": 0.36
+  },
+  {
+   "word": "two",
+   "start": 0.361,
+   "end": 0.546
+  },
+  {
+   "word": "months",
+   "start": 0.546,
+   "end": 0.805
+  },
+  {
+   "word": "in",
+   "start": 0.805,
+   "end": 0.879
+  },
+  {
+   "word": "a",
+   "start": 0.879,
+   "end": 0.953
+  },
+  {
+   "word": "cave,",
+   "start": 0.953,
+   "end": 1.471
+  },
+  {
+   "word": "lose",
+   "start": 1.509,
+   "end": 1.7679999999999998
+  },
+  {
+   "word": "twenty-five",
+   "start": 1.768,
+   "end": 2.285
+  },
+  {
+   "word": "days,",
+   "start": 2.286,
+   "end": 2.73
+  },
+  {
+   "word": "and",
+   "start": 2.879,
+   "end": 2.99
+  },
+  {
+   "word": "your",
+   "start": 2.99,
+   "end": 3.137
+  },
+  {
+   "word": "brain",
+   "start": 3.137,
+   "end": 3.434
+  },
+  {
+   "word": "never",
+   "start": 3.435,
+   "end": 3.693
+  },
+  {
+   "word": "tells",
+   "start": 3.693,
+   "end": 3.9530000000000003
+  },
+  {
+   "word": "you.",
+   "start": 3.953,
+   "end": 4.212
+  },
+  {
+   "word": "Why?",
+   "start": 4.731,
+   "end": 5.212
+  },
+  {
+   "word": "And",
+   "start": 5.62,
+   "end": 5.805
+  },
+  {
+   "word": "what",
+   "start": 5.805,
+   "end": 5.952999999999999
+  },
+  {
+   "word": "else",
+   "start": 5.953,
+   "end": 6.175000000000001
+  },
+  {
+   "word": "does",
+   "start": 6.175,
+   "end": 6.3229999999999995
+  },
+  {
+   "word": "isolation",
+   "start": 6.324,
+   "end": 6.99
+  },
+  {
+   "word": "steal",
+   "start": 6.99,
+   "end": 7.36
+  },
+  {
+   "word": "from",
+   "start": 7.361,
+   "end": 7.582
+  },
+  {
+   "word": "you?",
+   "start": 7.582,
+   "end": 7.731
+  },
+  {
+   "word": "In 1962,",
+   "start": 8.475,
+   "end": 10.03
+  },
+  {
+   "word": "Michel",
+   "start": 10.075,
+   "end": 10.519
+  },
+  {
+   "word": "Siffre",
+   "start": 10.519,
+   "end": 11.096
+  },
+  {
+   "word": "lived",
+   "start": 11.097,
+   "end": 11.407
+  },
+  {
+   "word": "alone",
+   "start": 11.407,
+   "end": 11.763
+  },
+  {
+   "word": "on",
+   "start": 11.764,
+   "end": 11.895999999999999
+  },
+  {
+   "word": "a",
+   "start": 11.896,
+   "end": 11.984
+  },
+  {
+   "word": "glacier,",
+   "start": 11.985,
+   "end": 12.697
+  },
+  {
+   "word": "deep",
+   "start": 12.831,
+   "end": 13.186
+  },
+  {
+   "word": "under",
+   "start": 13.186,
+   "end": 13.452
+  },
+  {
+   "word": "a",
+   "start": 13.453,
+   "end": 13.540999999999999
+  },
+  {
+   "word": "mountain.",
+   "start": 13.542,
+   "end": 14.119
+  },
+  {
+   "word": "No",
+   "start": 14.786,
+   "end": 15.052
+  },
+  {
+   "word": "clock.",
+   "start": 15.053,
+   "end": 15.986
+  },
+  {
+   "word": "No",
+   "start": 16.031,
+   "end": 16.296999999999997
+  },
+  {
+   "word": "sunlight.",
+   "start": 16.297,
+   "end": 16.963
+  },
+  {
+   "word": "Then",
+   "start": 17.522,
+   "end": 17.677
+  },
+  {
+   "word": "the",
+   "start": 17.677,
+   "end": 17.793
+  },
+  {
+   "word": "phone",
+   "start": 17.793,
+   "end": 18.064
+  },
+  {
+   "word": "rang.",
+   "start": 18.065,
+   "end": 18.453000000000003
+  },
+  {
+   "word": "It's",
+   "start": 18.764,
+   "end": 18.997
+  },
+  {
+   "word": "over.",
+   "start": 18.997,
+   "end": 19.424
+  },
+  {
+   "word": "He",
+   "start": 19.776,
+   "end": 19.862
+  },
+  {
+   "word": "was",
+   "start": 19.863,
+   "end": 20.035999999999998
+  },
+  {
+   "word": "sure",
+   "start": 20.037,
+   "end": 20.384
+  },
+  {
+   "word": "it",
+   "start": 20.385,
+   "end": 20.471
+  },
+  {
+   "word": "was",
+   "start": 20.472,
+   "end": 20.602
+  },
+  {
+   "word": "August",
+   "start": 20.602,
+   "end": 20.949
+  },
+  {
+   "word": "twentieth.",
+   "start": 20.95,
+   "end": 21.732
+  },
+  {
+   "word": "But",
+   "start": 21.907,
+   "end": 22.124
+  },
+  {
+   "word": "it",
+   "start": 22.124,
+   "end": 22.209999999999997
+  },
+  {
+   "word": "was",
+   "start": 22.211,
+   "end": 22.383
+  },
+  {
+   "word": "September",
+   "start": 22.384,
+   "end": 22.818
+  },
+  {
+   "word": "fourteenth.",
+   "start": 22.819,
+   "end": 23.558999999999997
+  },
+  {
+   "word": "His",
+   "start": 24.18,
+   "end": 24.397
+  },
+  {
+   "word": "brain",
+   "start": 24.398,
+   "end": 24.745
+  },
+  {
+   "word": "had",
+   "start": 24.746,
+   "end": 24.875999999999998
+  },
+  {
+   "word": "lost",
+   "start": 24.876,
+   "end": 25.18
+  },
+  {
+   "word": "twenty-five",
+   "start": 25.18,
+   "end": 25.919
+  },
+  {
+   "word": "days.",
+   "start": 25.92,
+   "end": 26.484
+  },
+  {
+   "word": "Follow",
+   "start": 27.202,
+   "end": 27.461000000000002
+  },
+  {
+   "word": "Bazinga",
+   "start": 27.461,
+   "end": 27.831
+  },
+  {
+   "word": "Reality",
+   "start": 27.831,
+   "end": 28.312
+  },
+  {
+   "word": "on",
+   "start": 28.313,
+   "end": 28.424
+  },
+  {
+   "word": "Instagram,",
+   "start": 28.424,
+   "end": 29.089
+  },
+  {
+   "word": "and",
+   "start": 29.164,
+   "end": 29.313000000000002
+  },
+  {
+   "word": "subscribe",
+   "start": 29.313,
+   "end": 29.794
+  },
+  {
+   "word": "on",
+   "start": 29.794,
+   "end": 29.905
+  },
+  {
+   "word": "YouTube",
+   "start": 29.905,
+   "end": 30.312
+  },
+  {
+   "word": "for",
+   "start": 30.313,
+   "end": 30.423
+  },
+  {
+   "word": "the",
+   "start": 30.423,
+   "end": 30.534
+  },
+  {
+   "word": "full",
+   "start": 30.534,
+   "end": 30.72
+  },
+  {
+   "word": "story.",
+   "start": 30.72,
+   "end": 31.311999999999998
+  }
+ ]
+}

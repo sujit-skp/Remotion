@@ -1,0 +1,479 @@
+{
+"duration": 39.793,
+"words": [
+{
+"i": 0,
+"word": "You",
+"start": 0.177,
+"end": 0.325
+},
+{
+"i": 1,
+"word": "get",
+"start": 0.325,
+"end": 0.436
+},
+{
+"i": 2,
+"word": "one",
+"start": 0.437,
+"end": 0.622
+},
+{
+"i": 3,
+"word": "compliment,",
+"start": 0.622,
+"end": 1.14
+},
+{
+"i": 4,
+"word": "and",
+"start": 1.177,
+"end": 1.288
+},
+{
+"i": 5,
+"word": "your",
+"start": 1.288,
+"end": 1.436
+},
+{
+"i": 6,
+"word": "brain",
+"start": 1.437,
+"end": 1.622
+},
+{
+"i": 7,
+"word": "freezes.",
+"start": 1.622,
+"end": 2.214
+},
+{
+"i": 8,
+"word": "Why?",
+"start": 2.982,
+"end": 3.574
+},
+{
+"i": 9,
+"word": "And",
+"start": 4.295,
+"end": 4.443
+},
+{
+"i": 10,
+"word": "how",
+"start": 4.443,
+"end": 4.629
+},
+{
+"i": 11,
+"word": "do",
+"start": 4.629,
+"end": 4.703
+},
+{
+"i": 12,
+"word": "you",
+"start": 4.703,
+"end": 4.814
+},
+{
+"i": 13,
+"word": "stop",
+"start": 4.814,
+"end": 5.184
+},
+{
+"i": 14,
+"word": "it",
+"start": 5.185,
+"end": 5.296
+},
+{
+"i": 15,
+"word": "before",
+"start": 5.296,
+"end": 5.666
+},
+{
+"i": 16,
+"word": "you",
+"start": 5.666,
+"end": 5.74
+},
+{
+"i": 17,
+"word": "lose",
+"start": 5.74,
+"end": 5.888
+},
+{
+"i": 18,
+"word": "the",
+"start": 5.888,
+"end": 5.999
+},
+{
+"i": 19,
+"word": "moment?",
+"start": 6.0,
+"end": 6.37
+},
+{
+"i": 20,
+"word": "Psychologists",
+"start": 7.39,
+"end": 8.216
+},
+{
+"i": 21,
+"word": "call",
+"start": 8.217,
+"end": 8.477
+},
+{
+"i": 22,
+"word": "it",
+"start": 8.477,
+"end": 8.781
+},
+{
+"i": 23,
+"word": "fear",
+"start": 8.782,
+"end": 9.259
+},
+{
+"i": 24,
+"word": "of",
+"start": 9.259,
+"end": 9.434
+},
+{
+"i": 25,
+"word": "positive",
+"start": 9.434,
+"end": 9.955
+},
+{
+"i": 26,
+"word": "evaluation.",
+"start": 9.956,
+"end": 10.912
+},
+{
+"i": 27,
+"word": "Praise",
+"start": 11.877,
+"end": 12.485
+},
+{
+"i": 28,
+"word": "feels",
+"start": 12.486,
+"end": 12.79
+},
+{
+"i": 29,
+"word": "like",
+"start": 12.79,
+"end": 12.963
+},
+{
+"i": 30,
+"word": "a",
+"start": 12.964,
+"end": 13.05
+},
+{
+"i": 31,
+"word": "bill.",
+"start": 13.051,
+"end": 13.703
+},
+{
+"i": 32,
+"word": "Try",
+"start": 15.522,
+"end": 15.813
+},
+{
+"i": 33,
+"word": "this.",
+"start": 15.814,
+"end": 16.522
+},
+{
+"i": 34,
+"word": "Pause",
+"start": 17.156,
+"end": 17.531
+},
+{
+"i": 35,
+"word": "two",
+"start": 17.531,
+"end": 17.697
+},
+{
+"i": 36,
+"word": "seconds,",
+"start": 17.697,
+"end": 18.363
+},
+{
+"i": 37,
+"word": "breathe,",
+"start": 18.53,
+"end": 19.488
+},
+{
+"i": 38,
+"word": "then",
+"start": 20.022,
+"end": 20.188
+},
+{
+"i": 39,
+"word": "just",
+"start": 20.189,
+"end": 20.439
+},
+{
+"i": 40,
+"word": "say",
+"start": 20.439,
+"end": 20.605
+},
+{
+"i": 41,
+"word": "thank",
+"start": 20.606,
+"end": 20.939
+},
+{
+"i": 42,
+"word": "you.",
+"start": 20.939,
+"end": 21.314
+},
+{
+"i": 43,
+"word": "Want",
+"start": 22.005,
+"end": 22.227
+},
+{
+"i": 44,
+"word": "to",
+"start": 22.227,
+"end": 22.271
+},
+{
+"i": 45,
+"word": "understand",
+"start": 22.272,
+"end": 22.894
+},
+{
+"i": 46,
+"word": "why",
+"start": 22.894,
+"end": 23.16
+},
+{
+"i": 47,
+"word": "your",
+"start": 23.16,
+"end": 23.337
+},
+{
+"i": 48,
+"word": "brain",
+"start": 23.338,
+"end": 23.649
+},
+{
+"i": 49,
+"word": "does",
+"start": 23.649,
+"end": 23.826
+},
+{
+"i": 50,
+"word": "things",
+"start": 23.827,
+"end": 24.138
+},
+{
+"i": 51,
+"word": "like",
+"start": 24.138,
+"end": 24.315
+},
+{
+"i": 52,
+"word": "this?",
+"start": 24.316,
+"end": 24.893
+},
+{
+"i": 53,
+"word": "Follow",
+"start": 25.898,
+"end": 26.231
+},
+{
+"i": 54,
+"word": "Bazinga",
+"start": 26.231,
+"end": 26.601
+},
+{
+"i": 55,
+"word": "Reality,",
+"start": 26.601,
+"end": 27.304
+},
+{
+"i": 56,
+"word": "for",
+"start": 27.305,
+"end": 27.527
+},
+{
+"i": 57,
+"word": "real",
+"start": 27.527,
+"end": 27.859
+},
+{
+"i": 58,
+"word": "science",
+"start": 27.86,
+"end": 28.341
+},
+{
+"i": 59,
+"word": "and",
+"start": 28.341,
+"end": 28.49
+},
+{
+"i": 60,
+"word": "ridiculous",
+"start": 28.49,
+"end": 29.118
+},
+{
+"i": 61,
+"word": "drawings.",
+"start": 29.119,
+"end": 29.712
+},
+{
+"i": 62,
+"word": "And",
+"start": 30.678,
+"end": 30.844
+},
+{
+"i": 63,
+"word": "subscribe",
+"start": 30.845,
+"end": 31.345
+},
+{
+"i": 64,
+"word": "to",
+"start": 31.345,
+"end": 31.428
+},
+{
+"i": 65,
+"word": "our",
+"start": 31.428,
+"end": 31.594
+},
+{
+"i": 66,
+"word": "YouTube",
+"start": 31.595,
+"end": 31.928
+},
+{
+"i": 67,
+"word": "channel,",
+"start": 31.928,
+"end": 32.344
+},
+{
+"i": 68,
+"word": "for",
+"start": 32.387,
+"end": 32.553
+},
+{
+"i": 69,
+"word": "more",
+"start": 32.553,
+"end": 32.761
+},
+{
+"i": 70,
+"word": "episodes",
+"start": 32.762,
+"end": 33.469
+},
+{
+"i": 71,
+"word": "of",
+"start": 33.469,
+"end": 33.678
+},
+{
+"i": 72,
+"word": "reality.",
+"start": 33.678,
+"end": 34.468
+},
+{
+"i": 73,
+"word": "Thank",
+"start": 35.043,
+"end": 35.265
+},
+{
+"i": 74,
+"word": "you",
+"start": 35.265,
+"end": 35.442
+},
+{
+"i": 75,
+"word": "so",
+"start": 35.443,
+"end": 35.665
+},
+{
+"i": 76,
+"word": "much,",
+"start": 35.665,
+"end": 36.198
+},
+{
+"i": 77,
+"word": "for",
+"start": 36.198,
+"end": 36.464
+},
+{
+"i": 78,
+"word": "watching.",
+"start": 36.465,
+"end": 37.131
+}
+]
+}

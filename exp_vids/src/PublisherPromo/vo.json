@@ -1,0 +1,561 @@
+{
+ "engine": "azure",
+ "text": "[playful] You finished the video. Nice.\n[confident] Now upload it. To YouTube. Instagram. Facebook. TikTok.\n[wry humor] Titles, tags, thumbnails, captions. Four tabs, one long evening.\n[calm wonder] Meet Publisher.\n[warm encouragement] It finds every video you render, and keeps watching your folders for new ones.\n[confident] Each video is matched with its package: titles, description, tags and thumbnails, filled in for you.\n[playful] Check the details. Click once.\n[confident] Uploads go up in chunks, and carry on where they stopped, even after a restart.\n[warm encouragement] Line up a story's Shorts, one a day, in a single step.\n[playful] YouTube. Instagram. Facebook. TikTok. One place.\n[calm wonder] It runs on your own computer, and keeps your sign-ins encrypted.\n[confident] Publisher. You make the video. It does the rest.",
+ "words": [
+  {
+   "word": "You",
+   "start": 0.028,
+   "end": 0.14300000000000002
+  },
+  {
+   "word": "finished",
+   "start": 0.144,
+   "end": 0.45099999999999996
+  },
+  {
+   "word": "the",
+   "start": 0.451,
+   "end": 0.5660000000000001
+  },
+  {
+   "word": "video.",
+   "start": 0.567,
+   "end": 1.028
+  },
+  {
+   "word": "Nice.",
+   "start": 1.605,
+   "end": 2.105
+  },
+  {
+   "word": "Now",
+   "start": 2.781,
+   "end": 3.341
+  },
+  {
+   "word": "upload",
+   "start": 3.381,
+   "end": 3.7809999999999997
+  },
+  {
+   "word": "it.",
+   "start": 3.781,
+   "end": 4.061
+  },
+  {
+   "word": "To",
+   "start": 4.581,
+   "end": 4.78
+  },
+  {
+   "word": "YouTube.",
+   "start": 4.78,
+   "end": 5.78
+  },
+  {
+   "word": "Instagram.",
+   "start": 5.9,
+   "end": 6.981
+  },
+  {
+   "word": "Facebook.",
+   "start": 7.181,
+   "end": 8.541
+  },
+  {
+   "word": "TikTok.",
+   "start": 8.581,
+   "end": 9.221
+  },
+  {
+   "word": "Titles,",
+   "start": 9.893,
+   "end": 10.559000000000001
+  },
+  {
+   "word": "tags,",
+   "start": 10.643,
+   "end": 11.434000000000001
+  },
+  {
+   "word": "thumbnails,",
+   "start": 11.602,
+   "end": 12.435
+  },
+  {
+   "word": "captions.",
+   "start": 12.727,
+   "end": 13.517
+  },
+  {
+   "word": "Four",
+   "start": 13.977,
+   "end": 14.31
+  },
+  {
+   "word": "tabs,",
+   "start": 14.31,
+   "end": 14.976
+  },
+  {
+   "word": "one",
+   "start": 15.268,
+   "end": 15.559000000000001
+  },
+  {
+   "word": "long",
+   "start": 15.56,
+   "end": 15.851
+  },
+  {
+   "word": "evening.",
+   "start": 15.852,
+   "end": 16.352
+  },
+  {
+   "word": "Meet",
+   "start": 16.685,
+   "end": 16.996
+  },
+  {
+   "word": "Publisher.",
+   "start": 16.996,
+   "end": 17.662
+  },
+  {
+   "word": "It",
+   "start": 18.3,
+   "end": 18.466
+  },
+  {
+   "word": "finds",
+   "start": 18.467,
+   "end": 18.883
+  },
+  {
+   "word": "every",
+   "start": 18.925,
+   "end": 19.258
+  },
+  {
+   "word": "video",
+   "start": 19.258,
+   "end": 19.633
+  },
+  {
+   "word": "you",
+   "start": 19.633,
+   "end": 19.799
+  },
+  {
+   "word": "render,",
+   "start": 19.8,
+   "end": 20.383
+  },
+  {
+   "word": "and",
+   "start": 20.383,
+   "end": 20.548
+  },
+  {
+   "word": "keeps",
+   "start": 20.549,
+   "end": 20.883
+  },
+  {
+   "word": "watching",
+   "start": 20.883,
+   "end": 21.258
+  },
+  {
+   "word": "your",
+   "start": 21.258,
+   "end": 21.383
+  },
+  {
+   "word": "folders",
+   "start": 21.383,
+   "end": 21.799
+  },
+  {
+   "word": "for",
+   "start": 21.8,
+   "end": 21.966
+  },
+  {
+   "word": "new",
+   "start": 21.967,
+   "end": 22.131999999999998
+  },
+  {
+   "word": "ones.",
+   "start": 22.132,
+   "end": 22.591
+  },
+  {
+   "word": "Each",
+   "start": 23.253,
+   "end": 23.493
+  },
+  {
+   "word": "video",
+   "start": 23.493,
+   "end": 23.732999999999997
+  },
+  {
+   "word": "is",
+   "start": 23.733,
+   "end": 23.813
+  },
+  {
+   "word": "matched",
+   "start": 23.813,
+   "end": 24.333
+  },
+  {
+   "word": "with",
+   "start": 24.333,
+   "end": 24.453
+  },
+  {
+   "word": "its",
+   "start": 24.453,
+   "end": 24.613
+  },
+  {
+   "word": "package:",
+   "start": 24.613,
+   "end": 25.252
+  },
+  {
+   "word": "titles,",
+   "start": 25.292,
+   "end": 25.892000000000003
+  },
+  {
+   "word": "description,",
+   "start": 25.973,
+   "end": 26.732
+  },
+  {
+   "word": "tags",
+   "start": 26.852,
+   "end": 27.213
+  },
+  {
+   "word": "and",
+   "start": 27.213,
+   "end": 27.333000000000002
+  },
+  {
+   "word": "thumbnails,",
+   "start": 27.333,
+   "end": 27.973
+  },
+  {
+   "word": "filled",
+   "start": 28.013,
+   "end": 28.333000000000002
+  },
+  {
+   "word": "in",
+   "start": 28.333,
+   "end": 28.453
+  },
+  {
+   "word": "for",
+   "start": 28.453,
+   "end": 28.613
+  },
+  {
+   "word": "you.",
+   "start": 28.613,
+   "end": 29.012999999999998
+  },
+  {
+   "word": "Check",
+   "start": 29.602,
+   "end": 29.794
+  },
+  {
+   "word": "the",
+   "start": 29.794,
+   "end": 29.909
+  },
+  {
+   "word": "details.",
+   "start": 29.91,
+   "end": 30.525
+  },
+  {
+   "word": "Click",
+   "start": 30.756,
+   "end": 31.025
+  },
+  {
+   "word": "once.",
+   "start": 31.025,
+   "end": 31.485999999999997
+  },
+  {
+   "word": "Uploads",
+   "start": 31.919,
+   "end": 32.319
+  },
+  {
+   "word": "go",
+   "start": 32.319,
+   "end": 32.519000000000005
+  },
+  {
+   "word": "up",
+   "start": 32.519,
+   "end": 32.678999999999995
+  },
+  {
+   "word": "in",
+   "start": 32.679,
+   "end": 32.799
+  },
+  {
+   "word": "chunks,",
+   "start": 32.799,
+   "end": 33.439
+  },
+  {
+   "word": "and",
+   "start": 33.439,
+   "end": 33.639
+  },
+  {
+   "word": "carry",
+   "start": 33.639,
+   "end": 33.959
+  },
+  {
+   "word": "on",
+   "start": 33.959,
+   "end": 34.158
+  },
+  {
+   "word": "where",
+   "start": 34.158,
+   "end": 34.439
+  },
+  {
+   "word": "they",
+   "start": 34.439,
+   "end": 34.599
+  },
+  {
+   "word": "stopped,",
+   "start": 34.599,
+   "end": 34.998999999999995
+  },
+  {
+   "word": "even",
+   "start": 35.119,
+   "end": 35.439
+  },
+  {
+   "word": "after",
+   "start": 35.439,
+   "end": 35.798
+  },
+  {
+   "word": "a",
+   "start": 35.798,
+   "end": 35.838
+  },
+  {
+   "word": "restart.",
+   "start": 35.838,
+   "end": 36.559
+  },
+  {
+   "word": "Line",
+   "start": 37.08,
+   "end": 37.33
+  },
+  {
+   "word": "up",
+   "start": 37.33,
+   "end": 37.455
+  },
+  {
+   "word": "a",
+   "start": 37.455,
+   "end": 37.495999999999995
+  },
+  {
+   "word": "story's",
+   "start": 37.496,
+   "end": 37.954
+  },
+  {
+   "word": "Shorts,",
+   "start": 37.955,
+   "end": 38.538
+  },
+  {
+   "word": "one",
+   "start": 38.58,
+   "end": 38.83
+  },
+  {
+   "word": "a",
+   "start": 38.83,
+   "end": 38.912
+  },
+  {
+   "word": "day,",
+   "start": 38.912,
+   "end": 39.454
+  },
+  {
+   "word": "in",
+   "start": 39.455,
+   "end": 39.620999999999995
+  },
+  {
+   "word": "a",
+   "start": 39.621,
+   "end": 39.662
+  },
+  {
+   "word": "single",
+   "start": 39.663,
+   "end": 40.07899999999999
+  },
+  {
+   "word": "step.",
+   "start": 40.08,
+   "end": 40.495999999999995
+  },
+  {
+   "word": "YouTube.",
+   "start": 41.114,
+   "end": 41.729
+  },
+  {
+   "word": "Instagram.",
+   "start": 41.845,
+   "end": 42.690999999999995
+  },
+  {
+   "word": "Facebook.",
+   "start": 42.73,
+   "end": 43.613
+  },
+  {
+   "word": "TikTok.",
+   "start": 43.613,
+   "end": 44.421
+  },
+  {
+   "word": "One place.",
+   "start": 44.46,
+   "end": 45.152
+  },
+  {
+   "word": "It",
+   "start": 45.787,
+   "end": 45.964
+  },
+  {
+   "word": "runs",
+   "start": 45.965,
+   "end": 46.276
+  },
+  {
+   "word": "on",
+   "start": 46.276,
+   "end": 46.409000000000006
+  },
+  {
+   "word": "your",
+   "start": 46.409,
+   "end": 46.586
+  },
+  {
+   "word": "own",
+   "start": 46.587,
+   "end": 46.764
+  },
+  {
+   "word": "computer,",
+   "start": 46.765,
+   "end": 47.609
+  },
+  {
+   "word": "and",
+   "start": 47.654,
+   "end": 47.831
+  },
+  {
+   "word": "keeps",
+   "start": 47.832,
+   "end": 48.142
+  },
+  {
+   "word": "your",
+   "start": 48.142,
+   "end": 48.32
+  },
+  {
+   "word": "sign-ins",
+   "start": 48.32,
+   "end": 48.897
+  },
+  {
+   "word": "encrypted.",
+   "start": 48.898,
+   "end": 49.698
+  },
+  {
+   "word": "Publisher.",
+   "start": 50.026,
+   "end": 50.586000000000006
+  },
+  {
+   "word": "You",
+   "start": 50.946,
+   "end": 51.065999999999995
+  },
+  {
+   "word": "make",
+   "start": 51.066,
+   "end": 51.226
+  },
+  {
+   "word": "the",
+   "start": 51.226,
+   "end": 51.346
+  },
+  {
+   "word": "video.",
+   "start": 51.346,
+   "end": 52.065999999999995
+  },
+  {
+   "word": "It",
+   "start": 52.266,
+   "end": 52.385
+  },
+  {
+   "word": "does",
+   "start": 52.385,
+   "end": 52.546
+  },
+  {
+   "word": "the",
+   "start": 52.546,
+   "end": 52.705999999999996
+  },
+  {
+   "word": "rest.",
+   "start": 52.706,
+   "end": 53.186
+  }
+ ]
+}

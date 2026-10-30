@@ -136,7 +136,7 @@ Include all 9 sections below inside that single Markdown file:
 3. **MASTER SCRIPT ARCHITECTURE + FULL VERBATIM SCRIPT FOR THE `0:00–0:24` HOOK & CHAPTERS 1–2 (With Batch Prompts for Chapters 3–8):**
    - Write the complete, word-for-word production script for the **`0:00–0:24` Real-Image Hook** + **Chapter 1 (`0:25–5:00`)** + **Chapter 2 (`5:00–10:30`)** (~1,800 spoken words) with Azure Speech bracketed tags, `[REMOTION SCENE XX | ComponentName.tsx | Duration: 10s]` directions, `<EraBadge />` tags, `[BGM_ZONE_X]` markers, `[SFX_...]` cues, and the 15-second Ethan vs. Pink Brain deadpan comedy skits.
    - Provide the exact scene-by-scene outline and word-count targets for **Chapters 3–8 (`10:30–41:00`)** so Claude Account #2 (Chapters 3–5) and Claude Account #3 (Chapters 6–8) can expand them verbatim in parallel.
-4. **3 YOUTUBE SHORTS SCRIPTS (9:16 • 45–55 Seconds Each | Mon/Wed/Fri Funnel):**
+4. **3 YOUTUBE SHORTS SCRIPTS (9:16 • 20–30 Seconds Each | Mon/Wed/Fri Funnel):**
    - Full spoken scripts with Azure Speech emotional tags, safe-zone visual cues (`X: 80–920`, `Y: 220–1420`), `synth.py` SFX cues, and seamless loop endings pointing to the `"Related Video"` link (Scheduled: Saturday 2:00 PM Lisbon main video; Mon/Wed 6:00 PM & Fri 7:00 PM Lisbon Shorts).
 5. **CLAUDE + REMOTION HYBRID DIRECTION GUIDE (VS Code Workflow):**
    - Composition specs (`1920x1080` main at `30fps`, `73800` frames / `41m 00s`; `1080x1920` Shorts at `30fps`), hex color palette, and TypeScript component interfaces for:

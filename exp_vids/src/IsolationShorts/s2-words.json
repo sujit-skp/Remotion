@@ -1,0 +1,606 @@
+{
+"duration": 39.577,
+"lineStarts": [
+0,
+29,
+51,
+68,
+80
+],
+"words": [
+{
+"i": 0,
+"word": "You",
+"start": 0.177,
+"end": 0.288
+},
+{
+"i": 1,
+"word": "get",
+"start": 0.288,
+"end": 0.399
+},
+{
+"i": 2,
+"word": "paid",
+"start": 0.399,
+"end": 0.621
+},
+{
+"i": 3,
+"word": "twenty",
+"start": 0.622,
+"end": 0.918
+},
+{
+"i": 4,
+"word": "dollars",
+"start": 0.918,
+"end": 1.214
+},
+{
+"i": 5,
+"word": "a",
+"start": 1.214,
+"end": 1.325
+},
+{
+"i": 6,
+"word": "day",
+"start": 1.325,
+"end": 1.547
+},
+{
+"i": 7,
+"word": "to",
+"start": 1.548,
+"end": 1.622
+},
+{
+"i": 8,
+"word": "do",
+"start": 1.622,
+"end": 1.77
+},
+{
+"i": 9,
+"word": "nothing,",
+"start": 1.77,
+"end": 2.361
+},
+{
+"i": 10,
+"word": "and",
+"start": 2.399,
+"end": 2.585
+},
+{
+"i": 11,
+"word": "you",
+"start": 2.585,
+"end": 2.696
+},
+{
+"i": 12,
+"word": "still",
+"start": 2.696,
+"end": 2.955
+},
+{
+"i": 13,
+"word": "quit",
+"start": 2.955,
+"end": 3.25
+},
+{
+"i": 14,
+"word": "in",
+"start": 3.25,
+"end": 3.399
+},
+{
+"i": 15,
+"word": "three",
+"start": 3.399,
+"end": 3.657
+},
+{
+"i": 16,
+"word": "days.",
+"start": 3.658,
+"end": 4.103
+},
+{
+"i": 17,
+"word": "Why?",
+"start": 4.724,
+"end": 5.353
+},
+{
+"i": 18,
+"word": "And",
+"start": 5.612,
+"end": 5.834
+},
+{
+"i": 19,
+"word": "why",
+"start": 5.835,
+"end": 5.983
+},
+{
+"i": 20,
+"word": "does",
+"start": 5.983,
+"end": 6.131
+},
+{
+"i": 21,
+"word": "your",
+"start": 6.131,
+"end": 6.316
+},
+{
+"i": 22,
+"word": "brain",
+"start": 6.316,
+"end": 6.612
+},
+{
+"i": 23,
+"word": "start",
+"start": 6.612,
+"end": 6.871
+},
+{
+"i": 24,
+"word": "seeing",
+"start": 6.872,
+"end": 7.168
+},
+{
+"i": 25,
+"word": "squirrels",
+"start": 7.168,
+"end": 7.612
+},
+{
+"i": 26,
+"word": "before",
+"start": 7.612,
+"end": 7.87
+},
+{
+"i": 27,
+"word": "you",
+"start": 7.871,
+"end": 7.982
+},
+{
+"i": 28,
+"word": "go?",
+"start": 7.982,
+"end": 8.389
+},
+{
+"i": 29,
+"word": "In",
+"start": 9.31,
+"end": 9.398
+},
+{
+"i": 30,
+"word": "the",
+"start": 9.399,
+"end": 9.532
+},
+{
+"i": 31,
+"word": "1950s,",
+"start": 9.532,
+"end": 10.643
+},
+{
+"i": 32,
+"word": "at",
+"start": 10.643,
+"end": 10.82
+},
+{
+"i": 33,
+"word": "McGill",
+"start": 10.821,
+"end": 11.219
+},
+{
+"i": 34,
+"word": "University,",
+"start": 11.22,
+"end": 12.153
+},
+{
+"i": 35,
+"word": "students",
+"start": 12.153,
+"end": 12.686
+},
+{
+"i": 36,
+"word": "lay",
+"start": 12.687,
+"end": 12.91
+},
+{
+"i": 37,
+"word": "in",
+"start": 12.91,
+"end": 12.998
+},
+{
+"i": 38,
+"word": "a",
+"start": 12.999,
+"end": 13.087
+},
+{
+"i": 39,
+"word": "room",
+"start": 13.088,
+"end": 13.443
+},
+{
+"i": 40,
+"word": "built",
+"start": 13.443,
+"end": 13.798
+},
+{
+"i": 41,
+"word": "to",
+"start": 13.799,
+"end": 13.932
+},
+{
+"i": 42,
+"word": "be",
+"start": 13.932,
+"end": 14.154
+},
+{
+"i": 43,
+"word": "boring.",
+"start": 14.154,
+"end": 14.998
+},
+{
+"i": 44,
+"word": "Frosted",
+"start": 15.043,
+"end": 15.576
+},
+{
+"i": 45,
+"word": "goggles.",
+"start": 15.577,
+"end": 16.377
+},
+{
+"i": 46,
+"word": "Cardboard",
+"start": 16.599,
+"end": 17.221
+},
+{
+"i": 47,
+"word": "tubes",
+"start": 17.221,
+"end": 17.576
+},
+{
+"i": 48,
+"word": "on",
+"start": 17.577,
+"end": 17.665
+},
+{
+"i": 49,
+"word": "their",
+"start": 17.666,
+"end": 17.887
+},
+{
+"i": 50,
+"word": "arms.",
+"start": 17.887,
+"end": 18.51
+},
+{
+"i": 51,
+"word": "Then",
+"start": 19.292,
+"end": 19.641
+},
+{
+"i": 52,
+"word": "they",
+"start": 19.641,
+"end": 19.874
+},
+{
+"i": 53,
+"word": "started",
+"start": 19.874,
+"end": 20.262
+},
+{
+"i": 54,
+"word": "seeing",
+"start": 20.263,
+"end": 20.534
+},
+{
+"i": 55,
+"word": "things.",
+"start": 20.535,
+"end": 20.923
+},
+{
+"i": 56,
+"word": "Dots.",
+"start": 21.038,
+"end": 21.699
+},
+{
+"i": 57,
+"word": "Lines.",
+"start": 21.932,
+"end": 22.632
+},
+{
+"i": 58,
+"word": "Then",
+"start": 22.902,
+"end": 23.097
+},
+{
+"i": 59,
+"word": "a",
+"start": 23.098,
+"end": 23.175
+},
+{
+"i": 60,
+"word": "parade",
+"start": 23.175,
+"end": 23.485
+},
+{
+"i": 61,
+"word": "of",
+"start": 23.486,
+"end": 23.563
+},
+{
+"i": 62,
+"word": "squirrels,",
+"start": 23.564,
+"end": 24.185
+},
+{
+"i": 63,
+"word": "with",
+"start": 24.224,
+"end": 24.457
+},
+{
+"i": 64,
+"word": "sacks",
+"start": 24.457,
+"end": 24.845
+},
+{
+"i": 65,
+"word": "over",
+"start": 24.845,
+"end": 25.0
+},
+{
+"i": 66,
+"word": "their",
+"start": 25.001,
+"end": 25.195
+},
+{
+"i": 67,
+"word": "shoulders.",
+"start": 25.195,
+"end": 25.855
+},
+{
+"i": 68,
+"word": "Starve",
+"start": 26.447,
+"end": 27.012
+},
+{
+"i": 69,
+"word": "your",
+"start": 27.012,
+"end": 27.185
+},
+{
+"i": 70,
+"word": "brain",
+"start": 27.186,
+"end": 27.446
+},
+{
+"i": 71,
+"word": "of",
+"start": 27.447,
+"end": 27.533
+},
+{
+"i": 72,
+"word": "input,",
+"start": 27.534,
+"end": 28.142
+},
+{
+"i": 73,
+"word": "and",
+"start": 28.23,
+"end": 28.403
+},
+{
+"i": 74,
+"word": "it",
+"start": 28.404,
+"end": 28.447
+},
+{
+"i": 75,
+"word": "makes",
+"start": 28.447,
+"end": 28.751
+},
+{
+"i": 76,
+"word": "up",
+"start": 28.751,
+"end": 28.881
+},
+{
+"i": 77,
+"word": "its",
+"start": 28.882,
+"end": 29.054
+},
+{
+"i": 78,
+"word": "own",
+"start": 29.055,
+"end": 29.23
+},
+{
+"i": 79,
+"word": "show.",
+"start": 29.23,
+"end": 29.882
+},
+{
+"i": 80,
+"word": "Follow",
+"start": 30.765,
+"end": 31.098
+},
+{
+"i": 81,
+"word": "Bazinga",
+"start": 31.099,
+"end": 31.469
+},
+{
+"i": 82,
+"word": "Reality",
+"start": 31.469,
+"end": 31.913
+},
+{
+"i": 83,
+"word": "on",
+"start": 31.914,
+"end": 32.062
+},
+{
+"i": 84,
+"word": "Instagram,",
+"start": 32.062,
+"end": 32.654
+},
+{
+"i": 85,
+"word": "and",
+"start": 32.691,
+"end": 32.838
+},
+{
+"i": 86,
+"word": "subscribe",
+"start": 32.839,
+"end": 33.246
+},
+{
+"i": 87,
+"word": "on",
+"start": 33.246,
+"end": 33.395
+},
+{
+"i": 88,
+"word": "YouTube",
+"start": 33.395,
+"end": 33.727
+},
+{
+"i": 89,
+"word": "for",
+"start": 33.727,
+"end": 33.839
+},
+{
+"i": 90,
+"word": "the",
+"start": 33.839,
+"end": 33.95
+},
+{
+"i": 91,
+"word": "full",
+"start": 33.951,
+"end": 34.135
+},
+{
+"i": 92,
+"word": "story.",
+"start": 34.135,
+"end": 34.691
+},
+{
+"i": 93,
+"word": "Thank",
+"start": 35.227,
+"end": 35.449
+},
+{
+"i": 94,
+"word": "you",
+"start": 35.449,
+"end": 35.626
+},
+{
+"i": 95,
+"word": "so",
+"start": 35.627,
+"end": 35.849
+},
+{
+"i": 96,
+"word": "much,",
+"start": 35.849,
+"end": 36.382
+},
+{
+"i": 97,
+"word": "for",
+"start": 36.382,
+"end": 36.648
+},
+{
+"i": 98,
+"word": "watching.",
+"start": 36.649,
+"end": 37.315
+}
+]
+}

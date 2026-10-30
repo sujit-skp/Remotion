@@ -1,0 +1,51 @@
+# Story 09 skits for tools/dialogue.mjs (voices chosen at the voiceover step; gaps 50-100 ms)
+@ETHAN <voice-tbd>
+@BRAIN <voice-tbd>
+
+# SKIT 1
+ETHAN: [wry humor] Quick question. I woke up, ate breakfast, and read a book for about twenty minutes. What time is it?
+BRAIN: [playful] Great news. According to my calculations, it's Tuesday. Early afternoon.
+ETHAN: [wry humor] The guys on the phone just said it's September. We missed August.
+BRAIN: [playful] Nothing happened in August anyway. I deleted it to save space. Eat your breakfast-lunch-dinner.
+
+# SKIT 2
+ETHAN: [wry humor] Hey. We're getting paid twenty dollars a day to lie here. Why is there a squirrel with a backpack on the ceiling?
+BRAIN: [playful] Quiet, please. The eyeglasses are about to march.
+ETHAN: [wry humor] Can you turn it off? I'd like to sleep.
+BRAIN: [playful] You covered my eyes with frosted plastic. If you won't give me a movie, I'm making my own. Pass the popcorn.
+
+# SKIT 3
+ETHAN: [wry humor] Is someone behind me? I feel like someone's behind me.
+BRAIN: [playful] Good news. I lost track of where your back is, so I made a copy. That's Greg.
+ETHAN: [wry humor] Greg is just me. Standing behind me.
+BRAIN: [playful] Greg is a great listener. He agrees with everything you do.
+
+# SKIT 4
+ETHAN: [wry humor] It's three in the morning. That was the fridge.
+BRAIN: [urgent] Or that's what the fridge wants you to think. I'm sounding the alarm.
+ETHAN: [wry humor] There are nine of us. On an ice shelf. Who would sneak in?
+BRAIN: [urgent] The penguins. They've been staring at us for months.
+
+# SKIT 5
+ETHAN: [wry humor] I've been working alone for ten hours. I feel great. Very productive.
+BRAIN: [urgent] We are starving. A text from Dave would be a three-course meal right now.
+ETHAN: [wry humor] Dave sends memes. Bad ones.
+BRAIN: [urgent] I'll take a bad meme. I'll take anything. Go and say hi to the mail carrier.
+
+# SKIT 6
+ETHAN: [wry humor] First time outside in a week. Okay. A neighbour. She said, nice weather.
+BRAIN: [urgent] She smiled and raised both eyebrows at the same time. That's too much data. I'm pulling the alarm.
+ETHAN: [wry humor] You could just say, yes, lovely.
+BRAIN: [urgent] Too late. We're going back inside. We'll try again in spring.
+
+# SKIT 7
+ETHAN: [wry humor] There are eight people on our whole planet. Why are you making a list of enemies?
+BRAIN: [playful] Table B chews their sweet potatoes very loudly. It's on the list.
+ETHAN: [wry humor] We all eat sweet potatoes. Every day. That's all there is.
+BRAIN: [playful] Then they're chewing them at us.
+
+# SKIT 8
+ETHAN: [wry humor] It's two in the morning. I've watched four hundred strangers dance. Why do I still feel alone?
+BRAIN: [playful] Because you fed me pictures of people. That's like eating pictures of sandwiches.
+ETHAN: [wry humor] Then what do you need?
+BRAIN: [playful] A real sandwich. And a real person. In that order.

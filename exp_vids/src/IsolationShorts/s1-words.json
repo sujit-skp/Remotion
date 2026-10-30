@@ -1,0 +1,517 @@
+{
+"duration": 38.672,
+"lineStarts": [
+0,
+25,
+41,
+47,
+59,
+65
+],
+"words": [
+{
+"i": 0,
+"word": "You",
+"start": 0.177,
+"end": 0.288
+},
+{
+"i": 1,
+"word": "spend",
+"start": 0.288,
+"end": 0.51
+},
+{
+"i": 2,
+"word": "two",
+"start": 0.511,
+"end": 0.696
+},
+{
+"i": 3,
+"word": "months",
+"start": 0.696,
+"end": 0.955
+},
+{
+"i": 4,
+"word": "in",
+"start": 0.955,
+"end": 1.029
+},
+{
+"i": 5,
+"word": "a",
+"start": 1.029,
+"end": 1.103
+},
+{
+"i": 6,
+"word": "cave,",
+"start": 1.103,
+"end": 1.621
+},
+{
+"i": 7,
+"word": "lose",
+"start": 1.659,
+"end": 1.918
+},
+{
+"i": 8,
+"word": "twenty-five",
+"start": 1.918,
+"end": 2.435
+},
+{
+"i": 9,
+"word": "days,",
+"start": 2.436,
+"end": 2.88
+},
+{
+"i": 10,
+"word": "and",
+"start": 3.029,
+"end": 3.14
+},
+{
+"i": 11,
+"word": "your",
+"start": 3.14,
+"end": 3.287
+},
+{
+"i": 12,
+"word": "brain",
+"start": 3.287,
+"end": 3.584
+},
+{
+"i": 13,
+"word": "never",
+"start": 3.585,
+"end": 3.843
+},
+{
+"i": 14,
+"word": "tells",
+"start": 3.843,
+"end": 4.103
+},
+{
+"i": 15,
+"word": "you.",
+"start": 4.103,
+"end": 4.362
+},
+{
+"i": 16,
+"word": "Why?",
+"start": 5.131,
+"end": 5.612
+},
+{
+"i": 17,
+"word": "And",
+"start": 6.02,
+"end": 6.205
+},
+{
+"i": 18,
+"word": "what",
+"start": 6.205,
+"end": 6.353
+},
+{
+"i": 19,
+"word": "else",
+"start": 6.353,
+"end": 6.575
+},
+{
+"i": 20,
+"word": "does",
+"start": 6.575,
+"end": 6.723
+},
+{
+"i": 21,
+"word": "isolation",
+"start": 6.724,
+"end": 7.39
+},
+{
+"i": 22,
+"word": "steal",
+"start": 7.39,
+"end": 7.76
+},
+{
+"i": 23,
+"word": "from",
+"start": 7.761,
+"end": 7.982
+},
+{
+"i": 24,
+"word": "you?",
+"start": 7.982,
+"end": 8.131
+},
+{
+"i": 25,
+"word": "In 1962,",
+"start": 9.275,
+"end": 10.83
+},
+{
+"i": 26,
+"word": "Michel",
+"start": 10.875,
+"end": 11.319
+},
+{
+"i": 27,
+"word": "Siffre",
+"start": 11.319,
+"end": 11.896
+},
+{
+"i": 28,
+"word": "lived",
+"start": 11.897,
+"end": 12.207
+},
+{
+"i": 29,
+"word": "alone",
+"start": 12.207,
+"end": 12.563
+},
+{
+"i": 30,
+"word": "on",
+"start": 12.564,
+"end": 12.696
+},
+{
+"i": 31,
+"word": "a",
+"start": 12.696,
+"end": 12.784
+},
+{
+"i": 32,
+"word": "glacier,",
+"start": 12.785,
+"end": 13.497
+},
+{
+"i": 33,
+"word": "deep",
+"start": 13.631,
+"end": 13.986
+},
+{
+"i": 34,
+"word": "under",
+"start": 13.986,
+"end": 14.252
+},
+{
+"i": 35,
+"word": "a",
+"start": 14.253,
+"end": 14.341
+},
+{
+"i": 36,
+"word": "mountain.",
+"start": 14.342,
+"end": 14.919
+},
+{
+"i": 37,
+"word": "No",
+"start": 15.586,
+"end": 15.852
+},
+{
+"i": 38,
+"word": "clock.",
+"start": 15.853,
+"end": 16.786
+},
+{
+"i": 39,
+"word": "No",
+"start": 16.831,
+"end": 17.097
+},
+{
+"i": 40,
+"word": "sunlight.",
+"start": 17.097,
+"end": 17.763
+},
+{
+"i": 41,
+"word": "Then",
+"start": 18.722,
+"end": 18.877
+},
+{
+"i": 42,
+"word": "the",
+"start": 18.877,
+"end": 18.993
+},
+{
+"i": 43,
+"word": "phone",
+"start": 18.993,
+"end": 19.264
+},
+{
+"i": 44,
+"word": "rang.",
+"start": 19.265,
+"end": 19.653
+},
+{
+"i": 45,
+"word": "It's",
+"start": 19.964,
+"end": 20.197
+},
+{
+"i": 46,
+"word": "over.",
+"start": 20.197,
+"end": 20.624
+},
+{
+"i": 47,
+"word": "He",
+"start": 21.376,
+"end": 21.462
+},
+{
+"i": 48,
+"word": "was",
+"start": 21.463,
+"end": 21.636
+},
+{
+"i": 49,
+"word": "sure",
+"start": 21.637,
+"end": 21.984
+},
+{
+"i": 50,
+"word": "it",
+"start": 21.985,
+"end": 22.071
+},
+{
+"i": 51,
+"word": "was",
+"start": 22.072,
+"end": 22.202
+},
+{
+"i": 52,
+"word": "August",
+"start": 22.202,
+"end": 22.549
+},
+{
+"i": 53,
+"word": "twentieth.",
+"start": 22.55,
+"end": 23.332
+},
+{
+"i": 54,
+"word": "But",
+"start": 23.507,
+"end": 23.724
+},
+{
+"i": 55,
+"word": "it",
+"start": 23.724,
+"end": 23.81
+},
+{
+"i": 56,
+"word": "was",
+"start": 23.811,
+"end": 23.983
+},
+{
+"i": 57,
+"word": "September",
+"start": 23.984,
+"end": 24.418
+},
+{
+"i": 58,
+"word": "fourteenth.",
+"start": 24.419,
+"end": 25.159
+},
+{
+"i": 59,
+"word": "His",
+"start": 26.18,
+"end": 26.397
+},
+{
+"i": 60,
+"word": "brain",
+"start": 26.398,
+"end": 26.745
+},
+{
+"i": 61,
+"word": "had",
+"start": 26.746,
+"end": 26.876
+},
+{
+"i": 62,
+"word": "lost",
+"start": 26.876,
+"end": 27.18
+},
+{
+"i": 63,
+"word": "twenty-five",
+"start": 27.18,
+"end": 27.919
+},
+{
+"i": 64,
+"word": "days.",
+"start": 27.92,
+"end": 28.484
+},
+{
+"i": 65,
+"word": "Follow",
+"start": 29.652,
+"end": 29.911
+},
+{
+"i": 66,
+"word": "Bazinga",
+"start": 29.911,
+"end": 30.281
+},
+{
+"i": 67,
+"word": "Reality",
+"start": 30.281,
+"end": 30.762
+},
+{
+"i": 68,
+"word": "on",
+"start": 30.763,
+"end": 30.874
+},
+{
+"i": 69,
+"word": "Instagram,",
+"start": 30.874,
+"end": 31.539
+},
+{
+"i": 70,
+"word": "and",
+"start": 31.614,
+"end": 31.763
+},
+{
+"i": 71,
+"word": "subscribe",
+"start": 31.763,
+"end": 32.244
+},
+{
+"i": 72,
+"word": "on",
+"start": 32.244,
+"end": 32.355
+},
+{
+"i": 73,
+"word": "YouTube",
+"start": 32.355,
+"end": 32.762
+},
+{
+"i": 74,
+"word": "for",
+"start": 32.763,
+"end": 32.873
+},
+{
+"i": 75,
+"word": "the",
+"start": 32.873,
+"end": 32.984
+},
+{
+"i": 76,
+"word": "full",
+"start": 32.984,
+"end": 33.17
+},
+{
+"i": 77,
+"word": "story.",
+"start": 33.17,
+"end": 33.762
+},
+{
+"i": 78,
+"word": "Thank",
+"start": 34.322,
+"end": 34.544
+},
+{
+"i": 79,
+"word": "you",
+"start": 34.544,
+"end": 34.721
+},
+{
+"i": 80,
+"word": "so",
+"start": 34.722,
+"end": 34.944
+},
+{
+"i": 81,
+"word": "much,",
+"start": 34.944,
+"end": 35.477
+},
+{
+"i": 82,
+"word": "for",
+"start": 35.477,
+"end": 35.743
+},
+{
+"i": 83,
+"word": "watching.",
+"start": 35.744,
+"end": 36.41
+}
+]
+}

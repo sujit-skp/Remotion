@@ -1,0 +1,36 @@
+{
+ "engine": "azure",
+ "text": "[calm wonder] Thank you so much, for watching.",
+ "words": [
+  {
+   "word": "Thank",
+   "start": 0.033,
+   "end": 0.255
+  },
+  {
+   "word": "you",
+   "start": 0.255,
+   "end": 0.432
+  },
+  {
+   "word": "so",
+   "start": 0.433,
+   "end": 0.655
+  },
+  {
+   "word": "much,",
+   "start": 0.655,
+   "end": 1.1880000000000002
+  },
+  {
+   "word": "for",
+   "start": 1.188,
+   "end": 1.454
+  },
+  {
+   "word": "watching.",
+   "start": 1.455,
+   "end": 2.121
+  }
+ ]
+}

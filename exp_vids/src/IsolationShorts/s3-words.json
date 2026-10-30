@@ -1,0 +1,613 @@
+{
+"duration": 39.942,
+"lineStarts": [
+0,
+25,
+40,
+53,
+70,
+81
+],
+"words": [
+{
+"i": 0,
+"word": "You",
+"start": 0.177,
+"end": 0.325
+},
+{
+"i": 1,
+"word": "walk",
+"start": 0.325,
+"end": 0.547
+},
+{
+"i": 2,
+"word": "thirty-six",
+"start": 0.548,
+"end": 1.029
+},
+{
+"i": 3,
+"word": "hours",
+"start": 1.029,
+"end": 1.362
+},
+{
+"i": 4,
+"word": "with",
+"start": 1.362,
+"end": 1.51
+},
+{
+"i": 5,
+"word": "two",
+"start": 1.511,
+"end": 1.696
+},
+{
+"i": 6,
+"word": "friends",
+"start": 1.696,
+"end": 2.028
+},
+{
+"i": 7,
+"word": "and",
+"start": 2.028,
+"end": 2.14
+},
+{
+"i": 8,
+"word": "never",
+"start": 2.14,
+"end": 2.361
+},
+{
+"i": 9,
+"word": "stop,",
+"start": 2.362,
+"end": 2.992
+},
+{
+"i": 10,
+"word": "but",
+"start": 2.992,
+"end": 3.177
+},
+{
+"i": 11,
+"word": "you",
+"start": 3.177,
+"end": 3.287
+},
+{
+"i": 12,
+"word": "count",
+"start": 3.287,
+"end": 3.547
+},
+{
+"i": 13,
+"word": "four",
+"start": 3.548,
+"end": 3.881
+},
+{
+"i": 14,
+"word": "of",
+"start": 3.881,
+"end": 3.992
+},
+{
+"i": 15,
+"word": "you.",
+"start": 3.992,
+"end": 4.399
+},
+{
+"i": 16,
+"word": "Why?",
+"start": 4.809,
+"end": 5.253
+},
+{
+"i": 17,
+"word": "And",
+"start": 5.661,
+"end": 5.809
+},
+{
+"i": 18,
+"word": "who",
+"start": 5.809,
+"end": 5.957
+},
+{
+"i": 19,
+"word": "is",
+"start": 5.957,
+"end": 6.068
+},
+{
+"i": 20,
+"word": "the",
+"start": 6.068,
+"end": 6.179
+},
+{
+"i": 21,
+"word": "stranger",
+"start": 6.179,
+"end": 6.586
+},
+{
+"i": 22,
+"word": "you",
+"start": 6.587,
+"end": 6.735
+},
+{
+"i": 23,
+"word": "never",
+"start": 6.735,
+"end": 6.994
+},
+{
+"i": 24,
+"word": "see?",
+"start": 6.994,
+"end": 7.512
+},
+{
+"i": 25,
+"word": "In 1916,",
+"start": 8.204,
+"end": 9.537
+},
+{
+"i": 26,
+"word": "Ernest",
+"start": 9.582,
+"end": 9.982
+},
+{
+"i": 27,
+"word": "Shackleton",
+"start": 9.982,
+"end": 10.514
+},
+{
+"i": 28,
+"word": "and",
+"start": 10.514,
+"end": 10.648
+},
+{
+"i": 29,
+"word": "two",
+"start": 10.648,
+"end": 10.825
+},
+{
+"i": 30,
+"word": "of",
+"start": 10.826,
+"end": 10.958
+},
+{
+"i": 31,
+"word": "his",
+"start": 10.958,
+"end": 11.135
+},
+{
+"i": 32,
+"word": "men",
+"start": 11.136,
+"end": 11.492
+},
+{
+"i": 33,
+"word": "crossed",
+"start": 11.493,
+"end": 11.937
+},
+{
+"i": 34,
+"word": "the",
+"start": 11.937,
+"end": 12.069
+},
+{
+"i": 35,
+"word": "frozen",
+"start": 12.07,
+"end": 12.56
+},
+{
+"i": 36,
+"word": "mountains",
+"start": 12.56,
+"end": 13.048
+},
+{
+"i": 37,
+"word": "of",
+"start": 13.048,
+"end": 13.136
+},
+{
+"i": 38,
+"word": "South",
+"start": 13.137,
+"end": 13.492
+},
+{
+"i": 39,
+"word": "Georgia.",
+"start": 13.493,
+"end": 14.204
+},
+{
+"i": 40,
+"word": "Later,",
+"start": 14.96,
+"end": 15.351
+},
+{
+"i": 41,
+"word": "he",
+"start": 15.352,
+"end": 15.569
+},
+{
+"i": 42,
+"word": "wrote",
+"start": 15.569,
+"end": 15.786
+},
+{
+"i": 43,
+"word": "that",
+"start": 15.787,
+"end": 15.96
+},
+{
+"i": 44,
+"word": "it",
+"start": 15.96,
+"end": 16.046
+},
+{
+"i": 45,
+"word": "often",
+"start": 16.047,
+"end": 16.481
+},
+{
+"i": 46,
+"word": "seemed",
+"start": 16.482,
+"end": 16.916
+},
+{
+"i": 47,
+"word": "they",
+"start": 16.917,
+"end": 17.09
+},
+{
+"i": 48,
+"word": "were",
+"start": 17.091,
+"end": 17.307
+},
+{
+"i": 49,
+"word": "four",
+"start": 17.307,
+"end": 17.612
+},
+{
+"i": 50,
+"word": "people,",
+"start": 17.613,
+"end": 18.22
+},
+{
+"i": 51,
+"word": "not",
+"start": 18.264,
+"end": 18.482
+},
+{
+"i": 52,
+"word": "three.",
+"start": 18.482,
+"end": 19.134
+},
+{
+"i": 53,
+"word": "In 2006,",
+"start": 19.485,
+"end": 20.766
+},
+{
+"i": 54,
+"word": "doctors",
+"start": 20.844,
+"end": 21.31
+},
+{
+"i": 55,
+"word": "in",
+"start": 21.31,
+"end": 21.387
+},
+{
+"i": 56,
+"word": "Switzerland",
+"start": 21.388,
+"end": 21.97
+},
+{
+"i": 57,
+"word": "stimulated",
+"start": 21.97,
+"end": 22.591
+},
+{
+"i": 58,
+"word": "one",
+"start": 22.591,
+"end": 22.901
+},
+{
+"i": 59,
+"word": "spot",
+"start": 22.902,
+"end": 23.289
+},
+{
+"i": 60,
+"word": "in",
+"start": 23.289,
+"end": 23.406
+},
+{
+"i": 61,
+"word": "a",
+"start": 23.407,
+"end": 23.484
+},
+{
+"i": 62,
+"word": "patient's",
+"start": 23.485,
+"end": 23.873
+},
+{
+"i": 63,
+"word": "brain.",
+"start": 23.873,
+"end": 24.183
+},
+{
+"i": 64,
+"word": "She",
+"start": 24.184,
+"end": 24.378
+},
+{
+"i": 65,
+"word": "felt",
+"start": 24.378,
+"end": 24.533
+},
+{
+"i": 66,
+"word": "someone",
+"start": 24.611,
+"end": 25.077
+},
+{
+"i": 67,
+"word": "standing",
+"start": 25.077,
+"end": 25.814
+},
+{
+"i": 68,
+"word": "behind",
+"start": 25.815,
+"end": 26.164
+},
+{
+"i": 69,
+"word": "her.",
+"start": 26.164,
+"end": 26.552
+},
+{
+"i": 70,
+"word": "The",
+"start": 27.204,
+"end": 27.334
+},
+{
+"i": 71,
+"word": "stranger",
+"start": 27.334,
+"end": 27.768
+},
+{
+"i": 72,
+"word": "was",
+"start": 27.769,
+"end": 27.942
+},
+{
+"i": 73,
+"word": "her",
+"start": 27.943,
+"end": 28.116
+},
+{
+"i": 74,
+"word": "own",
+"start": 28.117,
+"end": 28.29
+},
+{
+"i": 75,
+"word": "body,",
+"start": 28.291,
+"end": 28.943
+},
+{
+"i": 76,
+"word": "felt",
+"start": 29.03,
+"end": 29.42
+},
+{
+"i": 77,
+"word": "in",
+"start": 29.42,
+"end": 29.506
+},
+{
+"i": 78,
+"word": "the",
+"start": 29.507,
+"end": 29.638
+},
+{
+"i": 79,
+"word": "wrong",
+"start": 29.639,
+"end": 29.942
+},
+{
+"i": 80,
+"word": "place.",
+"start": 29.942,
+"end": 30.725
+},
+{
+"i": 81,
+"word": "Follow",
+"start": 31.594,
+"end": 31.853
+},
+{
+"i": 82,
+"word": "Bazinga",
+"start": 31.853,
+"end": 32.223
+},
+{
+"i": 83,
+"word": "Reality",
+"start": 32.223,
+"end": 32.667
+},
+{
+"i": 84,
+"word": "on",
+"start": 32.668,
+"end": 32.816
+},
+{
+"i": 85,
+"word": "Instagram,",
+"start": 32.816,
+"end": 33.444
+},
+{
+"i": 86,
+"word": "and",
+"start": 33.482,
+"end": 33.631
+},
+{
+"i": 87,
+"word": "subscribe",
+"start": 33.631,
+"end": 34.074
+},
+{
+"i": 88,
+"word": "on",
+"start": 34.074,
+"end": 34.186
+},
+{
+"i": 89,
+"word": "YouTube",
+"start": 34.186,
+"end": 34.518
+},
+{
+"i": 90,
+"word": "for",
+"start": 34.519,
+"end": 34.594
+},
+{
+"i": 91,
+"word": "the",
+"start": 34.594,
+"end": 34.705
+},
+{
+"i": 92,
+"word": "full",
+"start": 34.705,
+"end": 34.889
+},
+{
+"i": 93,
+"word": "story.",
+"start": 34.889,
+"end": 35.408
+},
+{
+"i": 94,
+"word": "Thank",
+"start": 35.892,
+"end": 36.114
+},
+{
+"i": 95,
+"word": "you",
+"start": 36.114,
+"end": 36.291
+},
+{
+"i": 96,
+"word": "so",
+"start": 36.292,
+"end": 36.514
+},
+{
+"i": 97,
+"word": "much,",
+"start": 36.514,
+"end": 37.047
+},
+{
+"i": 98,
+"word": "for",
+"start": 37.047,
+"end": 37.313
+},
+{
+"i": 99,
+"word": "watching.",
+"start": 37.314,
+"end": 37.98
+}
+]
+}

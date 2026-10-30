@@ -1,0 +1,37 @@
+# BGM zones for Story 09 (Story 07/08 scripts/build-bgm.py pattern + tools/docmusic.py). One line per zone change: <spoken phrase> | <mood>
+# mood = drone (hook, era openers, archive photos) · pulse (explanations) · cello (dark reveals) · none (silence)
+# The phrase is found in voiceover.json (first match after the previous zone). Skits are always silent.
+You could lose twenty-five days in the dark | drone
+Scientists have spent seventy years finding out | pulse
+He was twenty-three, and he was a geologist | drone
+So the question was already in the air | pulse
+They told him the experiment was over | cello
+A normal day leaves lots of different marks | pulse
+Students were paid twenty dollars a day | drone
+Then came the strangest test of all | cello
+Here's one way to picture it | pulse
+At the National Institute of Mental Health | drone
+An hour is a break | cello
+John Glenn, who would become | pulse
+Their ship, the Endurance | drone
+For a long time, nobody could explain it | pulse
+Even without a ghost | cello
+Neumayer Three is a German research station | drone
+A team led by Alexander Stahn | pulse
+In 2018, at Caltech | pulse
+In 2020, Livia Tomova and Rebecca Saxe | drone
+That makes sense if you think about where we come from | pulse
+In 2007, Steve Cole | cello
+People with stronger social ties | pulse
+Some spent seven days in solitary confinement | drone
+Many described the same problems | cello
+He raised young rhesus monkeys | cello
+The radar comes back | pulse
+Remember Siffre, the man who lost | drone
+It didn't survive | cello
+So in January 1989 | drone
+On September twenty-sixth, 1991 | drone
+Things went wrong slowly | cello
+You can see the same pressure | pulse
+Now let's leave the caves and the ice | pulse
+So, what does total isolation actually do | drone

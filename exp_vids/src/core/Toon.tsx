@@ -16,7 +16,11 @@ import { useCurrentFrame } from "remotion";
 import type { Expression } from "../ExtremeWealth/lib/Figure";
 import { INK, WHITE } from "../ExtremeWealth/lib/theme";
 
-export type HairStyle = "long" | "bob" | "bun" | "lowpony" | "short" | "none";
+// Story 09 (user, 2026-10-29: "every character has similar hair … give some funny looking hair styles"): spiky, curly,
+// bald (side tufts only), swoop (side-swept fringe), messy (tousled tufts), curlybob (women: curls to the ears),
+// bangs (women: bob + straight fringe). The first quiff/afro drafts were rejected ("these look ugly") and removed.
+// New branches only — the old styles draw exactly as before.
+export type HairStyle = "long" | "bob" | "bun" | "lowpony" | "short" | "none" | "spiky" | "curly" | "bald" | "swoop" | "messy" | "curlybob" | "bangs";
 
 export interface ToonProps {
   readonly x: number;
@@ -55,6 +59,9 @@ export interface ToonProps {
   readonly blush?: number;
   /** Number of sweat drops at the temples (0–3). Optional, default 0. */
   readonly sweat?: number;
+  /** Story 09 (user, 2026-10-29: "change the face shape a little bit char to char"): round (default, unchanged),
+   *  oval (a little taller), wide (a little wider), square (rounded box). Same size, so hair and hats still fit. */
+  readonly headShape?: "round" | "oval" | "wide" | "square";
 }
 
 // A hand with a palm, four separate fingers and a thumb. Origin = wrist; it points along `dir` (degrees, 0 = straight down,
@@ -160,6 +167,7 @@ export const Toon: React.FC<ToonProps> = ({
   opacity = 1,
   blush = 0,
   sweat = 0,
+  headShape = "round",
 }) => {
   const frame = useCurrentFrame();
   if (scale < 0.01 || opacity <= 0) return null;
@@ -237,18 +245,82 @@ export const Toon: React.FC<ToonProps> = ({
       <path d={`M ${-HEAD_R - 6} ${HEAD_Y} Q ${-HEAD_R - 10} ${HEAD_Y - 56} 0 ${HEAD_Y - 56} Q ${HEAD_R + 10} ${HEAD_Y - 56} ${HEAD_R + 6} ${HEAD_Y} L ${HEAD_R + 6} ${HEAD_Y + 34} Q ${HEAD_R - 6} ${HEAD_Y + 40} ${HEAD_R - 10} ${HEAD_Y + 30} L ${-HEAD_R + 10} ${HEAD_Y + 30} Q ${-HEAD_R + 6} ${HEAD_Y + 40} ${-HEAD_R - 6} ${HEAD_Y + 34} Z`} fill={hairColor} />
     ) : hair === "lowpony" ? (
       <path d={`M ${-30 * facing} ${HEAD_Y + 24} Q ${-62 * facing} ${HEAD_Y + 40} ${-54 * facing} ${HEAD_Y + 92} Q ${-40 * facing} ${HEAD_Y + 60} ${-22 * facing} ${HEAD_Y + 36} Z`} fill={hairColor} />
+    ) : hair === "curly" ? (
+      <g>
+        {[-165, -140, -115, -90, -65, -40, -15].map((a) => (
+          <circle key={a} cx={Math.cos((a * Math.PI) / 180) * (HEAD_R + 2)} cy={HEAD_Y + Math.sin((a * Math.PI) / 180) * (HEAD_R + 2)} r={17} fill={hairColor} />
+        ))}
+      </g>
+    ) : hair === "curlybob" ? (
+      <g>
+        {[150, 180, 210, 240, 270, 300, 330, 360, 390].map((a) => (
+          <circle key={a} cx={Math.cos((a * Math.PI) / 180) * (HEAD_R + 6)} cy={HEAD_Y + Math.sin((a * Math.PI) / 180) * (HEAD_R + 6)} r={16} fill={hairColor} />
+        ))}
+      </g>
+    ) : hair === "bangs" ? (
+      <path d={`M ${-HEAD_R - 6} ${HEAD_Y} Q ${-HEAD_R - 10} ${HEAD_Y - 56} 0 ${HEAD_Y - 56} Q ${HEAD_R + 10} ${HEAD_Y - 56} ${HEAD_R + 6} ${HEAD_Y} L ${HEAD_R + 6} ${HEAD_Y + 34} Q ${HEAD_R - 6} ${HEAD_Y + 40} ${HEAD_R - 10} ${HEAD_Y + 30} L ${-HEAD_R + 10} ${HEAD_Y + 30} Q ${-HEAD_R + 6} ${HEAD_Y + 40} ${-HEAD_R - 6} ${HEAD_Y + 34} Z`} fill={hairColor} />
+    ) : hair === "bald" ? (
+      <g>
+        {[-1, 1].map((s) => (
+          <ellipse key={s} cx={s * (HEAD_R - 2)} cy={HEAD_Y - 4} rx={13} ry={22} fill={hairColor} />
+        ))}
+      </g>
     ) : hair === "bun" ? (
       <circle cx={0} cy={HEAD_Y - HEAD_R - 8} r={18} fill={hairColor} />
     ) : null;
 
   const hairFront =
-    hair === "none" ? null : hair === "short" ? (
+    hair === "none" || hair === "bald" ? null : hair === "spiky" ? (
+      <path
+        d={`M ${-HEAD_R - 2} ${HEAD_Y - 4} L ${-HEAD_R + 4} ${HEAD_Y - HEAD_R + 6} L ${-34} ${HEAD_Y - HEAD_R - 22} L ${-22} ${HEAD_Y - HEAD_R - 4} L ${-6} ${HEAD_Y - HEAD_R - 34} L ${4} ${HEAD_Y - HEAD_R - 6} L ${26} ${HEAD_Y - HEAD_R - 28} L ${28} ${HEAD_Y - HEAD_R - 2} L ${54} ${HEAD_Y - HEAD_R - 14} L ${HEAD_R - 2} ${HEAD_Y - 30} L ${HEAD_R + 2} ${HEAD_Y - 4} Q ${HEAD_R - 8} ${HEAD_Y - 26} ${18 * facing} ${HEAD_Y - 28} Q ${-22 * facing} ${HEAD_Y - 32} ${-HEAD_R - 2} ${HEAD_Y - 4} Z`}
+        fill={hairColor}
+      />
+    ) : hair === "curly" ? (
+      <g>
+        {[-26, -8, 10, 28].map((cx) => (
+          <circle key={cx} cx={cx} cy={HEAD_Y - HEAD_R + 8} r={13} fill={hairColor} />
+        ))}
+      </g>
+    ) : hair === "swoop" ? (
+      <g>
+        <path
+          d={`M ${-HEAD_R * facing} ${HEAD_Y - 2} Q ${(-HEAD_R - 4) * facing} ${HEAD_Y - HEAD_R - 12} ${4 * facing} ${HEAD_Y - HEAD_R - 14} Q ${(HEAD_R + 8) * facing} ${HEAD_Y - HEAD_R - 12} ${(HEAD_R + 2) * facing} ${HEAD_Y - 4} Q ${(HEAD_R - 4) * facing} ${HEAD_Y - 22} ${(HEAD_R - 14) * facing} ${HEAD_Y - 26} Q ${8 * facing} ${HEAD_Y - 22} ${-24 * facing} ${HEAD_Y - 30} Q ${-36 * facing} ${HEAD_Y - 22} ${-HEAD_R * facing} ${HEAD_Y - 2} Z`}
+          fill={hairColor}
+        />
+        <path d={`M ${16 * facing} ${HEAD_Y - HEAD_R - 6} Q ${-4 * facing} ${HEAD_Y - HEAD_R + 4} ${-20 * facing} ${HEAD_Y - 32}`} strokeWidth={thin} />
+        <path d={`M ${30 * facing} ${HEAD_Y - HEAD_R - 2} Q ${14 * facing} ${HEAD_Y - HEAD_R + 8} ${4 * facing} ${HEAD_Y - 28}`} strokeWidth={thin} />
+      </g>
+    ) : hair === "messy" ? (
+      <path
+        d={`M ${-HEAD_R} ${HEAD_Y - 4} L ${-HEAD_R + 2} ${HEAD_Y - HEAD_R + 4} Q ${-38} ${HEAD_Y - HEAD_R - 20} ${-22} ${HEAD_Y - HEAD_R - 10} Q ${-14} ${HEAD_Y - HEAD_R - 26} ${0} ${HEAD_Y - HEAD_R - 12} Q ${12} ${HEAD_Y - HEAD_R - 26} ${22} ${HEAD_Y - HEAD_R - 10} Q ${38} ${HEAD_Y - HEAD_R - 22} ${HEAD_R - 2} ${HEAD_Y - HEAD_R + 4} L ${HEAD_R} ${HEAD_Y - 4} Q ${HEAD_R - 6} ${HEAD_Y - 20} ${26} ${HEAD_Y - 24} L ${18} ${HEAD_Y - 16} L ${8} ${HEAD_Y - 27} L ${-4} ${HEAD_Y - 17} L ${-14} ${HEAD_Y - 28} L ${-24} ${HEAD_Y - 19} Q ${-36} ${HEAD_Y - 24} ${-HEAD_R} ${HEAD_Y - 4} Z`}
+        fill={hairColor}
+      />
+    ) : hair === "curlybob" ? (
+      <g>
+        {[
+          [-26, HEAD_Y - HEAD_R + 12],
+          [-8, HEAD_Y - HEAD_R + 6],
+          [10, HEAD_Y - HEAD_R + 6],
+          [27, HEAD_Y - HEAD_R + 12],
+        ].map(([cx, cy]) => (
+          <circle key={cx} cx={cx} cy={cy} r={12} fill={hairColor} />
+        ))}
+      </g>
+    ) : hair === "bangs" ? (
+      <path
+        d={`M ${-HEAD_R - 2} ${HEAD_Y - 4} Q ${-HEAD_R - 4} ${HEAD_Y - HEAD_R - 10} 0 ${HEAD_Y - HEAD_R - 10} Q ${HEAD_R + 4} ${HEAD_Y - HEAD_R - 10} ${HEAD_R + 2} ${HEAD_Y - 4} L ${HEAD_R - 4} ${HEAD_Y - 22} L ${-HEAD_R + 4} ${HEAD_Y - 22} Z`}
+        fill={hairColor}
+      />
+    ) : hair === "short" ? (
       <path d={`M ${-HEAD_R} ${HEAD_Y - 4} Q ${-HEAD_R - 2} ${HEAD_Y - HEAD_R - 8} 0 ${HEAD_Y - HEAD_R - 8} Q ${HEAD_R + 2} ${HEAD_Y - HEAD_R - 8} ${HEAD_R} ${HEAD_Y - 4} Q ${HEAD_R - 8} ${HEAD_Y - 26} ${18 * facing} ${HEAD_Y - 28} Q ${-22 * facing} ${HEAD_Y - 32} ${-HEAD_R} ${HEAD_Y - 4} Z`} fill={hairColor} />
     ) : (
       // side-parted fringe
       <path d={`M ${-HEAD_R - 2} ${HEAD_Y - 8} Q ${-HEAD_R - 4} ${HEAD_Y - HEAD_R - 10} 0 ${HEAD_Y - HEAD_R - 10} Q ${HEAD_R + 4} ${HEAD_Y - HEAD_R - 10} ${HEAD_R + 2} ${HEAD_Y - 8} Q ${HEAD_R - 10} ${HEAD_Y - 30} ${16 * facing} ${HEAD_Y - 36} Q ${-10 * facing} ${HEAD_Y - 32} ${-HEAD_R - 2} ${HEAD_Y - 8} Z`} fill={hairColor} />
     );
 
+  // hair follows the head shape: squeezed for oval/square, widened for wide (round = no wrapper, old pixels unchanged)
+  const hairK = headShape === "oval" ? (HEAD_R - 5) / HEAD_R : headShape === "wide" ? (HEAD_R + 5) / HEAD_R : headShape === "square" ? (HEAD_R - 2) / HEAD_R : 1;
+  const fitHair = (el: React.ReactNode) => (hairK === 1 ? el : <g transform={`translate(0 ${HEAD_Y}) scale(${hairK} 1) translate(0 ${-HEAD_Y})`}>{el}</g>);
   const [bIn, bOut] = BROWS[expression];
   const browY = HEAD_Y - 16;
 
@@ -350,10 +422,18 @@ export const Toon: React.FC<ToonProps> = ({
         ))}
 
         {/* Neck, hair (back), head, hair (front) */}
-        {hairBack}
+        {fitHair(hairBack)}
         {tube(`M 0 ${HEAD_Y + HEAD_R - 8} L 0 -262`, 13, SKIN)}
-        <circle cx={0} cy={HEAD_Y} r={HEAD_R} fill={SKIN} />
-        {hairFront}
+        {headShape === "oval" ? (
+          <ellipse cx={0} cy={HEAD_Y + 2} rx={HEAD_R - 5} ry={HEAD_R + 4} fill={SKIN} />
+        ) : headShape === "wide" ? (
+          <ellipse cx={0} cy={HEAD_Y + 1} rx={HEAD_R + 5} ry={HEAD_R - 3} fill={SKIN} />
+        ) : headShape === "square" ? (
+          <rect x={-HEAD_R + 2} y={HEAD_Y - HEAD_R} width={2 * HEAD_R - 4} height={2 * HEAD_R + 2} rx={20} fill={SKIN} />
+        ) : (
+          <circle cx={0} cy={HEAD_Y} r={HEAD_R} fill={SKIN} />
+        )}
+        {fitHair(hairFront)}
         {/* short chin beard: stays on the jaw so the neck shows */}
         {beard && <path d={`M ${-HEAD_R + 6} ${HEAD_Y + 18} Q ${-HEAD_R + 14} ${HEAD_Y + HEAD_R + 2} 0 ${HEAD_Y + HEAD_R + 4} Q ${HEAD_R - 14} ${HEAD_Y + HEAD_R + 2} ${HEAD_R - 6} ${HEAD_Y + 18} Q ${HEAD_R - 16} ${HEAD_Y + 32} 0 ${HEAD_Y + 33} Q ${-HEAD_R + 16} ${HEAD_Y + 32} ${-HEAD_R + 6} ${HEAD_Y + 18} Z`} fill={hairColor} />}
         {clip && <rect x={20 * facing - 7} y={HEAD_Y - 40} width={14} height={6} rx={3} fill={clip} strokeWidth={thin} transform={`rotate(${-20 * facing} ${20 * facing} ${HEAD_Y - 37})`} />}

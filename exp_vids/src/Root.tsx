@@ -57,6 +57,7 @@ import { POSTS as WI_POSTS } from "./WhyIgnoring/community";
 import { BF_COMPS } from "./BrainFreeze/compositions";
 import { BW_COMPS } from "./Brainwash/compositions";
 import { AW_COMPS } from "./Aware/compositions";
+import { TI_COMPS } from "./Isolation/compositions";
 import { GQ_PART1, GQ_PART2, GQ_PART3, GQ_PART4, GQ_PART5, GQ_PART6, GQ_PART7, GQ_FULL } from "./GoQuiet/compositions";
 
 // Finished stories stay in the code but are hidden from the Studio sidebar.
@@ -290,6 +291,10 @@ const ArchiveCompositions: React.FC = () => {
 export const RemotionRoot: React.FC = () => (
   <>
     {SHOW_ARCHIVE && <ArchiveCompositions />}
+    {/* Story 09 — What Total Isolation Actually Does to Your Brain */}
+    {TI_COMPS.map(({ id, C, frames }) => (
+      <Composition key={id} id={id} component={C} durationInFrames={frames} fps={30} width={1920} height={1080} />
+    ))}
     {/* Story 08 — Why Being Too Aware Exhausts Your Nervous System */}
     {AW_COMPS.map(({ id, C, frames }) => (
       <Composition key={id} id={id} component={C} durationInFrames={frames} fps={30} width={1920} height={1080} />

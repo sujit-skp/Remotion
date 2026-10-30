@@ -1,0 +1,476 @@
+{
+ "engine": "azure",
+ "text": "[urgent] You walk thirty-six hours with two friends and never stop, but you count four of you. Why? And who is the stranger you never see?\n[calm wonder] In 1916, Ernest Shackleton and two of his men crossed the frozen mountains of South Georgia.\n[quiet intensity] Later, he wrote that it often seemed they were four people, not three.\n[tense curiosity] In 2006, doctors in Switzerland stimulated one spot in a patient's brain. She felt someone standing behind her.\n[thoughtful reflection] The stranger was her own body, felt in the wrong place.\n[excited] Follow Bazinga Reality on Instagram, and subscribe on YouTube for the full story.",
+ "words": [
+  {
+   "word": "You",
+   "start": 0.027,
+   "end": 0.175
+  },
+  {
+   "word": "walk",
+   "start": 0.175,
+   "end": 0.397
+  },
+  {
+   "word": "thirty-six",
+   "start": 0.398,
+   "end": 0.879
+  },
+  {
+   "word": "hours",
+   "start": 0.879,
+   "end": 1.212
+  },
+  {
+   "word": "with",
+   "start": 1.212,
+   "end": 1.3599999999999999
+  },
+  {
+   "word": "two",
+   "start": 1.361,
+   "end": 1.546
+  },
+  {
+   "word": "friends",
+   "start": 1.546,
+   "end": 1.8780000000000001
+  },
+  {
+   "word": "and",
+   "start": 1.878,
+   "end": 1.99
+  },
+  {
+   "word": "never",
+   "start": 1.99,
+   "end": 2.211
+  },
+  {
+   "word": "stop,",
+   "start": 2.212,
+   "end": 2.842
+  },
+  {
+   "word": "but",
+   "start": 2.842,
+   "end": 3.027
+  },
+  {
+   "word": "you",
+   "start": 3.027,
+   "end": 3.137
+  },
+  {
+   "word": "count",
+   "start": 3.137,
+   "end": 3.3970000000000002
+  },
+  {
+   "word": "four",
+   "start": 3.398,
+   "end": 3.7310000000000003
+  },
+  {
+   "word": "of",
+   "start": 3.731,
+   "end": 3.842
+  },
+  {
+   "word": "you.",
+   "start": 3.842,
+   "end": 4.249
+  },
+  {
+   "word": "Why?",
+   "start": 4.509,
+   "end": 4.953
+  },
+  {
+   "word": "And",
+   "start": 5.361,
+   "end": 5.5089999999999995
+  },
+  {
+   "word": "who",
+   "start": 5.509,
+   "end": 5.657
+  },
+  {
+   "word": "is",
+   "start": 5.657,
+   "end": 5.768
+  },
+  {
+   "word": "the",
+   "start": 5.768,
+   "end": 5.879
+  },
+  {
+   "word": "stranger",
+   "start": 5.879,
+   "end": 6.286
+  },
+  {
+   "word": "you",
+   "start": 6.287,
+   "end": 6.435
+  },
+  {
+   "word": "never",
+   "start": 6.435,
+   "end": 6.694
+  },
+  {
+   "word": "see?",
+   "start": 6.694,
+   "end": 7.212
+  },
+  {
+   "word": "In 1916,",
+   "start": 7.824,
+   "end": 9.157
+  },
+  {
+   "word": "Ernest",
+   "start": 9.202,
+   "end": 9.602
+  },
+  {
+   "word": "Shackleton",
+   "start": 9.602,
+   "end": 10.134
+  },
+  {
+   "word": "and",
+   "start": 10.134,
+   "end": 10.268
+  },
+  {
+   "word": "two",
+   "start": 10.268,
+   "end": 10.445
+  },
+  {
+   "word": "of",
+   "start": 10.446,
+   "end": 10.578
+  },
+  {
+   "word": "his",
+   "start": 10.578,
+   "end": 10.754999999999999
+  },
+  {
+   "word": "men",
+   "start": 10.756,
+   "end": 11.112
+  },
+  {
+   "word": "crossed",
+   "start": 11.113,
+   "end": 11.557
+  },
+  {
+   "word": "the",
+   "start": 11.557,
+   "end": 11.689
+  },
+  {
+   "word": "frozen",
+   "start": 11.69,
+   "end": 12.18
+  },
+  {
+   "word": "mountains",
+   "start": 12.18,
+   "end": 12.668
+  },
+  {
+   "word": "of",
+   "start": 12.668,
+   "end": 12.755999999999998
+  },
+  {
+   "word": "South",
+   "start": 12.757,
+   "end": 13.112
+  },
+  {
+   "word": "Georgia.",
+   "start": 13.113,
+   "end": 13.824
+  },
+  {
+   "word": "Later,",
+   "start": 14.5,
+   "end": 14.891
+  },
+  {
+   "word": "he",
+   "start": 14.892,
+   "end": 15.109
+  },
+  {
+   "word": "wrote",
+   "start": 15.109,
+   "end": 15.326
+  },
+  {
+   "word": "that",
+   "start": 15.327,
+   "end": 15.5
+  },
+  {
+   "word": "it",
+   "start": 15.5,
+   "end": 15.586
+  },
+  {
+   "word": "often",
+   "start": 15.587,
+   "end": 16.021
+  },
+  {
+   "word": "seemed",
+   "start": 16.022,
+   "end": 16.456
+  },
+  {
+   "word": "they",
+   "start": 16.457,
+   "end": 16.63
+  },
+  {
+   "word": "were",
+   "start": 16.631,
+   "end": 16.847
+  },
+  {
+   "word": "four",
+   "start": 16.847,
+   "end": 17.152
+  },
+  {
+   "word": "people,",
+   "start": 17.153,
+   "end": 17.759999999999998
+  },
+  {
+   "word": "not",
+   "start": 17.804,
+   "end": 18.022
+  },
+  {
+   "word": "three.",
+   "start": 18.022,
+   "end": 18.674
+  },
+  {
+   "word": "In 2006,",
+   "start": 18.945,
+   "end": 20.226
+  },
+  {
+   "word": "doctors",
+   "start": 20.304,
+   "end": 20.77
+  },
+  {
+   "word": "in",
+   "start": 20.77,
+   "end": 20.847
+  },
+  {
+   "word": "Switzerland",
+   "start": 20.848,
+   "end": 21.43
+  },
+  {
+   "word": "stimulated",
+   "start": 21.43,
+   "end": 22.051
+  },
+  {
+   "word": "one",
+   "start": 22.051,
+   "end": 22.360999999999997
+  },
+  {
+   "word": "spot",
+   "start": 22.362,
+   "end": 22.749
+  },
+  {
+   "word": "in",
+   "start": 22.749,
+   "end": 22.866
+  },
+  {
+   "word": "a",
+   "start": 22.867,
+   "end": 22.944000000000003
+  },
+  {
+   "word": "patient's",
+   "start": 22.945,
+   "end": 23.333000000000002
+  },
+  {
+   "word": "brain.",
+   "start": 23.333,
+   "end": 23.642999999999997
+  },
+  {
+   "word": "She",
+   "start": 23.644,
+   "end": 23.837999999999997
+  },
+  {
+   "word": "felt",
+   "start": 23.838,
+   "end": 23.993000000000002
+  },
+  {
+   "word": "someone",
+   "start": 24.071,
+   "end": 24.537000000000003
+  },
+  {
+   "word": "standing",
+   "start": 24.537,
+   "end": 25.273999999999997
+  },
+  {
+   "word": "behind",
+   "start": 25.275,
+   "end": 25.624
+  },
+  {
+   "word": "her.",
+   "start": 25.624,
+   "end": 26.012
+  },
+  {
+   "word": "The",
+   "start": 26.584,
+   "end": 26.714
+  },
+  {
+   "word": "stranger",
+   "start": 26.714,
+   "end": 27.148
+  },
+  {
+   "word": "was",
+   "start": 27.149,
+   "end": 27.322
+  },
+  {
+   "word": "her",
+   "start": 27.323,
+   "end": 27.496
+  },
+  {
+   "word": "own",
+   "start": 27.497,
+   "end": 27.669999999999998
+  },
+  {
+   "word": "body,",
+   "start": 27.671,
+   "end": 28.323
+  },
+  {
+   "word": "felt",
+   "start": 28.41,
+   "end": 28.8
+  },
+  {
+   "word": "in",
+   "start": 28.8,
+   "end": 28.886
+  },
+  {
+   "word": "the",
+   "start": 28.887,
+   "end": 29.018
+  },
+  {
+   "word": "wrong",
+   "start": 29.019,
+   "end": 29.322
+  },
+  {
+   "word": "place.",
+   "start": 29.322,
+   "end": 30.105
+  },
+  {
+   "word": "Follow",
+   "start": 30.624,
+   "end": 30.883
+  },
+  {
+   "word": "Bazinga",
+   "start": 30.883,
+   "end": 31.253
+  },
+  {
+   "word": "Reality",
+   "start": 31.253,
+   "end": 31.697
+  },
+  {
+   "word": "on",
+   "start": 31.698,
+   "end": 31.846
+  },
+  {
+   "word": "Instagram,",
+   "start": 31.846,
+   "end": 32.474
+  },
+  {
+   "word": "and",
+   "start": 32.512,
+   "end": 32.661
+  },
+  {
+   "word": "subscribe",
+   "start": 32.661,
+   "end": 33.104
+  },
+  {
+   "word": "on",
+   "start": 33.104,
+   "end": 33.216
+  },
+  {
+   "word": "YouTube",
+   "start": 33.216,
+   "end": 33.548
+  },
+  {
+   "word": "for",
+   "start": 33.549,
+   "end": 33.624
+  },
+  {
+   "word": "the",
+   "start": 33.624,
+   "end": 33.735
+  },
+  {
+   "word": "full",
+   "start": 33.735,
+   "end": 33.919
+  },
+  {
+   "word": "story.",
+   "start": 33.919,
+   "end": 34.437999999999995
+  }
+ ]
+}

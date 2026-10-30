@@ -1,0 +1,371 @@
+{
+ "engine": "azure",
+ "text": "[urgent] You get one compliment, and your brain freezes. Why? And how do you stop it before you lose the moment?\n[quiet intensity] Psychologists call it fear of positive evaluation. Praise feels like a bill.\n[warm encouragement] Try this. Pause two seconds, breathe, then just say thank you.\n[calm wonder] Want to understand why your brain does things like this?\n[excited] Follow Bazinga Reality, for real science and ridiculous drawings.\n[warm encouragement] And subscribe to our YouTube channel, for more episodes of reality.",
+ "words": [
+  {
+   "word": "You",
+   "start": 0.027,
+   "end": 0.175
+  },
+  {
+   "word": "get",
+   "start": 0.175,
+   "end": 0.286
+  },
+  {
+   "word": "one",
+   "start": 0.287,
+   "end": 0.472
+  },
+  {
+   "word": "compliment,",
+   "start": 0.472,
+   "end": 0.99
+  },
+  {
+   "word": "and",
+   "start": 1.027,
+   "end": 1.138
+  },
+  {
+   "word": "your",
+   "start": 1.138,
+   "end": 1.2859999999999998
+  },
+  {
+   "word": "brain",
+   "start": 1.287,
+   "end": 1.472
+  },
+  {
+   "word": "freezes.",
+   "start": 1.472,
+   "end": 2.064
+  },
+  {
+   "word": "Why?",
+   "start": 2.582,
+   "end": 3.174
+  },
+  {
+   "word": "And",
+   "start": 3.545,
+   "end": 3.693
+  },
+  {
+   "word": "how",
+   "start": 3.693,
+   "end": 3.879
+  },
+  {
+   "word": "do",
+   "start": 3.879,
+   "end": 3.953
+  },
+  {
+   "word": "you",
+   "start": 3.953,
+   "end": 4.064
+  },
+  {
+   "word": "stop",
+   "start": 4.064,
+   "end": 4.434
+  },
+  {
+   "word": "it",
+   "start": 4.435,
+   "end": 4.545999999999999
+  },
+  {
+   "word": "before",
+   "start": 4.546,
+   "end": 4.916
+  },
+  {
+   "word": "you",
+   "start": 4.916,
+   "end": 4.99
+  },
+  {
+   "word": "lose",
+   "start": 4.99,
+   "end": 5.138
+  },
+  {
+   "word": "the",
+   "start": 5.138,
+   "end": 5.249
+  },
+  {
+   "word": "moment?",
+   "start": 5.25,
+   "end": 5.62
+  },
+  {
+   "word": "Psychologists",
+   "start": 6.24,
+   "end": 7.066
+  },
+  {
+   "word": "call",
+   "start": 7.067,
+   "end": 7.327
+  },
+  {
+   "word": "it",
+   "start": 7.327,
+   "end": 7.631
+  },
+  {
+   "word": "fear",
+   "start": 7.632,
+   "end": 8.109
+  },
+  {
+   "word": "of",
+   "start": 8.109,
+   "end": 8.284
+  },
+  {
+   "word": "positive",
+   "start": 8.284,
+   "end": 8.805000000000001
+  },
+  {
+   "word": "evaluation.",
+   "start": 8.806,
+   "end": 9.761999999999999
+  },
+  {
+   "word": "Praise",
+   "start": 10.327,
+   "end": 10.935
+  },
+  {
+   "word": "feels",
+   "start": 10.936,
+   "end": 11.24
+  },
+  {
+   "word": "like",
+   "start": 11.24,
+   "end": 11.413
+  },
+  {
+   "word": "a",
+   "start": 11.414,
+   "end": 11.5
+  },
+  {
+   "word": "bill.",
+   "start": 11.501,
+   "end": 12.152999999999999
+  },
+  {
+   "word": "Try",
+   "start": 12.772,
+   "end": 13.063
+  },
+  {
+   "word": "this.",
+   "start": 13.064,
+   "end": 13.772
+  },
+  {
+   "word": "Pause",
+   "start": 14.106,
+   "end": 14.481
+  },
+  {
+   "word": "two",
+   "start": 14.481,
+   "end": 14.647
+  },
+  {
+   "word": "seconds,",
+   "start": 14.647,
+   "end": 15.313
+  },
+  {
+   "word": "breathe,",
+   "start": 15.48,
+   "end": 16.438
+  },
+  {
+   "word": "then",
+   "start": 16.772,
+   "end": 16.938
+  },
+  {
+   "word": "just",
+   "start": 16.939,
+   "end": 17.189
+  },
+  {
+   "word": "say",
+   "start": 17.189,
+   "end": 17.355
+  },
+  {
+   "word": "thank",
+   "start": 17.356,
+   "end": 17.689
+  },
+  {
+   "word": "you.",
+   "start": 17.689,
+   "end": 18.064
+  },
+  {
+   "word": "Want",
+   "start": 18.355,
+   "end": 18.577
+  },
+  {
+   "word": "to",
+   "start": 18.577,
+   "end": 18.621000000000002
+  },
+  {
+   "word": "understand",
+   "start": 18.622,
+   "end": 19.244
+  },
+  {
+   "word": "why",
+   "start": 19.244,
+   "end": 19.509999999999998
+  },
+  {
+   "word": "your",
+   "start": 19.51,
+   "end": 19.687
+  },
+  {
+   "word": "brain",
+   "start": 19.688,
+   "end": 19.999
+  },
+  {
+   "word": "does",
+   "start": 19.999,
+   "end": 20.176
+  },
+  {
+   "word": "things",
+   "start": 20.177,
+   "end": 20.488
+  },
+  {
+   "word": "like",
+   "start": 20.488,
+   "end": 20.665
+  },
+  {
+   "word": "this?",
+   "start": 20.666,
+   "end": 21.243000000000002
+  },
+  {
+   "word": "Follow",
+   "start": 21.848,
+   "end": 22.180999999999997
+  },
+  {
+   "word": "Bazinga",
+   "start": 22.181,
+   "end": 22.551000000000002
+  },
+  {
+   "word": "Reality,",
+   "start": 22.551,
+   "end": 23.253999999999998
+  },
+  {
+   "word": "for",
+   "start": 23.255,
+   "end": 23.477
+  },
+  {
+   "word": "real",
+   "start": 23.477,
+   "end": 23.809
+  },
+  {
+   "word": "science",
+   "start": 23.81,
+   "end": 24.291
+  },
+  {
+   "word": "and",
+   "start": 24.291,
+   "end": 24.44
+  },
+  {
+   "word": "ridiculous",
+   "start": 24.44,
+   "end": 25.068
+  },
+  {
+   "word": "drawings.",
+   "start": 25.069,
+   "end": 25.662
+  },
+  {
+   "word": "And",
+   "start": 26.228,
+   "end": 26.394000000000002
+  },
+  {
+   "word": "subscribe",
+   "start": 26.395,
+   "end": 26.895
+  },
+  {
+   "word": "to",
+   "start": 26.895,
+   "end": 26.977999999999998
+  },
+  {
+   "word": "our",
+   "start": 26.978,
+   "end": 27.144000000000002
+  },
+  {
+   "word": "YouTube",
+   "start": 27.145,
+   "end": 27.477999999999998
+  },
+  {
+   "word": "channel,",
+   "start": 27.478,
+   "end": 27.894000000000002
+  },
+  {
+   "word": "for",
+   "start": 27.937,
+   "end": 28.103
+  },
+  {
+   "word": "more",
+   "start": 28.103,
+   "end": 28.311
+  },
+  {
+   "word": "episodes",
+   "start": 28.312,
+   "end": 29.019000000000002
+  },
+  {
+   "word": "of",
+   "start": 29.019,
+   "end": 29.227999999999998
+  },
+  {
+   "word": "reality.",
+   "start": 29.228,
+   "end": 30.018
+  }
+ ]
+}

@@ -154,6 +154,7 @@ The user does not want approval stops: make these decisions yourself from the st
 - Real people appear as plain stick figures with a name tag — no likenesses. **But the first time a real person is named, show their real photo first** when a free one exists (user, 2026-10-22): Story 07's `PersonIntro` (scene dims, framed real photo + name + credit, ~3 s), photos from Wikimedia Commons (public domain / CC, credited).
 - **Calm scenes, not noisy**: only the props a beat needs (2–4 per set) on simple walls/skies; no wallpaper patterns, rows of objects or decorative clutter (user, 2026-10-13).
 - **Adult characters (audience 25+)**: ~4 heads tall, small dot eyes + eyebrows, no kid blush/bows/pigtails; women in fitted dresses, men in collared shirts. Arms come out from UNDER the sleeve and both arms are always visible. **Hands have a palm, four separate fingers and a thumb** (`src/core/Toon.tsx` `Hand`; no mitten/glove blobs), and **the neck always shows**: long hair falls as side locks behind the neck, never a sheet around the face (it read as a hijab — user, 2026-10-16 and 2026-10-17). Check both in a close-up still (`BF-Close` pattern). New stories use `src/core/` (Toon, MindBrain, PAL). **Thin black outlines (~2 px on screen)** on characters and props. Reference: `src/WhyIgnoring/lib/Toon.tsx`.
+- **Varied, funny hair** (user, 2026-10-29, Story 09: "every character has similar hair … give some funny looking hair styles"): give each character a different `hair` from core Toon (swoop, messy, spiky, curly, bald; women bangs, curlybob, bob, bun, lowpony, long — sheet `Stories/09 …/media/images/preview/hair-options.png`; the first quiff/afro/fur-hood drafts were rejected as ugly), never the same short cut on everyone; hats/helmets must cover the whole head they sit on (the Brain's helmet spans its full blob).
 - **Readable labels**: every `<text>` in a scene gets `stroke="none"` (an inherited outline smudges the letters), ≥ ~30 px at 1080p, dark text on a light label panel; glows and light cones get no outline either. Men must read as men in every era (Stone-Age men: hide top + trousers, not a dress-like tunic).
 - **Eye-pleasing, colour-blind-friendlier palette** (`src/WhyIgnoring/lib/palette.ts`): warm muted-bright colours; never carry meaning with red vs green alone — use blue vs orange plus a shape (✓/✗).
 - **Own setup per story**: every story gets its own newly designed sets/environments (not reused sets from earlier stories, not generic dark rooms); bright and detailed.
@@ -162,8 +163,8 @@ The user does not want approval stops: make these decisions yourself from the st
   **One exception, the on-screen HOST** (user, 2026-10-24, after `Stories/08 WhyBeingToAwareHurts/media/refVid/`): "Bazi",
   `src/core/Host.tsx`, is the narrator's face and the only character whose mouth moves, and only while the narrator speaks
   (`talk` 0–1 from the voiceover word timings). Cute chibi look; hair and face give "a glance of" Trump (user's request: a
-  caricature-style nod, not a copy — swept golden swoop, warm tan, slightly hooded eyes, small pursed mouth; never named, no
-  flag colours). **Draft 5 (user, 2026-10-24, after the hook sample: "too big", "reduce the tummy", "not that cute —
+  caricature-style nod, not a copy — swept golden swoop, warm tan, slightly hooded eyes, small pursed mouth; no flag
+  colours). **Name: "Trump"** (user, 2026-10-29, Story 09: "we will call our host as - Trump"; was "Bazi", unnamed on screen). **Draft 5 (user, 2026-10-24, after the hook sample: "too big", "reduce the tummy", "not that cute —
   take the inspiration from the ref video")**: a pure stick figure like the reference host — one thin body line, thin limbs
   with line hands (4 fingers + thumb), a big round light-peach face (dot eyes, cheeks, small smile; a small round "o" when
   talking), the golden swoop as his signature, a slim red tie as the accent, a small navy hip piece, a tall star staff held
@@ -203,6 +204,10 @@ The user does not want approval stops: make these decisions yourself from the st
    - Fast stills: `npx remotion bundle --out-dir=<tmp>/bundle` once, then `OFFSET=<PARTN_START> node scripts/stills.cjs <tmp>/bundle <CompId> <outDir> t1 t2 …` (absolute seconds), then `bash scripts/sheets.sh <outDir> <CompId>` to tile them into contact sheets and view those images. To check one part before it is in `Root.tsx`, bundle a small `partN/entry.tsx` that calls `registerRoot` with just that composition.
 3. Render each finished part **directly in 4K** (no 1080p previews), one render at a time (building the next part meanwhile is fine). A ~2-min part takes ~20–30 min. Renders go to `Stories/<story>/media/videos/` (logs and scripts stay in `renders/`).
 4. Final compile: render the full audio (`npx remotion render <ID>-Full <story>/media/audio/full-audio.wav --codec=wav`), then join the part MP4s with ffmpeg concat (`-c:v copy`) and mux the full audio (`-c:a aac -b:a 320k`).
+   **Long films (> ~15 min): render the full audio in ~10-minute chunks** (`--frames=<a>-<b>` on the Full comp, edges in
+   pauses), concat the WAVs losslessly (`-c copy`), check the seams, then mux. One 40-min audio render (Story 09: 73k frames,
+   ~470 SFX) fills the 8 GB laptop's RAM and swaps: 26 fps fell to 5–9 fps from ~frame 45k (user, 2026-10-30: "remember it
+   for next time"). Run nothing heavy alongside, and clear old `%TEMP%\remotion-webpack-bundle-*` folders (~2 GB each) first.
 5. SFX-only changes: re-render the full audio and re-mux (~5 min); no picture re-render needed.
 
 ## Large jobs
