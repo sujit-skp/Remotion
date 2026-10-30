@@ -71,3 +71,6 @@ __pycache__/
 
 # Flow extension: the loaded story's folder (absolute path, per machine), written by tools/flow-load.mjs
 DevKathaHQ/extension/flow_target.json
+
+# Blender auto-backup copies
+*.blend1

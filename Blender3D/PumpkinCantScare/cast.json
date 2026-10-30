@@ -1,0 +1,13 @@
+{
+  "lang": "en-US",
+  "gaps": { "line": 0.3, "sameSpeaker": 0.25, "section": 0.7, "lead": 0.4, "tail": 1.0 },
+  "voices": {
+    "NARRATOR": { "voice": "en-US-AriaNeural", "styles": true, "style": "excited", "rate": 0, "pitch": 0,
+                  "styleMap": { "sad": "friendly" } },
+    "PIP": { "voice": "en-US-JasonNeural", "styles": true, "style": "cheerful", "rate": 0, "pitch": 12,
+             "styleMap": { "sad": "hopeful" } },
+    "GHOST": { "voice": "en-US-AnaNeural", "rate": 0, "pitch": 0 },
+    "BAT": { "voice": "en-GB-MaisieNeural", "rate": 0, "pitch": 6 }
+  },
+  "groups": { "ALL": ["PIP", "GHOST", "BAT"] }
+}

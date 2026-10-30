@@ -1,0 +1,421 @@
+{
+ "duration": 30.109,
+ "sections": [
+  {
+   "n": 1,
+   "title": "1. The Practice",
+   "start": 0,
+   "end": 8.343
+  },
+  {
+   "n": 2,
+   "title": "2. The Big Boo",
+   "start": 8.343,
+   "end": 9.585
+  },
+  {
+   "n": 3,
+   "title": "3. The Ghost Laughs",
+   "start": 9.585,
+   "end": 14.225
+  },
+  {
+   "n": 4,
+   "title": "4. A Little Sad",
+   "start": 14.225,
+   "end": 21.622
+  },
+  {
+   "n": 5,
+   "title": "5. Halloween Party",
+   "start": 21.622,
+   "end": 30.109
+  }
+ ],
+ "lines": [
+  {
+   "id": 0,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": "excited",
+   "text": "Can you guess why Pip the Pumpkin has never scared one ghost before Halloween?",
+   "start": 0.4,
+   "end": 4.581,
+   "words": [
+    {
+     "w": "Can",
+     "s": 0.4,
+     "e": 0.583
+    },
+    {
+     "w": "you",
+     "s": 0.595,
+     "e": 0.72
+    },
+    {
+     "w": "guess",
+     "s": 0.733,
+     "e": 1.033
+    },
+    {
+     "w": "why",
+     "s": 1.045,
+     "e": 1.233
+    },
+    {
+     "w": "Pip",
+     "s": 1.245,
+     "e": 1.52
+    },
+    {
+     "w": "the",
+     "s": 1.533,
+     "e": 1.645
+    },
+    {
+     "w": "Pumpkin",
+     "s": 1.658,
+     "e": 2.083
+    },
+    {
+     "w": "has",
+     "s": 2.095,
+     "e": 2.283
+    },
+    {
+     "w": "never",
+     "s": 2.295,
+     "e": 2.62
+    },
+    {
+     "w": "scared",
+     "s": 2.633,
+     "e": 2.97
+    },
+    {
+     "w": "one",
+     "s": 2.983,
+     "e": 3.208
+    },
+    {
+     "w": "ghost",
+     "s": 3.22,
+     "e": 3.57
+    },
+    {
+     "w": "before",
+     "s": 3.583,
+     "e": 3.895
+    },
+    {
+     "w": "Halloween?",
+     "s": 3.908,
+     "e": 4.52
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "section": 1,
+   "speaker": "PIP",
+   "style": "excited",
+   "text": "Rawr! My scariest face!",
+   "start": 4.881,
+   "end": 7.993,
+   "words": [
+    {
+     "w": "Rawr!",
+     "s": 4.881,
+     "e": 5.549
+    },
+    {
+     "w": "My",
+     "s": 6.411,
+     "e": 6.649
+    },
+    {
+     "w": "scariest",
+     "s": 6.661,
+     "e": 7.299
+    },
+    {
+     "w": "face!",
+     "s": 7.311,
+     "e": 8.011
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "section": 2,
+   "speaker": "PIP",
+   "style": "shouting",
+   "text": "Boo!",
+   "start": 8.693,
+   "end": 9.235,
+   "words": [
+    {
+     "w": "Boo!",
+     "s": 8.693,
+     "e": 9.231
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "section": 3,
+   "speaker": "GHOST",
+   "style": "cheerful",
+   "text": "Hee hee hee! You're way too cute to be scary!",
+   "start": 9.935,
+   "end": 13.875,
+   "words": [
+    {
+     "w": "Hee",
+     "s": 9.935,
+     "e": 10.196
+    },
+    {
+     "w": "hee",
+     "s": 10.209,
+     "e": 10.459
+    },
+    {
+     "w": "hee!",
+     "s": 10.471,
+     "e": 10.796
+    },
+    {
+     "w": "You're",
+     "s": 11.659,
+     "e": 11.946
+    },
+    {
+     "w": "way",
+     "s": 11.959,
+     "e": 12.209
+    },
+    {
+     "w": "too",
+     "s": 12.221,
+     "e": 12.546
+    },
+    {
+     "w": "cute",
+     "s": 12.559,
+     "e": 12.921
+    },
+    {
+     "w": "to",
+     "s": 12.934,
+     "e": 13.059
+    },
+    {
+     "w": "be",
+     "s": 13.071,
+     "e": 13.221
+    },
+    {
+     "w": "scary!",
+     "s": 13.234,
+     "e": 13.859
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "section": 4,
+   "speaker": "PIP",
+   "style": "sad",
+   "text": "Aww. I can't scare anyone.",
+   "start": 14.575,
+   "end": 17.485,
+   "words": [
+    {
+     "w": "Aww.",
+     "s": 14.575,
+     "e": 15.054
+    },
+    {
+     "w": "I",
+     "s": 15.916,
+     "e": 16.116
+    },
+    {
+     "w": "can't",
+     "s": 16.129,
+     "e": 16.454
+    },
+    {
+     "w": "scare",
+     "s": 16.466,
+     "e": 16.866
+    },
+    {
+     "w": "anyone.",
+     "s": 16.879,
+     "e": 17.379
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "section": 4,
+   "speaker": "GHOST",
+   "style": "cheerful",
+   "text": "But you made me smile. That's even better!",
+   "start": 17.785,
+   "end": 21.272,
+   "words": [
+    {
+     "w": "But",
+     "s": 17.785,
+     "e": 17.99
+    },
+    {
+     "w": "you",
+     "s": 18.003,
+     "e": 18.165
+    },
+    {
+     "w": "made",
+     "s": 18.178,
+     "e": 18.465
+    },
+    {
+     "w": "me",
+     "s": 18.478,
+     "e": 18.64
+    },
+    {
+     "w": "smile.",
+     "s": 18.653,
+     "e": 19.24
+    },
+    {
+     "w": "That's",
+     "s": 20.103,
+     "e": 20.428
+    },
+    {
+     "w": "even",
+     "s": 20.44,
+     "e": 20.765
+    },
+    {
+     "w": "better!",
+     "s": 20.778,
+     "e": 21.253
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": "excited",
+   "text": "So Pip smiled his biggest smile, and the party began!",
+   "start": 21.972,
+   "end": 25.551,
+   "words": [
+    {
+     "w": "So",
+     "s": 21.972,
+     "e": 22.266
+    },
+    {
+     "w": "Pip",
+     "s": 22.278,
+     "e": 22.566
+    },
+    {
+     "w": "smiled",
+     "s": 22.578,
+     "e": 22.978
+    },
+    {
+     "w": "his",
+     "s": 22.991,
+     "e": 23.141
+    },
+    {
+     "w": "biggest",
+     "s": 23.153,
+     "e": 23.541
+    },
+    {
+     "w": "smile,",
+     "s": 23.553,
+     "e": 24.053
+    },
+    {
+     "w": "and",
+     "s": 24.291,
+     "e": 24.366
+    },
+    {
+     "w": "the",
+     "s": 24.378,
+     "e": 24.478
+    },
+    {
+     "w": "party",
+     "s": 24.491,
+     "e": 24.828
+    },
+    {
+     "w": "began!",
+     "s": 24.841,
+     "e": 25.491
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "section": 5,
+   "speaker": "BAT",
+   "style": "cheerful",
+   "text": "Happy Halloween, everyone!",
+   "start": 25.851,
+   "end": 27.564,
+   "words": [
+    {
+     "w": "Happy",
+     "s": 25.851,
+     "e": 26.158
+    },
+    {
+     "w": "Halloween,",
+     "s": 26.17,
+     "e": 26.758
+    },
+    {
+     "w": "everyone!",
+     "s": 26.908,
+     "e": 27.57
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "section": 5,
+   "speaker": "ALL",
+   "style": "cheerful",
+   "text": "Happy Halloween!",
+   "start": 27.864,
+   "end": 29.109,
+   "words": [
+    {
+     "w": "Happy",
+     "s": 27.864,
+     "e": 28.244
+    },
+    {
+     "w": "Halloween!",
+     "s": 28.256,
+     "e": 28.931
+    }
+   ]
+  }
+ ]
+}
