@@ -5,14 +5,14 @@ import React from "react";
 import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { Host, type HostMood } from "../core/Host";
 import { MindBrain, type BrainMood } from "../core/MindBrain";
-import { Burst, Cursor, FPS, Flash, HEAD, L, Light, Night, OUT, P, Ring, Ripple, Rise, THANKS, UI, W, WD, WE, glowText, lerp, pop, wi } from "./kit";
+import { Burst, Cursor, FPS, Flash, HEAD, L, Light, OUT, P, Ring, Ripple, Rise, UI, W, WD, WE, glowText, lerp, pop, wi } from "./kit";
 
 export const IG_HANDLE = "@bazingareality";
 export const YT_HANDLE = "@BazingaReality";
 const LOGO = staticFile("branding/br-logo-transparent.png");
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
-type Move = "none" | "up" | "left" | "zoom";
+type Move = "none" | "up" | "left" | "zoom" | "fade";
 // slower whips (promo review: "everything is moving very fast")
 const ENTER = 13;
 const EXIT = 10;
@@ -21,7 +21,7 @@ const EXIT = 10;
 export const Layer: React.FC<{ id: string; a: number; b: number; enter?: Move; exit?: Move; children: React.ReactNode }> = ({ id, a, b, enter = "none", exit = "none", children }) => {
   const f = useCurrentFrame();
   if (f < a || f >= b) return null;
-  let x = 0, y = 0, s = 1, bx = 0, by = 0;
+  let x = 0, y = 0, s = 1, bx = 0, by = 0, o = 1;
   const pin = interpolate(f, [a, a + ENTER], [0, 1], { ...clamp, easing: Easing.bezier(0.16, 1, 0.3, 1) });
   const pout = interpolate(f, [b - EXIT, b - 1], [0, 1], { ...clamp, easing: Easing.bezier(0.7, 0, 0.84, 0) });
   if (enter === "up") { y += (1 - pin) * 1500; by += (1 - pin) * 60; }
@@ -30,9 +30,11 @@ export const Layer: React.FC<{ id: string; a: number; b: number; enter?: Move; e
   if (exit === "up") { y -= pout * 1500; by += pout * 60; }
   if (exit === "left") { x -= pout * 1200; bx += pout * 60; }
   if (exit === "zoom") { s *= 1 + pout * 0.8; bx += pout * 18; by += pout * 18; }
+  if (enter === "fade") o *= pin;
+  if (exit === "fade") o *= 1 - pout;
   const blur = bx + by > 0.5;
   return (
-    <AbsoluteFill style={{ transform: `translate(${x}px, ${y}px) scale(${s})`, filter: blur ? `url(#mb-${id})` : undefined, overflow: "hidden" }}>
+    <AbsoluteFill style={{ transform: `translate(${x}px, ${y}px) scale(${s})`, filter: blur ? `url(#mb-${id})` : undefined, overflow: "hidden", opacity: o }}>
       {blur && (
         <svg width="0" height="0" style={{ position: "absolute" }}>
           <filter id={`mb-${id}`} x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation={`${bx} ${by}`} /></filter>
@@ -85,6 +87,65 @@ export const HostIn: React.FC<{ x: number; y: number; at: number; scale?: number
   );
 };
 
+// the host on a flying hover-plate (user, 2026-10-30: "the host can be a little bigger and placed anywhere … standing on
+// some round plate and flying and explaining the story"). One layer over every scene, so he flies between spots across the
+// cuts. Each key = where he ARRIVES at frame `at` (he sets off FLY frames earlier); he bobs, tilts with his speed, and the
+// plate's jets flicker and leave a sparkle trail while he moves.
+// the star wand is always in his hand (user, 2026-10-30): pointing along a raised arm, upright otherwise (`wand` overrides)
+export type HostKey = { at: number; x: number; y: number; s?: number; face?: 1 | -1; mood?: HostMood; la?: number; ra?: number; wave?: boolean; wand?: "up" | "point" | "none" };
+const FLY = 16;
+export const FlyingHost: React.FC<{ keys: HostKey[] }> = ({ keys }) => {
+  const f = useCurrentFrame();
+  const stateAt = (t: number) => {
+    let i = 0;
+    while (i < keys.length - 1 && t >= keys[i + 1].at - FLY) i++;
+    const a = keys[i];
+    const b = keys[Math.min(i + 1, keys.length - 1)];
+    const u = b === a ? 0 : interpolate(t, [b.at - FLY, b.at], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
+    const mix = (p: number, q: number) => p + (q - p) * u;
+    return { x: mix(a.x, b.x), y: mix(a.y, b.y), s: mix(a.s ?? 0.62, b.s ?? 0.62), key: u > 0.5 ? b : a, u };
+  };
+  const now = stateAt(f);
+  const prev = stateAt(f - 1);
+  const vx = now.x - prev.x, vy = now.y - prev.y;
+  const speed = Math.hypot(vx, vy);
+  const k = now.s / 0.62;
+  const x = now.x;
+  const y = now.y + Math.sin(f / 14) * 12 * k;
+  const tilt = Math.max(-12, Math.min(12, vx * 0.6));
+  const K = now.key;
+  // waving uses the LEFT hand; the right hand keeps the wand still and upright (user: waving with the wand hand looked jerky)
+  const la = K.wave ? 115 + Math.sin(f * 0.45) * 15 : K.la ?? 30;
+  const ra = K.wave ? 28 : K.ra ?? 40;
+  const wand = K.wand ?? (!K.wave && ra >= 90 ? "point" : "up");
+  return (
+    <Svg>
+      <defs>
+        <radialGradient id="plateGlow"><stop offset="0%" stopColor="#7ff0ff" stopOpacity={0.9} /><stop offset="100%" stopColor="#7ff0ff" stopOpacity={0} /></radialGradient>
+        <linearGradient id="plateTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#e9fdff" /><stop offset="100%" stopColor="#7fe3f5" /></linearGradient>
+      </defs>
+      {/* sparkle trail while flying */}
+      {speed > 2 && Array.from({ length: 8 }, (_, i) => {
+        const back = stateAt(f - 2 - i * 2);
+        return <circle key={i} cx={back.x + Math.sin(i * 2.1 + f) * 10 * k} cy={back.y + 30 * k} r={(7 - i * 0.7) * k} fill={i % 2 ? P.yellow : "#7ff0ff"} opacity={0.7 - i * 0.08} />;
+      })}
+      <g transform={`rotate(${tilt} ${x} ${y})`}>
+        <ellipse cx={x} cy={y + 46 * k} rx={190 * k} ry={60 * k} fill="url(#plateGlow)" opacity={0.75} />
+        {[-70, 0, 70].map((dx, i) => {
+          const len = (34 + Math.abs(Math.sin(f * 0.9 + i)) * 26 + speed * 2) * k;
+          return <path key={dx} d={`M ${x + dx * k - 13 * k} ${y + 28 * k} L ${x + dx * k} ${y + 28 * k + len} L ${x + dx * k + 13 * k} ${y + 28 * k} Z`} fill={i === 1 ? P.yellow : P.coral} stroke="none" opacity={0.9} />;
+        })}
+        <ellipse cx={x} cy={y + 16 * k} rx={150 * k} ry={34 * k} fill={P.indigo} stroke={P.navy} strokeWidth={4} />
+        <ellipse cx={x} cy={y + 6 * k} rx={140 * k} ry={24 * k} fill="url(#plateTop)" stroke={P.navy} strokeWidth={3} />
+        {[-110, -66, -22, 22, 66, 110].map((dx, i) => (
+          <circle key={dx} cx={x + dx * k} cy={y + 24 * k + (Math.abs(dx) < 50 ? 6 : 2) * k} r={6 * k} fill={(Math.floor(f / 6) + i) % 2 ? P.yellow : "#ffffff"} stroke={P.navy} strokeWidth={2} />
+        ))}
+        <Host x={x} y={y} scale={now.s} mood={K.mood ?? "happy"} talk={talkAt(f)} pose="free" leftArm={la} rightArm={ra} pointer={wand} look={0} blink={f % 97 < 4} facing={K.face ?? 1} />
+      </g>
+    </Svg>
+  );
+};
+
 // the brain mascot (core MindBrain), popping in at `at`
 export const BrainIn: React.FC<{ x: number; y: number; scale: number; mood: BrainMood; at: number; leftArm?: number; rightArm?: number }> = ({ x, y, scale, mood, at, leftArm, rightArm }) => {
   const f = useCurrentFrame();
@@ -127,15 +188,15 @@ export const Polaroid: React.FC<{ src: string; x: number; y: number; w: number; 
 };
 
 /* ---------------------------------------------------------------- CTA end card (same in every Short) */
-// "Follow Bazinga Reality on Instagram, and subscribe on YouTube for the full story." then the thank-you
-export const EndCard: React.FC = () => {
+// "Follow Bazinga Reality on Instagram, and subscribe on YouTube for the full story." — the Short ends here
+// (the thank-you card was dropped, user 2026-10-30)
+export const EndCard: React.FC<{ host?: boolean }> = ({ host = true }) => {
   const f = useCurrentFrame();
   const FOLLOW = W(L(-1));
   const IG = W(wi("Instagram", L(-1)));
   const SUB = W(wi("subscribe", L(-1)));
   const YT = W(wi("YouTube", L(-1)));
   const STORY = W(wi("story", L(-1)));
-  const TH = W(THANKS());
   const logo = lerp(f, FOLLOW, FOLLOW + 8, 2.4, 1);
   const lo = lerp(f, FOLLOW - 1, FOLLOW + 3, 0, 1);
   // Instagram button: appears on "Instagram", the cursor clicks it
@@ -152,7 +213,6 @@ export const EndCard: React.FC = () => {
   const cur = f < IGP + 4
     ? { x: lerp(f, IG, IGP - 2, 980, 640), y: lerp(f, IG, IGP - 2, 1600, 1010), p: igPress }
     : { x: lerp(f, IGP + 6, YTP - 2, 640, 660), y: lerp(f, IGP + 6, YTP - 2, 1010, 1255), p: ytPress };
-  const thanks = lerp(f, TH - 6, TH + 8, 0, 1);
   return (
     <AbsoluteFill>
       <Light glows={[[540, 520, P.cyan], [540, 1500, P.coral], [140, 1100, P.yellow]]} />
@@ -190,24 +250,12 @@ export const EndCard: React.FC = () => {
       <Ripple x={540} y={1300} at={YTP} color={P.cyan} size={460} />
       <Burst x={540} y={1300} at={YTP + 1} n={22} dist={420} />
       {f >= IG && f < YTP + 22 && <Cursor x={cur.x} y={cur.y} press={cur.p} scale={1.3} />}
-      <div style={{ position: "absolute", top: 1430, left: 60, right: 60, opacity: f < STORY ? 0 : 1 }}>
+      <div style={{ position: "absolute", top: 1440, left: 320, right: 40, opacity: f < STORY ? 0 : 1 }}>
         <Rise text="for the full story" at={[W(wi("for", L(-1))), W(wi("the", wi("for", L(-1)))), W(wi("full", L(-1))), STORY]} size={64} color={P.indigo} font={HEAD} />
       </div>
       <Flash at={FOLLOW} len={8} color={P.off} />
-      {/* "Thank you so much, for watching." */}
-      {f >= TH - 6 && (
-        <AbsoluteFill style={{ opacity: thanks }}>
-          <Night glows={[[540, 760, P.cyan], [540, 1500, P.indigo]]} />
-          <div style={{ position: "absolute", top: 560, left: 50, right: 50, ...glowText(P.cyan) }}>
-            <Rise text="Thank you" at={[W(THANKS()), W(THANKS() + 1)]} size={170} color={P.cyan} font={HEAD} />
-            <Rise text="for watching!" at={[W(THANKS() + 4), W(THANKS() + 5)]} size={110} color="#fff" font={HEAD} />
-          </div>
-          <Burst x={540} y={700} at={TH + 2} n={24} dist={520} />
-          <div style={{ position: "absolute", top: 900, left: 0, right: 0, textAlign: "center", fontSize: 130, transform: `scale(${pop(f, W(THANKS() + 3), { damping: 9 })})`, opacity: f < W(THANKS() + 3) ? 0 : 1 }}>💛</div>
-        </AbsoluteFill>
-      )}
-      {/* the host presents the buttons, then waves goodbye (glow disc for the dark thank-you card) */}
-      <HostIn x={190} y={1700} at={FOLLOW} scale={0.62} mood="happy" leftArm={35} rightArm={f >= TH ? 100 + Math.sin((f - TH) * 0.45) * 18 : 70} look={0.6} glow={f >= TH - 6} />
+      {/* the host presents the buttons, then waves goodbye after "story" */}
+      {host && <HostIn x={190} y={1860} at={FOLLOW} scale={0.62} mood="happy" leftArm={35} rightArm={f >= STORY + 10 ? 100 + Math.sin((f - STORY - 10) * 0.45) * 18 : 70} look={0.6} />}
     </AbsoluteFill>
   );
 };

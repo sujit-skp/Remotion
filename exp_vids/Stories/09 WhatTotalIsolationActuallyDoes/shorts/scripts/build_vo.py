@@ -1,6 +1,6 @@
 """Story 09 Shorts (promo-reel style): re-time each Short's Azure VO like Stories/00 Bazinga Promo/scripts/build_vo.py.
-A short lead-in, a breath before every new line (more before "Why?" and the CTA), the shared closing
-"Thank you so much, for watching." take from the promo (same narrator), and an end tail for the fade. Max 40 s.
+A short lead-in, a breath before every new line (more before "Why?" and the CTA), and an end tail for the fade. Max 40 s.
+The Short ends on the CTA ("…for the full story."): the promo's thank-you take was dropped (user, 2026-10-30).
     python -X utf8 "Stories/09 WhatTotalIsolationActuallyDoes/shorts/scripts/build_vo.py" 1     (or 2, 3; no arg = all)
 Writes media/audio/shorts/sN/vo-timed.wav and exp_vids/src/IsolationShorts/sN-words.json (index = word number).
 """
@@ -10,14 +10,13 @@ import numpy as np
 SHORTS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STORY = os.path.dirname(SHORTS)
 EXP = os.path.dirname(os.path.dirname(STORY))
-PROMO = os.path.join(EXP, "Stories", "00 Bazinga Promo", "vo")
 SR = 48000
 LEAD, MAX = 0.15, 40.0
-# per Short: breath before each new script line, before "Why?", before the CTA, before the thank-you, end tail (s)
+# per Short: breath before each new script line, before "Why?", before the CTA, end tail after "story." (s)
 # (Short 3 is the longest script: tighter pauses keep it under 40 s)
-P = {1: dict(line=0.4, why=0.25, cta=0.45, thanks=0.6, tail=2.4),
-     2: dict(line=0.25, why=0.25, cta=0.45, thanks=0.6, tail=2.4),
-     3: dict(line=0.08, why=0.15, cta=0.35, thanks=0.45, tail=2.1)}
+P = {1: dict(line=0.4, why=0.25, cta=0.45, tail=2.0),
+     2: dict(line=0.25, why=0.25, cta=0.45, tail=2.0),
+     3: dict(line=0.08, why=0.15, cta=0.35, tail=2.0)}
 
 
 def read(path):
@@ -54,11 +53,6 @@ def build(n):
             out.append(np.zeros(int(gaps[i] * SR), np.float32)); shift += gaps[i]
         shifted.append({"i": i, "word": wd["word"], "start": round(wd["start"] + shift, 3), "end": round(wd["end"] + shift, 3)})
     out.append(pcm[cursor:])
-    t0 = sum(len(x) for x in out) / SR + p["thanks"]
-    out.append(np.zeros(int(p["thanks"] * SR), np.float32))
-    out.append(read(os.path.join(PROMO, "thanks.wav")))
-    for wd in json.load(open(os.path.join(PROMO, "thanks.json"), encoding="utf8"))["words"]:
-        shifted.append({"i": len(shifted), "word": wd["word"], "start": round(wd["start"] + t0, 3), "end": round(wd["end"] + t0, 3)})
     out.append(np.zeros(int(p["tail"] * SR), np.float32))
     vo = np.concatenate(out)
     dur = round(len(vo) / SR, 3)

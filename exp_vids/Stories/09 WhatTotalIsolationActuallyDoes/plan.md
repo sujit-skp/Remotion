@@ -1,6 +1,45 @@
 # Story 09: What Total Isolation Actually Does to Your Brain (plan + status)
 
-## ▶ RESUME HERE — status 2026-10-30 ~01:45 (newest; user asleep: "do not render, just prepare everything else")
+## ✅ STORY 09 CLOSED — 2026-10-30 (user: "I think we can close story 9")
+Delivered: film media/videos/What Total Isolation Actually Does to Your Brain - FULL-4K.mp4 (40:43, 4K, −24.1 LUFS); 3 Shorts
+media/videos/shorts/TI-Short1..3-4K.mp4 (2160×3840, −14.0…−14.3 LUFS, v2 creative style + flying host); 4 long-form thumbnails
+media/images/thumbnails/thumb1-4-8K.png; 3 Shorts thumbnails media/images/shorts/short1-3-8K.png; 4 community cards
+media/images/community-post/card1-4.png; Package.md (5 title+thumbnail pairs, description, tags, comments, Shorts sections).
+Open: Instagram handle @bazingareality unconfirmed; nothing committed yet (commit only when the user asks).
+
+## (history) status 2026-10-30 ~10:00
+**DONE this session**
+- Shorts stills check (render.mjs N --stills, sheets + full-size crops), fixed + re-checked (tsc/eslint clean):
+  S1 hook question line ran into Trump (calendar/WHY?/line moved up) · calendar number blinked after the last page
+  (flying-page loop stopped) · Siffre polaroid over the tent tip + NO SUNLIGHT label (smaller, x 690 y 975; tent lowered)
+  · page rain fades out above the characters. S2 squirrel half-cut at the right edge (starts off-frame) · empty frame 0
+  (slip printing + Trump from frame 0) · QUIT stamp hid the "3" (moved to the counter corner) · sack floated above the
+  squirrel (now on its back) · goggles floated above the volunteer's head (now over the eyes), tubes over the hands ·
+  Trump missing in the room (added, chips left-aligned) · NOW SHOWING squirrels shrunk to 0.23 by the 1080×1920 viewBox
+  (own 660×440 viewBox) · parade text into Trump (goggle view scaled 0.88). S3 Trump absent in the hook + empty white
+  ice + unreadable pale line (WHY? navy-outlined on the ice, navy line, Trump added) · climbers cut at both frame edges
+  (route 100→960) · brain read as a speech bubble (side view: stem + cerebellum) · patient sat on air (stool).
+  Shared EndCard: Trump's hair touched the YouTube box (Trump y 1860, "for the full story" right of him).
+  render.mjs --stills with frame numbers no longer wipes the folder.
+- 720p review copies: media/videos/shorts/TI-Short1..3-720p.mp4 — ffprobe 720×1280 h264 30 fps + AAC, 38.67 / 39.58 /
+  39.94 s; −14.3 / −14.0 / −14.0 LUFS, peak −0.9 / −1.0 / −0.8 dBFS; last frame black (YAVG 0); frame tile looked at.
+- Thumbnails/cards: code src/Isolation/thumbs.tsx + community.tsx + thumbs-entry.tsx (the helper's code did not exist;
+  written now). Rendered + looked at, fixed (thumb1 label off the face, ring fill hid the shadow, arrow, Short1 label off
+  the helmet, card tag contrast, card 2 pill overflow, all-caps lists), re-rendered: thumbnails/thumb1-4-8K.png
+  (7680×4320), shorts/short1-3-8K.png (4320×7680), community-post/card1-4.png (2160×2160).
+- Package.md: Shorts titles shortened to ≤ 60 chars (title.py 98/98/98), notes updated.
+- User feedback (S3 2006 scene): arms stuck out while seated -> hands rest on the stool edge (leftArm 16 / rightArm 28, shadow copy too); scene looked dim -> indigo glow swapped for cyan + yellow, brain fill lighter. Only TI-Short3-720p re-rendered (39.94 s, -14.0 LUFS, frame at 27 s looked at).
+- User feedback (all Shorts): "theme is dark, I want cheerful" -> kit Night is now a bright sky (light cyan -> cream, indigo glows -> yellow), all dark-scene text navy, cave/cubicle/mountains/goggle view/NOW SHOWING screen light, chips outlined, base layer light. "Drop Thank you so much for watching, end at subscribe on YouTube for the full story" -> thank-you take removed (build_vo.py, 2 s tail), its cues removed (mix.py), EndCard overlay + THANKS removed; VO/music/mix rebuilt: 35.69 / 36.59 / 37.41 s, -14.3 / -14.0 / -14.0 LUFS. All three 720p re-rendered (ffprobe 720x1280 30 fps AAC; frame tiles looked at).
+- User 2026-10-30: "script is good, the video is not good for Shorts - use creativity, highly engaging, do real research". Research (yt-shorts skill + web; creator-blog benchmarks, treat as rough): frame 0 decides view vs swipe, on-screen hook text in the first 2 s different from the voice, a visual change every ~2-4 s, picture must work with sound off, coherent visual metaphors, loops lift replays. Short 1 REBUILT as the pilot (s1.tsx v2; old version in the session scratchpad): darker living cave (lamp beam, crystals, drip + pool, bats on Why?, WHAT DAY IS IT? tag from frame 0) -> pull-back reveal: cave pocket ~130 m inside a cut-away mountain, sun rays stop at the rock -> dive to the ringing phone, pulse up the cable, team: It's over -> split screen OUTSIDE (sun/moon whirl, dates race to SEP 14) vs IN HIS HEAD (AUG 18->20) -> pages burst from the brain, counter -1..-25 -> end card. TI-Short1-720p.mp4 re-rendered (35.69 s, -14.3 LUFS). Shorts 2 + 3 still the old look: rebuild the same way after the user's OK on the pilot.
+- User 2026-10-30 on the pilot: "this is better" + host bigger, anywhere, flying on a round plate, wand most of the time -> FlyingHost (common.tsx: hover-plate, keys per beat, wand points/upright; EndCard host={false}) wired into Short 1; spots checked in stills (no overlap with Siffre/tent/labels, plate inside the frame). TI-Short1-720p.mp4 re-rendered (35.69 s, -14.3 LUFS). Next: Shorts 2 + 3 rebuilt the same way (creative scenes + FlyingHost).
+- User: 18-22 s too busy ("scene shifted completely, make it smoother; rest is fine") -> one slow push to the phone (zoom 1.7), one pull back to the wide mountain for a bigger "It's over." bubble, host holds one spot (560,1100), mountain->split is now a crossfade (new Layer move "fade", mountain kept 14 frames under it). TI-Short1-720p re-rendered (35.69 s, -14.3 LUFS; 18-22 s strip looked at).
+- 2026-10-30 12:17-12:33: ALL 3 SHORTS 4K DONE (user: render Short 1 4K after 30 min, remove its 720p, then 2 + 3 the same way in 4K one by one). Shorts 2 + 3 rebuilt in the Short 1 v2 style (s2: easiest-job room with raining $20 + DAY counter + QUIT stamp, blueprint cubicle -> goggles/tubes close-ups -> dive into the goggles, frosted parade of squirrels, brain cinema with INPUT battery; s3: dusk ridge with 36 H stopwatch + count bubbles + ghost 4th climber + footprints nobody made, parchment map with Shackleton photo + drawn route, pop-up book South 1919, clinic: electrode zap on the spot, shadow copying her, reveal + wrong-place outline). FlyingHost in both; crossfades between scenes. Stills sheets + full-size checks, fixes re-checked. Files (ffprobe 2160x3840 30 fps AAC; ebur128): TI-Short1-4K.mp4 35.69 s -14.3 LUFS 195 MB; TI-Short2-4K.mp4 36.59 s -14.0 LUFS 152 MB; TI-Short3-4K.mp4 37.41 s -14.0 LUFS 162 MB; all end black (YAVG 0); frame tiles looked at. All 720p copies deleted. GPU 54-68 C.
+**NEXT**
+1. User watches the 4K Shorts the 720p Shorts → on OK: `render.mjs N` (4K) ×3, ffprobe/ebur128, delete the 720p copies.
+2. Instagram handle @bazingareality — still unconfirmed (IG_HANDLE in src/IsolationShorts/common.tsx).
+3. Commit only when the user asks.
+
+## (history) — status 2026-10-30 ~01:45 (user asleep: "do not render, just prepare everything else")
 **DONE**
 - **Film**: `media/videos/What Total Isolation Actually Does to Your Brain - FULL-4K.mp4` — 40:43, 3840×2160 30 fps,
   AAC 48 kHz, −24.1 LUFS, music ducked (≈20.6 dB under speech / ≈11 dB under in pauses), skits silent, 14 joins + black

@@ -2,7 +2,7 @@
 The mixing engine is the Bazinga promo's (Stories/00 Bazinga Promo/scripts/mix.py): SFX from the shared level-matched
 library (exp_vids/public/sfx/norm) in variant families (least-recently-used, no file twice within 30 s), every cue capped
 under the voice (bells/chimes >= 18 dB, big hits >= 8 dB, others >= 10 dB, loudest 400 ms vs the speech RMS) and below the
-voice peak; music -10 dB under the words; audio fades with the picture after "watching.".
+voice peak; music -10 dB under the words; audio fades with the picture after "story." (no thank-you card since 2026-10-30).
     python -X utf8 "Stories/09 WhatTotalIsolationActuallyDoes/shorts/scripts/mix.py" 1     (or 2, 3; no arg = all)
 -> exp_vids/public/isolation-shorts/audio/sN-mix.wav (the mix itself is media/audio/shorts/sN/mix.wav, hard-linked there)
 Run build_vo.py -> music.py -> mix.py in that order after any timing change.
@@ -68,17 +68,16 @@ def cues_for(n, Wd):
     cut = lambda k: T[LS[k]] - 8 * F               # scene cut (same as common.tsx cutAt)
     sweep = lambda k: (cut(k) - 0.25, "whoosh", -11, 0)
     # the shared CTA end card (common.tsx EndCard): drop on "Follow", IG click 14 frames after "Instagram",
-    # YT click on "YouTube" (at least 18 frames after the IG click), thank-you card
+    # YT click on "YouTube" (at least 18 frames after the IG click)
     fol = LS[-1]
     ig = T[wi("instagram", fol)]
     igp = ig + 14 * F
     ytp = max(T[wi("youtube", fol)] + 4 * F, igp + 18 * F)
-    th = T[len(words) - 6]
     cta = [
         (T[fol], "hit", -7, 0), (T[fol] + 0.1, "sparkle", -15, 0), (T[fol + 1], "swipe", -14, -0.2),
         (ig - 4 * F, "pop", -13, 0.2), (igp, "click", -10, 0), (igp + 0.07, "ding", -15, 0),
         (T[wi("subscribe", fol)] - 4 * F, "pop", -13, -0.2), (ytp, "click", -10, 0), (ytp + 0.07, "ding", -14, 0.1), (ytp + 0.2, "sparkle", -15, 0),
-        (T[wi("full", fol)], "tick", -15, 0), (th - 0.2, "soft", -14, 0), (th + 0.07, "sparkle", -15, 0), (T[len(words) - 3], "pop", -13, 0),
+        (T[wi("full", fol)], "tick", -15, 0),
     ]
     if n == 1:
         lose, why = T[wi("lose")], T[wi("why")]

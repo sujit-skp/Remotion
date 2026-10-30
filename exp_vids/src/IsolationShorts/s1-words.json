@@ -1,5 +1,5 @@
 {
-"duration": 38.672,
+"duration": 35.689,
 "lineStarts": [
 0,
 25,
@@ -476,42 +476,6 @@
 "word": "story.",
 "start": 33.17,
 "end": 33.762
-},
-{
-"i": 78,
-"word": "Thank",
-"start": 34.322,
-"end": 34.544
-},
-{
-"i": 79,
-"word": "you",
-"start": 34.544,
-"end": 34.721
-},
-{
-"i": 80,
-"word": "so",
-"start": 34.722,
-"end": 34.944
-},
-{
-"i": 81,
-"word": "much,",
-"start": 34.944,
-"end": 35.477
-},
-{
-"i": 82,
-"word": "for",
-"start": 35.477,
-"end": 35.743
-},
-{
-"i": 83,
-"word": "watching.",
-"start": 35.744,
-"end": 36.41
 }
 ]
 }

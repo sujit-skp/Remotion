@@ -29,9 +29,9 @@ const composition = await selectComposition({ serveUrl, id, inputProps });
 
 if (stills) {
   const dir = path.join(story, "media", "images", "preview", "shorts", `s${n}`);
-  fs.rmSync(dir, { recursive: true, force: true });
-  fs.mkdirSync(dir, { recursive: true });
   const asked = args.filter((a) => /^\d+$/.test(a) && !/^[123]$/.test(a)).map(Number);
+  if (!asked.length) fs.rmSync(dir, { recursive: true, force: true }); // a full sheet run starts clean; spot frames keep the rest
+  fs.mkdirSync(dir, { recursive: true });
   const frames = asked.length ? asked : Array.from({ length: Math.floor(composition.durationInFrames / 45) + 1 }, (_, i) => Math.min(i * 45, composition.durationInFrames - 1));
   for (const [k, frame] of frames.entries()) {
     const out = path.join(dir, asked.length ? `f${String(frame).padStart(4, "0")}.jpg` : `s${String(k).padStart(3, "0")}.jpg`);

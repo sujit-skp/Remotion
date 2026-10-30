@@ -126,14 +126,14 @@ Which fix are you trying first?
 - Calling instead of texting 📞
 - I already love my quiet time 🏠
 
-<!-- Shorts: Instagram handle @bazingareality is UNCONFIRMED (the promo reel used it; the user hasn't confirmed it). YouTube: @BazingaReality. Short 2 is still waiting on the user (keep / change / drop, plan.md). Files and thumbnails below are not rendered yet. -->
+<!-- Shorts: all 3 rendered 4K 2026-10-30 (media/videos/shorts/TI-ShortN-4K.mp4), v2 creative style with the flying host; thumbnails media/images/shorts/shortN-8K.png ("WHAT DATE?", "SEEING THINGS", "WHO'S THERE?", title.py 98 each). YouTube: @BazingaReality. Instagram handle @bazingareality is still UNCONFIRMED by the user (it is on every end card). -->
 
 ## SHORT 1 · TI-Short1-4K
 file: media/videos/shorts/TI-Short1-4K.mp4
 made-for-kids: no
 thumbnail: media/images/shorts/short1-8K.png
 ### YouTube title
-He Lost 25 Days in a Cave and His Brain Never Noticed #Shorts
+He Lost 25 Days in a Cave. His Brain Never Noticed #Shorts
 ### YouTube description
 In 1962, Michel Siffre lived alone on a glacier deep under a mountain. No clock. No sunlight. When the phone finally rang to say the experiment was over, he was sure it was August twentieth. It was September fourteenth. His brain had lost twenty-five days.
 
@@ -171,7 +171,7 @@ file: media/videos/shorts/TI-Short2-4K.mp4
 made-for-kids: no
 thumbnail: media/images/shorts/short2-8K.png
 ### YouTube title
-Paid $20 a Day to Do Nothing, Then They Saw Squirrels #Shorts
+Paid $20 a Day to Do Nothing, Then Saw Squirrels #Shorts
 ### YouTube description
 In the 1950s, at McGill University, students were paid twenty dollars a day to lie in a room built to be boring: frosted goggles, cardboard tubes on their arms. Most quit within two or three days. Before they did, many started seeing things. Dots. Lines. Then a parade of squirrels with sacks over their shoulders. Starve your brain of input, and it makes up its own show.
 
@@ -352,6 +352,6 @@ Disturb that one spot, and your brain places a copy of you somewhere else.
 
 ## EXTRAS · Notes
 - ai-content: yes — the film uses a few Google Flow AI stills (hook cave camp, 1950s cubicle, cave module, 2 AM bedroom), each captioned "Illustration · AI image". No AI video. No AI disclaimer paragraph in the description (channel rule).
-- Thumbnails (not rendered yet): thumb1 = chalk-tally cave (Flow thumb-s008), label "NO CLOCK. NO SUN." (user's choice, plan.md); thumb2 = McGill box (s006), "SEEING THINGS"; thumb3 = the shadow / third man (s007), "WHO'S BEHIND?"; thumb4 = the caver (s005), "WHAT DAY?". Pair 5 reuses thumb1 unchanged. Render to media/images/thumbnails/thumbN-8K.png.
-- Shorts thumbnails from Flow s009–s011 → media/images/shorts/short1-8K.png … short3-8K.png.
-- Community cards card1–card4.png in media/images/community-post/ are not built yet.
+- Thumbnails (rendered 2026-10-30, 7680×4320 PNG, code src/Isolation/thumbs.tsx): thumb1 = chalk-tally cave (Flow thumb-s008), label "NO CLOCK. NO SUN." (user's choice, plan.md); thumb2 = McGill box (s006), "SEEING THINGS"; thumb3 = the shadow / third man (s007), "WHO'S BEHIND?"; thumb4 = the caver (s005), "WHAT DAY?". Pair 5 reuses thumb1 unchanged. Render to media/images/thumbnails/thumbN-8K.png.
+- Shorts thumbnails (rendered, 4320×7680 PNG) from Flow s009–s011 → media/images/shorts/short1-8K.png … short3-8K.png: "WHAT DATE?", "SEEING THINGS", "WHO'S THERE?".
+- Community cards card1–card4.png (2160×2160, src/Isolation/community.tsx) rendered 2026-10-30.

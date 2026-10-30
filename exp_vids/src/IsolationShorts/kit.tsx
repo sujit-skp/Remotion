@@ -22,8 +22,9 @@ export const setShort = (n: 1 | 2 | 3) => {
 // the user's palette (2026-10-30 image): cyan = signature, coral = tension/emphasis, yellow = discoveries/highlights,
 // indigo = science/research, off-white = main background, navy = type + contrast (and the dark scenes)
 export const P = { cyan: "#00CFE8", coral: "#FF665A", yellow: "#FFD43B", indigo: "#5146C8", off: "#F7F8F2", navy: "#172B4D" } as const;
-// dark scenes: deep navy with cyan glows, indigo on every second glow
-export const T = { accent: P.cyan as string, bg: P.navy as string, top: "#1e3760", bottom: "#0d1a31", alt: P.indigo as string };
+// "Night" scenes are now a cheerful bright sky (user, 2026-10-30: "the entire theme is dark … I want cheerful"):
+// light cyan at the top to warm cream at the bottom, cyan specks; indigo glows become yellow
+export const T = { accent: P.cyan as string, bg: "#e6f9fb" as string, top: "#a9ecf6", bottom: "#fff4d6", alt: P.yellow as string };
 // ice stays icy blue in both palettes so the freeze still reads as cold
 export const ICE = "#7fe6ff";
 export const glowText = (c?: string, k = 1): React.CSSProperties => {
@@ -63,8 +64,6 @@ export const wi = (w: string, from = 0) => {
   if (k < 0) throw new Error(`word not found: ${w}`);
   return k;
 };
-// the thank-you words are the last six
-export const THANKS = () => WD.words.length - 6;
 // scene cut before word i: the middle of the pause in front of it
 export const CUT = (i: number) => Math.round((WE(i - 1) + W(i)) / 2);
 
@@ -167,9 +166,9 @@ export const Night: React.FC<{ glows?: [number, number, string][] }> = ({ glows 
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{ background: `linear-gradient(180deg, ${T.top} 0%, ${T.bg} 55%, ${T.bottom} 100%)`, overflow: "hidden" }}>
-      {glows.map(([x, y, c], i) => (
+      {glows.map(([x, y, c0], i) => { const c = c0 === P.indigo ? P.yellow : c0; return (
         <div key={i} style={{ position: "absolute", left: x - 520 + Math.sin(f / 50 + i * 2) * 40, top: y - 520 + Math.cos(f / 60 + i) * 40, width: 1040, height: 1040, borderRadius: "50%", background: `radial-gradient(circle, ${c}48 0%, ${c}1c 40%, ${c}00 70%)` }} />
-      ))}
+      ); })}
       <AbsoluteFill style={{ backgroundImage: `radial-gradient(${T.accent}29 2px, transparent 2.5px)`, backgroundSize: "54px 54px", opacity: 0.6 }} />
       {Array.from({ length: 22 }).map((_, i) => {
         const x = random(`px${i}`) * 1080;
