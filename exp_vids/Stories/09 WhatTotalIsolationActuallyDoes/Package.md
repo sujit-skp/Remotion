@@ -16,6 +16,7 @@ category: Education
 3. In 1916, Shackleton Felt a 4th Man. There Were 3.
 4. He Lost 25 Days in a Cave and Never Noticed
 5. What 70 Years of Isolation Experiments Found
+6. What Total Isolation Actually Does to Your Brain: Every Dark Experiment in 40 Minutes
 recommended: 1
 
 Title + thumbnail pairs (use them together; the thumbnail never repeats the title's words):
