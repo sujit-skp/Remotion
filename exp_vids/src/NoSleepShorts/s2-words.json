@@ -1,0 +1,625 @@
+{
+"duration": 39.364,
+"lineStarts": [
+0,
+24,
+38,
+58,
+74,
+89
+],
+"words": [
+{
+"i": 0,
+"word": "You",
+"start": 0.177,
+"end": 0.362
+},
+{
+"i": 1,
+"word": "lose",
+"start": 0.362,
+"end": 0.584
+},
+{
+"i": 2,
+"word": "one",
+"start": 0.585,
+"end": 0.77
+},
+{
+"i": 3,
+"word": "night",
+"start": 0.77,
+"end": 0.955
+},
+{
+"i": 4,
+"word": "of",
+"start": 0.955,
+"end": 0.992
+},
+{
+"i": 5,
+"word": "sleep,",
+"start": 0.992,
+"end": 1.584
+},
+{
+"i": 6,
+"word": "and",
+"start": 1.659,
+"end": 1.844
+},
+{
+"i": 7,
+"word": "patches",
+"start": 1.844,
+"end": 2.214
+},
+{
+"i": 8,
+"word": "of",
+"start": 2.214,
+"end": 2.287
+},
+{
+"i": 9,
+"word": "your",
+"start": 2.287,
+"end": 2.435
+},
+{
+"i": 10,
+"word": "brain",
+"start": 2.436,
+"end": 2.769
+},
+{
+"i": 11,
+"word": "fall",
+"start": 2.769,
+"end": 3.066
+},
+{
+"i": 12,
+"word": "asleep",
+"start": 3.066,
+"end": 3.399
+},
+{
+"i": 13,
+"word": "with",
+"start": 3.399,
+"end": 3.547
+},
+{
+"i": 14,
+"word": "your",
+"start": 3.548,
+"end": 3.695
+},
+{
+"i": 15,
+"word": "eyes",
+"start": 3.695,
+"end": 3.955
+},
+{
+"i": 16,
+"word": "open.",
+"start": 3.955,
+"end": 4.399
+},
+{
+"i": 17,
+"word": "You",
+"start": 4.733,
+"end": 4.918
+},
+{
+"i": 18,
+"word": "never",
+"start": 4.918,
+"end": 5.14
+},
+{
+"i": 19,
+"word": "notice.",
+"start": 5.14,
+"end": 5.658
+},
+{
+"i": 20,
+"word": "Why?",
+"start": 6.068,
+"end": 6.697
+},
+{
+"i": 21,
+"word": "What",
+"start": 7.031,
+"end": 7.253
+},
+{
+"i": 22,
+"word": "breaks",
+"start": 7.253,
+"end": 7.512
+},
+{
+"i": 23,
+"word": "first?",
+"start": 7.512,
+"end": 8.214
+},
+{
+"i": 24,
+"word": "In 2011,",
+"start": 8.808,
+"end": 10.052
+},
+{
+"i": 25,
+"word": "scientists",
+"start": 10.186,
+"end": 10.941
+},
+{
+"i": 26,
+"word": "in",
+"start": 10.941,
+"end": 11.028
+},
+{
+"i": 27,
+"word": "Wisconsin",
+"start": 11.029,
+"end": 11.74
+},
+{
+"i": 28,
+"word": "listened",
+"start": 11.74,
+"end": 12.096
+},
+{
+"i": 29,
+"word": "to",
+"start": 12.097,
+"end": 12.184
+},
+{
+"i": 30,
+"word": "brain",
+"start": 12.185,
+"end": 12.586
+},
+{
+"i": 31,
+"word": "cells",
+"start": 12.586,
+"end": 12.896
+},
+{
+"i": 32,
+"word": "in",
+"start": 12.896,
+"end": 13.074
+},
+{
+"i": 33,
+"word": "rats",
+"start": 13.075,
+"end": 13.475
+},
+{
+"i": 34,
+"word": "that",
+"start": 13.475,
+"end": 13.652
+},
+{
+"i": 35,
+"word": "were",
+"start": 13.652,
+"end": 13.785
+},
+{
+"i": 36,
+"word": "kept",
+"start": 13.786,
+"end": 14.052
+},
+{
+"i": 37,
+"word": "awake.",
+"start": 14.052,
+"end": 14.496
+},
+{
+"i": 38,
+"word": "The",
+"start": 15.25,
+"end": 15.366
+},
+{
+"i": 39,
+"word": "rats",
+"start": 15.367,
+"end": 15.677
+},
+{
+"i": 40,
+"word": "were",
+"start": 15.678,
+"end": 15.833
+},
+{
+"i": 41,
+"word": "up",
+"start": 15.833,
+"end": 15.949
+},
+{
+"i": 42,
+"word": "and",
+"start": 15.95,
+"end": 16.066
+},
+{
+"i": 43,
+"word": "moving.",
+"start": 16.066,
+"end": 16.803
+},
+{
+"i": 44,
+"word": "But",
+"start": 16.959,
+"end": 17.153
+},
+{
+"i": 45,
+"word": "small",
+"start": 17.153,
+"end": 17.463
+},
+{
+"i": 46,
+"word": "groups",
+"start": 17.464,
+"end": 17.734
+},
+{
+"i": 47,
+"word": "of",
+"start": 17.735,
+"end": 17.851
+},
+{
+"i": 48,
+"word": "cells",
+"start": 17.851,
+"end": 18.2
+},
+{
+"i": 49,
+"word": "kept",
+"start": 18.201,
+"end": 18.473
+},
+{
+"i": 50,
+"word": "going",
+"start": 18.474,
+"end": 18.744
+},
+{
+"i": 51,
+"word": "silent,",
+"start": 18.745,
+"end": 19.328
+},
+{
+"i": 52,
+"word": "as",
+"start": 19.445,
+"end": 19.639
+},
+{
+"i": 53,
+"word": "if",
+"start": 19.639,
+"end": 19.716
+},
+{
+"i": 54,
+"word": "they",
+"start": 19.716,
+"end": 19.832
+},
+{
+"i": 55,
+"word": "had",
+"start": 19.833,
+"end": 19.949
+},
+{
+"i": 56,
+"word": "fallen",
+"start": 19.95,
+"end": 20.26
+},
+{
+"i": 57,
+"word": "asleep.",
+"start": 20.26,
+"end": 20.803
+},
+{
+"i": 58,
+"word": "When",
+"start": 21.237,
+"end": 21.41
+},
+{
+"i": 59,
+"word": "it",
+"start": 21.411,
+"end": 21.541
+},
+{
+"i": 60,
+"word": "happened",
+"start": 21.541,
+"end": 21.888
+},
+{
+"i": 61,
+"word": "in",
+"start": 21.889,
+"end": 21.975
+},
+{
+"i": 62,
+"word": "the",
+"start": 21.976,
+"end": 22.106
+},
+{
+"i": 63,
+"word": "wrong",
+"start": 22.107,
+"end": 22.367
+},
+{
+"i": 64,
+"word": "spot,",
+"start": 22.368,
+"end": 23.02
+},
+{
+"i": 65,
+"word": "a",
+"start": 23.237,
+"end": 23.409
+},
+{
+"i": 66,
+"word": "rat",
+"start": 23.41,
+"end": 23.757
+},
+{
+"i": 67,
+"word": "reached",
+"start": 23.758,
+"end": 24.15
+},
+{
+"i": 68,
+"word": "for",
+"start": 24.15,
+"end": 24.322
+},
+{
+"i": 69,
+"word": "a",
+"start": 24.323,
+"end": 24.366
+},
+{
+"i": 70,
+"word": "sugar",
+"start": 24.366,
+"end": 24.714
+},
+{
+"i": 71,
+"word": "pellet,",
+"start": 24.715,
+"end": 25.149
+},
+{
+"i": 72,
+"word": "and",
+"start": 25.453,
+"end": 25.714
+},
+{
+"i": 73,
+"word": "missed.",
+"start": 25.715,
+"end": 26.236
+},
+{
+"i": 74,
+"word": "In 2017,",
+"start": 27.082,
+"end": 28.43
+},
+{
+"i": 75,
+"word": "a",
+"start": 28.43,
+"end": 28.56
+},
+{
+"i": 76,
+"word": "study",
+"start": 28.561,
+"end": 28.908
+},
+{
+"i": 77,
+"word": "in",
+"start": 28.909,
+"end": 29.082
+},
+{
+"i": 78,
+"word": "people",
+"start": 29.082,
+"end": 29.428
+},
+{
+"i": 79,
+"word": "found",
+"start": 29.429,
+"end": 29.734
+},
+{
+"i": 80,
+"word": "signs",
+"start": 29.735,
+"end": 30.126
+},
+{
+"i": 81,
+"word": "of",
+"start": 30.126,
+"end": 30.212
+},
+{
+"i": 82,
+"word": "the",
+"start": 30.213,
+"end": 30.342
+},
+{
+"i": 83,
+"word": "same",
+"start": 30.342,
+"end": 30.647
+},
+{
+"i": 84,
+"word": "thing.",
+"start": 30.648,
+"end": 31.256
+},
+{
+"i": 85,
+"word": "It's",
+"start": 31.343,
+"end": 31.647
+},
+{
+"i": 86,
+"word": "called",
+"start": 31.648,
+"end": 32.039
+},
+{
+"i": 87,
+"word": "local",
+"start": 32.039,
+"end": 32.43
+},
+{
+"i": 88,
+"word": "sleep.",
+"start": 32.43,
+"end": 32.821
+},
+{
+"i": 89,
+"word": "Follow",
+"start": 33.749,
+"end": 34.082
+},
+{
+"i": 90,
+"word": "Bazinga",
+"start": 34.083,
+"end": 34.49
+},
+{
+"i": 91,
+"word": "Reality",
+"start": 34.49,
+"end": 35.008
+},
+{
+"i": 92,
+"word": "on",
+"start": 35.009,
+"end": 35.12
+},
+{
+"i": 93,
+"word": "Instagram,",
+"start": 35.12,
+"end": 35.785
+},
+{
+"i": 94,
+"word": "and",
+"start": 35.823,
+"end": 35.972
+},
+{
+"i": 95,
+"word": "subscribe",
+"start": 35.972,
+"end": 36.416
+},
+{
+"i": 96,
+"word": "on",
+"start": 36.416,
+"end": 36.527
+},
+{
+"i": 97,
+"word": "YouTube",
+"start": 36.527,
+"end": 36.897
+},
+{
+"i": 98,
+"word": "for",
+"start": 36.898,
+"end": 37.009
+},
+{
+"i": 99,
+"word": "the",
+"start": 37.009,
+"end": 37.119
+},
+{
+"i": 100,
+"word": "full",
+"start": 37.119,
+"end": 37.268
+},
+{
+"i": 101,
+"word": "story.",
+"start": 37.268,
+"end": 37.823
+}
+]
+}

@@ -1,0 +1,516 @@
+{
+ "engine": "azure",
+ "text": "[urgent] You lose one night of sleep, and patches of your brain fall asleep with your eyes open. You never notice. Why? What breaks first?\n[calm wonder] In 2011, scientists in Wisconsin listened to brain cells in rats that were kept awake.\n[tense curiosity] The rats were up and moving. But small groups of cells kept going silent, as if they had fallen asleep.\n[quiet intensity] When it happened in the wrong spot, a rat reached for a sugar pellet, and missed.\n[thoughtful reflection] In 2017, a study in people found signs of the same thing. It's called local sleep.\n[excited] Follow Bazinga Reality on Instagram, and subscribe on YouTube for the full story.",
+ "words": [
+  {
+   "word": "You",
+   "start": 0.027,
+   "end": 0.212
+  },
+  {
+   "word": "lose",
+   "start": 0.212,
+   "end": 0.434
+  },
+  {
+   "word": "one",
+   "start": 0.435,
+   "end": 0.62
+  },
+  {
+   "word": "night",
+   "start": 0.62,
+   "end": 0.8049999999999999
+  },
+  {
+   "word": "of",
+   "start": 0.805,
+   "end": 0.8420000000000001
+  },
+  {
+   "word": "sleep,",
+   "start": 0.842,
+   "end": 1.434
+  },
+  {
+   "word": "and",
+   "start": 1.509,
+   "end": 1.694
+  },
+  {
+   "word": "patches",
+   "start": 1.694,
+   "end": 2.064
+  },
+  {
+   "word": "of",
+   "start": 2.064,
+   "end": 2.137
+  },
+  {
+   "word": "your",
+   "start": 2.137,
+   "end": 2.285
+  },
+  {
+   "word": "brain",
+   "start": 2.286,
+   "end": 2.619
+  },
+  {
+   "word": "fall",
+   "start": 2.619,
+   "end": 2.9160000000000004
+  },
+  {
+   "word": "asleep",
+   "start": 2.916,
+   "end": 3.249
+  },
+  {
+   "word": "with",
+   "start": 3.249,
+   "end": 3.3970000000000002
+  },
+  {
+   "word": "your",
+   "start": 3.398,
+   "end": 3.545
+  },
+  {
+   "word": "eyes",
+   "start": 3.545,
+   "end": 3.8049999999999997
+  },
+  {
+   "word": "open.",
+   "start": 3.805,
+   "end": 4.2490000000000006
+  },
+  {
+   "word": "You",
+   "start": 4.583,
+   "end": 4.768
+  },
+  {
+   "word": "never",
+   "start": 4.768,
+   "end": 4.99
+  },
+  {
+   "word": "notice.",
+   "start": 4.99,
+   "end": 5.508
+  },
+  {
+   "word": "Why?",
+   "start": 5.768,
+   "end": 6.397
+  },
+  {
+   "word": "What",
+   "start": 6.731,
+   "end": 6.953
+  },
+  {
+   "word": "breaks",
+   "start": 6.953,
+   "end": 7.212000000000001
+  },
+  {
+   "word": "first?",
+   "start": 7.212,
+   "end": 7.914
+  },
+  {
+   "word": "In 2011,",
+   "start": 8.428,
+   "end": 9.672
+  },
+  {
+   "word": "scientists",
+   "start": 9.806,
+   "end": 10.561
+  },
+  {
+   "word": "in",
+   "start": 10.561,
+   "end": 10.648
+  },
+  {
+   "word": "Wisconsin",
+   "start": 10.649,
+   "end": 11.36
+  },
+  {
+   "word": "listened",
+   "start": 11.36,
+   "end": 11.716
+  },
+  {
+   "word": "to",
+   "start": 11.717,
+   "end": 11.804
+  },
+  {
+   "word": "brain",
+   "start": 11.805,
+   "end": 12.206
+  },
+  {
+   "word": "cells",
+   "start": 12.206,
+   "end": 12.516
+  },
+  {
+   "word": "in",
+   "start": 12.516,
+   "end": 12.694
+  },
+  {
+   "word": "rats",
+   "start": 12.695,
+   "end": 13.095
+  },
+  {
+   "word": "that",
+   "start": 13.095,
+   "end": 13.272
+  },
+  {
+   "word": "were",
+   "start": 13.272,
+   "end": 13.405000000000001
+  },
+  {
+   "word": "kept",
+   "start": 13.406,
+   "end": 13.672
+  },
+  {
+   "word": "awake.",
+   "start": 13.672,
+   "end": 14.116000000000001
+  },
+  {
+   "word": "The",
+   "start": 14.79,
+   "end": 14.905999999999999
+  },
+  {
+   "word": "rats",
+   "start": 14.907,
+   "end": 15.217
+  },
+  {
+   "word": "were",
+   "start": 15.218,
+   "end": 15.373
+  },
+  {
+   "word": "up",
+   "start": 15.373,
+   "end": 15.488999999999999
+  },
+  {
+   "word": "and",
+   "start": 15.49,
+   "end": 15.606
+  },
+  {
+   "word": "moving.",
+   "start": 15.606,
+   "end": 16.343
+  },
+  {
+   "word": "But",
+   "start": 16.499,
+   "end": 16.692999999999998
+  },
+  {
+   "word": "small",
+   "start": 16.693,
+   "end": 17.003
+  },
+  {
+   "word": "groups",
+   "start": 17.004,
+   "end": 17.274
+  },
+  {
+   "word": "of",
+   "start": 17.275,
+   "end": 17.391
+  },
+  {
+   "word": "cells",
+   "start": 17.391,
+   "end": 17.74
+  },
+  {
+   "word": "kept",
+   "start": 17.741,
+   "end": 18.012999999999998
+  },
+  {
+   "word": "going",
+   "start": 18.014,
+   "end": 18.284
+  },
+  {
+   "word": "silent,",
+   "start": 18.285,
+   "end": 18.868
+  },
+  {
+   "word": "as",
+   "start": 18.985,
+   "end": 19.179
+  },
+  {
+   "word": "if",
+   "start": 19.179,
+   "end": 19.256
+  },
+  {
+   "word": "they",
+   "start": 19.256,
+   "end": 19.372
+  },
+  {
+   "word": "had",
+   "start": 19.373,
+   "end": 19.489
+  },
+  {
+   "word": "fallen",
+   "start": 19.49,
+   "end": 19.799999999999997
+  },
+  {
+   "word": "asleep.",
+   "start": 19.8,
+   "end": 20.343
+  },
+  {
+   "word": "When",
+   "start": 20.697,
+   "end": 20.869999999999997
+  },
+  {
+   "word": "it",
+   "start": 20.871,
+   "end": 21.000999999999998
+  },
+  {
+   "word": "happened",
+   "start": 21.001,
+   "end": 21.348000000000003
+  },
+  {
+   "word": "in",
+   "start": 21.349,
+   "end": 21.435
+  },
+  {
+   "word": "the",
+   "start": 21.436,
+   "end": 21.566
+  },
+  {
+   "word": "wrong",
+   "start": 21.567,
+   "end": 21.827
+  },
+  {
+   "word": "spot,",
+   "start": 21.828,
+   "end": 22.48
+  },
+  {
+   "word": "a",
+   "start": 22.697,
+   "end": 22.869
+  },
+  {
+   "word": "rat",
+   "start": 22.87,
+   "end": 23.217000000000002
+  },
+  {
+   "word": "reached",
+   "start": 23.218,
+   "end": 23.61
+  },
+  {
+   "word": "for",
+   "start": 23.61,
+   "end": 23.782
+  },
+  {
+   "word": "a",
+   "start": 23.783,
+   "end": 23.826
+  },
+  {
+   "word": "sugar",
+   "start": 23.826,
+   "end": 24.174
+  },
+  {
+   "word": "pellet,",
+   "start": 24.175,
+   "end": 24.609
+  },
+  {
+   "word": "and",
+   "start": 24.913,
+   "end": 25.174
+  },
+  {
+   "word": "missed.",
+   "start": 25.175,
+   "end": 25.696
+  },
+  {
+   "word": "In 2017,",
+   "start": 26.462,
+   "end": 27.81
+  },
+  {
+   "word": "a",
+   "start": 27.81,
+   "end": 27.939999999999998
+  },
+  {
+   "word": "study",
+   "start": 27.941,
+   "end": 28.288
+  },
+  {
+   "word": "in",
+   "start": 28.289,
+   "end": 28.462
+  },
+  {
+   "word": "people",
+   "start": 28.462,
+   "end": 28.808
+  },
+  {
+   "word": "found",
+   "start": 28.809,
+   "end": 29.114
+  },
+  {
+   "word": "signs",
+   "start": 29.115,
+   "end": 29.506
+  },
+  {
+   "word": "of",
+   "start": 29.506,
+   "end": 29.592
+  },
+  {
+   "word": "the",
+   "start": 29.593,
+   "end": 29.722
+  },
+  {
+   "word": "same",
+   "start": 29.722,
+   "end": 30.027
+  },
+  {
+   "word": "thing.",
+   "start": 30.028,
+   "end": 30.636
+  },
+  {
+   "word": "It's",
+   "start": 30.723,
+   "end": 31.026999999999997
+  },
+  {
+   "word": "called",
+   "start": 31.028,
+   "end": 31.418999999999997
+  },
+  {
+   "word": "local",
+   "start": 31.419,
+   "end": 31.810000000000002
+  },
+  {
+   "word": "sleep.",
+   "start": 31.81,
+   "end": 32.201
+  },
+  {
+   "word": "Follow",
+   "start": 32.829,
+   "end": 33.162
+  },
+  {
+   "word": "Bazinga",
+   "start": 33.163,
+   "end": 33.56999999999999
+  },
+  {
+   "word": "Reality",
+   "start": 33.57,
+   "end": 34.088
+  },
+  {
+   "word": "on",
+   "start": 34.089,
+   "end": 34.199999999999996
+  },
+  {
+   "word": "Instagram,",
+   "start": 34.2,
+   "end": 34.865
+  },
+  {
+   "word": "and",
+   "start": 34.903,
+   "end": 35.052
+  },
+  {
+   "word": "subscribe",
+   "start": 35.052,
+   "end": 35.496
+  },
+  {
+   "word": "on",
+   "start": 35.496,
+   "end": 35.607
+  },
+  {
+   "word": "YouTube",
+   "start": 35.607,
+   "end": 35.977
+  },
+  {
+   "word": "for",
+   "start": 35.978,
+   "end": 36.089
+  },
+  {
+   "word": "the",
+   "start": 36.089,
+   "end": 36.199
+  },
+  {
+   "word": "full",
+   "start": 36.199,
+   "end": 36.348
+  },
+  {
+   "word": "story.",
+   "start": 36.348,
+   "end": 36.903
+  }
+ ]
+}

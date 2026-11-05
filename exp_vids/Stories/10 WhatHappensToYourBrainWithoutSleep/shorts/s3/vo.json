@@ -1,0 +1,481 @@
+{
+ "engine": "azure",
+ "text": "[urgent] You lose one night of sleep, and a sticky protein linked to Alzheimer's rises five percent. Why? What does sleep wash away before morning?\n[calm wonder] In 2013, a lab in Rochester watched the brains of sleeping mice.\n[tense curiosity] In sleep, the space between their brain cells grew by about sixty percent, and fluid carried waste away faster.\n[quiet intensity] A 2024 study in mice found the opposite, so scientists are still working it out.\n[thoughtful reflection] But in people, one night awake left more of that sticky protein behind.\n[excited] Follow Bazinga Reality on Instagram, and subscribe on YouTube for the full story.",
+ "words": [
+  {
+   "word": "You",
+   "start": 0.064,
+   "end": 0.212
+  },
+  {
+   "word": "lose",
+   "start": 0.212,
+   "end": 0.397
+  },
+  {
+   "word": "one",
+   "start": 0.398,
+   "end": 0.583
+  },
+  {
+   "word": "night",
+   "start": 0.583,
+   "end": 0.768
+  },
+  {
+   "word": "of",
+   "start": 0.768,
+   "end": 0.842
+  },
+  {
+   "word": "sleep,",
+   "start": 0.842,
+   "end": 1.471
+  },
+  {
+   "word": "and",
+   "start": 1.472,
+   "end": 1.6199999999999999
+  },
+  {
+   "word": "a",
+   "start": 1.62,
+   "end": 1.657
+  },
+  {
+   "word": "sticky",
+   "start": 1.657,
+   "end": 2.027
+  },
+  {
+   "word": "protein",
+   "start": 2.027,
+   "end": 2.434
+  },
+  {
+   "word": "linked",
+   "start": 2.435,
+   "end": 2.656
+  },
+  {
+   "word": "to",
+   "start": 2.656,
+   "end": 2.73
+  },
+  {
+   "word": "Alzheimer's",
+   "start": 2.73,
+   "end": 3.211
+  },
+  {
+   "word": "rises",
+   "start": 3.212,
+   "end": 3.5450000000000004
+  },
+  {
+   "word": "five",
+   "start": 3.545,
+   "end": 3.8049999999999997
+  },
+  {
+   "word": "percent.",
+   "start": 3.805,
+   "end": 4.323
+  },
+  {
+   "word": "Why?",
+   "start": 4.731,
+   "end": 5.212
+  },
+  {
+   "word": "What",
+   "start": 5.731,
+   "end": 5.99
+  },
+  {
+   "word": "does",
+   "start": 5.99,
+   "end": 6.138
+  },
+  {
+   "word": "sleep",
+   "start": 6.138,
+   "end": 6.471
+  },
+  {
+   "word": "wash",
+   "start": 6.472,
+   "end": 6.731000000000001
+  },
+  {
+   "word": "away",
+   "start": 6.731,
+   "end": 6.99
+  },
+  {
+   "word": "before",
+   "start": 6.99,
+   "end": 7.2860000000000005
+  },
+  {
+   "word": "morning?",
+   "start": 7.287,
+   "end": 7.731
+  },
+  {
+   "word": "In 2013,",
+   "start": 8.384,
+   "end": 9.85
+  },
+  {
+   "word": "a",
+   "start": 9.94,
+   "end": 10.116999999999999
+  },
+  {
+   "word": "lab",
+   "start": 10.117,
+   "end": 10.428
+  },
+  {
+   "word": "in",
+   "start": 10.428,
+   "end": 10.516
+  },
+  {
+   "word": "Rochester",
+   "start": 10.517,
+   "end": 11.227
+  },
+  {
+   "word": "watched",
+   "start": 11.227,
+   "end": 11.583
+  },
+  {
+   "word": "the",
+   "start": 11.584,
+   "end": 11.716
+  },
+  {
+   "word": "brains",
+   "start": 11.716,
+   "end": 12.206
+  },
+  {
+   "word": "of",
+   "start": 12.206,
+   "end": 12.338
+  },
+  {
+   "word": "sleeping",
+   "start": 12.338,
+   "end": 12.738999999999999
+  },
+  {
+   "word": "mice.",
+   "start": 12.74,
+   "end": 13.406
+  },
+  {
+   "word": "In",
+   "start": 14.079,
+   "end": 14.195
+  },
+  {
+   "word": "sleep,",
+   "start": 14.196,
+   "end": 14.778
+  },
+  {
+   "word": "the",
+   "start": 14.817,
+   "end": 14.933
+  },
+  {
+   "word": "space",
+   "start": 14.934,
+   "end": 15.205
+  },
+  {
+   "word": "between",
+   "start": 15.206,
+   "end": 15.516
+  },
+  {
+   "word": "their",
+   "start": 15.516,
+   "end": 15.71
+  },
+  {
+   "word": "brain",
+   "start": 15.711,
+   "end": 15.944
+  },
+  {
+   "word": "cells",
+   "start": 15.944,
+   "end": 16.254
+  },
+  {
+   "word": "grew",
+   "start": 16.254,
+   "end": 16.448
+  },
+  {
+   "word": "by",
+   "start": 16.448,
+   "end": 16.602
+  },
+  {
+   "word": "about",
+   "start": 16.603,
+   "end": 16.875
+  },
+  {
+   "word": "sixty",
+   "start": 16.876,
+   "end": 17.264000000000003
+  },
+  {
+   "word": "percent,",
+   "start": 17.264,
+   "end": 17.846
+  },
+  {
+   "word": "and",
+   "start": 18.002,
+   "end": 18.195999999999998
+  },
+  {
+   "word": "fluid",
+   "start": 18.196,
+   "end": 18.584000000000003
+  },
+  {
+   "word": "carried",
+   "start": 18.584,
+   "end": 18.855
+  },
+  {
+   "word": "waste",
+   "start": 18.856,
+   "end": 19.127000000000002
+  },
+  {
+   "word": "away",
+   "start": 19.128,
+   "end": 19.322
+  },
+  {
+   "word": "faster.",
+   "start": 19.322,
+   "end": 19.982
+  },
+  {
+   "word": "A",
+   "start": 20.273,
+   "end": 20.403
+  },
+  {
+   "word": "2024",
+   "start": 20.404,
+   "end": 21.272
+  },
+  {
+   "word": "study",
+   "start": 21.273,
+   "end": 21.62
+  },
+  {
+   "word": "in",
+   "start": 21.621,
+   "end": 21.750999999999998
+  },
+  {
+   "word": "mice",
+   "start": 21.751,
+   "end": 22.142000000000003
+  },
+  {
+   "word": "found",
+   "start": 22.143,
+   "end": 22.446
+  },
+  {
+   "word": "the",
+   "start": 22.446,
+   "end": 22.577
+  },
+  {
+   "word": "opposite,",
+   "start": 22.577,
+   "end": 23.271
+  },
+  {
+   "word": "so",
+   "start": 23.446,
+   "end": 23.707
+  },
+  {
+   "word": "scientists",
+   "start": 23.708,
+   "end": 24.316
+  },
+  {
+   "word": "are",
+   "start": 24.317,
+   "end": 24.446
+  },
+  {
+   "word": "still",
+   "start": 24.446,
+   "end": 24.707
+  },
+  {
+   "word": "working",
+   "start": 24.708,
+   "end": 25.055
+  },
+  {
+   "word": "it",
+   "start": 25.056,
+   "end": 25.142
+  },
+  {
+   "word": "out.",
+   "start": 25.143,
+   "end": 25.621000000000002
+  },
+  {
+   "word": "But",
+   "start": 26.253,
+   "end": 26.383
+  },
+  {
+   "word": "in",
+   "start": 26.384,
+   "end": 26.557
+  },
+  {
+   "word": "people,",
+   "start": 26.558,
+   "end": 27.21
+  },
+  {
+   "word": "one",
+   "start": 27.297,
+   "end": 27.557000000000002
+  },
+  {
+   "word": "night",
+   "start": 27.558,
+   "end": 27.775
+  },
+  {
+   "word": "awake",
+   "start": 27.775,
+   "end": 28.253
+  },
+  {
+   "word": "left",
+   "start": 28.253,
+   "end": 28.556
+  },
+  {
+   "word": "more",
+   "start": 28.557,
+   "end": 28.948
+  },
+  {
+   "word": "of",
+   "start": 28.948,
+   "end": 29.034
+  },
+  {
+   "word": "that",
+   "start": 29.035,
+   "end": 29.253
+  },
+  {
+   "word": "sticky",
+   "start": 29.253,
+   "end": 29.686
+  },
+  {
+   "word": "protein",
+   "start": 29.687,
+   "end": 30.165000000000003
+  },
+  {
+   "word": "behind.",
+   "start": 30.165,
+   "end": 30.817999999999998
+  },
+  {
+   "word": "Follow",
+   "start": 31.425,
+   "end": 31.758
+  },
+  {
+   "word": "Bazinga",
+   "start": 31.759,
+   "end": 32.129
+  },
+  {
+   "word": "Reality",
+   "start": 32.129,
+   "end": 32.647
+  },
+  {
+   "word": "on",
+   "start": 32.648,
+   "end": 32.759
+  },
+  {
+   "word": "Instagram,",
+   "start": 32.759,
+   "end": 33.35
+  },
+  {
+   "word": "and",
+   "start": 33.35,
+   "end": 33.536
+  },
+  {
+   "word": "subscribe",
+   "start": 33.537,
+   "end": 34.018
+  },
+  {
+   "word": "on",
+   "start": 34.018,
+   "end": 34.166000000000004
+  },
+  {
+   "word": "YouTube",
+   "start": 34.166,
+   "end": 34.57299999999999
+  },
+  {
+   "word": "for",
+   "start": 34.574,
+   "end": 34.684999999999995
+  },
+  {
+   "word": "the",
+   "start": 34.685,
+   "end": 34.795
+  },
+  {
+   "word": "full",
+   "start": 34.795,
+   "end": 34.944
+  },
+  {
+   "word": "story.",
+   "start": 34.944,
+   "end": 35.499
+  }
+ ]
+}

@@ -1,0 +1,583 @@
+{
+"duration": 38.793,
+"lineStarts": [
+0,
+24,
+35,
+54,
+69,
+82
+],
+"words": [
+{
+"i": 0,
+"word": "You",
+"start": 0.214,
+"end": 0.362
+},
+{
+"i": 1,
+"word": "lose",
+"start": 0.362,
+"end": 0.547
+},
+{
+"i": 2,
+"word": "one",
+"start": 0.548,
+"end": 0.733
+},
+{
+"i": 3,
+"word": "night",
+"start": 0.733,
+"end": 0.918
+},
+{
+"i": 4,
+"word": "of",
+"start": 0.918,
+"end": 0.992
+},
+{
+"i": 5,
+"word": "sleep,",
+"start": 0.992,
+"end": 1.621
+},
+{
+"i": 6,
+"word": "and",
+"start": 1.622,
+"end": 1.77
+},
+{
+"i": 7,
+"word": "a",
+"start": 1.77,
+"end": 1.807
+},
+{
+"i": 8,
+"word": "sticky",
+"start": 1.807,
+"end": 2.177
+},
+{
+"i": 9,
+"word": "protein",
+"start": 2.177,
+"end": 2.584
+},
+{
+"i": 10,
+"word": "linked",
+"start": 2.585,
+"end": 2.806
+},
+{
+"i": 11,
+"word": "to",
+"start": 2.806,
+"end": 2.88
+},
+{
+"i": 12,
+"word": "Alzheimer's",
+"start": 2.88,
+"end": 3.361
+},
+{
+"i": 13,
+"word": "rises",
+"start": 3.362,
+"end": 3.695
+},
+{
+"i": 14,
+"word": "five",
+"start": 3.695,
+"end": 3.955
+},
+{
+"i": 15,
+"word": "percent.",
+"start": 3.955,
+"end": 4.473
+},
+{
+"i": 16,
+"word": "Why?",
+"start": 5.081,
+"end": 5.562
+},
+{
+"i": 17,
+"word": "What",
+"start": 6.081,
+"end": 6.34
+},
+{
+"i": 18,
+"word": "does",
+"start": 6.34,
+"end": 6.488
+},
+{
+"i": 19,
+"word": "sleep",
+"start": 6.488,
+"end": 6.821
+},
+{
+"i": 20,
+"word": "wash",
+"start": 6.822,
+"end": 7.081
+},
+{
+"i": 21,
+"word": "away",
+"start": 7.081,
+"end": 7.34
+},
+{
+"i": 22,
+"word": "before",
+"start": 7.34,
+"end": 7.636
+},
+{
+"i": 23,
+"word": "morning?",
+"start": 7.637,
+"end": 8.081
+},
+{
+"i": 24,
+"word": "In 2013,",
+"start": 8.884,
+"end": 10.35
+},
+{
+"i": 25,
+"word": "a",
+"start": 10.44,
+"end": 10.617
+},
+{
+"i": 26,
+"word": "lab",
+"start": 10.617,
+"end": 10.928
+},
+{
+"i": 27,
+"word": "in",
+"start": 10.928,
+"end": 11.016
+},
+{
+"i": 28,
+"word": "Rochester",
+"start": 11.017,
+"end": 11.727
+},
+{
+"i": 29,
+"word": "watched",
+"start": 11.727,
+"end": 12.083
+},
+{
+"i": 30,
+"word": "the",
+"start": 12.084,
+"end": 12.216
+},
+{
+"i": 31,
+"word": "brains",
+"start": 12.216,
+"end": 12.706
+},
+{
+"i": 32,
+"word": "of",
+"start": 12.706,
+"end": 12.838
+},
+{
+"i": 33,
+"word": "sleeping",
+"start": 12.838,
+"end": 13.239
+},
+{
+"i": 34,
+"word": "mice.",
+"start": 13.24,
+"end": 13.906
+},
+{
+"i": 35,
+"word": "In",
+"start": 14.729,
+"end": 14.845
+},
+{
+"i": 36,
+"word": "sleep,",
+"start": 14.846,
+"end": 15.428
+},
+{
+"i": 37,
+"word": "the",
+"start": 15.467,
+"end": 15.583
+},
+{
+"i": 38,
+"word": "space",
+"start": 15.584,
+"end": 15.855
+},
+{
+"i": 39,
+"word": "between",
+"start": 15.856,
+"end": 16.166
+},
+{
+"i": 40,
+"word": "their",
+"start": 16.166,
+"end": 16.36
+},
+{
+"i": 41,
+"word": "brain",
+"start": 16.361,
+"end": 16.594
+},
+{
+"i": 42,
+"word": "cells",
+"start": 16.594,
+"end": 16.904
+},
+{
+"i": 43,
+"word": "grew",
+"start": 16.904,
+"end": 17.098
+},
+{
+"i": 44,
+"word": "by",
+"start": 17.098,
+"end": 17.252
+},
+{
+"i": 45,
+"word": "about",
+"start": 17.253,
+"end": 17.525
+},
+{
+"i": 46,
+"word": "sixty",
+"start": 17.526,
+"end": 17.914
+},
+{
+"i": 47,
+"word": "percent,",
+"start": 17.914,
+"end": 18.496
+},
+{
+"i": 48,
+"word": "and",
+"start": 18.652,
+"end": 18.846
+},
+{
+"i": 49,
+"word": "fluid",
+"start": 18.846,
+"end": 19.234
+},
+{
+"i": 50,
+"word": "carried",
+"start": 19.234,
+"end": 19.505
+},
+{
+"i": 51,
+"word": "waste",
+"start": 19.506,
+"end": 19.777
+},
+{
+"i": 52,
+"word": "away",
+"start": 19.778,
+"end": 19.972
+},
+{
+"i": 53,
+"word": "faster.",
+"start": 19.972,
+"end": 20.632
+},
+{
+"i": 54,
+"word": "A",
+"start": 21.073,
+"end": 21.203
+},
+{
+"i": 55,
+"word": "2024",
+"start": 21.204,
+"end": 22.072
+},
+{
+"i": 56,
+"word": "study",
+"start": 22.073,
+"end": 22.42
+},
+{
+"i": 57,
+"word": "in",
+"start": 22.421,
+"end": 22.551
+},
+{
+"i": 58,
+"word": "mice",
+"start": 22.551,
+"end": 22.942
+},
+{
+"i": 59,
+"word": "found",
+"start": 22.943,
+"end": 23.246
+},
+{
+"i": 60,
+"word": "the",
+"start": 23.246,
+"end": 23.377
+},
+{
+"i": 61,
+"word": "opposite,",
+"start": 23.377,
+"end": 24.071
+},
+{
+"i": 62,
+"word": "so",
+"start": 24.246,
+"end": 24.507
+},
+{
+"i": 63,
+"word": "scientists",
+"start": 24.508,
+"end": 25.116
+},
+{
+"i": 64,
+"word": "are",
+"start": 25.117,
+"end": 25.246
+},
+{
+"i": 65,
+"word": "still",
+"start": 25.246,
+"end": 25.507
+},
+{
+"i": 66,
+"word": "working",
+"start": 25.508,
+"end": 25.855
+},
+{
+"i": 67,
+"word": "it",
+"start": 25.856,
+"end": 25.942
+},
+{
+"i": 68,
+"word": "out.",
+"start": 25.943,
+"end": 26.421
+},
+{
+"i": 69,
+"word": "But",
+"start": 27.203,
+"end": 27.333
+},
+{
+"i": 70,
+"word": "in",
+"start": 27.334,
+"end": 27.507
+},
+{
+"i": 71,
+"word": "people,",
+"start": 27.508,
+"end": 28.16
+},
+{
+"i": 72,
+"word": "one",
+"start": 28.247,
+"end": 28.507
+},
+{
+"i": 73,
+"word": "night",
+"start": 28.508,
+"end": 28.725
+},
+{
+"i": 74,
+"word": "awake",
+"start": 28.725,
+"end": 29.203
+},
+{
+"i": 75,
+"word": "left",
+"start": 29.203,
+"end": 29.506
+},
+{
+"i": 76,
+"word": "more",
+"start": 29.507,
+"end": 29.898
+},
+{
+"i": 77,
+"word": "of",
+"start": 29.898,
+"end": 29.984
+},
+{
+"i": 78,
+"word": "that",
+"start": 29.985,
+"end": 30.203
+},
+{
+"i": 79,
+"word": "sticky",
+"start": 30.203,
+"end": 30.636
+},
+{
+"i": 80,
+"word": "protein",
+"start": 30.637,
+"end": 31.115
+},
+{
+"i": 81,
+"word": "behind.",
+"start": 31.115,
+"end": 31.768
+},
+{
+"i": 82,
+"word": "Follow",
+"start": 32.725,
+"end": 33.058
+},
+{
+"i": 83,
+"word": "Bazinga",
+"start": 33.059,
+"end": 33.429
+},
+{
+"i": 84,
+"word": "Reality",
+"start": 33.429,
+"end": 33.947
+},
+{
+"i": 85,
+"word": "on",
+"start": 33.948,
+"end": 34.059
+},
+{
+"i": 86,
+"word": "Instagram,",
+"start": 34.059,
+"end": 34.65
+},
+{
+"i": 87,
+"word": "and",
+"start": 34.65,
+"end": 34.836
+},
+{
+"i": 88,
+"word": "subscribe",
+"start": 34.837,
+"end": 35.318
+},
+{
+"i": 89,
+"word": "on",
+"start": 35.318,
+"end": 35.466
+},
+{
+"i": 90,
+"word": "YouTube",
+"start": 35.466,
+"end": 35.873
+},
+{
+"i": 91,
+"word": "for",
+"start": 35.874,
+"end": 35.985
+},
+{
+"i": 92,
+"word": "the",
+"start": 35.985,
+"end": 36.095
+},
+{
+"i": 93,
+"word": "full",
+"start": 36.095,
+"end": 36.244
+},
+{
+"i": 94,
+"word": "story.",
+"start": 36.244,
+"end": 36.799
+}
+]
+}

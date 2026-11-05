@@ -1,0 +1,39 @@
+# BGM zones for Story 10 (Story 09 build-bgm.py pattern + tools/docmusic.py, seed 10). One line per zone change: <spoken phrase> | <mood>
+# mood = drone (hook, era openers, archive photos) · pulse (explanations) · cello (dark reveals). Skits are always silent.
+Lose one night of sleep | drone
+Meet Ethan | pulse
+In 1997, two researchers in Australia | drone
+How does a night without sleep compare | pulse
+So by Tuesday morning | pulse
+Because at Hour thirty-six | cello
+In 2007, Seung-Schik Yoo | drone
+Normally, the front of your brain | pulse
+Sleep deprivation is an old interrogation tool | cello
+In 2016, Elizabeth Loftus | drone
+It's seven PM on Tuesday | pulse
+In 2011, at the University of Wisconsin | drone
+If that sounds weird | pulse
+The night shift knows this hour well | cello
+The Triple A Foundation | pulse
+By Thursday morning | cello
+Your brain isn't only made of nerve cells | pulse
+What happens to a body that's kept from sleeping | cello
+Then, in 2020, a team at Harvard | pulse
+January, 1959 | drone
+Then the little things began | cello
+So why did his brain start making things up | pulse
+In 1896, at the University of Iowa | drone
+Tripp's record didn't last long | drone
+And yet, some things barely changed | pulse
+Near the end, he was asked to count | cello
+On January the eighth, 1964 | drone
+Put the two records side by side | pulse
+In 1986, Elio Lugaresi | drone
+In this illness, nerve cells | cello
+So what exactly is that work | pulse
+So let's go back to the question | drone
+But you don't need a world record | pulse
+Some people can't choose their hours | cello
+Sleep doesn't only repair | pulse
+Sleep loss has a darker history | drone
+So, for tonight | pulse

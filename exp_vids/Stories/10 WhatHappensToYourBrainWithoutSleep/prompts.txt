@@ -1,0 +1,8 @@
+TITLE
+10 WhatHappensToYourBrainWithoutSleep
+
+(No Flow images left to make. Batch of 13 made + cleaned 2026-11-05 → media/images/flow/*-CLEAN.png:
+ booth-square-1959 (Ch 5) · interrogation-room (Ch 2) · opener-ch3-night-highway · opener-ch4-lab-rats ·
+ opener-ch7-farmhouse · opener-ch8-bedroom · thumb1-lab-eyes · thumb2-booth-dj · thumb3-tired-driver · thumb4-clinic ·
+ short1-booth-cover · short2-eye-cover · short3-nightwash-cover (9:16). Film stills are captioned "Illustration · AI image"
+ → package ai-content: yes. Add new prompts below only for images still to be made.)

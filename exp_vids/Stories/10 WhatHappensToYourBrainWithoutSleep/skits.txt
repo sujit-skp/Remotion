@@ -1,0 +1,51 @@
+# Story 10 skits for tools/dialogue.mjs (voices chosen at the voiceover step; gaps 50-100 ms)
+@ETHAN <voice-tbd>
+@BRAIN <voice-tbd>
+
+# SKIT 1
+ETHAN: [wry humor] Morning. I've been awake for twenty-four hours and honestly, I feel sharp.
+BRAIN: [playful] Love that for us. Quick question. Why are there two steering wheels?
+ETHAN: [wry humor] Wait. Are we drunk? I only had coffee.
+BRAIN: [playful] Biologically, we're at point one. Hand me the stapler, and nobody let us drive.
+
+# SKIT 2
+ETHAN: [wry humor] My toast fell butter side down, and I'm weirdly close to tears.
+BRAIN: [urgent] That wasn't an accident. That toast attacked us. I'm raising the alarm.
+ETHAN: [wry humor] Now I'm looking at a picture of a frog and I can't stop laughing.
+BRAIN: [playful] We have two settings left. Panic over breakfast, or giggling at frogs. Pick one.
+
+# SKIT 3
+ETHAN: [wry humor] Hi. Can I get a turkey sandwich, no, a turtle sandwich, no.
+BRAIN: [playful] Sorry. I switched off the talking department to save power. And the left leg.
+ETHAN: [wry humor] I'm leaning on the counter. Is that why I'm leaning on the counter?
+BRAIN: [playful] Don't worry. The eyes are still on. Mostly. One of them.
+
+# SKIT 4
+ETHAN: [wry humor] Who are these guys in overalls in my head? And why is that one chewing a cable?
+BRAIN: [playful] That's the clean-up crew. You didn't sleep, so they're working overtime.
+ETHAN: [wry humor] Can they not eat my memories? I need those. Especially my bank password.
+BRAIN: [playful] They're taking the old stuff. Like your high school locker number. You're welcome.
+
+# SKIT 5
+ETHAN: [wry humor] Good evening, New York! This next record is, uh, why is my shoe full of spiders?
+BRAIN: [playful] They're cobwebs. Very artistic. I made them myself.
+ETHAN: [wry humor] And why is the drawer on fire?
+BRAIN: [playful] Also me. I'm in my creative period. Please don't open the cupboard.
+
+# SKIT 6
+ETHAN: [wry humor] Okay, one hundred. Ninety-three. Eighty-six. Seventy-nine. Seventy-two. Sixty-five.
+BRAIN: [playful] And then?
+ETHAN: [wry humor] Then what?
+BRAIN: [playful] Great. Let's play pinball. Somehow I'm still amazing at pinball.
+
+# SKIT 7
+ETHAN: [wry humor] So where's the master sleep switch? Just tell me which button to press.
+BRAIN: [playful] It's a gate, not a button. In the middle. Guy in a little booth.
+ETHAN: [wry humor] Can I talk to him?
+BRAIN: [playful] He only takes requests after dark. And he hates screens. Put the phone down.
+
+# SKIT 8
+BRAIN: [playful] Okay. Lights off. Cleaning shift starts now. Hard hats on.
+ETHAN: [wry humor] Wait, what are you cleaning?
+BRAIN: [playful] Everything you did today. You had a lot of opinions online.
+ETHAN: [wry humor] Fair. Wake me up at seven. The same seven as yesterday.
