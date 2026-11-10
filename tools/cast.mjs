@@ -260,7 +260,10 @@ const sections = [];
 let prev = null;
 for (const [i, line] of lines.entries()) {
   if (prev) {
-    const gap = line.sectionNo !== prev.sectionNo ? GAP.section : line.speaker === prev.speaker ? GAP.sameSpeaker : GAP.line;
+    // A pause at the very END of a line ("Your turn! [[2.0]]") is trimmed away with Azure's trailing silence,
+    // so it is added to the gap after the line instead (kids' join-in pauses; lost in Story 7 before this fix).
+    const tailPause = Number(prev.text.match(/\[\[([\d.]+)\]\]\s*$/)?.[1] ?? 0);
+    const gap = tailPause + (line.sectionNo !== prev.sectionNo ? GAP.section : line.speaker === prev.speaker ? GAP.sameSpeaker : GAP.line);
     parts.push(new Float32Array(Math.round(gap * SR)));
     clock += gap;
   }

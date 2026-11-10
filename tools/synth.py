@@ -1437,6 +1437,37 @@ def s_crunch(L):
 
 
 # name: (function, category folder in exp_vids, library peak dBFS, description)
+def s_boing(L):
+    """cartoon spring: a wobbling pitch glide; each seed its own pitch, wobble speed and length"""
+    d = L or rng.uniform(0.45, 0.7)
+    tt = t(d)
+    f0 = rng.uniform(160, 260)
+    wob = rng.uniform(16, 26)
+    f = f0 * (1 + 0.9 * tt / d) * (1 + 0.22 * np.sin(2 * np.pi * wob * tt) * np.exp(-tt / (d * 0.6)))
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    s = (np.sin(ph) + 0.25 * np.sin(2 * ph)) * env_ad(len(tt), 0.004, d * 0.45)
+    return reverb(pan(s, 0), 0.4, 0.12)
+
+
+def s_fiddle(L):
+    """a short bouncy fiddle phrase (bowed saw tone with vibrato); each seed its own little tune"""
+    scale = [392.0, 440.0, 493.9, 523.3, 587.3, 659.3, 784.0]
+    n = int(rng.integers(4, 7))
+    notes = [scale[int(i)] for i in rng.integers(0, len(scale), n)]
+    out = []
+    for i, f in enumerate(notes):
+        d = 0.16 if i < n - 1 else 0.34
+        tt = t(d)
+        vib = 1 + 0.008 * np.sin(2 * np.pi * 6 * tt)
+        ph = 2 * np.pi * np.cumsum(f * vib) / SR
+        saw = sum(np.sin(k * ph) / k for k in range(1, 9))
+        env = np.minimum(1, tt / 0.025) * np.minimum(1, (d - tt) / 0.04 + 0.001)
+        out.append(saw * env * 0.5)
+    s = np.concatenate(out)
+    s = np.convolve(s, np.ones(6) / 6, mode="same")
+    return reverb(pan(s, 0), 0.8, 0.2)
+
+
 SOUNDS = {
     "pop": (lambda L: s_pop(L), "01-ui-motion", -30.5, "bubbly pop for pop-ins"),
     "pop-small": (lambda L: s_pop(L, small=True), "01-ui-motion", -30.0, "small, higher pop"),
@@ -1460,6 +1491,8 @@ SOUNDS = {
     "slam": (s_slam, "03-impacts-tension", -30.0, "stamp / impact"),
     "thud": (s_thud, "03-impacts-tension", -28.0, "soft body thud"),
     "bonk": (s_bonk, "02-reactions-comedy", -16.0, "wooden bonk"),
+    "boing": (s_boing, "02-reactions-comedy", -24.0, "cartoon spring boing, each variant its own pitch/wobble"),
+    "fiddle": (s_fiddle, "04-music", -26.0, "short bouncy fiddle phrase, each variant its own tune"),
     "heartbeat": (s_heartbeat, "03-impacts-tension", -30.5, "lub-dub heartbeat (length)"),
     "tick": (s_tick, "06-everyday-objects", -42.0, "clock tick-tock (length)"),
     "beep": (s_beep, "07-science-tech", -28.0, "monitor beep every second (length)"),

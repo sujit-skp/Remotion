@@ -5,7 +5,7 @@ import { FPS } from "./theme";
 export type SfxName =
   | "pop" | "pop-small" | "click" | "swipe" | "marker" | "typing"
   | "whoosh" | "whoosh-soft" | "ding" | "dingdong" | "owl-synth" | "crunch-synth" | "crunch-synth1" | "crunch-synth2"
-  | "boing" | "bonk" | "record-scratch" | "buzzer-wrong" | "slam" | "angry-grumble"
+  | "boing" | "boing-synth" | "boing-synth1" | "boing-synth2" | "fiddle-synth" | "fiddle-synth1" | "fiddle-synth2" | "ollie-snore" | "bonk" | "record-scratch" | "buzzer-wrong" | "slam" | "angry-grumble"
   | "gasp" | "crickets" | "sad-trombone" | "heartbeat" | "tension-riser" | "boom"
   | "cash-register" | "coins" | "money-count" | "jackpot" | "forklift" | "ship-horn"
   | "clock-tick" | "car-horn" | "car-zoom" | "helicopter" | "plane"

@@ -1,0 +1,258 @@
+{
+ "duration": 21.844,
+ "sections": [
+  {
+   "n": 1,
+   "title": "Short 1 · Super boing",
+   "start": 0,
+   "end": 21.844
+  }
+ ],
+ "lines": [
+  {
+   "id": 0,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": "excited",
+   "text": "Could you get berry 100 before the snow takes it? It's too high to climb, but 1 grasshopper might jump it. Ready?",
+   "start": 0.05,
+   "end": 8.362,
+   "words": [
+    {
+     "w": "Could",
+     "s": 0.05,
+     "e": 0.232
+    },
+    {
+     "w": "you",
+     "s": 0.244,
+     "e": 0.369
+    },
+    {
+     "w": "get",
+     "s": 0.382,
+     "e": 0.594
+    },
+    {
+     "w": "berry",
+     "s": 0.607,
+     "e": 0.907
+    },
+    {
+     "w": "100",
+     "s": 0.919,
+     "e": 1.507
+    },
+    {
+     "w": "before",
+     "s": 1.519,
+     "e": 1.832
+    },
+    {
+     "w": "the",
+     "s": 1.844,
+     "e": 1.932
+    },
+    {
+     "w": "snow",
+     "s": 1.944,
+     "e": 2.232
+    },
+    {
+     "w": "takes",
+     "s": 2.244,
+     "e": 2.532
+    },
+    {
+     "w": "it?",
+     "s": 2.544,
+     "e": 2.744
+    },
+    {
+     "w": "It's",
+     "s": 3.607,
+     "e": 3.857
+    },
+    {
+     "w": "too",
+     "s": 3.869,
+     "e": 4.069
+    },
+    {
+     "w": "high",
+     "s": 4.082,
+     "e": 4.244
+    },
+    {
+     "w": "to",
+     "s": 4.257,
+     "e": 4.357
+    },
+    {
+     "w": "climb,",
+     "s": 4.369,
+     "e": 4.807
+    },
+    {
+     "w": "but",
+     "s": 5.107,
+     "e": 5.282
+    },
+    {
+     "w": "1",
+     "s": 5.294,
+     "e": 5.507
+    },
+    {
+     "w": "grasshopper",
+     "s": 5.519,
+     "e": 6.119
+    },
+    {
+     "w": "might",
+     "s": 6.132,
+     "e": 6.394
+    },
+    {
+     "w": "jump",
+     "s": 6.407,
+     "e": 6.657
+    },
+    {
+     "w": "it.",
+     "s": 6.669,
+     "e": 6.969
+    },
+    {
+     "w": "Ready?",
+     "s": 7.832,
+     "e": 8.319
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": "excited",
+   "text": "Count with me! One! Two! Three!",
+   "start": 8.512,
+   "end": 13.688,
+   "words": [
+    {
+     "w": "Count",
+     "s": 8.512,
+     "e": 8.85
+    },
+    {
+     "w": "with",
+     "s": 8.862,
+     "e": 9.025
+    },
+    {
+     "w": "me!",
+     "s": 9.037,
+     "e": 9.387
+    },
+    {
+     "w": "One!",
+     "s": 10.25,
+     "e": 10.837
+    },
+    {
+     "w": "Two!",
+     "s": 11.687,
+     "e": 12.237
+    },
+    {
+     "w": "Three!",
+     "s": 13.087,
+     "e": 13.65
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": "excited",
+   "text": "Super boing! ",
+   "start": 13.838,
+   "end": 14.894,
+   "words": [
+    {
+     "w": "Super",
+     "s": 13.838,
+     "e": 14.317
+    },
+    {
+     "w": "boing!",
+     "s": 14.329,
+     "e": 14.842
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "section": 1,
+   "speaker": "PEBBLE",
+   "style": "excited",
+   "text": "One hundred!",
+   "start": 16.494,
+   "end": 17.446,
+   "words": [
+    {
+     "w": "One",
+     "s": 16.494,
+     "e": 16.748
+    },
+    {
+     "w": "hundred!",
+     "s": 16.761,
+     "e": 17.386
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "section": 1,
+   "speaker": "MILO",
+   "style": "cheerful",
+   "text": "Thank you, Sunny! We did it!",
+   "start": 17.646,
+   "end": 20.944,
+   "words": [
+    {
+     "w": "Thank",
+     "s": 17.646,
+     "e": 17.945
+    },
+    {
+     "w": "you,",
+     "s": 17.958,
+     "e": 18.145
+    },
+    {
+     "w": "Sunny!",
+     "s": 18.408,
+     "e": 19.083
+    },
+    {
+     "w": "We",
+     "s": 19.958,
+     "e": 20.295
+    },
+    {
+     "w": "did",
+     "s": 20.308,
+     "e": 20.633
+    },
+    {
+     "w": "it!",
+     "s": 20.645,
+     "e": 20.883
+    }
+   ]
+  }
+ ]
+}

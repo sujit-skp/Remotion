@@ -1,0 +1,6 @@
+## Short 3 · Should Milo share?
+NARRATOR (excited): Could you help Sunny before the snow gets him? He got berry 100, but now he has none for himself. Your 1 word could save him. Ready?
+NARRATOR (friendly): Should Milo share? Say yes! [[1.8]]
+MILO (shouting): Sunny! Wait! Half of these berries belong to you!
+SUNNY (hopeful): For me? Thank you, Milo!
+NARRATOR (friendly): Hard work fills the pantry, and music fills our hearts. Friends always share!

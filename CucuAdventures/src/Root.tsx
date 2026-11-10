@@ -14,6 +14,7 @@ import { GOLDEN_GOOSE_DURATION, GoldenGoose, partFrames } from "./GoldenGoose/Go
 import { LastDropRoot } from "./LastDrop/Root";
 import { PumpkinRoot } from "./Pumpkin/Root";
 import { BooRoot } from "./Boo/Root";
+import { AntsRoot } from "./Ants/Root";
 
 // "Cucu Adventures" kids-channel watermark (src/brand/Watermark.tsx): The Little Red Hen and every new kids video from here on.
 // The older samples (Ganesh-Race, Ganesh-Race-V2, Meeku-Kitten) stay without it.
@@ -80,5 +81,7 @@ export const RemotionRoot: React.FC = () => (
     {/* 6: Boo, the Little Ghost Who Was Afraid of the Dark — ~17½ min English kids story, Halloween episode 2 (film + parts).
         Story + media: Stories/6 TheLittleGhost/ · its own Studio entry: npx remotion studio src/boo.ts */}
     <BooRoot />
+    {/* 8: The Ant and the Grasshopper — 100 Golden Berries (~15 min, parts). Story + media: Stories/8 TheAntAndTheGrasshopper/ · npx remotion studio src/ants.ts */}
+    <AntsRoot />
   </>
 );
