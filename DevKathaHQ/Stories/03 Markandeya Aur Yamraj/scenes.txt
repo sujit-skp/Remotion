@@ -1,0 +1,618 @@
+// Story 03 — source of story-refined.txt, script.txt, prompts.txt and scenes.json (run DevKathaHQ/tools/build_story.py).
+// == n | mode | angle | fx=camera,overlays | sfx=library sounds | card=character key (name card) | title (title card after this scene)
+// {key} = full lock string, [key] = Hindi name only.
+// Source: the Kalantaka legend of Markandeya (Puranic and Shaiva tradition; Thirukkadaiyur, Tamil Nadu). See plan.md → Sources.
+
+@title मार्कण्डेय और यमराज: जब महादेव ने मृत्यु को रोका
+@register Sacred epic of a child's fearless devotion against fate itself — the dread of death turning into the protecting embrace of Mahadev; Shiva is compassionate, and fierce only to protect; Yama is stern and dutiful, regal, never evil or gory; Markandeya is calm, pure and unafraid.
+@palette Primary: Shivalinga Moonlight (Moonlit Silver-White, Kailash Ice-Blue, Sacred Ash-Grey)
+@palette Secondary: Yama's Realm (Deep Emerald-Teal, Crimson-Black, Storm Indigo)
+@palette Accent: Divine Radiance (Celestial Gold, Saffron Flame, White-Gold Light)
+@community Foreground hero is fully opaque, {markandeya}, kneeling with both arms wrapped tightly around a glowing black stone Shivalinga inside an ancient lamp-lit stone shrine, eyes closed in perfect peace, while a glowing golden noose falls around both him and the linga. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [kalantaka] rising protectively with trishul raised appears, sharp in detail but faded not blurred. Flickering oil lamps, scattered bilva leaves, swirling smoke, volumetric god-rays. || Foreground hero is fully opaque, {kalantaka}, bursting out of a split glowing Shivalinga in a column of white-gold fire, one foot striking down toward the ground, trishul raised high, shielding the young devotee behind him. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [yama] falling back from his buffalo with his golden noose slipping from his hand appears, sharp in detail but faded not blurred. Cracking stone floor, storm clouds torn open, volumetric god-rays.
+
+# परिचय · मृत्यु का पाश | mood=mystery
+
+== 1 | B | low three-quarter monumental angle | fx=push-in,lightning,shake | sfx=thunder,riser
+NARRATOR: क्या आप जानते हैं कि 16 साल के एक बालक के लिए महादेव ने मृत्यु के देवता यमराज को ही क्यों गिरा दिया?
+IMG: Foreground hero is fully opaque, {kalantaka}, rising monumental out of a split glowing Shivalinga in a stone shrine, trishul raised, blazing eyes fixed on the darkness ahead. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [yama] on his black buffalo recoiling backward appears, sharp in detail but faded not blurred. Storm clouds, lightning, flying bilva leaves, volumetric god-rays.
+VID: Matted jata locks and the saffron sash whip slowly in a divine wind, the third eye pulses with white-gold light, storm clouds churn gently behind.
+
+== 2 | B | eye-level dynamic angle | fx=drift,glow,beam | sfx=shimmer,bell | title
+NARRATOR: यह कथा है मार्कण्डेय की, जिनकी भक्ति के सामने स्वयं काल को भी झुकना पड़ा.
+IMG: Foreground hero is fully opaque, {markandeya}, sitting in calm meditation before a small black stone Shivalinga, palms joined, eyes closed, oil lamps glowing around him. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent smiling face of [shiva] appears in blessing, sharp in detail but faded not blurred. Ancient stone shrine, floating golden dust, volumetric god-rays.
+VID: Oil lamp flames flicker softly, loose strands of hair stir in a faint breeze, slow calm breathing, golden dust drifts upward.
+
+== 3 | B | high look-down three-quarter angle | fx=pull-out,shadow | sfx=heartbeat,wind
+NARRATOR: एक ऐसा बालक, जिसकी पूरी उम्र जन्म से पहले ही केवल सोलह वर्ष लिख दी गई थी.
+IMG: Foreground hero is fully opaque, {bal_markandeya}, standing small and alone on a vast stone courtyard at dusk, looking up innocently at the sky. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent ancient hourglass of golden sand slowly running out appears, sharp in detail but faded not blurred. Long dusk shadows, falling dry leaves, volumetric god-rays.
+
+== 4 | B | wide low-angle monumental view | fx=pan-right,mist | sfx=rumble,aura-hum
+NARRATOR: और जब सोलहवें वर्ष का वह अंतिम दिन आया, तो उसे लेने कोई दूत नहीं, स्वयं यमराज आए.
+IMG: Foreground hero is fully opaque, {yama}, riding his huge black buffalo out of rolling dark storm clouds, the golden noose glowing in his hand, his gaze grave and unmoved. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent gate of Yamalok with towering dark-gold doors appears, sharp in detail but faded not blurred. Swirling indigo mist, distant lightning, volumetric god-rays.
+VID: Dark mist rolls slowly around the buffalo's hooves, crimson silk garments ripple gently, the golden noose glows with a slow pulse.
+
+== 5 | B | close portrait angle | fx=push-in,glow | sfx=bowl,sparkle
+NARRATOR: तो फिर, जिसे मृत्यु से कोई नहीं बचा सकता, उस बालक को महादेव ने कैसे बचाया? और अमर होकर उसने प्रलय में ऐसा क्या देखा? आइए, यह पावन कथा शुरू से सुनते हैं.
+IMG: Foreground hero is fully opaque, {markandeya}, shown from the chest up, eyes closed in perfect peace, a faint smile on his lips, cheek resting against a glowing Shivalinga. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent visage of [shiva] with serene half-closed eyes appears, sharp in detail but faded not blurred. Warm lamp light, curling incense smoke, volumetric god-rays.
+VID: Incense smoke curls slowly upward, a slow peaceful blink, the Shivalinga's soft glow breathes gently.
+
+# खंड 1 · संतान की पीड़ा और कठोर तप | mood=calm
+
+== 6 | A | wide eye-level view | fx=pan-left,dust | sfx=bell,wind
+NARRATOR: बहुत समय पहले, एक शांत वन में ऋषि मृकण्डु अपनी धर्मपत्नी के साथ एक छोटे से आश्रम में रहते थे.
+IMG: The single hero plane: a peaceful forest hermitage of thatched huts beside a quiet stream at sunrise, a tulsi platform in the courtyard, a sacred fire burning softly, deer grazing nearby. Tall sal trees, morning mist, scattered flowers, volumetric god-rays.
+
+== 7 | B | low side-profile angle | fx=drift,mist | sfx=chant,bowl | card=mrikandu@right-low
+NARRATOR: ऋषि मृकण्डु महादेव के परम भक्त थे; उनका हर दिन शिव-नाम और पूजा में ही बीतता था.
+IMG: Foreground hero is fully opaque, {mrikandu}, seated cross-legged before a small Shivalinga, offering bilva leaves with folded hands, eyes half-closed in devotion. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent snow-crowned Mount Kailash glows softly, sharp in detail but faded not blurred. Forest hermitage, flickering diya, volumetric god-rays.
+VID: The diya flame flickers softly, the ochre angavastra stirs in a light breeze, slow devoted breathing, morning mist drifts.
+
+== 8 | B | eye-level three-quarter angle | fx=push-in,glow | sfx=bowl,wind | card=mother@left-low
+NARRATOR: आश्रम में सुख था, शांति थी, भक्ति थी; पर एक कमी उनके मन को हर दिन चुपचाप दुखाती थी.
+IMG: Foreground hero is fully opaque, {mother}, standing at the doorway of the thatched hut, holding a brass lamp, looking at an empty wooden cradle with quiet longing. Behind her, inside a swirling white-gold sky vortex, a giant faded semi-transparent vision of a glowing baby in a lotus appears, sharp in detail but faded not blurred. Evening hermitage, soft lamp glow, volumetric god-rays.
+VID: The brass lamp flame sways gently, the saree edge stirs, a slow wistful blink, the empty cradle rocks very slightly.
+
+== 9 | A | close portrait angle | fx=pull-out,shadow | sfx=heartbeat,bowl
+NARRATOR: उनके आँगन में कोई संतान नहीं थी; वर्षों बीत गए, पर कोई बालक उस आश्रम में नहीं खेला.
+IMG: The single hero plane: a quiet hermitage courtyard at dusk, an empty hand-carved wooden cradle beside a tulsi platform, a single small toy of clay lying untouched on the stone floor. Falling leaves, long shadows, volumetric god-rays.
+
+== 10 | B | wide low-angle view | fx=rise,rays | sfx=shankh,bell
+NARRATOR: तब ऋषि मृकण्डु और उनकी पत्नी ने निश्चय किया कि वे अपनी यह इच्छा केवल महादेव के चरणों में रखेंगे.
+IMG: Foreground hero is fully opaque, {mrikandu}, standing beside his wife, both with folded hands before a tall ancient Shiva shrine on a hilltop at dawn. Behind them, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [shiva] seated in calm meditation appears, sharp in detail but faded not blurred. Golden dawn sky, temple flags, volumetric god-rays.
+
+== 11 | B | high look-down three-quarter angle | fx=drift,embers | sfx=fire,chant
+NARRATOR: दोनों ने कठोर तपस्या आरंभ की; धूप, वर्षा और शीत की चिंता किए बिना वे केवल शिव का ध्यान करते रहे.
+IMG: Foreground hero is fully opaque, {mrikandu}, seated in deep meditation beside a sacred fire, rain on one side and snow on the other side of the frame, his body perfectly still. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent turning wheel of seasons — sun, rain and snow — appears, sharp in detail but faded not blurred. Forest clearing, rising embers, volumetric god-rays.
+VID: Embers rise slowly from the sacred fire, rain falls softly on one side and snowflakes drift on the other, the sage stays perfectly still.
+
+== 12 | B | close low-angle portrait view | fx=push-in,glow | sfx=om-mantra,shimmer
+NARRATOR: उनकी अटूट भक्ति से कैलाश तक कंपन पहुँचा, और महादेव प्रसन्न हो गए.
+IMG: Foreground hero is fully opaque, {shiva}, seated on a snowy Kailash peak, slowly opening his eyes with a gentle smile of approval. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent glowing image of the meditating sage [mrikandu] far below appears, sharp in detail but faded not blurred. Snow peaks, crescent moon, volumetric god-rays.
+VID: Shiva's eyes open slowly, a soft smile forms, the crescent moon glows brighter, snow drifts gently past.
+
+== 13 | B | extreme low-angle monumental view | fx=rise,beam,glow | sfx=divine-hit,sparkle | card=shiva@top
+NARRATOR: एक दिव्य प्रकाश के साथ भगवान शिव ऋषि मृकण्डु के सामने प्रकट हुए.
+IMG: Foreground hero is fully opaque, {shiva}, appearing in a towering pillar of white-gold light before the forest hermitage, one palm raised in blessing. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent glowing trishul and damru crossed in the sky appear, sharp in detail but faded not blurred. Bowing trees, swirling petals, volumetric god-rays.
+
+# खंड 2 · महादेव का कठिन प्रश्न | mood=mystery
+
+== 14 | B | eye-level dynamic angle | fx=drift,petals | sfx=bell,shimmer
+NARRATOR: ऋषि और उनकी पत्नी ने दंडवत प्रणाम किया, और आँखों में आँसू लिए एक पुत्र का वरदान माँगा.
+IMG: Foreground hero is fully opaque, {mrikandu}, kneeling with his wife, foreheads bowed low to the ground, hands joined, tears of joy on their faces. Behind them, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [shiva] smiling with compassion appears, sharp in detail but faded not blurred. Falling flower petals, golden forest light, volumetric god-rays.
+VID: Flower petals drift slowly down, a single tear glistens and rolls, the angavastra and saree edges stir softly.
+
+== 15 | B | close portrait angle | fx=push-in,glow | sfx=bowl,aura-hum
+NARRATOR: महादेव मुस्कुराए, पर उन्होंने वरदान से पहले ऋषि के सामने एक कठिन प्रश्न रखा.
+IMG: Foreground hero is fully opaque, {shiva}, shown from the chest up, gazing down with a calm, knowing smile, the third eye softly glowing. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent pair of cosmic scales of destiny appears, sharp in detail but faded not blurred. Glowing mist, white-gold light, volumetric god-rays.
+
+== 16 | B | low three-quarter monumental angle | fx=rise,glow | sfx=shimmer,gong
+SHIVA: मृकण्डु, तुम्हें दो में से एक पुत्र मिलेगा. एक पुत्र बहुत लंबी आयु पाएगा, पर उसमें न गुण होंगे, न ज्ञान.
+IMG: Foreground hero is fully opaque, {shiva}, holding out his open right palm on which a dim, faint orb of grey light floats. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent long winding road stretching endlessly into grey fog appears, sharp in detail but faded not blurred. Dim grey mist, hermitage trees, volumetric god-rays.
+VID: The grey orb of light hovers and dims slowly in Shiva's palm, grey fog drifts across the endless road behind, jata locks sway gently.
+
+== 17 | B | low three-quarter monumental angle | fx=push-in,glow | sfx=sparkle,bell
+SHIVA: और दूसरा पुत्र अत्यंत ज्ञानी और मेरा परम भक्त होगा, पर उसकी आयु केवल सोलह वर्ष होगी. बोलो, तुम्हें कौन-सा पुत्र चाहिए?
+IMG: Foreground hero is fully opaque, {shiva}, now holding out his open left palm on which a small brilliant golden orb of light blazes like a tiny sun. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent short glowing golden path ending at a radiant Shivalinga appears, sharp in detail but faded not blurred. Bright golden mist, hermitage trees, volumetric god-rays.
+VID: The golden orb blazes and pulses warmly in Shiva's palm, golden sparks drift upward, a calm questioning gaze.
+
+== 18 | A | eye-level three-quarter angle | fx=pull-out,shadow | sfx=heartbeat,wind
+NARRATOR: यह सुनकर ऋषि के मन में तूफ़ान उठ गया; एक ओर पुत्र की लंबी आयु थी, दूसरी ओर उसका गुण और भक्ति.
+IMG: The single hero plane: {mrikandu}, standing alone in the forest clearing with a troubled face, one hand on his chest, the wind tugging at his angavastra as dark clouds gather overhead. Swaying trees, scattered leaves, volumetric god-rays.
+
+== 19 | B | close portrait angle | fx=push-in,mist | sfx=bowl,heartbeat
+NARRATOR: उनकी पत्नी ने उनकी ओर देखा; माँ का हृदय काँप रहा था, पर उन्होंने निर्णय पति पर छोड़ दिया.
+IMG: Foreground hero is fully opaque, {mother}, shown from the chest up, eyes wet with tears, lips pressed together, hands clasped at her heart, looking toward her husband. Behind her, inside a swirling white-gold sky vortex, a giant faded semi-transparent tiny newborn sleeping in a glowing lotus appears, sharp in detail but faded not blurred. Soft forest mist, golden dusk light, volumetric god-rays.
+VID: Tears glisten and tremble in her eyes, a slow breath, wisps of hair stir in the breeze, the lotus vision glows softly.
+
+== 20 | B | low side-profile angle | fx=rise,rays | sfx=om-mantra,shimmer
+NARRATOR: कुछ क्षण मौन रहकर, ऋषि मृकण्डु ने हाथ जोड़े और बिना डगमगाए उत्तर दिया.
+IMG: Foreground hero is fully opaque, {mrikandu}, standing upright now, eyes closed, palms firmly joined at his heart with calm resolve. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent radiant Shivalinga glowing with golden light appears, sharp in detail but faded not blurred. Clearing clouds, forest clearing, volumetric god-rays.
+
+== 21 | B | eye-level dynamic angle | fx=drift,glow | sfx=bell,sparkle
+MRIKANDU: प्रभु, मुझे लंबी आयु वाला गुणहीन पुत्र नहीं चाहिए. मुझे वही पुत्र दीजिए जो ज्ञानी हो और आपका भक्त हो, चाहे उसकी आयु सोलह वर्ष ही क्यों न हो.
+IMG: Foreground hero is fully opaque, {mrikandu}, bowing his head with folded hands, offering a single bilva leaf upward with total surrender. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent golden orb of light descending like a falling star appears, sharp in detail but faded not blurred. Golden hermitage light, drifting petals, volumetric god-rays.
+VID: The bilva leaf trembles gently in his raised hands, the golden orb descends slowly, petals drift down in soft light.
+
+== 22 | B | extreme low-angle monumental view | fx=rise,beam,glow | sfx=divine-hit,shankh
+SHIVA: तथास्तु! तुम्हारी इच्छा पूरी होगी, मृकण्डु.
+IMG: Foreground hero is fully opaque, {shiva}, raising his right hand in a towering gesture of blessing as a stream of golden light flows from his palm toward the hermitage. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent glowing lotus opening in the heavens appears, sharp in detail but faded not blurred. Showering petals, golden light, volumetric god-rays.
+VID: Golden light flows steadily from Shiva's raised palm, the lotus in the sky opens slowly, petals shower down.
+
+# खंड 3 · मार्कण्डेय का जन्म | mood=bhakti
+
+== 23 | A | wide eye-level view | fx=pan-right,petals | sfx=bell,cheer
+NARRATOR: समय आने पर आश्रम में एक तेजस्वी बालक का जन्म हुआ; पूरा वन जैसे आनंद से भर गया.
+IMG: The single hero plane: the forest hermitage at sunrise decorated with marigold garlands and mango-leaf torans, sages and forest dwellers gathered joyfully, flower petals floating in the air, a soft golden glow from inside the hut. Deer and peacocks nearby, volumetric god-rays.
+
+== 24 | B | close portrait angle | fx=push-in,glow | sfx=sparkle,bowl
+NARRATOR: माता ने जब पहली बार अपने पुत्र को गोद में लिया, तो उसकी आँखों की चमक देखकर सारा दुख भूल गईं.
+IMG: Foreground hero is fully opaque, {mother}, holding a glowing newborn baby wrapped in saffron cloth against her heart, smiling through tears of joy. Behind her, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [shiva] smiling in blessing appears, sharp in detail but faded not blurred. Warm hut interior, brass lamps, volumetric god-rays.
+VID: The baby stirs gently, the mother's smile softens, lamp light flickers warmly, tears of joy glisten.
+
+== 25 | B | eye-level three-quarter angle | fx=drift,petals | sfx=bell,shimmer
+NARRATOR: मृकण्डु ऋषि के पुत्र होने के कारण बालक का नाम पड़ा मार्कण्डेय.
+IMG: Foreground hero is fully opaque, {mrikandu}, lifting his newborn son gently toward the morning sun in a naming blessing, face shining with gratitude. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent sacred fire of the naming ceremony appears, sharp in detail but faded not blurred. Hermitage courtyard, marigold garlands, volumetric god-rays.
+
+== 26 | B | low three-quarter monumental angle | fx=push-in,dust | sfx=chant,bell | card=bal_markandeya@right-low
+NARRATOR: बालक मार्कण्डेय बड़ा होने लगा, और बहुत छोटी उम्र में ही उसकी बुद्धि सबको चकित करने लगी.
+IMG: Foreground hero is fully opaque, {bal_markandeya}, sitting cross-legged under a banyan tree with a palm-leaf manuscript open on his lap, reciting with bright confident eyes. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent glowing palm-leaf scripture with floating golden light appears, sharp in detail but faded not blurred. Banyan roots, dappled sunlight, volumetric god-rays.
+VID: Banyan leaves sway gently, dappled sunlight moves softly across the palm leaves, the boy breathes calmly, golden dust floats.
+
+== 27 | A | wide eye-level view | fx=pan-left,dust | sfx=chant,wind
+NARRATOR: गुरुकुल में वह वेद और शास्त्र इतनी जल्दी सीख लेता कि बड़े-बड़े ऋषि भी उसकी प्रशंसा करते.
+IMG: The single hero plane: {bal_markandeya}, seated in a gurukul circle of older students under a large tree, while an elderly sage teacher nods with approval. Palm-leaf books, sacred fire, forest light, volumetric god-rays.
+
+== 28 | B | low side-profile angle | fx=rise,glow | sfx=om-mantra,bowl
+NARRATOR: पर उसकी सबसे बड़ी पहचान थी महादेव के प्रति उसकी भक्ति; वह हर सुबह शिवलिंग पर जल चढ़ाता था.
+IMG: Foreground hero is fully opaque, {bal_markandeya}, pouring a thin stream of water from a small brass kalash onto a black stone Shivalinga at sunrise, eyes full of love. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent smiling form of [shiva] appears, sharp in detail but faded not blurred. Bilva leaves, morning mist, volumetric god-rays.
+VID: A thin silver stream of water pours slowly onto the Shivalinga, morning mist drifts, the boy smiles gently.
+
+== 29 | B | eye-level dynamic angle | fx=drift,petals | sfx=sparkle,bell
+NARRATOR: उसके मुख पर हर समय एक शांत मुस्कान रहती, और उसके होठों पर हर पल ॐ नमः शिवाय.
+IMG: Foreground hero is fully opaque, {bal_markandeya}, walking along a forest path with a rudraksha mala in his hand, lips gently closed, a peaceful smile on his face. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent glowing Om symbol made of light appears, sharp in detail but faded not blurred. Flowering trees, butterflies, volumetric god-rays.
+
+== 30 | A | wide eye-level view | fx=pan-right,dust | sfx=wind,bell
+NARRATOR: आश्रम में हर कोई उससे प्रेम करता था; पशु-पक्षी तक उसके पास आकर शांत बैठ जाते थे.
+IMG: The single hero plane: {bal_markandeya}, sitting on a rock in the hermitage garden with deer, peacocks and parrots resting calmly around him. Lotus pond, soft afternoon light, volumetric god-rays.
+
+== 31 | B | close portrait angle | fx=push-in,shadow | sfx=heartbeat,bowl
+NARRATOR: पर जैसे-जैसे वह बड़ा होता गया, उसके माता-पिता के मन में एक छुपा हुआ डर भी बढ़ता गया.
+IMG: Foreground hero is fully opaque, {mrikandu}, watching his son play from the shadowed doorway of the hut, his smile fading into quiet worry. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent hourglass with its golden sand running low appears, sharp in detail but faded not blurred. Dim hut doorway, evening shadows, volumetric god-rays.
+VID: Sand in the hourglass trickles slowly, the sage's brow furrows gently, shadows lengthen across the doorway.
+
+== 32 | A | high look-down three-quarter angle | fx=pull-out,shadow | sfx=wind,bowl
+NARRATOR: हर वर्ष जब उसका जन्मदिन आता, आश्रम में उत्सव होता, पर माँ रात को अकेले बैठकर रो लेती.
+IMG: The single hero plane: {mother}, sitting alone at night beside a single small oil lamp in the dark hut, face hidden in her palms, while festive marigold garlands still hang on the doorway. Moonlight through the window, volumetric god-rays.
+
+== 33 | B | eye-level three-quarter angle | fx=drift,mist | sfx=heartbeat,wind
+NARRATOR: क्योंकि वे जानते थे कि हर बीता हुआ वर्ष उनके प्रिय पुत्र को सोलहवें वर्ष के और पास ले जा रहा है.
+IMG: Foreground hero is fully opaque, {mrikandu}, sitting beside his wife under a dark starry sky, both looking at their sleeping son through the hut door. Behind them, inside a swirling white-gold sky vortex, a giant faded semi-transparent calendar wheel of moons turning slowly appears, sharp in detail but faded not blurred. Starry night, soft lamp glow, volumetric god-rays.
+VID: Stars twinkle slowly, the lamp flame flickers, the parents breathe heavily in silence, night mist drifts.
+
+# खंड 4 · सोलहवाँ वर्ष | mood=sorrow
+
+== 34 | B | low three-quarter monumental angle | fx=push-in,glow | sfx=bowl,bell | card=markandeya@right-low
+NARRATOR: समय बीतता गया, और बालक मार्कण्डेय एक तेजस्वी किशोर बन गया; अब उसकी आयु का सोलहवाँ वर्ष चल रहा था.
+IMG: Foreground hero is fully opaque, {markandeya}, standing tall at the edge of the hermitage at sunrise, holding a brass kalash, the sacred thread across his chest catching the light. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent small form of [bal_markandeya] fading into light appears, sharp in detail but faded not blurred. Golden sunrise, forest mist, volumetric god-rays.
+VID: The angavastra stirs in the morning breeze, sunlight brightens on his face, a calm slow blink, mist drifts below.
+
+== 35 | A | eye-level three-quarter angle | fx=pull-out,shadow | sfx=heartbeat,wind
+NARRATOR: जैसे-जैसे वह दिन पास आया, ऋषि मृकण्डु का चेहरा उदास रहने लगा, और माँ की आँखें बार-बार भर आतीं.
+IMG: The single hero plane: {mrikandu} and his wife sitting silently on the hut veranda at dusk, both looking down, untouched food on banana leaves before them. Fading orange light, falling leaves, volumetric god-rays.
+
+== 36 | B | close portrait angle | fx=push-in,glow | sfx=bowl,heartbeat
+NARRATOR: मार्कण्डेय ने यह उदासी देखी, और एक दिन माता-पिता के चरणों में बैठकर पूछा कि वे इतने दुखी क्यों हैं.
+IMG: Foreground hero is fully opaque, {markandeya}, sitting at his parents' feet, looking up at them with gentle concern, one hand resting on his mother's hand. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent glowing question-like swirl of mist appears, sharp in detail but faded not blurred. Lamp-lit hut, evening glow, volumetric god-rays.
+VID: The lamp flame sways softly, his eyes search their faces gently, the mother's fingers tremble slightly.
+
+== 37 | B | eye-level dynamic angle | fx=drift,mist | sfx=heartbeat,wind
+NARRATOR: बहुत रोकने पर भी पिता की आँखों से आँसू निकल पड़े, और उन्होंने पुत्र को महादेव के वरदान का पूरा सत्य बता दिया.
+IMG: Foreground hero is fully opaque, {mrikandu}, tears flowing, holding his son's shoulders with both hands, speaking softly with a broken heart. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent memory of [shiva] holding two orbs of light, one grey and one golden, appears, sharp in detail but faded not blurred. Dim hut, flickering lamp, volumetric god-rays.
+
+== 38 | B | close low-angle portrait view | fx=push-in,glow | sfx=bowl,shimmer
+NARRATOR: यह सुनकर मार्कण्डेय न डरे, न रोए; उनके चेहरे पर वही शांत मुस्कान बनी रही.
+IMG: Foreground hero is fully opaque, {markandeya}, shown from the chest up, eyes calm and clear, a gentle fearless smile on his face, lamplight glowing on his skin. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent radiant Shivalinga appears, sharp in detail but faded not blurred. Warm lamp glow, curling incense smoke, volumetric god-rays.
+VID: A calm slow blink, the gentle smile deepens slightly, incense smoke curls upward, the Shivalinga vision glows softly.
+
+== 39 | B | low three-quarter monumental angle | fx=rise,rays | sfx=om-mantra,bell
+MARKANDEYA: माँ, पिताजी, आप दुखी न हों. जिन महादेव ने मुझे जीवन दिया, मैं उन्हीं की शरण में जाऊँगा. मृत्यु आए, तो मुझे शिव की पूजा करते हुए पाए.
+IMG: Foreground hero is fully opaque, {markandeya}, standing before his parents with one palm on his heart and the other raised gently in reassurance, his face glowing with resolve. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [shiva] seated on Kailash appears, sharp in detail but faded not blurred. Dawn light at the hut door, volumetric god-rays.
+VID: His face glows with soft golden light, the angavastra sways gently, dawn light grows warmer behind him.
+
+== 40 | A | wide low-angle view | fx=pan-right,mist | sfx=footsteps,wind
+NARRATOR: माता-पिता का आशीर्वाद लेकर मार्कण्डेय एक शिव-मंदिर में पहुँचे, जहाँ एक प्राचीन शिवलिंग विराजमान था.
+IMG: The single hero plane: {markandeya}, walking up worn stone steps toward an ancient carved stone Shiva temple in a quiet forest, a bell hanging at the entrance. Temple gopuram, morning mist, banyan trees, volumetric god-rays.
+
+== 41 | B | eye-level three-quarter angle | fx=push-in,glow | sfx=bell,chant
+NARRATOR: वहाँ उन्होंने शिवलिंग के सामने आसन लगाया, और दिन-रात शिव की आराधना में डूब गए.
+IMG: Foreground hero is fully opaque, {markandeya}, seated in padmasana before a black stone Shivalinga covered in bilva leaves and flowers, eyes closed, rudraksha mala in hand. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent turning cycle of sun and moon appears, sharp in detail but faded not blurred. Lamp-lit sanctum, carved pillars, volumetric god-rays.
+
+== 42 | B | high look-down three-quarter angle | fx=drift,embers | sfx=om-mantra,bowl
+NARRATOR: न उन्हें भूख की चिंता थी, न नींद की; उनके मन में बस एक ही नाम था, शिव.
+IMG: Foreground hero is fully opaque, {markandeya}, deep in meditation before the glowing Shivalinga at midnight, a single lamp burning, a bowl of untouched fruit beside him. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent glowing Om made of light appears, sharp in detail but faded not blurred. Midnight sanctum, starlight through a stone window, volumetric god-rays.
+VID: The lamp flame flickers in stillness, tiny glowing embers float upward, the Om glows and fades softly.
+
+== 43 | A | wide eye-level view | fx=pull-out,shadow | sfx=wind,heartbeat
+NARRATOR: और फिर वह दिन आ गया, जिसका डर सोलह वर्षों से उस आश्रम पर छाया हुआ था.
+IMG: The single hero plane: the ancient forest temple at dusk under a strange dark sky, the trees bending in a cold wind, birds flying away, the temple bell swinging on its own. Dark clouds gathering, volumetric god-rays.
+
+# खंड 5 · यमराज का आगमन | mood=tension
+
+== 44 | B | wide low-angle monumental view | fx=pan-left,lightning | sfx=thunder,rumble
+NARRATOR: अचानक आकाश काला पड़ गया, हवा थम गई, और चारों ओर एक भयानक सन्नाटा छा गया.
+IMG: Foreground hero is fully opaque, {markandeya}, still seated in meditation inside the temple doorway, unmoving, as the sky outside turns black. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent storm of dark clouds swallowing the sun appears, sharp in detail but faded not blurred. Frozen trees, distant lightning, volumetric god-rays.
+VID: Dark clouds roll slowly over the sun, distant lightning flickers, the lamp flame inside stays perfectly still.
+
+== 45 | B | extreme low-angle monumental view | fx=rise,mist,shake | sfx=war-drums,boom | card=yama@left-low
+NARRATOR: अंधकार को चीरते हुए अपने विशाल भैंसे पर सवार होकर, मृत्यु के देवता यमराज स्वयं वहाँ उतरे.
+IMG: Foreground hero is fully opaque, {yama}, descending from the black sky on his huge black buffalo, landing before the temple steps, the golden noose glowing in his hand. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent towering gate of Yamalok appears, sharp in detail but faded not blurred. Swirling indigo mist, cracking ground, volumetric god-rays.
+VID: Indigo mist billows slowly around the buffalo's hooves, crimson silk ripples, the golden noose glows with a slow pulse.
+
+== 46 | B | eye-level dynamic angle | fx=push-in,shadow | sfx=heartbeat,aura-hum
+NARRATOR: यमराज किसी के शत्रु नहीं थे; वे तो धर्म के नियम से बंधे थे, और आज उस नियम का समय पूरा हो चुका था.
+IMG: Foreground hero is fully opaque, {yama}, standing beside his buffalo at the temple steps, face grave and unmoved, holding the noose and mace with calm dignity. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent cosmic scale of dharma perfectly balanced appears, sharp in detail but faded not blurred. Dark temple courtyard, cold mist, volumetric god-rays.
+
+== 47 | B | close low-angle portrait view | fx=push-in,mist | sfx=gong,heartbeat
+YAMA: मार्कण्डेय! तुम्हारी आयु पूरी हो चुकी है. विधि का विधान कोई नहीं टाल सकता. चलो, अब मेरे साथ चलो.
+IMG: Foreground hero is fully opaque, {yama}, shown from the chest up, eyes fixed on the sanctum, the golden noose raised slightly in his hand, voice of an unchanging law. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent hourglass with its last grain of sand falling appears, sharp in detail but faded not blurred. Dark mist, faint red glow, volumetric god-rays.
+VID: The last grain of sand falls slowly, the noose glows brighter, mist drifts across his crown, a slow stern blink.
+
+== 48 | B | low side-profile angle | fx=drift,glow | sfx=bowl,om-mantra
+NARRATOR: मार्कण्डेय ने आँखें खोलीं; सामने साक्षात मृत्यु खड़ी थी, फिर भी उनके चेहरे पर डर की एक रेखा तक नहीं थी.
+IMG: Foreground hero is fully opaque, {markandeya}, slowly opening his eyes, still seated before the Shivalinga, looking calmly toward the doorway. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent shadowy silhouette of [yama] at the door appears, sharp in detail but faded not blurred. Lamp-lit sanctum, dark doorway, volumetric god-rays.
+VID: His eyes open slowly and calmly, lamp flames flicker, dark mist creeps in at the doorway.
+
+== 49 | B | eye-level three-quarter angle | fx=push-in,glow | sfx=bell,shimmer
+MARKANDEYA: हे यमराज, मैं महादेव की पूजा कर रहा हूँ. मैं अपने शिव को छोड़कर कहीं नहीं जाऊँगा.
+IMG: Foreground hero is fully opaque, {markandeya}, turning to face the doorway with folded hands, seated firmly beside the Shivalinga, calm and respectful but unmoving. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [shiva] with eyes closed in meditation appears, sharp in detail but faded not blurred. Sanctum glow, scattered bilva leaves, volumetric god-rays.
+
+== 50 | A | wide low-angle view | fx=pan-right,shadow | sfx=stone-grind,heartbeat
+NARRATOR: यमराज ने देखा कि बालक अपने स्थान से हटने को तैयार नहीं; वे धीरे-धीरे मंदिर के भीतर बढ़ने लगे.
+IMG: The single hero plane: {yama}, stepping slowly through the temple's stone doorway into the sanctum, his shadow stretching long across the floor toward the seated youth and the Shivalinga. Flickering lamps, carved pillars, volumetric god-rays.
+
+== 51 | B | close portrait angle | fx=push-in,glow | sfx=heartbeat,bowl
+NARRATOR: तब मार्कण्डेय ने अपनी दोनों बाहें शिवलिंग के चारों ओर डाल दीं, और उसे अपने हृदय से कसकर लगा लिया.
+IMG: Foreground hero is fully opaque, {markandeya}, wrapping both arms tightly around the black stone Shivalinga, cheek pressed against it, eyes shut in total surrender. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent glowing heart of light within the linga appears, sharp in detail but faded not blurred. Scattered flowers, lamp glow, volumetric god-rays.
+VID: The Shivalinga begins to glow faintly under his embrace, his arms tighten gently, lamp flames lean softly.
+
+== 52 | B | low three-quarter monumental angle | fx=push-in,mist | sfx=om-mantra,heartbeat
+NARRATOR: उनके होठों पर बस एक ही पुकार थी: महादेव, मैं आपकी शरण में हूँ.
+IMG: Foreground hero is fully opaque, {markandeya}, embracing the glowing Shivalinga with his eyes closed and lips gently parted in prayer, tears of devotion on his cheeks. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [shiva] slowly opening his eyes appears, sharp in detail but faded not blurred. Golden sanctum light, swirling incense smoke, volumetric god-rays.
+VID: Shiva's eyes in the vortex open slowly, incense smoke swirls, the linga's glow brightens gently.
+
+== 53 | B | eye-level dynamic angle | fx=drift,shadow | sfx=gong,aura-hum
+NARRATOR: यमराज के लिए नियम सबसे ऊपर था; उन्होंने अपना सुनहरा पाश उठाया.
+IMG: Foreground hero is fully opaque, {yama}, raising the glowing golden noose high above his head inside the sanctum, his face stern and unchanging. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent swirling ring of golden rope appears, sharp in detail but faded not blurred. Dark sanctum, swinging bell, volumetric god-rays.
+
+== 54 | B | high look-down three-quarter angle | fx=shake,shadow | sfx=whoosh,chains
+NARRATOR: और उन्होंने वह पाश मार्कण्डेय की ओर फेंक दिया!
+IMG: Foreground hero is fully opaque, {yama}, hurling the golden noose forward through the air in a wide glowing arc toward the youth at the Shivalinga. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent shadow of the black buffalo rearing appears, sharp in detail but faded not blurred. Flying bilva leaves, flickering lamps, volumetric god-rays.
+VID: The golden noose flies forward in a slow glowing arc, leaves scatter softly, lamp flames bend.
+
+== 55 | B | close low-angle portrait view | fx=push-in,glow | sfx=chains,divine-hit
+NARRATOR: पर पाश केवल मार्कण्डेय पर नहीं गिरा; वह उनके साथ-साथ उस शिवलिंग के चारों ओर भी कस गया!
+IMG: Foreground hero is fully opaque, {markandeya}, embracing the Shivalinga as the glowing golden noose tightens around both him and the linga together. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [shiva] whose calm face turns fierce appears, sharp in detail but faded not blurred. Golden sparks, shaking lamps, volumetric god-rays.
+VID: The golden noose tightens slowly around the youth and the linga, golden sparks crackle, the linga's light flares brighter.
+
+== 56 | A | wide eye-level view | fx=pull-out,lightning | sfx=thunder,rumble
+NARRATOR: मृत्यु के देवता ने अनजाने में स्वयं महादेव के स्वरूप को अपने पाश में बाँध लिया था.
+IMG: The single hero plane: the whole sanctum seen from the doorway, the golden noose stretched taut from Yama's hand to the youth and the Shivalinga, the linga starting to blaze with blinding white light. Cracks spreading on the stone floor, volumetric god-rays.
+
+# खंड 6 · कालान्तक महादेव | mood=tension
+
+== 57 | B | extreme low-angle monumental view | fx=shake,lightning,beam | sfx=boom,divine-hit
+NARRATOR: उसी क्षण शिवलिंग फट गया, और एक प्रचंड ज्वाला के बीच से स्वयं महादेव प्रकट हुए!
+IMG: Foreground hero is fully opaque, {kalantaka}, bursting out of the split glowing Shivalinga in a towering column of white-gold fire, trishul raised high. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent cosmic third eye blazing open appears, sharp in detail but faded not blurred. Shattering stone, flying sparks, volumetric god-rays.
+VID: White-gold fire surges upward slowly, matted jata locks fly upward, the third eye flares, sparks drift.
+
+== 58 | B | close portrait angle | fx=push-in,fire | sfx=fire,aura-hum | card=kalantaka@top
+NARRATOR: आज उनका रूप शांत योगी का नहीं था; अपने भक्त पर पाश पड़ता देख, महादेव का तीसरा नेत्र दहक उठा था.
+IMG: Foreground hero is fully opaque, {kalantaka}, shown from the chest up, fierce blazing eyes, the open third eye glowing white-gold, flames of aura rising around his shoulders. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent ring of cosmic fire appears, sharp in detail but faded not blurred. Heat shimmer, floating embers, volumetric god-rays.
+VID: The aura flames rise slowly around his shoulders, the third eye pulses with light, embers drift, jata locks sway.
+
+== 59 | B | eye-level dynamic angle | fx=drift,glow | sfx=divine-hit,shimmer
+SHIVA: यमराज! जो मेरी शरण में है, उस पर तुमने पाश डालने का साहस कैसे किया?
+IMG: Foreground hero is fully opaque, {kalantaka}, standing protectively in front of the youth with his left arm stretched back to shield him, trishul pointed toward Yama. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [markandeya] still embracing the linga appears, sharp in detail but faded not blurred. Blazing sanctum light, golden sparks, volumetric god-rays.
+
+== 60 | B | low three-quarter monumental angle | fx=shake,flash | sfx=boom,stone-grind
+NARRATOR: इससे पहले कि यमराज कुछ कह पाते, महादेव ने अपने चरण से यमराज पर ऐसा प्रहार किया कि वे दूर जा गिरे.
+IMG: Foreground hero is fully opaque, {kalantaka}, one foot striking forward in a mighty divine kick, a shockwave of white-gold light bursting from the impact. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [yama] thrown backward from his buffalo appears, sharp in detail but faded not blurred. Shockwave ring, flying dust, volumetric god-rays.
+VID: The shockwave ring of light expands slowly outward, dust and leaves lift into the air, the aura blazes.
+
+== 61 | A | wide low-angle view | fx=pull-out,dust | sfx=thud,rumble
+NARRATOR: मृत्यु के देवता, जिनके सामने तीनों लोक काँपते थे, आज स्वयं धरती पर निश्चल पड़े थे.
+IMG: The single hero plane: {yama}, lying motionless on the cracked stone courtyard outside the temple, his crown fallen beside him, the golden noose slack on the ground, the black buffalo standing still nearby. Settling dust, dim light, volumetric god-rays.
+
+== 62 | B | high look-down three-quarter angle | fx=rise,glow | sfx=bowl,shimmer
+NARRATOR: उस दिन से महादेव का एक नाम पड़ा, कालान्तक; यानी वे, जो काल का भी अंत कर सकते हैं.
+IMG: Foreground hero is fully opaque, {kalantaka}, standing calm now beside the youth, trishul lowered, his fierce aura softening into gentle golden light. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent cosmic wheel of time cracked and stopped appears, sharp in detail but faded not blurred. Glowing sanctum, settling sparks, volumetric god-rays.
+VID: The aura softens slowly from white-fire into gentle gold, sparks settle, the cosmic wheel stays still.
+
+== 63 | B | wide low-angle monumental view | fx=pan-right,mist | sfx=wind,heartbeat
+NARRATOR: पर यमराज के बिना जन्म और मृत्यु का चक्र कैसे चलता? सृष्टि के संतुलन को लेकर देवता चिंतित हो उठे.
+IMG: Foreground hero is fully opaque, {devas}, gathered on glowing clouds above the earth, looking down with deep worry at the world below. Behind them, inside a swirling white-gold sky vortex, a giant faded semi-transparent cosmic wheel of life and death frozen still appears, sharp in detail but faded not blurred. Golden clouds, uneasy twilight, volumetric god-rays.
+
+== 64 | B | eye-level three-quarter angle | fx=drift,petals | sfx=shankh,bell
+NARRATOR: तब सभी देवता महादेव के पास आए, और हाथ जोड़कर प्रार्थना की कि यमराज को फिर से जीवन दें, ताकि सृष्टि का संतुलन बना रहे.
+IMG: Foreground hero is fully opaque, {devas}, bowing with folded hands before the temple, offering flowers upward in humble prayer. Behind them, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [shiva] listening with compassion appears, sharp in detail but faded not blurred. Showering petals, golden dusk, volumetric god-rays.
+VID: Flower petals drift slowly from their hands, golden crowns shimmer, clouds move gently behind.
+
+# खंड 7 · अमरता का वरदान | mood=divine
+
+== 65 | B | close portrait angle | fx=push-in,glow | sfx=bowl,sparkle
+NARRATOR: महादेव का क्रोध केवल अपने भक्त की रक्षा के लिए था; देवताओं की प्रार्थना सुनकर वे फिर से शांत हो गए.
+IMG: Foreground hero is fully opaque, {shiva}, shown from the chest up, his face calm and compassionate again, a gentle smile returning, the third eye closed. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent blooming lotus of peace appears, sharp in detail but faded not blurred. Soft white-gold light, drifting petals, volumetric god-rays.
+VID: The face softens slowly into a gentle smile, the crescent moon glows, petals drift past.
+
+== 66 | B | low side-profile angle | fx=rise,beam,glow | sfx=divine-hit,shimmer
+NARRATOR: उन्होंने यमराज को फिर से जीवन दिया, पर एक शर्त के साथ: मार्कण्डेय को अब मृत्यु कभी नहीं छुएगी.
+IMG: Foreground hero is fully opaque, {shiva}, extending his palm toward the fallen Yama as a stream of golden life-light flows from it. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [yama] rising slowly in golden light appears, sharp in detail but faded not blurred. Glowing courtyard, golden dust, volumetric god-rays.
+VID: Golden life-light flows steadily from Shiva's palm, golden dust rises, a calm steady gaze.
+
+== 67 | B | eye-level dynamic angle | fx=drift,glow | sfx=bowl,bell
+NARRATOR: यमराज उठे, उन्होंने अपना पाश समेटा, और महादेव तथा उनके भक्त को सिर झुकाकर प्रणाम किया.
+IMG: Foreground hero is fully opaque, {yama}, standing again with his crown restored, bowing his head with folded hands, the golden noose coiled at his belt. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [shiva] with a calm hand raised in blessing appears, sharp in detail but faded not blurred. Clearing sky, soft golden light, volumetric god-rays.
+
+== 68 | B | low three-quarter monumental angle | fx=push-in,rays | sfx=sparkle,shimmer
+NARRATOR: फिर महादेव मार्कण्डेय की ओर मुड़े; वह बालक अब भी हाथ जोड़े, आँखों में आँसू लिए खड़ा था.
+IMG: Foreground hero is fully opaque, {markandeya}, standing with folded hands before the restored glowing Shivalinga, tears of love streaming down his smiling face. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [shiva] turning toward him with a loving smile appears, sharp in detail but faded not blurred. Golden sanctum, floating petals, volumetric god-rays.
+VID: Tears of joy roll slowly, petals float through the golden light, a gentle trembling smile.
+
+== 69 | B | extreme low-angle monumental view | fx=rise,beam,glow | sfx=divine-hit,shankh
+SHIVA: वत्स मार्कण्डेय, तुम्हारी भक्ति ने काल को भी हरा दिया. तुम सदा सोलह वर्ष के ही रहोगे, और चिरंजीवी होगे.
+IMG: Foreground hero is fully opaque, {shiva}, placing his right hand on the head of the bowing youth in blessing, a halo of golden light surrounding them both. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent eternal golden sun of immortality rises, sharp in detail but faded not blurred. Showering petals, golden light, volumetric god-rays.
+VID: The golden halo pulses softly around both, petals shower slowly, the youth's hair stirs in the divine breeze.
+
+== 70 | A | wide eye-level view | fx=pan-left,petals | sfx=cheer,shankh
+NARRATOR: आकाश से पुष्प-वर्षा होने लगी, और देवताओं ने महादेव की जय-जयकार की.
+IMG: The single hero plane: the ancient forest temple bathed in golden sunlight, flower petals pouring from the sky, devas on glowing clouds above raising their hands in celebration. Rainbow light, temple bells swinging, volumetric god-rays.
+
+== 71 | B | close portrait angle | fx=push-in,glow | sfx=bell,sparkle
+NARRATOR: आश्रम में जब यह समाचार पहुँचा, तो ऋषि मृकण्डु और माता के आँसू खुशी के आँसुओं में बदल गए.
+IMG: Foreground hero is fully opaque, {mother}, embracing her son tightly at the hermitage gate, crying tears of joy, her husband's hand on the boy's head. Behind her, inside a swirling white-gold sky vortex, a giant faded semi-transparent smiling form of [shiva] appears, sharp in detail but faded not blurred. Golden hermitage, marigold garlands, volumetric god-rays.
+VID: Tears of joy glisten, the embrace tightens gently, marigold garlands sway, golden light glows.
+
+# खंड 8 · इंद्र की परीक्षा | mood=mystery
+
+== 72 | B | wide low-angle monumental view | fx=pull-out,mist | sfx=riser,aura-hum
+NARRATOR: पर यह कथा यहीं समाप्त नहीं होती. भागवत पुराण बताता है कि आगे चलकर मार्कण्डेय ने प्रलय को अपनी आँखों से देखा, जब सारी सृष्टि जल में डूब गई और केवल वे बचे.
+IMG: Foreground hero is fully opaque, {markandeya}, standing on a lone rock with folded hands, looking out over an endless dark ocean under a stormy sky. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent vision of a tiny glowing infant on a banyan leaf floating on the waters appears, sharp in detail but faded not blurred. Towering waves, storm clouds, volumetric god-rays.
+VID: Dark waves roll slowly, storm clouds churn, the angavastra whips gently in the wind, the infant vision glows softly.
+
+== 73 | A | wide eye-level view | fx=pan-right,mist | sfx=water-flow,wind
+NARRATOR: हिमालय के उत्तर में, जहाँ पुष्पभद्रा नदी चित्रा नाम के शिखर के पास से बहती है, वहीं मार्कण्डेय का आश्रम था.
+IMG: The single hero plane: a serene hermitage of thatched huts on the bank of a clear mountain river, a tall rocky snow-capped peak rising behind it, flowering meadows and pine trees around. Morning mist on the water, volumetric god-rays.
+
+== 74 | B | low side-profile angle | fx=drift,glow | sfx=chant,bowl
+NARRATOR: वहाँ वे आजीवन ब्रह्मचर्य का पालन करते हुए, अनगिनत वर्षों तक भगवान श्रीहरि की आराधना करते रहे.
+IMG: Foreground hero is fully opaque, {markandeya}, seated in padmasana on a flat rock by the river, eyes closed, rudraksha mala in hand, perfectly still in deep tapas. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of Lord Vishnu reclining in cosmic light appears, sharp in detail but faded not blurred. River mist, pine trees, volumetric god-rays.
+VID: River mist drifts slowly, mala beads turn gently, a calm steady breath, golden light shimmers.
+
+== 75 | B | high look-down three-quarter angle | fx=pull-out,dust | sfx=wind,bowl
+NARRATOR: भागवत के अनुसार, उनकी इस तपस्या में छह मनुओं का पूरा काल बीत गया.
+IMG: Foreground hero is fully opaque, {markandeya}, still meditating unmoved on the same rock while vines and wildflowers have grown around him. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent procession of six crowned royal Manus fading one after another into light appears, sharp in detail but faded not blurred. Falling leaves, changing seasons, volumetric god-rays.
+
+== 76 | B | eye-level three-quarter angle | fx=push-in,shadow | sfx=thunder,aura-hum | card=indra@right-low
+NARRATOR: सातवें मन्वंतर में, स्वर्ग के राजा देवराज इंद्र को मार्कण्डेय की इस कठोर तपस्या से भय होने लगा.
+IMG: Foreground hero is fully opaque, {indra}, seated on his golden throne in the palace of Amaravati, frowning with worry, gripping his vajra. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of the meditating [markandeya] radiating light appears, sharp in detail but faded not blurred. Golden pillars, celestial clouds, volumetric god-rays.
+VID: The vajra glows faintly, the crown jewels glint, a worried frown deepens slowly, celestial clouds drift.
+
+== 77 | B | low three-quarter monumental angle | fx=rise,petals | sfx=whoosh,shimmer | card=kamadeva@left-low
+NARRATOR: तप भंग करने के लिए इंद्र ने कामदेव को भेजा; साथ में गंधर्व, अप्सराएँ, वसंत ऋतु, और मलय पर्वत की चंदन-सुगंधित पवन भी चल पड़े.
+IMG: Foreground hero is fully opaque, {kamadeva}, descending through pink clouds with his sugarcane bow, smiling confidently, followed by a soft swirl of flower petals. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent procession of gandharva musicians and celestial dancers appears, sharp in detail but faded not blurred. Blossoming clouds, golden light, volumetric god-rays.
+VID: Flower petals swirl slowly around him, the silk sash flutters, the bees on the bowstring shimmer, pink clouds drift.
+
+== 78 | A | wide eye-level view | fx=pan-left,petals | sfx=sparkle,wind
+NARRATOR: पल भर में आश्रम का वन बदल गया; पेड़ फूलों से लद गए, और चंदन-सुगंधित हवा बहने लगी.
+IMG: The single hero plane: the river hermitage suddenly in full spring bloom, trees heavy with pink and white blossoms, petals drifting on a warm breeze, bright butterflies everywhere. Soft golden light, river sparkle, volumetric god-rays.
+
+== 79 | B | eye-level dynamic angle | fx=drift,petals | sfx=bell,sparkle | card=apsara@right-low
+NARRATOR: गंधर्व गाने लगे, और अप्सरा पुंजिकस्थली गेंदों से खेलती हुई मुनि के सामने आ पहुँची.
+IMG: Foreground hero is fully opaque, {apsara}, playfully tossing golden toy balls in the blossoming hermitage garden, her dupatta flowing. Behind her, inside a swirling white-gold sky vortex, a giant faded semi-transparent group of gandharvas playing veenas and flutes appears, sharp in detail but faded not blurred. Blossoming trees, drifting petals, volumetric god-rays.
+VID: Golden balls float gently in the air, the dupatta flows softly, petals drift, anklets shimmer.
+
+== 80 | B | low three-quarter monumental angle | fx=push-in,glow | sfx=whoosh-soft,heartbeat
+NARRATOR: तब कामदेव ने अपना धनुष ताना, और ध्यान में बैठे मुनि पर अपना बाण चला दिया.
+IMG: Foreground hero is fully opaque, {kamadeva}, drawing his sugarcane bow fully, a glowing flower-tipped arrow aimed forward, eyes narrowed with focus. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [markandeya] in calm meditation appears, sharp in detail but faded not blurred. Blossom-filled garden, pink haze, volumetric god-rays.
+
+== 81 | B | close portrait angle | fx=push-in,glow | sfx=divine-hit,shimmer
+NARRATOR: पर सारे प्रयास व्यर्थ गए; बाण का मार्कण्डेय पर कोई प्रभाव नहीं हुआ.
+IMG: Foreground hero is fully opaque, {markandeya}, shown from the chest up, eyes closed in unbroken meditation, as a flower-tipped arrow dissolves into petals against a calm white-gold aura around him. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent glowing Om appears, sharp in detail but faded not blurred. Scattering petals, soft light, volumetric god-rays.
+VID: The arrow dissolves slowly into drifting petals against the aura, the sage's face stays perfectly calm, the aura pulses gently.
+
+== 82 | B | wide low-angle view | fx=shake,fire | sfx=fire,boom
+NARRATOR: उलटे, कामदेव और उनके साथियों को लगा जैसे वे मुनि के तेज से जीवित जल रहे हों; वे वैसे ही रुक गए, जैसे सोते साँप को जगा देने वाले बच्चे.
+IMG: Foreground hero is fully opaque, {kamadeva}, stepping back with his bow lowered, shielding his face from a blazing wave of white-gold light radiating from the meditating sage. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent ring of ascetic fire appears, sharp in detail but faded not blurred. Wilting blossoms, heat shimmer, volumetric god-rays.
+VID: The white-gold light wave pulses outward slowly, blossoms wilt and curl, heat shimmer ripples in the air.
+
+== 83 | B | eye-level three-quarter angle | fx=drift,glow | sfx=bowl,om-mantra
+NARRATOR: और इतना होने पर भी, मार्कण्डेय के मन में अहंकार का एक कण तक नहीं जागा.
+IMG: Foreground hero is fully opaque, {markandeya}, seated in peaceful meditation with a faint gentle smile, the garden returning to calm around him. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent still lotus on a calm lake appears, sharp in detail but faded not blurred. Quiet river, settling petals, volumetric god-rays.
+
+# खंड 9 · नर-नारायण का वरदान | mood=divine
+
+== 84 | B | extreme low-angle monumental view | fx=rise,beam,glow | sfx=divine-hit,shankh | card=naranarayan@top
+NARRATOR: तब मुनि पर कृपा करने, स्वयं भगवान नर-नारायण ऋषि रूप में उनके सामने प्रकट हुए.
+IMG: Foreground hero is fully opaque, {naranarayan}, appearing together in a column of soft white-gold light on the riverbank before the hermitage, raising their hands in blessing. Behind them, inside a swirling white-gold sky vortex, a giant faded semi-transparent snow-covered Badrinath peak appears, sharp in detail but faded not blurred. Showering petals, river mist, volumetric god-rays.
+VID: The column of light settles slowly, jata locks stir in a divine breeze, petals drift down, gentle smiles.
+
+== 85 | B | eye-level dynamic angle | fx=drift,glow | sfx=bell,shimmer
+NARRATOR: एक का वर्ण उजला था, दूसरे का श्याम; दोनों की चार-चार भुजाएँ थीं, और हाथों में कमंडल, दंड और जपमाला.
+IMG: Foreground hero is fully opaque, {naranarayan}, standing side by side in calm majesty, their four hands holding waterpots, staffs, malas and darbha bundles. Behind them, inside a swirling white-gold sky vortex, a giant faded semi-transparent radiant lotus appears, sharp in detail but faded not blurred. Riverbank meadow, golden light, volumetric god-rays.
+
+== 86 | B | low side-profile angle | fx=push-in,petals | sfx=bowl,sparkle
+NARRATOR: मार्कण्डेय ने दंडवत प्रणाम किया, और भाव-विभोर होकर उनकी स्तुति की.
+IMG: Foreground hero is fully opaque, {markandeya}, kneeling on the riverbank with tears of joy and folded hands, head bowed low in reverence. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [naranarayan] smiling in blessing appears, sharp in detail but faded not blurred. Drifting petals, soft river mist, volumetric god-rays.
+VID: Tears of joy glisten and roll, petals drift slowly, the angavastra stirs, soft light grows warmer.
+
+== 87 | B | close portrait angle | fx=push-in,glow | sfx=shimmer,bell
+NARRATOR: भगवान ने कहा कि मुनि का जीवन सफल हो गया है, और वे जो चाहें, वह वरदान माँग लें.
+IMG: Foreground hero is fully opaque, {naranarayan}, the dark-blue sage extending an open palm toward the kneeling devotee with a compassionate smile. Behind them, inside a swirling white-gold sky vortex, a giant faded semi-transparent golden wish-granting light appears, sharp in detail but faded not blurred. Golden riverbank, volumetric god-rays.
+VID: Golden light glows in the open palm, a gentle compassionate smile, jata locks sway softly.
+
+== 88 | B | eye-level three-quarter angle | fx=drift,mist | sfx=bowl,aura-hum
+MARKANDEYA: प्रभु, आपके दर्शन से बढ़कर कोई वरदान नहीं. फिर भी, मैं एक बार आपकी माया को अपनी आँखों से देखना चाहता हूँ.
+IMG: Foreground hero is fully opaque, {markandeya}, kneeling with folded hands, looking up with curious earnest eyes. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent swirling cosmic mist of illusion with hidden galaxies appears, sharp in detail but faded not blurred. Riverbank, golden light, volumetric god-rays.
+
+== 89 | A | wide eye-level view | fx=pull-out,mist | sfx=whoosh-soft,bell
+NARRATOR: भगवान ने कहा, तथास्तु, और वे बदरिकाश्रम की ओर चले गए.
+IMG: The single hero plane: {naranarayan}, walking away along a misty mountain path toward distant snowy Himalayan peaks, their figures glowing softly. Pine forest, drifting mist, volumetric god-rays.
+
+# खंड 10 · प्रलय | mood=tension
+
+== 90 | B | low three-quarter monumental angle | fx=pan-left,mist | sfx=wind,rumble
+NARRATOR: एक दिन संध्या के समय, मार्कण्डेय पुष्पभद्रा के किनारे पूजा कर रहे थे, तभी अचानक एक प्रचंड आँधी उठी.
+IMG: Foreground hero is fully opaque, {markandeya}, performing evening worship with a lamp on the riverbank as a violent wind suddenly bends the trees behind him. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent spiral of storm wind appears, sharp in detail but faded not blurred. Flying leaves, darkening dusk, volumetric god-rays.
+VID: Trees bend in the wind, leaves fly, the lamp flame struggles and flickers, hair and angavastra whip sideways.
+
+== 91 | B | wide low-angle monumental view | fx=rise,lightning | sfx=thunder,rumble
+NARRATOR: आकाश में भयानक काले बादल घिर आए, बिजली कड़कने लगी, और मूसलाधार वर्षा होने लगी.
+IMG: Foreground hero is fully opaque, {markandeya}, standing on the riverbank looking up as enormous black storm clouds fill the sky. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent wall of torrential rain and lightning appears, sharp in detail but faded not blurred. Torrential rain, lightning forks, volumetric god-rays.
+
+== 92 | A | high look-down three-quarter angle | fx=pull-out,lightning,shake | sfx=sea-waves,boom
+NARRATOR: चारों ओर से समुद्र उमड़ पड़े, और देखते ही देखते पूरी पृथ्वी जल में डूब गई.
+IMG: The single hero plane: gigantic ocean waves rising from every direction and swallowing mountains, forests and the hermitage, the whole land vanishing under a churning sea. Lightning, storm sky, volumetric god-rays.
+VID: Giant waves roll slowly over the land, spray rises, lightning flashes in the dark clouds.
+
+== 93 | B | wide eye-level view | fx=pan-right,mist | sfx=sea-waves,wind
+NARRATOR: न पर्वत बचे, न वन, न नगर; उस अथाह जल में केवल मार्कण्डेय अकेले बचे थे.
+IMG: Foreground hero is fully opaque, {markandeya}, alone in the middle of a boundless dark ocean, clinging to a piece of driftwood, rain falling. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent sunken mountain peak disappearing under the waves appears, sharp in detail but faded not blurred. Endless grey waves, mist, volumetric god-rays.
+VID: Grey waves rise and fall slowly, rain streaks down, the driftwood bobs gently.
+
+== 94 | B | low side-profile angle | fx=shake,shadow | sfx=splash,heartbeat
+NARRATOR: वे भूख और प्यास से व्याकुल, उस जल में भटकते रहे; विशाल मगर और तिमिंगिल मछलियाँ उन पर झपटतीं.
+IMG: Foreground hero is fully opaque, {markandeya}, struggling in the dark water, exhausted, while a huge shadowy makara sea creature circles beneath the surface. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent colossal timingila fish rising from the deep appears, sharp in detail but faded not blurred. Dark churning water, storm light, volumetric god-rays.
+
+== 95 | B | close portrait angle | fx=push-in,mist | sfx=heartbeat,wind
+NARRATOR: थकान और रोग से उनका शरीर टूटने लगा, पर चारों ओर केवल जल था, कहीं कोई किनारा नहीं.
+IMG: Foreground hero is fully opaque, {markandeya}, shown from the chest up, drenched and exhausted, eyes half-closed, lips gently closed in silent prayer. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent endless empty horizon of water appears, sharp in detail but faded not blurred. Grey mist, rain, volumetric god-rays.
+VID: Water drips slowly from his hair, a weary slow blink, mist drifts across the waves.
+
+== 96 | B | high look-down three-quarter angle | fx=pull-out,mist | sfx=sea-waves,bowl
+NARRATOR: भागवत कहता है कि इसी तरह, उस प्रलय के जल में, अनगिनत वर्ष बीत गए.
+IMG: Foreground hero is fully opaque, {markandeya}, a tiny figure floating on a vast calm dark ocean under a starless sky. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent turning wheel of time appears, sharp in detail but faded not blurred. Endless dark water, faint mist, volumetric god-rays.
+
+# खंड 11 · वटपत्र पर बालक | mood=mystery
+
+== 97 | A | wide eye-level view | fx=push-in,glow | sfx=shimmer,water-flow
+NARRATOR: तभी उन्हें जल के बीच एक छोटा सा द्वीप दिखा, जिस पर एक नया वटवृक्ष खड़ा था.
+IMG: The single hero plane: a small island rising from the dark ocean, crowned by a young banyan tree glowing softly, its leaves shimmering, a faint light shining from one of its branches. Calm dark water, mist, volumetric god-rays.
+
+== 98 | B | low three-quarter monumental angle | fx=push-in,glow | sfx=sparkle,bowl | card=balmukund@right-low
+NARRATOR: उस वृक्ष की उत्तर-पूर्व की एक डाल पर, एक पत्ते के दोने में एक नन्हा बालक लेटा था.
+IMG: Foreground hero is fully opaque, {balmukund}, lying peacefully on a large glossy banyan leaf on a branch of the glowing banyan tree. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent cosmic ocean of stars appears, sharp in detail but faded not blurred. Banyan branches, soft glow, volumetric god-rays.
+VID: The banyan leaf rocks very gently, the infant breathes softly, a slow sweet blink, soft light glows.
+
+== 99 | B | wide low-angle view | fx=rise,rays,glow | sfx=heavenly-shimmer,aura-hum
+NARRATOR: उस बालक का तेज इतना था कि उसके प्रकाश से चारों ओर का अंधकार मिटता जा रहा था.
+IMG: Foreground hero is fully opaque, {balmukund}, glowing with a radiant emerald-blue light that spreads outward across the dark waters. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent darkness dissolving into light appears, sharp in detail but faded not blurred. Shimmering water reflections, volumetric god-rays.
+VID: The radiant light spreads slowly outward across the water, darkness recedes, gentle shimmering reflections.
+
+== 100 | B | close portrait angle | fx=push-in,glow | sfx=bell,sparkle
+NARRATOR: उसका रंग श्याम था, पन्ने जैसा चमकता; कमल-सा मुख था, और कंठ पर शंख जैसी रेखाएँ.
+IMG: Foreground hero is fully opaque, {balmukund}, close up of the radiant infant's face, lotus eyes, soft curls, three conch-like lines on the throat. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent blooming blue lotus appears, sharp in detail but faded not blurred. Soft green-gold light, volumetric god-rays.
+
+== 101 | B | eye-level three-quarter angle | fx=drift,glow | sfx=shimmer,bowl
+NARRATOR: बालक ने अपने एक चरण को पकड़ा, और उसका अंगूठा मुँह में लेकर चूसने लगा.
+IMG: Foreground hero is fully opaque, {balmukund}, holding one tiny foot with both hands, the big toe at his lips, eyes half-closed in contentment, lying on the banyan leaf. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent swirling galaxy appears, sharp in detail but faded not blurred. Banyan branch, soft glow, volumetric god-rays.
+VID: The infant gently sucks his toe, tiny fingers curl, the banyan leaf sways softly, the galaxy turns slowly.
+
+== 102 | B | low side-profile angle | fx=push-in,beam | sfx=whoosh,riser
+NARRATOR: मार्कण्डेय जैसे ही पास गए, बालक ने साँस ली, और मुनि एक मच्छर की तरह उसके भीतर खिंच गए!
+IMG: Foreground hero is fully opaque, {markandeya}, being pulled through the air in a spiral of light toward the breathing infant on the banyan leaf, his body growing tiny. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent glowing face of [balmukund] inhaling appears, sharp in detail but faded not blurred. Swirling wind of light, volumetric god-rays.
+VID: The spiral of light pulls slowly inward, his hair and cloth stream toward the infant, sparkles swirl.
+
+== 103 | B | extreme low-angle monumental view | fx=rise,glow | sfx=heavenly-shimmer,aura-hum
+NARRATOR: बालक के भीतर उन्होंने पूरा ब्रह्मांड देखा, वैसा ही जैसा प्रलय से पहले था.
+IMG: Foreground hero is fully opaque, {markandeya}, floating in awe inside a vast cosmos with his arms open, surrounded by planets, stars, mountains and oceans. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent spiral galaxy with a glowing earth appears, sharp in detail but faded not blurred. Cosmic nebulae, starlight, volumetric god-rays.
+VID: Stars and planets drift slowly past, nebulae glow and swirl, his eyes widen gently in awe.
+
+== 104 | B | eye-level dynamic angle | fx=push-in,mist | sfx=bell,water-flow
+NARRATOR: और उसी ब्रह्मांड में उन्हें अपना आश्रम भी दिखा, जहाँ उन्हें नर-नारायण के दर्शन हुए थे.
+IMG: Foreground hero is fully opaque, {markandeya}, gazing in wonder at a tiny glowing image of his own river hermitage floating inside the cosmos. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [naranarayan] in blessing appears, sharp in detail but faded not blurred. Starry cosmos, soft glow, volumetric god-rays.
+
+== 105 | B | wide low-angle view | fx=pull-out,water | sfx=whoosh-soft,splash
+NARRATOR: फिर बालक ने साँस छोड़ी, और मुनि फिर से उसी प्रलय के जल में आ गिरे; सामने वही वटवृक्ष था.
+IMG: Foreground hero is fully opaque, {markandeya}, splashing back into the dark ocean, looking up in amazement at the glowing banyan tree on the island. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent infant [balmukund] on the leaf smiling appears, sharp in detail but faded not blurred. Splashing water, glowing island, volumetric god-rays.
+VID: Water splashes slowly and ripples outward, the banyan tree glows, mist curls over the waves.
+
+== 106 | B | close portrait angle | fx=push-in,glow | sfx=sparkle,bowl
+NARRATOR: बालक मुस्कुराया; मार्कण्डेय ने उसे आँखों के रास्ते अपने हृदय में बसा लिया, और उसे गले लगाने दौड़े.
+IMG: Foreground hero is fully opaque, {balmukund}, smiling sweetly from the banyan leaf, his radiant eyes looking straight ahead. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [markandeya] reaching out with open arms appears, sharp in detail but faded not blurred. Glowing banyan leaves, soft light, volumetric god-rays.
+VID: A sweet smile spreads slowly, tiny fingers wiggle, the leaf rocks gently, soft light pulses.
+
+== 107 | B | eye-level three-quarter angle | fx=drift,flash | sfx=whoosh-soft,shimmer
+NARRATOR: पर जैसे ही वे पास पहुँचे, बालक अदृश्य हो गया.
+IMG: Foreground hero is fully opaque, {markandeya}, arms outstretched toward an empty banyan leaf where only a fading glow of light remains. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent dissolving sparkle of blue light appears, sharp in detail but faded not blurred. Banyan branch, mist, volumetric god-rays.
+
+== 108 | A | wide eye-level view | fx=pull-out,glow | sfx=bowl,bell
+NARRATOR: अगले ही पल वृक्ष, जल, प्रलय, सब कुछ लुप्त हो गया; मार्कण्डेय अपने आश्रम में वैसे ही बैठे थे.
+IMG: The single hero plane: {markandeya}, sitting in his peaceful sunlit river hermitage exactly as before, a lamp burning beside him, looking around in astonishment. Calm river, green trees, volumetric god-rays.
+VID: The lamp flame flickers calmly, the river flows gently, he looks around slowly in wonder.
+
+== 109 | B | low three-quarter monumental angle | fx=rise,rays | sfx=om-mantra,shimmer
+NARRATOR: वह बालक स्वयं भगवान श्रीहरि थे, और यही थी वह माया, जिसे देखने का वरदान मुनि ने माँगा था.
+IMG: Foreground hero is fully opaque, {markandeya}, seated with folded hands and eyes closed, a tear of devotion on his cheek. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of Lord Vishnu as the infant on the banyan leaf glowing within a cosmic ocean appears, sharp in detail but faded not blurred. Hermitage at dusk, volumetric god-rays.
+
+# खंड 12 · शिव और पार्वती | mood=bhakti
+
+== 110 | B | wide low-angle monumental view | fx=pan-right,glow | sfx=bell,shimmer | card=parvati@left-low
+NARRATOR: एक दिन भगवान शिव माँ पार्वती के साथ आकाश-मार्ग से जा रहे थे, तब पार्वती जी ने ध्यान में बैठे मार्कण्डेय को देखा.
+IMG: Foreground hero is fully opaque, {parvati}, seated beside Shiva on a glowing cloud above the Himalayas, looking down with tender interest. Behind her, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [markandeya] meditating by the river far below appears, sharp in detail but faded not blurred. Golden clouds, snow peaks, volumetric god-rays.
+VID: The red saree edge flutters softly, jasmine in her hair stirs, clouds drift slowly, a gentle blink.
+
+== 111 | B | close portrait angle | fx=push-in,glow | sfx=sparkle,bowl
+PARVATI: प्रभु, इस तपस्वी को देखिए. इसकी तपस्या का फल इसे अवश्य दीजिए.
+IMG: Foreground hero is fully opaque, {parvati}, turning toward Shiva with a soft pleading smile, one hand gesturing gently toward the sage below. Behind her, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [shiva] listening with a smile appears, sharp in detail but faded not blurred. Golden clouds, volumetric god-rays.
+
+== 112 | B | eye-level three-quarter angle | fx=drift,mist | sfx=bowl,aura-hum
+SHIVA: देवी, यह ऋषि कुछ नहीं चाहता, मोक्ष भी नहीं; इसके पास भगवान की शुद्ध भक्ति है. फिर भी चलो, ऐसे साधु से बात करते हैं.
+IMG: Foreground hero is fully opaque, {shiva}, seated on the glowing cloud, smiling warmly at Parvati, one hand raised as he speaks. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent radiant lotus of pure devotion appears, sharp in detail but faded not blurred. Golden clouds, snow peaks, volumetric god-rays.
+VID: The crescent moon glows softly, jata locks sway gently, a warm smile, clouds drift slowly.
+
+== 113 | B | low side-profile angle | fx=push-in,glow | sfx=om-mantra,bowl
+NARRATOR: पर मार्कण्डेय इतने गहरे ध्यान में थे कि उन्हें पता ही नहीं चला कि शिव और पार्वती सामने खड़े हैं.
+IMG: Foreground hero is fully opaque, {markandeya}, seated in deep samadhi by the river, completely still, eyes closed. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent pair of [shiva] and [parvati] standing before him smiling appears, sharp in detail but faded not blurred. Quiet river, golden light, volumetric god-rays.
+VID: The river flows gently, a soft breeze stirs his hair, he stays perfectly still in samadhi.
+
+== 114 | B | extreme low-angle monumental view | fx=rise,beam,glow | sfx=divine-hit,shimmer
+NARRATOR: तब महादेव स्वयं मार्कण्डेय के हृदय-आकाश में प्रवेश कर गए.
+IMG: Foreground hero is fully opaque, {shiva}, dissolving into a stream of white-gold light that flows into the heart of the meditating sage. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent glowing heart-lotus opening appears, sharp in detail but faded not blurred. Radiant light, river mist, volumetric god-rays.
+
+== 115 | B | close portrait angle | fx=push-in,glow | sfx=bell,sparkle
+NARRATOR: मुनि ने अपने हृदय में महादेव के दर्शन किए, और आँखें खोलीं; सामने साक्षात शिव और पार्वती खड़े थे.
+IMG: Foreground hero is fully opaque, {markandeya}, opening his eyes wide in joyous wonder, hands rising to fold in reverence. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [shiva] and [parvati] standing together in blessing appears, sharp in detail but faded not blurred. Golden riverbank, volumetric god-rays.
+VID: His eyes open slowly with joy, hands rise to fold, golden light brightens on his face.
+
+== 116 | A | eye-level dynamic angle | fx=drift,petals | sfx=temple-bell,chant
+NARRATOR: उन्होंने आसन, जल, पुष्पमाला और आरती से दोनों की पूजा की, और महादेव की स्तुति की.
+IMG: The single hero plane: {markandeya}, offering an aarti lamp and a flower garland to Shiva and Parvati, who stand on the riverbank before his hermitage. Flower petals, brass vessels, volumetric god-rays.
+VID: The aarti flame circles slowly, petals drift, the garland sways gently, warm light glows.
+
+== 117 | B | low three-quarter monumental angle | fx=push-in,glow | sfx=bowl,shimmer
+MARKANDEYA: प्रभु, मुझे बस यही दीजिए कि भगवान में, उनके भक्तों में, और विशेष रूप से आपमें, मेरी भक्ति कभी न डगमगाए.
+IMG: Foreground hero is fully opaque, {markandeya}, kneeling with folded hands and shining eyes, asking with humble devotion. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [shiva] listening with deep affection appears, sharp in detail but faded not blurred. Riverbank, golden light, volumetric god-rays.
+
+== 118 | B | extreme low-angle monumental view | fx=rise,beam,glow | sfx=divine-hit,shankh
+NARRATOR: महादेव ने यह वर तो दिया ही; साथ में पावन यश, सृष्टि-चक्र के अंत तक बुढ़ापे और मृत्यु से मुक्ति, और भूत, वर्तमान, भविष्य का पूरा ज्ञान भी दिया.
+IMG: Foreground hero is fully opaque, {shiva}, raising his right hand in blessing as golden light pours over the bowing sage, Parvati smiling beside him. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent cosmic wheel of past, present and future glowing appears, sharp in detail but faded not blurred. Showering petals, golden light, volumetric god-rays.
+VID: Golden light pours slowly from his palm, petals shower down, the cosmic wheel turns gently.
+
+== 119 | B | eye-level three-quarter angle | fx=drift,glow | sfx=chant,bell
+NARRATOR: और उन्हें पुराणों के आचार्य का पद दिया; परंपरा अठारह महापुराणों में से एक, मार्कण्डेय पुराण, को भी उन्हीं से जोड़ती है.
+IMG: Foreground hero is fully opaque, {markandeya}, seated beneath a banyan tree reciting from palm-leaf manuscripts to listening sages and disciples. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent glowing palm-leaf scripture appears, sharp in detail but faded not blurred. Ashram at golden hour, volumetric god-rays.
+VID: Palm leaves stir in the breeze, a calm teaching gesture, golden light shimmers through the banyan.
+
+# निष्कर्ष · काल पर भक्ति की विजय | mood=calm
+
+== 120 | B | eye-level three-quarter angle | fx=push-in,glow | sfx=om-mantra,shimmer
+NARRATOR: महामृत्युंजय स्तोत्र को भी परंपरा में मार्कण्डेय ऋषि से जोड़ा जाता है; मृत्यु के भय से मुक्ति की प्रार्थना.
+IMG: Foreground hero is fully opaque, {markandeya}, seated in meditation before a Shivalinga with a rudraksha mala, lips gently closed, eyes shut in deep peace. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [shiva] in calm meditation on Kailash appears, sharp in detail but faded not blurred. Lamp-lit sanctum, curling incense, volumetric god-rays.
+
+== 121 | A | wide low-angle view | fx=pan-right,dust | sfx=temple-bell,chant
+NARRATOR: दक्षिण भारत में तमिलनाडु का तिरुक्कडैयूर मंदिर इसी कथा से जुड़ा माना जाता है, जहाँ महादेव कालान्तक रूप में पूजे जाते हैं.
+IMG: The single hero plane: a grand ancient South Indian stone temple with a tall carved gopuram at sunset, devotees with lamps climbing its steps, temple bells and banners. Golden evening sky, coconut palms, volumetric god-rays.
+
+== 122 | B | wide low-angle monumental view | fx=pull-out,glow | sfx=bowl,shimmer
+NARRATOR: जिस बालक की आयु केवल सोलह वर्ष लिखी थी, वही सृष्टि के प्रलय का साक्षी बना.
+IMG: Foreground hero is fully opaque, {markandeya}, standing calmly with folded hands on a rock between land and sea at golden hour, eternally sixteen. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent pair of visions — on one side a glowing Shivalinga with a broken golden noose, on the other a tiny infant on a banyan leaf over the cosmic waters — appears, sharp in detail but faded not blurred. Golden sky, calm waves, volumetric god-rays.
+VID: Calm waves roll slowly, golden light shimmers, the angavastra stirs in the breeze, both visions glow softly.
+
+== 123 | B | close low-angle portrait view | fx=push-in,glow | sfx=bowl,bell
+NARRATOR: तो अब हमारे पहले प्रश्न का उत्तर: महादेव ने यमराज को इसलिए रोका, क्योंकि शरणागत भक्त की रक्षा उनके लिए हर नियम से बढ़कर है.
+IMG: Foreground hero is fully opaque, {shiva}, shown from the chest up, eyes full of compassion, one palm raised in the abhaya mudra of protection. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [markandeya] embracing the Shivalinga appears, sharp in detail but faded not blurred. Soft Kailash twilight, crescent moon, volumetric god-rays.
+VID: The raised palm glows gently, the crescent moon shines brighter, a soft compassionate blink.
+
+== 124 | B | eye-level dynamic angle | fx=drift,petals | sfx=sparkle,shimmer
+NARRATOR: मार्कण्डेय ने मृत्यु से लड़ाई नहीं की; उन्होंने बस अपने शिव को कसकर पकड़ लिया, और बाकी सब महादेव ने संभाल लिया.
+IMG: Foreground hero is fully opaque, {markandeya}, hugging the glowing Shivalinga with a peaceful smile, golden light flowing around him like a protective shell. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [kalantaka] standing guard with trishul appears, sharp in detail but faded not blurred. Drifting petals, warm sanctum glow, volumetric god-rays.
+VID: The protective golden light swirls gently around him, petals drift, a peaceful smile, slow breathing.
+
+== 125 | B | low three-quarter monumental angle | fx=rise,rays | sfx=om-mantra,bowl
+NARRATOR: यह कथा हमें सिखाती है कि भाग्य में चाहे जो लिखा हो, सच्ची भक्ति और अटूट विश्वास के सामने काल भी ठहर जाता है.
+IMG: Foreground hero is fully opaque, {markandeya}, standing on a mountain ledge at dawn with folded hands, eternally sixteen, looking toward the rising sun. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent form of [shiva] seated on Kailash in blessing appears, sharp in detail but faded not blurred. Golden sunrise, sea of clouds, volumetric god-rays.
+
+== 126 | B | extreme low-angle monumental view | fx=rise,glow,beam | sfx=bell-synth,shankh
+NARRATOR: बोलिए, हर हर महादेव! जय कालान्तक महादेव! अगर यह कथा आपके मन को छू गई हो, तो वीडियो को लाइक करें, शेयर करें, और चैनल को सब्सक्राइब ज़रूर करें.
+IMG: Foreground hero is fully opaque, {shiva}, standing monumental on the snowy summit of Kailash with the young [markandeya] at his side, both hands raised in blessing over the world. Behind him, inside a swirling white-gold sky vortex, a giant faded semi-transparent glowing golden mandala of light radiates, sharp in detail but faded not blurred. Radiant golden sunset, showering celestial blossoms, volumetric god-rays.
+VID: Golden blossoms drift slowly down, the mandala glows and turns gently, the sash and jata locks sway in the breeze.

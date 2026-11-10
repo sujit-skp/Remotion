@@ -1,0 +1,20 @@
+TITLE
+Wohna promo 2 — Flow policy test (images only, no videos)
+
+(Finds what blocks Scene 1. Note which numbers are created and which give "This generation might violate our policies".
+1 = short plain prompt, 2 = very short, 3 = full Scene 1 without the house-style block, 4 = house-style block with a simpler Scene 1 action, 5 = Daniel short, to check another person.)
+
+Scene 1
+Image: Photorealistic lifestyle photo, 16:9. A woman with shoulder-length dark-brown curly hair, small gold hoop earrings, a cream cable-knit sweater and light-blue jeans sits at a wooden desk with books in a bright apartment with a tall window and green plants, in warm golden afternoon sunlight. She looks at her phone and smiles happily. Soft, warm, natural colours. No text, no logos, no watermark.
+
+Scene 2
+Image: A happy woman with curly brown hair in a cream sweater reading good news on her phone at a desk by a sunny window, warm cosy home, photorealistic, 16:9.
+
+Scene 3
+Image: Photorealistic cinematic lifestyle commercial still, 16:9, medium shot at eye level. In a cosy, lived-in Viennese studio flat with a tall old double window, herringbone parquet floor, a bookshelf full of textbooks, fairy lights and plants, a woman in her mid-twenties with shoulder-length dark-brown curly hair, small gold hoop earrings, wearing a cream cable-knit sweater over a white t-shirt and light-blue jeans, sits at her desk among open textbooks and notebooks, holding her phone in both hands and reading it with a delighted smile. The phone screen faces away from the camera. An unbranded closed laptop lies on the desk. She sits in the central third of the frame. Shot on a 35mm full-frame camera, 35mm lens, f/2.0, soft natural window daylight. No text, no captions, no logos, no brand names, no watermark.
+
+Scene 4
+Image: Photorealistic lifestyle photo, 16:9. A woman with shoulder-length dark-brown curly hair and a cream cable-knit sweater sits at a wooden desk with books and smiles at her phone. Warm house style: a bright, airy Viennese Altbau apartment with golden-hour sunlight streaming through tall white-framed double windows with sheer white curtains, white walls, honey-toned herringbone oak parquet, a white panel radiator under the window, light wood and cream linen furniture, chunky knit throws, plenty of green potted plants, tidy and uncluttered, with small colour accents of cobalt-navy blue and soft coral only in a cushion, a throw, a mug or a chair; warm honey-gold colour grade with soft highlight bloom, shallow depth of field, real-estate lifestyle editorial look. No text, no logos, no watermark.
+
+Scene 5
+Image: Photorealistic lifestyle photo, 16:9. A man in his early thirties with short black hair, a short trimmed black beard and thin black round glasses, wearing a slate-grey knit sweater over a white collared shirt, sits at a desk in a bright apartment with a tall window and plants, smiling as he closes his laptop. Warm golden afternoon sunlight, soft natural colours. No text, no logos, no watermark.

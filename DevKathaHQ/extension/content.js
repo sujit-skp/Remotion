@@ -1618,17 +1618,32 @@
   function cardIsBusy(card) {
     return !!(card.querySelector('mat-progress-spinner, mat-spinner, [role="progressbar"], .loading, .generating') ||
               card.getAttribute('aria-busy') === 'true' ||
-              /\b(?:generating|creating)\b/i.test(card.innerText || ''));
+              /\b(?:generating|creating)\b/i.test(card.innerText || '') ||
+              /^\s*\d{1,3}\s*%/m.test(card.innerText || '')); // Veo progress shows as "45%"
+  }
+
+  // Every src (thumbnail, poster, video) of the cards that were ALREADY video cards before a video prompt
+  // was sent. An old video card's <video> gets a fresh src when Flow renders/hovers it, which made the
+  // previous scene's clip look "new" and got it downloaded under the next scene number (2026-11-06:
+  // scene002-video = scene001's clip). A card holding any of these srcs is never the new video.
+  function oldVideoCardSrcs() {
+    const s = new Set();
+    for (const card of getAllMediaCards()) {
+      if (!isVideoCard(card)) continue;
+      for (const x of [...imgSrcsIn(card), ...videoSrcsIn(card)]) s.add(x);
+    }
+    return s;
   }
 
   // The new, finished video card. Flow's finished video card often has no <video> until hovered (just a
   // thumbnail <img>), so "is it a video card" can't be required: in the video step the only new media
   // on the canvas IS the video. New = a video/poster src or a thumbnail src that wasn't there before.
   // (The download then proves it: only a video's Download flyout has "1080p Upscaled".)
-  function findFinishedNewVideoCard(beforeVidSrcs, beforeImgSrcs) {
+  function findFinishedNewVideoCard(beforeVidSrcs, beforeImgSrcs, oldVidCardSrcs = new Set()) {
     // newest cards are top-left; only look there so a lazy-loading old thumbnail further down never matches
     for (const card of getAllMediaCards().slice(0, 4)) {
       if (cardIsBusy(card)) continue;
+      if ([...imgSrcsIn(card), ...videoSrcsIn(card)].some(s => oldVidCardSrcs.has(s))) continue; // an earlier video
       const newVid = videoSrcsIn(card).some(s => !beforeVidSrcs.has(s));
       const newImg = imgSrcsIn(card).some(s => !beforeImgSrcs.has(s));
       if (newVid || (newImg && findCardMoreButton(card))) return card;
@@ -1687,6 +1702,12 @@
           continue;
         }
         const r = (await waitForStableRect(item)) || item.getBoundingClientRect();
+        if (!rectOnScreen(r)) {
+          log(`⚠️ [🎬] "${VIDEO_ATTACH}" is off-screen at (${Math.round(r.left)}, ${Math.round(r.top)}) (attempt ${attempt}/3).`, 'warn');
+          await closeAllMenus();
+          await unthrottledSleep(800);
+          continue;
+        }
         const x = r.left + Math.min(60, r.width / 2), y = r.top + r.height / 2;
         await nativeMoveTo(x, y, 4);
         await unthrottledSleep(150);
@@ -1844,6 +1865,18 @@
   // Flow's menus and flyouts animate open (they grow out from the cursor). Measuring mid-animation
   // gave "Download" at y=276 instead of its final y=319, i.e. the hover landed on "+ Add to prompt".
   // Wait until the element's rect is identical across consecutive reads before using it.
+  // A menu item we may aim the native mouse at: visible and fully below the guarded header strip.
+  // (2026-11-06: a hidden "Download >" item measured at y≈-20 sent the mouse to (12, -10); the guard
+  // blocked it and the step failed. Now such a rect means "menu not ready": close it and retry.)
+  // Only the point we aim at matters (the guard in sendBackgroundMessage blocks y < 65): the item's
+  // centre must be on screen and below the header, and its left edge (where moves enter) must not be
+  // above the header either. A flyout sticking slightly out of the window is fine.
+  function rectOnScreen(r) {
+    if (!r || r.width <= 0 || r.height <= 0) return false;
+    const cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+    return cy >= 70 && cy <= window.innerHeight - 2 && cx >= 2 && cx <= window.innerWidth - 2;
+  }
+
   async function waitForStableRect(el, timeoutMs = 2000) {
     const start = Date.now();
     let prev = null, stableCount = 0;
@@ -1943,6 +1976,11 @@
   async function openDownloadFlyout(downloadItem, q = Q_IMAGE) {
     const dRect = await waitForStableRect(downloadItem);
     if (!dRect) return null;
+    if (!rectOnScreen(dRect)) {
+      log(`⚠️ [${q.tag}] 'Download >' is off-screen at (${Math.round(dRect.left)}, ${Math.round(dRect.top)}); re-opening the menu.`, 'warn');
+      await closeAllMenus();
+      return null;
+    }
     const dX = dRect.left + dRect.width / 2;
     const dY = dRect.top + dRect.height / 2;
     const findQ = () => find2KMenuItem(q);
@@ -2004,6 +2042,11 @@
         // flyout pane so the pointer never crosses a sibling item), then down to 2K.
         let target = flyout.item;
         let uRect = (await waitForStableRect(target)) || target.getBoundingClientRect();
+        if (!rectOnScreen(uRect)) {
+          log(`⚠️ [${q.tag}] '${q.label}' is off-screen at (${Math.round(uRect.left)}, ${Math.round(uRect.top)}) (attempt ${attempt}/3).`, 'warn');
+          await closeAllMenus();
+          continue;
+        }
         const pane = target.closest('.cdk-overlay-pane, [role="menu"]');
         const pRect = pane ? pane.getBoundingClientRect() : uRect;
         const uX = uRect.left + uRect.width / 2;
@@ -2019,6 +2062,11 @@
           continue;
         }
         uRect = (await waitForStableRect(target, 1000)) || target.getBoundingClientRect();
+        if (!rectOnScreen(uRect)) {
+          log(`⚠️ [${q.tag}] '${q.label}' moved off-screen before the click (attempt ${attempt}/3).`, 'warn');
+          await closeAllMenus();
+          continue;
+        }
         const clickX = uRect.left + uRect.width / 2;
         const clickY = uRect.top + uRect.height / 2;
         const targetText = (target.textContent || '').trim().replace(/\s+/g, ' ');
@@ -2640,6 +2688,7 @@
     completedDownloadKeys.delete(`video_${n}`);
     const beforeVidSrcs = new Set(videoSrcsIn(document));
     const beforeImgSrcs = new Set(imgSrcsIn(document));
+    const oldVidCardSrcs = oldVideoCardSrcs();
     const quotaBefore = quotaHits();
 
     try {
@@ -2679,7 +2728,7 @@
         }
         if (elapsed % 20 === 0) log(`🔎 [🎬 ${elapsed}s] ${describeCards(beforeVidSrcs, beforeImgSrcs)}`, 'info');
         if (elapsed >= VIDEO_MIN_WAIT_SEC) {
-          card = findFinishedNewVideoCard(beforeVidSrcs, beforeImgSrcs);
+          card = findFinishedNewVideoCard(beforeVidSrcs, beforeImgSrcs, oldVidCardSrcs);
           if (card) {
             log(`✨ ${name} finished generating in ${elapsed}s! (${describeCards(beforeVidSrcs, beforeImgSrcs)})`, 'success');
             await unthrottledSleep(2500);

@@ -1,0 +1,87 @@
+// Characters of story 03. Lock strings are pasted verbatim into every prompt by tools/build_story.py.
+// card: <name on the name card> | <short title under it>
+// shiva + devas: the channel's lock strings from stories 01/02, unchanged.
+
+## भगवान शिव
+key: shiva
+role: महादेव, आदियोगी, कैलाशपति — the giver of the boon and the protector | Male
+card: महादेव शिव | कैलाशपति · आदियोगी
+lock: a high-quality stylized 3D cinematic CGI character of a powerful male supreme ascetic deity, age 32, monumental towering height, stylized ash-grey-blue skin, thick matted jata locks adorned with crescent moon and ribbon of river Ganga, third eye mark on the forehead, with exactly two arms, wearing stylized CGI tiger-skin garments and saffron sash, sacred rudraksha malas around a bare neck, glowing trishul and damru, serene compassionate cosmic expression, clearly computer-generated, not photorealistic, not live-action
+
+## कालान्तक महादेव
+key: kalantaka
+role: Shiva emerging from the linga to protect Markandeya — the ender of Kaal | Male
+card: कालान्तक महादेव | काल का भी अंत करने वाले
+lock: a high-quality stylized 3D cinematic CGI character of a powerful male supreme ascetic deity in his fierce protective form, age 32, monumental towering height, stylized ash-grey-blue skin wrapped in a blazing white-gold aura, thick matted jata locks flying upward adorned with crescent moon and ribbon of river Ganga, a glowing open third eye on the forehead, with exactly two arms, wearing stylized CGI tiger-skin garments and saffron sash, sacred rudraksha malas around a bare neck, glowing trishul raised high, fierce protective blazing expression of a guardian, never cruel, clearly computer-generated, not photorealistic, not live-action
+
+## ऋषि मृकण्डु
+key: mrikandu
+role: The sage father of Markandeya, a great devotee of Shiva | Male
+card: ऋषि मृकण्डु | मार्कण्डेय के पिता · शिवभक्त
+lock: a high-quality stylized 3D cinematic CGI character of a gentle devoted male sage, age 45, tall lean height, stylized warm golden-brown skin, long dark jata locks with a few silver strands tied in a topknot, a neat dark beard touched with grey, tripundra mark of sacred ash on the forehead, with exactly two arms, wearing stylized CGI saffron ascetic dhoti and an ochre angavastra, rudraksha malas and a wooden kamandalu, kind patient expression of deep devotion, clearly computer-generated, not photorealistic, not live-action
+
+## ऋषि-पत्नी
+key: mother
+role: Wife of sage Mrikandu, mother of Markandeya | Female
+card: मार्कण्डेय की माता | ऋषि मृकण्डु की धर्मपत्नी
+lock: a high-quality stylized 3D cinematic CGI character of a graceful devoted female hermitage mother, age 40, medium elegant height, stylized warm wheatish-golden skin, long black hair in a simple low bun with white jasmine, a small red bindi, with exactly two arms, wearing stylized CGI simple saffron-and-cream cotton saree with a thin gold border, wooden bead mala and plain gold bangles, tender loving motherly expression, clearly computer-generated, not photorealistic, not live-action
+
+## बालक मार्कण्डेय
+key: bal_markandeya
+role: Markandeya as a child, learning the Vedas in the hermitage | Male
+card: बालक मार्कण्डेय | ऋषि मृकण्डु के पुत्र
+lock: a high-quality stylized 3D cinematic CGI character of a bright gentle young male child sage, age 8, small child height, stylized glowing warm golden skin, short black hair tied in a small topknot (shikha), large bright curious dark eyes, a small tripundra of sacred ash on the forehead, with exactly two arms, wearing stylized CGI small saffron dhoti and a white sacred thread across the chest, a tiny rudraksha mala, sweet calm devoted expression, clearly computer-generated, not photorealistic, not live-action
+
+## मार्कण्डेय
+key: markandeya
+role: Markandeya at sixteen, the young devotee who embraces the Shivalinga | Male
+card: मार्कण्डेय | महादेव के अनन्य भक्त
+lock: a high-quality stylized 3D cinematic CGI character of a radiant devoted young male rishi-kumar, age 16, slim youthful height, stylized glowing warm golden skin, black hair tied in a neat topknot with a few loose strands, bright fearless dark eyes, a tripundra of sacred ash on the forehead, with exactly two arms, wearing stylized CGI saffron dhoti, an ochre angavastra and a white sacred thread, rudraksha malas around the neck and wrists, calm unshakable expression of pure devotion, clearly computer-generated, not photorealistic, not live-action
+
+## यमराज
+key: yama
+role: Yama, the god of death and dharma, riding his buffalo | Male
+card: यमराज | मृत्यु और धर्म के देवता
+lock: a high-quality stylized 3D cinematic CGI character of a majestic stern male deity of death and dharma, age 45, tall powerful regal height, stylized deep emerald-teal-blue skin, thick black hair and a neat black beard under a tall ornate dark-gold crown, with exactly two arms, wearing stylized CGI deep crimson and black royal silk garments with gold armour plates, gold armlets and a jewelled necklace, holding a glowing golden noose (pasha) and a heavy dark-gold mace, riding a huge black water buffalo with curved horns and gold ornaments, grave dignified unemotional expression, regal and imposing, never gory, clearly computer-generated, not photorealistic, not live-action
+
+## देवता
+key: devas
+role: The devas (group) | Male
+lock: a group of high-quality stylized 3D cinematic CGI characters, the radiant devas, stylized golden-fair skin, golden crowns and white-and-gold silk garments, each with exactly two arms, clearly computer-generated, not photorealistic, not live-action
+ref: no
+
+## देवराज इंद्र
+key: indra
+role: King of the devas | Male
+card: देवराज इंद्र | स्वर्ग के राजा
+lock: a high-quality stylized 3D cinematic CGI character of a regal male king of the devas, age 35, tall royal height, stylized fair golden skin, black hair and neat black beard under a tall golden crown, with exactly two arms, wearing stylized CGI white-and-gold royal silk garments, jewelled armlets and necklaces, holding a golden vajra thunderbolt, dignified, majestic royal expression, clearly computer-generated, not photorealistic, not live-action
+
+## माँ पार्वती
+key: parvati
+role: Shiva's consort, Adi-Shakti | Female
+card: माँ पार्वती | आदिशक्ति
+lock: a high-quality stylized 3D cinematic CGI character of a graceful divine female goddess, age 28, elegant tall height, stylized radiant fair golden skin, long black hair in a jewelled bun with jasmine, a delicate gold crown and red sindoor, with exactly two arms, wearing stylized CGI deep red silk saree with heavy gold zari border, gold necklaces, earrings and green-and-gold bangles, loving compassionate expression, clearly computer-generated, not photorealistic, not live-action
+
+## कामदेव
+key: kamadeva
+role: The god of desire, sent by Indra to break Markandeya's tapas (SB 12.8.16) | Male
+card: कामदेव | प्रेम और इच्छा के देवता
+lock: a high-quality stylized 3D cinematic CGI character of a strikingly handsome youthful male god of desire, age 22, graceful athletic height, stylized glowing warm golden-rose skin, glossy black wavy shoulder-length hair under a small jewelled crown with a peacock feather, with exactly two arms, wearing stylized CGI parrot-green and rose-pink silk dhoti and sash with gold borders, flower garlands, gold armlets, holding a curved sugarcane bow strung with a line of humming bees and five flower-tipped arrows, playful confident charming expression, clearly computer-generated, not photorealistic, not live-action
+
+## अप्सरा पुंजिकस्थली
+key: apsara
+role: The celestial dancer Punjikasthali, who played with balls before the sage (SB 12.8.26) | Female
+card: अप्सरा पुंजिकस्थली | स्वर्ग की नर्तकी
+lock: a high-quality stylized 3D cinematic CGI character of a graceful celestial female dancer, age 22, slender elegant height, stylized radiant fair golden skin, long flowing black hair braided with jasmine and pearls, with exactly two arms, wearing stylized CGI fully covering flowing peach-and-gold silk lehenga with a long dupatta, gold ornaments and tinkling anklets, joyful playful expression, modest and graceful, clearly computer-generated, not photorealistic, not live-action
+
+## नर-नारायण
+key: naranarayan
+role: Lord Nara-Narayana, the twin sage form of Hari, who offer Markandeya a boon (SB 12.8.32–12.9.7) | Male
+card: भगवान नर-नारायण | ऋषि रूप में श्रीहरि
+lock: a pair of high-quality stylized 3D cinematic CGI characters, two radiant divine male sages standing side by side, age 30, tall serene height, one with luminous fair white-gold skin and one with luminous dark-blue skin, long black jata locks tied high, lotus-shaped eyes, each with exactly four arms, wearing stylized CGI black deerskin and tree-bark garments with a white sacred thread, each holding a waterpot, a staff, a prayer-bead mala and a bundle of darbha grass, calm compassionate smiling expression, clearly computer-generated, not photorealistic, not live-action
+
+## वटपत्रशायी बालमुकुंद
+key: balmukund
+role: The infant form of Hari lying on a banyan leaf in the deluge (SB 12.9.21–25) | Male
+card: बालमुकुंद | वटपत्र पर श्रीहरि
+lock: a high-quality stylized 3D cinematic CGI character of a divine glowing infant boy, age 1, tiny baby size, stylized luminous dark-blue skin shining like emerald, soft black curls, lotus-like face with large gentle lotus eyes, three conch-like lines on the throat, with exactly two arms, wearing stylized CGI tiny yellow silk cloth, a small gold necklace, tiny anklets, lying on a large glossy banyan leaf, holding one foot with the big toe at his lips, serene sweet radiant expression, clearly computer-generated, not photorealistic, not live-action
