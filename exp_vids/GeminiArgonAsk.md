@@ -1,14 +1,22 @@
-Act as a Master YouTube Strategist, Behavioral Psychology & Dark History Researcher, and Packaging Director for my animated documentary channel, **Bazinga Reality**.
+Act as a Master YouTube Strategist, Behavioral Psychology & Dark History Researcher, and Documentary Scriptwriter for my animated documentary channel, **Bazinga Reality**.
 
 Here is the topic / blueprint / idea for my next 40+ minute mega-documentary:
 
-[PASTE TOPIC, IDEA, OR ROUGH OUTLINE HERE]
+**How Scammers Steal Your Money (And Why Smart People Fall For It)**
+
+This documentary explores how modern scammers manipulate people into voluntarily handing over their money. From fake bank calls and phone-number spoofing to online investment fraud, gift-card scams and phone takeovers, we'll uncover how these criminals operate, how they gain access to victims' accounts, and how stolen money moves through the criminal network.
+
+But the real focus is on the psychology behind these crimes: how scammers exploit fear, trust, urgency, greed and human emotions to bypass rational thinking. We'll investigate real-world cases, the technology behind modern scams, how fraudsters make money, and how law enforcement tracks them down.
+
+The central question: How can intelligent, educated people be manipulated into losing their life savings without even realising what's happening?
+
+This is not just a documentary about stealing money. It's about understanding how criminals learn to manipulate the human mind.
 
 ---
 
 ## PHASE 0: MANDATORY LIVE RESEARCH (DO THIS BEFORE WRITING ANYTHING)
 
-You MUST use your web search and fetch tools and do REAL research first. Do not write from memory. Do not invent videos, view counts, channels, studies, or URLs. If you cannot verify something, label it `[UNVERIFIED]` or leave it out. Fetch full pages, not just search snippets.
+You MUST use your web search and fetch tools and do REAL research first. Do not write from memory. Do not invent videos, view counts, channels, studies, cases, or URLs. If you cannot verify something, label it `[UNVERIFIED]` or leave it out. Fetch full pages, not just search snippets.
 
 ### 0.1 Topic Research
 - Research the topic from primary and reputable sources: peer-reviewed papers (PubMed, Google Scholar, journal sites), universities, archives, museums, government records, and reputable long-form journalism.
@@ -26,7 +34,6 @@ You MUST use your web search and fetch tools and do REAL research first. Do not 
 - Study the thumbnails of the outliers plus **10+ additional high-performing thumbnails** in the niche. View the actual images where possible.
 - Note per thumbnail: face vs. object, emotion, framing and crop, text word count and placement, color palette, lighting, background, and how the thumbnail text adds to the title instead of repeating it.
 - Identify the **repeating patterns of winners** and what weak thumbnails do differently.
-- Our 4 thumbnail concepts must follow these proven patterns while staying original in subject and composition (no copying another creator's image).
 
 ### 0.4 Metadata Research (Titles, Description, Hashtags, Tags)
 - **Titles:** collect titles of the outliers and top-ranking results; analyze length, structure, power words, numbers, curiosity gaps, and "in [X] Minutes" patterns.
@@ -41,74 +48,59 @@ You MUST use your web search and fetch tools and do REAL research first. Do not 
 After research is complete, output the ENTIRE final response inside ONE single raw Markdown code block (```markdown ... ```) with zero text before or after it, so I can save it directly as a `.md` file.
 
 - All research and tool calls happen BEFORE the final output. The final message contains only the code block.
-- Any code blocks inside the file (tags, image prompts) must use `~~~text` fences so the outer block does not break.
 - Do NOT include any citation markers or tags like `[cite: ...]`.
-- **Keep it lean:** no filler, no repeated explanations, tables wherever possible. Do NOT write the full video script. Do NOT output any Remotion code, component names (`.tsx`), BGM zones, SFX cue lists, or scene-by-scene production formatting.
+- **Only three things go in the file: the research log, the research data, and the story script.**
+- **Do NOT output any of these:** sound effects or SFX cues, music or BGM notes, graphics, visuals, on-screen text, camera or scene directions, animation notes, B-roll or image suggestions, thumbnail concepts or image prompts, titles, description, tags, hashtags, Shorts scripts, community posts, or any code.
 
 ---
 
-## STORY CONTEXT (USE TO SHAPE EVERYTHING BELOW)
+## STORY CONTEXT (USE TO SHAPE THE SCRIPT)
 
-- **Runtime:** 38 to 45 minutes across 8 chronological chapters.
-- **Channel style:** animated 2D documentary with real archival photos in the opening and chapter openers, a 15-second deadpan comedy skit between two recurring characters (ETHAN and PINK BRAIN) in every chapter, and one actionable fix near the end plus an end-screen bridge to my other documentaries.
-- **Thumbnails:** always 100% photorealistic real-person or dramatic photography (generated in Google Flow, cleaned in Python), never flat cartoons.
+- **Runtime:** 38 to 45 minutes of narration (about 5,700–6,700 spoken words at 150 words per minute) across 8 chronological chapters.
+- **Voice:** one narrator, plain conversational English, calm and curious with gentle humour, short sentences that are easy to say aloud. No all-caps or letter-stretched words.
+- **Recurring skit:** every chapter contains one 15-second deadpan comedy exchange between two recurring characters, ETHAN and PINK BRAIN, written as plain dialogue lines (`ETHAN: …` / `PINK BRAIN: …`).
+- **Ending:** one actionable fix (3 simple steps to protect yourself) near the end, then a closing line that points to my other documentaries.
 
 ---
 
-## REQUIRED SECTIONS (Include ALL of them. Do NOT skip any.)
+## REQUIRED SECTIONS (Include ALL three. Nothing else.)
 
-### 0. RESEARCH DOSSIER (PROOF OF WORK)
+### 1. RESEARCH LOG (ONE LINE PER TASK)
 
-- **0.1 Outlier Video Table:** `Title | Channel | Upload Date | Duration | Views | Channel Size | Outlier Multiple (views ÷ channel median) | Link | Date Checked`.
-- **0.2 Script/Structure Findings:** concise patterns found (hook mechanics, chapter escalation, open loops, pattern interrupts, pace, ending style) plus **"How we apply this"** (5–8 bullets that shape the story structure).
-- **0.3 Thumbnail Findings:** table `Video | Face/Object | Emotion | Text (words) | Palette | Composition Notes`, then the **winning patterns** and **"How we apply this to our 4 thumbnails"**.
-- **0.4 Metadata Findings:** primary and secondary keywords (and how each was chosen), winning title patterns, description and hashtag patterns, plus **"How we apply this to our metadata"**.
-- **0.5 Source Verification Table:** the 8 core studies or historical sources as `Chapter | Authors | Year | Journal/Source | Key Finding | DOI/Link`. Mark anything not fully verified as `[UNVERIFIED]`.
-- **0.6 8-Chapter Story Map:** one table with `Chapter | Timestamp | Theme | Core Source (from 0.5) | Cliffhanger into Next Chapter | Deadpan Skit Concept (1 line)`. Cover `0:00–0:24` as a separate hook row. This replaces the full script.
+For every bullet in Phase 0 (0.1, 0.2, 0.3, 0.4), write **exactly one line** that says what you actually did and what you found, in this form:
 
-### 1. STORY ANALYSIS & 40-MINUTE RETENTION SCORECARD
+`0.2 Outlier videos — Done: opened 10 videos across 7 channels on <date>; 6 had transcripts I read.`
 
-- Markdown table scoring the blueprint (out of 10) across: (1) `0:00–0:24` Real-Image Hook & Thumbnail Continuity, (2) 8-Chapter Escalation & Pacing, (3) Scientific Depth (8 verified studies), (4) Deadpan Skit Pattern Interrupts, and (5) Actionable Fix + End-Screen Bridge.
-- One short line per score explaining it, referencing the Section 0 findings.
+- Keep the same numbering and order as Phase 0, grouped under the four headings.
+- State real counts and dates. If a task could not be done or was only partly done, say so on that line (`Not done: …` / `Partly done: …`). Never claim research you did not do.
 
-### 2. YOUTUBE SEO & GEO METADATA PACKAGE (BASED ON SECTION 0.4)
+### 2. RESEARCH DATA
 
-- **2.1 High-CTR Titles:** 5 titles (mix of `@ziro-o4h`-style `"in [X] Minutes"` documentary titles and strictly 50–60 character SEO titles). For each: character count, the researched pattern it follows, and which thumbnail concept (Section 4) it pairs with.
-- **2.2 SEO & GEO Optimized Description (4,000 to 4,800 characters):** full copy-paste description with a compelling 3-paragraph hook (primary keyword in the first two lines), all 8 chapter timestamps (`00:00` to the last chapter), detailed multi-sentence breakdowns of all 8 core studies or mechanisms, the actionable 3-step fix, 6+ formatted peer-reviewed citations (verified ones only from 0.5), a comment engagement question, and 10 hashtags chosen from the researched patterns.
-- **2.3 Search Tags:** a 450–500 character comma-separated block inside a `~~~text` fence, built from real search phrases (primary keyword first).
+- **2.1 Source Verification Table:** the 8 core studies, cases or historical sources as `# | Chapter | Authors / Body | Year | Journal / Source | Sample Size or Case Details | Key Finding | DOI / Link`. Mark anything not fully verified as `[UNVERIFIED]`.
+- **2.2 Extra Facts Table:** every other number, date, name, quote, or real-world case used in the script as `Fact | Source | Link`.
+- **2.3 Outlier Video Table:** `Title | Channel | Upload Date | Duration | Views | Channel Size | Outlier Multiple (views ÷ channel median) | Link | Date Checked`.
+- **2.4 Script/Structure Findings:** 5–8 bullets on the patterns found (hook mechanics, chapter escalation, open loops, pattern interrupts, pace, ending style) and how each one shaped our script.
+- **2.5 Thumbnail Findings:** table `Video | Face/Object | Emotion | Text (words) | Palette | Composition Notes`, then 3–5 bullets naming the winning patterns.
+- **2.6 Metadata Findings:** the primary keyword and 5–8 secondary keywords (with how each was found), the winning title patterns, and the description and hashtag patterns seen.
 
-### 3. THREE YOUTUBE SHORTS SCRIPTS (9:16 • 4K 2160x3840 • 30FPS | MON/WED/FRI FUNNEL)
+### 3. STORY SCRIPT (FULL NARRATION)
 
-- Safe zones at 4K: keep all text and key visuals inside `X: 160–1840`, `Y: 440–2840`; bottom `Y: 2940–3840` is reserved for the Related Video link; max `0.15s` pause between lines.
-- Write 3 complete timestamped Shorts scripts (`Short01`, `Short02`, `Short03`), each **45–50 seconds**, with hooks modeled on top-performing Shorts in this niche (quick research encouraged).
-- Format each Short as a simple table: `Time | Narration (every sentence prefixed with an emotional tag: [tense curiosity], [quiet intensity], [thoughtful reflection], [calm wonder], or [deadpan comedy]) | On-Screen Visual (one short plain-English line) | On-Screen Text`.
-- Each Short must open with a hook in the first 2 seconds, and end with a seamless loop line that funnels to the main documentary. No code, no SFX file names.
-
-### 4. 4 HIGH-CTR PHOTOREALISTIC THUMBNAIL CONCEPTS (16:9 • GOOGLE FLOW + PYTHON CLEANER | BASED ON SECTION 0.3)
-
-- All 4 concepts use **100% photorealistic real-person or dramatic photography** (zero flat cartoons). Each follows a **proven pattern from the researched thumbnails** (name the pattern and the reference video) while staying original.
-- For each concept include: `<=3-word` text overlay (with colors), foreground/background composition, an exact copy-paste **Google Flow Generation Prompt** in a `~~~text` fence, **Python post-processing** specs (`CLAHE`, `UnsharpMask`, vignette/saturation adjustments), and CTR psychology including the title it pairs with.
-- Mobile checks: readable at 168x94 px, one clear focal point, high contrast on dark mode, final file under 2 MB.
-
-### 5. 3 SHORTS THUMBNAIL / COVER FRAME IDEAS (9:16 • 4K 2160x3840)
-
-- Frame `0` cover specs for all 3 Shorts: top safe-zone text (`Y: 560`), center visual composition (`Y: 1000–2600`), and the matching Short it belongs to.
-
-### 6. 3 YOUTUBE COMMUNITY POST IDEAS (LAUNCH & MID-WEEK FUNNEL)
-
-- **6.1 Saturday 2:00 PM Lisbon Launch-Day Poll** (4 poll options, mark the correct one, plus a Pinned First Comment funneling to the documentary).
-- **6.2 Sunday 3:00 PM Lisbon 1:1 Visual Infographic Post** (`1080x1080` image spec as a short plain-English description, plus full post copy).
-- **6.3 Tuesday 6:00 PM Lisbon Mid-Week Psychology Quiz Post** (4 options, correct answer, and a short explanation).
+- Write the **complete spoken script**, word for word, ready to be read by a narrator.
+- Structure: `HOOK` (the first ~25 seconds), then `CHAPTER 1` to `CHAPTER 8`, each with a short chapter title and its approximate start time.
+- Plain paragraphs of narration only. The only non-narration lines allowed are the ETHAN / PINK BRAIN skit lines, one skit per chapter.
+- Every chapter ends on a cliffhanger line that pulls the viewer into the next chapter.
+- Every factual claim (number, date, name, quote, case, study result) must come from Section 2. After each chapter add one line: `Sources: #1, #4, Fact 7` naming the rows it used. If a claim cannot be sourced, hedge it or cut it.
+- Explain how the scams work so viewers can recognise and avoid them; do not write step-by-step instructions someone could use to commit one.
+- Give the total word count at the end of the script.
 
 ---
 
 ## FINAL QUALITY CHECKLIST (VERIFY BEFORE OUTPUTTING)
 
 - [ ] Real web research was done for the topic, outlier scripts, thumbnails, and metadata.
-- [ ] Every outlier in 0.1 was actually opened, has a real link, and shows numbers as seen with the check date.
-- [ ] Every cited study is real and verified; unverified items are labeled `[UNVERIFIED]`.
-- [ ] No full script, no Remotion code, no `.tsx` names, no BGM or SFX lists, no `[cite: ...]` markers.
-- [ ] Thumbnails follow researched winning patterns but are original.
-- [ ] Titles, description, hashtags, and tags reflect researched keyword and pattern data.
-- [ ] Shorts are 45–50 seconds, 4K safe zones respected, every sentence has an emotional tag.
+- [ ] The research log has one honest line for every Phase 0 bullet, with real counts and dates.
+- [ ] Every outlier in 2.3 was actually opened, has a real link, and shows numbers as seen with the check date.
+- [ ] Every cited study and case is real and verified; unverified items are labeled `[UNVERIFIED]`.
+- [ ] The script is the full narration (about 5,700–6,700 words), 8 chapters, one skit per chapter, with a `Sources:` line after each chapter.
+- [ ] No SFX, music, graphics, visuals, on-screen text, scene directions, thumbnail concepts, titles, description, tags, Shorts, community posts, code, or `[cite: ...]` markers anywhere.
 - [ ] The final response is ONE Markdown code block with nothing before or after it.
