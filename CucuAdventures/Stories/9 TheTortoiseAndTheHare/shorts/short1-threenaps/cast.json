@@ -1,0 +1,74 @@
+{
+  "lang": "en-US",
+  "gaps": {
+    "line": 0.2,
+    "sameSpeaker": 0.15,
+    "section": 0.3,
+    "lead": 0.05,
+    "tail": 0.9
+  },
+  "voices": {
+    "NARRATOR": {
+      "voice": "en-US-AriaNeural",
+      "styles": true,
+      "style": "friendly",
+      "rate": 0,
+      "pitch": 0,
+      "styleMap": {
+        "sad": "friendly",
+        "scared": "terrified",
+        "friendly": "cheerful",
+        "gentle": "friendly"
+      },
+      "styledegrees": {
+        "cheerful": 1
+      }
+    },
+    "PEBBLE": {
+      "voice": "en-US-AnaNeural",
+      "rate": 0,
+      "pitch": 4
+    },
+    "ROSIE": {
+      "voice": "en-US-NancyNeural",
+      "styles": true,
+      "style": "friendly",
+      "rate": 0,
+      "pitch": 0,
+      "styleMap": {
+        "sad": "friendly",
+        "scared": "terrified",
+        "gentle": "friendly"
+      }
+    },
+    "OLLIE": {
+      "voice": "en-US-ChristopherNeural",
+      "rate": 0,
+      "pitch": -6
+    },
+    "BRAMBLE": {
+      "voice": "en-US-BrandonNeural",
+      "rate": 0,
+      "pitch": 8
+    },
+    "DASH": {
+      "voice": "en-US-TonyNeural",
+      "styles": true,
+      "style": "cheerful",
+      "rate": 0,
+      "pitch": 8,
+      "styleMap": {
+        "sad": "friendly",
+        "scared": "terrified",
+        "gentle": "friendly"
+      }
+    }
+  },
+  "groups": {
+    "ALL": [
+      "ROSIE",
+      "BRAMBLE",
+      "OLLIE"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+## Short 2 · Rainbow stones
+NARRATOR (excited): What would you do if you had 5 rainbow stones to cross before you slipped into the squishy mud?
+BRAMBLE (hopeful): Say each colour with Pebble, and she can step across safely!
+NARRATOR (excited): Ready? Red! [[0.9]] Yellow! [[0.9]] Blue! [[0.9]] Green! [[0.9]] Purple!
+PEBBLE (excited): Hooray! Thank you for spotting every colour with me!
+BRAMBLE (excited): And look, Dash is still snoring on the hay bale!

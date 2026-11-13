@@ -15,6 +15,7 @@ import { LastDropRoot } from "./LastDrop/Root";
 import { PumpkinRoot } from "./Pumpkin/Root";
 import { BooRoot } from "./Boo/Root";
 import { AntsRoot } from "./Ants/Root";
+import { HareRoot } from "./Hare/Root";
 
 // "Cucu Adventures" kids-channel watermark (src/brand/Watermark.tsx): The Little Red Hen and every new kids video from here on.
 // The older samples (Ganesh-Race, Ganesh-Race-V2, Meeku-Kitten) stay without it.
@@ -83,5 +84,6 @@ export const RemotionRoot: React.FC = () => (
     <BooRoot />
     {/* 8: The Ant and the Grasshopper — 100 Golden Berries (~15 min, parts). Story + media: Stories/8 TheAntAndTheGrasshopper/ · npx remotion studio src/ants.ts */}
     <AntsRoot />
+    <HareRoot />
   </>
 );

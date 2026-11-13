@@ -1,3 +1,4 @@
+// Shared Cucu Adventures cast (from Story 8, reused from Story 9 on): Milo, Sunny, Pebble, Queen Rosie, Ollie, Bramble.
 // Story 8 cast, traced from the user's reference images (Stories/8 TheAntAndTheGrasshopper/RefCharImgaes/1–6.png).
 // Each character is drawn in its reference image's own pixel coordinates (so the proportions match the art),
 // then scaled so that s = 1 is 400 px tall, origin at the feet. A soft white rim (pop filter) sits outside the scale,
@@ -31,14 +32,14 @@ export const AntPopDefs: React.FC = () => (
 );
 
 /** Ref-space frame: (cx, feet) of the drawing in its reference image, H = its height there. */
-const Rig: React.FC<{ s: number; cx: number; feet: number; H: number; children: React.ReactNode }> = ({ s, cx, feet, H, children }) => (
+export const Rig: React.FC<{ s: number; cx: number; feet: number; H: number; children: React.ReactNode }> = ({ s, cx, feet, H, children }) => (
   <g filter={POP}>
     <g transform={`scale(${(s * 400) / H}) translate(${-cx} ${-feet})`}>{children}</g>
   </g>
 );
 
 /** A limb: a round-capped stroke with an outline in a deep shade of its colour. */
-const Limb: React.FC<{ d: string; w: number; fill: string; o: number }> = ({ d, w, fill, o }) => (
+export const Limb: React.FC<{ d: string; w: number; fill: string; o: number }> = ({ d, w, fill, o }) => (
   <>
     <path d={d} fill="none" stroke={ink(fill, 0.4)} strokeWidth={w + 2 * o} strokeLinecap="round" strokeLinejoin="round" />
     <path d={d} fill="none" stroke={fill} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" />
@@ -46,7 +47,7 @@ const Limb: React.FC<{ d: string; w: number; fill: string; o: number }> = ({ d, 
 );
 
 /** A glossy cartoon eye: optional coloured ring, white, iris, two highlights. */
-const Eye: React.FC<{ x: number; y: number; r: number; iris: string; ring?: string; look?: [number, number]; o: number; closed?: boolean }> = ({
+export const Eye: React.FC<{ x: number; y: number; r: number; iris: string; ring?: string; look?: [number, number]; o: number; closed?: boolean }> = ({
   x,
   y,
   r,
@@ -71,7 +72,7 @@ const Eye: React.FC<{ x: number; y: number; r: number; iris: string; ring?: stri
 };
 
 /** Smile when quiet; an open talking mouth (height follows `talk` 0..1) while speaking. */
-const Mouth: React.FC<{ x: number; y: number; w: number; talk: number; col: string; lw: number }> = ({ x, y, w, talk, col, lw }) =>
+export const Mouth: React.FC<{ x: number; y: number; w: number; talk: number; col: string; lw: number }> = ({ x, y, w, talk, col, lw }) =>
   talk > 0.05 ? (
     <g>
       <path d={`M ${x - w / 2} ${y} Q ${x} ${y + w * 0.12} ${x + w / 2} ${y} Q ${x + w * 0.3} ${y + w * (0.22 + 0.5 * talk)} ${x} ${y + w * (0.24 + 0.52 * talk)} Q ${x - w * 0.3} ${y + w * (0.22 + 0.5 * talk)} ${x - w / 2} ${y} Z`} fill="#8a2a24" stroke={col} strokeWidth={lw} strokeLinejoin="round" />

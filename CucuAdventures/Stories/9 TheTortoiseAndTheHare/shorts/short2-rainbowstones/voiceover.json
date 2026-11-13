@@ -1,0 +1,343 @@
+{
+ "duration": 28.361,
+ "sections": [
+  {
+   "n": 1,
+   "title": "Short 2 · Rainbow stones",
+   "start": 0,
+   "end": 28.361
+  }
+ ],
+ "lines": [
+  {
+   "id": 0,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": "excited",
+   "text": "What would you do if you had 5 rainbow stones to cross before you slipped into the squishy mud?",
+   "start": 0.05,
+   "end": 5.035,
+   "words": [
+    {
+     "w": "What",
+     "s": 0.05,
+     "e": 0.325
+    },
+    {
+     "w": "would",
+     "s": 0.338,
+     "e": 0.475
+    },
+    {
+     "w": "you",
+     "s": 0.488,
+     "e": 0.588
+    },
+    {
+     "w": "do",
+     "s": 0.6,
+     "e": 0.825
+    },
+    {
+     "w": "if",
+     "s": 0.838,
+     "e": 0.95
+    },
+    {
+     "w": "you",
+     "s": 0.963,
+     "e": 1.075
+    },
+    {
+     "w": "had",
+     "s": 1.088,
+     "e": 1.313
+    },
+    {
+     "w": "5",
+     "s": 1.325,
+     "e": 1.663
+    },
+    {
+     "w": "rainbow",
+     "s": 1.675,
+     "e": 2.063
+    },
+    {
+     "w": "stones",
+     "s": 2.075,
+     "e": 2.475
+    },
+    {
+     "w": "to",
+     "s": 2.488,
+     "e": 2.588
+    },
+    {
+     "w": "cross",
+     "s": 2.6,
+     "e": 3.013
+    },
+    {
+     "w": "before",
+     "s": 3.025,
+     "e": 3.363
+    },
+    {
+     "w": "you",
+     "s": 3.375,
+     "e": 3.488
+    },
+    {
+     "w": "slipped",
+     "s": 3.5,
+     "e": 3.85
+    },
+    {
+     "w": "into",
+     "s": 3.863,
+     "e": 4.013
+    },
+    {
+     "w": "the",
+     "s": 4.025,
+     "e": 4.125
+    },
+    {
+     "w": "squishy",
+     "s": 4.138,
+     "e": 4.525
+    },
+    {
+     "w": "mud?",
+     "s": 4.538,
+     "e": 4.988
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "section": 1,
+   "speaker": "BRAMBLE",
+   "style": "hopeful",
+   "text": "Say each colour with Pebble, and she can step across safely!",
+   "start": 5.235,
+   "end": 8.531,
+   "words": [
+    {
+     "w": "Say",
+     "s": 5.235,
+     "e": 5.543
+    },
+    {
+     "w": "each",
+     "s": 5.555,
+     "e": 5.805
+    },
+    {
+     "w": "colour",
+     "s": 5.818,
+     "e": 6.13
+    },
+    {
+     "w": "with",
+     "s": 6.143,
+     "e": 6.28
+    },
+    {
+     "w": "Pebble,",
+     "s": 6.293,
+     "e": 6.655
+    },
+    {
+     "w": "and",
+     "s": 6.905,
+     "e": 6.993
+    },
+    {
+     "w": "she",
+     "s": 7.005,
+     "e": 7.168
+    },
+    {
+     "w": "can",
+     "s": 7.18,
+     "e": 7.33
+    },
+    {
+     "w": "step",
+     "s": 7.343,
+     "e": 7.618
+    },
+    {
+     "w": "across",
+     "s": 7.63,
+     "e": 7.98
+    },
+    {
+     "w": "safely!",
+     "s": 7.993,
+     "e": 8.493
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": "excited",
+   "text": "Ready? Red! Yellow! Blue! Green! Purple!",
+   "start": 8.731,
+   "end": 20.263,
+   "words": [
+    {
+     "w": "Ready?",
+     "s": 8.731,
+     "e": 9.217
+    },
+    {
+     "w": "Red!",
+     "s": 10.067,
+     "e": 10.68
+    },
+    {
+     "w": "Yellow!",
+     "s": 12.43,
+     "e": 13.117
+    },
+    {
+     "w": "Blue!",
+     "s": 14.867,
+     "e": 15.455
+    },
+    {
+     "w": "Green!",
+     "s": 17.205,
+     "e": 17.842
+    },
+    {
+     "w": "Purple!",
+     "s": 19.592,
+     "e": 20.242
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "section": 1,
+   "speaker": "PEBBLE",
+   "style": "excited",
+   "text": "Hooray! Thank you for spotting every colour with me!",
+   "start": 20.463,
+   "end": 24.402,
+   "words": [
+    {
+     "w": "Hooray!",
+     "s": 20.463,
+     "e": 21.005
+    },
+    {
+     "w": "Thank",
+     "s": 21.855,
+     "e": 22.155
+    },
+    {
+     "w": "you",
+     "s": 22.167,
+     "e": 22.355
+    },
+    {
+     "w": "for",
+     "s": 22.367,
+     "e": 22.53
+    },
+    {
+     "w": "spotting",
+     "s": 22.542,
+     "e": 23.105
+    },
+    {
+     "w": "every",
+     "s": 23.117,
+     "e": 23.442
+    },
+    {
+     "w": "colour",
+     "s": 23.455,
+     "e": 23.842
+    },
+    {
+     "w": "with",
+     "s": 23.855,
+     "e": 24.055
+    },
+    {
+     "w": "me!",
+     "s": 24.067,
+     "e": 24.38
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "section": 1,
+   "speaker": "BRAMBLE",
+   "style": "excited",
+   "text": "And look, Dash is still snoring on the hay bale!",
+   "start": 24.602,
+   "end": 27.461,
+   "words": [
+    {
+     "w": "And",
+     "s": 24.602,
+     "e": 24.78
+    },
+    {
+     "w": "look,",
+     "s": 24.792,
+     "e": 25.105
+    },
+    {
+     "w": "Dash",
+     "s": 25.317,
+     "e": 25.605
+    },
+    {
+     "w": "is",
+     "s": 25.617,
+     "e": 25.73
+    },
+    {
+     "w": "still",
+     "s": 25.742,
+     "e": 26.042
+    },
+    {
+     "w": "snoring",
+     "s": 26.055,
+     "e": 26.567
+    },
+    {
+     "w": "on",
+     "s": 26.58,
+     "e": 26.68
+    },
+    {
+     "w": "the",
+     "s": 26.692,
+     "e": 26.755
+    },
+    {
+     "w": "hay",
+     "s": 26.767,
+     "e": 26.98
+    },
+    {
+     "w": "bale!",
+     "s": 26.992,
+     "e": 27.43
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+# The Tortoise and the Hare: 3 Naps and the Golden Berry Cup 🐢🐰🏆
+For kids aged 3–8 · about 15 minutes · funny → silly → exciting → heartwarming → cosy bedtime
+Lesson: Being fast is wonderful, but patience, focus and finishing what you start, one steady step at a time, will get you there.
+
+Cast: the Story 8 friends come back (same characters, same code: src/Ants/cast.tsx), plus one new face, Dash.
+Pebble (Story 8's mint-green turtle in the pink knitted beanie with a pom-pom; slow, steady, giggly, loves counting, sings her walking song) ·
+Dash (a cream and light-brown hare in a sporty red headband; the fastest, friendliest bunny in the meadow, and he forgets what he's doing whenever something shiny, yummy or cosy shows up) ·
+Queen Rosie (Story 8's kind, round bee with her honey dipper; out collecting clover honey at the golden hive in Whispering Twig Woods) ·
+Bramble (Story 8's squirrel with big round glasses that he keeps losing; "whiskers and walnuts!"; juggles acorns by Muddy Puddle Bridge) ·
+Ollie (Story 8's big, round, sleepy owl with a red bow tie, who usually naps all day; today he is wide awake to start the race and hand out the cup) ·
+ALL (Rosie, Bramble and Ollie together, in the goodnight round).
+The user's blueprint is kept untouched in "TheTortoiseAndTheHare.md". Review and scores: review.md.
+
+Format: SPEAKER (style): line.  [[1.2]] = a pause in seconds.  Lines starting with ">" are on-screen notes, not spoken.
+Join-in pauses are [[2.0]] (the kids answer the screen).
+
+Pebble's walking song (said the same way every time):
+  One little step, then one step more, steady and happy from shore to shore!
+
+The five checkpoints (one race map on screen, the whole way; a turtle token and a bunny token move along it):
+  1 Sunny Meadow start → 2 Whispering Twig Woods → 3 Muddy Puddle Bridge → 4 Big Berry Hill → 5 the Finish Line.
+The nap counter (top right, from Nap Number One): 💤 1 → 2 → 3.
+
+
+## 1. The Hook   (0:00–0:30)
+> Cold open on the funniest moment: Big Berry Hill in golden afternoon light. Dash is fast asleep on a mossy rock, cheeks purple with berry juice, ears flopped over his eyes, big Zzz bubbles rising. Pebble tiptoes past him, one careful step at a time. Freeze on Dash mid-snore, one ear twitching. Big on-screen word: NAP NUMBER 3?!
+NARRATOR (cheerful): What would you do if your friend Dash was ten times faster than you, [[0.3]] and you had 5 checkpoints to walk before he got there?
+> Rewind swirl back to the morning start line. Dash bounces in on springy toes; Pebble stands calm and smiling.
+DASH (excited): Look at my red headband! Look at my bouncy toes! I am going to zip to the finish line in two twinkles of a whisker!
+PEBBLE (friendly): And I am going to walk every single step, nice and steady, all the way to the end.
+NARRATOR (cheerful): Can a tiny turtle really beat a super-speedy bunny? Let's find out together!
+
+## 2. Sunny Meadow Start Line
+> Sunny Meadow, wide: a smiling sun, rolling green hills, daisies, a dirt path, and a black-and-white checkered ribbon between two wooden posts. All the valley friends gather by the daisies. The race map pops up in a corner: 5 checkpoints.
+NARRATOR (friendly): It was the morning of the Big Golden Berry Cup Race in Berry Blossom Valley, and all the friends had gathered by the daisies to watch.
+> Pebble at the start line, adjusting her pink beanie; the pom-pom bounces.
+NARRATOR (cheerful): Right at the start line stood Pebble the Turtle, in her cosy pink beanie with the round pom-pom. Remember Pebble? She helped Milo count one hundred golden berries! And today, Pebble is in a race!
+PEBBLE (cheerful): Good morning, daisies! Good morning, warm dirt path! What a lovely day for a long, steady walk.
+> A blur of cream fur bounces over the green hills like a rubber ball and lands beside Pebble.
+NARRATOR (excited): Suddenly, a puff of cream and light-brown fur came bouncing over the hills like a rubber ball!
+DASH (excited): Hop, skip, zoom, bounce! Here I come! Make way for Dash the Hare!
+NARRATOR (friendly): Dash was not a mean bunny at all. He had the biggest, friendliest smile in the meadow. But Dash had one very funny problem: every shiny, yummy or cosy thing made him forget what he was doing!
+> Dash waves at Pebble, then spins round to a butterfly, then stares up at a carrot-shaped cloud.
+DASH (cheerful): Good morning, Pebble! Are you ready for the race? Ooh, look at that butterfly! And look, a cloud shaped like a carrot!
+PEBBLE (friendly): Good morning, Dash! Yes, I am all ready. When the race feels long, I sing my special walking song to keep my feet moving.
+DASH (excited): Ooh, a walking song! How does it go?
+> The song appears on screen in two bouncy lines; each word lights up as Pebble says it.
+PEBBLE (cheerful): One little step, then one step more, steady and happy from shore to shore!
+NARRATOR (cheerful): Remember Pebble's walking song, because she is going to need your help with it later!
+> Warm-up game: a big "Hop!" pill, Dash springs up and down beside it.
+NARRATOR (excited): Before the race, let's warm up our legs! Can you hop up and down super fast like Dash, and say boing, boing, boing? Ready, go! [[2.0]]
+DASH (excited): Boing, boing, boing! Wow, you are an amazing bouncy bunny!
+> A "March!" pill, Pebble marches slowly on the spot.
+NARRATOR (friendly): Now march your feet nice and slow like Pebble, and say step, step, step! Ready, go! [[2.0]]
+PEBBLE (cheerful): Step, step, step! Thank you, little friend! Now my turtle legs feel warm and strong.
+> Ollie flutters down onto a ribbon post. The race map swells big in the middle of the screen; each checkpoint lights up as he names it.
+NARRATOR (friendly): Down fluttered Ollie the Owl in his neat red bow tie. Ollie usually naps all day, but today he was wide awake!
+OLLIE (cheerful): Hoo, hoo, hee hee! Welcome, racers! Follow the dirt path through Whispering Twig Woods, across Muddy Puddle Bridge, up Big Berry Hill, and all the way to the Finish Line! The first one there wins the Golden Berry Cup!
+DASH (excited): Easy-peasy, lemon-squeezy! My paws are already tickling to run!
+PEBBLE (friendly): Have a wonderful run, Dash! I'll see you along the path.
+OLLIE (shouting): Racers, on your marks! Get set! Hoo, hoo, go!
+> Whoosh: Dash shoots off in a streak of dust, ears flapping, over the first hill and out of sight in five giant hops.
+NARRATOR (excited): Whoosh! Dash sprang forward like a furry lightning bolt, and in just five giant hops he was over the first hill and out of sight!
+DASH (shouting): Whee! The wind is tickling my long ears! Bye-bye, Sunny Meadow!
+> Pebble takes a happy breath and steps over the line. Little golden ripples under each foot as she walks toward the trees. On the map, the bunny token is already far ahead.
+NARRATOR (friendly): Back at the start line, Pebble took a happy little breath, and took her very first step.
+PEBBLE (cheerful): One little step, then one step more, steady and happy from shore to shore!
+NARRATOR (cheerful): Pat, pat, pat went Pebble's little feet, never hurrying and never stopping. Dash is far ahead now. Do you think he will stay on the path? Let's follow him into the woods!
+
+## 3. Whispering Twig Woods
+> The camera travels on along the path into Whispering Twig Woods: tall rounded trees, cool green shade, a golden beehive hanging from a branch, a hollow log lined with dry autumn leaves. Dash skids round a mossy oak in a puff of dust.
+DASH (cheerful): Phew! Not a single turtle shell in sight! Pebble is probably still saying goodbye to the daisies!
+> Queen Rosie buzzes out from behind the beehive, twirling her honey dipper. Golden sparkles trail behind her.
+ROSIE (cheerful): Buzz, buzz! Fresh clover honey, sticky and sweet, ready for a morning treat!
+DASH (excited): Sniff, sniff! Oh, my twitchy pink nose! Rosie, is that fresh clover honey?
+ROSIE (friendly): It sure is, Dash dear! But wait, aren't you in the middle of the big race?
+DASH (cheerful): Oh, I am so fast I have tons and tons of extra time! Just one tiny taste won't slow me down!
+> Rosie shares a warm golden drop from her dipper. It lands right on the tip of Dash's nose. Dash goes cross-eyed licking it off.
+NARRATOR (friendly): Kind Queen Rosie shared a warm golden drop, and it landed right on the tip of Dash's nose!
+DASH (excited): Yum, yum, yummy! Oh, my tummy feels so warm and cosy. And look at that soft hollow log, full of crunchy leaves!
+> Dash stretches his arms up high and gives a great big yawn.
+NARRATOR (whispering): Uh-oh! Is Dash yawning?
+DASH (friendly): Pebble is so slow, I will just close my eyes for one tiny minute. Nap Number One!
+> Dash curls up in the hollow log and pulls his long ears over his eyes. Big Zzz bubbles float up. The nap counter pops in, top right: 💤 1.
+DASH (whispering): Snore... sweet clover honey... snore...
+> Pat, pat, pat: Pebble marches down the woodland path with a big smile. Rosie buzzes over to her.
+NARRATOR (friendly): And who should come marching down the woodland path?
+PEBBLE (cheerful): Hello, Rosie! What a lovely shady forest!
+ROSIE (excited): Pebble dear! Look in the hollow log! Dash stopped for honey and fell fast asleep!
+PEBBLE (whispering): Shh, let's not wake him, Rosie. He must be tired from all that bouncing. I have to keep my feet moving!
+> Five flat clover leaves along the path, each with a shiny golden honey drop on top.
+ROSIE (hopeful): Oh, Pebble, I spilled five golden honey drops on five clover leaves along your path! Can you count them as you walk past?
+PEBBLE (excited): Counting? I love counting! I can count while I step! Will you count with me, little friend?
+> Counting game: each leaf lights up with a big number as Pebble steps beside it; a golden pop on every number.
+NARRATOR (excited): Step and count with Pebble! Here is leaf number one! Say one! [[2.0]]
+PEBBLE (cheerful): One!
+NARRATOR (excited): Next leaf! Say two! [[2.0]]
+PEBBLE (cheerful): Two!
+NARRATOR (excited): Right past the hollow log! Say three! [[2.0]]
+PEBBLE (cheerful): Three!
+NARRATOR (excited): Almost out of the woods! Say four! [[2.0]]
+PEBBLE (cheerful): Four!
+NARRATOR (excited): And the last big golden drop! Say five! [[2.0]]
+PEBBLE (excited): Five! Hooray! We counted all five, and I never stopped a single step!
+> On the map, the turtle token slides past the sleeping bunny token.
+ROSIE (cheerful): Thank you, my little counters! Pebble, you just walked right past Dash! You are in first place!
+PEBBLE (cheerful): One little step, then one step more, steady and happy from shore to shore! See you, Rosie!
+> Pebble's pink beanie disappears round the bend. A pinecone drops onto the hollow log, tap! Dash's eyes pop open.
+NARRATOR (excited): Just after Pebble disappeared round the bend, a pinecone dropped onto the log with a tap!
+DASH (shouting): Wait a hopping minute! Where did Pebble go?
+ROSIE (cheerful): She walked right past you while you were napping, Dash! She's already on her way to Muddy Puddle Bridge!
+DASH (excited): What? Passed by a turtle? Not for long! Watch my turbo-bunny feet go! Zoom, zoom, zoom!
+
+## 4. Muddy Puddle Bridge
+> The camera travels on out of the woods to a wide sunny clearing: a gentle blue stream, a low wooden plank bridge, a giant shiny mud puddle in front of it, five painted stepping stones (red, yellow, blue, green, purple), a hazel bush and a golden hay bale in the sun. Bramble sits up in the hazel bush juggling three acorns.
+NARRATOR (cheerful): Out of the woods, the path came to a sunny stream and Muddy Puddle Bridge, where Bramble the Squirrel was juggling acorns, with his big round glasses on his nose, for once!
+BRAMBLE (excited): Whiskers and walnuts! One acorn, two acorns, three acorns in a circle! Who wants to see my brand-new juggling trick?
+> Dash zooms down the path and overtakes Pebble in a blur of red and cream. The tokens swap on the map.
+DASH (excited): Beep, beep, coming through, Pebble! I told you my speedy paws would catch up in a flash!
+PEBBLE (friendly): Good job, Dash! Be careful, the mud looks very squishy today!
+DASH (cheerful): Squishy mud can't stop a champion jumper! Wait... Bramble! Are you juggling three acorns at once?
+BRAMBLE (excited): I sure am! I bet you can't bounce an acorn on your nose while standing on one foot!
+DASH (excited): Oh, I love games! Pebble is way back there, I have plenty of time for one quick game!
+> Dash balances an acorn on his twitchy nose, hops on his left foot, then his right, and giggles until his tummy wobbles. The acorn wobbles too.
+NARRATOR (cheerful): Dash balanced a shiny acorn on his nose, hopped on one foot, then the other, and giggled until his tummy wobbled!
+DASH (cheerful): Haha! Boing, flip, catch! Oh, all that hopping made my legs feel like warm spaghetti!
+> The camera finds the golden hay bale, glowing in the sunshine.
+NARRATOR (whispering): Oh no. Look what's right beside Bramble's tree. A soft, warm hay bale!
+DASH (friendly): Pebble will take forever to cross that mud. I will just rest my eyes for Nap Number Two!
+> Plop! Dash flops onto the hay bale, paws under his chin. Zzz bubbles. Nap counter: 💤 2.
+DASH (whispering): Snore... juggling acorns... snore...
+> Pebble arrives at the edge of the giant mud puddle. Bramble jumps down beside her, pointing at the slippery muddy planks.
+BRAMBLE (excited): Oh, walnuts and whiskers, Pebble! The bridge is covered in slippery mud! If you walk on those planks, you might slide right back!
+PEBBLE (friendly): Let's not worry, Bramble. Let's take a good look around. Look, there in the water!
+NARRATOR (excited): Right beside the bridge sat five big, flat stepping stones, painted in bright rainbow colours!
+BRAMBLE (hopeful): My painted stepping stones! If we say the colour of each stone, you can step across safely!
+PEBBLE (friendly): Will you help me, little friend? Say each colour with me as I step!
+> Colour game: each stone glows and rings as Pebble steps onto it; a coloured splash of sparkles; the colour word pops up beside it.
+NARRATOR (excited): The first stone is bright like a strawberry! Can you say red? [[2.0]]
+PEBBLE (cheerful): Red! Safe and dry!
+NARRATOR (excited): The next one shines like the sun! Say yellow! [[2.0]]
+PEBBLE (cheerful): Yellow! Nice and steady!
+NARRATOR (excited): The middle stone is like the summer sky! Say blue! [[2.0]]
+PEBBLE (cheerful): Blue! Halfway across!
+NARRATOR (excited): This one is like Pebble's turtle shell! Say green! [[2.0]]
+PEBBLE (cheerful): Green! Almost there!
+NARRATOR (excited): And the last one, like sweet grapes! Say purple! [[2.0]]
+PEBBLE (excited): Purple! Hooray! Thank you for spotting every colour with me!
+BRAMBLE (excited): You did it, Pebble! And Dash is still snoring on the hay bale! You are in the lead again!
+PEBBLE (cheerful): One little step, then one step more, steady and happy from shore to shore! Keep juggling, Bramble!
+> Pebble marches on up the path toward the big hill. One of Bramble's acorns bounces off a branch and boinks Dash's ear. He sits bolt upright, hay in his fur.
+NARRATOR (excited): As Pebble marched on toward the big hill, one of Bramble's acorns bounced off a branch and landed right on Dash's ear!
+DASH (shouting): Huh? Who tickled my ear? Wait a second, where is Pebble?
+BRAMBLE (cheerful): Look up the path, Dash! While you napped, Pebble crossed the rainbow stones and passed you again!
+DASH (excited): Passed twice? Oh, my whiskers! No more naps for me! I'm zooming straight up Big Berry Hill!
+NARRATOR (friendly): Two naps already. Do you think Dash will keep his promise this time?
+
+## 5. Big Berry Hill
+> The camera travels on to Big Berry Hill: a steep green slope under a warm golden-honey sky, the path winding up, three round berry bushes heavy with red and purple berries at the top, a shade tree, and a soft green mossy rock beneath it. A wooden fence post halfway up.
+> Dash bounds up the lower slope like a pogo stick, passing Pebble, his headband fluttering.
+DASH (excited): Huff, puff, zoom! Excuse my dust, Pebble! Look how fast I can climb!
+PEBBLE (friendly): Up you go, Dash! You have such wonderful bouncy energy!
+> In ten giant leaps Dash reaches the top, right by the berry bushes.
+NARRATOR (cheerful): In ten giant leaps, Dash reached the top of the hill, right where the berry bushes grew heavy with juicy red and purple berries.
+DASH (excited): Ooh, la, la! Look at those plump, juicy berries! Just three or four will give me super power!
+> Dash munches one, two, five berries; his cheeks go a funny berry purple. Then he spots the mossy rock in the shade.
+NARRATOR (friendly): Dash ate one berry, then two berries, then five berries, until his cheeks were a funny berry purple!
+DASH (friendly): Mm, delicious! And look, the softest, coolest mossy rock in the whole valley!
+NARRATOR (whispering): Oh no! Can you guess what Dash is thinking right now?
+DASH (cheerful): Pebble has to climb this whole steep hill with her heavy shell! I can easily take one tiny little Nap Number Three!
+> Dash stretches out on the mossy rock, cheek on his paws, and closes his eyes. Zzz bubbles. Nap counter: 💤 3, and it wobbles.
+DASH (whispering): Snore... sweet purple berries... snore...
+> Halfway up the steep slope, Pebble climbs one small step at a time. She stops by a round stone, breathing hard, and lets out a tiny sigh.
+NARRATOR (friendly): Halfway up the steep hill, Pebble's little legs were starting to feel heavy and tired.
+PEBBLE (gentle): Phew. This hill is much taller than it looked from the meadow. My little feet are so tired.
+> Ollie glides down from the shade tree and lands on the fence post beside her. Behind them, the whole valley lies below: the meadow, the woods, the bridge.
+OLLIE (gentle): Hoo, hoo, Pebble. Look back down the valley! You crossed Sunny Meadow, Whispering Twig Woods and Muddy Puddle Bridge, all by yourself!
+PEBBLE (hopeful): I did walk all that way, Ollie! Every single step!
+OLLIE (cheerful): You don't have to be the fastest, Pebble. Just keep your heart steady and take one step at a time. And look, our friend at home can cheer you up the hill!
+> Clap game: "Clap!" pill and three big clap stars in a row; one fills on each chant. Pebble climbs a stretch with every chant.
+NARRATOR (excited): Pebble needs your help! Remember her walking song? Clap your hands and say it with Pebble three times! First time, clap and say it! [[2.0]]
+PEBBLE (cheerful): One little step, then one step more, steady and happy from shore to shore!
+NARRATOR (excited): She's halfway up! Clap and say it again, even brighter! Ready, go! [[2.0]]
+PEBBLE (excited): One little step, then one step more, steady and happy from shore to shore!
+NARRATOR (excited): She's right beside Dash's mossy rock! One more big clap! Ready, go! [[2.0]]
+PEBBLE (excited): One little step, then one step more, steady and happy from shore to shore!
+> Pebble tiptoes right past the snoring Dash at the top. (This is the cold-open shot, now in its place.)
+OLLIE (excited): Hoo, hoo, hooray! You made it to the top, Pebble! Now walk down the sunny slope to the Finish Line!
+> Far below, at the finish line, Rosie and Bramble are already waiting (they flew and scampered there by the short way, to cheer). Their cheer echoes up the hill.
+NARRATOR (excited): Down at the finish line, Rosie and Bramble had hurried ahead to cheer, and they cheered so loudly that their voices echoed all the way up the hill!
+ROSIE (shouting): Go, Pebble, go! You're almost there!
+BRAMBLE (shouting): Hooray for Pebble! Just a few more steps!
+> On the mossy rock, Dash's long ears pop straight up like two exclamation marks.
+NARRATOR (excited): Up on the mossy rock, Dash's long ears popped straight up!
+DASH (terrified): Wait a second! Is that cheering at the finish line? Oh, my headband! Nap Number Three was way too long!
+> Dash leaps off the rock and zooms down the hill: boing, boing, whoosh, little puffs of golden dust behind him.
+DASH (shouting): I'm coming! Wait for me, Finish Line! Run, paws, run!
+
+## 6. The Finish Line
+> The camera travels on down the hill to the finish: colourful triangle bunting dancing in the breeze, a bright red ribbon between two posts, a wooden podium with the shiny Golden Berry Cup. Dash races down the slope faster than ever; Pebble walks toward the ribbon, pat, pat, pat.
+NARRATOR (excited): Dash was running faster than he had ever run in his whole life!
+NARRATOR (friendly): But right at the ribbon, with her calm, steady rhythm, pat, pat, pat, Pebble stretched out her little foot, and stepped right across the line!
+> The ribbon breaks; confetti and a golden burst. The turtle token reaches 5 on the map.
+OLLIE (shouting): Hoo, hoo! The winner of the Golden Berry Cup is Pebble the Turtle!
+ROSIE (excited): Buzz, buzz! Hooray for Pebble!
+BRAMBLE (excited): Slow and steady did it!
+> One second later, Dash skids across the line and tumbles into a soft patch of clover, panting. His ears droop.
+NARRATOR (friendly): One second later, Dash skidded over the line and tumbled into the clover, huffing and puffing.
+DASH (gentle): Oh, my floppy ears. I took three naps, and I missed winning the race.
+> Dash looks at Pebble by the podium with the cup. His drooping ears slowly lift, and a warm smile spreads across his face.
+NARRATOR (friendly): For a moment, Dash's ears drooped down low. Then he thought about how Pebble had walked all day without giving up, and a big, honest smile spread across his face.
+DASH (cheerful): You know what, Pebble? You walked every single step without stopping once! You really earned that cup! Hooray for Pebble!
+> Pebble holds out one handle of the cup toward Dash. The cup is full of sweet meadow berries.
+PEBBLE (friendly): Thank you, Dash, that's so kind! And look, the cup is full of berries for everyone! Come hold the other handle with me, because you finished the race too!
+DASH (excited): Really? Oh, thank you, Pebble! Next time, I'm going to save my naps for after the finish line!
+> Both hold the cup up high together; everyone cheers.
+NARRATOR (cheerful): So how did a tiny turtle beat a bunny ten times faster? Dash stopped for honey, for games, and for three naps, but Pebble kept walking, one little step at a time, and never stopped!
+OLLIE (friendly): Hoo, hoo! Being fast is wonderful, my little friends. But patience, focus, and finishing what you start, one steady step at a time, will help you reach any big dream.
+
+## 7. Goodnight, Berry Blossom Valley
+> The sun dips behind Big Berry Hill; the sky turns soft pink and lavender. All the friends sit together on the warm meadow grass, berries in the cup between them. A first star twinkles.
+NARRATOR (friendly): As the sun dipped low behind Big Berry Hill, all the friends sat together on the warm meadow grass. After such a big race, it's time for our bodies to slow down too.
+> Breathing game: a soft glowing circle grows (breathe in) and shrinks (breathe out); Pebble does it too.
+NARRATOR (whispering): Let's put one hand on our tummy, and take a cosy bedtime breath. Breathe in slowly, one, two, three, and blow out gently, like a soft evening breeze. Try it now! [[2.0]]
+PEBBLE (whispering): Ahh, that feels so peaceful.
+> Goodnight round: the camera visits each friend as they settle down (Rosie into the golden hive, Bramble curled in the hazel tree, Ollie on his branch under the moon, Dash in a real bed of clover).
+NARRATOR (whispering): Goodnight, Rosie, tucked inside your golden hive. Goodnight, Bramble, curled up in the hazel tree. And goodnight, Ollie, watching over the quiet valley.
+ALL (whispering): Goodnight, little friend!
+NARRATOR (whispering): Goodnight, Dash, taking a real bedtime sleep this time.
+DASH (whispering): Goodnight, bouncy buddy. See you next time.
+NARRATOR (whispering): And goodnight, steady little Pebble, cosy under your pink beanie.
+PEBBLE (whispering): One little step, then sweet dreams more. Goodnight, dear friend.
+> Subscribe card, bottom centre, clear of everyone; then the 2 s fade to black (picture, watermark, voice, music, SFX together).
+NARRATOR (friendly): If you loved racing through Berry Blossom Valley with Pebble and Dash, ask your grown-up to subscribe to Cucu Adventures, for another cosy story soon. Goodnight, sleep tight!

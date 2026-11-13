@@ -1,3 +1,4 @@
+// Shared character palette + outline helpers (from Story 8).
 // Colours for "The Ant and the Grasshopper: 100 Golden Berries" (story 8).
 // Characters follow the user's reference images (Stories/8 TheAntAndTheGrasshopper/RefCharImgaes/), a touch brighter.
 // Helpers (blend, ink, blink, TITLE_FONT) come from the Pumpkin theme.
