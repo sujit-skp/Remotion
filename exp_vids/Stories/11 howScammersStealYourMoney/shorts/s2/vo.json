@@ -1,0 +1,416 @@
+{
+ "engine": "azure",
+ "text": "[urgent] Your finance chief is on video. You'd never doubt him. But he's fake, and you just lost twenty-five million dollars. How?\n[calm wonder] In January 2024, an employee at Arup's Hong Kong office joined a video call with the finance chief and colleagues.\n[tense curiosity] They looked right. They sounded right. They were deepfakes.\n[quiet intensity] The employee made fifteen transfers. About twenty-five million US dollars.\n[thoughtful reflection] No system was hacked. It worked on people, not computers.\n[excited] Follow Bazinga Reality on Instagram, and subscribe on YouTube for the full story.",
+ "words": [
+  {
+   "word": "Your",
+   "start": 0.027,
+   "end": 0.212
+  },
+  {
+   "word": "finance",
+   "start": 0.212,
+   "end": 0.582
+  },
+  {
+   "word": "chief",
+   "start": 0.583,
+   "end": 0.842
+  },
+  {
+   "word": "is",
+   "start": 0.842,
+   "end": 0.953
+  },
+  {
+   "word": "on",
+   "start": 0.953,
+   "end": 1.101
+  },
+  {
+   "word": "video.",
+   "start": 1.101,
+   "end": 1.767
+  },
+  {
+   "word": "You'd",
+   "start": 1.805,
+   "end": 2.027
+  },
+  {
+   "word": "never",
+   "start": 2.027,
+   "end": 2.248
+  },
+  {
+   "word": "doubt",
+   "start": 2.249,
+   "end": 2.472
+  },
+  {
+   "word": "him.",
+   "start": 2.472,
+   "end": 2.953
+  },
+  {
+   "word": "But",
+   "start": 2.953,
+   "end": 3.174
+  },
+  {
+   "word": "he's",
+   "start": 3.174,
+   "end": 3.286
+  },
+  {
+   "word": "fake,",
+   "start": 3.287,
+   "end": 3.879
+  },
+  {
+   "word": "and",
+   "start": 3.953,
+   "end": 4.064
+  },
+  {
+   "word": "you",
+   "start": 4.064,
+   "end": 4.175
+  },
+  {
+   "word": "just",
+   "start": 4.175,
+   "end": 4.359999999999999
+  },
+  {
+   "word": "lost",
+   "start": 4.361,
+   "end": 4.583
+  },
+  {
+   "word": "twenty-five",
+   "start": 4.583,
+   "end": 5.2490000000000006
+  },
+  {
+   "word": "million",
+   "start": 5.25,
+   "end": 5.694
+  },
+  {
+   "word": "dollars.",
+   "start": 5.694,
+   "end": 6.36
+  },
+  {
+   "word": "How?",
+   "start": 6.546,
+   "end": 7.101
+  },
+  {
+   "word": "In",
+   "start": 7.636,
+   "end": 7.813
+  },
+  {
+   "word": "January 2024,",
+   "start": 7.814,
+   "end": 9.591
+  },
+  {
+   "word": "an",
+   "start": 9.592,
+   "end": 9.814
+  },
+  {
+   "word": "employee",
+   "start": 9.814,
+   "end": 10.436
+  },
+  {
+   "word": "at",
+   "start": 10.436,
+   "end": 10.568
+  },
+  {
+   "word": "Arup's",
+   "start": 10.568,
+   "end": 10.969
+  },
+  {
+   "word": "Hong",
+   "start": 10.969,
+   "end": 11.234
+  },
+  {
+   "word": "Kong",
+   "start": 11.235,
+   "end": 11.501999999999999
+  },
+  {
+   "word": "office",
+   "start": 11.503,
+   "end": 11.903
+  },
+  {
+   "word": "joined",
+   "start": 11.903,
+   "end": 12.214
+  },
+  {
+   "word": "a",
+   "start": 12.214,
+   "end": 12.258000000000001
+  },
+  {
+   "word": "video",
+   "start": 12.258,
+   "end": 12.658
+  },
+  {
+   "word": "call",
+   "start": 12.658,
+   "end": 12.924
+  },
+  {
+   "word": "with",
+   "start": 12.925,
+   "end": 13.058
+  },
+  {
+   "word": "the",
+   "start": 13.058,
+   "end": 13.190999999999999
+  },
+  {
+   "word": "finance",
+   "start": 13.192,
+   "end": 13.68
+  },
+  {
+   "word": "chief",
+   "start": 13.681,
+   "end": 13.947
+  },
+  {
+   "word": "and",
+   "start": 13.947,
+   "end": 14.079999999999998
+  },
+  {
+   "word": "colleagues.",
+   "start": 14.081,
+   "end": 14.836
+  },
+  {
+   "word": "They",
+   "start": 15.454,
+   "end": 15.648000000000001
+  },
+  {
+   "word": "looked",
+   "start": 15.648,
+   "end": 15.842
+  },
+  {
+   "word": "right.",
+   "start": 15.842,
+   "end": 16.385
+  },
+  {
+   "word": "They",
+   "start": 16.464,
+   "end": 16.657999999999998
+  },
+  {
+   "word": "sounded",
+   "start": 16.658,
+   "end": 17.085
+  },
+  {
+   "word": "right.",
+   "start": 17.085,
+   "end": 17.511
+  },
+  {
+   "word": "They",
+   "start": 17.667,
+   "end": 17.822000000000003
+  },
+  {
+   "word": "were",
+   "start": 17.823,
+   "end": 17.977
+  },
+  {
+   "word": "deepfakes.",
+   "start": 17.977,
+   "end": 18.832
+  },
+  {
+   "word": "The",
+   "start": 19.252,
+   "end": 19.424999999999997
+  },
+  {
+   "word": "employee",
+   "start": 19.426,
+   "end": 19.947
+  },
+  {
+   "word": "made",
+   "start": 19.948,
+   "end": 20.252
+  },
+  {
+   "word": "fifteen",
+   "start": 20.252,
+   "end": 20.773
+  },
+  {
+   "word": "transfers.",
+   "start": 20.774,
+   "end": 21.6
+  },
+  {
+   "word": "About",
+   "start": 21.86,
+   "end": 22.208
+  },
+  {
+   "word": "twenty-five",
+   "start": 22.209,
+   "end": 22.816
+  },
+  {
+   "word": "million",
+   "start": 22.816,
+   "end": 23.208
+  },
+  {
+   "word": "US",
+   "start": 23.209,
+   "end": 23.512
+  },
+  {
+   "word": "dollars.",
+   "start": 23.512,
+   "end": 24.252
+  },
+  {
+   "word": "No",
+   "start": 24.908,
+   "end": 25.125
+  },
+  {
+   "word": "system",
+   "start": 25.126,
+   "end": 25.560000000000002
+  },
+  {
+   "word": "was",
+   "start": 25.561,
+   "end": 25.733999999999998
+  },
+  {
+   "word": "hacked.",
+   "start": 25.735,
+   "end": 26.038999999999998
+  },
+  {
+   "word": "It",
+   "start": 26.039,
+   "end": 26.343
+  },
+  {
+   "word": "worked",
+   "start": 26.561,
+   "end": 27.039
+  },
+  {
+   "word": "on",
+   "start": 27.039,
+   "end": 27.211000000000002
+  },
+  {
+   "word": "people,",
+   "start": 27.212,
+   "end": 28.039
+  },
+  {
+   "word": "not",
+   "start": 28.039,
+   "end": 28.298000000000002
+  },
+  {
+   "word": "computers.",
+   "start": 28.299,
+   "end": 29.082
+  },
+  {
+   "word": "Follow",
+   "start": 29.72,
+   "end": 30.052999999999997
+  },
+  {
+   "word": "Bazinga",
+   "start": 30.053,
+   "end": 30.423000000000002
+  },
+  {
+   "word": "Reality",
+   "start": 30.423,
+   "end": 30.904
+  },
+  {
+   "word": "on",
+   "start": 30.905,
+   "end": 31.053
+  },
+  {
+   "word": "Instagram,",
+   "start": 31.053,
+   "end": 31.756
+  },
+  {
+   "word": "and",
+   "start": 31.794,
+   "end": 31.905
+  },
+  {
+   "word": "subscribe",
+   "start": 31.905,
+   "end": 32.349000000000004
+  },
+  {
+   "word": "on",
+   "start": 32.349,
+   "end": 32.459999999999994
+  },
+  {
+   "word": "YouTube",
+   "start": 32.46,
+   "end": 32.83
+  },
+  {
+   "word": "for",
+   "start": 32.831,
+   "end": 32.941
+  },
+  {
+   "word": "the",
+   "start": 32.941,
+   "end": 33.052
+  },
+  {
+   "word": "full",
+   "start": 33.052,
+   "end": 33.201
+  },
+  {
+   "word": "story.",
+   "start": 33.201,
+   "end": 33.83
+  }
+ ]
+}

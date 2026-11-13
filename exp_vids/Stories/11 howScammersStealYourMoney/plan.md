@@ -1,0 +1,297 @@
+# Story 11: How Scammers Steal Your Money (plan + status)
+
+Source: the user's production bible `howScammersStealYourMoney.md` (keep untouched; 5,912 spoken words ≈ 42 min, hook + 8
+chapters, an ETHAN / PINK BRAIN skit per chapter). Template: Story 10 (`Stories/10 …/` + `src/NoSleep/`): `script-beats.md`
+master → `scripts/gen-scripts.py` → `voiceover script.txt`, `skits.txt`, `Story Script.txt`; `review.md`.
+
+## ✅ STORY 11 FILM COMPLETE (2026-11-13, 14:10)
+- **Final film**: `media/videos/How Scammers Steal Your Money - FULL-4K.mp4` — h264 3840×2160, 30 fps, 1807.80 s video / 1807.87 s AAC audio (30:08), 928 MB, −23.8 LUFS integrated, LRA 4.7 LU, true peak −4.0 dBFS. Built by `renders/join-full.sh` (audio in 3 chunks, edges 0 / 19869 / 39541 / 54236; leftovers deleted).
+- **Whole-film check on the FINAL file**: a frame every 3 s (603 frames, 11 sheets) looked at — no black/broken frames, joins continuous, last 2 s fade to black.
+- **Shorts (2026-11-13 afternoon, user: "move ahead")**: scripts `shorts/sN/script.txt` (hooks 81/80/80; Eiffel Tower, Arup deepfake call, Hanes bank CEO; user: "sounds ok"), Andrew HD VO (146–159 wpm, no dropouts), Story 10 pipeline copied to `shorts/scripts/` (build_vo 40 s cap → music → mix −14 LUFS → render.mjs), code `src/ScamShorts/` (s1–s3 + covers.tsx), covers `media/images/shorts/short1–3-8K.png` (drawn, no Flow), `## SHORT 1–3` in Package.md (IG captions 1,929/1,908/1,916). **All 3 Shorts DONE + verified**: `media/videos/shorts/SC-Short1-3-4K.mp4` 2160×3840 30 fps, 38.68 / 37.52 / 38.13 s, −14.5 / −14.2 / −14.2 LUFS, peak −0.8/−0.8/−0.9 dBFS; frames every 3 s looked at on the final files.
+- **Package**: `Package.md` + 5 thumbnails (8K) + 4 community cards — done (see 0a). **Not done**: not committed (commit only when the user asks). Known minor: Part 8's first 1–2 frames show the coral wipe dot starting (continuous, left as is).
+
+## ▶ RESUME HERE (updated 2026-11-13, 01:10) — READ "0 · TONIGHT" FIRST, then the whole block
+
+### 0a · 2026-11-13 day session (user: "finish the whole film, don't stop, one by one")
+- Renders: queue `2 3 4` started 11:21 (Part 4's 01:01 re-render had died at frame 401 → its MP4 predates the join fix, so it is re-rendered too); Part 5 queued to follow automatically.
+- Part 5 registered (`SC-Part5`, 662.286 → 813.553) and checked: stills every 2 s + join (P4 last = P5 first ✓). Fixes: reversed ramp in LaptopSlide (crashed from 764 s); Part 5 images were NOT hard-linked → ALL 43 archive + 10 Flow stills now linked into `public/scam/`; Brain's thought cloud moved off Ethan's head; laptop zoom 2.5@1570 → 2.0@1440 (Ethan's face was half cut + set edge strip); zoom-1.4 keys fx 1240 → 1230; stair laptop x 1660 → 1560 (cut at the edge); bottom chips x 960 → 1200 and "IT LOOKS LIKE PROOF" fades before the pull-out. tsc/eslint clean, check-sfx OK (292 cues).
+- **Parts 2 + 3 re-rendered** (11:38 / 11:54): part02 3840×2160 30 fps audio 154.97 s −24.2 LUFS; part03 163.27 s −23.6 LUFS; frames at all 9 fix points looked at in the MP4s ✓.
+- **Part 6 built + checked** (`part6/ch4b.tsx`, `SC-Part6`, 813.553 → 982.601): stills every 2 s + full-size props; fixes in the check: pop() with -1e9 hangs (spring is stepped frame by frame → use a settled past time), callers framed in their panels, puzzle halves meet, magnifier on the seal, blank slides filled, Brain's card in its hand; `slam` family added to sfx.ts (slam-synth…2). tsc/eslint clean, check-sfx OK (360 cues). Queued after Part 5.
+- **Part 7 built + checked** (`part7/ch5.tsx`, `SC-Part7`, 982.601 → 1150.380): Whitty card (no stage labels — model cut in review), calendar weeks, wrong-number chat (dive), Flow s07 + s08 on the HQ screen only, the app dive (TESTED, backstage typing, frozen, near-win), Hanes case card → Elkhart street (jars, 11 wires $47.1 M, neighbour says no and walks off, CLOSED, 24+ YEARS). tsc/eslint clean, check-sfx OK (419 cues). Queued after Part 6.
+- **Part 8 built + checked** (`part8/ch6.tsx`, `SC-Part8`, 1150.380 → 1318.026): skit 5 (two-dollar fortune), UNDO/SEND, PAGE SIX, getaway→maze, three roads, Western Union 1920 (hi-res linked as western-union-1920-hires.jpg), mule dive (own look: bald + glasses, mustard), gift codes resold, Griffin & Mei card, ledger 4,000+, AT LEAST $75 B, Tether (CEO disputed — chip, no invented quote), Tron/wallets/cash dive, police + two traps, recovery ad (title flips to SAME SCAMMERS — mask idea dropped: it touched the face), FTC 1937 photo. check-sfx OK (484 cues). Queued after Part 7.
+- **Part 9 built + checked** (`part9/ch7.tsx`, `SC-Part9`, 1318.026 → 1474.766): shame (AARP bars on a 100 % scale), iceberg (FTC ≈ $196 B), skit 6 (Agent Cyber Sherlock, handwriting card), 2 a.m. phone, PAGE SEVEN, hoodie → Flow s09, raided scam farms Bamban + Manila-3 (framed), compound dives (prisoners; job ad, passport, LOCKED, report words — no violence drawn), UN Geneva photos + ≥120,000 / ≈100,000, split screen (worker holds a SCRIPT sheet), AI machine, UNODC +600 % with TED 2019 photo, 10 shops, audio-deepfake diagram, McAfee 3 s → 85 %, voicemail, cloned family voice + FEAR lever. Skits 5 + 6: Ethan moved to x 930 (the floor lamp touched his head). check-sfx OK (539 cues). Queued after Part 8.
+- **Part 10 built + checked** (`part10/ch8.tsx`, `SC-Part10`, 1474.766 → 1626.486): HK skyline (framed) → Arup case card → video-conference photo captioned "NOT THE ARUP CALL" (year unknown → no year) → Flow s10 → HK office dive (glitch, 15 transfers / 5 accounts, HK$200 M ≈ US$25 M, checked with head office) → Greig quote card → skit 7 (screen Brain with a tie) → FAKE ×4 → PAGE EIGHT → ledger trail → ≈ $8 M recovered → Interpol HAECHI V → after/before → alarm → decide now (strike-through + Ethan's plan) → three cards. check-sfx OK (594 cues). Queued after Part 9.
+- **Part 11 built + checked** (`part11/ch8b.tsx`, `SC-Part11`, 1626.486 → FILM_END 1807.87 = voice end 1805.87 + 2): rule 1 (who calls, hang up, ten minutes, rotary phone + card back, two 1922 switchboards, every scam ✗), rule 2 dive (equation, teller/pocket/family ✗, gift card/crypto/gold/cash ✗, remote access CLOSE), rule 3 (FBI photo + tip, purple pancake / disco walrus, the clone can't answer, second pair of eyes, Exeter), skit 8 (whiteboard), close (shoe box, 4 levers, 4 steps, human not foolish, strings, PLAYBOOK padlock, Story 07 + 09 posters from public/scam/posters/, rules + SUBSCRIBE), last 2 s fade to black in the picture. `SC-Full` added for the audio. check-sfx OK (659 cues). Queued after Part 10.
+- **Renders verified so far**: part04 159.07 s −24.2 · part05 151.27 s −23.5 · part06 169.03 s −23.1 · part07 167.77 s −24.0 · part08 167.67 s −23.8 LUFS (all 3840×2160, 30 fps, audio); joins 3→4, 4→5, 5→6, 6→7 identical; 7→8: a tiny coral wipe dot shows on Part 8's first 1–2 frames (MatchFill drawn from PART7_END; not re-rendered).
+- **Package ready (before the join)**: 5 thumbnails `media/images/thumbnails/thumb1–5-8K.png` (7680×4320; code `src/Scam/thumbs.tsx`), 4 community cards `media/images/community-post/card1–4.png` (2160×2160), `Package.md` (5 title+thumbnail pairs linted 98–100, description ≈ 4,020 chars, 7 timestamps computed from the VO word times, all 26 archive credits, ai-content: yes, 20 comments + 20 replies, community caption + poll). Claims checked against the voiceover script (fixed: Lustig did NOT sell it twice; Loewenstein = "visceral factors").
+- **Join bug found + fixed (13:20)**: part09's first frame was ~40 % into the crossfade to the shame slide (a slide fading in before the cut exists only in the next part's stack → jump). Same on 9→10 (HK photo). ShameSlide → T.shame+0.5, HkPhoto → T.oneCall+0.5; stills either side of 8/9, 9/10, 10/11 now match. The running Part 10 render was stopped; queue now: 11 (13:21) → 9 → 10 (bsxjynjf7 waiter). Rule for new parts: the first new slide's fade (at − 0.45) must start after PARTn−1_END.
+- **ALL 11 PARTS RENDERED (13:55)**: part09 156.73 s −24.0 · part10 151.73 s −23.7 · part11 181.37 s −24.1 LUFS (new 9/10 with the join fix); joins 8/9, 9/10, 10/11 match in the MP4s. Join started ~13:57 (`renders/join.log`).
+- **Then**: `bash "Stories/11 howScammersStealYourMoney/renders/join-full.sh"` (from exp_vids/; audio in 3 chunks) → whole-film stills check on the final file → thumbnails + Package.md (ai-content: yes).
+
+### 0 · TONIGHT (2026-11-13 ~01:00) — user went to sleep; NOTHING is rendering
+**User feedback on the rendered Parts 2 and 3 (user: "how can you make these mistakes", "don't make these type of mistakes").**
+All fixed in code + checked in stills (full size where it was a prop); **Parts 2 and 3 must be RE-RENDERED** (their MP4s
+are now out of date). Part 4 rendered fine with the current code and stays.
+| # | where (part time) | problem | fix (file) |
+|---|---|---|---|
+| 1 | Part 2 0:15 (abs ~200 s) | Lustig's newspaper = a flat card on his lap, hands clasped in the middle, tie drawn ON TOP of the paper | core `Toon` new optional `holdSpan` (hands grip the item's sides; default 16 = unchanged everywhere else); `Newspaper` (open broadsheet, masthead, fold) held with `holdSpan={74}`, lowered below the chin (`part2/ch1b.tsx`); `cast.tsx`: Lustig/Poisson/Dealer/Hanes draw no tie while `hold` is set |
+| 2 | Part 2 0:15 | "TOWER REPAIRS COST A FORTUNE" card touched the top hat | card scaled 0.8 and moved to (560, 262) — clear of the hat and the PARIS badge |
+| 3 | Part 2 1:27 (abs ~272) | "≈ 70,000 FRANCS (one account)" chip covered the dealers' heads; lowercase looked odd | chip y 400 → 235 (above the hats), text "≈ 70,000 FRANCS · ONE ACCOUNT" |
+| 4 | Part 2 1:31 (abs ~276) | Poisson's paper hung behind/over his head, tie over it | same `Newspaper` + `holdSpan` as #1 |
+| 5 | Part 2 2:31 (abs ~336) | the "IQ" badge sat on the window over the frame bars | IQ moved to the plain wall right of Ethan (1410, 440); the scammer's dashed arrow now hops over it from the right to the bell |
+| 6 | Part 3 2:33 (abs ~493) | "!" drawn on Friend's face | "!" moved beside her (1060, 400) |
+| 7 | Part 3 2:35 | "phew…" text on her hair | speech bubble left of her head (`Speech`, tail to her mouth) |
+| 8 | Part 3 2:37 | "YES ✓" box sitting on her head | speech bubble "Yes, sure!" left of her head |
+| 9 | Part 3 2:37 | the stranger held a blank rectangle | a real clipboard (board, metal clip, paper with lines), tilted in the hand |
+Checked: stills 203/276/335.5/336.5 (Part 2) and 491.5–499 (Part 3) looked at; newspaper + clipboard at full size; tsc + eslint
+clean; check-sfx OK (227 cues). Part 4: `parts/part04-4K.mp4` 3840×2160, 30 fps, audio, 159.07 s, −24.2 LUFS.
+**Lesson (apply to every new part):** before calling a part checked, look at EVERY still for (a) text/chips/bubbles touching a
+head or face, (b) held props: hands at the prop's sides, prop below the chin, nothing (tie, text) drawn over it, (c) badges/icons
+sitting on window frames or other props. Contact sheets are not enough for held props — full size.
+
+**Tomorrow, in order:** 1) re-render Parts 2 and 3: `bash "Stories/11 howScammersStealYourMoney/renders/render-queue.sh" 2 3`
+(from exp_vids/, background) — only when the user says so; 2) finish building Part 5 (below), then 6–11 (no renders until the
+user asks).
+
+**Part 5 status (in progress, NOT registered yet):** `src/Scam/part5/ch3b.tsx` written (661.9 → 813.55, PART5_END =
+mid-pause before "Act two"), uses the new shared `src/Scam/lib/kit.tsx` (HQStage = HQ + slide stack on the wall screen + dives;
+PhotoSlide framed archive photo + credit; FlowSlide with "Illustration · AI image"; Laptop, Stamp, NumberCard). `part4/ch3.tsx`
+now exports `Staircase` (+ optional `hideCallAt`, default off = Part 4 unchanged), `STEP`, `stepTop` so Part 5 opens on Part 4's
+last frame. tsc/eslint clean. NOT done yet: register CH3B in `compositions.tsx`, stills every 2 s + transitions + the join
+still at 661.95, full-size checks (knitting teller, bill stacks, yarn antenna, cash bag, laptop on its stand at the kitchen
+table, picture-in-picture caller). Images placed in Part 5: Flow s04 (teller), s05 (pop-up); archive fbi-hq-dusk, phishing-bank.
+**Cut plan for the rest** (all ≤ 3 min, cuts in pauses): P5 661.9→813.55 · P6 →982.60 (before "To see how the fattening") ·
+P7 →1150.38 (before skit 5) · P8 →1318.03 (before "The second trap is shame") · P9 →1474.77 (before "And then there's one
+video call") · P10 →1626.49 (before "Rule one") · P11 →1805.94 + 2 s fade (FILM_END = voice end + 2, like Story 10).
+
+
+Start a new session with: *"Continue exp_vids Story 11 (Stories/11 howScammersStealYourMoney). Read exp_vids/CLAUDE.md, then
+plan.md "RESUME HERE" and follow it."* Work from `exp_vids/`. One builder only (no parallel agents). Don't stop between parts:
+build part N while part N−1 renders (user, 2026-11-12). 4K renders. Voice, look sheet, hook: all approved — no approval stops.
+
+### 1 · Where things stand
+| part | span (s) | content | code | status |
+|---|---|---|---|---|
+| 1 | 0 → 185.0 | hook + turn + Ch 1 to "…parts of being human." | `src/Scam/hook.tsx`, `part1/ch1.tsx` | **DONE** `media/videos/parts/part01-4K.mp4` (v2: user fixes) 3840×2160, 185.0 s, −23.6 LUFS |
+| 2 | 185.0 → 339.96 | Lustig, Paris 1925 (easel photos) + skit 1 + kitchen alarm bell | `part2/ch1b.tsx`, `lib/paris.tsx` | **FIXED 2026-11-13 (see §0) → RE-RENDER** (old `parts/part02-4K.mp4` outdated) |
+| 3 | 339.96 → 503.22 | Ch 2: the call, Loewenstein (head room), Cowles call chain, Dolinski & Nawrat | `part3/ch2.tsx`, `lib/callchain.tsx` | **FIXED 2026-11-13 (see §0) → RE-RENDER** (old `parts/part03-4K.mp4` outdated) |
+| 4 | 503.22 → 661.9 | shoe box, dusk hand-over, skit 2, panic burns out, Ch 3 to step 2 (staircase) | `part4/ch3.tsx` | rendered 159.07 s / −24.2 LUFS, then the join 3→4 showed the shoe box already 30 % in on frame 1 → fixed (crossfade starts after A0) → **re-rendering** (queue.log) |
+| 5 | 661.9 → 813.55 | Ch 3 step 3 (inside job, teller, inoculation, FBI warning), skit 3 (707.2), Ch 4 "Fake the proof" (743.2) to the edited bank page | `part5/ch3b.tsx` | checked 2026-11-13 (§0a) → **queued** |
+| 6 | ~820 → ~985 | Ch 4 rest (Phantom Hacker…), skit 4 (901.8), Ch 5 "Fatten the pig" (938.2) open | `part6/ch4b.tsx` | checked 2026-11-13 → **queued** |
+| 7 | ~985 → ~1150 | Ch 5 (pig butchering, Shan Hanes / Elkhart) | `part7/ch5.tsx` | checked 2026-11-13 → **queued** |
+| 8 | ~1150 → ~1300 | skit 5 (1150.7), Ch 6 "Move the money" (1184.7) | `part8/ch6.tsx` | checked 2026-11-13 → **queued** |
+| 9 | ~1300 → ~1534 | Ch 6 end, skit 6 (1345.1), Ch 7 "The factory behind the phone" (1374.6: compounds, Arup deepfake) | `part9/ch7.tsx` | checked 2026-11-13 → **queued** |
+| 10 | ~1534 → ~1680 | skit 7 (1534.0), Ch 8 "Three rules" (1573.8) | `part10/ch8.tsx` | checked 2026-11-13 → **queued** |
+| 11 | ~1680 → 1805.87 | Ch 8 end, skit 8 (1736.5), ending | `part11/ch8b.tsx` | checked 2026-11-13 → **queued** (2 s fade in the picture) |
+
+Exact cut = the middle of the pause between two sentences: `export const PARTn_END = (endOf("last words", A0) + at("next words", A0)) / 2;`
+(see the end of each part file). Check the queue: `renders/queue.log`; each render `renders/partNN.log`. If a render was
+killed, delete the `media/videos/parts/parts/partNN*` leftovers and re-run it.
+
+### 2 · How a part is built (copy part4/ch3.tsx as the template)
+- `const A0 = PREV_PART_END; const T = { name: at("spoken words", A0), …, end: endOf("…", A0) }` — every beat on a word
+  (`src/Scam/lib/words.ts`; voice timings `src/Scam/lib/voiceover.json` = the story's `voiceover.json`, hard link).
+- Scenes = `SceneDef[] { from, to, C }` exported as `CHn_SCENES`, cues as `CHn_SFX`; register both + `part("SC-PartN", …)` in
+  `src/Scam/compositions.tsx` (Root.tsx already maps `SC_COMPS`).
+- **Seamless joins:** the first frame of part N must equal the last frame of part N−1 — reuse/export the previous view
+  (e.g. Part 4 draws Part 3's `GapSlide` under its first slide; Part 5 must start on Part 4's staircase `Staircase call`
+  at full screen). Check a still at PREV_END + 0.05 s.
+- **Sets** (all in `src/Scam/lib/`): `hq.tsx` HQ = Trump's desk + PLAYBOOK `Binder` (tab n lights) + the big wall `SCREEN`
+  (slides are drawn in 1920 × 1080 design space, scaled onto it); `sets.tsx` Flat (sofa/kitchen table; `dusk`), HeadRoom
+  (levers TRUST FEAR HURRY GREED KINDNESS + small screen at 664,212 592×256), BankBranch, DuskStreet (`noCar`), SmallTown
+  (Kansas: HEARTLAND BANK), Compound, HKOffice (2×2 video grid, `glitch`), HostOffice, Paris1925; `paris.tsx`;
+  `callchain.tsx`. Cast `cast.tsx` (Ethan, Cowles, Hanes, Neighbour, Employee, Teller, Caller n, Worker n, Guard, Friend,
+  Dealer n, Lustig, Poisson, `NameTag`, `Headset`), `PinkBrain.tsx`, host `host.tsx` (`HostLive`, mouth from the VO).
+- **Transitions** (`transitions.tsx`): `ScreenThrough` (dive into / out of the HQ screen; inner = the full-frame slide),
+  `HeadDive` (into a head → HeadRoom), `MatchFill` (coral/sepia wipe: `fill` then `mode="reveal"`). Pattern for slide runs:
+  `DIVES = [{in, out}]` + `ScreenThrough` (see part1 `SceneB`, part4 `SceneC`). Camera = `SafeShot` keys `[t, zoom, fx, fy]`.
+- **Sets without bleed** (Flat, HeadRoom, DuskStreet — 1920 wide): keep fx ≤ 1920 − 960/zoom and fy ≤ 1080 − 540/zoom
+  (a pale strip showed in Part 2's kitchen at fx 1340 / z 1.35 — fixed to 1200).
+- Labels: `Chip`, `Txt` (no `opacity` prop — wrap in `<g opacity>`), `EraBadge` (chapter pill, e.g. "PAGE FOUR · FAKE THE
+  PROOF"). Pop-ins use the damped `pop` from `part1/ch1.tsx` (no wobble — user: "texts are shaking"); `Svg` has
+  textRendering=geometricPrecision.
+
+### 3 · User rules for this film (2026-11-12/13)
+- **Trump in many scenes, not all**: he presents at HQ (desk/screen) and beside framed archive photos; story scenes, skits,
+  head rooms and slide runs play full screen without him.
+- **Archive photos never full screen**: framed (HQ screen with Trump, easel, wall frame, `ArchiveFrame` in part3) + name plate
+  + credit from `media/archival-credits.json`. Flow stills: captioned "Illustration · AI image".
+- **Use ALL the archive + Flow images** (list in §5). No "?" glyphs on characters/props; no text cut at a prop's edge; no
+  invented labels (e.g. the 14 fraud types are numbered cards, not made-up names). Transitions ~1.2–1.6 s (not fast).
+- Characters never mouth-talk (skits are voiced, no mouths); the Brain is the user's Pink Brain.
+
+### 4 · Quality gate per part (mandatory, in this order)
+1. `npx tsc --noEmit -p .` (ignore the old TrickBrain3 error) · `npx eslint src/Scam` · `npx tsx src/Scam/check-sfx.tsx` (must
+   say OK; a sound used twice needs a 3+ family — `phone-buzz`, `notification`, `heartbeat` are already used once each).
+2. Stills: `npx remotion bundle src/Scam/part1/entry.tsx --out-dir=<scratch>/b`, then
+   `SCALE=0.35 OFFSET=<part start> node scripts/stills.cjs <scratch>/b SC-PartN <dir> t1 t2 …` (absolute seconds; a frame every
+   2 s + every transition); tile 12 per sheet with `python -I -X utf8 "Stories/11 howScammersStealYourMoney/scripts/tile-stills.py" <dir>` (writes sheetNN.png) and LOOK at every sheet. Then full size (SCALE 0.5)
+   for every new prop/pose. Fix → re-check the changed shots. Misses found so far: hats/ties not following a seated body
+   (fixed in cast `bodyDy`), accessories not fading, overlapping chips, crowded characters, tiny text, set edge showing.
+3. Render: `bash "Stories/11 howScammersStealYourMoney/renders/render-queue.sh" N` (from exp_vids/, background).
+4. After render: `ffprobe` (3840×2160, 30 fps, audio, length = span) + `ebur128` (≈ −24 … −23 LUFS). Log the numbers here.
+5. When all 11 are done: join (pattern `Stories/10 …/media/videos/join-full.sh`; full audio in ~10-min chunks; 2 s fade at
+   the end), whole-film stills check on the final file, then thumbnails + Package.md (`ai-content: yes`) + Shorts on request.
+
+### 5 · Images (user: "use all the archive and Google Flow images")
+**User, 2026-11-13: "lets use what we have or we can generate some video as well from flow if needed".** No more downloads —
+build with the 41 archive + 10 Flow images on disk. Where a beat really needs it, short Flow VIDEO clips are allowed for
+this story (exception to the channel's 2026-10-24 "no AI video" rule): write the prompts into prompts.txt ("Video:" lines,
+16:9, 8 s, generic people only), tell the user, and build the part with the still in place so the clip can drop in later
+(framed like the stills, captioned "Illustration · AI video"). Package then keeps ai-content: yes.
+Hard-link each into `public/scam/archival/` or `public/scam/flow/` before use (`ln -f`).
+- Used: archival exeter-plaza, fbi-hq-2024, paris-expo-1925-night, lustig-1931, eiffel-1925-night, lustig-1935,
+  lustig-counterfeit-10, alcatraz-1934, ftc-building, cia-hq-aerial, ssn-card-modern (11/41) · Flow s01 shoebox, s02 suite,
+  s03 phone (3/10).
+- Planned: Part 5 — Flow s04 bank counter (teller), fbi-hq-dusk (FBI warning), s05 laptop warning + phishing-bank (Ch 4);
+  Part 6 — s06 gift cards, secret-service-counterfeit-tools / western-union-1920 if a beat fits; Part 7 — s07 bedside chat,
+  s08 trading app (+ Elkhart photos if the user downloads them); Part 8 — bitcoin ATM if downloaded, ftc-apex-1937;
+  Part 9 — s09 compound, bamban + manila scam farms, un-geneva / -council (OHCHR figure), hk-skyline-night, s10 deepfake call,
+  video-conference, deepfake-ted2019, audio-deepfake-detection; Parts 10–11 — rotary-phone, switchboard-1922 / -woman (call
+  back on a number you know), fbi-hq-dusk. Lustig/Paris extras (rain, rue Richer, bookshop, expo overview / invalides,
+  vienna-1925, eiffel-1888 / lightning-1902, alcatraz ship / map, lustig mugshot / full / death cert) → Shorts, thumbnails or
+  community cards if they don't fit the film.
+- Missing (rate-limited): links in `media/archival-links.md`. The user offered to download the critical ones (Elkhart,
+  KK Park, Shwe Kokko, bitcoin ATM, IC3 seal) — check `media/images/archival/` for new files, then run
+  `python -I -X utf8 scripts/fetch-archival.py "<story folder>"` to record their credits.
+
+## (older) ▶ RESUME HERE — STATUS 2026-11-12 (late night): VO DONE, HOOK SAMPLE 720p WAITING FOR THE USER
+- VO: `media/audio/voiceover.wav` 30.10 min, 4,878 words, narrator 161 wpm overall (seg0 158, seg1 166, seg2 165, seg3 176,
+  seg4 151, seg5 155, seg6 159, seg7 160, seg8 182 — seg3 + seg8 run fast; voices stay at 1×, so only a script trim would
+  slow them). Dropout check clean on all 17 parts. seg6 dropped sentence-final words 3× → two lines rephrased (facts
+  unchanged): "…one video call that cost a company about twenty-five million dollars of its own money." and "The truth only
+  came out later, when the employee checked with the company's head office about it." One zero-length "a" (688.4 s, "have a
+  name") is inside continuous speech (−21 dB), not a dropout. Hard links: `public/audio/scam-voice.wav`,
+  `src/Scam/lib/voiceover.json` (→ story `voiceover.json`).
+- Code: helpers copied from src/NoSleep into `src/Scam/lib/` (view, transitions, ui, bits, host, places) + `src/Scam/sfx.ts`
+  (`rotate11`). Hook = `src/Scam/hook.tsx` (0 → "…for a living.", 14.08 s; one continuous scene in Ethan's flat: sofa +
+  buzzing phone + "$50,000?" → wall TV switches on (Flow s01-shoebox, hard-linked `public/scam/flow/`) → ScreenThrough into
+  the photo, "5 HOURS" → handwritten question → pull back out, TV shows Cowles' case card, Trump points). Sample entry
+  `src/Scam/sample.tsx` (SC-Hook). tsc + eslint clean.
+- Hook sample v2 (user: "transitions little fast", "texts are shaking", "at least 30 s"): glide 1.75 s / dive 1.6 s / pull-out
+  1.4 s; Svg textRendering=geometricPrecision + well-damped pops (no wobble); runs to "…something stranger." (36.5 s): TV
+  shows FBI HQ photo (fbi-hq-2024, CC BY 2.0 ajay_suresh, framed on the TV, Trump beside it) + bar to $20.9 B + RECORD, then
+  globe + $442 B (GASA 2025 estimate), then back to Ethan: thought cloud CARELESS PEOPLE ONLY, crossed out. File
+  `media/videos/hook-720p.mp4` 1280×720, 30 fps, 36.52 s, −24.7 LUFS, SFX under the voice. Waiting for the user.
+- Archival: 41 of 92 downloaded (Wikimedia rate-limited; user: "41 is good"). Remaining links in `media/archival-links.md`.
+- Archival (user, 2026-11-12: "get at least 50–100 media"; copyrighted news photos OK per user, kept short + credited):
+  `scripts/fetch-archival.py` now lists ~90 Commons items (Lustig, Paris 1925, Alcatraz, agencies, gift cards, crypto ATMs,
+  Elkhart KS, scam compounds Myanmar/Cambodia/Philippines, Hong Kong, deepfake) + 7 videos → `media/videos/archival/`.
+  Credits from each file page → `media/archival-credits.json`.
+
+## (older) STATUS 2026-11-12 (later): SCRIPT OK'D, LOOK SHEET READY, FLOW PROMPTS WRITTEN
+- User: "story look good" (script approved). User gave `refImg/Brain.png` → new Pink Brain in that style:
+  `src/Scam/lib/PinkBrain.tsx` (cauliflower lobes, dark-magenta folds, white sticker rim via feMorphology filter, big oval
+  eyes, moods neutral/happy/worried/scared/wince/shock/smug/panic, glasses, lab coat, sweat; `pinkHandAt()` for props).
+- Look sheet in `media/images/preview/`: `brain-sheet.png`, `cast-sheet.png`, `close-up.png`, `set-1…9.png`
+  (code `src/Scam/castSheet.tsx` comps SC-Cast / SC-Close / SC-Sets, `src/Scam/brainSheet.tsx`; cast `src/Scam/lib/cast.tsx`,
+  sets `src/Scam/lib/sets.tsx`). Ethan new look: sky-blue shirt, curly black hair, oval face, sand trousers.
+- `prompts.txt`: 15 Flow scenes, all 16:9 — 1–10 film stills (shoe box, 1925 hotel suite, ringing phone, bank counter,
+  red-warning laptop, gift cards, 2 AM chat, trading app, compound, deepfake call), 11–15 long-form thumbnails following the
+  bible's thumbnail research (photoreal face / phone screen, warm skin vs cyan glow on near-black, left 40 % empty for a
+  2–3 word label). Shorts covers (9:16) later.
+- 2026-11-12: user fixes → seated pose (chair/table at Toon seat + elbow height), beard follows the head shape (core
+  `beardPath`); **look sheet OK'd** ("its good"). Flow extension loaded: `node tools/flow-load.mjs "<story>" --to
+  media/images/flow` (15 scenes, 16:9) → downloads land in `media/images/flow/`. After the batch: check + Gemini-mark clean,
+  delete originals, `node tools/flow-load.mjs --reset`, rename prompts.txt → prompts-film-thumbs-done.txt.
+- 2026-11-12: **Flow images DONE + cleaned** → `media/images/flow/` (s01-shoebox … s10-deepfake-call, thumb1-shock-man,
+  thumb2-shoebox-handover, thumb3-incoming-call, thumb4-deepfake-woman, thumb5-banker; 2752×1536 JPG). The helper server
+  didn't move them; moved by hand from Downloads (folder removed). Gemini mark removed with `tools/gemini-dewm.py --flow`
+  (new preset: 48 px star, 89 px margin, alpha 0.34 + interior/ring matching for JPEG; corner crops of all 15 checked),
+  watermarked originals deleted, extension reset + `story_data.js` restored, `prompts.txt` → `prompts-film-thumbs-done.txt`.
+  Note: thumb2 (hand-over) shows a taped box, no cash visible; s06 gift-card counter keeps a faint trace of the mark at 2×.
+- 2026-11-12: user: "andrew-hd always" (saved in memory + root CLAUDE.md: never ask the narrator voice again). Skits =
+  Story 10 cast (Ethan Brian HD, Brain Davis HD +8%). VO building: `python -X utf8 scripts/build-vo.py` (log
+  `media/audio-build.log`) → `media/audio/voiceover.wav` + `voiceover.json` + `voiceover.srt`.
+- Archive photos (`scripts/fetch-archival.py` → `media/images/archival/`, credits `media/archival-credits.json`):
+  lustig-1931 (US DOJ ID photo, PD; use the front-facing left half for PersonIntro), eiffel-1925-night (Rijksmuseum CC0,
+  1925 postcard), alcatraz-1934 (NARA aerial, PD).
+- 2026-11-12 night: seg1 lost words 3× ("…the alarm.", "…the back window.") → both lines rephrased in script-beats.md, scripts
+  regenerated, `build-vo.py --redo seg1` running (background). At hand-off seg0–seg4 done, seg5 re-recording; seg6–8 + skits
+  1–8 still to come. **On resume: check `media/audio-build.log`**. If `media/audio/voiceover.wav` is missing, just re-run
+  `python -X utf8 scripts/build-vo.py` from the story folder (it re-uses finished parts). If a part fails 3×, rephrase the
+  named line in script-beats.md → `python -I -X utf8 scripts/gen-scripts.py .` → `build-vo.py --redo segN`.
+- NEXT: check VO (wpm 140–160, dropouts, words around joins) → hard-link into public/ → `src/Scam/` voice.ts + words.ts →
+  hook sample 720p for the user. Then build-vo.py → hook sample (720p) → parts.
+
+## (older) STATUS 2026-11-12: STORY REVIEW DONE
+- `review.md` written (bible 58 → v1 88.6; hook 40 → 86 STRONG). Master `script-beats.md` → `scripts/gen-scripts.py` →
+  `voiceover script.txt` (4,422 words, 232 lines), `skits.txt` (8 skits, 469 words), `Story Script.txt`. Estimate ≈ 33.4 min.
+- Decided: FBI figures updated to the 2025 IC3 report; Ethan + Pink Brain names kept from the bible (new Ethan look).
+- **Waiting for**: the user's OK on the full script + voice choice (narrator; skit voices for Ethan / Pink Brain).
+- Then: `scripts/build-vo.py` (copy Story 10's, dropout check, 140–160 wpm) → look sheet (Ethan, Pink Brain, Lustig, Poisson,
+  Cowles, Hanes, Arup employee, scammers, teller, host; sets: Trump's office + PLAYBOOK, Ethan's flat, 1925 Paris hotel, bank
+  branch, compound) → user OK → hook sample.
+
+## (older) ⏸ STOPPED 2026-11-11 (user: usage limit, "stop")
+Done so far: read the bible, voice file, yt-script rules; fact check by web search (results below). **Nothing written yet**:
+no hooks scored, no `review.md`, no `script-beats.md`, no voiceover.
+
+Next steps, in order:
+1. Hooks: bible hook + 5 new ones → `python -I -X utf8 tools/yt-skills/yt-script/hookscore.py hooks.txt`; target 80–90, natural.
+2. Finish the open fact checks (list below), then write `script-beats.md` (one beat per line + ON SCREEN notes; fix the facts
+   below; plain spoken words; fix the stray "八" in Ch 2 and the "eventhough" / "extraordinary.Because" typos).
+3. `review.md` (before/after score table, hooks, fact fixes, sources) → generate the VO scripts.
+4. **Show the full VO script and wait for the user's OK**, and ask which voice (Andrew HD usual) → then the normal pipeline
+   (VO → look sheet OK → hook sample → parts → …).
+
+## Fact check so far (web search 2026-11-11; secondary sources unless noted)
+**Confirmed**
+- FBI IC3 2024 report: 859,532 complaints, $16.6 B (+33 %), investment fraud $6.57 B, BEC $2.77 B (21,442 complaints), tech
+  support $1.46 B. **A newer 2025 report exists (April 2026): 1,008,597 complaints, $20.877 B, investment $8.6 B, crypto
+  $11.4 B, AI-related ≈ $893 M** → decide: update the script to the 2025 figures (more current) or say "in 2024".
+- GASA Global State of Scams 2025: 46,000 adults, 42 markets, 57 % met a scam, 23 % lost money, $442 B (an estimate).
+- Phantom Hacker: IC3 PSA dated 29 Sept 2023 (three phases: tech support → financial institution → government); FBI San
+  Francisco advisory ≈ 3 Oct 2023; Robert Tripp quote "The criminals are using the victims' own attentiveness against them"
+  (from news reprints). Almost half the victims were over 60 (66 % of losses).
+- Arup: Jan 2024, Hong Kong, 15 transfers, HK$200 M (≈ US$25 M), five accounts, deepfake CFO + colleagues on a video call,
+  found out on contacting head office. Rob Greig (WEF interview): "technology-enhanced social engineering", no systems
+  compromised. Reports differ on the employee's gender → say "the employee".
+- Shan Hanes: 11 wires May–July 2023, $47.1 M, 293 months (Aug 19 2024), also took from a local church, an investment club
+  and his daughter's college savings; bank closed 28 July 2023; FBI recovered ≈ $8 M (reports say $8.3 M, from a Tether
+  account), court ordered it shared among shareholders.
+- Griffin & Mei (UT Austin): at least $75.3 B moved to exchanges, Jan 2020–Feb 2024; addresses from **more than 4,000
+  victims** (bible says "4,200+ addresses" → reword).
+- Stajano & Wilson 2011 CACM 54(3): seven principles, scams recreated for the BBC show *The Real Hustle* (Wilson is the
+  show's presenter/writer, not "a researcher").
+- Whitty 2013 BJC 53(4): 20 interviewees, grooming before any money request, near-win, re-victimisation.
+- Modic & Lea 2013: four factors (authority, social influence, self-control, need for consistency); 14 scenarios (study 1),
+  9 scenarios / last three years (study 2); most participants had found a scam plausible at some level.
+- McAfee 2023: three seconds of audio gave an 85 % voice match in one test (McAfee's own benchmark) → attribute to McAfee.
+- UNODC Oct 2024 report: 600 % rise in deepfake mentions on monitored Telegram channels, Feb–June 2024 (one outlet says July).
+- Lustig (Wikipedia only; Smithsonian 403): 1925, newspaper article, forger, "Deputy Director-General, Ministry of Posts and
+  Telegraphs", expensive hotel, André Poisson (insecure, wanted into the top business circle), posed as an underpaid corrupt
+  official → bribe, ≈ 70,000 francs, fled to Austria, Poisson too ashamed to report, arrested 10 May 1935, escaped 1 Sept
+  1935, recaptured in Pittsburgh, 20 years, Alcatraz, died 11 March 1947.
+- Cowles (Deseret + ABC7, The Cut blocked): 31 Oct 2023; Amazon ("$8,000 of MacBooks and iPads") → FTC ("badge number") →
+  CIA; knew her address, last four SSN digits, "knew about my son"; warrants in Maryland and Texas; car near the Mexican
+  border "with blood and drugs in the trunk"; "don't tell anyone"; $50,000 cash in a shoe box through the back window of a
+  car outside her home.
+
+**Wrong in the bible → fix**
+- Cowles "forty-eight hours" → **about five hours on the phone, one day**. "Nine bank accounts, four credit cards" →
+  **22 bank accounts, nine vehicles, four properties**. "Laptops" → MacBooks and iPads. "Passenger window of an SUV" → back
+  window of a car. Not confirmed: hundred-dollar bills, taped box, white Mercedes SUV, son's age (2), "watching her house",
+  "phone and home bugged", spoofed caller ID → cut or re-check against The Cut.
+- 200,000 trafficked = **UN Human Rights Office (OHCHR), Aug 2023**: at least 120,000 in Myanmar + ≈ 100,000 in Cambodia
+  "may be held", not UNODC 2025.
+- 600 % deepfake figure = UNODC's **October 2024** report (not "Inflection Point 2025").
+- Whitty: "seven-stage" not confirmed (her 2015 paper names five stages) → say "stages"; "rewires dopamine and oxytocin
+  circuits" is not from the paper → cut.
+- Modic & Lea "74 % / 30 % / 33 %" → **not found** in any source; a related 2011 figure is 12.8 % responded, < 1 % lost →
+  cut the percentages unless the full paper confirms them. n = 284 vs 250 differs between sources.
+- Lea 2009 "heaviest losses to engineers, doctors, executives" and "illusion of invulnerability" → not found; the report
+  says no decision-error trait separated victims from non-victims, and victims often hid it → reword.
+- Lustig: second sale **failed** (police were told, he fled to the US); escape with a rope (not bedsheets); not in the
+  source: May, six dealers, Hôtel de Crillon, 7,000 tons, tower tour, the wife, suitcase, train to Vienna, agent Rubano.
+- "Age 30–49 lose the most to pig butchering" → 2023 only: 30–49 filed the **most complaints**; over-60s lose the most money
+  (2024: $2.84 B) → reword.
+- Overclaims to cut: "seventy years of research prove the smarter you are…", "Loewenstein proved maternal fear…", "every
+  person on the call was a hologram", "one hundred percent", "ninety-nine percent of every scam", "most profitable crime in
+  history". The end card calls Story 07 a "forty-one-minute documentary" (it is 37:01).
+
+**Still to check**
+Griffin & Mei 84 % Tether figure; Hanes asking a neighbour for $12 M; 3-second silence = predictive dialer; gift-card resale
+"70–80 cents"; Tether freeze function + Operation HAECHI; "most victims never report" (find the FTC/AARP figure); Loewenstein
+1996 wording; fear-then-relief (Dolinski & Nawrat 1998, not cited in the bible); IC3 2025 tech-support figure; Cowles details
+against The Cut / NPR; Lustig details against Smithsonian.

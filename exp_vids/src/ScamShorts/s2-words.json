@@ -1,0 +1,505 @@
+{
+"duration": 37.523,
+"lineStarts": [
+0,
+21,
+40,
+49,
+59,
+69
+],
+"words": [
+{
+"i": 0,
+"word": "Your",
+"start": 0.177,
+"end": 0.362
+},
+{
+"i": 1,
+"word": "finance",
+"start": 0.362,
+"end": 0.732
+},
+{
+"i": 2,
+"word": "chief",
+"start": 0.733,
+"end": 0.992
+},
+{
+"i": 3,
+"word": "is",
+"start": 0.992,
+"end": 1.103
+},
+{
+"i": 4,
+"word": "on",
+"start": 1.103,
+"end": 1.251
+},
+{
+"i": 5,
+"word": "video.",
+"start": 1.251,
+"end": 1.917
+},
+{
+"i": 6,
+"word": "You'd",
+"start": 1.955,
+"end": 2.177
+},
+{
+"i": 7,
+"word": "never",
+"start": 2.177,
+"end": 2.398
+},
+{
+"i": 8,
+"word": "doubt",
+"start": 2.399,
+"end": 2.622
+},
+{
+"i": 9,
+"word": "him.",
+"start": 2.622,
+"end": 3.103
+},
+{
+"i": 10,
+"word": "But",
+"start": 3.103,
+"end": 3.324
+},
+{
+"i": 11,
+"word": "he's",
+"start": 3.324,
+"end": 3.436
+},
+{
+"i": 12,
+"word": "fake,",
+"start": 3.437,
+"end": 4.029
+},
+{
+"i": 13,
+"word": "and",
+"start": 4.103,
+"end": 4.214
+},
+{
+"i": 14,
+"word": "you",
+"start": 4.214,
+"end": 4.325
+},
+{
+"i": 15,
+"word": "just",
+"start": 4.325,
+"end": 4.51
+},
+{
+"i": 16,
+"word": "lost",
+"start": 4.511,
+"end": 4.733
+},
+{
+"i": 17,
+"word": "twenty-five",
+"start": 4.733,
+"end": 5.399
+},
+{
+"i": 18,
+"word": "million",
+"start": 5.4,
+"end": 5.844
+},
+{
+"i": 19,
+"word": "dollars.",
+"start": 5.844,
+"end": 6.51
+},
+{
+"i": 20,
+"word": "How?",
+"start": 6.946,
+"end": 7.501
+},
+{
+"i": 21,
+"word": "In",
+"start": 8.286,
+"end": 8.463
+},
+{
+"i": 22,
+"word": "January 2024,",
+"start": 8.464,
+"end": 10.241
+},
+{
+"i": 23,
+"word": "an",
+"start": 10.242,
+"end": 10.464
+},
+{
+"i": 24,
+"word": "employee",
+"start": 10.464,
+"end": 11.086
+},
+{
+"i": 25,
+"word": "at",
+"start": 11.086,
+"end": 11.218
+},
+{
+"i": 26,
+"word": "Arup's",
+"start": 11.218,
+"end": 11.619
+},
+{
+"i": 27,
+"word": "Hong",
+"start": 11.619,
+"end": 11.884
+},
+{
+"i": 28,
+"word": "Kong",
+"start": 11.885,
+"end": 12.152
+},
+{
+"i": 29,
+"word": "office",
+"start": 12.153,
+"end": 12.553
+},
+{
+"i": 30,
+"word": "joined",
+"start": 12.553,
+"end": 12.864
+},
+{
+"i": 31,
+"word": "a",
+"start": 12.864,
+"end": 12.908
+},
+{
+"i": 32,
+"word": "video",
+"start": 12.908,
+"end": 13.308
+},
+{
+"i": 33,
+"word": "call",
+"start": 13.308,
+"end": 13.574
+},
+{
+"i": 34,
+"word": "with",
+"start": 13.575,
+"end": 13.708
+},
+{
+"i": 35,
+"word": "the",
+"start": 13.708,
+"end": 13.841
+},
+{
+"i": 36,
+"word": "finance",
+"start": 13.842,
+"end": 14.33
+},
+{
+"i": 37,
+"word": "chief",
+"start": 14.331,
+"end": 14.597
+},
+{
+"i": 38,
+"word": "and",
+"start": 14.597,
+"end": 14.73
+},
+{
+"i": 39,
+"word": "colleagues.",
+"start": 14.731,
+"end": 15.486
+},
+{
+"i": 40,
+"word": "They",
+"start": 16.354,
+"end": 16.548
+},
+{
+"i": 41,
+"word": "looked",
+"start": 16.548,
+"end": 16.742
+},
+{
+"i": 42,
+"word": "right.",
+"start": 16.742,
+"end": 17.285
+},
+{
+"i": 43,
+"word": "They",
+"start": 17.364,
+"end": 17.558
+},
+{
+"i": 44,
+"word": "sounded",
+"start": 17.558,
+"end": 17.985
+},
+{
+"i": 45,
+"word": "right.",
+"start": 17.985,
+"end": 18.411
+},
+{
+"i": 46,
+"word": "They",
+"start": 18.567,
+"end": 18.722
+},
+{
+"i": 47,
+"word": "were",
+"start": 18.723,
+"end": 18.877
+},
+{
+"i": 48,
+"word": "deepfakes.",
+"start": 18.877,
+"end": 19.732
+},
+{
+"i": 49,
+"word": "The",
+"start": 20.402,
+"end": 20.575
+},
+{
+"i": 50,
+"word": "employee",
+"start": 20.576,
+"end": 21.097
+},
+{
+"i": 51,
+"word": "made",
+"start": 21.098,
+"end": 21.402
+},
+{
+"i": 52,
+"word": "fifteen",
+"start": 21.402,
+"end": 21.923
+},
+{
+"i": 53,
+"word": "transfers.",
+"start": 21.924,
+"end": 22.75
+},
+{
+"i": 54,
+"word": "About",
+"start": 23.01,
+"end": 23.358
+},
+{
+"i": 55,
+"word": "twenty-five",
+"start": 23.359,
+"end": 23.966
+},
+{
+"i": 56,
+"word": "million",
+"start": 23.966,
+"end": 24.358
+},
+{
+"i": 57,
+"word": "US",
+"start": 24.359,
+"end": 24.662
+},
+{
+"i": 58,
+"word": "dollars.",
+"start": 24.662,
+"end": 25.402
+},
+{
+"i": 59,
+"word": "No",
+"start": 26.308,
+"end": 26.525
+},
+{
+"i": 60,
+"word": "system",
+"start": 26.526,
+"end": 26.96
+},
+{
+"i": 61,
+"word": "was",
+"start": 26.961,
+"end": 27.134
+},
+{
+"i": 62,
+"word": "hacked.",
+"start": 27.135,
+"end": 27.439
+},
+{
+"i": 63,
+"word": "It",
+"start": 27.439,
+"end": 27.743
+},
+{
+"i": 64,
+"word": "worked",
+"start": 27.961,
+"end": 28.439
+},
+{
+"i": 65,
+"word": "on",
+"start": 28.439,
+"end": 28.611
+},
+{
+"i": 66,
+"word": "people,",
+"start": 28.612,
+"end": 29.439
+},
+{
+"i": 67,
+"word": "not",
+"start": 29.439,
+"end": 29.698
+},
+{
+"i": 68,
+"word": "computers.",
+"start": 29.699,
+"end": 30.482
+},
+{
+"i": 69,
+"word": "Follow",
+"start": 31.52,
+"end": 31.853
+},
+{
+"i": 70,
+"word": "Bazinga",
+"start": 31.853,
+"end": 32.223
+},
+{
+"i": 71,
+"word": "Reality",
+"start": 32.223,
+"end": 32.704
+},
+{
+"i": 72,
+"word": "on",
+"start": 32.705,
+"end": 32.853
+},
+{
+"i": 73,
+"word": "Instagram,",
+"start": 32.853,
+"end": 33.556
+},
+{
+"i": 74,
+"word": "and",
+"start": 33.594,
+"end": 33.705
+},
+{
+"i": 75,
+"word": "subscribe",
+"start": 33.705,
+"end": 34.149
+},
+{
+"i": 76,
+"word": "on",
+"start": 34.149,
+"end": 34.26
+},
+{
+"i": 77,
+"word": "YouTube",
+"start": 34.26,
+"end": 34.63
+},
+{
+"i": 78,
+"word": "for",
+"start": 34.631,
+"end": 34.741
+},
+{
+"i": 79,
+"word": "the",
+"start": 34.741,
+"end": 34.852
+},
+{
+"i": 80,
+"word": "full",
+"start": 34.852,
+"end": 35.001
+},
+{
+"i": 81,
+"word": "story.",
+"start": 35.001,
+"end": 35.63
+}
+]
+}

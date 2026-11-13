@@ -1,0 +1,275 @@
+[tense curiosity] You'd never lose fifty thousand dollars to a phone call.
+[quiet intensity] A money columnist did. In five hours.
+[tense curiosity] So how do scammers actually steal your money?
+
+[thoughtful reflection] Her name is Charlotte Cowles, and she writes financial advice for a living.
+[calm wonder] And she's not rare. In 2025, Americans reported losing almost twenty-one billion dollars to online crime. A record.
+[thoughtful reflection] Around the world, one big survey put the cost of scams at four hundred and forty-two billion dollars in a single year.
+[wry humor] We like to think only careless people fall for this. The research says something stranger.
+[quiet intensity] Scammers don't hack your computer first. They hack the way your brain makes decisions.
+[warm encouragement] So we're going to open their playbook, page by page. From the first ring of the phone to the moment your money disappears.
+[calm wonder] And at the end, three simple rules that close the book on almost every page in it.
+
+[thoughtful reflection] When we hear that someone wired their savings to a stranger, our brain does a quiet little trick.
+[wry humor] It tells us: I would never fall for that.
+[calm wonder] Psychologists call it defensive attribution. If only foolish people get fooled, and you're not foolish, you're safe.
+[tense curiosity] It's a comforting story. Researchers in Britain decided to test it.
+[thoughtful reflection] In 2009, psychologist Stephen Lea and his team at the University of Exeter wrote a big report on scams for the British government's Office of Fair Trading.
+[calm wonder] They interviewed victims and people who nearly became victims. They studied the wording of real scam letters. They even ran a fake scam of their own, to watch who would reply.
+[quiet intensity] And they found that calling victims greedy or gullible doesn't explain much.
+[thoughtful reflection] When they compared victims with people who weren't fooled, none of the thinking errors they measured stood out as the thing that separated the two groups.
+[tense curiosity] One finding stood out, though. Many victims hid what was happening from their family and friends, because they were afraid of being told off.
+[wry humor] Remember that one. The scammer's best friend is your embarrassment.
+[calm wonder] A year later, a computer scientist at Cambridge, Frank Stajano, teamed up with Paul Wilson, a professional magician and con-trick expert from the BBC show The Real Hustle.
+[thoughtful reflection] On the show, they had recreated real cons on ordinary people, with hidden cameras. Then they asked: which parts of human nature does every con lean on?
+[calm wonder] They came up with seven principles.
+[thoughtful reflection] Distraction. While your attention is busy with one thing, the con happens somewhere else.
+[thoughtful reflection] Social compliance. We're trained to obey people who sound like authority.
+[thoughtful reflection] Herd. If everyone else seems to be doing it, it must be safe.
+[thoughtful reflection] Dishonesty. A con often lets you feel you've found a sneaky little advantage.
+[thoughtful reflection] Kindness. We want to help.
+[thoughtful reflection] Need and greed. What we want can blind us to what we're risking.
+[thoughtful reflection] And time. Rush someone, and they skip the careful thinking.
+[quiet intensity] Not one of them is "stupidity". They're all just parts of being human.
+[tense curiosity] To see how strong the dishonesty principle can be, let's go back a hundred years. To Paris.
+
+[calm wonder] In 1925, a con man called Victor Lustig, who styled himself "Count" Lustig, read a newspaper story about the Eiffel Tower.
+[thoughtful reflection] Keeping it painted and repaired was getting expensive for the city.
+[wry humor] Lustig had an idea. He would sell it.
+[thoughtful reflection] He had a forger make official-looking government paper, and he posed as a deputy director of France's Ministry of Posts and Telegraphs.
+[calm wonder] He invited a small group of scrap-metal dealers to a confidential meeting at an expensive hotel.
+[quiet intensity] The tower, he told them, was going to be torn down and sold for scrap. And it had to stay secret, because the public would be outraged.
+[thoughtful reflection] One dealer, André Poisson, was hungry to rise into the top circle of the Paris business world.
+[tense curiosity] But the deal felt strange. Why the secrecy? Why a hotel room instead of a ministry office?
+[calm wonder] So Lustig made a confession. He was a government official, he said, but his salary didn't pay for the life he wanted.
+[quiet intensity] He was asking for a bribe.
+[thoughtful reflection] And that was the moment Poisson relaxed. A crooked official asking for a bribe? That felt real. That explained the secrecy.
+[quiet intensity] The bribe was the proof.
+[calm wonder] Poisson paid. By one account, around seventy thousand francs, for the tower and the bribe together. And Lustig left for Austria.
+[wry humor] And Poisson never went to the police. He'd been caught trying to bribe a government official. Who do you complain to?
+[thoughtful reflection] Lustig even came back later and tried the same trick on another group of dealers. This time the police got wind of it, and he fled to America.
+[calm wonder] In 1935 he was arrested in New York for counterfeiting. He escaped from jail with a rope, was caught again in Pittsburgh, and ended up on Alcatraz.
+
+# SKIT 1 (separate dialogue clip, see skits.txt)
+
+[thoughtful reflection] Lustig showed a century ago that being clever doesn't protect you, when the con fits the way you already see the world.
+[tense curiosity] But what if you're not looking for a deal at all? What if you're honest, careful, and paying bills at home on a Tuesday?
+[quiet intensity] Then the scammer skips your clever brain completely. They go straight for your alarm bell instead.
+
+[calm wonder] Picture it. Your phone rings, and the screen shows your bank's name.
+[thoughtful reflection] Caller ID is easy to fake. Internet phone systems let callers type in almost any number they like.
+[tense curiosity] You answer. And for a second or two, there's silence.
+[thoughtful reflection] Many scam calls start that way. Automated dialers call lots of numbers at once, and only pass you to a live caller once you say hello.
+[quiet intensity] Then a calm voice tells you someone is trying to move money out of your account. Right now.
+[tense curiosity] Your heart speeds up. Your stomach drops. And something changes in how you think.
+
+[calm wonder] In 1996, the economist and psychologist George Loewenstein, at Carnegie Mellon University, wrote a famous paper about what he called visceral factors.
+[thoughtful reflection] Hunger. Pain. Fear. Strong cravings. When one of these feelings is strong, it grabs your attention and pushes everything else out.
+[tense curiosity] It also shrinks your sense of time. Next week stops mattering. Only the next few minutes feel real.
+[quiet intensity] That's the state a scammer wants you in. Not stupid. Just scared, and in a hurry.
+[thoughtful reflection] Now watch how it happened to Charlotte Cowles.
+[calm wonder] On the last day of October 2023, she got a call from someone who said they were from Amazon. Someone had spent eight thousand dollars on MacBooks and iPads, using her name.
+[thoughtful reflection] She hadn't bought anything. So the helpful caller passed her on to someone at the Federal Trade Commission.
+[tense curiosity] He gave her a badge number. He knew her home address and the last four digits of her Social Security number.
+[quiet intensity] Then he told her twenty-two bank accounts, nine cars and four properties had been registered under her name, and more than three million dollars had been wired abroad.
+[tense curiosity] And the call was passed on again. Now to a man who said he worked for the CIA.
+[quiet intensity] There were warrants out for her arrest, he said, in Maryland and Texas. A car rented in her name had been found near the Mexican border, with blood and drugs in the trunk.
+[thoughtful reflection] They knew about her son. And they told her not to tell anyone. Everyone, they said, was a suspect.
+[calm wonder] It unfolded slowly, step by step, over about five hours on the phone.
+
+[tense curiosity] And here's the trick hidden in that call. First they scare you. Then they offer you a way out.
+[thoughtful reflection] In 1998, two Polish psychologists, Dariusz Dolinski and Richard Nawrat, called this fear-then-relief.
+[calm wonder] In their experiments, people who had just had a scare, and then learned it was nothing, were more likely to say yes to the next request they heard.
+[quiet intensity] The relief seems to leave a gap where careful thinking should be.
+[thoughtful reflection] For Charlotte, the way out was to protect her money. Take out fifty thousand dollars in cash, put it in a shoe box, and hand it over for safekeeping.
+[quiet intensity] That evening, a car pulled up outside her home. She walked out, and slid the box through the car's back window, into the seat.
+[thoughtful reflection] She later wrote about it, so other people would know how it works. And she reported it to the police.
+
+# SKIT 2 (separate dialogue clip, see skits.txt)
+
+[thoughtful reflection] Panic is powerful. But it burns out. Nobody stays terrified for days.
+[tense curiosity] So to keep a smart person going, for days or even weeks, scammers use something quieter. Your need to stay consistent with the first thing you agreed to.
+
+[wry humor] No scammer opens with: Hello, I'm a criminal. Please go and buy me three thousand dollars of gift cards.
+[thoughtful reflection] Instead, every con is a staircase. And the first few steps cost you nothing.
+[calm wonder] In 2013, David Modic and Stephen Lea, at the University of Exeter, studied who complies with scams, and why.
+[thoughtful reflection] They asked people about real kinds of fraud, fourteen types in one study, and measured how easily each person could be persuaded.
+[calm wonder] Most of the people they asked had fallen for at least one scam at some level. At the very least, they'd found one believable.
+[thoughtful reflection] And four things helped predict it. Respect for authority. Going along with other people. Low self-control in the moment.
+[quiet intensity] And a fourth one. The need to be consistent.
+[thoughtful reflection] Once we've said yes to something, we like to keep acting like the kind of person who said yes.
+[calm wonder] Psychologists have known this since 1966, when a study in California found that people who first agreed to a tiny request were much more likely to agree to a big one later. They called it the foot in the door.
+[tense curiosity] Here's how that staircase looks in a typical fake bank call.
+[thoughtful reflection] Step one is free. Are you in Miami right now, buying a watch? No, you say. You're at home.
+[calm wonder] That's your first small yes. You and the caller are now on the same team, solving a problem together.
+[thoughtful reflection] Step two is free too. To block the charge, I've sent a code to your phone. Just read it back to me.
+[quiet intensity] But that code came from your real bank, because the scammer is trying to log in as you, at that very moment.
+[tense curiosity] Step three is where the stakes go up. The caller tells you the problem is an inside job. Someone at your own bank branch is in on it.
+[thoughtful reflection] Why would a scammer say that? Because the real bank teller is the one person likely to stop you.
+[calm wonder] Tellers are trained to notice big, unusual withdrawals and ask what's going on.
+[quiet intensity] By warning you about the teller first, the scammer turns her help into proof of the story.
+[thoughtful reflection] Psychologists have a name for warning people in advance about an argument they're about to hear. Inoculation. It was designed to help people resist bad persuasion. Here it's turned the other way round.
+[calm wonder] The FBI's warning about these calls describes the same thing. Victims are told not to tell anyone what they're doing.
+
+# SKIT 3 (separate dialogue clip, see skits.txt)
+
+[thoughtful reflection] And once you've lied to your own bank and walked out with the money, turning back gets even harder.
+[quiet intensity] Admitting it's a scam now means admitting you lied, and emptied your account, for nothing.
+[tense curiosity] And nothing pushes you down the stairs faster than when the scammer stops talking, and starts showing you proof. On your own screen.
+
+[calm wonder] In September 2023, the FBI put out a public warning about what it called the Phantom Hacker scam.
+[thoughtful reflection] It plays out like a play in three acts, with three different fake helpers, from three different places.
+[tense curiosity] Act one. Tech support.
+[calm wonder] A scary pop-up takes over your screen. Or you get a call or a message about a problem with your computer.
+[thoughtful reflection] You call the number. A friendly helper asks you to install a program that lets them see and control your screen from far away.
+[quiet intensity] That's real software. Help desks use it every day. And now a stranger is driving your computer.
+[tense curiosity] Then the helper asks you to log in to your bank, just to check everything's fine.
+[thoughtful reflection] Security researchers describe a common trick here. A web page is just code your browser draws on your screen, and anyone at the keyboard can change what it shows, without touching the real account.
+[calm wonder] So the scammer edits the page in front of your eyes. A scary warning appears. Or a refund that's far too big.
+[quiet intensity] It looks like proof. You're watching it happen in your own bank account.
+[wry humor] Your eyes have spent your whole life telling you that seeing is believing. They've never met a web page with a scammer at the keyboard.
+[tense curiosity] Act two. Your bank.
+[thoughtful reflection] The tech helper says your bank will call you. Then a second person calls, claiming to be from your bank's fraud team.
+[calm wonder] This voice is different. But they know the case number the first helper gave you. And two different people telling the same story feels like proof.
+[quiet intensity] They tell you to move your money to a safe account. And, the FBI warns, they tell you not to mention it to anyone.
+[tense curiosity] Act three. The government.
+[thoughtful reflection] A third caller claims to be from a government agency, sometimes the Federal Reserve. Some victims even get a letter on official-looking paper.
+[calm wonder] According to the FBI, almost half of the victims who reported this scam were over sixty, and they made up two thirds of the money lost.
+[thoughtful reflection] The FBI's San Francisco office put it this way. The criminals are using the victims' own attentiveness against them.
+[calm wonder] And it isn't small. In 2025, Americans reported losing about two point one billion dollars to tech support scams alone.
+[wry humor] And here's the strangest part. Sometimes the safe place for your money is gift cards.
+[thoughtful reflection] Calm, at home, that sounds silly. But in the story they've built, the gift card is never just a gift card. It's a security voucher, or a special token. And the moment you read out the numbers on the back, the money is theirs.
+[quiet intensity] The FTC says it plainly. No real business or government agency will ever tell you to buy a gift card to pay them.
+
+# SKIT 4 (separate dialogue clip, see skits.txt)
+
+[thoughtful reflection] The Phantom Hacker moves fast. Fear, fake proof, days at most.
+[tense curiosity] But what if a scammer didn't rush you at all? What if they spent weeks, even months, becoming the kindest friend in your life first?
+
+[calm wonder] Criminal networks in Southeast Asia have a farming name for their biggest scam. Sha zhu pan. Pig butchering.
+[thoughtful reflection] The victim is the pig. First, the pig is fattened, with friendship, attention and trust. Then comes the slaughter, when the victim's savings are moved into a fake investment.
+[calm wonder] In 2025, investment fraud was the biggest money-loser in the FBI's report. About eight point six billion dollars, reported in a single year.
+[tense curiosity] And this isn't only a scam for the very old. In 2023, people in their thirties and forties filed the most crypto investment fraud complaints with the FBI.
+[thoughtful reflection] Though people over sixty still lost the most money.
+[calm wonder] To see how the fattening works, look at the research of psychologist Monica Whitty.
+[thoughtful reflection] In 2013, she interviewed twenty people caught up in online romance scams, and built a model of the stages that keep a victim inside.
+[quiet intensity] One of her key findings. The grooming comes first. The money comes later.
+[calm wonder] It often starts with something that looks like an accident. A message from a stranger. Hi, are we still on for golf tomorrow?
+[thoughtful reflection] Sorry, wrong number, you reply. Oh, I'm so sorry, they say. You're very kind. Most people don't even answer.
+[calm wonder] Notice what just happened. You did them a favour, so you don't feel hunted. And they thanked you, so now you're chatting.
+[thoughtful reflection] Then come weeks of warm daily messages. Good morning. How was work? A photo of lunch, or a dog.
+[tense curiosity] For a long time, they never ask for a cent. Money only comes up as a side detail. They happen to be doing well with crypto trading.
+[thoughtful reflection] Then one day, they offer to show you how. Just start small, they say. Five hundred dollars. Learn safely.
+[calm wonder] The app looks real. Charts, prices, a balance that goes up.
+[quiet intensity] And then the cleverest move of all. They tell you to take some money out. And it actually arrives in your bank.
+[thoughtful reflection] You tested it. It worked. Every doubt goes quiet.
+[quiet intensity] But the app isn't connected to any real market. The numbers on it are whatever the scammers type.
+[calm wonder] So you put in more. Five thousand. Fifty thousand. The balance climbs and climbs.
+[tense curiosity] Then you try to take it out.
+[quiet intensity] Suddenly there's a problem. A tax. A fee. A deposit to unlock your funds.
+[thoughtful reflection] Whitty describes a near-win effect. The prize always looks just one payment away. And you aren't losing money by paying the fee. You're rescuing the fortune on the screen.
+
+[tense curiosity] To see how far this can go, meet a man who ran a bank.
+[thoughtful reflection] Shan Hanes was the chief executive of a small bank in Elkhart, Kansas. A respected banker in a small town.
+[calm wonder] He got drawn into a pig butchering scheme, and believed he was investing in crypto.
+[quiet intensity] According to prosecutors, he took money from a local church, an investment club, and his daughter's college savings.
+[tense curiosity] Then, between May and July 2023, he made eleven wire transfers of his own bank's money. Forty-seven point one million dollars.
+[thoughtful reflection] At one point he even asked a wealthy neighbour to lend him twelve million dollars. The neighbour said no.
+[quiet intensity] In July 2023 the bank failed and was closed. In August 2024, Hanes was sentenced to more than twenty-four years in federal prison.
+
+# SKIT 5 (separate dialogue clip, see skits.txt)
+
+[tense curiosity] So how does forty-seven million dollars leave a regulated American bank, and vanish so fast that nobody can press undo?
+[quiet intensity] What actually happens to your money in the minutes after you press send?
+
+[calm wonder] In films, robbers stuff cash in bags and drive away. A modern scam's getaway car is a maze.
+[thoughtful reflection] Let's follow the three main roads money takes. Bank transfers. Gift cards. And crypto.
+[calm wonder] Road one. Your bank transfer goes to an account. But it usually isn't the scammer's own.
+[thoughtful reflection] It often belongs to a money mule. Someone who lets money pass through their account, sometimes knowingly. And often without realising they're helping criminals at all.
+[quiet intensity] Sometimes the mule is another scam victim, who thinks they're helping a friend or doing a new job.
+[calm wonder] When investigators follow the money, the trail stops at their door, and the real criminals are already further down the line.
+[thoughtful reflection] Road two. Gift cards. Once someone has the code on the back, they can spend it, or sell it on, often for less than its value. It's money that's hard to trace and almost impossible to get back.
+[calm wonder] Road three is the biggest. Crypto.
+[thoughtful reflection] In 2024, finance professor John Griffin and researcher Kevin Mei, at the University of Texas at Austin, decided to follow the coins.
+[calm wonder] Blockchains are public records. So they took the crypto addresses reported by more than four thousand victims, and traced where the money went.
+[quiet intensity] Between January 2020 and February 2024, they found these networks moved at least seventy-five billion dollars to crypto exchanges.
+[thoughtful reflection] Much of it moved through Tether, a crypto coin pegged to the dollar. Tether's boss disputed the study.
+[calm wonder] Other trackers describe the same pattern. Victim money is swapped into Tether, often on a cheap, fast network called Tron, then split up and passed between many wallets.
+[thoughtful reflection] And at the end of the line, it's turned into ordinary cash, far away.
+
+[tense curiosity] So why don't more victims call the police straight away? There are two more traps.
+[thoughtful reflection] The first is the recovery scam. A few weeks later, a message appears from a firm that says it can track down your stolen crypto and get it back. For a fee.
+[quiet intensity] The FTC warns that fake recovery services are often scammers coming back for a second helping.
+[calm wonder] The second trap is shame.
+[thoughtful reflection] In a 2025 survey by AARP, only twenty-one percent of fraud victims said they reported it to local police, and just fourteen percent told the FBI or the FTC.
+[calm wonder] That's why the official numbers are only the tip of the iceberg. For 2024, the FTC estimated the true cost of fraud in America could be as high as one hundred and ninety-six billion dollars.
+
+# SKIT 6 (separate dialogue clip, see skits.txt)
+
+[tense curiosity] We've followed the money. But who's actually on the other end of that friendly message at two in the morning?
+[quiet intensity] The answer is one of the darkest twists in this whole story.
+
+[calm wonder] If you picture a scammer as one person in a hoodie in a basement, the real picture is very different.
+[thoughtful reflection] Many of these scams are run from big compounds in Southeast Asia. Office blocks and old hotels, behind walls and guards.
+[quiet intensity] And many of the people typing those messages are prisoners themselves.
+[thoughtful reflection] In 2023, the United Nations human rights office reported credible estimates that at least a hundred and twenty thousand people in Myanmar, and around a hundred thousand in Cambodia, may be held and forced to carry out online scams.
+[calm wonder] Many are lured with fake job adverts. Customer service, IT work, good pay abroad.
+[quiet intensity] When they arrive, their passports are taken, and they're told they can't leave. The report describes threats, beatings and torture.
+[thoughtful reflection] So the person charming you may be a trafficking victim too, made to scam you.
+
+[tense curiosity] And now that factory has a new machine. Artificial intelligence.
+[calm wonder] In October 2024, a United Nations report on crime in the region said mentions of deepfakes in criminal Telegram channels and forums it monitored rose by six hundred percent between February and June of that year.
+[thoughtful reflection] It also found more than ten companies selling deepfake software aimed at these criminal groups.
+[calm wonder] Voice cloning keeps getting easier. In a 2023 test by the security company McAfee, just three seconds of someone's audio was enough for one tool to make a clone with an eighty-five percent match.
+[quiet intensity] Three seconds. About as long as a voicemail greeting.
+[thoughtful reflection] That's why some scams now use a family member's voice, crying for help on the phone, to set off exactly the alarm we met in chapter two.
+
+[tense curiosity] And then there's one video call that cost a company about twenty-five million dollars of its own money.
+[calm wonder] In January 2024, an employee at the Hong Kong office of Arup, the British engineering firm, got a message that seemed to come from the company's finance chief in the UK, about a confidential deal.
+[thoughtful reflection] Then came a video call. On screen were the finance chief and other colleagues. They looked right. They sounded right.
+[quiet intensity] They weren't real. They were deepfakes.
+[calm wonder] Following instructions from the call, the employee made fifteen transfers to five bank accounts. Two hundred million Hong Kong dollars. About twenty-five million US dollars.
+[thoughtful reflection] The truth only came out later, when the employee checked with the company's head office about it.
+[quiet intensity] Arup's chief information officer, Rob Greig, called it technology-enhanced social engineering. None of the company's systems were broken into. It worked on people, not computers.
+
+# SKIT 7 (separate dialogue clip, see skits.txt)
+
+[tense curiosity] Fake caller ID. Fake pages. Fake voices. Fake faces. So how is an ordinary brain supposed to keep up?
+[calm wonder] In our last chapter, we'll see how investigators fight back. And the three rules that shut most of this down in seconds.
+
+[thoughtful reflection] So are scammers untouchable? Not quite.
+[calm wonder] Blockchains never forget a transaction. That makes them a permanent trail for investigators who know how to read it.
+[thoughtful reflection] In the Heartland case, the FBI traced part of the money to a crypto account, and recovered about eight million dollars. A judge ordered it shared among the bank's investors.
+[calm wonder] And police are working across borders too. In 2024, an Interpol operation across more than forty countries led to about fifty-five hundred arrests, and seizures worth more than four hundred million dollars.
+[quiet intensity] But the police mostly chase the money after it's gone. The best protection works before it leaves.
+[thoughtful reflection] And remember what we learned from Loewenstein. You can't out-think a scammer while your alarm is ringing.
+[warm encouragement] So you don't try to think harder in the moment. You decide what you'll do now, while you're calm. Three rules.
+
+[warm encouragement] Rule one. Hang up, and call back yourself.
+[thoughtful reflection] Any call, text, email or pop-up that suddenly makes you scared, rushed, or asks for money. Your bank, Amazon, the police, your boss, even a crying relative.
+[calm wonder] Hang up. Take ten minutes. Let the alarm calm down.
+[warm encouragement] Then call back on a number you already trust. The one on the back of your card, or your relative's saved number. Never the number they gave you.
+[thoughtful reflection] A fake caller ID can't follow you onto a call you started. A deepfake can't answer your real boss's phone.
+[quiet intensity] That one step would have stopped almost every scam in this video.
+
+[warm encouragement] Rule two. Secrecy plus hurry plus a strange way to pay means stop.
+[thoughtful reflection] Real banks and real agencies don't tell you to lie to your bank teller, or keep a call running in your pocket, or hide it from your family.
+[calm wonder] And they never ask you to protect your money by turning it into gift cards, crypto, gold, or cash in a box.
+[thoughtful reflection] If anyone asks you to install software so they can control your computer, the call is over.
+
+[warm encouragement] Rule three. A family safe word, and a second pair of eyes.
+[calm wonder] The FBI suggests creating a secret word or phrase with your family, to check it's really them.
+[wry humor] Make it silly, and never post it online. Purple pancake. Disco walrus.
+[thoughtful reflection] If a voice on the phone claims to be your family in trouble, ask for the word. A cloned voice won't know it.
+[calm wonder] And before you put money into anything someone you met online recommends, show it to one calm person outside the conversation. A friend, a sibling, your bank.
+[thoughtful reflection] Remember the Exeter finding. Many victims hid what was happening. Scams work best in secret. A calm second opinion breaks the spell.
+
+# SKIT 8 (separate dialogue clip, see skits.txt)
+
+[thoughtful reflection] So, how do scammers steal your money?
+[calm wonder] They don't start with your bank account. They start with your trust, your fear, your kindness and your hopes.
+[quiet intensity] They pull a lever to make you panic, ask for one small yes, show you fake proof, and keep you away from anyone who could warn you.
+[warm encouragement] Falling for it doesn't mean you're foolish. It means you're a human being, wired to trust, to help, and to protect the people you love.
+[warm encouragement] And once you know where the strings are, it gets much harder for anyone to pull them.
+[thoughtful reflection] If you want to see where some of these mind tricks were studied long before modern scams, watch our film on how brainwashing actually works. Or our deep dive on what total isolation does to your brain.
+[warm encouragement] Hang up, call back, and check with someone you trust. And subscribe, for more real science and ridiculous drawings.

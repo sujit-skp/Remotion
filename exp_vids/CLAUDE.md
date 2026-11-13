@@ -96,12 +96,17 @@ Reference build: `src/Brainwash/` + `Stories/07 HowBrainwashingActuallyWorks/` (
   clamped inside the set) glides/zooms to wherever the story is. **No hard cuts**: a change of place is a camera move through the
   set or a portal transition from `src/TrickBrain3/transitions.tsx` (`HeadDive` into a head, `EyeOut`, `ScreenThrough` a
   screen/frame, `MatchFill` colour wipe), with a boundary contract between sequences (last frame of one = first frame of the next).
+  **Archival photos/videos are never full screen** (user, 2026-11-12, Story 11): they stay framed in the set (wall frame,
+  TV, board, held card, about half to two-thirds of the frame) with Trump beside them explaining; no ScreenThrough to full frame for them.
   Open a sequence wide on the whole place, then move in. Real photos / Flow stills live inside the sets (framed on a wall, on a TV
   or projector screen, then `ScreenThrough` to full frame), not as cut-aways. Crop rule judged on screen after the camera: every
   label, stamp and character ≥ 60 px inside the frame in held shots.
 - **Parts**: build and render in parts of **2.5–3 min** (cut on a sentence/beat). Per part: build → strict gate (tsc/eslint,
   `check-sfx.tsx`, a still every 2 s, fix, re-check) → render 4K → gate the final file → log in `plan.md`. If the user is away and
-  says "don't stop", go part after part; otherwise show each part and wait. Join with `renders/join-full.sh` (2 s fade on the last
+  says "don't stop", go part after part; otherwise show each part and wait.
+  **Join rule (Story 11):** anything that starts animating before a cut (a slide crossfade at `at − fade`, a wipe) must exist in
+  BOTH parts' scenes, or start after the cut — otherwise the next part's first frame jumps. Check a still either side of every join.
+  Join with `renders/join-full.sh` (2 s fade on the last
   part, one continuous audio track), then a whole-film stills check on the FINAL file (a frame every 3 s + both sides of each join).
 - **Voiceover**: Azure sometimes drops words (a zero-length word + digital silence) — `build-vo.py` checks every take and re-records;
   a fact found wrong in the VO is cut out at silences (seg splice) rather than re-voicing everything; keep 140–160 wpm.
@@ -155,6 +160,10 @@ The user does not want approval stops: make these decisions yourself from the st
 - **Calm scenes, not noisy**: only the props a beat needs (2–4 per set) on simple walls/skies; no wallpaper patterns, rows of objects or decorative clutter (user, 2026-10-13).
 - **Adult characters (audience 25+)**: ~4 heads tall, small dot eyes + eyebrows, no kid blush/bows/pigtails; women in fitted dresses, men in collared shirts. Arms come out from UNDER the sleeve and both arms are always visible. **Hands have a palm, four separate fingers and a thumb** (`src/core/Toon.tsx` `Hand`; no mitten/glove blobs), and **the neck always shows**: long hair falls as side locks behind the neck, never a sheet around the face (it read as a hijab — user, 2026-10-16 and 2026-10-17). Check both in a close-up still (`BF-Close` pattern). New stories use `src/core/` (Toon, MindBrain, PAL). **Thin black outlines (~2 px on screen)** on characters and props. Reference: `src/WhyIgnoring/lib/Toon.tsx`.
 - **Varied, funny hair** (user, 2026-10-29, Story 09: "every character has similar hair … give some funny looking hair styles"): give each character a different `hair` from core Toon (swoop, messy, spiky, curly, bald; women bangs, curlybob, bob, bun, lowpony, long — sheet `Stories/09 …/media/images/preview/hair-options.png`; the first quiff/afro/fur-hood drafts were rejected as ugly), never the same short cut on everyone; hats/helmets must cover the whole head they sit on (the Brain's helmet spans its full blob).
+- **Furniture fits the figure** (user, 2026-11-12, Story 11: "seating on the chair is not appropriate"): a seated Toon's hips are
+  at 98 units × scale above the floor (`SEAT` in core Toon), so chair seats sit at that height with the back behind his back,
+  and tables at seated elbow height (~170 px at scale 1.25) with the hand resting on the top. Beards follow each head shape
+  (core `beardPath`); check both in a full-size still.
 - **Readable labels**: every `<text>` in a scene gets `stroke="none"` (an inherited outline smudges the letters), ≥ ~30 px at 1080p, dark text on a light label panel; glows and light cones get no outline either. Men must read as men in every era (Stone-Age men: hide top + trousers, not a dress-like tunic).
 - **Eye-pleasing, colour-blind-friendlier palette** (`src/WhyIgnoring/lib/palette.ts`): warm muted-bright colours; never carry meaning with red vs green alone — use blue vs orange plus a shape (✓/✗).
 - **Own setup per story**: every story gets its own newly designed sets/environments (not reused sets from earlier stories, not generic dark rooms); bright and detailed.
@@ -173,6 +182,10 @@ The user does not want approval stops: make these decisions yourself from the st
   **Bazi is in (nearly) every scene** (user, 2026-10-24: "without host sometimes it feels boring … place the host anywhere,
   not only at right side"): give him a spot per shot — left, middle, among the characters, inside a set — pointing at the
   beat; no stretch longer than ~15–20 s without him; never over faces or labels.
+  **Update (user, 2026-11-12, Story 11): "the host is constantly on the screen, host can disappear some time and you can show
+  the scene in full screen"** — he presents the explainer beats, then steps out; story scenes, skits and slide runs may play
+  full screen without him (dive through the HQ screen into the slides). Aim for him in roughly half the time; archival media
+  still stays framed in the set.
   Sheet: `media/images/preview/host-sheet.svg` (made without Remotion by `scripts/host-svg.tsx`).
 
 ## Code layout

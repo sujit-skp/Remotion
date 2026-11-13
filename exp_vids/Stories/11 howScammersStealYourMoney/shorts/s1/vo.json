@@ -1,0 +1,476 @@
+{
+ "engine": "azure",
+ "text": "[urgent] You'd never buy the Eiffel Tower. But in 1925, a Paris dealer lost a fortune doing it, and never told the police. Why?\n[calm wonder] A con man called Victor Lustig posed as a government official, and told a few scrap-metal dealers the tower would be sold. In secret.\n[tense curiosity] One dealer, André Poisson, felt something was off. So Lustig asked him for a bribe.\n[quiet intensity] That made it feel real. Poisson paid, and Lustig vanished.\n[wry humor] Who do you complain to? He'd just bribed an official.\n[excited] Follow Bazinga Reality on Instagram, and subscribe on YouTube for the full story.",
+ "words": [
+  {
+   "word": "You'd",
+   "start": 0.027,
+   "end": 0.212
+  },
+  {
+   "word": "never",
+   "start": 0.212,
+   "end": 0.434
+  },
+  {
+   "word": "buy",
+   "start": 0.435,
+   "end": 0.583
+  },
+  {
+   "word": "the",
+   "start": 0.583,
+   "end": 0.694
+  },
+  {
+   "word": "Eiffel",
+   "start": 0.694,
+   "end": 0.953
+  },
+  {
+   "word": "Tower.",
+   "start": 0.953,
+   "end": 1.508
+  },
+  {
+   "word": "But",
+   "start": 1.768,
+   "end": 1.953
+  },
+  {
+   "word": "in 1925,",
+   "start": 1.953,
+   "end": 3.027
+  },
+  {
+   "word": "a",
+   "start": 3.063,
+   "end": 3.1740000000000004
+  },
+  {
+   "word": "Paris",
+   "start": 3.174,
+   "end": 3.544
+  },
+  {
+   "word": "dealer",
+   "start": 3.545,
+   "end": 3.879
+  },
+  {
+   "word": "lost",
+   "start": 3.879,
+   "end": 4.175
+  },
+  {
+   "word": "a",
+   "start": 4.175,
+   "end": 4.212
+  },
+  {
+   "word": "fortune",
+   "start": 4.212,
+   "end": 4.656
+  },
+  {
+   "word": "doing",
+   "start": 4.657,
+   "end": 4.953
+  },
+  {
+   "word": "it,",
+   "start": 4.953,
+   "end": 5.175000000000001
+  },
+  {
+   "word": "and",
+   "start": 5.25,
+   "end": 5.398
+  },
+  {
+   "word": "never",
+   "start": 5.398,
+   "end": 5.657
+  },
+  {
+   "word": "told",
+   "start": 5.657,
+   "end": 5.842
+  },
+  {
+   "word": "the",
+   "start": 5.842,
+   "end": 5.952999999999999
+  },
+  {
+   "word": "police.",
+   "start": 5.953,
+   "end": 6.619000000000001
+  },
+  {
+   "word": "Why?",
+   "start": 6.805,
+   "end": 7.359999999999999
+  },
+  {
+   "word": "A",
+   "start": 7.875,
+   "end": 7.963
+  },
+  {
+   "word": "con",
+   "start": 7.964,
+   "end": 8.275
+  },
+  {
+   "word": "man",
+   "start": 8.275,
+   "end": 8.497
+  },
+  {
+   "word": "called",
+   "start": 8.497,
+   "end": 8.808
+  },
+  {
+   "word": "Victor",
+   "start": 8.808,
+   "end": 9.208
+  },
+  {
+   "word": "Lustig",
+   "start": 9.208,
+   "end": 9.741
+  },
+  {
+   "word": "posed",
+   "start": 9.742,
+   "end": 10.229000000000001
+  },
+  {
+   "word": "as",
+   "start": 10.229,
+   "end": 10.363
+  },
+  {
+   "word": "a",
+   "start": 10.364,
+   "end": 10.452
+  },
+  {
+   "word": "government",
+   "start": 10.453,
+   "end": 10.897
+  },
+  {
+   "word": "official,",
+   "start": 10.897,
+   "end": 11.519
+  },
+  {
+   "word": "and",
+   "start": 11.608,
+   "end": 11.74
+  },
+  {
+   "word": "told",
+   "start": 11.741,
+   "end": 12.008
+  },
+  {
+   "word": "a",
+   "start": 12.008,
+   "end": 12.052
+  },
+  {
+   "word": "few",
+   "start": 12.053,
+   "end": 12.319
+  },
+  {
+   "word": "scrap-metal",
+   "start": 12.319,
+   "end": 12.985000000000001
+  },
+  {
+   "word": "dealers",
+   "start": 12.986,
+   "end": 13.386000000000001
+  },
+  {
+   "word": "the",
+   "start": 13.386,
+   "end": 13.518999999999998
+  },
+  {
+   "word": "tower",
+   "start": 13.519,
+   "end": 13.83
+  },
+  {
+   "word": "would",
+   "start": 13.831,
+   "end": 14.052999999999999
+  },
+  {
+   "word": "be",
+   "start": 14.053,
+   "end": 14.186
+  },
+  {
+   "word": "sold.",
+   "start": 14.186,
+   "end": 14.897
+  },
+  {
+   "word": "In",
+   "start": 15.031,
+   "end": 15.208
+  },
+  {
+   "word": "secret.",
+   "start": 15.208,
+   "end": 15.919
+  },
+  {
+   "word": "One",
+   "start": 16.459,
+   "end": 16.769
+  },
+  {
+   "word": "dealer,",
+   "start": 16.77,
+   "end": 17.197
+  },
+  {
+   "word": "André",
+   "start": 17.197,
+   "end": 17.506999999999998
+  },
+  {
+   "word": "Poisson,",
+   "start": 17.508,
+   "end": 18.207
+  },
+  {
+   "word": "felt",
+   "start": 18.324,
+   "end": 18.595000000000002
+  },
+  {
+   "word": "something",
+   "start": 18.595,
+   "end": 18.942999999999998
+  },
+  {
+   "word": "was",
+   "start": 18.944,
+   "end": 19.099999999999998
+  },
+  {
+   "word": "off.",
+   "start": 19.1,
+   "end": 19.76
+  },
+  {
+   "word": "So",
+   "start": 19.799,
+   "end": 19.992
+  },
+  {
+   "word": "Lustig",
+   "start": 19.992,
+   "end": 20.42
+  },
+  {
+   "word": "asked",
+   "start": 20.421,
+   "end": 20.77
+  },
+  {
+   "word": "him",
+   "start": 20.77,
+   "end": 20.886
+  },
+  {
+   "word": "for",
+   "start": 20.887,
+   "end": 21.003
+  },
+  {
+   "word": "a",
+   "start": 21.003,
+   "end": 21.041
+  },
+  {
+   "word": "bribe.",
+   "start": 21.042,
+   "end": 21.663
+  },
+  {
+   "word": "That",
+   "start": 21.976,
+   "end": 22.148999999999997
+  },
+  {
+   "word": "made",
+   "start": 22.15,
+   "end": 22.366999999999997
+  },
+  {
+   "word": "it",
+   "start": 22.367,
+   "end": 22.453
+  },
+  {
+   "word": "feel",
+   "start": 22.454,
+   "end": 22.758
+  },
+  {
+   "word": "real.",
+   "start": 22.759,
+   "end": 23.28
+  },
+  {
+   "word": "Poisson",
+   "start": 24.02,
+   "end": 24.627
+  },
+  {
+   "word": "paid,",
+   "start": 24.627,
+   "end": 25.279999999999998
+  },
+  {
+   "word": "and",
+   "start": 25.498,
+   "end": 25.758000000000003
+  },
+  {
+   "word": "Lustig",
+   "start": 25.759,
+   "end": 26.192
+  },
+  {
+   "word": "vanished.",
+   "start": 26.192,
+   "end": 27.019
+  },
+  {
+   "word": "Who",
+   "start": 27.616,
+   "end": 27.741
+  },
+  {
+   "word": "do",
+   "start": 27.741,
+   "end": 27.823999999999998
+  },
+  {
+   "word": "you",
+   "start": 27.825,
+   "end": 27.991
+  },
+  {
+   "word": "complain",
+   "start": 27.991,
+   "end": 28.366
+  },
+  {
+   "word": "to?",
+   "start": 28.366,
+   "end": 28.866
+  },
+  {
+   "word": "He'd",
+   "start": 29.116,
+   "end": 29.406
+  },
+  {
+   "word": "just",
+   "start": 29.407,
+   "end": 29.616
+  },
+  {
+   "word": "bribed",
+   "start": 29.616,
+   "end": 29.948999999999998
+  },
+  {
+   "word": "an",
+   "start": 29.95,
+   "end": 30.032999999999998
+  },
+  {
+   "word": "official.",
+   "start": 30.033,
+   "end": 30.823
+  },
+  {
+   "word": "Follow",
+   "start": 31.263,
+   "end": 31.596
+  },
+  {
+   "word": "Bazinga",
+   "start": 31.597,
+   "end": 31.93
+  },
+  {
+   "word": "Reality",
+   "start": 31.93,
+   "end": 32.448
+  },
+  {
+   "word": "on",
+   "start": 32.449,
+   "end": 32.559999999999995
+  },
+  {
+   "word": "Instagram,",
+   "start": 32.56,
+   "end": 33.262
+  },
+  {
+   "word": "and",
+   "start": 33.3,
+   "end": 33.449
+  },
+  {
+   "word": "subscribe",
+   "start": 33.449,
+   "end": 33.893
+  },
+  {
+   "word": "on",
+   "start": 33.893,
+   "end": 34.041000000000004
+  },
+  {
+   "word": "YouTube",
+   "start": 34.041,
+   "end": 34.373999999999995
+  },
+  {
+   "word": "for",
+   "start": 34.375,
+   "end": 34.523
+  },
+  {
+   "word": "the",
+   "start": 34.523,
+   "end": 34.633
+  },
+  {
+   "word": "full",
+   "start": 34.633,
+   "end": 34.819
+  },
+  {
+   "word": "story.",
+   "start": 34.819,
+   "end": 35.411
+  }
+ ]
+}

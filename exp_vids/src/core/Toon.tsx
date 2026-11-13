@@ -48,6 +48,8 @@ export interface ToonProps {
   readonly crossedArms?: boolean;
   /** Hold an item (e.g. a phone) in front of the chest with both hands; the eyes look down at it. Origin = between the hands. */
   readonly hold?: React.ReactNode;
+  /** Half-distance between the hands for `hold` (default 16, a phone). Wider (e.g. 74) grips a newspaper at its sides. */
+  readonly holdSpan?: number;
   readonly walkPhase?: number;
   readonly sitting?: boolean;
   readonly facing?: 1 | -1;
@@ -109,6 +111,26 @@ const dirOf = (ax: number, ay: number, bx: number, by: number) => (Math.atan2(bx
 const HEAD_Y = -318;
 const HEAD_R = 44;
 const ARM = 112;
+
+// Chin beard that follows the jaw of each head shape (Story 11, user 2026-11-12: "beard not matching face jaw line").
+// "round" is the original path, unchanged, so earlier films draw exactly as before.
+const beardPath = (shape: "round" | "oval" | "wide" | "square") => {
+  if (shape === "round")
+    return `M ${-HEAD_R + 6} ${HEAD_Y + 18} Q ${-HEAD_R + 14} ${HEAD_Y + HEAD_R + 2} 0 ${HEAD_Y + HEAD_R + 4} Q ${HEAD_R - 14} ${HEAD_Y + HEAD_R + 2} ${HEAD_R - 6} ${HEAD_Y + 18} Q ${HEAD_R - 16} ${HEAD_Y + 32} 0 ${HEAD_Y + 33} Q ${-HEAD_R + 16} ${HEAD_Y + 32} ${-HEAD_R + 6} ${HEAD_Y + 18} Z`;
+  // face outline (must match the head drawing below)
+  const [cy, rx, ry] = shape === "oval" ? [HEAD_Y + 2, HEAD_R - 5, HEAD_R + 4] : shape === "wide" ? [HEAD_Y + 1, HEAD_R + 5, HEAD_R - 3] : [HEAD_Y + 1, HEAD_R - 2, HEAD_R + 1];
+  const y0 = HEAD_Y + 18; // starts at the cheeks, below the ears
+  const inner = cy + ry * 0.74; // under the mouth
+  if (shape === "square") {
+    const w = rx + 2;
+    const b = cy + ry + 3;
+    return `M ${-w} ${y0} L ${-w} ${b - 20} Q ${-w} ${b} ${-w + 20} ${b} L ${w - 20} ${b} Q ${w} ${b} ${w} ${b - 20} L ${w} ${y0} Q ${w - 12} ${inner} 0 ${inner + 1} Q ${-w + 12} ${inner} ${-w} ${y0} Z`;
+  }
+  const ox = rx + 2;
+  const oy = ry + 3;
+  const x0 = ox * Math.sqrt(Math.max(0, 1 - ((y0 - cy) / oy) ** 2));
+  return `M ${-x0} ${y0} A ${ox} ${oy} 0 0 0 ${x0} ${y0} Q ${x0 * 0.6} ${inner} 0 ${inner + 1} Q ${-x0 * 0.6} ${inner} ${-x0} ${y0} Z`;
+};
 const SKIN = WHITE;
 
 // Mouths around the head centre (small, adult).
@@ -158,6 +180,7 @@ export const Toon: React.FC<ToonProps> = ({
   rightArm = 12,
   crossedArms = false,
   hold,
+  holdSpan = 16,
   walkPhase,
   sitting = false,
   facing = 1,
@@ -383,11 +406,11 @@ export const Toon: React.FC<ToonProps> = ({
         {hold ? (
           <>
             {[-1, 1].map((s) => (
-              <g key={s}>{tube(`M ${s * shoulderX} -250 L ${s * (shoulderX + 10)} -200 L ${s * 16} -218`, armW, armFill)}</g>
+              <g key={s}>{tube(`M ${s * shoulderX} -250 L ${s * Math.max(shoulderX + 10, holdSpan + 16)} -200 L ${s * holdSpan} -218`, armW, armFill)}</g>
             ))}
             <g transform="translate(0 -218)">{hold}</g>
             {[-1, 1].map((s) => (
-              <Hand key={s} x={s * 16} y={-218} dir={dirOf(s * (shoulderX + 10), -200, s * 16, -218)} side={s as 1 | -1} k={hk} sw={sw} />
+              <Hand key={s} x={s * holdSpan} y={-218} dir={dirOf(s * Math.max(shoulderX + 10, holdSpan + 16), -200, s * holdSpan, -218)} side={s as 1 | -1} k={hk} sw={sw} />
             ))}
           </>
         ) : crossedArms ? (
@@ -435,7 +458,7 @@ export const Toon: React.FC<ToonProps> = ({
         )}
         {fitHair(hairFront)}
         {/* short chin beard: stays on the jaw so the neck shows */}
-        {beard && <path d={`M ${-HEAD_R + 6} ${HEAD_Y + 18} Q ${-HEAD_R + 14} ${HEAD_Y + HEAD_R + 2} 0 ${HEAD_Y + HEAD_R + 4} Q ${HEAD_R - 14} ${HEAD_Y + HEAD_R + 2} ${HEAD_R - 6} ${HEAD_Y + 18} Q ${HEAD_R - 16} ${HEAD_Y + 32} 0 ${HEAD_Y + 33} Q ${-HEAD_R + 16} ${HEAD_Y + 32} ${-HEAD_R + 6} ${HEAD_Y + 18} Z`} fill={hairColor} />}
+        {beard && <path d={beardPath(headShape)} fill={hairColor} />}
         {clip && <rect x={20 * facing - 7} y={HEAD_Y - 40} width={14} height={6} rx={3} fill={clip} strokeWidth={thin} transform={`rotate(${-20 * facing} ${20 * facing} ${HEAD_Y - 37})`} />}
         {cap && (
           <>

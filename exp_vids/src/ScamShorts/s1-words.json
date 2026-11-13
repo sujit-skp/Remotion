@@ -1,0 +1,577 @@
+{
+"duration": 38.684,
+"lineStarts": [
+0,
+22,
+46,
+61,
+71,
+81
+],
+"words": [
+{
+"i": 0,
+"word": "You'd",
+"start": 0.177,
+"end": 0.362
+},
+{
+"i": 1,
+"word": "never",
+"start": 0.362,
+"end": 0.584
+},
+{
+"i": 2,
+"word": "buy",
+"start": 0.585,
+"end": 0.733
+},
+{
+"i": 3,
+"word": "the",
+"start": 0.733,
+"end": 0.844
+},
+{
+"i": 4,
+"word": "Eiffel",
+"start": 0.844,
+"end": 1.103
+},
+{
+"i": 5,
+"word": "Tower.",
+"start": 1.103,
+"end": 1.658
+},
+{
+"i": 6,
+"word": "But",
+"start": 1.918,
+"end": 2.103
+},
+{
+"i": 7,
+"word": "in 1925,",
+"start": 2.103,
+"end": 3.177
+},
+{
+"i": 8,
+"word": "a",
+"start": 3.213,
+"end": 3.324
+},
+{
+"i": 9,
+"word": "Paris",
+"start": 3.324,
+"end": 3.694
+},
+{
+"i": 10,
+"word": "dealer",
+"start": 3.695,
+"end": 4.029
+},
+{
+"i": 11,
+"word": "lost",
+"start": 4.029,
+"end": 4.325
+},
+{
+"i": 12,
+"word": "a",
+"start": 4.325,
+"end": 4.362
+},
+{
+"i": 13,
+"word": "fortune",
+"start": 4.362,
+"end": 4.806
+},
+{
+"i": 14,
+"word": "doing",
+"start": 4.807,
+"end": 5.103
+},
+{
+"i": 15,
+"word": "it,",
+"start": 5.103,
+"end": 5.325
+},
+{
+"i": 16,
+"word": "and",
+"start": 5.4,
+"end": 5.548
+},
+{
+"i": 17,
+"word": "never",
+"start": 5.548,
+"end": 5.807
+},
+{
+"i": 18,
+"word": "told",
+"start": 5.807,
+"end": 5.992
+},
+{
+"i": 19,
+"word": "the",
+"start": 5.992,
+"end": 6.103
+},
+{
+"i": 20,
+"word": "police.",
+"start": 6.103,
+"end": 6.769
+},
+{
+"i": 21,
+"word": "Why?",
+"start": 7.205,
+"end": 7.76
+},
+{
+"i": 22,
+"word": "A",
+"start": 8.475,
+"end": 8.563
+},
+{
+"i": 23,
+"word": "con",
+"start": 8.564,
+"end": 8.875
+},
+{
+"i": 24,
+"word": "man",
+"start": 8.875,
+"end": 9.097
+},
+{
+"i": 25,
+"word": "called",
+"start": 9.097,
+"end": 9.408
+},
+{
+"i": 26,
+"word": "Victor",
+"start": 9.408,
+"end": 9.808
+},
+{
+"i": 27,
+"word": "Lustig",
+"start": 9.808,
+"end": 10.341
+},
+{
+"i": 28,
+"word": "posed",
+"start": 10.342,
+"end": 10.829
+},
+{
+"i": 29,
+"word": "as",
+"start": 10.829,
+"end": 10.963
+},
+{
+"i": 30,
+"word": "a",
+"start": 10.964,
+"end": 11.052
+},
+{
+"i": 31,
+"word": "government",
+"start": 11.053,
+"end": 11.497
+},
+{
+"i": 32,
+"word": "official,",
+"start": 11.497,
+"end": 12.119
+},
+{
+"i": 33,
+"word": "and",
+"start": 12.208,
+"end": 12.34
+},
+{
+"i": 34,
+"word": "told",
+"start": 12.341,
+"end": 12.608
+},
+{
+"i": 35,
+"word": "a",
+"start": 12.608,
+"end": 12.652
+},
+{
+"i": 36,
+"word": "few",
+"start": 12.653,
+"end": 12.919
+},
+{
+"i": 37,
+"word": "scrap-metal",
+"start": 12.919,
+"end": 13.585
+},
+{
+"i": 38,
+"word": "dealers",
+"start": 13.586,
+"end": 13.986
+},
+{
+"i": 39,
+"word": "the",
+"start": 13.986,
+"end": 14.119
+},
+{
+"i": 40,
+"word": "tower",
+"start": 14.119,
+"end": 14.43
+},
+{
+"i": 41,
+"word": "would",
+"start": 14.431,
+"end": 14.653
+},
+{
+"i": 42,
+"word": "be",
+"start": 14.653,
+"end": 14.786
+},
+{
+"i": 43,
+"word": "sold.",
+"start": 14.786,
+"end": 15.497
+},
+{
+"i": 44,
+"word": "In",
+"start": 15.631,
+"end": 15.808
+},
+{
+"i": 45,
+"word": "secret.",
+"start": 15.808,
+"end": 16.519
+},
+{
+"i": 46,
+"word": "One",
+"start": 17.259,
+"end": 17.569
+},
+{
+"i": 47,
+"word": "dealer,",
+"start": 17.57,
+"end": 17.997
+},
+{
+"i": 48,
+"word": "Andr\u00e9",
+"start": 17.997,
+"end": 18.307
+},
+{
+"i": 49,
+"word": "Poisson,",
+"start": 18.308,
+"end": 19.007
+},
+{
+"i": 50,
+"word": "felt",
+"start": 19.124,
+"end": 19.395
+},
+{
+"i": 51,
+"word": "something",
+"start": 19.395,
+"end": 19.743
+},
+{
+"i": 52,
+"word": "was",
+"start": 19.744,
+"end": 19.9
+},
+{
+"i": 53,
+"word": "off.",
+"start": 19.9,
+"end": 20.56
+},
+{
+"i": 54,
+"word": "So",
+"start": 20.599,
+"end": 20.792
+},
+{
+"i": 55,
+"word": "Lustig",
+"start": 20.792,
+"end": 21.22
+},
+{
+"i": 56,
+"word": "asked",
+"start": 21.221,
+"end": 21.57
+},
+{
+"i": 57,
+"word": "him",
+"start": 21.57,
+"end": 21.686
+},
+{
+"i": 58,
+"word": "for",
+"start": 21.687,
+"end": 21.803
+},
+{
+"i": 59,
+"word": "a",
+"start": 21.803,
+"end": 21.841
+},
+{
+"i": 60,
+"word": "bribe.",
+"start": 21.842,
+"end": 22.463
+},
+{
+"i": 61,
+"word": "That",
+"start": 22.976,
+"end": 23.149
+},
+{
+"i": 62,
+"word": "made",
+"start": 23.15,
+"end": 23.367
+},
+{
+"i": 63,
+"word": "it",
+"start": 23.367,
+"end": 23.453
+},
+{
+"i": 64,
+"word": "feel",
+"start": 23.454,
+"end": 23.758
+},
+{
+"i": 65,
+"word": "real.",
+"start": 23.759,
+"end": 24.28
+},
+{
+"i": 66,
+"word": "Poisson",
+"start": 25.02,
+"end": 25.627
+},
+{
+"i": 67,
+"word": "paid,",
+"start": 25.627,
+"end": 26.28
+},
+{
+"i": 68,
+"word": "and",
+"start": 26.498,
+"end": 26.758
+},
+{
+"i": 69,
+"word": "Lustig",
+"start": 26.759,
+"end": 27.192
+},
+{
+"i": 70,
+"word": "vanished.",
+"start": 27.192,
+"end": 28.019
+},
+{
+"i": 71,
+"word": "Who",
+"start": 28.816,
+"end": 28.941
+},
+{
+"i": 72,
+"word": "do",
+"start": 28.941,
+"end": 29.024
+},
+{
+"i": 73,
+"word": "you",
+"start": 29.025,
+"end": 29.191
+},
+{
+"i": 74,
+"word": "complain",
+"start": 29.191,
+"end": 29.566
+},
+{
+"i": 75,
+"word": "to?",
+"start": 29.566,
+"end": 30.066
+},
+{
+"i": 76,
+"word": "He'd",
+"start": 30.316,
+"end": 30.606
+},
+{
+"i": 77,
+"word": "just",
+"start": 30.607,
+"end": 30.816
+},
+{
+"i": 78,
+"word": "bribed",
+"start": 30.816,
+"end": 31.149
+},
+{
+"i": 79,
+"word": "an",
+"start": 31.15,
+"end": 31.233
+},
+{
+"i": 80,
+"word": "official.",
+"start": 31.233,
+"end": 32.023
+},
+{
+"i": 81,
+"word": "Follow",
+"start": 32.813,
+"end": 33.146
+},
+{
+"i": 82,
+"word": "Bazinga",
+"start": 33.147,
+"end": 33.48
+},
+{
+"i": 83,
+"word": "Reality",
+"start": 33.48,
+"end": 33.998
+},
+{
+"i": 84,
+"word": "on",
+"start": 33.999,
+"end": 34.11
+},
+{
+"i": 85,
+"word": "Instagram,",
+"start": 34.11,
+"end": 34.812
+},
+{
+"i": 86,
+"word": "and",
+"start": 34.85,
+"end": 34.999
+},
+{
+"i": 87,
+"word": "subscribe",
+"start": 34.999,
+"end": 35.443
+},
+{
+"i": 88,
+"word": "on",
+"start": 35.443,
+"end": 35.591
+},
+{
+"i": 89,
+"word": "YouTube",
+"start": 35.591,
+"end": 35.924
+},
+{
+"i": 90,
+"word": "for",
+"start": 35.925,
+"end": 36.073
+},
+{
+"i": 91,
+"word": "the",
+"start": 36.073,
+"end": 36.183
+},
+{
+"i": 92,
+"word": "full",
+"start": 36.183,
+"end": 36.369
+},
+{
+"i": 93,
+"word": "story.",
+"start": 36.369,
+"end": 36.961
+}
+]
+}

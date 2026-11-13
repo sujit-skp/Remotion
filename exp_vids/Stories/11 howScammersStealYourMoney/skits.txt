@@ -1,0 +1,51 @@
+# Story 11 skits for tools/dialogue.mjs (voices chosen at the voiceover step; gaps 50-100 ms)
+@ETHAN <voice-tbd>
+@BRAIN <voice-tbd>
+
+# SKIT 1
+ETHAN: [wry humor] Brain, a man in a nice suit is selling the Golden Gate Bridge. In a hotel room.
+BRAIN: [playful] Don't look it up. Looking things up is for amateurs.
+ETHAN: [wry humor] He just asked for a fifty dollar bribe under the table.
+BRAIN: [playful] A bribe! Then he really works for the government. Give him the wallet before the other buyers get here.
+
+# SKIT 2
+ETHAN: [wry humor] Brain, the man on the phone says our name was found in a rental car full of illegal pineapples.
+BRAIN: [urgent] Oh no. I knew we shouldn't have thought about fruit yesterday!
+ETHAN: [wry humor] Should we hang up and call the real police?
+BRAIN: [urgent] No time for thinking! I've switched off the thinking part to save power for panic. Put the money in a cereal box!
+
+# SKIT 3
+ETHAN: [wry humor] Brain, the teller wants to know why we're taking out all our savings in five dollar bills.
+BRAIN: [urgent] Don't tell her anything. The man on the phone warned us about her!
+ETHAN: [wry humor] She's seventy years old. She's knitting a sweater.
+BRAIN: [urgent] The yarn is an antenna. Tell her we're building a swimming pool. Out of money. Go!
+
+# SKIT 4
+ETHAN: [wry humor] Brain! The computer man opened a black box, and it says hackers from Atlantis are in our account.
+BRAIN: [urgent] Look how fast the letters are scrolling. That means it's real science.
+ETHAN: [wry humor] He says to protect the money, we buy forty two gift cards and scratch them with a coin.
+BRAIN: [playful] Of course. Everyone knows hackers are allergic to scratched silver foil. Start scratching!
+
+# SKIT 5
+ETHAN: [wry humor] Brain! We put ten dollars into the app, and the nice lady let us take out twelve.
+BRAIN: [playful] Two whole dollars! We've beaten Wall Street. Sell the house!
+ETHAN: [wry humor] Now it says our ten million dollars is frozen, unless we pay a blockchain unfreezing fee.
+BRAIN: [urgent] Then we pay it! Or we lose the ten million pretend dollars that only exist on our phone. Do the maths!
+
+# SKIT 6
+ETHAN: [wry humor] Good news, Brain. A man called Agent Cyber Sherlock found our stolen money on the blockchain.
+BRAIN: [playful] Amazing. And he messaged us just twelve minutes after we got robbed. What luck.
+ETHAN: [wry humor] He only needs a three thousand dollar lasso fee to pull it back.
+BRAIN: [playful] Pay him! His handwriting looks exactly like the robber's. So he must know where the money is.
+
+# SKIT 7
+ETHAN: [wry humor] Brain, you're sitting next to me on the couch. So why are you also on a video call, asking for twenty five million dollars?
+BRAIN: [playful] Don't trust couch Brain. Couch Brain is a fake. I'm screen Brain, and I'm wearing a tie, so I'm the boss.
+ETHAN: [wry humor] Your ear just slid down your neck when you coughed.
+BRAIN: [playful] That's normal on British internet. Send the money before couch Brain notices!
+
+# SKIT 8
+ETHAN: [wry humor] Okay Brain, we need a family safe word, in case someone clones my voice.
+BRAIN: [playful] Easy. Our safe word is: give me all your money.
+ETHAN: [wry humor] That is literally what a scammer would say.
+BRAIN: [playful] Fine. New safe word. Broccoli tax return. Nobody has ever said that happily.

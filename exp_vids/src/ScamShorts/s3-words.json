@@ -1,0 +1,565 @@
+{
+"duration": 38.126,
+"lineStarts": [
+0,
+22,
+45,
+56,
+70,
+79
+],
+"words": [
+{
+"i": 0,
+"word": "You",
+"start": 0.177,
+"end": 0.325
+},
+{
+"i": 1,
+"word": "run",
+"start": 0.325,
+"end": 0.473
+},
+{
+"i": 2,
+"word": "a",
+"start": 0.474,
+"end": 0.585
+},
+{
+"i": 3,
+"word": "bank.",
+"start": 0.585,
+"end": 1.103
+},
+{
+"i": 4,
+"word": "You'd",
+"start": 1.14,
+"end": 1.362
+},
+{
+"i": 5,
+"word": "never",
+"start": 1.362,
+"end": 1.621
+},
+{
+"i": 6,
+"word": "fall",
+"start": 1.622,
+"end": 1.881
+},
+{
+"i": 7,
+"word": "for",
+"start": 1.881,
+"end": 2.066
+},
+{
+"i": 8,
+"word": "a",
+"start": 2.066,
+"end": 2.103
+},
+{
+"i": 9,
+"word": "scam.",
+"start": 2.103,
+"end": 2.805
+},
+{
+"i": 10,
+"word": "But",
+"start": 2.843,
+"end": 2.955
+},
+{
+"i": 11,
+"word": "you",
+"start": 2.955,
+"end": 3.066
+},
+{
+"i": 12,
+"word": "just",
+"start": 3.066,
+"end": 3.25
+},
+{
+"i": 13,
+"word": "lost",
+"start": 3.25,
+"end": 3.51
+},
+{
+"i": 14,
+"word": "forty-seven",
+"start": 3.511,
+"end": 4.14
+},
+{
+"i": 15,
+"word": "million",
+"start": 4.14,
+"end": 4.547
+},
+{
+"i": 16,
+"word": "dollars",
+"start": 4.548,
+"end": 4.955
+},
+{
+"i": 17,
+"word": "of",
+"start": 4.955,
+"end": 5.029
+},
+{
+"i": 18,
+"word": "your",
+"start": 5.029,
+"end": 5.177
+},
+{
+"i": 19,
+"word": "bank's",
+"start": 5.177,
+"end": 5.399
+},
+{
+"i": 20,
+"word": "money.",
+"start": 5.4,
+"end": 5.844
+},
+{
+"i": 21,
+"word": "How?",
+"start": 6.316,
+"end": 6.908
+},
+{
+"i": 22,
+"word": "Shan",
+"start": 7.641,
+"end": 8.085
+},
+{
+"i": 23,
+"word": "Hanes",
+"start": 8.085,
+"end": 8.485
+},
+{
+"i": 24,
+"word": "ran",
+"start": 8.485,
+"end": 8.662
+},
+{
+"i": 25,
+"word": "a",
+"start": 8.663,
+"end": 8.707
+},
+{
+"i": 26,
+"word": "small",
+"start": 8.707,
+"end": 9.107
+},
+{
+"i": 27,
+"word": "bank",
+"start": 9.107,
+"end": 9.418
+},
+{
+"i": 28,
+"word": "in",
+"start": 9.418,
+"end": 9.551
+},
+{
+"i": 29,
+"word": "Elkhart, Kansas.",
+"start": 9.552,
+"end": 10.884
+},
+{
+"i": 30,
+"word": "He",
+"start": 11.017,
+"end": 11.24
+},
+{
+"i": 31,
+"word": "got",
+"start": 11.241,
+"end": 11.463
+},
+{
+"i": 32,
+"word": "drawn",
+"start": 11.463,
+"end": 11.818
+},
+{
+"i": 33,
+"word": "into",
+"start": 11.818,
+"end": 12.129
+},
+{
+"i": 34,
+"word": "a",
+"start": 12.129,
+"end": 12.173
+},
+{
+"i": 35,
+"word": "pig",
+"start": 12.174,
+"end": 12.574
+},
+{
+"i": 36,
+"word": "butchering",
+"start": 12.574,
+"end": 13.062
+},
+{
+"i": 37,
+"word": "scheme,",
+"start": 13.063,
+"end": 13.729
+},
+{
+"i": 38,
+"word": "and",
+"start": 13.729,
+"end": 13.906
+},
+{
+"i": 39,
+"word": "believed",
+"start": 13.907,
+"end": 14.351
+},
+{
+"i": 40,
+"word": "he",
+"start": 14.352,
+"end": 14.396
+},
+{
+"i": 41,
+"word": "was",
+"start": 14.396,
+"end": 14.573
+},
+{
+"i": 42,
+"word": "investing",
+"start": 14.574,
+"end": 15.107
+},
+{
+"i": 43,
+"word": "in",
+"start": 15.107,
+"end": 15.24
+},
+{
+"i": 44,
+"word": "crypto.",
+"start": 15.241,
+"end": 15.818
+},
+{
+"i": 45,
+"word": "In 2023,",
+"start": 16.841,
+"end": 18.102
+},
+{
+"i": 46,
+"word": "he",
+"start": 18.102,
+"end": 18.319
+},
+{
+"i": 47,
+"word": "made",
+"start": 18.32,
+"end": 18.493
+},
+{
+"i": 48,
+"word": "eleven",
+"start": 18.494,
+"end": 19.101
+},
+{
+"i": 49,
+"word": "wire",
+"start": 19.101,
+"end": 19.449
+},
+{
+"i": 50,
+"word": "transfers",
+"start": 19.45,
+"end": 20.058
+},
+{
+"i": 51,
+"word": "of",
+"start": 20.059,
+"end": 20.144
+},
+{
+"i": 52,
+"word": "his",
+"start": 20.145,
+"end": 20.275
+},
+{
+"i": 53,
+"word": "own",
+"start": 20.275,
+"end": 20.536
+},
+{
+"i": 54,
+"word": "bank's",
+"start": 20.537,
+"end": 20.884
+},
+{
+"i": 55,
+"word": "money.",
+"start": 20.885,
+"end": 21.363
+},
+{
+"i": 56,
+"word": "The",
+"start": 21.876,
+"end": 21.992
+},
+{
+"i": 57,
+"word": "bank",
+"start": 21.992,
+"end": 22.225
+},
+{
+"i": 58,
+"word": "failed.",
+"start": 22.225,
+"end": 22.729
+},
+{
+"i": 59,
+"word": "Hanes",
+"start": 23.274,
+"end": 23.623
+},
+{
+"i": 60,
+"word": "was",
+"start": 23.623,
+"end": 23.778
+},
+{
+"i": 61,
+"word": "sentenced",
+"start": 23.779,
+"end": 24.205
+},
+{
+"i": 62,
+"word": "to",
+"start": 24.205,
+"end": 24.322
+},
+{
+"i": 63,
+"word": "more",
+"start": 24.322,
+"end": 24.554
+},
+{
+"i": 64,
+"word": "than",
+"start": 24.554,
+"end": 24.709
+},
+{
+"i": 65,
+"word": "twenty-four",
+"start": 24.71,
+"end": 25.293
+},
+{
+"i": 66,
+"word": "years",
+"start": 25.293,
+"end": 25.641
+},
+{
+"i": 67,
+"word": "in",
+"start": 25.642,
+"end": 25.719
+},
+{
+"i": 68,
+"word": "federal",
+"start": 25.719,
+"end": 26.108
+},
+{
+"i": 69,
+"word": "prison.",
+"start": 26.109,
+"end": 26.575
+},
+{
+"i": 70,
+"word": "Scams",
+"start": 27.49,
+"end": 28.055
+},
+{
+"i": 71,
+"word": "don't",
+"start": 28.056,
+"end": 28.36
+},
+{
+"i": 72,
+"word": "target",
+"start": 28.36,
+"end": 28.707
+},
+{
+"i": 73,
+"word": "your",
+"start": 28.708,
+"end": 28.881
+},
+{
+"i": 74,
+"word": "brain.",
+"start": 28.882,
+"end": 29.49
+},
+{
+"i": 75,
+"word": "They",
+"start": 29.663,
+"end": 29.881
+},
+{
+"i": 76,
+"word": "target",
+"start": 29.882,
+"end": 30.315
+},
+{
+"i": 77,
+"word": "your",
+"start": 30.315,
+"end": 30.533
+},
+{
+"i": 78,
+"word": "trust.",
+"start": 30.534,
+"end": 31.272
+},
+{
+"i": 79,
+"word": "Follow",
+"start": 32.326,
+"end": 32.696
+},
+{
+"i": 80,
+"word": "Bazinga",
+"start": 32.696,
+"end": 33.066
+},
+{
+"i": 81,
+"word": "Reality",
+"start": 33.066,
+"end": 33.584
+},
+{
+"i": 82,
+"word": "on",
+"start": 33.585,
+"end": 33.696
+},
+{
+"i": 83,
+"word": "Instagram,",
+"start": 33.696,
+"end": 34.399
+},
+{
+"i": 84,
+"word": "and",
+"start": 34.4,
+"end": 34.511
+},
+{
+"i": 85,
+"word": "subscribe",
+"start": 34.511,
+"end": 34.992
+},
+{
+"i": 86,
+"word": "on",
+"start": 34.992,
+"end": 35.102
+},
+{
+"i": 87,
+"word": "YouTube",
+"start": 35.102,
+"end": 35.473
+},
+{
+"i": 88,
+"word": "for",
+"start": 35.474,
+"end": 35.584
+},
+{
+"i": 89,
+"word": "the",
+"start": 35.584,
+"end": 35.695
+},
+{
+"i": 90,
+"word": "full",
+"start": 35.695,
+"end": 35.844
+},
+{
+"i": 91,
+"word": "story.",
+"start": 35.844,
+"end": 36.399
+}
+]
+}
