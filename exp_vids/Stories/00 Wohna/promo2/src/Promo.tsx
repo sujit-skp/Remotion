@@ -2,8 +2,8 @@
 // Every cue is anchored to a VO word: W(i) = start frame of word i in src/words.json.
 import React from "react";
 import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame } from "remotion";
-import { INOUT, Avatar, Backdrop, C, Card, Clip, Dot, HEAD, lerp, Line, Logo, pop, quadMatrix, UI, W, Wipe } from "./kit";
-import { Browser, ChatWindow, ContractPage, Cursor, ListingPage, PayCard, PhoneBookings, RequestPage, SearchPage } from "./ui";
+import { INOUT, Backdrop, C, Card, Clip, Dot, HEAD, lerp, Line, Logo, pop, quadMatrix, quadPoint, UI, W, WE } from "./kit";
+import { Browser, ChatWindow, ContractPage, Cursor, HOME_CTA, HomePage, ListingPage, PayCard, PhoneBookings, SearchPage } from "./ui";
 
 // laptop screen corners in clip s4 (measured, steady from 1.6 s): TL, TR, BR, BL
 const SCREEN: [number, number][] = [[587, 527], [910, 491], [972, 741], [655, 830]];
@@ -11,10 +11,13 @@ const SCREEN: [number, number][] = [[587, 527], [910, 491], [972, 741], [655, 83
 // --- segment frames (absolute) ---
 const S = {
   hook1: 0, hook2: W(2) - 2, hook3: W(4) - 2, trio: W(7),
-  laptop: W(12) - 14, search: W(12) + 40, listing: W(21) - 4, chat: W(27) - 4,
-  scene4: W(32) - 4, approved: W(41) - 3, pay: W(41) + 60,
-  sign: W(51) - 3, payoff: W(53) + 2, end: W(56) - 3,
+  // v11: slower from here on. The laptop shot fills the pause after "home!"; every later shot starts ~0.4 s before
+  // its first word so the 24-frame dissolve is finished when the voice comes in.
+  laptop: WE(11) + 2, search: W(12) - 14, listing: W(21) - 12, chat: W(27) - 12,
+  scene4: W(32) - 12, approved: W(41) - 10, pay: W(42) - 14,
+  sign: W(51) - 10, payoff: W(53) - 8, end: W(56) - 10,
 };
+const LAPTOP = { push: 12, len: 52, click: 66 }; // frames inside the laptop shot (mirrored in mix.py)
 
 // every shot fades in over the previous one (no hard wipes); `fade` frames of overlap
 // latest start (s) so a shot of `frames` (+10 fade) still ends inside a 7.9 s clip
@@ -27,12 +30,12 @@ const fit = (from: number, frames: number) => Math.max(0, Math.min(from, 7.8 - (
 // the content fades out over the last `out` frames — so backgrounds dissolve into each other and two layouts never
 // overlap. Photo shots (no `solid`) dissolve as a whole.
 const Seq: React.FC<{ a: number; b: number; fade?: number; solid?: boolean; tone?: "light" | "blue"; out?: number; delay?: number; children: React.ReactNode }> = ({
-  a, b, fade = 18, solid, tone = "light", out = 0, delay = 0, children,
+  a, b, fade = 24, solid, tone = "light", out = 0, delay = 0, children,
 }) => (
-  <Sequence from={a} durationInFrames={b - a + 24}>
+  <Sequence from={a} durationInFrames={b - a + 30}>
     <FadeIn n={a > 0 ? fade : 0}>
       {solid && <Backdrop tone={tone} />}
-      <FadeIn n={a > 0 && delay ? 14 : 0} start={delay} out={out ? [b - a - out, b - a] : undefined}>{children}</FadeIn>
+      <FadeIn n={a > 0 && delay ? 18 : 0} start={delay} out={out ? [b - a - out, b - a] : undefined}>{children}</FadeIn>
     </FadeIn>
   </Sequence>
 );
@@ -91,35 +94,30 @@ const SearchBar: React.FC<{ at: number }> = ({ at }) => {
   );
 };
 
-// Homepage shown on Mia's laptop before the camera pushes into the screen
-const ScreenHome: React.FC = () => (
-  <div style={{ width: 1280, height: 800, background: "#fff", fontFamily: UI, display: "flex", flexDirection: "column" }}>
-    <div style={{ height: 90, display: "flex", alignItems: "center", padding: "0 40px", borderBottom: `1px solid ${C.line}` }}><Logo size={44} textSize={30} /></div>
-    <div style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 30, background: C.soft }}>
-      <div style={{ fontFamily: HEAD, fontWeight: 800, fontSize: 84, color: C.ink }}>Search. Book. <span style={{ color: C.coral }}>Sign.</span></div>
-      <div style={{ width: 860, height: 96, borderRadius: 48, background: "#fff", border: `2px solid ${C.line}`, display: "flex", alignItems: "center", padding: "0 12px 0 36px", fontSize: 30, color: "#9aa0ab" }}>
-        <span style={{ flex: 1 }}>Where? · When?</span>
-        <div style={{ height: 72, padding: "0 40px", borderRadius: 36, background: C.coral, color: "#fff", display: "grid", placeItems: "center", fontWeight: 700 }}>Search</div>
-      </div>
-    </div>
-  </div>
-);
-
-const Laptop: React.FC<{ push: number }> = ({ push }) => {
+// v11 (user, 2026-11-11): the laptop shows the real home screen and the camera pushes all the way into its
+// "Search homes" button, which the cursor then clicks. One continuous zoom about a fixed point, so the button drifts
+// from where it sits on the laptop to ZOOM_TO while it grows; the room behind softens like a shallow depth of field.
+const ZMAX = 5, ZOOM_TO: [number, number] = [860, 560];
+const Laptop: React.FC<{ push: number; len: number; click: number }> = ({ push, len, click }) => {
   const f = useCurrentFrame();
-  // gentle push (max 2.6x so the 1080p clip stays sharp); the full-screen site crossfades in on top
-  const z = lerp(f, push, push + 40, 1, 2.6, (t) => t * t * (3 - 2 * t));
-  const cx = 780, cy = 655;
+  const k = lerp(f, push, push + len, 0, 1, (t) => t * t * (3 - 2 * t));
+  const z = Math.pow(ZMAX, k);
+  const m = (z - 1) / (ZMAX - 1);
+  const [ox, oy] = quadPoint(1280, 800, SCREEN, HOME_CTA[0], HOME_CTA[1]); // the button on the laptop in the clip
+  const tx = ox + (ZOOM_TO[0] - ox) * m, ty = oy + (ZOOM_TO[1] - oy) * m;
   // the site is mapped straight onto the ZOOMED screen corners each frame and laid out at 2x,
   // so its text is drawn at final size (not a small picture enlarged afterwards)
-  const quad = SCREEN.map(([x, y]) => [cx + (x - cx) * z, cy + (y - cy) * z] as [number, number]);
+  const quad = SCREEN.map(([x, y]) => [tx + (x - ox) * z, ty + (y - oy) * z] as [number, number]);
   return (
-    <AbsoluteFill>
-      <AbsoluteFill style={{ transform: `scale(${z})`, transformOrigin: `${cx}px ${cy}px` }}>
+    <AbsoluteFill style={{ background: "#e9dfd2" }}>
+      <AbsoluteFill style={{ transform: `translate(${tx - ox * z}px, ${ty - oy * z}px) scale(${z})`, transformOrigin: "0 0", filter: `blur(${m * 1.1}px)` }}>
         <Clip n={4} from={1.7} drift={0} />
       </AbsoluteFill>
       <div style={{ position: "absolute", left: 0, top: 0, width: 2560, height: 1600, transformOrigin: "0 0", transform: quadMatrix(2560, 1600, quad), filter: "brightness(.97) contrast(1.02)" }}>
-        <div style={{ width: 1280, height: 800, transform: "scale(2)", transformOrigin: "0 0" }}><ScreenHome /></div>
+        <div style={{ position: "relative", width: 1280, height: 800, transform: "scale(2)", transformOrigin: "0 0" }}>
+          <HomePage click={click} />
+          <Cursor size={1.5} path={[[push + 6, 760, 600], [click - 8, HOME_CTA[0] + 96, HOME_CTA[1] + 2]]} clicks={[click]} />
+        </div>
         <div style={{ position: "absolute", inset: 0, background: "linear-gradient(130deg, rgba(255,255,255,.12), transparent 40%)" }} />
       </div>
     </AbsoluteFill>
@@ -177,19 +175,23 @@ const EndCard: React.FC<{ just: number }> = ({ just }) => {
 export const Promo: React.FC<{ audio?: boolean }> = ({ audio = true }) => {
   const r = (i: number, seg: number) => W(i) - seg; // VO word -> frame inside a segment
   const sb = S.search;
-  const tDates = Math.max(r(14, sb), 10); // "dates" is spoken during the push-in: fill it as soon as the page is up
-  // each person holds the screen ~1 s: Mia (dates) -> Daniel (budget) -> the couple (type) -> Search
-  const tDaniel = Math.max(r(15, sb), tDates + 30);
-  const tBudget = Math.max(r(17, sb), tDaniel + 8);
-  const tCouple = Math.max(r(18, sb), tBudget + 24);
+  const tDates = Math.max(r(14, sb), 34); // the page is fully up ~26 frames in; the date fills on/after "dates"
+  // each person holds the screen ~1.5 s: Mia (dates) -> Daniel (budget) -> the couple (type) -> Search
+  const tDaniel = Math.max(r(15, sb) - 8, tDates + 30);
+  const tBudget = Math.max(r(17, sb), tDaniel + 10);
+  const tCouple = Math.max(r(18, sb) - 8, tBudget + 26);
   const tType = Math.max(r(20, sb), tCouple + 12);
+  const tSearch = tType + 14;
+  // scene 4 (phone): tap Send Request on "request." -> Track request -> slow slide -> twist -> edit -> track
+  const s4 = S.scene4;
+  const p4 = { sent: r(34, s4), go: r(34, s4) + 46, twist: r(35, s4), edit: r(37, s4) + 2, track: r(39, s4) + 2 };
   return (
     <AbsoluteFill style={{ background: "#fff" }}>
       {/* 1 · Different lives. Same search. (0–5 s) */}
       <Seq a={S.hook1} b={S.hook2} fade={8}><Clip n={1} from={fit(1.5, S.hook2)} zoom={1.08} ox={55} oy={30} /><Chip text="New university?" /></Seq>
       <Seq a={S.hook2} b={S.hook3} fade={8}><Clip n={2} from={fit(2.1, S.hook3 - S.hook2)} zoom={1.06} ox={55} oy={30} /><Chip text="New job?" /></Seq>
       <Seq a={S.hook3} b={S.trio} fade={8}><Clip n={3} from={fit(0.3, S.trio - S.hook3)} zoom={1.1} ox={58} oy={45} /><Chip text="New chapter together?" /></Seq>
-      <Seq a={S.trio} b={S.laptop}>
+      <Seq a={S.trio} b={S.laptop} fade={18}>
         <Trio
           clips={[{ n: 1, from: fit(4.9, S.laptop - S.trio), pos: "56% 50%" }, { n: 2, from: fit(4.9, S.laptop - S.trio), pos: "60% 50%" }, { n: 3, from: fit(4.9, S.laptop - S.trio), pos: "60% 50%" }]}
           band={
@@ -203,16 +205,16 @@ export const Promo: React.FC<{ audio?: boolean }> = ({ audio = true }) => {
       </Seq>
 
       {/* 2 · Search your way (5–10 s): push into Mia's laptop, then the real search flow */}
-      <Seq a={S.laptop} b={S.search}><Laptop push={12} /></Seq>
-      <Seq a={S.search} b={S.listing} solid delay={6} out={10}>
+      <Seq a={S.laptop} b={S.search}><Laptop {...LAPTOP} /></Seq>
+      <Seq a={S.search} b={S.listing} solid delay={2} out={14}>
         <Backdrop />
         <FadeScale>
           <div style={{ position: "absolute", left: 60, top: 140, transform: "scale(1.22)", transformOrigin: "0 0" }}>
             <Browser w={980} h={650}>
-              <SearchPage t={{ dates: tDates, daniel: tDaniel, budget: tBudget, couple: tCouple, type: tType, search: tType + 8 }} />
+              <SearchPage t={{ dates: tDates, daniel: tDaniel, budget: tBudget, couple: tCouple, type: tType, search: tSearch }} />
               <Cursor
-                path={[[0, 420, 420], [tDates - 2, 190, 170], [tDaniel, 190, 170], [tBudget - 2, 669, 194], [tBudget + 10, 825, 194], [tType - 3, 442, 250], [tType + 7, 850, 250]]}
-                clicks={[tDates - 2, tBudget - 2, tType - 3, tType + 8]}
+                path={[[8, 420, 420], [tDates - 2, 190, 170], [tDaniel + 4, 190, 170], [tBudget - 2, 669, 194], [tBudget + 14, 825, 194], [tCouple + 2, 825, 194], [tType - 3, 442, 250], [tType + 2, 442, 250], [tSearch - 2, 850, 250]]}
+                clicks={[tDates - 2, tBudget - 2, tType - 3, tSearch]}
               />
             </Browser>
           </div>
@@ -225,7 +227,7 @@ export const Promo: React.FC<{ audio?: boolean }> = ({ audio = true }) => {
       </Seq>
 
       {/* 3 · Transparency, without the detective work (10–15 s) */}
-      <Seq a={S.listing} b={S.chat} solid delay={6} out={10}>
+      <Seq a={S.listing} b={S.chat} solid delay={2} out={14}>
         <Backdrop />
         <div style={{ position: "absolute", left: 50, top: 130 }}>
           <div style={{ transform: "scale(1.28)", transformOrigin: "0 0" }}><Browser w={1010} h={662}><ListingPage t={{ open: 0, costs: r(24, S.listing) + 2 }} /></Browser></div>
@@ -235,47 +237,57 @@ export const Promo: React.FC<{ audio?: boolean }> = ({ audio = true }) => {
           <Line at={r(26, S.listing) + 6} out={S.chat - S.listing} size={74} color={C.coral} style={{ marginTop: 22 }}>AND WHEN<Dot color={C.blue} /></Line>
         </div>
       </Seq>
-      <Seq a={S.chat} b={S.scene4} solid delay={6} out={10}>
+      <Seq a={S.chat} b={S.scene4} solid delay={2} out={14}>
         <Backdrop />
         <Card x={70} y={150} w={900} h={740}><Clip n={5} from={fit(0.9, S.scene4 - S.chat)} zoom={1.25} ox={55} oy={45} /></Card>
-        <Card x={1030} y={150} w={820} h={640} at={4} from="right"><ChatWindow t={{ type: r(27, S.chat) + 6, send: r(31, S.chat) + 8 }} /></Card>
+        <Card x={1030} y={150} w={820} h={640} at={6} from="right"><ChatWindow t={{ type: r(27, S.chat) + 6, send: r(31, S.chat) + 8 }} /></Card>
         <Caption out={S.scene4 - S.chat} at={r(29, S.chat)} x={1030} y={830}>Questions? We're not mind readers. 😉</Caption>
       </Seq>
 
       {/* 4 · Life happens. Wohna gets it. (15–20 s): one shot — request sent, plot twist, dates edited, still trackable */}
-      <Seq a={S.scene4} b={S.approved} solid delay={6} out={10}>
+      {/* v11: the phone starts in the middle (Send Request -> "Request sent!" -> Track request -> slow slide to Bookings),
+          then glides right as Mia's plot twist comes in; the edit (pencil -> dates -> submit) plays beside her. */}
+      <Seq a={S.scene4} b={S.approved} solid delay={2} out={14}>
         <Backdrop />
-        <Card x={60} y={130} w={600} h={800}>
-          {/* s6 = the user's regenerated clip (s6.1, 2026-11-07): one continuous take, "oh no" face ~1.5–3 s, two-handed shrug ~3.7 s */}
-          <Clip n={6} from={fit(0.3, S.approved - S.scene4)} zoom={1.75} ox={50} oy={34} pos="72% 50%" drift={0.04} />
-        </Card>
-        <Sticker at={r(35, S.scene4) + 2} x={90} y={70} rot={-5}>PLOT TWIST!</Sticker>
-        <Caption out={S.approved - S.scene4} at={r(36, S.scene4)} x={110} y={958} light>Well… plans changed.</Caption>
-        <div style={{ position: "absolute", left: 720, top: 360, width: 640 }}>
-          <Line at={r(35, S.scene4) + 6} out={S.approved - S.scene4} size={84} color={C.coral}>NEW DATES?</Line>
-          <Line at={r(39, S.scene4)} out={S.approved - S.scene4} size={84} style={{ marginTop: 18 }}>NO DRAMA<Dot /></Line>
+        <div style={{ position: "absolute", left: 130, top: 400, width: 560 }}>
+          <Line at={r(32, s4)} out={p4.twist - 14} size={84}>SEND YOUR<br />REQUEST<Dot /></Line>
         </div>
-        <div style={{ position: "absolute", left: 1420, top: 120, transform: `scale(1.06)`, transformOrigin: "top left" }}><PhoneBookings t={{ sent: r(34, S.scene4), edit: r(37, S.scene4) + 2, track: r(39, S.scene4) + 2 }} /></div>
+        <div style={{ position: "absolute", left: 1290, top: 400, width: 560 }}>
+          <Line at={p4.go - 20} out={p4.twist - 14} size={84} color={C.coral}>THEN<br />TRACK IT<Dot color={C.blue} /></Line>
+        </div>
+        <Sequence from={p4.twist - 12}>
+          <Card x={60} y={130} w={600} h={800}>
+            {/* s6 = the user's regenerated clip (s6.1, 2026-11-07): one continuous take, "oh no" face ~1.5–3 s, two-handed shrug ~3.7 s */}
+            <Clip n={6} from={0.3} zoom={1.75} ox={50} oy={34} pos="72% 50%" drift={0.04} />
+          </Card>
+        </Sequence>
+        <Sticker at={p4.twist + 2} x={90} y={70} rot={-5}>PLOT TWIST!</Sticker>
+        <Caption out={S.approved - s4} at={r(36, s4)} x={110} y={958} light>Well… plans changed.</Caption>
+        <div style={{ position: "absolute", left: 720, top: 360, width: 640 }}>
+          <Line at={p4.twist + 6} out={S.approved - s4} size={84} color={C.coral}>NEW DATES?</Line>
+          <Line at={r(39, s4)} out={S.approved - s4} size={84} style={{ marginTop: 18 }}>NO DRAMA<Dot /></Line>
+        </div>
+        <PhoneSlot from={p4.twist - 16} to={p4.twist + 18}><PhoneBookings t={p4} /></PhoneSlot>
       </Seq>
 
       {/* 5 · Secure booking, simple pricing (20–25 s) */}
       <Seq a={S.approved} b={S.pay}>
         <Clip n={7} from={fit(3.6, S.pay - S.approved)} zoom={1.25} ox={60} oy={40} />
-        <Notice at={8} title="Wohna" body="Good news! Your booking request was approved." />
+        <Notice at={12} title="Wohna" body="Good news! Your booking request was approved." />
       </Seq>
-      <Seq a={S.pay} b={S.sign} solid tone="blue" delay={6} out={10}>
+      <Seq a={S.pay} b={S.sign} solid tone="blue" delay={2} out={14}>
         <Backdrop tone="blue" />
-        <div style={{ position: "absolute", left: 120, top: 190, transform: "scale(1.2)", transformOrigin: "0 0" }}><PayCardIn><PayCard t={{ pay: 10, fee: r(48, S.pay) }} /></PayCardIn></div>
+        <div style={{ position: "absolute", left: 120, top: 190, transform: "scale(1.2)", transformOrigin: "0 0" }}><PayCardIn><PayCard t={{ pay: r(43, S.pay), fee: r(48, S.pay) }} /></PayCardIn></div>
         <div style={{ position: "absolute", left: 975, top: 210, width: 900 }}>
-          <Shield at={4} />
-          <Line at={6} out={S.sign - S.pay} size={84} color="#fff" style={{ marginTop: 18 }}>SECURE BOOKING<Dot /></Line>
+          <Shield at={r(43, S.pay) - 4} />
+          <Line at={r(43, S.pay)} out={S.sign - S.pay} size={84} color="#fff" style={{ marginTop: 18 }}>SECURE BOOKING<Dot /></Line>
           <Line at={r(48, S.pay)} out={S.sign - S.pay} size={84} color="#fff" style={{ marginTop: 14 }}>ONE LOW, <span style={{ color: C.coral }}>FLAT FEE</span><Dot color="#fff" /></Line>
           <Pill at={r(50, S.pay)}>NO PERCENTAGE-BASED COMMISSION</Pill>
         </div>
       </Seq>
 
       {/* 6 · The next chapter begins (25–30 s) */}
-      <Seq a={S.sign} b={S.payoff} solid delay={6} out={10}>
+      <Seq a={S.sign} b={S.payoff} solid delay={2} out={14}>
         <Backdrop />
         <div style={{ position: "absolute", left: -260, top: 0, width: 1920, height: 1080, transform: "scale(1.18)", transformOrigin: "960px 540px" }}><ContractPage t={{ arrive: 0, sign: r(51, S.sign) + 6 }} /></div>
         <div style={{ position: "absolute", left: 1330, top: 420 }}><Line at={r(51, S.sign)} out={S.payoff - S.sign} size={84}>SIGN<br />ONLINE<Dot /></Line></div>
@@ -337,6 +349,13 @@ const Pill: React.FC<{ at: number; children: React.ReactNode }> = ({ at, childre
       {children}
     </div>
   );
+};
+
+// The phone of scene 4: centred while the request is sent and tracked, then it glides to the right for the plot twist
+const PhoneSlot: React.FC<{ from: number; to: number; children: React.ReactNode }> = ({ from, to, children }) => {
+  const f = useCurrentFrame();
+  const x = lerp(f, from, to, 720, 1380, INOUT);
+  return <div style={{ position: "absolute", left: x, top: 48, transform: "scale(1.2)", transformOrigin: "top left" }}>{children}</div>;
 };
 
 const FadeScale: React.FC<{ children: React.ReactNode }> = ({ children }) => {

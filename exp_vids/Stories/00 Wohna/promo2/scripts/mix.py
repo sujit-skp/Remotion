@@ -13,14 +13,20 @@ W = {w["i"]: w["start"] for w in WORDS["words"]}
 fr = lambda i: round(W[i] * 30)          # same rounding as the video's W()
 F = lambda frame: frame / 30
 # segment starts, as in src/Promo.tsx
-S = dict(trio=fr(7), laptop=fr(12) - 14, search=fr(12) + 40, listing=fr(21) - 4, chat=fr(27) - 4, request=fr(32) - 4,
-         twist=fr(35) + 2, edit=fr(37), approved=fr(41) - 3, pay=fr(41) + 60, sign=fr(51) - 3, payoff=fr(53) + 2, end=fr(56) - 3)
+WEND = {w["i"]: w["end"] for w in WORDS["words"]}
+S = dict(trio=fr(7), laptop=round(WEND[11] * 30) + 2, search=fr(12) - 14, listing=fr(21) - 12, chat=fr(27) - 12, request=fr(32) - 12,
+         twist=fr(35) + 2, edit=fr(37) + 2, approved=fr(41) - 10, pay=fr(42) - 14, sign=fr(51) - 10, payoff=fr(53) - 8, end=fr(56) - 10)
+LAPTOP = dict(push=12, click=66)                               # src/Promo.tsx LAPTOP
+PHONE = dict(go=46, sheet=8, d_in=34, d_out=52, submit=76, done=88)   # src/Promo.tsx p4.go, src/ui.tsx PHONE_EDIT
 sb = S["search"]
-tDates = max(fr(14) - sb, 10)
-tDaniel = max(fr(15) - sb, tDates + 30)
-tBudget = max(fr(17) - sb, tDaniel + 8)
-tCouple = max(fr(18) - sb, tBudget + 24)
+tDates = max(fr(14) - sb, 34)
+tDaniel = max(fr(15) - sb - 8, tDates + 30)
+tBudget = max(fr(17) - sb, tDaniel + 10)
+tCouple = max(fr(18) - sb - 8, tBudget + 26)
 tType = max(fr(20) - sb, tCouple + 12)
+tSearch = tType + 14
+GO = fr(34) + PHONE["go"]                                      # tap "Track request"
+ED = S["edit"]                                                 # tap the edit pencil
 
 
 def read_wav(p):
@@ -44,7 +50,7 @@ FAM = {
     "soft": ["whoosh-soft"],
     "swipe": ["swipe-v", "swipe-v1", "swipe-v2", "swipe-v3", "swipe-synth", "swipe-synth1", "swipe-synth2"],
     "pop": ["pop-v", "pop-v1", "pop-v2", "pop-v3", "pop-synth", "pop-synth1", "pop-synth2", "pop"],
-    "tick": ["pop-small-v", "pop-small-v1", "pop-small-v2", "pop-small-v3", "pop-small-v4", "pop-small-synth", "pop-small-synth1", "pop-small-synth2"],
+    "tick": ["pop-small-v", "pop-small-v1", "pop-small-v2", "pop-small-v3", "pop-small-v4", "pop-small-synth", "pop-small-synth1", "pop-small-synth2", "pop-small"],
     "click": ["click-v", "click-v1", "click-v2", "click-v3", "click-synth", "click-synth1", "click-synth2", "click"],
     "ding": ["ding-synth", "ding-synth1", "ding-synth2", "ding"],
     "notif": ["notification", "notification1"],
@@ -69,18 +75,22 @@ CUES = [
     (s("trio"), "whoosh", -16, 0),
     (W[10] - 0.2, "swipe", -10, -0.3), (W[11] + 0.05, "pop", -12, 0),
     # 2 search: push into the laptop, a click on each filter, headline ticks, results
-    (s("laptop", 12), "soft", -12, 0), (F(sb + tDates - 2), "click", -12, -0.2), (F(sb + tDates), "tick", -15, 0.4),
+    (s("laptop", LAPTOP["push"]), "soft", -12, 0), (s("laptop", LAPTOP["click"]), "click", -11, 0),
+    (F(sb + tDates - 2), "click", -12, -0.2), (F(sb + tDates), "tick", -15, 0.4),
     (F(sb + tBudget - 2), "click", -12, 0), (F(sb + tBudget), "tick", -15, 0.4), (F(sb + tType - 3), "click", -12, 0), (F(sb + tType), "tick", -15, 0.4),
-    (F(sb + tType + 8), "click", -11, 0.2),
+    (F(sb + tSearch), "click", -11, 0.2),
     # 3 listing + chat
     (s("listing"), "whoosh", -16, 0), (s("listing", 10), "ding", -12, -0.2), (W[24] + 0.07, "tick", -15, 0.2), (W[24] + 0.27, "tick", -15, 0.25), (W[24] + 0.47, "coins", -18, 0.3),
     (s("chat", 2), "swipe", -14, -0.3), (s("chat", 6), "swipe", -14, 0.3), (W[27] + 0.2, "typing", -17, 0.3), (W[31] + 0.27, "pop", -11, 0.3),
     # 4 request -> plot twist -> edit + track
-    (s("request"), "whoosh", -16, 0), (W[34], "click", -11, 0.4), (W[34] + 0.14, "ding", -12, 0.4),
+    # 4 request sent -> Track request tap -> slow slide -> plot twist -> edit (pencil, two dates, submit) -> track
+    (s("request"), "whoosh", -16, 0), (W[34], "click", -11, 0), (W[34] + 0.14, "ding", -12, 0),
+    (F(GO), "pop", -12, 0), (F(GO + 8), "swipe", -12, 0),
     (s("twist", -4), "phone-buzz", -16, -0.3), (s("twist"), "boing", -13, -0.2),
-    (W[37] + 0.07, "click", -12, 0.4), (W[37] + 0.4, "click", -13, 0.4), (W[39] + 0.07, "tick", -13, 0.4),
+    (F(ED), "click", -12, 0.4), (F(ED + PHONE["sheet"]), "swipe", -15, 0.4), (F(ED + PHONE["d_in"] - 2), "tick", -13, 0.3), (F(ED + PHONE["d_out"] - 2), "tick", -13, 0.5),
+    (F(ED + PHONE["submit"]), "tick", -12, 0.4), (F(ED + PHONE["done"]), "pop", -11, 0.4), (W[39] + 0.07, "tick", -13, 0.4),
     # 5 approval + secure payment
-    (s("approved"), "whoosh", -16, 0), (s("approved", 5), "notif", -10, -0.3),
+    (s("approved"), "whoosh", -16, 0), (s("approved", 12), "notif", -10, -0.3),
     (s("pay", 1), "swipe", -12, -0.3), (W[43] - 0.07, "sparkle", -10, 0.3), (W[43] + 0.13, "click", -13, -0.3), (W[48], "pop", -12, 0.3), (W[50], "pop", -11, 0.3),
     # 6 sign -> payoff -> end card
     (s("sign"), "whoosh", -16, 0), (s("sign", 1), "swipe", -12, -0.2), (W[51] + 0.13, "marker", -14, 0), (W[51] + 0.7, "thud-synth", -12, 0),

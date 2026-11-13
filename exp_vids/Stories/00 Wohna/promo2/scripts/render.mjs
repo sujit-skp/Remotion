@@ -11,7 +11,7 @@ const root = path.resolve(import.meta.dirname, "..");
 const uhd = process.argv.includes("--4k");
 const scale = uhd ? 2 : 1;
 const frames = path.join(root, "media", "videos", "frames");
-const out = path.join(root, "media", "videos", uhd ? "Wohna-Promo2-4K.mp4" : "Wohna-Promo2-1080p-v10.mp4");
+const out = path.join(root, "media", "videos", uhd ? "Wohna-Promo2-4K.mp4" : "Wohna-Promo2-1080p-v11.mp4");
 fs.rmSync(frames, { recursive: true, force: true });
 fs.mkdirSync(frames, { recursive: true });
 

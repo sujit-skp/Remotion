@@ -127,6 +127,28 @@ def s_pop(L, small=False):
     return reverb(pan(body + click, rng.uniform(-0.2, 0.2)), 0.4, 0.12)
 
 
+def s_clap(L):
+    # one hand clap (a burst of band-passed noise with a short room tail); each seed its own hand size / brightness.
+    # Use L > 0.5 for a little round of claps from a few kids (2-4 claps a bit apart).
+    n_claps = 1 if L <= 0.5 else int(rng.integers(2, 5))
+    out = np.zeros(int(SR * max(0.35, L)))
+    for k in range(n_claps):
+        tt = t(0.12)
+        nz = noise(len(tt))
+        lo, hi = rng.uniform(700, 1100), rng.uniform(2200, 3600)
+        spec = np.fft.rfft(nz)
+        fr = np.fft.rfftfreq(len(nz), 1 / SR)
+        spec[(fr < lo) | (fr > hi)] *= 0.12
+        burst = np.fft.irfft(spec, len(nz))
+        # 2-3 tiny flams inside one clap (palms never meet in one instant)
+        e = env_ad(len(tt), 0.0005, 0.018) + 0.5 * np.roll(env_ad(len(tt), 0.0005, 0.012), int(SR * rng.uniform(0.004, 0.009)))
+        c = burst * e
+        c /= np.max(np.abs(c)) + 1e-9
+        at = int(SR * (k * rng.uniform(0.09, 0.16)))
+        out[at:at + len(c)] += c[: len(out) - at] * rng.uniform(0.7, 1.0)
+    return reverb(pan(out, rng.uniform(-0.15, 0.15)), 0.5, 0.18)
+
+
 def s_click(L):
     tt = t(0.05)
     tick = np.sin(2 * np.pi * rng.uniform(2200, 3200) * tt) * env_ad(len(tt), 0.0002, 0.004)
@@ -1472,6 +1494,7 @@ SOUNDS = {
     "pop": (lambda L: s_pop(L), "01-ui-motion", -30.5, "bubbly pop for pop-ins"),
     "pop-small": (lambda L: s_pop(L, small=True), "01-ui-motion", -30.0, "small, higher pop"),
     "click": (s_click, "01-ui-motion", -35.0, "short UI click"),
+    "clap": (s_clap, "06-everyday-objects", -26.0, "hand clap (length > 0.5 s: a little round of 2-4 claps)"),
     "marker": (s_marker, "01-ui-motion", -28.0, "felt-tip marker strokes (ring / underline)"),
     "zap": (s_zap, "03-impacts-tension", -24.0, "electric zap / spark, crackling buzz"),
     "steps": (s_steps, "06-everyday-objects", -28.0, "soft footsteps on a hard floor (length)"),

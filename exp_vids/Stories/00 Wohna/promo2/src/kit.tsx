@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, spring, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Easing, Freeze, Img, interpolate, OffthreadVideo, spring, staticFile, useCurrentFrame } from "remotion";
 import { loadFont as loadVietnam } from "@remotion/google-fonts/BeVietnamPro";
 import { loadFont as loadPoppins } from "@remotion/google-fonts/Poppins";
 import words from "./words.json";
@@ -43,14 +43,18 @@ export const Clip: React.FC<{ n: number; from?: number; zoom?: number; ox?: numb
 }) => {
   const f = useCurrentFrame();
   const z = zoom * (1 + drift * Math.min(1, f / 150)); // gentle push so held shots never feel frozen
+  // the clips are 7.9 s long: a shot that runs past the end holds the last good frame (v11 shots are longer)
+  const cf = Math.max(0, Math.min(f, Math.round((7.8 - from) * FPS)));
   return (
     <AbsoluteFill style={{ overflow: "hidden" }}>
-      <OffthreadVideo
-        src={staticFile(`clips/s${n}.mp4`)}
-        muted
-        startFrom={Math.round(from * FPS)}
-        style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: pos, transform: `scale(${z})`, transformOrigin: `${ox}% ${oy}%` }}
-      />
+      <Freeze frame={cf}>
+        <OffthreadVideo
+          src={staticFile(`clips/s${n}.mp4`)}
+          muted
+          startFrom={Math.round(from * FPS)}
+          style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: pos, transform: `scale(${z})`, transformOrigin: `${ox}% ${oy}%` }}
+        />
+      </Freeze>
     </AbsoluteFill>
   );
 };
@@ -142,6 +146,16 @@ export const Wipe: React.FC<{ at: number; dir?: 1 | -1 }> = ({ at, dir = 1 }) =>
     );
   };
   return <AbsoluteFill style={{ pointerEvents: "none" }}>{[bar(0, C.coral, 0), bar(2, C.blue, 1)]}</AbsoluteFill>;
+};
+
+// Where a point (x, y) of a w×h element lands when it is mapped onto the quad (same maths as quadMatrix)
+export const quadPoint = (w: number, h: number, q: [number, number][], x: number, y: number): [number, number] => {
+  const [[x0, y0], [x1, y1], [x2, y2], [x3, y3]] = q;
+  const dx1 = x1 - x2, dx2 = x3 - x2, dx3 = x0 - x1 + x2 - x3, dy1 = y1 - y2, dy2 = y3 - y2, dy3 = y0 - y1 + y2 - y3;
+  const det = dx1 * dy2 - dx2 * dy1;
+  const g = (dx3 * dy2 - dx2 * dy3) / det, hh = (dx1 * dy3 - dx3 * dy1) / det;
+  const u = x / w, v = y / h, d = g * u + hh * v + 1;
+  return [((x1 - x0 + g * x1) * u + (x3 - x0 + hh * x3) * v + x0) / d, ((y1 - y0 + g * y1) * u + (y3 - y0 + hh * y3) * v + y0) / d];
 };
 
 // Map a w×h element onto a quad (TL, TR, BR, BL) with a CSS matrix3d (laptop screen in s4)
