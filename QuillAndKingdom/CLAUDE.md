@@ -16,6 +16,9 @@ renamed to this.
   (`art.tsx` palette + quill, `HostV4.tsx` the host, `Channel.tsx` the stills). Re-render with
   `npx remotion still src/index.ts <QK-Logo|QK-Watermark|QK-Banner|QK-HostSheet|QK-HostFace|QK-HostSolo> "<out.png>" --image-format=png`.
 - Stories go in `Stories/<NN Title>/` with the usual `media/` layout (root CLAUDE.md).
+- **Every story has its own music** (user, 2026-11-19): never reuse another story's beds. Write a generator in the
+  story's style on top of `tools/kathamusic.py` (02 France: `QuillAndKingdom/tools/francemusic.py` — baroque, musette,
+  dark, hope), seamless loops at −24 LUFS, one mood per chapter in the story's `film.tsx`.
 
 ## The host — v4 (user, 2026-11-18, second session) — `src/branding/HostV4.tsx`
 The user disliked v3 ("in Bazinga Reality we have a good host"), the quill ("not looking good"), the moustache and the

@@ -6,7 +6,8 @@
 // Calm, 2–4 props per zone; no logos.
 import React from "react";
 import { TITLE_FONT } from "../../ExtremeWealth/lib/theme";
-import { PAL } from "./neon";
+import { NEON, PAL } from "./neon";
+import { LightPool, NeonLine, circlePath, rectPath } from "./neonFx";
 
 const INK = PAL.ink;
 const O = { stroke: INK, strokeWidth: 2.4, strokeLinejoin: "round" as const, strokeLinecap: "round" as const };
@@ -15,25 +16,27 @@ export const CHAIN_W = 4000;
 export const CHAIN_FEET = 870;
 export const ZONE = {
   apt: { x0: 0, x1: 1500, wall: "#270D1B" },
-  amazon: { x0: 1500, x1: 2300, wall: "#0C1825", sign: "“AMAZON SUPPORT”", desk: 1900 },
-  ftc: { x0: 2300, x1: 3100, wall: "#0E2229", sign: "“FEDERAL TRADE COMMISSION”", desk: 2700 },
-  cia: { x0: 3100, x1: 4100, wall: "#0E1326", sign: "“CIA”", desk: 3500 },
+  amazon: { x0: 1500, x1: 2300, wall: "#0C1825", sign: "“AMAZON SUPPORT”", desk: 1900, neon: NEON.pink, star: "amzdesk" },
+  ftc: { x0: 2300, x1: 3100, wall: "#0E2229", sign: "“FEDERAL TRADE COMMISSION”", desk: 2700, neon: NEON.cyan, star: "ftcdesk" },
+  cia: { x0: 3100, x1: 4100, wall: "#0E1326", sign: "“CIA”", desk: 3500, neon: NEON.purple, star: "ciadesk" },
 } as const;
 export const CABLE_Y = 118;
 export const CLOCK = { x: 330, y: 300, r: 70 } as const;
 export const SHELF = { x: 1040, y: 520, w: 300 } as const;
 export const SON_PHOTO = { x: 1190, y: 452 } as const;
 
-const Sign: React.FC<{ x: number; t: string }> = ({ x, t }) => (
+// v2: the signs are neon signs (each desk its own colour); the monitors get a cyan bezel that carries the desk's star
+const Sign: React.FC<{ x: number; t: string; c: string }> = ({ x, t, c }) => (
   <g>
-    <rect x={x - (t.length * 15 + 40) / 2} y={160} width={t.length * 15 + 40} height={66} rx={12} fill="#0B0E1C" {...O} />
+    <rect x={x - (t.length * 15 + 40) / 2} y={160} width={t.length * 15 + 40} height={66} rx={12} fill="#0B0E1C" {...O} stroke="none" />
+    <NeonLine d={rectPath(x - (t.length * 15 + 40) / 2, 160, t.length * 15 + 40, 66, 12)} color={c} w={3.2} />
     <text x={x} y={205} textAnchor="middle" fontFamily={TITLE_FONT} fontSize={32} fill={INK} stroke="none">
       {t}
     </text>
   </g>
 );
 
-const Desk: React.FC<{ x: number }> = ({ x }) => (
+const Desk: React.FC<{ x: number; star: string }> = ({ x, star }) => (
   <g>
     <rect x={x - 200} y={CHAIN_FEET - 210} width={400} height={30} rx={8} fill="#161D3A" {...O} />
     <rect x={x - 180} y={CHAIN_FEET - 180} width={20} height={180} fill="#7480A6" {...O} />
@@ -41,6 +44,8 @@ const Desk: React.FC<{ x: number }> = ({ x }) => (
     <rect x={x - 120} y={CHAIN_FEET - 360} width={200} height={130} rx={10} fill="#15367E" {...O} />
     <rect x={x - 108} y={CHAIN_FEET - 348} width={176} height={106} rx={6} fill="#0F222D" {...O} />
     <rect x={x - 30} y={CHAIN_FEET - 230} width={20} height={20} fill="#15367E" {...O} />
+    <NeonLine d={rectPath(x - 120, CHAIN_FEET - 360, 200, 130, 10)} color={NEON.cyan} w={3} star={star} />
+    <NeonLine d={`M ${x - 192} ${CHAIN_FEET - 182} L ${x + 192} ${CHAIN_FEET - 182}`} color={NEON.blue} w={2.2} glow={0.6} />
   </g>
 );
 
@@ -51,6 +56,7 @@ export const WallClock: React.FC<{ readonly h: number }> = ({ h }) => {
   return (
     <g transform={`translate(${CLOCK.x} ${CLOCK.y})`}>
       <circle cx={0} cy={0} r={CLOCK.r} fill="#100B21" {...O} strokeWidth={4} />
+      <NeonLine d={circlePath(0, 0, CLOCK.r)} color={NEON.pink} w={3.6} star="clock" />
       {Array.from({ length: 12 }, (_, i) => (
         <path key={i} d={`M ${Math.sin((i * Math.PI) / 6) * 56} ${-Math.cos((i * Math.PI) / 6) * 56} L ${Math.sin((i * Math.PI) / 6) * 64} ${-Math.cos((i * Math.PI) / 6) * 64}`} stroke={INK} strokeWidth={3} />
       ))}
@@ -86,8 +92,11 @@ export const CallChain: React.FC<{ readonly clockH?: number; readonly children?:
       <rect key={z.x0} x={z.x0 === 0 ? -100 : z.x0} y={-100} width={z.x1 - z.x0 + (z.x0 === 0 ? 100 : 0) + (z.x1 > 4000 ? 100 : 0)} height={1280} fill={z.wall} stroke="none" />
     ))}
     {/* floor */}
-    <rect x={-100} y={CHAIN_FEET} width={CHAIN_W + 300} height={300} fill="#1F153F" stroke="none" />
-    <path d={`M -100 ${CHAIN_FEET} L ${CHAIN_W + 200} ${CHAIN_FEET}`} {...O} />
+    <rect x={-100} y={CHAIN_FEET} width={CHAIN_W + 300} height={300} fill="#0E1330" stroke="none" />
+    <path d={`M -100 ${CHAIN_FEET} L ${CHAIN_W + 200} ${CHAIN_FEET}`} stroke={NEON.purple} strokeWidth={14} opacity={0.22} />
+    <path d={`M -100 ${CHAIN_FEET} L ${CHAIN_W + 200} ${CHAIN_FEET}`} stroke={NEON.purple} strokeWidth={3.5} />
+    {/* soft light in her apartment */}
+    <LightPool cx={560} cy={420} rx={520} ry={360} color={NEON.pink} opacity={0.1} />
     {/* zone dividers */}
     {[1500, 2300, 3100].map((x) => (
       <rect key={x} x={x - 14} y={-100} width={28} height={CHAIN_FEET + 100} fill="#160E2B" {...O} />
@@ -99,10 +108,11 @@ export const CallChain: React.FC<{ readonly clockH?: number; readonly children?:
       <path d={`M ${SHELF.x + 30} ${SHELF.y + 18} L ${SHELF.x + 50} ${SHELF.y + 50} M ${SHELF.x + SHELF.w - 30} ${SHELF.y + 18} L ${SHELF.x + SHELF.w - 50} ${SHELF.y + 50}`} stroke={PAL.woodDark} strokeWidth={6} />
       <rect x={SHELF.x + 30} y={SHELF.y - 60} width={70} height={60} rx={4} fill={PAL.sage} {...O} />
       <g transform={`translate(${SON_PHOTO.x} ${SON_PHOTO.y})`}>
-        <rect x={-50} y={-62} width={100} height={124} rx={6} fill="#00FFA3" {...O} />
+        <rect x={-50} y={-62} width={100} height={124} rx={6} fill="#1E2850" {...O} />
         <rect x={-40} y={-52} width={80} height={104} fill="#0C1823" stroke="none" />
         <circle cx={0} cy={-14} r={14} fill="#67759E" stroke="none" />
         <path d="M -22 40 Q -22 6 0 6 Q 22 6 22 40 Z" fill="#67759E" stroke="none" />
+        <NeonLine d={rectPath(-46, -58, 92, 116, 5)} color={NEON.green} w={2.6} />
       </g>
     </g>
     {/* armchair */}
@@ -117,8 +127,8 @@ export const CallChain: React.FC<{ readonly clockH?: number; readonly children?:
     {/* the three desks */}
     {[ZONE.amazon, ZONE.ftc, ZONE.cia].map((z) => (
       <g key={z.desk}>
-        <Sign x={z.desk} t={z.sign} />
-        <Desk x={z.desk} />
+        <Sign x={z.desk} t={z.sign} c={z.neon} />
+        <Desk x={z.desk} star={z.star} />
       </g>
     ))}
     {cable}

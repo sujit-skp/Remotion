@@ -6,6 +6,11 @@ import { FPS, RussiaCheck, RussiaFilm } from "./stories/russia/film";
 import { FILM_SECONDS } from "./stories/russia/kit";
 import { Thumb1, Thumb2, Thumb3, Thumb4, Thumb5, Thumb6 } from "./stories/russia/thumbs";
 import { Post1, Post2, Post3, Post4 } from "./stories/russia/community";
+import { CastFrame as FrCast } from "./stories/france/preview";
+import { FranceCheck, FranceFilm } from "./stories/france/film";
+import { FILM_SECONDS as FR_SECONDS } from "./stories/france/kit";
+import { FrThumb1, FrThumb2, FrThumb3, FrThumb4, FrThumb5, FrThumb6, FrThumb7, FrTh1, FrTh2, FrTh3, FrTh4 } from "./stories/france/thumbs";
+import { FrPost1, FrPost2, FrPost3, FrPost4 } from "./stories/france/community";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -36,6 +41,20 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="RU-RiverRoute" component={RuPrev.PrevRiverRoute} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="RU-Archive" component={RuPrev.PrevArchive} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="RU-Cast" component={RuPrev.PrevCast} durationInFrames={1} fps={30} width={1920} height={1080} />
+    {/* 02 France — the film (render in parts with tools/render-parts.mjs) */}
+    <Composition id="FR-Film" component={FranceFilm} durationInFrames={Math.round(FR_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="FR-Check" component={FranceCheck} durationInFrames={Math.round(FR_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    {/* 02 France — look sheet */}
+    <Composition id="FR-Cast" component={FrCast} durationInFrames={1} fps={30} width={1920} height={1080} />
+    {[FrThumb1, FrThumb2, FrThumb3, FrThumb4, FrThumb5, FrThumb6, FrThumb7].map((T, i) => (
+      <Composition key={`frt${i}`} id={`FR-Thumb${i + 1}`} component={T} durationInFrames={30} fps={30} width={1920} height={1080} />
+    ))}
+    {[FrTh1, FrTh2, FrTh3, FrTh4].map((T, i) => (
+      <Composition key={`frth${i}`} id={`FR-Th${i + 1}`} component={T} durationInFrames={30} fps={30} width={1920} height={1080} />
+    ))}
+    {[FrPost1, FrPost2, FrPost3, FrPost4].map((T, i) => (
+      <Composition key={`frp${i}`} id={`FR-Post${i + 1}`} component={T} durationInFrames={30} fps={30} width={1080} height={1080} />
+    ))}
     <Composition id="RU-Sheet" component={RuPrev.PrevSheet} durationInFrames={1} fps={30} width={1920} height={2160} />
   </>
 );

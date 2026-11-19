@@ -1,0 +1,4952 @@
+[
+{
+"i": 0,
+"ch": 0,
+"par": 0,
+"w0": 0,
+"start": 0.03,
+"end": 4.79,
+"text": "You could throw out 3 kings and 2 emperors in under 80 years and never stop rebelling."
+},
+{
+"i": 1,
+"ch": 0,
+"par": 0,
+"w0": 17,
+"start": 5.309,
+"end": 6.902,
+"text": "France did. But why?"
+},
+{
+"i": 2,
+"ch": 0,
+"par": 1,
+"w0": 21,
+"start": 7.807,
+"end": 11.207,
+"text": "Look at this map. This six-sided shape is France."
+},
+{
+"i": 3,
+"ch": 0,
+"par": 1,
+"w0": 30,
+"start": 11.621,
+"end": 13.461,
+"text": "The French call it the Hexagon."
+},
+{
+"i": 4,
+"ch": 0,
+"par": 1,
+"w0": 36,
+"start": 14.111,
+"end": 16.15,
+"text": "It's the biggest country in the European Union."
+},
+{
+"i": 5,
+"ch": 0,
+"par": 1,
+"w0": 44,
+"start": 16.861,
+"end": 23.541,
+"text": "And thanks to islands it kept from its old empire, from the Caribbean to the Pacific, France has twelve time zones."
+},
+{
+"i": 6,
+"ch": 0,
+"par": 1,
+"w0": 65,
+"start": 24.161,
+"end": 26.121,
+"text": "That's the most of any country on Earth."
+},
+{
+"i": 7,
+"ch": 0,
+"par": 1,
+"w0": 73,
+"start": 26.471,
+"end": 28.151,
+"text": "Even Russia only has eleven."
+},
+{
+"i": 8,
+"ch": 0,
+"par": 2,
+"w0": 78,
+"start": 29.077,
+"end": 35.637,
+"text": "In 2023, at an auction near Paris, someone paid almost two million euros for an old black hat."
+},
+{
+"i": 9,
+"ch": 0,
+"par": 2,
+"w0": 96,
+"start": 36.261,
+"end": 39.581,
+"text": "Two corners, a little tricolour cockade, a bit worn."
+},
+{
+"i": 10,
+"ch": 0,
+"par": 2,
+"w0": 105,
+"start": 40.301,
+"end": 44.341,
+"text": "The hat belonged to a man who once announced that the French Revolution was finished."
+},
+{
+"i": 11,
+"ch": 0,
+"par": 2,
+"w0": 120,
+"start": 44.771,
+"end": 48.13,
+"text": "It wasn't. In France, it never quite is."
+},
+{
+"i": 12,
+"ch": 0,
+"par": 3,
+"w0": 128,
+"start": 49.009,
+"end": 50.251,
+"text": "And the people in this story?"
+},
+{
+"i": 13,
+"ch": 0,
+"par": 3,
+"w0": 134,
+"start": 50.846,
+"end": 53.726,
+"text": "A Gaulish chief who surrendered to Julius Caesar."
+},
+{
+"i": 14,
+"ch": 0,
+"par": 3,
+"w0": 142,
+"start": 54.365,
+"end": 58.535,
+"text": "A teenage farm girl who led an army, and was burned at about nineteen."
+},
+{
+"i": 15,
+"ch": 0,
+"par": 3,
+"w0": 156,
+"start": 58.925,
+"end": 63.925,
+"text": "A king who reigned for seventy-two years and built a palace so he wouldn't have to live in Paris."
+},
+{
+"i": 16,
+"ch": 0,
+"par": 3,
+"w0": 175,
+"start": 64.535,
+"end": 66.815,
+"text": "A queen blamed for words she never said."
+},
+{
+"i": 17,
+"ch": 0,
+"par": 3,
+"w0": 183,
+"start": 67.565,
+"end": 70.044,
+"text": "An emperor who put the crown on his own head."
+},
+{
+"i": 18,
+"ch": 0,
+"par": 3,
+"w0": 193,
+"start": 70.575,
+"end": 74.294,
+"text": "And a general who saved the Republic, and then rewrote it to suit himself."
+},
+{
+"i": 19,
+"ch": 0,
+"par": 3,
+"w0": 207,
+"start": 74.627,
+"end": 79.043,
+"text": "Honestly, French history is less a family tree and more a family argument."
+},
+{
+"i": 20,
+"ch": 0,
+"par": 4,
+"w0": 220,
+"start": 79.888,
+"end": 83.927,
+"text": "So here's the question. Why do the French keep tearing down the people who rule them?"
+},
+{
+"i": 21,
+"ch": 0,
+"par": 5,
+"w0": 236,
+"start": 84.739,
+"end": 91.699,
+"text": "Ask one French person, and you might hear: because we invented the idea that a people can fire its rulers, and we still believe it."
+},
+{
+"i": 22,
+"ch": 0,
+"par": 5,
+"w0": 261,
+"start": 92.363,
+"end": 101.963,
+"text": "Ask another, and you might hear: because every ruler, king, emperor or president, keeps all the power in Paris, so the only way to be heard is to march there."
+},
+{
+"i": 23,
+"ch": 0,
+"par": 5,
+"w0": 291,
+"start": 102.233,
+"end": 106.072,
+"text": "Since 1791, France has had fifteen constitutions."
+},
+{
+"i": 24,
+"ch": 0,
+"par": 5,
+"w0": 298,
+"start": 106.763,
+"end": 109.922,
+"text": "Four kings, two emperors and five republics."
+},
+{
+"i": 25,
+"ch": 0,
+"par": 6,
+"w0": 305,
+"start": 110.869,
+"end": 113.069,
+"text": "Both answers come from real history."
+},
+{
+"i": 26,
+"ch": 0,
+"par": 6,
+"w0": 311,
+"start": 113.283,
+"end": 114.483,
+"text": "So let's tell all of it."
+},
+{
+"i": 27,
+"ch": 0,
+"par": 6,
+"w0": 317,
+"start": 114.993,
+"end": 117.033,
+"text": "And it starts with an island in a river."
+},
+{
+"i": 28,
+"ch": 1,
+"par": 7,
+"w0": 326,
+"start": 117.583,
+"end": 120.183,
+"text": "Two thousand years ago, there was no France."
+},
+{
+"i": 29,
+"ch": 1,
+"par": 7,
+"w0": 334,
+"start": 120.742,
+"end": 127.502,
+"text": "There was Gaul. Dozens of Celtic peoples, each with its own chiefs, its own hill forts and its own gods."
+},
+{
+"i": 30,
+"ch": 1,
+"par": 7,
+"w0": 354,
+"start": 128.172,
+"end": 132.372,
+"text": "They farmed, they minted coins, and they bought shiploads of Italian wine."
+},
+{
+"i": 31,
+"ch": 1,
+"par": 7,
+"w0": 366,
+"start": 132.792,
+"end": 136.671,
+"text": "One small people, the Parisii, lived on an island in the river Seine."
+},
+{
+"i": 32,
+"ch": 1,
+"par": 8,
+"w0": 379,
+"start": 137.648,
+"end": 143.448,
+"text": "Then, in 58 BC, a Roman governor arrived, deep in debt and very ambitious."
+},
+{
+"i": 33,
+"ch": 1,
+"par": 8,
+"w0": 393,
+"start": 144.032,
+"end": 145.032,
+"text": "Julius Caesar."
+},
+{
+"i": 34,
+"ch": 1,
+"par": 8,
+"w0": 395,
+"start": 145.592,
+"end": 152.992,
+"text": "Over eight years, he conquered all of Gaul, and he wrote the story up himself, in a book that opens with one of the most famous lines in Latin."
+},
+{
+"i": 35,
+"ch": 1,
+"par": 8,
+"w0": 424,
+"start": 153.442,
+"end": 155.602,
+"text": "All Gaul is divided into three parts."
+},
+{
+"i": 36,
+"ch": 1,
+"par": 8,
+"w0": 431,
+"start": 156.168,
+"end": 162.124,
+"text": "Remember that line. In that same book, Caesar also wrote down the name of the town on the island."
+},
+{
+"i": 37,
+"ch": 1,
+"par": 8,
+"w0": 450,
+"start": 162.637,
+"end": 166.517,
+"text": "Lutetia, of the Parisii. One day it would be called Paris."
+},
+{
+"i": 38,
+"ch": 1,
+"par": 9,
+"w0": 461,
+"start": 167.473,
+"end": 173.553,
+"text": "For years, the Gauls fought Rome one tribe at a time, and lost one tribe at a time."
+},
+{
+"i": 39,
+"ch": 1,
+"par": 9,
+"w0": 479,
+"start": 173.837,
+"end": 179.197,
+"text": "Then, in 52 BC, they finally united behind a young chief named Vercingetorix."
+},
+{
+"i": 40,
+"ch": 1,
+"par": 9,
+"w0": 492,
+"start": 179.894,
+"end": 183.637,
+"text": "He burned his own towns and crops so that Caesar's army would starve."
+},
+{
+"i": 41,
+"ch": 1,
+"par": 9,
+"w0": 505,
+"start": 184.261,
+"end": 185.901,
+"text": "For a moment, it worked."
+},
+{
+"i": 42,
+"ch": 1,
+"par": 9,
+"w0": 510,
+"start": 186.561,
+"end": 191.641,
+"text": "Then Caesar trapped him in a hill fort called Alesia, and built two rings of walls around it."
+},
+{
+"i": 43,
+"ch": 1,
+"par": 9,
+"w0": 528,
+"start": 192.081,
+"end": 194.761,
+"text": "One facing in, to starve the Gauls."
+},
+{
+"i": 44,
+"ch": 1,
+"par": 9,
+"w0": 535,
+"start": 195.321,
+"end": 198.801,
+"text": "One facing out, to hold off the army coming to rescue them."
+},
+{
+"i": 45,
+"ch": 1,
+"par": 9,
+"w0": 547,
+"start": 199.311,
+"end": 203.151,
+"text": "The rescue failed. Vercingetorix rode out and surrendered."
+},
+{
+"i": 46,
+"ch": 1,
+"par": 9,
+"w0": 555,
+"start": 203.83,
+"end": 209.191,
+"text": "Six years later, he was paraded through Rome in Caesar's triumph, and then executed."
+},
+{
+"i": 47,
+"ch": 1,
+"par": 10,
+"w0": 569,
+"start": 209.727,
+"end": 217.089,
+"text": "The Greek writer Plutarch later claimed that Caesar fought three million men in Gaul, killed one million, and enslaved another million."
+},
+{
+"i": 48,
+"ch": 1,
+"par": 10,
+"w0": 590,
+"start": 217.808,
+"end": 220.568,
+"text": "Modern historians think those numbers are inflated."
+},
+{
+"i": 49,
+"ch": 1,
+"par": 10,
+"w0": 597,
+"start": 221.208,
+"end": 222.808,
+"text": "But the devastation was real."
+},
+{
+"i": 50,
+"ch": 1,
+"par": 11,
+"w0": 602,
+"start": 223.624,
+"end": 225.624,
+"text": "Then came five hundred years of Rome."
+},
+{
+"i": 51,
+"ch": 1,
+"par": 11,
+"w0": 609,
+"start": 226.078,
+"end": 229.837,
+"text": "Roads, cities, aqueducts, and a new language."
+},
+{
+"i": 52,
+"ch": 1,
+"par": 11,
+"w0": 616,
+"start": 230.508,
+"end": 234.027,
+"text": "Latin slowly became the language that would one day turn into French."
+},
+{
+"i": 53,
+"ch": 1,
+"par": 11,
+"w0": 628,
+"start": 234.658,
+"end": 237.817,
+"text": "Lutetia became a Roman town with baths and an arena."
+},
+{
+"i": 54,
+"ch": 1,
+"par": 12,
+"w0": 638,
+"start": 238.764,
+"end": 240.684,
+"text": "And Gaul had learned its first lesson."
+},
+{
+"i": 55,
+"ch": 1,
+"par": 12,
+"w0": 645,
+"start": 241.028,
+"end": 243.987,
+"text": "It only acted as one when it faced one enemy."
+},
+{
+"i": 56,
+"ch": 1,
+"par": 12,
+"w0": 655,
+"start": 244.658,
+"end": 246.978,
+"text": "Left alone, it split into pieces."
+},
+{
+"i": 57,
+"ch": 1,
+"par": 12,
+"w0": 661,
+"start": 247.568,
+"end": 250.167,
+"text": "And Rome wouldn't always be there to hold it together."
+},
+{
+"i": 58,
+"ch": 2,
+"par": 13,
+"w0": 671,
+"start": 250.717,
+"end": 253.877,
+"text": "In the 400s, the Western Roman Empire fell apart."
+},
+{
+"i": 59,
+"ch": 2,
+"par": 13,
+"w0": 680,
+"start": 254.376,
+"end": 257.975,
+"text": "Germanic peoples crossed the Rhine and carved Gaul up between them."
+},
+{
+"i": 60,
+"ch": 2,
+"par": 13,
+"w0": 691,
+"start": 258.556,
+"end": 263.556,
+"text": "Visigoths in the south. Burgundians in the east, who gave their name to Burgundy."
+},
+{
+"i": 61,
+"ch": 2,
+"par": 13,
+"w0": 705,
+"start": 263.826,
+"end": 266.306,
+"text": "And in the north, a people called the Franks."
+},
+{
+"i": 62,
+"ch": 2,
+"par": 14,
+"w0": 714,
+"start": 267.182,
+"end": 270.781,
+"text": "Their king, Clovis, fought his way across most of Gaul."
+},
+{
+"i": 63,
+"ch": 2,
+"par": 14,
+"w0": 724,
+"start": 271.316,
+"end": 277.436,
+"text": "There's a story, told by a bishop a century later, about a fine vase his army looted from a church."
+},
+{
+"i": 64,
+"ch": 2,
+"par": 14,
+"w0": 744,
+"start": 278.106,
+"end": 279.706,
+"text": "Clovis wanted to give it back."
+},
+{
+"i": 65,
+"ch": 2,
+"par": 14,
+"w0": 750,
+"start": 280.026,
+"end": 284.786,
+"text": "One of his soldiers smashed it with his axe and said the king could have only his fair share."
+},
+{
+"i": 66,
+"ch": 2,
+"par": 14,
+"w0": 769,
+"start": 285.456,
+"end": 290.976,
+"text": "A year later, at a parade, Clovis found that soldier, and split his skull with his own axe."
+},
+{
+"i": 67,
+"ch": 2,
+"par": 14,
+"w0": 787,
+"start": 291.818,
+"end": 294.193,
+"text": "Kings, apparently, remember things."
+},
+{
+"i": 68,
+"ch": 2,
+"par": 15,
+"w0": 791,
+"start": 295.121,
+"end": 302.761,
+"text": "Around the year 500, Clovis was baptised a Catholic at Reims, together with thousands of his warriors, the story goes."
+},
+{
+"i": 69,
+"ch": 2,
+"par": 15,
+"w0": 811,
+"start": 303.235,
+"end": 307.675,
+"text": "That made him the favourite of the bishops and of the old Roman population."
+},
+{
+"i": 70,
+"ch": 2,
+"par": 15,
+"w0": 825,
+"start": 308.285,
+"end": 309.965,
+"text": "He made Paris his capital."
+},
+{
+"i": 71,
+"ch": 2,
+"par": 15,
+"w0": 830,
+"start": 310.515,
+"end": 313.074,
+"text": "And his people gave the whole land its new name."
+},
+{
+"i": 72,
+"ch": 2,
+"par": 15,
+"w0": 840,
+"start": 313.645,
+"end": 315.773,
+"text": "France. The land of the Franks."
+},
+{
+"i": 73,
+"ch": 2,
+"par": 15,
+"w0": 846,
+"start": 316.475,
+"end": 320.675,
+"text": "For centuries to come, the kings of France would be crowned at Reims."
+},
+{
+"i": 74,
+"ch": 2,
+"par": 16,
+"w0": 859,
+"start": 321.581,
+"end": 324.501,
+"text": "But the Franks had a habit that undid everything."
+},
+{
+"i": 75,
+"ch": 2,
+"par": 16,
+"w0": 868,
+"start": 324.984,
+"end": 328.558,
+"text": "When a king died, the kingdom was split between his sons."
+},
+{
+"i": 76,
+"ch": 2,
+"par": 16,
+"w0": 879,
+"start": 329.026,
+"end": 337.962,
+"text": "And the sons fought. For two centuries, Frankish kings murdered brothers, nephews and cousins, while the real power slid to their chief ministers."
+},
+{
+"i": 77,
+"ch": 2,
+"par": 17,
+"w0": 902,
+"start": 338.908,
+"end": 345.548,
+"text": "One of those ministers, Charles Martel, beat an invading army from Muslim Spain near Tours, in 732."
+},
+{
+"i": 78,
+"ch": 2,
+"par": 17,
+"w0": 919,
+"start": 346.152,
+"end": 348.711,
+"text": "His grandson became the most famous king of all."
+},
+{
+"i": 79,
+"ch": 2,
+"par": 17,
+"w0": 928,
+"start": 349.302,
+"end": 354.342,
+"text": "Charlemagne. On Christmas Day in the year 800, the Pope crowned him emperor in Rome."
+},
+{
+"i": 80,
+"ch": 2,
+"par": 17,
+"w0": 943,
+"start": 354.772,
+"end": 357.932,
+"text": "His empire ran from the Pyrenees to the middle of Germany."
+},
+{
+"i": 81,
+"ch": 2,
+"par": 17,
+"w0": 954,
+"start": 358.602,
+"end": 363.402,
+"text": "His biographer says he kept writing tablets under his pillow, to practise his letters at night."
+},
+{
+"i": 82,
+"ch": 2,
+"par": 17,
+"w0": 970,
+"start": 363.914,
+"end": 366.131,
+"text": "He never got very good at it."
+},
+{
+"i": 83,
+"ch": 2,
+"par": 18,
+"w0": 977,
+"start": 366.131,
+"end": 368.011,
+"text": "Then the old habit came back."
+},
+{
+"i": 84,
+"ch": 2,
+"par": 18,
+"w0": 983,
+"start": 368.47,
+"end": 374.11,
+"text": "In 843, Charlemagne's three grandsons split his empire, in the Treaty of Verdun."
+},
+{
+"i": 85,
+"ch": 2,
+"par": 18,
+"w0": 996,
+"start": 374.77,
+"end": 376.889,
+"text": "The western part would become France."
+},
+{
+"i": 86,
+"ch": 2,
+"par": 18,
+"w0": 1002,
+"start": 377.34,
+"end": 379.26,
+"text": "The eastern part would become Germany."
+},
+{
+"i": 87,
+"ch": 2,
+"par": 18,
+"w0": 1008,
+"start": 379.92,
+"end": 387.48,
+"text": "And in between, a long middle strip, from the North Sea to Italy, that the two sides would fight over for the next thousand years."
+},
+{
+"i": 88,
+"ch": 2,
+"par": 18,
+"w0": 1033,
+"start": 388.146,
+"end": 389.537,
+"text": "Remember that middle strip."
+},
+{
+"i": 89,
+"ch": 2,
+"par": 19,
+"w0": 1037,
+"start": 390.302,
+"end": 393.821,
+"text": "The western kingdom was now on its own, weak and divided."
+},
+{
+"i": 90,
+"ch": 2,
+"par": 19,
+"w0": 1048,
+"start": 394.116,
+"end": 396.236,
+"text": "And from the sea, someone had noticed."
+},
+{
+"i": 91,
+"ch": 3,
+"par": 20,
+"w0": 1055,
+"start": 397.252,
+"end": 399.851,
+"text": "The Vikings came up the rivers in their long ships."
+},
+{
+"i": 92,
+"ch": 3,
+"par": 20,
+"w0": 1065,
+"start": 400.546,
+"end": 404.145,
+"text": "In 845, they rowed up the Seine and sacked Paris."
+},
+{
+"i": 93,
+"ch": 3,
+"par": 20,
+"w0": 1075,
+"start": 404.896,
+"end": 408.336,
+"text": "The king paid them thousands of pounds of silver to leave."
+},
+{
+"i": 94,
+"ch": 3,
+"par": 20,
+"w0": 1086,
+"start": 408.567,
+"end": 411.481,
+"text": "So, naturally, they came back."
+},
+{
+"i": 95,
+"ch": 3,
+"par": 20,
+"w0": 1091,
+"start": 411.957,
+"end": 416.757,
+"text": "In 885, a huge Viking fleet besieged Paris for most of a year."
+},
+{
+"i": 96,
+"ch": 3,
+"par": 20,
+"w0": 1104,
+"start": 417.167,
+"end": 420.007,
+"text": "The local count, Odo, defended the walls."
+},
+{
+"i": 97,
+"ch": 3,
+"par": 20,
+"w0": 1111,
+"start": 420.707,
+"end": 425.547,
+"text": "The emperor arrived with an army, and then paid the Vikings off instead of fighting them."
+},
+{
+"i": 98,
+"ch": 3,
+"par": 21,
+"w0": 1127,
+"start": 426.183,
+"end": 429.022,
+"text": "In 911, a king tried something new."
+},
+{
+"i": 99,
+"ch": 3,
+"par": 21,
+"w0": 1134,
+"start": 429.607,
+"end": 436.247,
+"text": "He gave a Viking chief named Rollo the land at the mouth of the Seine, on one condition: keep the other Vikings out."
+},
+{
+"i": 100,
+"ch": 3,
+"par": 21,
+"w0": 1157,
+"start": 436.757,
+"end": 439.836,
+"text": "It worked. The land of the Northmen became Normandy."
+},
+{
+"i": 101,
+"ch": 3,
+"par": 21,
+"w0": 1166,
+"start": 440.44,
+"end": 443.222,
+"text": "Remember Normandy. It comes back twice."
+},
+{
+"i": 102,
+"ch": 3,
+"par": 22,
+"w0": 1172,
+"start": 443.772,
+"end": 448.332,
+"text": "In 987, the great lords of France chose a new king, Hugh Capet."
+},
+{
+"i": 103,
+"ch": 3,
+"par": 22,
+"w0": 1185,
+"start": 448.946,
+"end": 451.505,
+"text": "On paper, he ruled the whole kingdom."
+},
+{
+"i": 104,
+"ch": 3,
+"par": 22,
+"w0": 1192,
+"start": 452.046,
+"end": 456.086,
+"text": "In real life, he controlled a small strip of land around Paris and Orléans."
+},
+{
+"i": 105,
+"ch": 3,
+"par": 22,
+"w0": 1206,
+"start": 456.896,
+"end": 463.216,
+"text": "The dukes of Normandy, Aquitaine and Burgundy and the counts of Flanders and Toulouse were all richer than he was."
+},
+{
+"i": 106,
+"ch": 3,
+"par": 22,
+"w0": 1226,
+"start": 463.615,
+"end": 467.925,
+"text": "The story goes that a king once demanded of one of these lords: who made you a count?"
+},
+{
+"i": 107,
+"ch": 3,
+"par": 22,
+"w0": 1244,
+"start": 468.586,
+"end": 471.044,
+"text": "And the lord answered: who made you king?"
+},
+{
+"i": 108,
+"ch": 3,
+"par": 23,
+"w0": 1252,
+"start": 471.93,
+"end": 474.17,
+"text": "The Capetians had only one real advantage."
+},
+{
+"i": 109,
+"ch": 3,
+"par": 23,
+"w0": 1259,
+"start": 474.744,
+"end": 480.864,
+"text": "Sons. For more than three hundred years, every king of this family left a living son to take the crown."
+},
+{
+"i": 110,
+"ch": 3,
+"par": 23,
+"w0": 1279,
+"start": 481.244,
+"end": 485.043,
+"text": "They even crowned their sons while they were still alive, just to be sure."
+},
+{
+"i": 111,
+"ch": 3,
+"par": 23,
+"w0": 1293,
+"start": 485.674,
+"end": 491.074,
+"text": "Slowly, the crown stopped being something the lords chose, and became something the family owned."
+},
+{
+"i": 112,
+"ch": 3,
+"par": 24,
+"w0": 1308,
+"start": 491.624,
+"end": 495.264,
+"text": "But then a vassal of the French king did something enormous."
+},
+{
+"i": 113,
+"ch": 3,
+"par": 24,
+"w0": 1319,
+"start": 495.913,
+"end": 501.313,
+"text": "In 1066, William, Duke of Normandy, crossed the Channel and conquered England."
+},
+{
+"i": 114,
+"ch": 3,
+"par": 24,
+"w0": 1331,
+"start": 502.063,
+"end": 508.263,
+"text": "Now one of the French king's own lords was a king himself, with an island full of taxpayers behind him."
+},
+{
+"i": 115,
+"ch": 3,
+"par": 25,
+"w0": 1351,
+"start": 508.839,
+"end": 511.678,
+"text": "And within a century, things got much worse."
+},
+{
+"i": 116,
+"ch": 4,
+"par": 26,
+"w0": 1359,
+"start": 512.619,
+"end": 520.378,
+"text": "In 1152, the richest woman in Europe, Eleanor of Aquitaine, ended her marriage to the king of France, Louis the Seventh."
+},
+{
+"i": 117,
+"ch": 4,
+"par": 26,
+"w0": 1380,
+"start": 521.063,
+"end": 524.062,
+"text": "Eight weeks later, she married Henry, Count of Anjou."
+},
+{
+"i": 118,
+"ch": 4,
+"par": 26,
+"w0": 1389,
+"start": 524.813,
+"end": 527.613,
+"text": "Two years after that, Henry became King of England."
+},
+{
+"i": 119,
+"ch": 4,
+"par": 26,
+"w0": 1398,
+"start": 527.933,
+"end": 531.973,
+"text": "Suddenly, the English king held more of France than the French king did."
+},
+{
+"i": 120,
+"ch": 4,
+"par": 26,
+"w0": 1411,
+"start": 532.623,
+"end": 536.262,
+"text": "From the Channel to the Pyrenees, half the kingdom answered to London."
+},
+{
+"i": 121,
+"ch": 4,
+"par": 27,
+"w0": 1423,
+"start": 537.169,
+"end": 541.249,
+"text": "The king who fought back was Philip the Second, known as Philip Augustus."
+},
+{
+"i": 122,
+"ch": 4,
+"par": 27,
+"w0": 1436,
+"start": 541.913,
+"end": 545.353,
+"text": "In 1204, he took Normandy from England's King John."
+},
+{
+"i": 123,
+"ch": 4,
+"par": 27,
+"w0": 1445,
+"start": 545.733,
+"end": 553.213,
+"text": "Ten years later, at Bouvines, he beat a whole coalition, the German emperor, the count of Flanders and their allies, paid for by John."
+},
+{
+"i": 124,
+"ch": 4,
+"par": 27,
+"w0": 1469,
+"start": 553.913,
+"end": 557.072,
+"text": "In Paris, he built a fortress by the river to guard the city."
+},
+{
+"i": 125,
+"ch": 4,
+"par": 27,
+"w0": 1482,
+"start": 557.663,
+"end": 558.943,
+"text": "It was called the Louvre."
+},
+{
+"i": 126,
+"ch": 4,
+"par": 28,
+"w0": 1487,
+"start": 559.719,
+"end": 564.519,
+"text": "His grandson, Louis the Ninth, was so pious that the Church later made him a saint."
+},
+{
+"i": 127,
+"ch": 4,
+"par": 28,
+"w0": 1503,
+"start": 564.883,
+"end": 569.363,
+"text": "Saint Louis sat under an oak tree to hear people's complaints himself, his friend wrote."
+},
+{
+"i": 128,
+"ch": 4,
+"par": 28,
+"w0": 1518,
+"start": 570.09,
+"end": 575.238,
+"text": "He went on two crusades, and died on the second one, near Tunis, in 1270."
+},
+{
+"i": 129,
+"ch": 4,
+"par": 29,
+"w0": 1533,
+"start": 576.189,
+"end": 582.109,
+"text": "Then came Philip the Fourth, Philip the Fair, who was handsome, cold and always short of money."
+},
+{
+"i": 130,
+"ch": 4,
+"par": 29,
+"w0": 1550,
+"start": 582.643,
+"end": 585.843,
+"text": "He expelled the Jews of France and took their property."
+},
+{
+"i": 131,
+"ch": 4,
+"par": 29,
+"w0": 1560,
+"start": 586.063,
+"end": 592.543,
+"text": "And on Friday the 13th of October 1307, his officers arrested every Knight Templar in France on the same morning."
+},
+{
+"i": 132,
+"ch": 4,
+"par": 29,
+"w0": 1580,
+"start": 593.035,
+"end": 595.842,
+"text": "The order's leader was later burned at the stake in Paris."
+},
+{
+"i": 133,
+"ch": 4,
+"par": 29,
+"w0": 1591,
+"start": 596.489,
+"end": 601.169,
+"text": "Philip took on the Pope too, and soon the popes were living in Avignon, under France's thumb."
+},
+{
+"i": 134,
+"ch": 4,
+"par": 30,
+"w0": 1608,
+"start": 602.185,
+"end": 607.425,
+"text": "To raise money for his wars, Philip also called a new kind of assembly, in 1302."
+},
+{
+"i": 135,
+"ch": 4,
+"par": 30,
+"w0": 1624,
+"start": 607.799,
+"end": 613.839,
+"text": "The Estates-General. Three groups. The clergy, the nobles, and everyone else."
+},
+{
+"i": 136,
+"ch": 4,
+"par": 30,
+"w0": 1635,
+"start": 614.355,
+"end": 620.007,
+"text": "Remember this assembly. Nearly five hundred years later, it will bring the whole monarchy down."
+},
+{
+"i": 137,
+"ch": 4,
+"par": 31,
+"w0": 1650,
+"start": 620.557,
+"end": 622.717,
+"text": "The Capetian luck finally ran out."
+},
+{
+"i": 138,
+"ch": 4,
+"par": 31,
+"w0": 1656,
+"start": 623.346,
+"end": 627.826,
+"text": "Philip's three sons each became king, and none of them left a son who lived."
+},
+{
+"i": 139,
+"ch": 4,
+"par": 31,
+"w0": 1671,
+"start": 628.565,
+"end": 634.948,
+"text": "By 1328, the closest male relative of the dead kings was Philip's grandson, through his daughter."
+},
+{
+"i": 140,
+"ch": 4,
+"par": 31,
+"w0": 1687,
+"start": 635.214,
+"end": 638.013,
+"text": "And that grandson was Edward the Third, King of England."
+},
+{
+"i": 141,
+"ch": 4,
+"par": 32,
+"w0": 1697,
+"start": 638.91,
+"end": 640.35,
+"text": "The French lords said no."
+},
+{
+"i": 142,
+"ch": 4,
+"par": 32,
+"w0": 1702,
+"start": 640.954,
+"end": 642.474,
+"text": "They picked a cousin instead."
+},
+{
+"i": 143,
+"ch": 4,
+"par": 32,
+"w0": 1707,
+"start": 643.094,
+"end": 645.014,
+"text": "Edward decided France was his anyway."
+},
+{
+"i": 144,
+"ch": 5,
+"par": 33,
+"w0": 1713,
+"start": 645.67,
+"end": 651.47,
+"text": "It lasted a hundred and sixteen years, on and off, from 1337 to 1453."
+},
+{
+"i": 145,
+"ch": 5,
+"par": 33,
+"w0": 1727,
+"start": 652.094,
+"end": 657.774,
+"text": "At Crécy, in 1346, English longbowmen cut down the cream of French knighthood."
+},
+{
+"i": 146,
+"ch": 5,
+"par": 33,
+"w0": 1740,
+"start": 658.344,
+"end": 661.184,
+"text": "Two years later, a far worse enemy arrived."
+},
+{
+"i": 147,
+"ch": 5,
+"par": 33,
+"w0": 1748,
+"start": 661.863,
+"end": 665.223,
+"text": "The Black Death killed perhaps a third of the people of France."
+},
+{
+"i": 148,
+"ch": 5,
+"par": 33,
+"w0": 1760,
+"start": 665.639,
+"end": 670.279,
+"text": "At Poitiers, in 1356, the King of France himself was captured."
+},
+{
+"i": 149,
+"ch": 5,
+"par": 34,
+"w0": 1771,
+"start": 671.225,
+"end": 674.224,
+"text": "And then, for the first time, the people at the bottom rose."
+},
+{
+"i": 150,
+"ch": 5,
+"par": 34,
+"w0": 1783,
+"start": 674.919,
+"end": 682.969,
+"text": "In 1358, the merchants of Paris, led by a man named Étienne Marcel, took over the city and defied the crown."
+},
+{
+"i": 151,
+"ch": 5,
+"par": 34,
+"w0": 1804,
+"start": 682.969,
+"end": 688.529,
+"text": "In the countryside north of Paris, peasants rose against their lords, in a revolt called the Jacquerie."
+},
+{
+"i": 152,
+"ch": 5,
+"par": 34,
+"w0": 1821,
+"start": 688.939,
+"end": 690.779,
+"text": "Both were crushed within weeks."
+},
+{
+"i": 153,
+"ch": 5,
+"par": 34,
+"w0": 1826,
+"start": 691.429,
+"end": 694.588,
+"text": "But remember that summer. Paris against the crown."
+},
+{
+"i": 154,
+"ch": 5,
+"par": 34,
+"w0": 1834,
+"start": 695.269,
+"end": 697.589,
+"text": "It's the first time, but not the last."
+},
+{
+"i": 155,
+"ch": 5,
+"par": 35,
+"w0": 1842,
+"start": 698.475,
+"end": 703.155,
+"text": "In 1415, at Agincourt, King Henry the Fifth of England won again."
+},
+{
+"i": 156,
+"ch": 5,
+"par": 35,
+"w0": 1854,
+"start": 703.539,
+"end": 709.619,
+"text": "Five years later, a treaty made Henry the heir to the French throne, and disinherited the French king's own son."
+},
+{
+"i": 157,
+"ch": 5,
+"par": 35,
+"w0": 1874,
+"start": 710.279,
+"end": 715.439,
+"text": "Half of France obeyed England, and the powerful Duke of Burgundy fought on England's side."
+},
+{
+"i": 158,
+"ch": 5,
+"par": 36,
+"w0": 1889,
+"start": 716.225,
+"end": 719.425,
+"text": "Then came the most unlikely saviour in French history."
+},
+{
+"i": 159,
+"ch": 5,
+"par": 36,
+"w0": 1898,
+"start": 719.919,
+"end": 725.679,
+"text": "Joan, a farm girl from the village of Domrémy, said that saints' voices had told her to save France."
+},
+{
+"i": 160,
+"ch": 5,
+"par": 36,
+"w0": 1917,
+"start": 725.989,
+"end": 731.029,
+"text": "In 1429, at about seventeen, she reached the disinherited prince, Charles."
+},
+{
+"i": 161,
+"ch": 5,
+"par": 36,
+"w0": 1928,
+"start": 731.719,
+"end": 737.959,
+"text": "And somehow, he gave her armour and sent her with an army to Orléans, which the English had been besieging for months."
+},
+{
+"i": 162,
+"ch": 5,
+"par": 36,
+"w0": 1950,
+"start": 738.669,
+"end": 740.828,
+"text": "In nine days, the siege was broken."
+},
+{
+"i": 163,
+"ch": 5,
+"par": 36,
+"w0": 1957,
+"start": 741.479,
+"end": 744.879,
+"text": "That summer, Charles was crowned at Reims, like Clovis."
+},
+{
+"i": 164,
+"ch": 5,
+"par": 37,
+"w0": 1966,
+"start": 745.429,
+"end": 749.549,
+"text": "The next year, Joan was captured by the Burgundians and sold to the English."
+},
+{
+"i": 165,
+"ch": 5,
+"par": 37,
+"w0": 1980,
+"start": 750.168,
+"end": 753.847,
+"text": "A church court tried her for heresy, partly for wearing men's clothes."
+},
+{
+"i": 166,
+"ch": 5,
+"par": 37,
+"w0": 1992,
+"start": 754.495,
+"end": 760.324,
+"text": "On the 30th of May 1431, in the market square of Rouen, she was burned alive."
+},
+{
+"i": 167,
+"ch": 5,
+"par": 37,
+"w0": 2008,
+"start": 760.556,
+"end": 765.476,
+"text": "She was about nineteen. Twenty-five years later, a new trial declared her innocent."
+},
+{
+"i": 168,
+"ch": 5,
+"par": 37,
+"w0": 2021,
+"start": 766.136,
+"end": 768.336,
+"text": "In 1920, she became a saint."
+},
+{
+"i": 169,
+"ch": 5,
+"par": 38,
+"w0": 2027,
+"start": 769.322,
+"end": 775.322,
+"text": "The French went on to win the war with cannons, and by 1453 the English held only the port of Calais."
+},
+{
+"i": 170,
+"ch": 5,
+"par": 38,
+"w0": 2048,
+"start": 776.046,
+"end": 778.966,
+"text": "But the war left behind something bigger than a victory."
+},
+{
+"i": 171,
+"ch": 5,
+"par": 38,
+"w0": 2058,
+"start": 779.256,
+"end": 786.256,
+"text": "To pay for it, the king of France now kept a permanent army, and collected a permanent tax, without asking anyone's permission."
+},
+{
+"i": 172,
+"ch": 5,
+"par": 38,
+"w0": 2080,
+"start": 786.936,
+"end": 789.176,
+"text": "No lord in France could match him anymore."
+},
+{
+"i": 173,
+"ch": 5,
+"par": 39,
+"w0": 2088,
+"start": 789.912,
+"end": 792.031,
+"text": "The king had won the fight against his lords."
+},
+{
+"i": 174,
+"ch": 5,
+"par": 39,
+"w0": 2097,
+"start": 792.646,
+"end": 795.446,
+"text": "But a new fight was coming, and it was about God."
+},
+{
+"i": 175,
+"ch": 6,
+"par": 40,
+"w0": 2108,
+"start": 795.962,
+"end": 800.002,
+"text": "The next great king, Francis the First, wanted France to shine."
+},
+{
+"i": 176,
+"ch": 6,
+"par": 40,
+"w0": 2119,
+"start": 800.686,
+"end": 804.726,
+"text": "He invited the old Leonardo da Vinci to live near his castle at Amboise."
+},
+{
+"i": 177,
+"ch": 6,
+"par": 40,
+"w0": 2133,
+"start": 805.505,
+"end": 811.504,
+"text": "Leonardo died there in 1519, and one of the paintings he brought with him stayed in the royal collection."
+},
+{
+"i": 178,
+"ch": 6,
+"par": 40,
+"w0": 2152,
+"start": 812.166,
+"end": 814.086,
+"text": "Today it's in the Louvre."
+},
+{
+"i": 179,
+"ch": 6,
+"par": 40,
+"w0": 2157,
+"start": 814.286,
+"end": 820.566,
+"text": "The Mona Lisa. In 1539, Francis also ordered that the law courts must use French instead of Latin."
+},
+{
+"i": 180,
+"ch": 6,
+"par": 40,
+"w0": 2175,
+"start": 821.316,
+"end": 823.955,
+"text": "The king's language was becoming the country's language."
+},
+{
+"i": 181,
+"ch": 6,
+"par": 41,
+"w0": 2183,
+"start": 824.922,
+"end": 826.762,
+"text": "But Europe was splitting over religion."
+},
+{
+"i": 182,
+"ch": 6,
+"par": 41,
+"w0": 2189,
+"start": 827.416,
+"end": 836.136,
+"text": "A Frenchman, John Calvin, became one of the leaders of the Protestant Reformation, and French Protestants, called Huguenots, grew to maybe one person in ten."
+},
+{
+"i": 183,
+"ch": 6,
+"par": 41,
+"w0": 2214,
+"start": 836.536,
+"end": 837.896,
+"text": "Many of them were nobles."
+},
+{
+"i": 184,
+"ch": 6,
+"par": 41,
+"w0": 2219,
+"start": 838.516,
+"end": 841.675,
+"text": "In 1562, France fell into civil war."
+},
+{
+"i": 185,
+"ch": 6,
+"par": 41,
+"w0": 2226,
+"start": 842.216,
+"end": 844.056,
+"text": "Eight wars in thirty-six years."
+},
+{
+"i": 186,
+"ch": 6,
+"par": 42,
+"w0": 2231,
+"start": 844.606,
+"end": 847.766,
+"text": "The worst day came in August 1572."
+},
+{
+"i": 187,
+"ch": 6,
+"par": 42,
+"w0": 2238,
+"start": 848.395,
+"end": 856.675,
+"text": "Paris was packed for a royal wedding meant to make peace: a Catholic princess, Margaret, marrying a Protestant prince, Henry of Navarre."
+},
+{
+"i": 188,
+"ch": 6,
+"par": 42,
+"w0": 2260,
+"start": 857.414,
+"end": 863.882,
+"text": "Days later, after a failed attempt to kill the Protestant leader, the royal court decided to strike first."
+},
+{
+"i": 189,
+"ch": 6,
+"par": 42,
+"w0": 2278,
+"start": 864.114,
+"end": 869.754,
+"text": "On Saint Bartholomew's Day, the killing of Protestant leaders began, and Paris mobs joined in."
+},
+{
+"i": 190,
+"ch": 6,
+"par": 42,
+"w0": 2293,
+"start": 870.513,
+"end": 872.513,
+"text": "The massacre spread to other cities."
+},
+{
+"i": 191,
+"ch": 6,
+"par": 42,
+"w0": 2299,
+"start": 873.205,
+"end": 878.566,
+"text": "Historians' estimates of the dead run from about five thousand to thirty thousand, across France."
+},
+{
+"i": 192,
+"ch": 6,
+"par": 42,
+"w0": 2314,
+"start": 879.272,
+"end": 882.121,
+"text": "It's remembered as the Saint Bartholomew's Day Massacre."
+},
+{
+"i": 193,
+"ch": 6,
+"par": 43,
+"w0": 2322,
+"start": 882.856,
+"end": 885.655,
+"text": "The groom survived by agreeing to become a Catholic."
+},
+{
+"i": 194,
+"ch": 6,
+"par": 43,
+"w0": 2331,
+"start": 886.13,
+"end": 892.13,
+"text": "Twelve years later, after a string of royal deaths, that same Henry of Navarre was the heir to the throne."
+},
+{
+"i": 195,
+"ch": 6,
+"par": 43,
+"w0": 2351,
+"start": 892.88,
+"end": 895.439,
+"text": "But Paris refused to accept a Protestant king."
+},
+{
+"i": 196,
+"ch": 6,
+"par": 43,
+"w0": 2359,
+"start": 896.08,
+"end": 899.88,
+"text": "So in 1593, he converted again, this time for good."
+},
+{
+"i": 197,
+"ch": 6,
+"par": 43,
+"w0": 2369,
+"start": 900.1,
+"end": 903.22,
+"text": "Paris is well worth a Mass, he supposedly said."
+},
+{
+"i": 198,
+"ch": 6,
+"par": 43,
+"w0": 2378,
+"start": 903.93,
+"end": 906.81,
+"text": "He probably never said it, but it was certainly the deal."
+},
+{
+"i": 199,
+"ch": 6,
+"par": 44,
+"w0": 2389,
+"start": 907.646,
+"end": 909.845,
+"text": "As Henry the Fourth, he ended the wars."
+},
+{
+"i": 200,
+"ch": 6,
+"par": 44,
+"w0": 2397,
+"start": 910.45,
+"end": 917.05,
+"text": "In 1598, the Edict of Nantes gave Protestants the right to worship and even their own fortified towns."
+},
+{
+"i": 201,
+"ch": 6,
+"par": 44,
+"w0": 2415,
+"start": 917.5,
+"end": 922.78,
+"text": "He said, the story goes, that he wanted every peasant to have a chicken in the pot on Sundays."
+},
+{
+"i": 202,
+"ch": 6,
+"par": 44,
+"w0": 2434,
+"start": 923.499,
+"end": 931.715,
+"text": "In 1610, his carriage got stuck in a narrow Paris street, and a Catholic fanatic climbed onto it and stabbed him to death."
+},
+{
+"i": 203,
+"ch": 6,
+"par": 44,
+"w0": 2457,
+"start": 931.715,
+"end": 933.007,
+"text": "Killed in a traffic jam."
+},
+{
+"i": 204,
+"ch": 6,
+"par": 45,
+"w0": 2462,
+"start": 933.819,
+"end": 936.539,
+"text": "Everyone drew the same lesson from the religious wars."
+},
+{
+"i": 205,
+"ch": 6,
+"par": 45,
+"w0": 2471,
+"start": 936.983,
+"end": 939.183,
+"text": "Weak kings meant civil war."
+},
+{
+"i": 206,
+"ch": 6,
+"par": 45,
+"w0": 2476,
+"start": 939.773,
+"end": 943.053,
+"text": "So the next kings decided to be very, very strong."
+},
+{
+"i": 207,
+"ch": 7,
+"par": 46,
+"w0": 2486,
+"start": 943.969,
+"end": 948.849,
+"text": "Henry's son, Louis the Thirteenth, had a ruthless chief minister, Cardinal Richelieu."
+},
+{
+"i": 208,
+"ch": 7,
+"par": 46,
+"w0": 2498,
+"start": 949.582,
+"end": 957.662,
+"text": "He tore down the castles of rebel nobles, banned duels, and starved out the Protestant stronghold of La Rochelle."
+},
+{
+"i": 209,
+"ch": 7,
+"par": 47,
+"w0": 2517,
+"start": 957.662,
+"end": 961.342,
+"text": "Then, in 1643, a four-year-old became king."
+},
+{
+"i": 210,
+"ch": 7,
+"par": 47,
+"w0": 2524,
+"start": 961.731,
+"end": 969.73,
+"text": "Louis the Fourteenth. While he was still a boy, the judges of Paris and the great nobles rose against the crown, in a revolt called the Fronde."
+},
+{
+"i": 211,
+"ch": 7,
+"par": 47,
+"w0": 2551,
+"start": 970.511,
+"end": 972.111,
+"text": "Barricades went up in the streets."
+},
+{
+"i": 212,
+"ch": 7,
+"par": 47,
+"w0": 2557,
+"start": 972.481,
+"end": 981.321,
+"text": "One night in January 1649, the royal family slipped out of Paris in the dark, and the boy king slept on straw in a half-empty castle."
+},
+{
+"i": 213,
+"ch": 7,
+"par": 47,
+"w0": 2583,
+"start": 981.961,
+"end": 983.561,
+"text": "Louis never forgot that night."
+},
+{
+"i": 214,
+"ch": 7,
+"par": 47,
+"w0": 2588,
+"start": 984.211,
+"end": 987.131,
+"text": "Never trust Paris. Never trust the nobles."
+},
+{
+"i": 215,
+"ch": 7,
+"par": 47,
+"w0": 2595,
+"start": 987.794,
+"end": 989.185,
+"text": "Remember that night too."
+},
+{
+"i": 216,
+"ch": 7,
+"par": 48,
+"w0": 2599,
+"start": 989.716,
+"end": 994.436,
+"text": "When he took power himself, at twenty-two, he refused to appoint a chief minister."
+},
+{
+"i": 217,
+"ch": 7,
+"par": 48,
+"w0": 2613,
+"start": 994.95,
+"end": 996.23,
+"text": "He would rule alone."
+},
+{
+"i": 218,
+"ch": 7,
+"par": 48,
+"w0": 2617,
+"start": 996.84,
+"end": 1006.12,
+"text": "He turned his father's hunting lodge at Versailles, outside Paris, into the most famous palace in the world, and in 1682, he moved the whole government there."
+},
+{
+"i": 219,
+"ch": 7,
+"par": 48,
+"w0": 2644,
+"start": 1006.64,
+"end": 1010.96,
+"text": "Thousands of nobles followed him, because that was now the only way to get anything."
+},
+{
+"i": 220,
+"ch": 7,
+"par": 48,
+"w0": 2659,
+"start": 1011.411,
+"end": 1014.368,
+"text": "Handing the king his shirt in the morning became a great honour."
+},
+{
+"i": 221,
+"ch": 7,
+"par": 48,
+"w0": 2671,
+"start": 1015.061,
+"end": 1018.74,
+"text": "Once the nobles were busy fighting over that, they had no time to fight him."
+},
+{
+"i": 222,
+"ch": 7,
+"par": 48,
+"w0": 2686,
+"start": 1019.311,
+"end": 1023.391,
+"text": "His palace had a long gallery lined with three hundred and fifty-seven mirrors."
+},
+{
+"i": 223,
+"ch": 7,
+"par": 48,
+"w0": 2699,
+"start": 1023.931,
+"end": 1026.57,
+"text": "The Hall of Mirrors. Remember that room."
+},
+{
+"i": 224,
+"ch": 7,
+"par": 49,
+"w0": 2706,
+"start": 1027.237,
+"end": 1029.996,
+"text": "I am the State, Louis supposedly said."
+},
+{
+"i": 225,
+"ch": 7,
+"par": 49,
+"w0": 2713,
+"start": 1030.611,
+"end": 1033.371,
+"text": "He probably didn't. But he certainly acted like it."
+},
+{
+"i": 226,
+"ch": 7,
+"par": 49,
+"w0": 2722,
+"start": 1033.911,
+"end": 1038.391,
+"text": "He reigned for seventy-two years, longer than any other monarch in European history."
+},
+{
+"i": 227,
+"ch": 7,
+"par": 50,
+"w0": 2735,
+"start": 1039.167,
+"end": 1042.447,
+"text": "And it was expensive. Louis was at war for much of his reign."
+},
+{
+"i": 228,
+"ch": 7,
+"par": 50,
+"w0": 2748,
+"start": 1042.831,
+"end": 1053.071,
+"text": "In 1685, he cancelled the Edict of Nantes, and by common estimates, around two hundred thousand Protestants fled France, taking their skills to England, Holland and Prussia."
+},
+{
+"i": 229,
+"ch": 7,
+"par": 50,
+"w0": 2775,
+"start": 1053.761,
+"end": 1059.881,
+"text": "That same year, he issued the Code Noir, the Black Code, the rules for slavery in France's colonies."
+},
+{
+"i": 230,
+"ch": 7,
+"par": 50,
+"w0": 2793,
+"start": 1060.521,
+"end": 1068.521,
+"text": "And in the Caribbean, a colony called Saint-Domingue, today's Haiti, was becoming the richest colony on Earth, worked by enslaved Africans."
+},
+{
+"i": 231,
+"ch": 7,
+"par": 51,
+"w0": 2814,
+"start": 1069.467,
+"end": 1076.187,
+"text": "On his deathbed in 1715, Louis supposedly told his little great-grandson: I loved war too much."
+},
+{
+"i": 232,
+"ch": 7,
+"par": 51,
+"w0": 2830,
+"start": 1076.581,
+"end": 1083.821,
+"text": "Don't copy me. He left behind a palace, an army, a state that ran from one centre, and a mountain of debt."
+},
+{
+"i": 233,
+"ch": 8,
+"par": 52,
+"w0": 2852,
+"start": 1084.371,
+"end": 1087.411,
+"text": "The new king, Louis the Fifteenth, was five years old."
+},
+{
+"i": 234,
+"ch": 8,
+"par": 52,
+"w0": 2862,
+"start": 1088.02,
+"end": 1091.3,
+"text": "His great-grandfather had outlived his own son and his grandson."
+},
+{
+"i": 235,
+"ch": 8,
+"par": 52,
+"w0": 2872,
+"start": 1091.96,
+"end": 1096.44,
+"text": "As an adult, Louis the Fifteenth was charming, idle and unlucky at war."
+},
+{
+"i": 236,
+"ch": 8,
+"par": 52,
+"w0": 2885,
+"start": 1096.68,
+"end": 1101.68,
+"text": "In the Seven Years' War, France lost almost all of its North American empire to Britain."
+},
+{
+"i": 237,
+"ch": 8,
+"par": 52,
+"w0": 2901,
+"start": 1102.36,
+"end": 1106.64,
+"text": "The philosopher Voltaire had already dismissed Canada as a few acres of snow."
+},
+{
+"i": 238,
+"ch": 8,
+"par": 52,
+"w0": 2914,
+"start": 1107.32,
+"end": 1110.2,
+"text": "In 1763, France signed it away."
+},
+{
+"i": 239,
+"ch": 8,
+"par": 53,
+"w0": 2920,
+"start": 1110.976,
+"end": 1112.856,
+"text": "Voltaire was part of something new."
+},
+{
+"i": 240,
+"ch": 8,
+"par": 53,
+"w0": 2926,
+"start": 1113.08,
+"end": 1119.24,
+"text": "The Enlightenment. Writers in Paris argued that reason, not tradition, should decide how people live."
+},
+{
+"i": 241,
+"ch": 8,
+"par": 53,
+"w0": 2941,
+"start": 1119.86,
+"end": 1123.86,
+"text": "Montesquieu said power should be split, so no one could hold all of it."
+},
+{
+"i": 242,
+"ch": 8,
+"par": 53,
+"w0": 2955,
+"start": 1124.44,
+"end": 1129.32,
+"text": "Rousseau wrote: man is born free, and everywhere he is in chains."
+},
+{
+"i": 243,
+"ch": 8,
+"par": 53,
+"w0": 2967,
+"start": 1129.98,
+"end": 1132.619,
+"text": "These books were banned, and read everywhere."
+},
+{
+"i": 244,
+"ch": 8,
+"par": 54,
+"w0": 2974,
+"start": 1133.136,
+"end": 1143.815,
+"text": "In 1774, the throne passed to his grandson, Louis the Sixteenth, a shy nineteen-year-old who loved hunting and making locks, married to an Austrian princess, Marie Antoinette."
+},
+{
+"i": 245,
+"ch": 8,
+"par": 54,
+"w0": 3001,
+"start": 1144.51,
+"end": 1146.75,
+"text": "And then France made a decision that looked brilliant."
+},
+{
+"i": 246,
+"ch": 8,
+"par": 54,
+"w0": 3010,
+"start": 1147.45,
+"end": 1151.73,
+"text": "To take revenge on Britain, it helped the American colonies win their independence."
+},
+{
+"i": 247,
+"ch": 8,
+"par": 54,
+"w0": 3023,
+"start": 1152.51,
+"end": 1155.669,
+"text": "France won that war. And it nearly bankrupted the crown."
+},
+{
+"i": 248,
+"ch": 8,
+"par": 54,
+"w0": 3033,
+"start": 1156.08,
+"end": 1161.4,
+"text": "By the late 1780s, paying the interest on the debt was eating around half of the government's spending."
+},
+{
+"i": 249,
+"ch": 8,
+"par": 55,
+"w0": 3051,
+"start": 1162.166,
+"end": 1164.046,
+"text": "The problem wasn't only the debt."
+},
+{
+"i": 250,
+"ch": 8,
+"par": 55,
+"w0": 3057,
+"start": 1164.72,
+"end": 1173.72,
+"text": "It was who paid. Nobles and clergy paid much less tax than everyone else, and every time a minister tried to change that, the privileged blocked him."
+},
+{
+"i": 251,
+"ch": 8,
+"par": 56,
+"w0": 3084,
+"start": 1174.426,
+"end": 1179.706,
+"text": "Let them eat cake, Marie Antoinette supposedly said, when told the poor had no bread."
+},
+{
+"i": 252,
+"ch": 8,
+"par": 56,
+"w0": 3099,
+"start": 1180.08,
+"end": 1188.0,
+"text": "She never did. The philosopher Rousseau wrote that line about an unnamed great princess, when Marie Antoinette was still a child in Austria."
+},
+{
+"i": 253,
+"ch": 8,
+"par": 56,
+"w0": 3122,
+"start": 1188.49,
+"end": 1191.49,
+"text": "But it stuck, because it felt true to the people paying."
+},
+{
+"i": 254,
+"ch": 8,
+"par": 57,
+"w0": 3133,
+"start": 1192.366,
+"end": 1195.885,
+"text": "In 1788, a terrible hailstorm wrecked the harvest."
+},
+{
+"i": 255,
+"ch": 8,
+"par": 57,
+"w0": 3141,
+"start": 1196.56,
+"end": 1199.32,
+"text": "Bread prices soared. The government was broke."
+},
+{
+"i": 256,
+"ch": 8,
+"par": 57,
+"w0": 3148,
+"start": 1199.63,
+"end": 1204.07,
+"text": "So Louis did something no king had done for a hundred and seventy-five years."
+},
+{
+"i": 257,
+"ch": 8,
+"par": 57,
+"w0": 3162,
+"start": 1204.64,
+"end": 1206.16,
+"text": "He called the Estates-General."
+},
+{
+"i": 258,
+"ch": 9,
+"par": 58,
+"w0": 3166,
+"start": 1206.71,
+"end": 1210.39,
+"text": "The three estates met at Versailles on the 5th of May 1789."
+},
+{
+"i": 259,
+"ch": 9,
+"par": 58,
+"w0": 3178,
+"start": 1211.049,
+"end": 1217.409,
+"text": "The third estate stood for about ninety-eight percent of the people, but under the old rules, each estate got one vote."
+},
+{
+"i": 260,
+"ch": 9,
+"par": 58,
+"w0": 3199,
+"start": 1218.149,
+"end": 1221.668,
+"text": "A priest named Sieyès had written the pamphlet everyone was reading."
+},
+{
+"i": 261,
+"ch": 9,
+"par": 58,
+"w0": 3210,
+"start": 1222.018,
+"end": 1223.221,
+"text": "What is the third estate?"
+},
+{
+"i": 262,
+"ch": 9,
+"par": 58,
+"w0": 3215,
+"start": 1223.852,
+"end": 1226.336,
+"text": "Everything. What has it been until now?"
+},
+{
+"i": 263,
+"ch": 9,
+"par": 58,
+"w0": 3222,
+"start": 1226.912,
+"end": 1228.777,
+"text": "Nothing. What does it want?"
+},
+{
+"i": 264,
+"ch": 9,
+"par": 58,
+"w0": 3227,
+"start": 1229.309,
+"end": 1230.589,
+"text": "To become something."
+},
+{
+"i": 265,
+"ch": 9,
+"par": 59,
+"w0": 3230,
+"start": 1231.085,
+"end": 1234.765,
+"text": "In June, the third estate declared itself the National Assembly."
+},
+{
+"i": 266,
+"ch": 9,
+"par": 59,
+"w0": 3240,
+"start": 1235.269,
+"end": 1241.849,
+"text": "When they found their meeting hall locked, they crowded into an indoor tennis court nearby and swore an oath."
+},
+{
+"i": 267,
+"ch": 9,
+"par": 59,
+"w0": 3259,
+"start": 1240.979,
+"end": 1243.618,
+"text": "They would not go home until France had a constitution."
+},
+{
+"i": 268,
+"ch": 9,
+"par": 60,
+"w0": 3269,
+"start": 1244.565,
+"end": 1246.445,
+"text": "The king brought troops toward Paris."
+},
+{
+"i": 269,
+"ch": 9,
+"par": 60,
+"w0": 3275,
+"start": 1246.829,
+"end": 1254.789,
+"text": "Parisians feared a crackdown. On the 14th of July, a crowd stormed the old royal fortress of the Bastille, looking for gunpowder."
+},
+{
+"i": 270,
+"ch": 9,
+"par": 60,
+"w0": 3297,
+"start": 1255.379,
+"end": 1258.098,
+"text": "Inside, there were exactly seven prisoners."
+},
+{
+"i": 271,
+"ch": 9,
+"par": 60,
+"w0": 3303,
+"start": 1258.651,
+"end": 1260.82,
+"text": "About a hundred of the attackers were killed."
+},
+{
+"i": 272,
+"ch": 9,
+"par": 60,
+"w0": 3311,
+"start": 1261.309,
+"end": 1267.275,
+"text": "The governor was dragged out, killed, and his head was carried through the streets on a pike."
+},
+{
+"i": 273,
+"ch": 9,
+"par": 60,
+"w0": 3328,
+"start": 1266.413,
+"end": 1270.212,
+"text": "That evening, the king's hunting diary had one word for the day."
+},
+{
+"i": 274,
+"ch": 9,
+"par": 60,
+"w0": 3340,
+"start": 1270.755,
+"end": 1274.379,
+"text": "Nothing. To be fair, he meant he hadn't caught anything."
+},
+{
+"i": 275,
+"ch": 9,
+"par": 61,
+"w0": 3350,
+"start": 1275.226,
+"end": 1277.385,
+"text": "The revolution spread to the countryside."
+},
+{
+"i": 276,
+"ch": 9,
+"par": 61,
+"w0": 3356,
+"start": 1278.029,
+"end": 1281.646,
+"text": "Peasants burned the records of what they owed their lords."
+},
+{
+"i": 277,
+"ch": 9,
+"par": 61,
+"w0": 3366,
+"start": 1281.964,
+"end": 1287.284,
+"text": "On one August night, the nobles in the Assembly gave up their privileges one after another."
+},
+{
+"i": 278,
+"ch": 9,
+"par": 61,
+"w0": 3382,
+"start": 1287.754,
+"end": 1291.393,
+"text": "Then came the Declaration of the Rights of Man and of the Citizen."
+},
+{
+"i": 279,
+"ch": 9,
+"par": 61,
+"w0": 3395,
+"start": 1292.044,
+"end": 1295.364,
+"text": "Men are born and remain free and equal in rights."
+},
+{
+"i": 280,
+"ch": 9,
+"par": 62,
+"w0": 3405,
+"start": 1296.3,
+"end": 1302.98,
+"text": "In October, thousands of Paris women, angry about the price of bread, marched twenty kilometres to Versailles in the rain."
+},
+{
+"i": 281,
+"ch": 9,
+"par": 62,
+"w0": 3425,
+"start": 1303.414,
+"end": 1308.014,
+"text": "The next day, they brought the royal family back to Paris, with an escort of armed citizens."
+},
+{
+"i": 282,
+"ch": 9,
+"par": 62,
+"w0": 3442,
+"start": 1308.657,
+"end": 1312.54,
+"text": "Remember the boy king who fled Paris on that cold night in 1649?"
+},
+{
+"i": 283,
+"ch": 9,
+"par": 62,
+"w0": 3455,
+"start": 1313.17,
+"end": 1315.53,
+"text": "Now his descendant was dragged back into it."
+},
+{
+"i": 284,
+"ch": 9,
+"par": 63,
+"w0": 3463,
+"start": 1316.08,
+"end": 1319.8,
+"text": "For two years, France tried to be a monarchy with a constitution."
+},
+{
+"i": 285,
+"ch": 9,
+"par": 63,
+"w0": 3475,
+"start": 1320.319,
+"end": 1322.358,
+"text": "The Church's lands were taken and sold."
+},
+{
+"i": 286,
+"ch": 9,
+"par": 63,
+"w0": 3482,
+"start": 1322.969,
+"end": 1329.809,
+"text": "Noble titles were abolished. Then, in June 1791, the royal family fled Paris in disguise."
+},
+{
+"i": 287,
+"ch": 9,
+"par": 63,
+"w0": 3497,
+"start": 1330.189,
+"end": 1332.909,
+"text": "They were stopped at the town of Varennes, near the border."
+},
+{
+"i": 288,
+"ch": 9,
+"par": 63,
+"w0": 3508,
+"start": 1333.389,
+"end": 1337.629,
+"text": "The king, the story goes, was recognised from his face on the money."
+},
+{
+"i": 289,
+"ch": 9,
+"par": 63,
+"w0": 3521,
+"start": 1338.229,
+"end": 1340.828,
+"text": "After that, nobody really trusted him again."
+},
+{
+"i": 290,
+"ch": 10,
+"par": 64,
+"w0": 3528,
+"start": 1341.775,
+"end": 1347.175,
+"text": "In April 1792, France declared war on Austria, Marie Antoinette's homeland."
+},
+{
+"i": 291,
+"ch": 10,
+"par": 64,
+"w0": 3539,
+"start": 1347.589,
+"end": 1352.309,
+"text": "Prussia joined in, and its commander threatened to destroy Paris if the royal family was harmed."
+},
+{
+"i": 292,
+"ch": 10,
+"par": 64,
+"w0": 3555,
+"start": 1353.069,
+"end": 1355.949,
+"text": "Paris answered by storming the king's palace in August."
+},
+{
+"i": 293,
+"ch": 10,
+"par": 64,
+"w0": 3564,
+"start": 1356.596,
+"end": 1364.382,
+"text": "The monarchy fell. In September, crowds broke into the prisons and killed more than a thousand prisoners, many of them priests."
+},
+{
+"i": 294,
+"ch": 10,
+"par": 64,
+"w0": 3585,
+"start": 1365.004,
+"end": 1367.563,
+"text": "That same month, France became a republic."
+},
+{
+"i": 295,
+"ch": 10,
+"par": 64,
+"w0": 3592,
+"start": 1367.874,
+"end": 1370.074,
+"text": "The new government even restarted the calendar."
+},
+{
+"i": 296,
+"ch": 10,
+"par": 64,
+"w0": 3599,
+"start": 1370.704,
+"end": 1371.424,
+"text": "Year One."
+},
+{
+"i": 297,
+"ch": 10,
+"par": 65,
+"w0": 3601,
+"start": 1372.27,
+"end": 1377.11,
+"text": "The king, now just Citizen Louis Capet, was put on trial and found guilty."
+},
+{
+"i": 298,
+"ch": 10,
+"par": 65,
+"w0": 3615,
+"start": 1377.773,
+"end": 1386.581,
+"text": "On the 21st of January 1793, he was executed by the guillotine, a machine promoted as a quick, equal death for everyone."
+},
+{
+"i": 299,
+"ch": 10,
+"par": 65,
+"w0": 3637,
+"start": 1386.816,
+"end": 1389.016,
+"text": "Marie Antoinette followed in October."
+},
+{
+"i": 300,
+"ch": 10,
+"par": 66,
+"w0": 3642,
+"start": 1389.802,
+"end": 1393.002,
+"text": "France was now at war with most of Europe, and with itself."
+},
+{
+"i": 301,
+"ch": 10,
+"par": 66,
+"w0": 3654,
+"start": 1393.546,
+"end": 1398.826,
+"text": "In the west, in the Vendée, Catholic peasants rose against the Republic and its army draft."
+},
+{
+"i": 302,
+"ch": 10,
+"par": 66,
+"w0": 3670,
+"start": 1399.446,
+"end": 1403.81,
+"text": "The Republic crushed them with mass shootings and drownings in the river at Nantes."
+},
+{
+"i": 303,
+"ch": 10,
+"par": 66,
+"w0": 3684,
+"start": 1403.81,
+"end": 1410.32,
+"text": "Estimates of the dead in the Vendée wars, on all sides, run from tens of thousands to about a hundred and seventy thousand."
+},
+{
+"i": 304,
+"ch": 10,
+"par": 67,
+"w0": 3707,
+"start": 1411.301,
+"end": 1416.421,
+"text": "In Paris, the Committee of Public Safety, led by Maximilien Robespierre, ruled through fear."
+},
+{
+"i": 305,
+"ch": 10,
+"par": 67,
+"w0": 3721,
+"start": 1417.095,
+"end": 1418.375,
+"text": "Anyone could be a suspect."
+},
+{
+"i": 306,
+"ch": 10,
+"par": 67,
+"w0": 3726,
+"start": 1419.014,
+"end": 1424.929,
+"text": "About seventeen thousand people were officially executed, and perhaps ten thousand more died in prison."
+},
+{
+"i": 307,
+"ch": 10,
+"par": 67,
+"w0": 3741,
+"start": 1425.342,
+"end": 1430.542,
+"text": "One revolutionary, before his own execution, said the revolution was like the god Saturn."
+},
+{
+"i": 308,
+"ch": 10,
+"par": 67,
+"w0": 3755,
+"start": 1431.272,
+"end": 1432.832,
+"text": "It was eating its own children."
+},
+{
+"i": 309,
+"ch": 10,
+"par": 68,
+"w0": 3761,
+"start": 1433.788,
+"end": 1436.668,
+"text": "The Revolution's ideals also crossed the ocean."
+},
+{
+"i": 310,
+"ch": 10,
+"par": 68,
+"w0": 3768,
+"start": 1437.172,
+"end": 1448.091,
+"text": "In 1791, the enslaved people of Saint-Domingue rose up, in the largest slave revolt in history, and in 1794, the Republic abolished slavery in all its colonies."
+},
+{
+"i": 311,
+"ch": 10,
+"par": 68,
+"w0": 3795,
+"start": 1448.544,
+"end": 1449.805,
+"text": "Remember Saint-Domingue."
+},
+{
+"i": 312,
+"ch": 10,
+"par": 69,
+"w0": 3797,
+"start": 1450.355,
+"end": 1454.795,
+"text": "The revolution also brought the metric system, still used almost everywhere."
+},
+{
+"i": 313,
+"ch": 10,
+"par": 69,
+"w0": 3808,
+"start": 1455.215,
+"end": 1457.922,
+"text": "And a ten-day week. That one didn't catch on."
+},
+{
+"i": 314,
+"ch": 10,
+"par": 69,
+"w0": 3817,
+"start": 1458.581,
+"end": 1462.3,
+"text": "Workers noticed they now got one day off in ten instead of one in seven."
+},
+{
+"i": 315,
+"ch": 10,
+"par": 70,
+"w0": 3832,
+"start": 1463.047,
+"end": 1468.767,
+"text": "In July 1794, Robespierre's colleagues turned on him, and he went to the guillotine himself."
+},
+{
+"i": 316,
+"ch": 10,
+"par": 70,
+"w0": 3847,
+"start": 1469.321,
+"end": 1473.401,
+"text": "The governments that followed were tired, corrupt and always at war."
+},
+{
+"i": 317,
+"ch": 10,
+"par": 70,
+"w0": 3858,
+"start": 1473.971,
+"end": 1477.411,
+"text": "People wanted order. And a young general was about to offer it."
+},
+{
+"i": 318,
+"ch": 11,
+"par": 71,
+"w0": 3870,
+"start": 1478.227,
+"end": 1484.507,
+"text": "Napoleon Bonaparte was born on Corsica in 1769, a year after France took the island from Genoa."
+},
+{
+"i": 319,
+"ch": 11,
+"par": 71,
+"w0": 3887,
+"start": 1484.931,
+"end": 1487.411,
+"text": "He spoke French with an accent his whole life."
+},
+{
+"i": 320,
+"ch": 11,
+"par": 71,
+"w0": 3896,
+"start": 1487.951,
+"end": 1491.991,
+"text": "He became famous at twenty-four, by driving the British out of the port of Toulon."
+},
+{
+"i": 321,
+"ch": 11,
+"par": 71,
+"w0": 3911,
+"start": 1492.651,
+"end": 1496.491,
+"text": "Then he won stunning victories in Italy, and sailed off to conquer Egypt."
+},
+{
+"i": 322,
+"ch": 11,
+"par": 71,
+"w0": 3924,
+"start": 1497.271,
+"end": 1501.591,
+"text": "In November 1799, he came back to Paris and took power in a coup."
+},
+{
+"i": 323,
+"ch": 11,
+"par": 71,
+"w0": 3938,
+"start": 1502.131,
+"end": 1506.531,
+"text": "A few weeks later, he announced: Citizens, the Revolution is finished."
+},
+{
+"i": 324,
+"ch": 11,
+"par": 72,
+"w0": 3949,
+"start": 1507.477,
+"end": 1509.357,
+"text": "He built the France that still exists."
+},
+{
+"i": 325,
+"ch": 11,
+"par": 72,
+"w0": 3956,
+"start": 1509.941,
+"end": 1512.781,
+"text": "The Bank of France. Top secondary schools."
+},
+{
+"i": 326,
+"ch": 11,
+"par": 72,
+"w0": 3963,
+"start": 1513.421,
+"end": 1519.461,
+"text": "The Legion of Honour. A prefect in every department, appointed by Paris and answering to Paris."
+},
+{
+"i": 327,
+"ch": 11,
+"par": 72,
+"w0": 3979,
+"start": 1519.841,
+"end": 1522.361,
+"text": "And in 1804, the Civil Code."
+},
+{
+"i": 328,
+"ch": 11,
+"par": 72,
+"w0": 3985,
+"start": 1522.921,
+"end": 1527.721,
+"text": "Equality before the law, no more noble privileges, property protected."
+},
+{
+"i": 329,
+"ch": 11,
+"par": 72,
+"w0": 3995,
+"start": 1528.371,
+"end": 1531.89,
+"text": "It still shapes the law in France and in many countries around the world."
+},
+{
+"i": 330,
+"ch": 11,
+"par": 72,
+"w0": 4009,
+"start": 1532.571,
+"end": 1535.411,
+"text": "It also said that a wife owed her husband obedience."
+},
+{
+"i": 331,
+"ch": 11,
+"par": 73,
+"w0": 4019,
+"start": 1536.147,
+"end": 1538.506,
+"text": "And in the Caribbean, he took a step back."
+},
+{
+"i": 332,
+"ch": 11,
+"par": 73,
+"w0": 4028,
+"start": 1539.071,
+"end": 1544.791,
+"text": "In 1802, he restored slavery in the French colonies, and sent an army to retake Saint-Domingue."
+},
+{
+"i": 333,
+"ch": 11,
+"par": 73,
+"w0": 4044,
+"start": 1545.49,
+"end": 1553.234,
+"text": "The revolution's leader, Toussaint Louverture, was tricked, captured and shipped to France, where he died in a cold mountain prison."
+},
+{
+"i": 334,
+"ch": 11,
+"par": 73,
+"w0": 4064,
+"start": 1553.926,
+"end": 1557.372,
+"text": "But the French army was destroyed by war and yellow fever."
+},
+{
+"i": 335,
+"ch": 11,
+"par": 73,
+"w0": 4075,
+"start": 1557.754,
+"end": 1561.713,
+"text": "On the 1st of January 1804, Haiti declared its independence."
+},
+{
+"i": 336,
+"ch": 11,
+"par": 73,
+"w0": 4085,
+"start": 1562.344,
+"end": 1564.903,
+"text": "The first nation born from a successful slave revolt."
+},
+{
+"i": 337,
+"ch": 11,
+"par": 74,
+"w0": 4094,
+"start": 1565.453,
+"end": 1569.773,
+"text": "That December, in Notre-Dame, Napoleon crowned himself emperor."
+},
+{
+"i": 338,
+"ch": 11,
+"par": 74,
+"w0": 4102,
+"start": 1570.212,
+"end": 1573.732,
+"text": "The Pope was there, but Napoleon put the crown on his own head."
+},
+{
+"i": 339,
+"ch": 11,
+"par": 74,
+"w0": 4115,
+"start": 1574.242,
+"end": 1579.322,
+"text": "A year later, to the day, he crushed the Austrian and Russian armies at Austerlitz."
+},
+{
+"i": 340,
+"ch": 11,
+"par": 74,
+"w0": 4130,
+"start": 1579.912,
+"end": 1587.312,
+"text": "By 1811, his empire stretched from Hamburg to Rome, and his relatives sat on thrones in Spain, Naples and Westphalia."
+},
+{
+"i": 341,
+"ch": 11,
+"par": 75,
+"w0": 4150,
+"start": 1588.198,
+"end": 1593.918,
+"text": "He wore his bicorne sideways, the story goes, so his soldiers could spot him across a battlefield."
+},
+{
+"i": 342,
+"ch": 11,
+"par": 75,
+"w0": 4167,
+"start": 1594.404,
+"end": 1596.029,
+"text": "And no, he wasn't short."
+},
+{
+"i": 343,
+"ch": 11,
+"par": 75,
+"w0": 4172,
+"start": 1596.669,
+"end": 1600.829,
+"text": "He was about one metre seventy, ordinary or a little taller for his time."
+},
+{
+"i": 344,
+"ch": 11,
+"par": 75,
+"w0": 4186,
+"start": 1601.039,
+"end": 1607.119,
+"text": "The legend comes partly from old French inches, which were longer than English ones, and partly from British cartoonists."
+},
+{
+"i": 345,
+"ch": 11,
+"par": 76,
+"w0": 4205,
+"start": 1608.075,
+"end": 1610.875,
+"text": "Then, in 1812, he invaded Russia."
+},
+{
+"i": 346,
+"ch": 11,
+"par": 76,
+"w0": 4211,
+"start": 1611.469,
+"end": 1613.349,
+"text": "We told that story in our last film."
+},
+{
+"i": 347,
+"ch": 11,
+"par": 76,
+"w0": 4219,
+"start": 1613.929,
+"end": 1616.539,
+"text": "Around six hundred thousand men marched in."
+},
+{
+"i": 348,
+"ch": 11,
+"par": 76,
+"w0": 4226,
+"start": 1616.539,
+"end": 1618.419,
+"text": "Only a small fraction came back."
+},
+{
+"i": 349,
+"ch": 11,
+"par": 76,
+"w0": 4232,
+"start": 1618.919,
+"end": 1623.479,
+"text": "In 1814, the allies entered Paris and he was sent to the island of Elba."
+},
+{
+"i": 350,
+"ch": 11,
+"par": 76,
+"w0": 4247,
+"start": 1624.119,
+"end": 1628.519,
+"text": "He escaped within a year, and the soldiers sent to arrest him joined him instead."
+},
+{
+"i": 351,
+"ch": 11,
+"par": 76,
+"w0": 4262,
+"start": 1629.169,
+"end": 1633.289,
+"text": "The adventure ended on the 18th of June 1815, at Waterloo."
+},
+{
+"i": 352,
+"ch": 11,
+"par": 76,
+"w0": 4273,
+"start": 1633.74,
+"end": 1638.421,
+"text": "He died on the island of Saint Helena, in the South Atlantic, in 1821."
+},
+{
+"i": 353,
+"ch": 11,
+"par": 77,
+"w0": 4287,
+"start": 1639.252,
+"end": 1642.492,
+"text": "So Europe's kings put the old royal family back on the throne."
+},
+{
+"i": 354,
+"ch": 11,
+"par": 77,
+"w0": 4299,
+"start": 1643.246,
+"end": 1645.405,
+"text": "As if twenty-five years had never happened."
+},
+{
+"i": 355,
+"ch": 12,
+"par": 78,
+"w0": 4306,
+"start": 1646.302,
+"end": 1649.821,
+"text": "The new king was Louis the Sixteenth's brother, Louis the Eighteenth."
+},
+{
+"i": 356,
+"ch": 12,
+"par": 78,
+"w0": 4317,
+"start": 1650.166,
+"end": 1654.926,
+"text": "He was old, sensible, and accepted a written charter that limited his power."
+},
+{
+"i": 357,
+"ch": 12,
+"par": 78,
+"w0": 4330,
+"start": 1655.476,
+"end": 1657.675,
+"text": "The returning nobles were less sensible."
+},
+{
+"i": 358,
+"ch": 12,
+"par": 78,
+"w0": 4336,
+"start": 1658.246,
+"end": 1665.286,
+"text": "One of Napoleon's old ministers, Talleyrand, supposedly said of them: they have learned nothing, and forgotten nothing."
+},
+{
+"i": 359,
+"ch": 12,
+"par": 79,
+"w0": 4353,
+"start": 1666.052,
+"end": 1670.212,
+"text": "His brother, Charles the Tenth, was crowned at Reims in the old style."
+},
+{
+"i": 360,
+"ch": 12,
+"par": 79,
+"w0": 4366,
+"start": 1670.416,
+"end": 1675.346,
+"text": "In July 1830, he dissolved the elected chamber and muzzled the press."
+},
+{
+"i": 361,
+"ch": 12,
+"par": 79,
+"w0": 4378,
+"start": 1675.346,
+"end": 1677.626,
+"text": "Paris answered with three days of barricades."
+},
+{
+"i": 362,
+"ch": 12,
+"par": 79,
+"w0": 4385,
+"start": 1678.216,
+"end": 1681.975,
+"text": "The painter Eugène Delacroix put that summer on canvas."
+},
+{
+"i": 363,
+"ch": 12,
+"par": 79,
+"w0": 4394,
+"start": 1682.606,
+"end": 1688.086,
+"text": "Liberty Leading the People. A woman with the tricolour flag, climbing over the bodies."
+},
+{
+"i": 364,
+"ch": 12,
+"par": 79,
+"w0": 4408,
+"start": 1688.516,
+"end": 1692.636,
+"text": "Charles fled to Britain. Paris had overthrown its second king."
+},
+{
+"i": 365,
+"ch": 12,
+"par": 80,
+"w0": 4418,
+"start": 1693.186,
+"end": 1698.226,
+"text": "That same July, a French army had landed in Algeria and captured Algiers."
+},
+{
+"i": 366,
+"ch": 12,
+"par": 80,
+"w0": 4431,
+"start": 1698.825,
+"end": 1702.344,
+"text": "It was the start of a hundred and thirty-two years of French rule there."
+},
+{
+"i": 367,
+"ch": 12,
+"par": 80,
+"w0": 4445,
+"start": 1702.901,
+"end": 1704.206,
+"text": "Remember Algeria."
+},
+{
+"i": 368,
+"ch": 12,
+"par": 81,
+"w0": 4447,
+"start": 1704.722,
+"end": 1709.602,
+"text": "The next king, Louis-Philippe, called himself King of the French, not King of France."
+},
+{
+"i": 369,
+"ch": 12,
+"par": 81,
+"w0": 4461,
+"start": 1710.296,
+"end": 1712.855,
+"text": "He carried an umbrella and dressed like a banker."
+},
+{
+"i": 370,
+"ch": 12,
+"par": 81,
+"w0": 4470,
+"start": 1713.396,
+"end": 1714.996,
+"text": "Paris still rose against him."
+},
+{
+"i": 371,
+"ch": 12,
+"par": 81,
+"w0": 4475,
+"start": 1715.496,
+"end": 1719.576,
+"text": "In June 1832, a two-day rebellion was crushed in the streets."
+},
+{
+"i": 372,
+"ch": 12,
+"par": 81,
+"w0": 4486,
+"start": 1719.966,
+"end": 1722.646,
+"text": "If you've seen Les Misérables, those are the barricades it shows."
+},
+{
+"i": 373,
+"ch": 12,
+"par": 81,
+"w0": 4497,
+"start": 1724.308,
+"end": 1727.141,
+"text": "Not 1789. 1832."
+},
+{
+"i": 374,
+"ch": 12,
+"par": 82,
+"w0": 4500,
+"start": 1728.019,
+"end": 1735.435,
+"text": "In February 1848, the barricades went up again, and Louis-Philippe escaped to England under the name of Mister Smith."
+},
+{
+"i": 375,
+"ch": 12,
+"par": 82,
+"w0": 4519,
+"start": 1736.04,
+"end": 1743.839,
+"text": "That's three kings out. The Second Republic gave the vote to every adult man, and abolished slavery in the colonies, this time for good."
+},
+{
+"i": 376,
+"ch": 12,
+"par": 82,
+"w0": 4543,
+"start": 1744.16,
+"end": 1751.8,
+"text": "But when the new government shut down its public workshops for the unemployed that June, the workers of Paris rose up, and the army crushed them."
+},
+{
+"i": 377,
+"ch": 12,
+"par": 82,
+"w0": 4569,
+"start": 1752.309,
+"end": 1753.415,
+"text": "Thousands died."
+},
+{
+"i": 378,
+"ch": 12,
+"par": 83,
+"w0": 4571,
+"start": 1754.336,
+"end": 1758.376,
+"text": "In December 1848, France held its first presidential election."
+},
+{
+"i": 379,
+"ch": 12,
+"par": 83,
+"w0": 4580,
+"start": 1758.93,
+"end": 1762.449,
+"text": "The winner, with about three quarters of the vote, had a famous name."
+},
+{
+"i": 380,
+"ch": 12,
+"par": 83,
+"w0": 4593,
+"start": 1762.75,
+"end": 1765.509,
+"text": "Louis-Napoleon Bonaparte, the emperor's nephew."
+},
+{
+"i": 381,
+"ch": 12,
+"par": 83,
+"w0": 4598,
+"start": 1766.19,
+"end": 1768.51,
+"text": "The constitution allowed him one four-year term."
+},
+{
+"i": 382,
+"ch": 12,
+"par": 83,
+"w0": 4605,
+"start": 1769.24,
+"end": 1774.76,
+"text": "So on the 2nd of December 1851, the anniversary of Austerlitz, he took power in a coup."
+},
+{
+"i": 383,
+"ch": 12,
+"par": 83,
+"w0": 4622,
+"start": 1775.48,
+"end": 1777.999,
+"text": "A year later, he was Emperor Napoleon the Third."
+},
+{
+"i": 384,
+"ch": 12,
+"par": 83,
+"w0": 4631,
+"start": 1778.45,
+"end": 1783.57,
+"text": "Karl Marx wrote that history repeats itself, first as tragedy, then as farce."
+},
+{
+"i": 385,
+"ch": 13,
+"par": 84,
+"w0": 4644,
+"start": 1784.486,
+"end": 1787.045,
+"text": "Napoleon the Third's France got rich."
+},
+{
+"i": 386,
+"ch": 13,
+"par": 84,
+"w0": 4650,
+"start": 1787.63,
+"end": 1792.83,
+"text": "Railways, big banks, the first department stores, and a French-built Suez Canal."
+},
+{
+"i": 387,
+"ch": 13,
+"par": 84,
+"w0": 4662,
+"start": 1793.48,
+"end": 1799.84,
+"text": "His prefect of Paris, Baron Haussmann, tore down much of the medieval city and built the Paris of today."
+},
+{
+"i": 388,
+"ch": 13,
+"par": 84,
+"w0": 4681,
+"start": 1800.1,
+"end": 1805.14,
+"text": "Wide boulevards, parks, sewers, and long rows of cream stone buildings."
+},
+{
+"i": 389,
+"ch": 13,
+"par": 84,
+"w0": 4692,
+"start": 1805.751,
+"end": 1812.917,
+"text": "Critics said the wide straight boulevards were also very convenient for moving troops, and very inconvenient for building barricades."
+},
+{
+"i": 390,
+"ch": 13,
+"par": 85,
+"w0": 4711,
+"start": 1813.835,
+"end": 1822.435,
+"text": "But in 1870, the Prussian chancellor, Otto von Bismarck, wanted a war that would unite the German states, and he provoked France into declaring one."
+},
+{
+"i": 391,
+"ch": 13,
+"par": 85,
+"w0": 4736,
+"start": 1822.889,
+"end": 1828.009,
+"text": "Six weeks later, at Sedan, the French army was trapped, and the emperor himself was captured."
+},
+{
+"i": 392,
+"ch": 13,
+"par": 85,
+"w0": 4752,
+"start": 1828.399,
+"end": 1831.678,
+"text": "Two days after that, a crowd in Paris proclaimed a republic."
+},
+{
+"i": 393,
+"ch": 13,
+"par": 85,
+"w0": 4763,
+"start": 1832.239,
+"end": 1833.799,
+"text": "That's the second emperor gone."
+},
+{
+"i": 394,
+"ch": 13,
+"par": 86,
+"w0": 4768,
+"start": 1834.349,
+"end": 1838.069,
+"text": "The Germans surrounded Paris. Mail left the city by balloon."
+},
+{
+"i": 395,
+"ch": 13,
+"par": 86,
+"w0": 4778,
+"start": 1838.738,
+"end": 1843.778,
+"text": "As the food ran out, Parisians ate horses, then cats and rats, and then the zoo."
+},
+{
+"i": 396,
+"ch": 13,
+"par": 86,
+"w0": 4794,
+"start": 1844.557,
+"end": 1850.982,
+"text": "The two elephants of the Paris zoo, Castor and Pollux, were shot at the end of December and sold to a butcher."
+},
+{
+"i": 397,
+"ch": 13,
+"par": 87,
+"w0": 4816,
+"start": 1851.679,
+"end": 1857.399,
+"text": "On the 18th of January 1871, the King of Prussia was proclaimed German Emperor."
+},
+{
+"i": 398,
+"ch": 13,
+"par": 87,
+"w0": 4830,
+"start": 1858.053,
+"end": 1861.132,
+"text": "Where? In the Hall of Mirrors, at Versailles."
+},
+{
+"i": 399,
+"ch": 13,
+"par": 87,
+"w0": 4838,
+"start": 1861.803,
+"end": 1867.763,
+"text": "France had to give up Alsace and most of Lorraine, part of that old middle strip from 843."
+},
+{
+"i": 400,
+"ch": 13,
+"par": 88,
+"w0": 4856,
+"start": 1868.559,
+"end": 1870.479,
+"text": "Then Paris rose one more time."
+},
+{
+"i": 401,
+"ch": 13,
+"par": 88,
+"w0": 4862,
+"start": 1870.673,
+"end": 1877.393,
+"text": "In March 1871, the city refused to hand over its cannons to the national government, which was now sitting at Versailles."
+},
+{
+"i": 402,
+"ch": 13,
+"par": 88,
+"w0": 4883,
+"start": 1878.103,
+"end": 1880.622,
+"text": "Paris elected its own government, the Commune."
+},
+{
+"i": 403,
+"ch": 13,
+"par": 88,
+"w0": 4890,
+"start": 1881.303,
+"end": 1886.423,
+"text": "In May, the army retook the city, street by street, in what became known as the Bloody Week."
+},
+{
+"i": 404,
+"ch": 13,
+"par": 88,
+"w0": 4908,
+"start": 1887.072,
+"end": 1892.987,
+"text": "The Communards shot hostages, among them the Archbishop of Paris, and set fire to palaces."
+},
+{
+"i": 405,
+"ch": 13,
+"par": 88,
+"w0": 4923,
+"start": 1893.352,
+"end": 1895.862,
+"text": "The army shot prisoners in their thousands."
+},
+{
+"i": 406,
+"ch": 13,
+"par": 88,
+"w0": 4930,
+"start": 1896.554,
+"end": 1900.639,
+"text": "Estimates of the dead run from around seven thousand to twenty thousand or more."
+},
+{
+"i": 407,
+"ch": 13,
+"par": 88,
+"w0": 4944,
+"start": 1901.31,
+"end": 1906.15,
+"text": "Thousands more were sent to a prison colony on the other side of the world, in New Caledonia."
+},
+{
+"i": 408,
+"ch": 13,
+"par": 89,
+"w0": 4962,
+"start": 1907.066,
+"end": 1912.626,
+"text": "On the hill of Montmartre, where the uprising started, the Church built the white basilica of Sacré-Cœur."
+},
+{
+"i": 409,
+"ch": 13,
+"par": 89,
+"w0": 4979,
+"start": 1913.13,
+"end": 1916.29,
+"text": "For many Catholics, it was an act of penance after the defeat."
+},
+{
+"i": 410,
+"ch": 13,
+"par": 89,
+"w0": 4991,
+"start": 1916.96,
+"end": 1920.039,
+"text": "For many on the left, it was a monument over the Communards."
+},
+{
+"i": 411,
+"ch": 13,
+"par": 89,
+"w0": 5003,
+"start": 1920.62,
+"end": 1922.9,
+"text": "Both memories still stand on that hill."
+},
+{
+"i": 412,
+"ch": 13,
+"par": 90,
+"w0": 5010,
+"start": 1923.666,
+"end": 1926.866,
+"text": "Somehow, out of all this, a republic survived."
+},
+{
+"i": 413,
+"ch": 13,
+"par": 90,
+"w0": 5018,
+"start": 1927.23,
+"end": 1931.63,
+"text": "One of its founders had once called a republic the government that divides us least."
+},
+{
+"i": 414,
+"ch": 13,
+"par": 90,
+"w0": 5033,
+"start": 1932.372,
+"end": 1934.372,
+"text": "In France, that's high praise."
+},
+{
+"i": 415,
+"ch": 14,
+"par": 91,
+"w0": 5038,
+"start": 1935.178,
+"end": 1940.818,
+"text": "The Third Republic lasted seventy years, longer than any French regime since 1789."
+},
+{
+"i": 416,
+"ch": 14,
+"par": 91,
+"w0": 5051,
+"start": 1941.452,
+"end": 1949.171,
+"text": "It made primary school free, compulsory and secular, and it sent teachers to every village to make citizens out of peasants."
+},
+{
+"i": 417,
+"ch": 14,
+"par": 91,
+"w0": 5072,
+"start": 1949.622,
+"end": 1954.702,
+"text": "Millions of people still spoke Breton, Occitan, Basque or Alsatian at home."
+},
+{
+"i": 418,
+"ch": 14,
+"par": 91,
+"w0": 5084,
+"start": 1955.272,
+"end": 1957.192,
+"text": "Their grandchildren would speak French."
+},
+{
+"i": 419,
+"ch": 14,
+"par": 91,
+"w0": 5089,
+"start": 1957.662,
+"end": 1962.462,
+"text": "The Marseillaise became the national anthem, and the 14th of July a national holiday."
+},
+{
+"i": 420,
+"ch": 14,
+"par": 92,
+"w0": 5103,
+"start": 1963.012,
+"end": 1969.332,
+"text": "For the hundredth birthday of the Revolution, in 1889, Paris built an iron tower for a world's fair."
+},
+{
+"i": 421,
+"ch": 14,
+"par": 92,
+"w0": 5121,
+"start": 1969.901,
+"end": 1972.101,
+"text": "Famous artists signed a protest against it."
+},
+{
+"i": 422,
+"ch": 14,
+"par": 92,
+"w0": 5128,
+"start": 1972.801,
+"end": 1975.161,
+"text": "It was only supposed to stand for twenty years."
+},
+{
+"i": 423,
+"ch": 14,
+"par": 92,
+"w0": 5137,
+"start": 1975.522,
+"end": 1977.813,
+"text": "It's still there. The Eiffel Tower."
+},
+{
+"i": 424,
+"ch": 14,
+"par": 93,
+"w0": 5143,
+"start": 1978.612,
+"end": 1985.692,
+"text": "The Republic also built the second-largest empire in the world, across North and West Africa, Madagascar and Indochina."
+},
+{
+"i": 425,
+"ch": 14,
+"par": 93,
+"w0": 5161,
+"start": 1986.196,
+"end": 1988.596,
+"text": "In Paris, it was called a civilising mission."
+},
+{
+"i": 426,
+"ch": 14,
+"par": 93,
+"w0": 5169,
+"start": 1989.156,
+"end": 1994.236,
+"text": "For the people conquered, it often meant forced labour and rule by people who never asked them anything."
+},
+{
+"i": 427,
+"ch": 14,
+"par": 94,
+"w0": 5187,
+"start": 1994.822,
+"end": 2003.902,
+"text": "Then, in 1894, a Jewish army captain named Alfred Dreyfus was convicted of spying for Germany, and sent to a prison island off South America."
+},
+{
+"i": 428,
+"ch": 14,
+"par": 94,
+"w0": 5212,
+"start": 2004.456,
+"end": 2009.096,
+"text": "He was innocent. The army knew who the real spy was, and protected him."
+},
+{
+"i": 429,
+"ch": 14,
+"par": 94,
+"w0": 5226,
+"start": 2009.696,
+"end": 2016.956,
+"text": "The novelist Émile Zola published an open letter on a newspaper's front page, under the headline J'accuse."
+},
+{
+"i": 430,
+"ch": 14,
+"par": 94,
+"w0": 5243,
+"start": 2016.956,
+"end": 2022.105,
+"text": "I accuse. France split in two, over the army, the Church and the Jews."
+},
+{
+"i": 431,
+"ch": 14,
+"par": 94,
+"w0": 5257,
+"start": 2022.846,
+"end": 2025.525,
+"text": "Dreyfus was finally cleared in 1906."
+},
+{
+"i": 432,
+"ch": 14,
+"par": 94,
+"w0": 5263,
+"start": 2026.196,
+"end": 2029.195,
+"text": "A year earlier, France had separated Church and State."
+},
+{
+"i": 433,
+"ch": 14,
+"par": 94,
+"w0": 5272,
+"start": 2029.796,
+"end": 2033.315,
+"text": "That idea, laïcité, still shapes French life today."
+},
+{
+"i": 434,
+"ch": 14,
+"par": 95,
+"w0": 5280,
+"start": 2033.872,
+"end": 2036.352,
+"text": "In 1914, Germany invaded again."
+},
+{
+"i": 435,
+"ch": 14,
+"par": 95,
+"w0": 5285,
+"start": 2037.096,
+"end": 2040.255,
+"text": "The war became a line of trenches across northern France."
+},
+{
+"i": 436,
+"ch": 14,
+"par": 95,
+"w0": 5295,
+"start": 2040.965,
+"end": 2049.815,
+"text": "At Verdun, in 1916, the French and German armies fought for ten months, and around three hundred thousand men died, on both sides."
+},
+{
+"i": 437,
+"ch": 14,
+"par": 95,
+"w0": 5318,
+"start": 2050.556,
+"end": 2053.996,
+"text": "France lost about one point four million soldiers in the war."
+},
+{
+"i": 438,
+"ch": 14,
+"par": 95,
+"w0": 5329,
+"start": 2054.326,
+"end": 2057.326,
+"text": "Almost every village has a monument with their names."
+},
+{
+"i": 439,
+"ch": 14,
+"par": 96,
+"w0": 5338,
+"start": 2058.262,
+"end": 2064.502,
+"text": "On the 11th of November 1918, the Germans signed the armistice in a railway carriage in the forest of Compiègne."
+},
+{
+"i": 440,
+"ch": 14,
+"par": 96,
+"w0": 5358,
+"start": 2065.382,
+"end": 2074.511,
+"text": "Remember that carriage. The next year, the peace treaty was signed in the Hall of Mirrors, at Versailles, the same room where the German Empire had been proclaimed."
+},
+{
+"i": 441,
+"ch": 14,
+"par": 96,
+"w0": 5386,
+"start": 2075.211,
+"end": 2077.011,
+"text": "Alsace and Lorraine came back."
+},
+{
+"i": 442,
+"ch": 14,
+"par": 96,
+"w0": 5391,
+"start": 2077.241,
+"end": 2079.281,
+"text": "France felt it had its revenge."
+},
+{
+"i": 443,
+"ch": 14,
+"par": 96,
+"w0": 5397,
+"start": 2079.871,
+"end": 2087.831,
+"text": "Germany felt humiliated. And France, exhausted, built a long line of forts along the German border, and waited."
+},
+{
+"i": 444,
+"ch": 15,
+"par": 97,
+"w0": 5415,
+"start": 2088.381,
+"end": 2092.981,
+"text": "In May 1940, the German army went around the forts, through the Ardennes forest."
+},
+{
+"i": 445,
+"ch": 15,
+"par": 97,
+"w0": 5429,
+"start": 2093.44,
+"end": 2095.72,
+"text": "In six weeks, France was beaten."
+},
+{
+"i": 446,
+"ch": 15,
+"par": 97,
+"w0": 5435,
+"start": 2096.42,
+"end": 2098.419,
+"text": "Paris fell on the 14th of June."
+},
+{
+"i": 447,
+"ch": 15,
+"par": 97,
+"w0": 5442,
+"start": 2098.79,
+"end": 2104.15,
+"text": "The hero of Verdun, eighty-four-year-old Marshal Philippe Pétain, asked for an armistice."
+},
+{
+"i": 448,
+"ch": 15,
+"par": 98,
+"w0": 5454,
+"start": 2105.176,
+"end": 2112.856,
+"text": "Hitler chose the place. He had that same railway carriage pulled out of its museum and put back on the same spot in the forest of Compiègne."
+},
+{
+"i": 449,
+"ch": 15,
+"par": 98,
+"w0": 5481,
+"start": 2113.67,
+"end": 2117.71,
+"text": "On the 22nd of June 1940, France signed its surrender in it."
+},
+{
+"i": 450,
+"ch": 15,
+"par": 99,
+"w0": 5493,
+"start": 2118.546,
+"end": 2123.466,
+"text": "The north was occupied. In the south, a new regime ruled from the spa town of Vichy."
+},
+{
+"i": 451,
+"ch": 15,
+"par": 99,
+"w0": 5510,
+"start": 2123.89,
+"end": 2129.13,
+"text": "In July 1940, parliament voted full powers to Pétain, and the Third Republic was gone."
+},
+{
+"i": 452,
+"ch": 15,
+"par": 99,
+"w0": 5525,
+"start": 2129.83,
+"end": 2134.99,
+"text": "Liberty, Equality, Fraternity was replaced with Work, Family, Fatherland."
+},
+{
+"i": 453,
+"ch": 15,
+"par": 99,
+"w0": 5534,
+"start": 2135.67,
+"end": 2138.229,
+"text": "And Paris, for once, didn't rise at all."
+},
+{
+"i": 454,
+"ch": 15,
+"par": 100,
+"w0": 5542,
+"start": 2139.116,
+"end": 2145.036,
+"text": "But on the 18th of June, a little-known general named Charles de Gaulle had spoken on BBC radio from London."
+},
+{
+"i": 455,
+"ch": 15,
+"par": 100,
+"w0": 5562,
+"start": 2145.44,
+"end": 2151.42,
+"text": "Whatever happens, he said, the flame of French resistance must not and will not go out."
+},
+{
+"i": 456,
+"ch": 15,
+"par": 100,
+"w0": 5578,
+"start": 2151.42,
+"end": 2153.02,
+"text": "Hardly anyone heard him that night."
+},
+{
+"i": 457,
+"ch": 15,
+"par": 100,
+"w0": 5584,
+"start": 2153.67,
+"end": 2156.55,
+"text": "Over the next four years, more and more people would."
+},
+{
+"i": 458,
+"ch": 15,
+"par": 101,
+"w0": 5594,
+"start": 2157.495,
+"end": 2159.792,
+"text": "Vichy didn't just obey the Germans."
+},
+{
+"i": 459,
+"ch": 15,
+"par": 101,
+"w0": 5600,
+"start": 2160.2,
+"end": 2162.456,
+"text": "It brought in its own laws against Jews."
+},
+{
+"i": 460,
+"ch": 15,
+"par": 101,
+"w0": 5608,
+"start": 2163.189,
+"end": 2177.742,
+"text": "On the 16th and 17th of July 1942, French police arrested more than thirteen thousand Jews in Paris, more than four thousand of them children, and held many of them in a cycling stadium, the Vel d'Hiv."
+},
+{
+"i": 461,
+"ch": 15,
+"par": 101,
+"w0": 5645,
+"start": 2177.742,
+"end": 2182.934,
+"text": "In all, around seventy-six thousand Jews were deported from France to the death camps."
+},
+{
+"i": 462,
+"ch": 15,
+"par": 101,
+"w0": 5659,
+"start": 2183.583,
+"end": 2185.582,
+"text": "Only a few thousand came back."
+},
+{
+"i": 463,
+"ch": 15,
+"par": 101,
+"w0": 5665,
+"start": 2185.81,
+"end": 2192.13,
+"text": "And yet, many French people also hid Jewish neighbours, and most of the Jews living in France survived the war."
+},
+{
+"i": 464,
+"ch": 15,
+"par": 102,
+"w0": 5685,
+"start": 2192.956,
+"end": 2197.756,
+"text": "The Resistance grew, especially after young men were drafted to work in German factories."
+},
+{
+"i": 465,
+"ch": 15,
+"par": 102,
+"w0": 5699,
+"start": 2198.49,
+"end": 2202.97,
+"text": "On the 6th of June 1944, the Allies landed in Normandy."
+},
+{
+"i": 466,
+"ch": 15,
+"par": 102,
+"w0": 5710,
+"start": 2203.59,
+"end": 2205.79,
+"text": "Rollo's old land, once again."
+},
+{
+"i": 467,
+"ch": 15,
+"par": 102,
+"w0": 5715,
+"start": 2206.16,
+"end": 2208.959,
+"text": "On the 25th of August, Paris was liberated."
+},
+{
+"i": 468,
+"ch": 15,
+"par": 102,
+"w0": 5723,
+"start": 2209.49,
+"end": 2211.41,
+"text": "De Gaulle walked down the Champs-Élysées."
+},
+{
+"i": 469,
+"ch": 15,
+"par": 102,
+"w0": 5729,
+"start": 2212.09,
+"end": 2215.53,
+"text": "In 1945, French women voted for the first time."
+},
+{
+"i": 470,
+"ch": 15,
+"par": 103,
+"w0": 5738,
+"start": 2216.08,
+"end": 2220.16,
+"text": "For decades, France told itself it had been a nation of resisters."
+},
+{
+"i": 471,
+"ch": 15,
+"par": 103,
+"w0": 5750,
+"start": 2220.779,
+"end": 2223.898,
+"text": "Historians showed how much the state had collaborated."
+},
+{
+"i": 472,
+"ch": 15,
+"par": 103,
+"w0": 5758,
+"start": 2224.519,
+"end": 2230.559,
+"text": "In 1995, President Jacques Chirac recognised the French state's responsibility for the deportations."
+},
+{
+"i": 473,
+"ch": 15,
+"par": 104,
+"w0": 5771,
+"start": 2231.245,
+"end": 2235.445,
+"text": "France was free again. And now its empire wanted to be free too."
+},
+{
+"i": 474,
+"ch": 16,
+"par": 105,
+"w0": 5784,
+"start": 2236.205,
+"end": 2239.125,
+"text": "The Fourth Republic rebuilt France fast."
+},
+{
+"i": 475,
+"ch": 16,
+"par": 105,
+"w0": 5790,
+"start": 2239.769,
+"end": 2243.569,
+"text": "Thirty years of growth followed, the Thirty Glorious Years."
+},
+{
+"i": 476,
+"ch": 16,
+"par": 105,
+"w0": 5799,
+"start": 2244.269,
+"end": 2255.789,
+"text": "In 1950, its foreign minister, Robert Schuman, proposed pooling French and German coal and steel, so that a new war would be not merely unthinkable, but materially impossible."
+},
+{
+"i": 477,
+"ch": 16,
+"par": 105,
+"w0": 5827,
+"start": 2256.189,
+"end": 2258.349,
+"text": "That plan grew into the European Union."
+},
+{
+"i": 478,
+"ch": 16,
+"par": 106,
+"w0": 5834,
+"start": 2259.225,
+"end": 2261.465,
+"text": "But the Fourth Republic couldn't keep a government."
+},
+{
+"i": 479,
+"ch": 16,
+"par": 106,
+"w0": 5842,
+"start": 2262.119,
+"end": 2265.118,
+"text": "Twenty-four governments in twelve years, by one count."
+},
+{
+"i": 480,
+"ch": 16,
+"par": 106,
+"w0": 5850,
+"start": 2265.719,
+"end": 2268.679,
+"text": "And it was fighting to keep its empire."
+},
+{
+"i": 481,
+"ch": 16,
+"par": 106,
+"w0": 5858,
+"start": 2267.939,
+"end": 2273.339,
+"text": "In 1954, the French army was defeated at Dien Bien Phu, and France left Indochina."
+},
+{
+"i": 482,
+"ch": 16,
+"par": 107,
+"w0": 5873,
+"start": 2274.135,
+"end": 2276.734,
+"text": "The same year, war began in Algeria."
+},
+{
+"i": 483,
+"ch": 16,
+"par": 107,
+"w0": 5880,
+"start": 2277.445,
+"end": 2281.27,
+"text": "Remember Algeria. For France, it wasn't a colony."
+},
+{
+"i": 484,
+"ch": 16,
+"par": 107,
+"w0": 5888,
+"start": 2281.899,
+"end": 2286.259,
+"text": "It was three French departments, home to about a million European settlers."
+},
+{
+"i": 485,
+"ch": 16,
+"par": 107,
+"w0": 5900,
+"start": 2286.569,
+"end": 2290.809,
+"text": "For most of the nine million Algerian Muslims, it was a country under occupation."
+},
+{
+"i": 486,
+"ch": 16,
+"par": 107,
+"w0": 5914,
+"start": 2291.476,
+"end": 2295.389,
+"text": "Algerian nationalists bombed cafés and killed civilians."
+},
+{
+"i": 487,
+"ch": 16,
+"par": 107,
+"w0": 5921,
+"start": 2296.067,
+"end": 2299.827,
+"text": "The French army used torture and moved whole villages into camps."
+},
+{
+"i": 488,
+"ch": 16,
+"par": 107,
+"w0": 5932,
+"start": 2300.399,
+"end": 2302.227,
+"text": "The death toll is still disputed."
+},
+{
+"i": 489,
+"ch": 16,
+"par": 107,
+"w0": 5938,
+"start": 2302.492,
+"end": 2305.251,
+"text": "Algeria's official figure is one and a half million."
+},
+{
+"i": 490,
+"ch": 16,
+"par": 107,
+"w0": 5947,
+"start": 2305.972,
+"end": 2310.972,
+"text": "French historians mostly put it far lower, around two hundred and fifty to four hundred thousand."
+},
+{
+"i": 491,
+"ch": 16,
+"par": 108,
+"w0": 5963,
+"start": 2311.928,
+"end": 2318.688,
+"text": "In May 1958, the army and the settlers in Algiers seized power there, and paratroopers were ready to move on Paris."
+},
+{
+"i": 492,
+"ch": 16,
+"par": 108,
+"w0": 5984,
+"start": 2319.342,
+"end": 2322.822,
+"text": "The Fourth Republic turned to the one man everyone respected."
+},
+{
+"i": 493,
+"ch": 16,
+"par": 108,
+"w0": 5994,
+"start": 2323.192,
+"end": 2327.872,
+"text": "De Gaulle came back. In Algiers, he told the crowd: I have understood you."
+},
+{
+"i": 494,
+"ch": 16,
+"par": 108,
+"w0": 6008,
+"start": 2328.572,
+"end": 2330.611,
+"text": "Every side heard what it wanted to hear."
+},
+{
+"i": 495,
+"ch": 16,
+"par": 109,
+"w0": 6016,
+"start": 2331.161,
+"end": 2333.92,
+"text": "He wrote a new constitution with a strong president."
+},
+{
+"i": 496,
+"ch": 16,
+"par": 109,
+"w0": 6025,
+"start": 2334.46,
+"end": 2337.7,
+"text": "The Fifth Republic. The one France still has."
+},
+{
+"i": 497,
+"ch": 16,
+"par": 109,
+"w0": 6033,
+"start": 2338.36,
+"end": 2340.6,
+"text": "And then he did what the settlers feared most."
+},
+{
+"i": 498,
+"ch": 16,
+"par": 109,
+"w0": 6042,
+"start": 2340.92,
+"end": 2342.84,
+"text": "He negotiated with the nationalists."
+},
+{
+"i": 499,
+"ch": 16,
+"par": 109,
+"w0": 6047,
+"start": 2343.5,
+"end": 2346.659,
+"text": "In 1962, Algeria became independent."
+},
+{
+"i": 500,
+"ch": 16,
+"par": 109,
+"w0": 6052,
+"start": 2347.25,
+"end": 2352.05,
+"text": "About eight hundred thousand settlers left for France, many of them with a suitcase each."
+},
+{
+"i": 501,
+"ch": 16,
+"par": 109,
+"w0": 6067,
+"start": 2352.619,
+"end": 2357.598,
+"text": "Many of the Algerians who had fought for France, the harkis, were killed after independence."
+},
+{
+"i": 502,
+"ch": 16,
+"par": 109,
+"w0": 6082,
+"start": 2357.995,
+"end": 2360.834,
+"text": "Those who made it to France were kept in camps for years."
+},
+{
+"i": 503,
+"ch": 16,
+"par": 110,
+"w0": 6094,
+"start": 2361.651,
+"end": 2363.611,
+"text": "Even de Gaulle couldn't escape the street."
+},
+{
+"i": 504,
+"ch": 16,
+"par": 110,
+"w0": 6101,
+"start": 2364.275,
+"end": 2369.715,
+"text": "In May 1968, students threw up barricades in the Latin Quarter, and then the workers joined them."
+},
+{
+"i": 505,
+"ch": 16,
+"par": 110,
+"w0": 6118,
+"start": 2370.375,
+"end": 2373.255,
+"text": "At the peak, about ten million people were on strike."
+},
+{
+"i": 506,
+"ch": 16,
+"par": 110,
+"w0": 6128,
+"start": 2373.545,
+"end": 2377.625,
+"text": "De Gaulle secretly flew to a French army base in Germany for a few hours."
+},
+{
+"i": 507,
+"ch": 16,
+"par": 110,
+"w0": 6143,
+"start": 2378.325,
+"end": 2381.484,
+"text": "Then he came back, called an election, and won it easily."
+},
+{
+"i": 508,
+"ch": 16,
+"par": 110,
+"w0": 6154,
+"start": 2382.025,
+"end": 2386.145,
+"text": "But less than a year later, he lost a referendum, and resigned the next day."
+},
+{
+"i": 509,
+"ch": 16,
+"par": 110,
+"w0": 6169,
+"start": 2386.687,
+"end": 2387.604,
+"text": "He'd said he would."
+},
+{
+"i": 510,
+"ch": 17,
+"par": 111,
+"w0": 6173,
+"start": 2388.261,
+"end": 2393.581,
+"text": "The Fifth Republic has lasted longer than any French regime since 1789, except one."
+},
+{
+"i": 511,
+"ch": 17,
+"par": 111,
+"w0": 6187,
+"start": 2394.235,
+"end": 2398.275,
+"text": "If it survives until about 2028, it will beat the Third Republic too."
+},
+{
+"i": 512,
+"ch": 17,
+"par": 112,
+"w0": 6200,
+"start": 2399.11,
+"end": 2406.626,
+"text": "In 1981, the left won the presidency for the first time in the Fifth Republic, and France abolished the death penalty."
+},
+{
+"i": 513,
+"ch": 17,
+"par": 112,
+"w0": 6221,
+"start": 2406.626,
+"end": 2411.306,
+"text": "The guillotine, invented during the Revolution, had last been used in 1977."
+},
+{
+"i": 514,
+"ch": 17,
+"par": 112,
+"w0": 6233,
+"start": 2411.696,
+"end": 2414.256,
+"text": "In 2002, the franc gave way to the euro."
+},
+{
+"i": 515,
+"ch": 17,
+"par": 113,
+"w0": 6242,
+"start": 2415.232,
+"end": 2416.872,
+"text": "But the street never went quiet."
+},
+{
+"i": 516,
+"ch": 17,
+"par": 113,
+"w0": 6248,
+"start": 2417.526,
+"end": 2426.406,
+"text": "In 2018, a rise in fuel tax brought out the yellow vests, people from small towns who blocked roundabouts every weekend for months, and marched on Paris."
+},
+{
+"i": 517,
+"ch": 17,
+"par": 113,
+"w0": 6275,
+"start": 2427.076,
+"end": 2434.436,
+"text": "In 2023, the government raised the retirement age from sixty-two to sixty-four, and pushed the law through without a final vote in parliament."
+},
+{
+"i": 518,
+"ch": 17,
+"par": 113,
+"w0": 6298,
+"start": 2434.696,
+"end": 2437.176,
+"text": "Huge crowds marched against it for months."
+},
+{
+"i": 519,
+"ch": 17,
+"par": 114,
+"w0": 6305,
+"start": 2437.726,
+"end": 2445.006,
+"text": "In 2024, a snap election split the National Assembly into three blocs, left, centre and far right, with no majority."
+},
+{
+"i": 520,
+"ch": 17,
+"par": 114,
+"w0": 6325,
+"start": 2445.515,
+"end": 2451.555,
+"text": "That December, for the first time since 1962, a government was brought down by a vote of no confidence."
+},
+{
+"i": 521,
+"ch": 17,
+"par": 114,
+"w0": 6344,
+"start": 2452.315,
+"end": 2455.195,
+"text": "The next prime minister fell in September 2025."
+},
+{
+"i": 522,
+"ch": 17,
+"par": 114,
+"w0": 6352,
+"start": 2455.435,
+"end": 2457.714,
+"text": "The one after that was the fifth in two years."
+},
+{
+"i": 523,
+"ch": 17,
+"par": 114,
+"w0": 6362,
+"start": 2458.375,
+"end": 2462.575,
+"text": "He resigned after less than a month, and was appointed again four days later."
+},
+{
+"i": 524,
+"ch": 17,
+"par": 114,
+"w0": 6376,
+"start": 2463.025,
+"end": 2467.105,
+"text": "As we record this, France's minority government is still fighting over a budget."
+},
+{
+"i": 525,
+"ch": 17,
+"par": 114,
+"w0": 6389,
+"start": 2467.815,
+"end": 2473.575,
+"text": "In November, the National Assembly voted down its tax plans for next year without a single vote in favour."
+},
+{
+"i": 526,
+"ch": 17,
+"par": 114,
+"w0": 6408,
+"start": 2473.885,
+"end": 2477.324,
+"text": "And a presidential election is due in the spring of 2027."
+},
+{
+"i": 527,
+"ch": 17,
+"par": 115,
+"w0": 6419,
+"start": 2478.181,
+"end": 2479.621,
+"text": "So, back to our question."
+},
+{
+"i": 528,
+"ch": 17,
+"par": 115,
+"w0": 6424,
+"start": 2480.128,
+"end": 2482.689,
+"text": "Why do the French keep tearing down the people who rule them?"
+},
+{
+"i": 529,
+"ch": 17,
+"par": 116,
+"w0": 6436,
+"start": 2483.579,
+"end": 2488.859,
+"text": "In 1856, a French writer, Alexis de Tocqueville, gave an answer that still holds up."
+},
+{
+"i": 530,
+"ch": 17,
+"par": 116,
+"w0": 6451,
+"start": 2489.143,
+"end": 2492.783,
+"text": "The Revolution, he said, didn't destroy the work of the kings."
+},
+{
+"i": 531,
+"ch": 17,
+"par": 116,
+"w0": 6462,
+"start": 2493.423,
+"end": 2504.543,
+"text": "It finished it. From Hugh Capet's small strip around Paris, to Louis the Fourteenth's Versailles, to Napoleon's prefects, to de Gaulle's presidency, power kept gathering in one place."
+},
+{
+"i": 532,
+"ch": 17,
+"par": 116,
+"w0": 6490,
+"start": 2505.173,
+"end": 2512.333,
+"text": "And since 1789, France has had a founding story in which the people march on that place, and change who sits in it."
+},
+{
+"i": 533,
+"ch": 17,
+"par": 116,
+"w0": 6513,
+"start": 2513.013,
+"end": 2521.613,
+"text": "When everything is decided at the top, and your nation's proudest memory is of taking the top by force, the street becomes part of how the country works."
+},
+{
+"i": 534,
+"ch": 17,
+"par": 117,
+"w0": 6541,
+"start": 2522.163,
+"end": 2525.283,
+"text": "But this story looks different depending on where you stand."
+},
+{
+"i": 535,
+"ch": 17,
+"par": 117,
+"w0": 6551,
+"start": 2525.952,
+"end": 2528.792,
+"text": "For many French people, it's a story of liberty."
+},
+{
+"i": 536,
+"ch": 17,
+"par": 117,
+"w0": 6560,
+"start": 2529.279,
+"end": 2535.747,
+"text": "The country that wrote the Rights of Man, made the Republic, and kept rebuilding it after every disaster."
+},
+{
+"i": 537,
+"ch": 17,
+"par": 117,
+"w0": 6578,
+"start": 2535.968,
+"end": 2544.208,
+"text": "For Haitians, it's also the country that, in 1825, made Haiti pay a hundred and fifty million francs for its freedom, later cut to ninety million."
+},
+{
+"i": 538,
+"ch": 17,
+"par": 117,
+"w0": 6604,
+"start": 2544.948,
+"end": 2548.708,
+"text": "The last of the loans Haiti took to pay it were only paid off in 1947."
+},
+{
+"i": 539,
+"ch": 17,
+"par": 117,
+"w0": 6620,
+"start": 2549.348,
+"end": 2552.588,
+"text": "In 2025, France's president called that unjust."
+},
+{
+"i": 540,
+"ch": 17,
+"par": 117,
+"w0": 6627,
+"start": 2553.248,
+"end": 2561.288,
+"text": "For Algerians, Vietnamese, the people of the Vendée and the victims of Vichy, the country of liberty was also the country that crushed them."
+},
+{
+"i": 541,
+"ch": 17,
+"par": 117,
+"w0": 6651,
+"start": 2561.668,
+"end": 2563.868,
+"text": "Both memories come from real history."
+},
+{
+"i": 542,
+"ch": 17,
+"par": 118,
+"w0": 6657,
+"start": 2564.737,
+"end": 2569.65,
+"text": "Remember Caesar's first line? All Gaul is divided into three parts."
+},
+{
+"i": 543,
+"ch": 17,
+"par": 118,
+"w0": 6668,
+"start": 2570.341,
+"end": 2577.646,
+"text": "Three estates in 1789. And today, three blocs in parliament, none of which can govern alone."
+},
+{
+"i": 544,
+"ch": 17,
+"par": 119,
+"w0": 6684,
+"start": 2578.567,
+"end": 2585.349,
+"text": "And the hat? Someone paid almost two million euros for the hat of the man who announced that the Revolution was finished."
+},
+{
+"i": 545,
+"ch": 17,
+"par": 119,
+"w0": 6706,
+"start": 2585.667,
+"end": 2591.189,
+"text": "Two hundred years later, the French are still arguing over who should hold power, and how much."
+},
+{
+"i": 546,
+"ch": 17,
+"par": 119,
+"w0": 6723,
+"start": 2591.659,
+"end": 2595.745,
+"text": "The Revolution isn't finished. In France, it never quite is."
+},
+{
+"i": 547,
+"ch": 17,
+"par": 120,
+"w0": 6733,
+"start": 2596.684,
+"end": 2602.684,
+"text": "Next time, we go to the place where the man in that hat was stopped, at the walls of Acre, in 1799."
+},
+{
+"i": 548,
+"ch": 17,
+"par": 120,
+"w0": 6755,
+"start": 2603.428,
+"end": 2609.188,
+"text": "A narrow strip of land that has been fought over for three thousand years, and that more than one people calls home."
+},
+{
+"i": 549,
+"ch": 17,
+"par": 120,
+"w0": 6777,
+"start": 2609.548,
+"end": 2610.148,
+"text": "Israel."
+}
+]

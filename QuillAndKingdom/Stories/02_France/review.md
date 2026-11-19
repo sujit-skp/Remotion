@@ -47,7 +47,7 @@ joke, the one question, two opposite voices + a number card, "it starts with…"
 ## Re-check right before the voiceover
 1. **French politics** (ch. 17: "As we record this, France's minority government is still fighting over a budget…").
    True on 2026-11-05 (CNBC); confirm on recording day (a 49.3 / no-confidence vote may have happened since).
-2. **Next-country tease** (last line: Britain): confirm with the user which country is 03.
+2. Next-country tease = **03 Israel** (Stories/ pipeline order, user 2026-11-19): Napoleon's failed siege of Acre, 1799.
 
 ## Chapter timings (at 156 wpm, the Russia narrator's measured pace)
 0:00 The hat · 2:05 Gaul · 4:18 The Franks · 6:45 The little king of Paris · 8:42 The kings collect France ·

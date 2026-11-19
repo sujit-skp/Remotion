@@ -6,7 +6,70 @@ master → `scripts/gen-scripts.py` → `voiceover script.txt`, `skits.txt`, `St
 
 ## v2 — "Cybercrime Neon" (user, 2026-11-16)
 
-### ▶ RESUME HERE (2026-11-18 00:40) — Part 1 v2 APPROVED ("this is much better"); next = Part 2 v2
+### ▶▶ NEXT SESSION — ONLY RENDERING + QC REMAIN (2026-11-19, user near usage limit)
+- Done in 4K + QC passed: Parts 1–5 (`mediav2/part01…05-v2-4K.mp4`). Part 6 4K was rendering at the stop
+  (`mediav2/part06-v2-4K.mp4`; check it exists, else re-run it). All 11 parts are CODED + registered (SCV2-Part1…11, SCV2-Full).
+- Stills checked: Parts 2–6 dense; Parts 7–11 at a frame every 6 s (2026-11-19): no blockers found.
+- **Part 6 v2 4K DONE + QC PASSED**: `part06-v2-4K.mp4` 3840×2160 30 fps, 169.03 s (exp. 169.048), 211 MB, −23.1 LUFS,
+  LRA 4.9, peak −4.4 dBFS; 57 frames looked at; P5→P6 join continuous (the pink dots mid-frame are the coral wipe starts).
+- **Queue STARTED 2026-11-19** (`scripts/v2-render-queue.sh 7 8 9 10 11`): waits for Part 6, then renders 7→11 unattended.
+  Check `mediav2/queue.log`; if it stopped, re-run the script with the parts still missing.
+- To finish: `bash "Stories/11 howScammersStealYourMoney/scripts/v2-render-queue.sh" 7 8 9 10 11` from exp_vids/ (waits for a
+  running render, renders each part 4K --cq 13, retries once on a Chrome crash, logs ffprobe + loudness + expected length to
+  `mediav2/queue.log`, 5-min GPU rest between parts). Then per part: frames every 3 s + both sides of each join (visual QC).
+- Then the final join: full audio from `SCV2-Full` in ~10-min chunks (memory: full-audio-in-chunks), concat the 11 parts
+  `-c:v copy`, mux, 2 s fade at the end (pattern: v1 `renders/join-full.sh`) → `mediav2/How Scammers Steal Your Money v2 - FULL-4K.mp4`,
+  then ffprobe + ebur128 + whole-film frame check. Commit only when the user asks.
+
+### ▶ RESUME HERE (2026-11-19) — PART LOOP (user, 2026-11-19): render part N in 4K → QC → if it passes start N+1's
+### render (after the 5-min GPU rest) and prepare N+2 meanwhile → … to Part 11. No approval stops between parts.
+- **Part 2 v2 built** (2026-11-19): `src/ScamV2/part2/ch1b.tsx` (copied, `recolor-v2.py src/ScamV2 part2/ch1b.tsx` — the script
+  now takes a file list so lib/ is never remapped twice), comp `SCV2-Part2` (184.994 → 339.961 s). Neon: Paris set
+  (lib/paris.tsx: wall lamp + light pool, café table rim, easel frame `star="easel"`, doorway, dark floor + pink edge;
+  lib/sets.tsx Paris1925: chandelier arc + lit flames + pool, round-table rim, window `star="suitewin"`), props (DIS card,
+  easel plate, headline, FOR SALE, letterhead, SCRAP/PROOF stamps, ? rings, lit bulb, envelope, whistle, brochure, $50,
+  alarm bell, IQ ring); dim texts → #AAB4CC; TOP SECRET → red neon chip; bell moved 70 px right (clears the moon; Part 3
+  shares KitchenView). Stars: P2A/P2B/P2C_STARS, 18 windows, 0 overlaps (`npx tsx src/ScamV2/print-stars.tsx` — add each new
+  part's module to it). Checks: tsc/eslint clean, check-sfx OK, 62 stills every 2.5 s + 14 full-size, 720p test
+  (720p test of 198–232 s looked at, then deleted — user 2026-11-19: no more 720p tests, straight to 4K).
+- **Part 2 v2 4K DONE + QC PASSED (2026-11-19)**: `mediav2/part02-v2-4K.mp4` 3840×2160 30 fps, 154.97 s (expected 154.967),
+  191 MB, −24.2 LUFS, LRA 5.0, peak −4.9 dBFS; 52 frames (every 3 s) looked at; 4K crop of the easel neon crisp; P1→P2 join
+  continuous. freezedetect lists 4–7 s held shots (same story beats as v1; the star is too small for 480p detection).
+- **Parts 3 + 4 prepared in code** (copy + recolor + neon + P3*/P4*_STARS, 0 overlaps): Part 3 = 339.961→503.220 s,
+  Part 4 = 503.220→662.286 s; lib/callchain.tsx + DuskStreet got neon.
+- **Part 3 stills checked** (66 every 2.5 s on CPU + full-size): fixes — heart/stomach arrow 70 px left (clear the moon),
+  FTC/CIA archive frames y 392 (clear the signs), FTC tiles ×0.88 at y 302 (between sign and caller's hair), CIA cards ×0.9
+  at y 280, x desk ∓195 (clear the CIA man's head + sign), son-photo glow green. **Part 3 4K render started** →
+  `mediav2/part03-v2-4K.mp4`. Next: QC it → 5-min rest + Part 4 stills → Part 4 4K; prepare Part 5 meanwhile.
+- **Parts 5, 6, 7 prepared in code** (2026-11-19, not stills-checked yet): lib/kit.tsx neon (ArchiveFrame, PhotoSlide,
+  Stamp, Laptop `star="laptop"`, BrowserWin dark title bar, NumberCard); BankBranch (neon sign, glass `bankcounter`),
+  SmallTown (dark plains + green ridge, moon, bank outline `townbank`, elevator) neon. Part 5 = 662.286→813.553,
+  Part 6 = →982.601, Part 7 = →1150.380. Fixed recolour casualties: dark gift-card ribbon/glow, dark piggy → pink,
+  Atlantis alert readable, cash bag, lit laptop glows, brown stairs → indigo. 58 star windows, 0 overlaps.
+- **Part 8 prepared** (→1318.026; white title bars → dark + neon, money bags, flat-lamp star in skit 5).
+- **Part 3 v2 4K DONE + QC PASSED**: `mediav2/part03-v2-4K.mp4` 3840×2160 30 fps, 163.27 s (exp. 163.259), 176 MB,
+  −23.6 LUFS, LRA 5.1, peak −5.3 dBFS; 55 frames every 3 s looked at; P2→P3 join continuous; 4K neon crop crisp.
+- **Part 4 stills checked** (64 on CPU + full-size): fixes — cereal box dark + green tube, scammer login title bar dark +
+  white text, "“YOUR BANK”" caller title white (also in Part 5's Stair3 so the join matches). **Part 4 4K render started**
+  → `mediav2/part04-v2-4K.mp4`. Loop next: QC 4 → rest + Part 5 stills → Part 5 4K → …
+- **Parts 9, 10, 11 prepared in code** → ALL 11 PARTS CODED (2026-11-19). Compound (barred window `compoundwin`, door,
+  desks) + HKOffice (monitor `hkmonitor`, desk; video-grid faces' eyes/mouths were light-on-skin → dark, stray peach tile →
+  dark) neon; white title bars (case file, remote-access, FBI card) → dark + neon; job-ad bar; SUBSCRIBE text white.
+  Ends: P9 1474.766, P10 1626.486, FILM_END 1807.870 (= v1). `SCV2-Full` registered (for the final join).
+  99 star windows, 0 overlaps. Still to do per part: stills check (CPU, in the GPU rest) → 4K → QC.
+- **Part 4 v2 4K DONE + QC PASSED**: `mediav2/part04-v2-4K.mp4` 3840×2160 30 fps, 159.07 s (exp. 159.066), 161 MB,
+  −24.2 LUFS, LRA 4.7, peak −6.4 dBFS; 53 frames looked at; P3→P4 join continuous.
+- **Part 5 stills checked** (61 on CPU + full-size). Fixes: bank-glass neon top edge has a gap over the teller's head (it ran
+  through her face); "PLAY IN 3 ACTS" stage was cream (recolor kept #fbe3c4 as a skin tone) → dark theatre, dark red
+  curtains + red tubes, white title, act cards neon; PSA + laptop-page title bars dark; code text readable; PIP + call-panel
+  titles white. Same skin-tone leak fixed in P6 (FTC quote bg), P8 (clock wedge), P11 (video tile); dark-on-blue/dark text
+  → white in P7/P8/P9/P10; white title bars → dark + cyan in P6/P7. **Part 5 4K render started** → `part05-v2-4K.mp4`.
+- **Part 5 v2 4K DONE + QC PASSED**: `part05-v2-4K.mp4` 3840×2160 30 fps, 151.27 s (exp. 151.267), 283 MB, −23.5 LUFS,
+  LRA 4.6, peak −6.3 dBFS; 52 frames looked at; P4→P5 join continuous.
+- **Part 6 stills checked** (68 on CPU): clean. **Part 6 4K render started** → `part06-v2-4K.mp4`.
+- Final join (after Part 11): like v1 `renders/join-full.sh` but from mediav2 parts + SCV2-Full audio in chunks, 2 s fade.
+
+### (previous) RESUME HERE (2026-11-18 00:40) — Part 1 v2 APPROVED ("this is much better"); next = Part 2 v2
 - Done: Part 1 v2 round 3 (calm neon, one shooting star) → `mediav2/part01-v2-4K.mp4` (details in "v2 ROUND 3 — DONE IN CODE").
 - Next: Part 2 v2 (`SC-Part2` range in src/Scam), then 3 … 11, one at a time, following "Later parts" below, with the
   **neon rules that the user approved**:

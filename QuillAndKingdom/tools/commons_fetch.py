@@ -12,9 +12,9 @@ UA = {"User-Agent": "QuillKingdomResearch/1.0 (educational documentary research)
 FREE = re.compile(r"^(public domain|pd|cc0|cc[ -]by(-sa)?([ -]\d\.\d)?)", re.I)
 
 
-def get(url, timeout=120):
+def get(url, timeout=120, waits=(0, 10, 30, 60, 120)):
     """GET with polite retries: Commons answers 429 when hit too fast."""
-    for wait in (0, 10, 30, 60, 120):
+    for wait in waits:
         time.sleep(wait)
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
@@ -54,6 +54,19 @@ def info(title):
     }
 
 
+def fetch_image(url):
+    """The 1920 px thumbnail, else smaller standard thumbnail widths (big originals often time out or get throttled)."""
+    tries = [url] + [url.replace("/1920px-", f"/{w}px-") for w in (1280, 960) if "/1920px-" in url]
+    err = None
+    for u in tries:
+        try:
+            return get(u, timeout=60, waits=(0, 8, 20))  # short back-off: a stuck size falls through to the next
+        except Exception as e:
+            err = e
+            print(f"   .. {u.rsplit('/', 1)[-1][:60]}: {str(e)[:60]} — trying a smaller size")
+    raise err
+
+
 def main():
     lst, out = sys.argv[1], sys.argv[2]
     os.makedirs(out, exist_ok=True)
@@ -84,7 +97,7 @@ def main():
         if os.path.exists(dest):
             print(f"-- {key}: already there"); rows.append((key, chosen["title"], chosen["licence"], chosen["artist"], chosen["page"])); continue
         try:
-            data = get(chosen["url"])
+            data = fetch_image(chosen["url"])
         except Exception as e:  # keep going; the item is listed for the user
             rows.append((key, chosen["title"], "FAILED", str(e)[:80], chosen["page"])); print(f"!! {key}: {e}"); continue
         open(dest, "wb").write(data)

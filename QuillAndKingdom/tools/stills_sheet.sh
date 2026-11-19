@@ -3,9 +3,10 @@
 # tiled into 4×5 contact sheets <out>/sheet_0.jpg, sheet_1.jpg …  Run from QuillAndKingdom/.
 # Usage: bash tools/stills_sheet.sh <from s> <to s> <out dir> [step=2] [frames=105]
 set -euo pipefail
+comp="${COMP:-RU-Check}"  # COMP=FR-Check for 02 France
 from="$1"; to="$2"; out="$3"; step="${4:-2}"; n="${5:-105}"
 rm -rf "$out"; mkdir -p "$out"
-npx remotion render src/index.ts RU-Check "$out/f" --sequence --props="{\"from\":$from,\"to\":$to,\"step\":$step}" \
+npx remotion render src/index.ts "$comp" "$out/f" --sequence --props="{\"from\":$from,\"to\":$to,\"step\":$step}" \
   --frames=0-$((n - 1)) --scale=0.5 --image-format=jpeg 2>&1 | grep -iE "error|Rendered $n/$n" || true
 cd "$out/f"
 cnt=$(ls | wc -l)

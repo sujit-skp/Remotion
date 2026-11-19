@@ -1,9 +1,11 @@
 """Recolour Story 11 v1 scene code (copied into src/ScamV2) into the Cybercrime Neon palette.
-Usage: python -I -X utf8 recolor.py <ScamV2 dir>  (prints the mapping it applied)."""
+Usage: python -I -X utf8 recolor-v2.py <ScamV2 dir> [files relative to it …]  (prints the mapping it applied).
+With no file list it does hook + part1 + lib (the first run). Later parts: pass ONLY the new part's files, e.g.
+`recolor-v2.py src/ScamV2 part2/ch1b.tsx` — lib is already neon and must not be remapped twice."""
 import colorsys, re, sys, pathlib
 
 root = pathlib.Path(sys.argv[1])
-files = [root / "hook.tsx", root / "part1" / "ch1.tsx"] + [p for p in (root / "lib").glob("*.tsx") if p.name not in ("cast.tsx", "PinkBrain.tsx", "host.tsx", "view.tsx")]
+files = [root / f for f in sys.argv[2:]] if len(sys.argv) > 2 else [root / "hook.tsx", root / "part1" / "ch1.tsx"] + [p for p in (root / "lib").glob("*.tsx") if p.name not in ("cast.tsx", "PinkBrain.tsx", "host.tsx", "view.tsx")]
 
 NEON = {"cyan": (0x00, 0xE5, 0xFF), "blue": (0x24, 0x6B, 0xFD), "purple": (0xA8, 0x55, 0xF7), "pink": (0xFF, 0x2E, 0x88), "red": (0xFF, 0x3B, 0x3B), "green": (0x00, 0xFF, 0xA3)}
 

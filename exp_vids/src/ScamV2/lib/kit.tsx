@@ -4,12 +4,15 @@
 //  - PhotoSlide: a real archive photo, always FRAMED (white mat, name plate, credit) on a coloured slide — never full frame.
 //    Only shown on the HQ screen (Trump beside it) or in a set; the dives never go into a PhotoSlide (user rule).
 //  - FlowSlide: a Google Flow still with the "Illustration · AI image" tag (only on the HQ screen, like part4 ShoeboxSlide).
+// v2 (neon): frames, stamps, laptop bezels, browser windows and number cards carry NeonLine tubes (static; pop-ups draw on).
 import React from "react";
 import { HAND_FONT, ramp } from "../../ExtremeWealth/lib/theme";
 import { pop } from "../part1/ch1";
 import { Chip } from "./bits";
 import { INK, PAL } from "./cast";
 import { HQ, HQ_W, SCREEN } from "./hq";
+import { NEON } from "./neon";
+import { NeonLine, rectPath } from "./neonFx";
 import { ScreenThrough } from "./transitions";
 import { SvgImg, Txt } from "./ui";
 import { CamKey, SafeShot, rectOnScreen, useSid } from "./view";
@@ -94,6 +97,7 @@ export const ArchiveFrame: React.FC<{ readonly x: number; readonly y: number; re
       <rect x={-w / 2 - 14} y={-h / 2 - 14} width={w + 28} height={h + 84 + nameSize - 22} rx={10} fill="#0B0E1C" {...O} strokeWidth={3} />
       <SvgImg src={src} x={-w / 2} y={-h / 2} w={w} h={h} fit="slice" />
       <rect x={-w / 2} y={-h / 2} width={w} height={h} fill="none" {...O} />
+      <NeonLine d={rectPath(-w / 2 - 14, -h / 2 - 14, w + 28, h + 84 + nameSize - 22, 10)} color={NEON.green} w={3} draw={Math.min(1, p * 1.15)} />
       <Txt x={0} y={h / 2 + 12 + nameSize} t={name} size={nameSize} />
       <Txt x={0} y={h / 2 + 34 + nameSize * 1.1} t={credit} size={Math.max(15, nameSize * 0.68)} color="#AAB4CC" />
     </g>
@@ -130,6 +134,7 @@ export const PhotoSlide: React.FC<{
         </g>
       </g>
       <rect x={cx - w / 2} y={cy - h / 2} width={w} height={h} fill="none" {...O} />
+      <NeonLine d={rectPath(cx - w / 2 - 22, cy - h / 2 - 22, w + 44, h + 130, 14)} color={NEON.green} w={4} />
       <Txt x={cx} y={cy + h / 2 + 52} t={name} size={38} />
       <Txt x={cx} y={cy + h / 2 + 90} t={credit} size={26} color="#AAB4CC" />
       {children}
@@ -157,7 +162,8 @@ export const Stamp: React.FC<{ readonly x: number; readonly y: number; readonly 
   const w = t.length * size * 0.66 + 70;
   return (
     <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${2 - Math.min(1, p)})`} opacity={Math.min(1, p)}>
-      <rect x={-w / 2} y={-size * 0.9} width={w} height={size * 1.8} rx={14} fill="#100B21" stroke={color} strokeWidth={9} />
+      <rect x={-w / 2} y={-size * 0.9} width={w} height={size * 1.8} rx={14} fill="#100B21" stroke="none" />
+      <NeonLine d={rectPath(-w / 2, -size * 0.9, w, size * 1.8, 14)} color={color} w={6} />
       <Txt x={0} y={size * 0.36} t={t} size={size} color={color} />
     </g>
   );
@@ -193,6 +199,7 @@ export const Laptop: React.FC<{ readonly x: number; readonly y: number; readonly
     <g>
       {glow && <ellipse cx={x + w / 2} cy={y + h / 2} rx={w * 0.75} ry={h * 0.85} fill={glow} opacity={0.35} stroke="none" />}
       <rect x={x - 22} y={y - 22} width={w + 44} height={h + 44} rx={18} fill="#262E4E" {...O} strokeWidth={3} />
+      <NeonLine d={rectPath(x - 22, y - 22, w + 44, h + 44, 18)} color={NEON.cyan} w={3.4} star="laptop" />
       <clipPath id={`lt${sid}`}>
         <rect x={x} y={y} width={w} height={h} rx={6} />
       </clipPath>
@@ -215,11 +222,12 @@ export const Pointer: React.FC<{ readonly x: number; readonly y: number; readonl
 export const BrowserWin: React.FC<{ readonly x: number; readonly y: number; readonly w: number; readonly h: number; readonly title: string; readonly children?: React.ReactNode }> = ({ x, y, w, h, title, children }) => (
   <g>
     <rect x={x} y={y} width={w} height={h} rx={14} fill="#0B0E1C" {...O} strokeWidth={3} />
-    <path d={`M ${x} ${y + 56} L ${x} ${y + 14} Q ${x} ${y} ${x + 14} ${y} L ${x + w - 14} ${y} Q ${x + w} ${y} ${x + w} ${y + 14} L ${x + w} ${y + 56} Z`} fill={PAL.navy} {...O} strokeWidth={3} />
+    <path d={`M ${x} ${y + 56} L ${x} ${y + 14} Q ${x} ${y} ${x + 14} ${y} L ${x + w - 14} ${y} Q ${x + w} ${y} ${x + w} ${y + 14} L ${x + w} ${y + 56} Z`} fill={NEON.panel2} {...O} strokeWidth={3} />
+    <NeonLine d={rectPath(x, y, w, h, 14)} color={NEON.blue} w={3} />
     {[0, 1, 2].map((i) => (
       <circle key={i} cx={x + 30 + i * 28} cy={y + 28} r={8} fill={["#FF2E88", "#00FFA3", "#163341"][i]} stroke="none" />
     ))}
-    <Txt x={x + w / 2} y={y + 40} t={title} size={28} color={PAL.paper} />
+    <Txt x={x + w / 2} y={y + 40} t={title} size={28} color={NEON.white} />
     {children}
   </g>
 );
@@ -240,6 +248,7 @@ export const NumberCard: React.FC<{ readonly x: number; readonly y: number; read
     <g transform={`translate(${x} ${y}) scale(${Math.min(1.05, p)})`} opacity={Math.min(1, p * 1.5)}>
       <rect x={-w / 2 + 8} y={-150 + 8} width={w} height={260} rx={26} fill={INK} opacity={0.15} stroke="none" />
       <rect x={-w / 2} y={-150} width={w} height={260} rx={26} fill={fill} {...O} strokeWidth={3} />
+      <NeonLine d={rectPath(-w / 2, -150, w, 260, 26)} color={color === PAL.coral ? NEON.pink : NEON.cyan} w={3.4} draw={Math.min(1, p * 1.15)} />
       <Txt x={0} y={-12} t={big} size={110} color={color} />
       <Txt x={0} y={70} t={line} size={line.length > 34 ? 30 : 36} />
     </g>

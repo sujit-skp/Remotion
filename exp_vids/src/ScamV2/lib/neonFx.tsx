@@ -26,6 +26,25 @@ const PASS: Record<string, number> = {
   globe: 7,
   binder: 7,
   lamp: 6,
+  // Part 2 (Paris 1925)
+  easel: 9,
+  suitewin: 9,
+  chandelier: 6,
+  walllamp: 6,
+  // Part 3 (the call)
+  flatwin: 9,
+  clock: 7,
+  amzdesk: 8,
+  ftcdesk: 8,
+  ciadesk: 8,
+  // Part 4 (the hand-over + Ch 3)
+  brownstone: 9,
+  // Parts 5+ (kit)
+  laptop: 8,
+  bankcounter: 9,
+  townbank: 9,
+  compoundwin: 9,
+  hkmonitor: 9,
 };
 const REST = 4;
 

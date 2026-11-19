@@ -61,7 +61,9 @@ const Window: React.FC<{
   h: number;
   sky: string;
   children?: React.ReactNode;
-}> = ({ x, y, w, h, sky, children }) => (
+  /** SparkPlan id for this frame's shooting star (hero windows only) */
+  star?: string;
+}> = ({ x, y, w, h, sky, children, star }) => (
   <g>
     <rect x={x} y={y} width={w} height={h} rx={8} fill={sky} {...O} />
     <g>{children}</g>
@@ -83,7 +85,7 @@ const Window: React.FC<{
       stroke="#272E5E"
     />
     {/* v2: neon window frame */}
-    <NeonLine d={rectPath(x, y, w, h, 8)} color={NEON.purple} w={3} glow={0.7} />
+    <NeonLine d={rectPath(x, y, w, h, 8)} color={NEON.purple} w={3} glow={0.7} star={star} />
   </g>
 );
 
@@ -217,7 +219,7 @@ export const Flat: React.FC<Kids & { readonly dusk?: boolean }> = ({
 }) => (
   <g>
     <rect width={1920} height={1080} fill={dusk ? "#101A2F" : "#0F2E2A"} />
-    <Window x={760} y={160} w={400} h={330} sky={dusk ? "#2A1458" : "#0F222D"}>
+    <Window x={760} y={160} w={400} h={330} sky={dusk ? "#2A1458" : "#0F222D"} star="flatwin">
       <circle
         cx={dusk ? 1060 : 1080}
         cy={dusk ? 420 : 240}
@@ -488,7 +490,9 @@ export const Paris1925: React.FC<Kids> = ({ children }) => (
   <g>
     <rect width={1920} height={1080} fill="#1A1133" />
     <rect x={0} y={0} width={1920} height={60} fill="#221744" />
-    <Window x={1240} y={150} w={440} h={460} sky="#170F2E">
+    {/* v2: soft glow under the chandelier */}
+    <LightPool cx={760} cy={300} rx={420} ry={300} color={NEON.green} opacity={0.12} />
+    <Window x={1240} y={150} w={440} h={460} sky="#170F2E" star="suitewin">
       <path
         d="M 1460 590 L 1430 590 L 1448 480 L 1455 330 L 1460 220 L 1465 330 L 1472 480 L 1490 590 Z"
         fill="#2A3267"
@@ -502,15 +506,10 @@ export const Paris1925: React.FC<Kids> = ({ children }) => (
       />
     </Window>
     <Floor c="#FF2E88" />
-    {/* chandelier */}
+    {/* chandelier (v2: a neon arc with glowing candle flames) */}
     <path d="M 760 60 L 760 150" {...O} />
-    <path
-      d="M 680 150 Q 760 210 840 150"
-      fill="none"
-      {...O}
-      strokeWidth={4}
-      stroke="#00FFA3"
-    />
+    <path d="M 680 150 Q 760 210 840 150" fill="none" stroke="#2C3870" strokeWidth={6} strokeLinecap="round" />
+    <NeonLine d="M 680 150 Q 760 210 840 150" color={NEON.green} w={3.4} star="chandelier" />
     {[690, 730, 760, 790, 830].map((x) => (
       <g key={x}>
         <rect
@@ -522,15 +521,13 @@ export const Paris1925: React.FC<Kids> = ({ children }) => (
           {...O}
           strokeWidth={1.6}
         />
-        <path
-          d={`M ${x} 140 q -6 -12 0 -20 q 6 8 0 20`}
-          fill="#201540"
-          stroke="none"
-        />
+        <path d={`M ${x} 140 q -6 -12 0 -20 q 6 8 0 20`} fill={NEON.green} opacity={0.35} stroke="none" transform={`translate(${x} 130) scale(1.7) translate(${-x} -130)`} />
+        <path d={`M ${x} 140 q -6 -12 0 -20 q 6 8 0 20`} fill="#E9FFF6" stroke="none" />
       </g>
     ))}
-    {/* round table */}
-    <ellipse cx={745} cy={700} rx={180} ry={36} fill="#FF3B3B" {...O} />
+    {/* round table (v2: dark top, neon rim) */}
+    <ellipse cx={745} cy={700} rx={180} ry={36} fill="#2A1F55" {...O} />
+    <NeonLine d="M 565 700 A 180 36 0 1 0 925 700 A 180 36 0 1 0 565 700 Z" color={NEON.pink} w={3} glow={0.8} />
     <path
       d="M 725 734 L 725 860 M 765 734 L 765 860"
       {...O}
@@ -563,11 +560,15 @@ export const BankBranch: React.FC<
       width={800}
       height={110}
       rx={16}
-      fill={PAL.blue}
+      fill={NEON.panel}
       {...O}
+      stroke="none"
     />
-    <Label x={960} y={166} t="CITY SAVINGS BANK" size={52} fill="#0B0E1C" />
+    {/* v2: neon bank sign */}
+    <NeonLine d={rectPath(560, 90, 800, 110, 16)} color={NEON.blue} w={4} />
+    <Label x={960} y={166} t="CITY SAVINGS BANK" size={52} fill={NEON.white} />
     <circle cx={1660} cy={250} r={70} fill="#100B21" {...O} />
+    <NeonLine d={circlePath(1660, 250, 70)} color={NEON.pink} w={3.2} />
     <path
       d="M 1660 250 L 1660 205 M 1660 250 L 1690 268"
       {...O}
@@ -595,6 +596,9 @@ export const BankBranch: React.FC<
       {...O}
     />
     <rect x={1240} y={480} width={150} height={60} rx={6} fill="none" {...O} />
+    {/* v2: neon glass screen (the bank's hero prop) + counter edge */}
+    <NeonLine d="M 1190 300 L 840 300 L 840 540 L 1800 540 L 1800 300 L 1420 300" color={NEON.cyan} w={3.2} star="bankcounter" />
+    <NeonLine d="M 806 556 L 1834 556" color={NEON.purple} w={2.6} glow={0.7} />
     {children}
   </g>
 );
@@ -607,14 +611,15 @@ export const DuskStreet: React.FC<Kids & { readonly noCar?: boolean }> = ({
   <g>
     <defs>
       <linearGradient id="duskSky" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stopColor="#A855F7" />
+        <stop offset="0" stopColor="#2A1458" />
         <stop offset="0.6" stopColor="#1C1339" />
-        <stop offset="1" stopColor="#ffd59e" />
+        <stop offset="1" stopColor="#4A1D5C" />
       </linearGradient>
     </defs>
     <rect width={1920} height={1080} fill="url(#duskSky)" />
-    {/* brownstone */}
-    <rect x={120} y={180} width={760} height={700} fill="#FF2E88" {...O} />
+    {/* brownstone (v2: dark front, pink neon outline, softly lit windows) */}
+    <rect x={120} y={180} width={760} height={700} fill="#2A1F55" {...O} />
+    <NeonLine d={rectPath(120, 180, 760, 700, 0)} color={NEON.pink} w={3.6} star="brownstone" />
     {[200, 520].map((x) =>
       [260, 470].map((y) => (
         <rect
@@ -629,6 +634,14 @@ export const DuskStreet: React.FC<Kids & { readonly noCar?: boolean }> = ({
         />
       )),
     )}
+    {[200, 520].map((x) =>
+      [260, 470].map((y) => (
+        <g key={`n${x}${y}`}>
+          <rect x={x + 8} y={y + 8} width={164} height={134} rx={4} fill={NEON.cyan} opacity={0.1} stroke="none" />
+          <NeonLine d={rectPath(x, y, 180, 150, 6)} color={NEON.cyan} w={2.4} glow={0.6} />
+        </g>
+      )),
+    )}
     <rect
       x={380}
       y={640}
@@ -641,9 +654,12 @@ export const DuskStreet: React.FC<Kids & { readonly noCar?: boolean }> = ({
     <path d="M 340 880 L 570 880 L 600 940 L 310 940 Z" fill="#727FA5" {...O} />
     {/* street lamp */}
     <path d="M 1000 940 L 1000 520" {...O} strokeWidth={8} stroke="#2A3357" />
-    <circle cx={1000} cy={510} r={26} fill="#1A1134" {...O} />
+    <LightPool cx={1000} cy={600} rx={260} ry={300} color={NEON.green} opacity={0.14} />
+    <circle cx={1000} cy={510} r={26} fill="#E9FFF6" {...O} />
+    <NeonLine d={circlePath(1000, 510, 26)} color={NEON.green} w={3.4} />
     <rect x={0} y={940} width={1920} height={140} fill="#0E1330" />
-    <path d="M 0 940 L 1920 940" {...O} />
+    <path d="M 0 940 L 1920 940" stroke={NEON.purple} strokeWidth={14} opacity={0.22} />
+    <path d="M 0 940 L 1920 940" stroke={NEON.purple} strokeWidth={3.5} />
     {/* car (left out when a scene animates its own) */}
     {!noCar && (
       <g transform="translate(1460 960)">
@@ -676,20 +692,25 @@ export const DuskStreet: React.FC<Kids & { readonly noCar?: boolean }> = ({
 export const SmallTown: React.FC<Kids> = ({ children }) => (
   <g>
     <rect width={1920} height={1080} fill="#0F222D" />
-    <circle cx={1700} cy={170} r={70} fill="#191031" stroke="none" />
+    <circle cx={1700} cy={170} r={70} fill="#AAB4CC" stroke="none" />
+    {/* v2: dark plains with a green neon ridge (a solid neon hill was too loud) */}
     <path
       d="M 0 700 Q 480 660 960 690 Q 1440 720 1920 680 L 1920 1080 L 0 1080 Z"
-      fill="#00FFA3"
+      fill="#0F3B33"
       {...O}
     />
+    <NeonLine d="M -20 701 Q 480 660 960 690 Q 1440 720 1940 679" color={NEON.green} w={3} glow={0.8} />
     <g transform="translate(1520 700)">
       <rect x={-60} y={-360} width={120} height={360} fill="#141A35" {...O} />
       <rect x={-90} y={-250} width={50} height={250} fill="#182040" {...O} />
       <path d="M -60 -360 L 0 -400 L 60 -360 Z" fill="#6F7CA3" {...O} />
+      <NeonLine d="M -60 0 L -60 -360 L 0 -400 L 60 -360 L 60 0" color={NEON.purple} w={2.6} glow={0.7} />
     </g>
     <g transform="translate(700 880)">
       <rect x={-300} y={-300} width={600} height={300} fill="#1A1134" {...O} />
-      <path d="M -330 -300 L 0 -400 L 330 -300 Z" fill={PAL.navy} {...O} />
+      <path d="M -330 -300 L 0 -400 L 330 -300 Z" fill="#2A1F55" {...O} />
+      <NeonLine d="M -300 0 L -300 -300 L -330 -300 L 0 -400 L 330 -300 L 300 -300 L 300 0" color={NEON.blue} w={3.4} star="townbank" />
+      <NeonLine d={rectPath(-200, -276, 400, 56, 6)} color={NEON.cyan} w={2.6} />
       <rect
         x={-200}
         y={-276}
@@ -722,7 +743,8 @@ export const SmallTown: React.FC<Kids> = ({ children }) => (
       />
     </g>
     <rect x={0} y={880} width={1920} height={200} fill="#0E1330" />
-    <path d="M 0 880 L 1920 880" {...O} />
+    <path d="M 0 880 L 1920 880" stroke={NEON.purple} strokeWidth={14} opacity={0.22} />
+    <path d="M 0 880 L 1920 880" stroke={NEON.purple} strokeWidth={3.5} />
     {children}
   </g>
 );
@@ -751,6 +773,9 @@ export const Compound: React.FC<Kids> = ({ children }) => (
       />
     ))}
     <path d="M 720 185 L 1200 185" {...O} strokeWidth={2} stroke="#414A65" />
+    {/* v2: neon on the barred window (hero prop), the door and the desk edges */}
+    <NeonLine d={rectPath(720, 110, 480, 150, 8)} color={NEON.purple} w={3.2} star="compoundwin" />
+    <NeonLine d={rectPath(1590, 360, 220, 520, 8)} color={NEON.red} w={2.8} glow={0.7} />
     <Floor c="#192142" y={880} />
     <rect
       x={1590}
@@ -812,6 +837,7 @@ export const Compound: React.FC<Kids> = ({ children }) => (
               strokeWidth={1.8}
             />
           ))}
+          <NeonLine d={`M ${x - 146} 682 L ${x + 146} 682`} color={NEON.cyan} w={2.2} glow={0.6} />
           <rect
             x={x - 250}
             y={736}
@@ -898,6 +924,9 @@ export const HKOffice: React.FC<Kids & { readonly glitch?: number }> = ({
       {...O}
     />
     <rect x={940} y={620} width={40} height={20} fill="#15367E" {...O} />
+    {/* v2: neon monitor bezel + desk edge */}
+    <NeonLine d={rectPath(700, 300, 520, 320, 16)} color={NEON.cyan} w={3.4} star="hkmonitor" />
+    <NeonLine d="M 566 642 L 1354 642" color={NEON.purple} w={2.6} glow={0.7} />
     {[0, 1, 2, 3].map((i) => {
       const x = 720 + (i % 2) * 245;
       const y = 320 + Math.floor(i / 2) * 145;
@@ -909,7 +938,7 @@ export const HKOffice: React.FC<Kids & { readonly glitch?: number }> = ({
             width={235}
             height={135}
             rx={8}
-            fill={["#f7d7c4", "#10272F", "#1A0F2C", "#191133"][i]}
+            fill={["#2A1F3D", "#10272F", "#1A0F2C", "#191133"][i]}
             {...O}
             strokeWidth={1.8}
           />
@@ -932,7 +961,7 @@ export const HKOffice: React.FC<Kids & { readonly glitch?: number }> = ({
             cx={x + 107}
             cy={y + 55}
             r={3.4}
-            fill={INK}
+            fill="#1A1A2E"
             stroke="none"
             opacity={1 - glitch * 0.5}
           />
@@ -940,14 +969,14 @@ export const HKOffice: React.FC<Kids & { readonly glitch?: number }> = ({
             cx={x + 127}
             cy={y + 55}
             r={3.4}
-            fill={INK}
+            fill="#1A1A2E"
             stroke="none"
             opacity={1 - glitch * 0.5}
           />
           <path
             d={`M ${x + 108} ${y + 68} Q ${x + 117} ${y + 75} ${x + 126} ${y + 68}`}
             fill="none"
-            stroke={INK}
+            stroke="#1A1A2E"
             strokeWidth={2}
             opacity={1 - glitch * 0.5}
           />

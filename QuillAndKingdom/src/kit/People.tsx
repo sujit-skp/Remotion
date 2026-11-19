@@ -16,7 +16,17 @@ export type Hat =
   | "worker"
   | "budenovka"
   | "headscarf"
-  | "crown";
+  | "crown"
+  // 02 France
+  | "gaul"
+  | "laurel"
+  | "roman"
+  | "wig"
+  | "periwig"
+  | "bicorne"
+  | "kepi"
+  | "phrygian"
+  | "helmet";
 
 export interface PersonProps {
   x: number;
@@ -34,6 +44,8 @@ export interface PersonProps {
   facing?: 1 | -1;
   /** Override the garment that the headwear would pick (e.g. "jacket" for people of today). */
   outfit?: Role;
+  /** a moustache of this colour (Gauls, generals) */
+  moustache?: string;
 }
 
 const INK = P.ink;
@@ -130,12 +142,70 @@ const HatShape: React.FC<{ hat: Hat }> = ({ hat }) => {
           <path d={`M -44 ${t + 4} L -50 ${t - 40} L -22 ${t - 18} L 0 ${t - 52} L 22 ${t - 18} L 50 ${t - 40} L 44 ${t + 4} Z`} fill={P.gold} />
         </g>
       );
+    case "gaul": // no helmet: long hair swept back (drawn by Person) held by a gold band
+      return <path d={`M -56 ${HY - 30} Q 0 ${HY - 44} 56 ${HY - 30}`} fill="none" stroke={P.gold} strokeWidth={6} />;
+    case "laurel": // Roman laurel wreath over short hair
+      return (
+        <g stroke={INK} strokeWidth={2}>
+          {[-1, 1].map((sd) =>
+            [0, 1, 2, 3, 4].map((i) => (
+              <ellipse key={`${sd}${i}`} cx={sd * (50 - i * 10)} cy={HY - 22 - i * 9} rx={11} ry={6} transform={`rotate(${sd * (60 - i * 14)} ${sd * (50 - i * 10)} ${HY - 22 - i * 9})`} fill="#4f8a3a" />
+            )),
+          )}
+        </g>
+      );
+    case "roman": // legionary helmet: bronze bowl, cheek guards, red crest
+      return (
+        <g {...s}>
+          <path d={`M -30 ${t - 26} Q 0 ${t - 62} 30 ${t - 26} L 30 ${t - 16} L -30 ${t - 16} Z`} fill={P.crimson} />
+          <path d={`M -60 ${HY - 6} Q -60 ${t - 30} 0 ${t - 32} Q 60 ${t - 30} 60 ${HY - 6} L 52 ${HY - 6} L 52 ${HY - 22} L -52 ${HY - 22} L -52 ${HY - 6} Z`} fill="#b9a36a" />
+          <path d={`M -58 ${HY - 14} L -50 ${HY + 30} L -36 ${HY + 26} L -40 ${HY - 14} Z M 58 ${HY - 14} L 50 ${HY + 30} L 36 ${HY + 26} L 40 ${HY - 14} Z`} fill="#b9a36a" />
+        </g>
+      );
+    case "periwig": // a courtier's big wig of curls (drawn by Person), no crown
+      return null;
+    case "wig": // Louis XIV: a big wig of dark curls (drawn by Person) and a small crown on top
+      return <path d={`M -30 ${t - 10} L -34 ${t - 40} L -15 ${t - 26} L 0 ${t - 48} L 15 ${t - 26} L 34 ${t - 40} L 30 ${t - 10} Z`} fill={P.gold} {...s} />;
+    case "bicorne": // worn sideways ("en bataille"): a black crescent across the head with a tricolour cockade
+      return (
+        <g {...s}>
+          <path d={`M -92 ${HY - 30} Q -70 ${t - 46} 0 ${t - 52} Q 70 ${t - 46} 92 ${HY - 30} Q 0 ${HY - 52} -92 ${HY - 30} Z`} fill="#16161b" />
+          <circle cx={30} cy={t - 18} r={13} fill={P.royal} strokeWidth={2.5} />
+          <circle cx={30} cy={t - 18} r={8} fill="#fbfbf6" strokeWidth={0} />
+          <circle cx={30} cy={t - 18} r={4} fill={P.crimson} strokeWidth={0} />
+        </g>
+      );
+    case "kepi": // French officer's kepi: khaki crown, gold band, black peak
+      return (
+        <g {...s}>
+          <path d={`M -48 ${HY - 30} L -44 ${t - 40} L 44 ${t - 40} L 48 ${HY - 30} Z`} fill="#8c8a5c" />
+          <rect x={-49} y={HY - 50} width={98} height={18} fill={P.gold} />
+          <path d={`M -50 ${HY - 30} Q 0 ${HY - 14} 64 ${HY - 26} L 50 ${HY - 32} Z`} fill="#1f1f24" />
+        </g>
+      );
+    case "phrygian": // red liberty cap with a tricolour cockade (the Revolution)
+      return (
+        <g {...s}>
+          <path d={`M -58 ${HY - 18} Q -62 ${t - 50} 10 ${t - 54} Q 72 ${t - 50} 74 ${t - 6} Q 62 ${t - 26} 44 ${t - 20} Q 56 ${HY - 30} 58 ${HY - 18} Q 0 ${HY - 34} -58 ${HY - 18} Z`} fill={P.crimson} />
+          <circle cx={-30} cy={HY - 34} r={11} fill={P.royal} strokeWidth={2.5} />
+          <circle cx={-30} cy={HY - 34} r={6.5} fill="#fbfbf6" strokeWidth={0} />
+          <circle cx={-30} cy={HY - 34} r={3} fill={P.crimson} strokeWidth={0} />
+        </g>
+      );
+    case "helmet": // medieval kettle helm, face open
+      return (
+        <g {...s}>
+          <path d={`M -62 ${HY - 14} Q -58 ${t - 40} 0 ${t - 44} Q 58 ${t - 40} 62 ${HY - 14} Z`} fill="#a7b0ba" />
+          <path d={`M -84 ${HY - 14} Q 0 ${HY - 2} 84 ${HY - 14} L 78 ${HY - 26} Q 0 ${HY - 16} -78 ${HY - 26} Z`} fill="#8d97a3" />
+        </g>
+      );
     default:
       return null;
   }
 };
 
-export type Role = "tunic" | "deel" | "kaftan" | "cherkeska" | "frockcoat" | "uniform" | "overalls" | "greatcoat" | "robe" | "gown" | "sarafan" | "shirt" | "jacket" | "cassock";
+export type Role = "tunic" | "deel" | "kaftan" | "cherkeska" | "frockcoat" | "uniform" | "overalls" | "greatcoat" | "robe" | "gown" | "sarafan" | "shirt" | "jacket" | "cassock"
+  | "gaulish" | "toga" | "legion" | "officer" | "armour" | "smock";
 
 /** Which garment a figure wears, from its headwear (one look per kind of person). */
 const outfitFor = (hat: Hat, dress: boolean): Role => {
@@ -160,7 +230,23 @@ const outfitFor = (hat: Hat, dress: boolean): Role => {
     case "budenovka":
       return "greatcoat";
     case "crown":
+    case "wig":
       return "robe";
+    case "periwig":
+      return "frockcoat";
+    case "gaul":
+      return "gaulish";
+    case "laurel":
+      return "toga";
+    case "roman":
+      return "legion";
+    case "bicorne":
+    case "kepi":
+      return "officer";
+    case "helmet":
+      return "armour";
+    case "phrygian":
+      return "smock";
     default:
       return "tunic";
   }
@@ -316,6 +402,82 @@ const Details: React.FC<{ role: Role; top: number; hem: number; flare: number; d
           {belt(dark)}
         </g>
       );
+    case "gaulish": // Gaul: checked tunic, gold torc at the neck, red cloak pinned at the shoulder
+      return (
+        <g>
+          {[-246, -226, -186, -166].map((by) => (
+            <line key={by} x1={-30} y1={by} x2={30} y2={by} stroke={dark} strokeWidth={3} opacity={0.7} />
+          ))}
+          {[-14, 14].map((bx) => (
+            <line key={bx} x1={bx} y1={top + 8} x2={bx} y2={hem - 6} stroke={dark} strokeWidth={3} opacity={0.7} />
+          ))}
+          {belt("#5a3b22")}
+          <path d={`M -20 ${top - 2} Q 0 ${top + 12} 20 ${top - 2}`} fill="none" stroke={P.gold} strokeWidth={7} />
+          <path d={`M 22 ${top + 6} L 40 ${top + 20} L 46 ${hem + 20} L 30 ${hem + 6} Z`} fill={P.crimson} {...s} />
+          <circle cx={22} cy={top + 8} r={6} fill={P.gold} stroke={INK} strokeWidth={2} />
+        </g>
+      );
+    case "toga": // Roman: white toga over the tunic with a purple border across the chest
+      return (
+        <g>
+          <path d={`M -36 ${top + 8} L 6 ${top + 4} Q 30 -200 34 -150 L 36 ${hem} L -8 ${hem} Q -20 -190 -36 ${top + 30} Z`} fill="#fbfbf6" {...s} />
+          <path d={`M -34 ${top + 10} Q -10 ${top + 60} 30 -150`} fill="none" stroke="#6a2a6a" strokeWidth={6} />
+        </g>
+      );
+    case "legion": // legionary: iron bands over a red tunic, leather strips at the hem
+      return (
+        <g>
+          <path d="M -30 -252 L 30 -252 L 27 -190 L -27 -190 Z" fill="#a7b0ba" {...s} />
+          {[-238, -224, -210].map((by) => (
+            <line key={by} x1={-29} y1={by} x2={29} y2={by} stroke={INK} strokeWidth={2.5} />
+          ))}
+          {[-24, -12, 0, 12, 24].map((bx) => (
+            <rect key={bx} x={bx - 4} y={-176} width={8} height={30} fill="#6b4a2b" stroke={INK} strokeWidth={2} />
+          ))}
+        </g>
+      );
+    case "officer": // French officer: coat with a white front, gold buttons, gold epaulettes, red sash
+      return (
+        <g>
+          <path d={`M -12 ${top + 4} L -12 -150 L 12 -150 L 12 ${top + 4} Z`} fill="#fbfbf6" {...s} />
+          {[-236, -220, -204, -188].map((by) => (
+            <circle key={by} cx={-18} cy={by} r={3.2} fill={P.gold} stroke={INK} strokeWidth={1.5} />
+          ))}
+          {[-1, 1].map((sd) => (
+            <g key={sd}>
+              <rect x={sd > 0 ? 22 : -42} y={top + 6} width={20} height={10} rx={4} fill={P.gold} stroke={INK} strokeWidth={2} />
+              {[0, 1, 2, 3].map((i) => (
+                <line key={i} x1={(sd > 0 ? 24 : -40) + i * 5} y1={top + 16} x2={(sd > 0 ? 24 : -40) + i * 5} y2={top + 26} stroke={P.goldDeep} strokeWidth={2.5} />
+              ))}
+            </g>
+          ))}
+          {belt(P.crimson)}
+        </g>
+      );
+    case "armour": // plate armour under a royal-blue tabard with a gold fleur-de-lis
+      return (
+        <g>
+          {/* a white coat = a Templar: white tabard with a red cross; otherwise the royal blue tabard with a gold lily */}
+          <path d={`M -18 -244 L 18 -244 L 22 ${hem - 4} L -22 ${hem - 4} Z`} fill={light === "#f8f5ec" ? "#fbfbf6" : P.royal} {...s} />
+          {light === "#f8f5ec" ? (
+            <path d="M -4 -236 h 8 v 12 h 12 v 8 h -12 v 18 h -8 v -18 h -12 v -8 h 12 Z" fill={P.crimson} stroke={INK} strokeWidth={1.2} />
+          ) : (
+            <path d="M 0 -226 q -12 10 -4 24 q -10 -2 -10 8 h 28 q 0 -10 -10 -8 q 8 -14 -4 -24 Z" fill={P.gold} stroke={INK} strokeWidth={1.5} />
+          )}
+          {belt("#5a3b22")}
+          <path d={`M -34 ${top + 4} Q -40 ${top + 26} -28 ${top + 34} L -20 ${top + 6} Z M 34 ${top + 4} Q 40 ${top + 26} 28 ${top + 34} L 20 ${top + 6} Z`} fill="#a7b0ba" {...s} />
+        </g>
+      );
+    case "smock": // sans-culotte: short jacket open over a striped waistcoat, red sash
+      return (
+        <g>
+          <path d={`M -12 ${top + 4} L -12 -150 L 12 -150 L 12 ${top + 4} Z`} fill="#fbfbf6" {...s} />
+          {[-6, 0, 6].map((bx) => (
+            <line key={bx} x1={bx} y1={top + 8} x2={bx} y2={-154} stroke={bx ? P.crimson : P.royal} strokeWidth={3} />
+          ))}
+          {belt(P.crimson)}
+        </g>
+      );
     case "sarafan": // village woman: sarafan over a white blouse, apron, embroidered hem
       return (
         <g>
@@ -344,8 +506,10 @@ export const Person: React.FC<PersonProps> = ({
   rightArm = 18,
   facing = 1,
   outfit,
+  moustache,
 }) => {
   const longHair = dress && hat !== "headscarf";
+  const bigWig = hat === "wig" || hat === "periwig";
   const L = hand(-1, leftArm);
   const R = hand(1, rightArm);
   const brow =
@@ -357,7 +521,7 @@ export const Person: React.FC<PersonProps> = ({
     <line x1={-8} y1={-305} x2={8} y2={-305} stroke={INK} strokeWidth={3.5} strokeLinecap="round" />;
   // garment shape: shoulders, fitted waist, flared hem (never a plain box — user, 2026-11-18)
   const role = outfit ?? outfitFor(hat, dress);
-  const hem = role === "gown" || role === "sarafan" || role === "cassock" ? -40 : role === "kaftan" || role === "robe" || role === "greatcoat" ? -88 : role === "jacket" ? -150 : -138;
+  const hem = role === "gown" || role === "sarafan" || role === "cassock" ? -40 : role === "kaftan" || role === "robe" || role === "greatcoat" || role === "officer" ? -88 : role === "jacket" ? -150 : -138;
   const flare = role === "gown" ? 60 : role === "sarafan" ? 50 : role === "cassock" ? 44 : role === "jacket" ? 30 : role === "kaftan" || role === "robe" || role === "greatcoat" ? 40 : 33;
   const top = NECK - 4;
   const garment = `M -18 ${top} Q -36 ${top} -36 ${top + 16} L -26 -206 L ${-flare} ${hem} Q 0 ${hem + 8} ${flare} ${hem} L 26 -206 L 36 ${top + 16} Q 36 ${top} 18 ${top} Z`;
@@ -396,6 +560,20 @@ export const Person: React.FC<PersonProps> = ({
       <Details role={role} top={top} hem={hem} flare={flare} dark={dark} light={light} />
       {/* head */}
       <circle cx={0} cy={HY} r={HR} fill={SKIN} stroke={INK} strokeWidth={4} />
+      {/* Gauls: long hair to the shoulders; Louis XIV: a big wig of curls */}
+      {(hat === "gaul" || hat === "wig" || hat === "periwig") && (
+        <path
+          d={`M -60 ${HY - 6} Q -66 ${HY - 70} 0 ${HY - (bigWig ? 80 : 66)} Q 66 ${HY - 70} 60 ${HY - 6} Q 76 ${HY + 40} ${bigWig ? 66 : 54} ${HY + (bigWig ? 104 : 70)} L 40 ${HY + 30} Q 40 ${HY - 30} 0 ${HY - 40} Q -40 ${HY - 30} -40 ${HY + 30} L ${bigWig ? -66 : -54} ${HY + (bigWig ? 104 : 70)} Q -76 ${HY + 40} -60 ${HY - 6} Z`}
+          fill={hair}
+          stroke={INK}
+          strokeWidth={3.5}
+        />
+      )}
+      {bigWig &&
+        [-1, 1].map((sd) =>
+          [0, 1, 2, 3, 4].map((i) => <circle key={`${sd}${i}`} cx={sd * (58 + (i % 2) * 6)} cy={HY - 10 + i * 24} r={15} fill={hair} stroke={INK} strokeWidth={3} />),
+        )}
+      {hat === "laurel" && <path d={`M -54 ${HY - 14} Q -48 ${HY - 62} 0 ${HY - 58} Q 48 ${HY - 62} 54 ${HY - 14} Q 30 ${HY - 38} -54 ${HY - 14} Z`} fill={hair} stroke={INK} strokeWidth={3.5} />}
       {(hat === "none" || (longHair && hat === "crown")) && <path d={`M -56 ${HY - 12} Q -50 ${HY - 66} 0 ${HY - 60} Q 50 ${HY - 66} 56 ${HY - 12} Q 30 ${HY - 40} -56 ${HY - 12} Z`} fill={hair} stroke={INK} strokeWidth={3.5} />}
       {[-20, 20].map((ex) => (
         <g key={ex}>
@@ -408,6 +586,14 @@ export const Person: React.FC<PersonProps> = ({
         <path d={`M -44 ${HY + 8} Q -44 ${HY + 82} 0 ${HY + 92} Q 44 ${HY + 82} 44 ${HY + 8} Q 22 ${HY + 30} 0 ${HY + 30} Q -22 ${HY + 30} -44 ${HY + 8} Z`} fill={beard} stroke={INK} strokeWidth={3.5} />
       ) : (
         mouth
+      )}
+      {moustache && !beard && (
+        <path
+          d={`M -4 -318 Q -24 -322 -36 ${hat === "gaul" ? -290 : -306} Q -22 -312 -2 -310 Z M 4 -318 Q 24 -322 36 ${hat === "gaul" ? -290 : -306} Q 22 -312 2 -310 Z`}
+          fill={moustache}
+          stroke={INK}
+          strokeWidth={2.5}
+        />
       )}
       <HatShape hat={hat} />
     </g>

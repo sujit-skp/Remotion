@@ -186,6 +186,7 @@ calm, dry humour, never flippant about deaths; any fact in a reply must be in th
 ## 7. Audio (our rules; not measured from the reference)
 
 - Voice: andrew-hd, `--wav`, short pauses (root rules).
+- Music: **each story gets its own beds** in a style that fits the country/era (user, 2026-11-19); never reuse another story's.
 - Music bed: calm and documentary-like, **~27 dB under the voice during speech**, ~20 dB between lines (root `bgm-level` rule). Darker drone only for wars and destruction.
 - SFX: light and frequent (paper rustles, map whooshes, quill scratches, pops on number cards); heavy hits rare. Measure every mix (root STRICT quality gate).
 
@@ -213,4 +214,5 @@ The report that first described this video (`Downloads/forensic_video_analysis_r
 
 ## Changelog
 - **v1 — 2026-11-18**: first version, from the HistorySuitcase Israel video analysis.
+- **2026-11-19**: §7 — every story has its own music beds (user).
 - **v2 — 2026-11-19**: §6 rewritten. The package now follows the Bazinga Reality layout (user: "create a package file like we do in Bazinga reality" → "write all these in Quill rule"): 5 title + thumbnail pairs linted together, hashtags first, What you'll learn / Questions bullets, the editing-service block, 20 comments + 20 replies, a 4-card community post with caption and poll. Chapters stay one every ~3 min.
