@@ -23,6 +23,7 @@
     "@remotion/shapes": "4.0.530",
     "@remotion/three": "4.0.530",
     "@remotion/transitions": "4.0.530",
+    "playwright-core": "1.49.1",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "remotion": "4.0.530",

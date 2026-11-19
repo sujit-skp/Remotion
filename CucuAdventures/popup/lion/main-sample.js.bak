@@ -1,0 +1,346 @@
+// The Tiny Mouse Who Saved the King (v2) — paper pop-up book. Scene + timeline + window.render(t).
+// Engine: CucuAdventures/popup/engine (from the lemo-opuscar paper-popup demo, MIT). All times come from timeline.json
+// (the voiceover moved to film time by engine/timeline.py), so a new voiceover re-syncs the picture.
+import * as THREE from 'three';
+import { RGBELoader } from 'three/addons/loaders/RGBELoader.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { clamp, lerp, seg, ss, eio, eo, back, TAU, mulberry, track, spring } from '../engine/lib.js';
+import * as P from '../engine/props.js';
+import { cv, paperFill, GRAIN } from '../engine/paper.js';
+import { makeBook, coverCanvases, texOf, BW, BD, PG } from '../engine/book.js';
+import { cutMesh, particles, blobShadow, thread } from '../engine/cutmesh.js';
+import { makePost } from '../engine/post.js';
+import * as A from './art.js';
+import * as HUD from './hud.js';
+
+const W = 1920, H = 1080;
+const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
+renderer.setSize(W, H); renderer.setPixelRatio(1);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.NeutralToneMapping; renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.getElementById('stage').appendChild(renderer.domElement);
+const OX = document.getElementById('ov').getContext('2d');
+const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(30, W / H, .004, 30);
+const post = makePost(renderer, scene, cam, W, H);
+
+// ---------- timing ----------
+await Promise.all(['500 40px Fredoka', '600 40px Fredoka', '700 40px Fredoka', '40px "Lilita One"'].map(f => document.fonts.load(f, 'Aa')));
+const TL = await (await fetch('timeline.json')).json();
+const LN = id => TL.lines.find(l => l.id === id);
+const WD = (id, w, k = 0) => { const ws = LN(id).words.filter(x => x.w.toLowerCase().replace(/[^a-z']/g, '').startsWith(w)); return ws[k] ? ws[k].s : LN(id).start; };
+const DUR = Math.round((TL.lines[TL.lines.length - 1].end + 2.2) * 10) / 10;
+// the sneeze: real onsets measured on the audio (Azure's word times for line 0 are bunched at its end)
+const AH1 = LN(0).words[0].s, AH2 = LN(0).words[1].s, ACHOO = LN(0).words[2].s + .14;
+const CLOSE0 = LN(2).start + .1, SHUT = CLOSE0 + 2.0, OPEN0 = SHUT + 1.15, OPEN1 = OPEN0 + 2.4;   // fold, cover shut, reopen
+const RISE1 = OPEN1 - .3;
+const T = {
+  leoUp: WD(3, 'leo'), roar1: WD(4, 'roared'), roarAsk: WD(4, 'can'), roar2: LN(4).end + .25, wow: LN(5).start,
+  hello: LN(6).start, helloEnd: LN(6).end, monkeys: WD(7, 'waved'), deer: WD(7, 'bowed'), birds: WD(7, 'sang'),
+  loves: LN(8).start, sleeping: WD(8, 'sleeping'), nap: LN(9).start, napEnd: LN(9).end, snore: LN(10).start, shh: WD(10, 'shh'),
+  nobody: LN(11).start, almost: WD(11, 'almost'),
+};
+T.lieDown = T.napEnd + .1;
+const talking = (id, t) => { const l = LN(id); if (t < l.start || t > l.end) return 0; for (const w of l.words) if (t >= w.s - .02 && t <= w.e) { const k = (t - w.s) / Math.max(.08, w.e - w.s); return .35 + .65 * Math.abs(Math.sin(k * Math.PI * Math.max(1, Math.round((w.e - w.s) / .16)))); } return 0; };
+const LEO_LINES = TL.lines.filter(l => l.speaker === 'LEO').map(l => l.id);
+const leoTalk = t => Math.max(0, ...LEO_LINES.map(id => talking(id, t)));
+
+// ---------- the room ----------
+const hdr = await new RGBELoader().loadAsync('../assets/lythwood_lounge_2k.hdr'); hdr.mapping = THREE.EquirectangularReflectionMapping;
+scene.environment = hdr; scene.background = hdr; scene.backgroundBlurriness = .22;
+scene.backgroundRotation.set(0, 2.3, 0); scene.environmentRotation.set(0, 2.3, 0);
+const tl = new THREE.TextureLoader();
+const wt = n => { const t = tl.load(`../assets/walnut_${n}.jpg`); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(2.2, 1.4); t.anisotropy = 12; return t; };
+const wdiff = wt('diff'); wdiff.colorSpace = THREE.SRGBColorSpace;
+const desk = new THREE.Mesh(new THREE.BoxGeometry(2.6, .04, 1.7), new THREE.MeshStandardMaterial({ map: wdiff, normalMap: wt('nor'), roughnessMap: wt('rough'), color: '#c9a88a', envMapIntensity: .8 }));
+desk.position.set(0, -.02, .25); desk.receiveShadow = true; scene.add(desk);
+const gl = new GLTFLoader();
+async function prop(name, x, z, s, ry) { const m = (await gl.loadAsync(`../assets/${name}/${name}.gltf`)).scene; m.position.set(x, 0, z); m.scale.setScalar(s); m.rotation.y = ry; m.traverse(o => { if (o.isMesh) o.castShadow = o.receiveShadow = true; }); scene.add(m); return m; }
+const lamp = await prop('desk_lamp_arm_01', -.36, .5, .55, -.76);
+lamp.traverse(o => { if (o.isMesh && o.material.name.includes('light')) { o.material = o.material.clone(); o.material.emissive = new THREE.Color('#ffd9a0'); o.material.emissiveIntensity = 6; } });
+const tea = await prop('tea_set_01', 0, 0, 1, 0);
+{ const keep = { tea_set_01_teapot_01: [.54, .22, .5], tea_set_01_teapot_01_lid: [.54, .22, .5], tea_set_01_cup_small_01: [.38, .5, 2.2], tea_set_01_saucer_circular_04: [.38, .5, 0] }, dead = [];
+  tea.traverse(o => { if (!o.name.startsWith('tea_set_01_')) return; const k = keep[o.name]; if (!k) dead.push(o); else { o.position.x = k[0]; o.position.z = k[1]; o.rotation.y = k[2]; } });
+  dead.forEach(o => o.parent && o.parent.remove(o)); tea.traverse(o => { if (o.name === 'tea_set_01_cup_small_01') o.position.y += .012; }); }
+{ // pencils (procedural): yellow + red
+  for (const [col, x, z, r] of [['#f2b632', -.1, .5, .5], ['#e8513f', .3, .44, -.4]]) {
+    const g = new THREE.Group(), m = (geo, c, o = {}) => new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: c, roughness: .5, ...o }));
+    const body = m(new THREE.CylinderGeometry(.0038, .0038, .15, 6), col), wood = m(new THREE.CylinderGeometry(.0038, .0008, .018, 6), '#e8c79a'), lead = m(new THREE.CylinderGeometry(.0008, .0001, .004, 6), col === '#e8513f' ? '#c22' : '#333');
+    wood.position.y = .084; lead.position.y = .095; g.add(body, wood, lead); g.traverse(o => { if (o.isMesh) o.castShadow = o.receiveShadow = true; });
+    g.rotation.set(0, r, Math.PI / 2); g.position.set(x, .0038, z); scene.add(g);
+  }
+}
+
+// ---------- the book ----------
+const cover = coverCanvases((x, cx, cy, r) => {
+  const g = x.createLinearGradient(0, cy - r, 0, cy + r); g.addColorStop(0, '#9fdcff'); g.addColorStop(.62, '#d9f4ff'); g.addColorStop(.63, '#8fd06e'); g.addColorStop(1, '#6fb553');
+  x.fillStyle = g; x.fillRect(cx - r, cy - r, 2 * r, 2 * r); A.coverIcon(x, cx, cy + r * .12, r);
+}, { cloth: '#9c2f2a', gold: '#ffd84f', lines: [['The Tiny Mouse', '150px "Lilita One"', .3], ['Who Saved', '150px "Lilita One"', .48], ['the King', '190px "Lilita One"', .67], ['a Cucu Adventures pop-up book', '600 54px Fredoka', .8]] });
+const book = makeBook(cover, '#9c2f2a'); scene.add(book.root);
+const S = book.stage, K = book.sky;
+
+// ---------- spread 1: Leo's Jungle ----------
+const PW = 2048, PH = Math.round(2048 * BD / BW), gx = xm => (xm / BW + .5) * PW, gz = zm => zm / BD * PH;
+function page(fn) { const c = cv(PW, PH), x = c.getContext('2d'); fn(x); x.save(); x.globalAlpha = .7; x.fillStyle = x.createPattern(GRAIN, 'repeat'); x.fillRect(0, 0, PW, PH); x.restore(); return c; }
+const grad = (x, stops) => { const g = x.createLinearGradient(0, 0, 0, PH); stops.forEach(([o, c]) => g.addColorStop(o, c)); x.fillStyle = g; x.fillRect(0, 0, PW, PH); };
+const sky1 = page(x => {
+  grad(x, [[0, '#5fc0f2'], [.65, '#bfe9fb'], [1, '#e9f9ec']]);
+  const R = mulberry(3); for (let i = 0; i < 6; i++) { const cx = R() * PW, cy = PH * (.1 + R() * .4), w = 200 + R() * 240; x.fillStyle = 'rgba(255,255,255,.6)'; for (let k = 0; k < 5; k++) { x.beginPath(); x.ellipse(cx + (k - 2) * w * .22, cy - Math.sin(k / 4 * Math.PI) * w * .12, w * .2, w * .13, 0, 0, TAU); x.fill(); } }
+});
+const ground1 = page(x => {
+  grad(x, [[0, '#7cc65a'], [1, '#98d873']]);
+  for (let i = 0; i < 10; i++) { x.fillStyle = i % 2 ? 'rgba(255,255,255,.06)' : 'rgba(0,0,0,.03)'; x.fillRect(0, PH * i / 10, PW, PH / 10); }
+  x.lineCap = 'round'; x.lineJoin = 'round'; const path = [[gx(-.01), gz(.12)], [gx(.0), gz(.17)], [gx(-.04), gz(.22)], [gx(-.02), gz(.3)]];
+  x.beginPath(); x.moveTo(...path[0]); for (let i = 1; i < path.length - 1; i++) x.quadraticCurveTo(path[i][0], path[i][1], (path[i][0] + path[i + 1][0]) / 2, (path[i][1] + path[i + 1][1]) / 2); x.lineTo(...path[3]);
+  x.lineWidth = 170; x.strokeStyle = '#d9bb7c'; x.stroke(); x.lineWidth = 150; x.strokeStyle = '#efd69c'; x.stroke();
+  const R = mulberry(5); for (let i = 0; i < 170; i++) { x.beginPath(); x.arc(R() * PW, R() * PH, 5 + R() * 6, 0, TAU); x.fillStyle = ['#ffffff', '#ffe066', '#ff9ec1', '#b58cff'][(R() * 4) | 0]; x.fill(); }
+});
+book.groundMat.map = texOf(ground1); book.backMat.map = texOf(sky1);
+
+// pop-up pieces: each rises around its bottom edge; the spread is up from the start (cold open), folds at CLOSE0,
+// rises again after the book reopens (back to front)
+const POPS = [];
+function popper(item, x, y, z, o = {}) {
+  const g = new THREE.Group(); g.position.set(x, y, z); const m = o.mesh || cutMesh(item, o); if (o.flip) m.scale.x = -1; g.add(m); (o.parent || S).add(g);
+  const r = { g, m, z, d: o.d ?? z * 3.2, dir: o.dir ?? (z > .15 ? -1 : 1), sway: o.sway || 0, ph: o.ph ?? x * 40, keep: o.keep }; POPS.push(r); return r;
+}
+const popK = (r, t) => {
+  if (r.keep) return r.keep(t);
+  const f1 = 1 - ss(seg(t, CLOSE0 + r.z * 1.2, CLOSE0 + r.z * 1.2 + .45));
+  const up2 = back(seg(t, RISE1 + r.d, RISE1 + r.d + .55), 1.7);
+  return t < OPEN0 ? f1 : up2;
+};
+const LEO_X = -.012, LEO_Z = .14;
+// back hills, palms, the giant tree
+popper(P.hill(.26, .085, '#b9e6a0', '#97d07c', 11, { bumps: 3 }), -.11, 0, .012);
+popper(P.hill(.27, .095, '#ace08f', '#8bc971', 12, { bumps: 3 }), .11, 0, .014);
+popper(P.hill(.22, .05, '#8fd06e', '#6fb553', 13, { bumps: 2, dots: ['#fff', '#ffe066'] }), -.16, 0, .04);
+popper(P.hill(.22, .048, '#8fd06e', '#6fb553', 14, { bumps: 2, dots: ['#fff', '#ff9ec1'] }), .15, 0, .042);
+popper(A.palm(.13, 3), -.19, 0, .05, { sway: .025 }); popper(A.palm(.115, 4), .195, 0, .052, { sway: .025, flip: true });
+const tree = popper(A.giantTree(.2), LEO_X, 0, .07, { sway: .004 });
+popper(P.lolliTree(.07, '#4fae4c', '#3a8a3a', 21), -.14, 0, .08, { sway: .02 });
+popper(P.lolliTree(.06, '#6fcc55', '#4ea93e', 22), .14, 0, .085, { sway: .02 });
+popper(P.bush(.07, .03, '#4fae4c', '#3a8a3a', 31, '#e8413a'), -.17, 0, .12);
+popper(P.bush(.06, .026, '#5cbb52', '#44953e', 32), .19, 0, .16);
+popper(P.mushroom(.022, '#f08a2e', 1), .085, 0, .17); popper(P.mushroom(.016, '#e8513f', 2), .1, 0, .178);
+popper(A.rock(.04, 1), -.1, 0, .175);
+const R0 = mulberry(90);
+for (const [x, z] of [[-.2, .2], [-.17, .27], [-.09, .27], [.06, .26], [.11, .22], [.16, .25], [.2, .21], [-.05, .29], [.03, .29]]) popper(P.flower(.014 + R0() * .007, ['#ff7aa8', '#ffd23f', '#ffffff', '#b58cff'][(R0() * 4) | 0], (R0() * 9) | 0), x, 0, z, { sway: .08 });
+for (const [x, z, h] of [[-.205, .235, .02], [.205, .275, .02]]) popper(P.fern(h, 140 + Math.round(x * 100)), x, 0, z, { sway: .05 });
+const milobush = popper(P.bush(.06, .026, '#4fae4c', '#3a8a3a', 33, '#ff6fa0'), -.125, 0, .24);
+// sun on a stick behind the far hills; clouds and birds on strings (backdrop)
+const sun = new THREE.Group(); sun.add(cutMesh(P.sunOnStick(.02, .09))); sun.position.set(.12, -.12, .006); S.add(sun);
+const clouds = [];
+for (const [x, y, w, sd] of [[-.13, .22, .06, 1], [.15, .235, .05, 2], [.02, .265, .042, 3]]) { const g = new THREE.Group(); g.add(cutMesh(P.cloud(w, sd))); for (const dx of [-.15, .2]) { const th = thread(.2); th.position.set(w * dx, 0, -.0004); g.add(th); } g.position.set(x, y, .03); K.add(g); clouds.push({ g, y, ph: x * 30 }); }
+
+// ---------- characters (cards redrawn per pose; quantised so a pose redraws only when it changes) ----------
+function dynCard(cw, ch, hm, ax, ay, draw) {
+  const c = cv(cw, ch), t = texOf(c), wm = hm * cw / ch;
+  const geo = new THREE.PlaneGeometry(wm, hm); geo.translate(wm / 2 - ax * wm, ay * hm - hm / 2, 0);
+  const front = new THREE.MeshStandardMaterial({ map: t, alphaTest: .5, alphaToCoverage: true, roughness: .85, side: THREE.FrontSide });
+  const backM = new THREE.MeshStandardMaterial({ map: t, alphaTest: .5, alphaToCoverage: true, roughness: .92, side: THREE.BackSide, color: '#efe8da' });
+  backM.onBeforeCompile = s => { s.fragmentShader = s.fragmentShader.replace('#include <map_fragment>', '#include <map_fragment>\n diffuseColor.rgb = vec3(.94,.91,.85);'); }; backM.customProgramCacheKey = () => 'cardback';
+  const f = new THREE.Mesh(geo, front), b = new THREE.Mesh(geo, backM); f.castShadow = true; f.receiveShadow = b.receiveShadow = true;
+  f.customDepthMaterial = new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, map: t, alphaTest: .5, side: THREE.DoubleSide });
+  const body = new THREE.Group(); body.add(f, b); const root = new THREE.Group(); root.add(body);
+  let key = '';
+  return { root, body, hm, wm, px: hm / ch, ax, ay, cw, ch,
+    pose(p) { const k = JSON.stringify(p, (kk, v) => typeof v === 'number' ? Math.round(v * 30) / 30 : v); if (k === key) return; key = k; draw(c.getContext('2d'), p); t.needsUpdate = true; },
+    at(px, py) { return new THREE.Vector3((px - ax * cw) * (hm / ch), (ay * ch - py) * (hm / ch), .001).applyMatrix4(body.matrixWorld); } };
+}
+const leo = dynCard(A.LEO.SW, A.LEO.SH, .108, .5, A.LEO.SG / A.LEO.SH, A.drawLeo);
+const leoLie = dynCard(A.LEO.LW, A.LEO.LH, .074, .5, A.LEO.LG / A.LEO.LH, A.drawLeoLie);
+const milo = dynCard(A.MILO.W, A.MILO.H, .022, .5, A.MILO.G / A.MILO.H, A.drawMilo);
+const monk = [0, 1].map(() => dynCard(A.MONKEY.W, A.MONKEY.H, .044, .5, A.MONKEY.G / A.MONKEY.H, A.drawMonkey));
+const deer = dynCard(A.DEER.W, A.DEER.H, .08, .5, A.DEER.G / A.DEER.H, A.drawDeer);
+const birds = [0, 1, 2].map(() => dynCard(A.BIRD.W, A.BIRD.H, .014, .5, .5, A.drawBird));
+for (const c of [leo, leoLie, milo, deer]) S.add(c.root);
+const sh = { leo: blobShadow(.03, .4), lie: blobShadow(.04, .4), milo: blobShadow(.008, .45) }; for (const k in sh) S.add(sh[k]);
+// the monkeys sit on the tree's canopy, the birds hang on strings in front of the sky
+monk[0].root.position.set(LEO_X - .088, .118, .073); monk[1].root.position.set(LEO_X + .09, .124, .073); monk[1].body.scale.x = -1;
+for (const m of monk) tree.g.add(m.root);   // they fold with the tree
+monk[0].root.position.sub(tree.g.position); monk[1].root.position.sub(tree.g.position);
+const birdG = birds.map((b, i) => { const g = new THREE.Group(); const th = thread(.12); th.position.set(0, .006, -.0004); g.add(b.root, th); g.position.set([-.16, -.06, .17][i], [.19, .215, .2][i], .045); K.add(g); return g; });
+// Zzz letters
+const zz = [0, 1, 2].map(i => { const m = cutMesh(A.zLetter(.009 + i * .002)); S.add(m); return m; });
+
+// ---------- particles ----------
+function spriteTex(fn, n = 64) { const c = cv(n, n), x = c.getContext('2d'); fn(x, n); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; }
+const starTex = spriteTex((x, n) => { x.translate(n / 2, n / 2); x.fillStyle = '#fff'; x.beginPath(); for (let i = 0; i < 8; i++) { const a = i / 8 * TAU, r = i % 2 ? n * .1 : n * .48; x.lineTo(Math.cos(a) * r, Math.sin(a) * r); } x.closePath(); x.fill(); }, 128);
+const puffTex = spriteTex((x, n) => { for (let i = 0; i < 6; i++) { const a = i / 6 * TAU, cx = n / 2 + Math.cos(a) * n * .15, cy = n / 2 + Math.sin(a) * n * .15, g = x.createRadialGradient(cx, cy, 0, cx, cy, n * .3); g.addColorStop(0, 'rgba(255,255,255,.9)'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(0, 0, n, n); } }, 128);
+const quad = new THREE.PlaneGeometry(1, 1), camQ = new THREE.Quaternion();
+const billboard = fn => (i, t) => { const p = fn(i, t); if (p) { const e = new THREE.Euler().setFromQuaternion(camQ); p.rx = e.x; p.ry = e.y; p.rz = e.z + (p.spin || 0); } return p; };
+const PS = [];
+const sparkle = particles(quad, new THREE.MeshBasicMaterial({ map: starTex, color: new THREE.Color(2.4, 1.9, .9), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }), 120, billboard((i, t) => {
+  const R = mulberry(i * 13 + 5), t0 = OPEN0 + .6 + R() * 2.6, life = 1.2 + R() * 1.2, k = (t - t0) / life; if (k < 0 || k > 1) return null;
+  return { x: lerp(-.2, .2, R()) + Math.sin(k * 6 + i) * .01, y: k * (.08 + R() * .1), z: lerp(.02, .28, R()), s: .006 * Math.sin(k * Math.PI) * (.5 + R()), spin: t * 2 + i };
+})); S.add(sparkle); PS.push(sparkle);
+const PUFFS = [];   // [t, x, y, z, size]
+const puffs = particles(quad, new THREE.MeshBasicMaterial({ map: puffTex, transparent: true, depthWrite: false, color: '#fffaf0' }), 8 * 7, billboard((i, t) => {
+  const p0 = PUFFS[(i / 7) | 0]; if (!p0) return null; const j = i % 7, k = (t - p0[0]) / .6; if (k < 0 || k > 1) return null;
+  const a = j / 7 * TAU, r = .012 * p0[4] * eo(k); return { x: p0[1] + Math.cos(a) * r, y: p0[2] + .004 * p0[4] + Math.abs(Math.sin(a)) * r * .6, z: p0[3] + Math.sin(a) * r * .3, s: .014 * p0[4] * (.6 + k) * (1 - k * k) };
+})); S.add(puffs); PS.push(puffs);
+const notes = particles(quad, new THREE.MeshBasicMaterial({ map: spriteTex((x, n) => { x.font = `${n * .8}px "Lilita One"`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.lineWidth = 8; x.strokeStyle = '#3a2a24'; x.strokeText('♪', n / 2, n / 2); x.fillStyle = '#ffd23f'; x.fillText('♪', n / 2, n / 2); }, 128), transparent: true, depthWrite: false }), 9, billboard((i, t) => {
+  const t0 = T.birds + (i % 3) * .35 + ((i / 3) | 0) * .12, k = (t - t0) / 1.6; if (k < 0 || k > 1) return null; const b = birdG[i % 3].position;
+  return { x: b.x + .01 + Math.sin(k * 7 + i) * .006, y: b.y + PG - .1 + k * .03 + .1, z: .08, s: .009 * Math.sin(k * Math.PI) };
+})); scene.add(notes); PS.push(notes);
+
+// ---------- lights ----------
+const lampHead = new THREE.Vector3(-.29, .375, .43);
+const spot = new THREE.SpotLight('#fff0dc', 0, 3, .75, .55, 2); spot.position.copy(lampHead); spot.target.position.set(.02, 0, .2);
+spot.castShadow = true; spot.shadow.mapSize.set(2048, 2048); spot.shadow.bias = -.00006; spot.shadow.normalBias = .0004; spot.shadow.radius = 5; spot.shadow.camera.near = .05; spot.shadow.camera.far = 2; scene.add(spot, spot.target);
+const sun2 = new THREE.DirectionalLight('#fff3e0', 0); sun2.castShadow = true; sun2.shadow.mapSize.set(4096, 4096); sun2.shadow.bias = -.00008; sun2.shadow.normalBias = .0003; sun2.shadow.radius = 4;
+Object.assign(sun2.shadow.camera, { left: -.3, right: .3, top: .3, bottom: -.3, near: .1, far: 3 }); sun2.target.position.set(0, .05, .12); scene.add(sun2, sun2.target);
+const hemi = new THREE.HemisphereLight('#cfe6ff', '#caa27a', 0); scene.add(hemi);
+
+// ---------- choreography ----------
+const blinkAt = (t, o = 0) => { const p = (t + o) % 3.7; return p < .12 ? Math.sin(p / .12 * Math.PI) : 0; };
+const arc = (t, t0, t1, a, b, h) => { const k = seg(t, t0, t1); return [lerp(a[0], b[0], k), lerp(a[1], b[1], k) + 4 * h * k * (1 - k), lerp(a[2], b[2], k)]; };
+function leoState(t) {
+  // lying (cold open, then again after the nap) or standing (chapter 1)
+  const S0 = { lieK: 0, standK: 0, lie: { eyes: 'closed', mouth: 'smile', headUp: 0, wrinkle: 0, jerk: 0, tailT: t * 1.3 }, stand: { eyes: 'open', mouth: 'smile', blink: blinkAt(t), tailT: t * 2, armR: 0, sway: 0, talk: 0, brow: 'flat' }, shake: 0, squash: 1 };
+  const L = S0.lie, St = S0.stand;
+  if (t < OPEN0) {
+    S0.lieK = 1 - ss(seg(t, CLOSE0 + .55, CLOSE0 + 1.0));
+    L.wrinkle = Math.max(seg(t, AH1, AH1 + .4) * .6 * (1 - seg(t, AH1 + .6, AH2)), seg(t, AH2, AH2 + .4), 0) * (t < ACHOO ? 1 : 0);
+    if (t >= ACHOO - .25 && t < ACHOO) { L.jerk = -ss(seg(t, ACHOO - .25, ACHOO)) * 1.2; L.eyes = 'squeeze'; L.mouth = 'o'; }
+    if (t >= ACHOO && t < ACHOO + .5) { L.jerk = lerp(1.4, 0, eo(seg(t, ACHOO, ACHOO + .5))); L.eyes = 'squeeze'; L.mouth = 'roar'; }
+    if (t >= ACHOO + .5 && t < CLOSE0) { L.eyes = t > ACHOO + 1.4 ? 'wide' : 'closed'; L.headUp = ss(seg(t, ACHOO + 1.2, ACHOO + 2)); L.mouth = t > ACHOO + 1.4 ? 'o' : 'smile'; L.blink = blinkAt(t); }
+    S0.squash = t >= ACHOO && t < ACHOO + .35 ? 1 + Math.sin(seg(t, ACHOO, ACHOO + .35) * Math.PI) * .08 : 1;
+    return S0;
+  }
+  // chapter 1
+  S0.standK = back(seg(t, T.leoUp, T.leoUp + .55), 1.7) * (1 - ss(seg(t, T.lieDown, T.lieDown + .45)));
+  S0.lieK = back(seg(t, T.lieDown + .4, T.lieDown + .95), 1.6);
+  if (t >= T.leoUp && t < T.roar1) { St.mouth = 'grin'; }
+  const roar = (t0, d = 1.5) => { const k = seg(t, t0, t0 + d); if (k > 0 && k < 1) { St.mouth = 'roar'; St.eyes = 'squeeze'; St.brow = 'angry'; S0.shake = Math.sin(k * Math.PI) * .7; St.sway = Math.sin(t * 40) * .01 * Math.sin(k * Math.PI); return true; } return false; };
+  roar(T.roar1 - .05, 1.4); roar(T.roar2, 1.7);
+  if (t >= T.wow && t < T.hello) { St.mouth = 'grin'; St.eyes = 'happy'; }
+  if (t >= T.hello && t < T.helloEnd + .3) { St.talk = leoTalk(t); St.mouth = 'grin'; St.armR = ss(seg(t, T.hello, T.hello + .35)) * (1 - ss(seg(t, T.helloEnd, T.helloEnd + .3))) * (.85 + Math.sin(t * 9) * .1); St.eyes = 'open'; }
+  if (t >= T.monkeys && t < T.loves) { St.eyes = 'happy'; St.mouth = 'grin'; }
+  if (t >= T.sleeping - .1 && t < T.nap) { const k = seg(t, T.sleeping - .1, T.nap); St.mouth = 'yawn'; St.eyes = 'closed'; St.armR = Math.sin(k * Math.PI) * .5; }
+  if (t >= T.nap && t < T.lieDown) { St.talk = leoTalk(t); St.mouth = 'smile'; St.eyes = t < WD(9, 'nobody') ? 'happy' : 'open'; St.brow = t > WD(9, 'nobody') ? 'up' : 'flat'; }
+  L.eyes = 'closed'; L.mouth = 'smile'; L.headUp = 0;
+  L.snore = Math.sin(t * 2.4);
+  return S0;
+}
+function miloState(t) {
+  const M = { vis: false, x: 0, y: 0, z: 0, rot: 0, k: 1, pose: { eyes: 'open', mouth: 'smile', blink: blinkAt(t, 1.1), armL: .25, armR: .25 } }, p = M.pose;
+  const perch = () => { leoLie.root.updateMatrixWorld(true); const [hx, hy] = A.LEO_PTS.lieHeadTop(0); const v = leoLie.at(hx, hy + 40); S.worldToLocal(v); return v; };
+  if (t < CLOSE0 + 1.0) {
+    M.vis = true; const n = perch(); const base = [n.x, n.y, LEO_Z + .006];
+    // bouncing on the mane like a trampoline (that is what tickles Leo's nose)
+    if (t < ACHOO) { [M.x, M.y, M.z] = base; const b = Math.abs(Math.sin(t * 5.2)); M.y += b * .006 * (t < ACHOO - .4 ? 1 : 0); p.eyes = 'happy'; p.mouth = 'open'; p.armL = p.armR = 2.2 + b * .5; }
+    else {
+      // launched by the sneeze: fast rise, then a slow-motion float (the hook), then he flutters down as the book folds
+      const up = eo(seg(t, ACHOO, ACHOO + .7)), fall = ss(seg(t, CLOSE0 - .2, CLOSE0 + .7));
+      M.x = base[0] + .04 * up - .03 * fall; M.y = base[1] + .026 * up + Math.sin((t - ACHOO) * 1.4) * .003 * (1 - fall) - .06 * fall; M.z = base[2] + .01 * up;
+      M.y = Math.max(M.y, .0); M.rot = Math.sin((t - ACHOO) * 1.1) * .5 * (1 - fall) + (t - ACHOO) * .25 * (1 - fall); p.eyes = 'wide'; p.mouth = 'o'; p.armL = p.armR = 2.7 + Math.sin(t * 7) * .2;
+      M.k = 1 - ss(seg(t, CLOSE0 + .55, CLOSE0 + 1.0));
+    }
+    return M;
+  }
+  // "almost nobody": Milo peeks up from behind the berry bush in the foreground
+  if (t >= T.almost - .2) {
+    M.vis = true; const k = back(seg(t, T.almost - .2, T.almost + .35), 1.6);
+    M.x = -.125; M.z = .232; M.y = lerp(-.02, .017, k) + Math.sin(seg(t, T.almost + .5, T.almost + 1.3) * Math.PI) * .002;
+    p.eyes = t > T.almost + .6 ? 'open' : 'wide'; p.look = [.6, -.2]; p.mouth = t > WD(11, 'nobody') + .2 ? 'grin' : 'o'; p.armL = p.armR = .2;
+  }
+  return M;
+}
+
+// ---------- camera ----------
+// [t, px,py,pz, tx,ty,tz, fov, aper, focus(0 = target distance)]; each inner list is one shot (a new list = a cut)
+const LX = LEO_X, LZ = LEO_Z, Y = PG;
+const SH = [
+  [[0, LX + .004, Y + .046, LZ + .19, LX, Y + .035, LZ, 30, 2.4], [ACHOO - .2, LX + .003, Y + .043, LZ + .165, LX, Y + .036, LZ, 30, 2.4]],
+  [[ACHOO - .05, LX + .012, Y + .062, LZ + .265, LX + .012, Y + .055, LZ, 30, 2.3], [LN(1).end, LX + .016, Y + .062, LZ + .245, LX + .016, Y + .056, LZ, 30, 2.3]],
+  [[LN(1).end + .01, .0, .16, .62, .0, .07, .12, 30, 2.0], [CLOSE0 + 1.4, .0, .36, .62, .0, .03, .15, 32, 2.6], [SHUT + .2, .0, .5, .5, .0, .03, .16, 32, 3.2], [OPEN0, .0, .5, .5, .0, .03, .16, 32, 3.2], [OPEN1, .0, .27, .74, .0, .08, .12, 31, 2.6], [T.leoUp - .9, .0, .12, .6, .0, .08, .11, 30, 2.2], [T.roar1 - .3, .0, .095, .54, .0, .075, .1, 30, 2.2]],
+  [[T.roar1 - .29, LX + .01, Y + .062, LZ + .31, LX, Y + .055, LZ, 30, 2.4], [LN(5).end, LX + .008, Y + .061, LZ + .295, LX, Y + .055, LZ, 30, 2.4]],
+  [[T.hello - .05, LX + .035, Y + .064, LZ + .29, LX + .006, Y + .057, LZ, 30, 2.5], [T.helloEnd, LX + .033, Y + .063, LZ + .28, LX + .006, Y + .057, LZ, 30, 2.5]],
+  [[LN(7).start - .05, .02, .1, .46, .02, .085, .1, 30, 2.0], [LN(7).end, .025, .1, .44, .02, .085, .1, 30, 2.0]],
+  [[T.loves - .05, LX + .01, Y + .062, LZ + .31, LX, Y + .055, LZ, 30, 2.4], [T.sleeping, LX + .008, Y + .06, LZ + .275, LX, Y + .053, LZ, 30, 2.4], [T.nap, LX + .008, Y + .06, LZ + .265, LX, Y + .053, LZ, 30, 2.4]],
+  [[T.nap + .01, LX + .015, Y + .058, LZ + .3, LX, Y + .05, LZ, 30, 2.3], [T.lieDown + 1.1, LX + .012, Y + .054, LZ + .27, LX, Y + .043, LZ, 30, 2.3]],
+  [[T.snore - .05, LX + .006, Y + .05, LZ + .225, LX, Y + .037, LZ, 30, 2.4], [LN(10).end + 1.4, LX + .004, Y + .049, LZ + .21, LX, Y + .037, LZ, 30, 2.4]],
+  [[T.nobody - .05, LX + .012, Y + .055, LZ + .285, LX, Y + .043, LZ, 30, 2.3], [T.almost - .45, LX + .01, Y + .055, LZ + .25, LX, Y + .045, LZ, 30, 2.3]],
+  [[T.almost - .44, -.09, .045, .40, -.122, .03, .232, 30, 2.8], [DUR, -.092, .044, .385, -.123, .03, .232, 30, 2.8]],
+];
+const SHOTS = SH.map(keys => ({ t0: keys[0][0], f: track(keys.map(k => [k[0], [...k.slice(1, 9), k[9] || 0]])) }));
+const CUTS = SH.slice(1).map(s => s[0][0]);
+function camAt(t) { let s = SHOTS[0]; for (const X of SHOTS) if (t >= X.t0) s = X; const v = s.f(t); return { pos: new THREE.Vector3(v[0], v[1], v[2]), tgt: new THREE.Vector3(v[3], v[4], v[5]), fov: v[6], aper: v[7], focus: v[8] }; }
+
+// ---------- sound events (for mix.py) ----------
+const EV = [];
+EV.push({ t: AH1, type: 'sniff' }, { t: AH2, type: 'sniff' }, { t: ACHOO - .02, type: 'sneeze' }, { t: ACHOO + .05, type: 'boing' }, { t: ACHOO + .1, type: 'whoosh' });
+EV.push({ t: CLOSE0 + .05, type: 'fold', d: 1.1 }, { t: SHUT - 1.2, type: 'creak', d: 1.1 }, { t: SHUT, type: 'thump' }, { t: SHUT + .02, type: 'puff' });
+EV.push({ t: OPEN0, type: 'creak', d: 1.6 }, { t: OPEN1 - .15, type: 'thump' }, { t: OPEN0 + .6, type: 'sparkle', d: 2.8 });
+for (const r of POPS) EV.push({ t: RISE1 + r.d + .1, type: 'pop' });
+EV.push({ t: T.leoUp, type: 'pop', big: 1 }, { t: T.roar1 - .05, type: 'roar' }, { t: T.roar2, type: 'roar' }, { t: T.roar1, type: 'flap' }, { t: T.roar2, type: 'flap' });
+EV.push({ t: T.monkeys, type: 'monkey' }, { t: T.deer, type: 'tap' }, { t: T.birds, type: 'tweet' }, { t: T.sleeping, type: 'yawn' });
+EV.push({ t: T.lieDown, type: 'fold', d: .45 }, { t: T.lieDown + .45, type: 'pop', big: 1 }, { t: T.snore, type: 'snore' }, { t: WD(10, 'snore', 1), type: 'snore' });
+EV.push({ t: T.almost - .2, type: 'rustle' }, { t: T.almost + .1, type: 'pop' }, { t: T.almost + .2, type: 'tink' });
+for (const c of CUTS) EV.push({ t: c, type: 'cut' });
+EV.sort((a, b) => a.t - b.t);
+window.EV = EV; window.DUR = DUR;
+
+// ---------- render ----------
+function toScreen(v) { const p = v.clone().project(cam); if (p.z > 1) return null; return [(p.x * .5 + .5) * W, (-p.y * .5 + .5) * H]; }
+PUFFS.push([SHUT, 0, .03, .15, 2.4], [OPEN1 - .1, 0, 0, .14, 1.8]);
+window.render = function (t) {
+  // book: open at the start (cold open), shuts during "Let's open our pop-up book", opens again
+  const shut = t < OPEN0 ? 1 - eio(seg(t, SHUT - 1.2, SHUT)) : eio(seg(t, OPEN0, OPEN1));
+  book.setOpen(Math.PI / 2 * shut + (t > OPEN1 - .2 && t < OPEN1 + .5 ? Math.sin(seg(t, OPEN1 - .2, OPEN1 + .5) * Math.PI) * -.03 : 0));
+  book.setLeaf(0);
+  for (const r of POPS) { const k = popK(r, t); r.g.visible = k > .002; if (!r.g.visible) continue; r.g.rotation.x = r.dir * (Math.PI / 2) * (1 - k); if (r.sway) r.m.rotation.z = Math.sin(t * 1.6 + r.ph) * r.sway * k; }
+  // the roar shakes the trees
+  const roarK = Math.max(Math.sin(seg(t, T.roar1, T.roar1 + 1.4) * Math.PI), Math.sin(seg(t, T.roar2, T.roar2 + 1.7) * Math.PI));
+  for (const r of POPS) if (r.sway && r.g.visible) r.m.rotation.z += Math.sin(t * 22 + r.ph) * .05 * roarK;
+  const s1 = popK(tree, t);
+  sun.visible = s1 > .01; sun.position.y = t < OPEN0 ? -.004 - (1 - s1) * .12 : lerp(-.12, -.004, back(seg(t, RISE1 + .3, RISE1 + 2.4), 1.2)); sun.children[0].rotation.z = Math.sin(t * 1.2) * .03;
+  for (const c of clouds) { c.g.visible = s1 > .01; c.g.position.y = c.y + (1 - s1) * .2 + Math.sin(t * .8 + c.ph) * .002; c.g.rotation.z = Math.sin(t * .9 + c.ph) * .02; }
+  // Leo
+  const ls = leoState(t);
+  leo.root.visible = ls.standK > .002; leoLie.root.visible = ls.lieK > .002;
+  leo.root.position.set(LEO_X, 0, LEO_Z); leoLie.root.position.set(LEO_X, 0, LEO_Z);
+  leo.root.rotation.x = -(Math.PI / 2) * (1 - ls.standK); leoLie.root.rotation.x = -(Math.PI / 2) * (1 - ls.lieK);
+  if (leo.root.visible) { leo.pose(ls.stand); leo.root.position.x += Math.sin(t * 50) * .0007 * ls.shake; }
+  if (leoLie.root.visible) { leoLie.pose(ls.lie); leoLie.body.scale.set(1 + (ls.squash - 1) * .4, ls.squash > 1 ? 2 - ls.squash : 1 + .012 * (ls.lie.snore || 0), 1); }
+  sh.leo.visible = leo.root.visible; sh.leo.position.set(LEO_X, .0004, LEO_Z); sh.leo.scale.setScalar(ls.standK);
+  sh.lie.visible = leoLie.root.visible; sh.lie.position.set(LEO_X, .0004, LEO_Z + .004); sh.lie.scale.set(1.4 * ls.lieK, 1, .6);
+  // Milo
+  const ms = miloState(t); milo.root.visible = ms.vis && ms.k > .01; sh.milo.visible = false;
+  if (milo.root.visible) { milo.pose(ms.pose); milo.root.position.set(ms.x, ms.y, ms.z); milo.body.rotation.z = ms.rot; milo.root.scale.setScalar(Math.max(.01, ms.k)); }
+  // friends
+  const mk = popK(tree, t);
+  monk.forEach((m, i) => { const wave = t > T.monkeys - .1 && t < T.monkeys + 2.2 ? t * 9 + i : 0; m.pose({ wave, blink: blinkAt(t, i * 1.7), mouth: 'grin' }); m.root.rotation.z = Math.sin(t * 1.3 + i) * .03; });
+  const dk = t < OPEN0 ? popK({ z: .12, d: 0 }, t) : back(seg(t, RISE1 + .4, RISE1 + .95), 1.7);
+  deer.root.visible = dk > .002; deer.root.position.set(.15, 0, .125); deer.root.rotation.x = (Math.PI / 2) * (1 - dk) * 1;
+  deer.pose({ bow: Math.sin(seg(t, T.deer - .1, T.deer + 1.6) * Math.PI), blink: blinkAt(t, .8) });
+  const bk = s1; birdG.forEach((g, i) => { g.visible = bk > .01; const fly = Math.max(Math.sin(seg(t, T.roar1, T.roar1 + 1.8) * Math.PI), Math.sin(seg(t, T.roar2, T.roar2 + 1.8) * Math.PI));
+    g.position.y = [.19, .215, .2][i] + (1 - bk) * .2 + fly * .02 + Math.sin(t * 2 + i) * .002; g.rotation.z = Math.sin(t * 1.7 + i * 2) * .06 + fly * Math.sin(t * 14 + i) * .15;
+    birds[i].pose({ up: fly > .05 || (t > T.birds && t < T.birds + 2) ? (Math.sin(t * 24 + i) > 0 ? 1 : 0) : 0, col: ['#4fb6ff', '#ff6b6b', '#ffd23f'][i], shade: ['#2f86c6', '#c94a4a', '#e0a92a'][i], eyes: t > T.birds && t < T.birds + 2 ? 'happy' : 'open' }); });
+  // Zzz
+  leoLie.root.updateMatrixWorld(true);
+  zz.forEach((z, i) => { const per = 2.4, ph = ((t - T.snore + i * per / 3) % per) / per, on = t > T.snore - .4 && t < DUR && ls.lieK > .5;
+    z.visible = on && ph >= 0; const hp = leoLie.at(...A.LEO_PTS.lieHeadTop(0)); S.worldToLocal(hp); z.position.set(hp.x + .012 + ph * .025 + Math.sin(ph * 6) * .004, hp.y - .006 + ph * .04, LEO_Z + .01); z.scale.setScalar(Math.sin(ph * Math.PI) * .9 + .1); z.rotation.z = -.2 + Math.sin(ph * 5) * .2; });
+  // lights: the paper sun when the book is open, the desk lamp when it is shut
+  const open = t < OPEN0 ? 1 - seg(t, SHUT - 1.2, SHUT) : seg(t, OPEN0, OPEN1);
+  sun2.intensity = 2.6 * open + .25; sun2.position.set(-.35, .55, .75); spot.intensity = (1 - open) * 1.1 + .2; hemi.intensity = .2 + .5 * open;
+  scene.environmentIntensity = .42 * (1 - open) + .35 * open; scene.backgroundIntensity = .75;
+  // camera (+ a small shake on the roars)
+  const C = camAt(t); cam.position.copy(C.pos); cam.fov = C.fov;
+  const shk = roarK * .0008; cam.position.x += Math.sin(t * 61) * shk; cam.position.y += Math.sin(t * 47) * shk;
+  cam.lookAt(C.tgt); cam.updateProjectionMatrix(); cam.updateMatrixWorld(); camQ.copy(cam.quaternion);
+  post.dof.focus = C.focus > .001 ? C.focus : C.pos.distanceTo(C.tgt); post.dof.aper = C.aper; post.dof.maxCoc = 14;
+  post.vig.uniforms.warm.value = .1; post.vig.uniforms.amt.value = .3; post.bloom.strength = .2;
+  for (const p of PS) p.userData.update(t);
+  scene.updateMatrixWorld(true); post.composer.render();
+  // 2D overlay: subtitles, bubbles, chapter sign, join-in signs, action words, watermark
+  OX.clearRect(0, 0, W, H);
+  const an = {};
+  if (leo.root.visible) an.LEO = toScreen(leo.at(...A.LEO_PTS.standHead));
+  if (milo.root.visible) an.MILO = toScreen(milo.at(380, 40));
+  HUD.draw(OX, t, { TL, an, T, ACHOO, OPEN1, DUR, leoFace: leoLie.root.visible ? toScreen(leoLie.at(...A.LEO_PTS.lieNose(0))) : an.LEO, leoHead: an.LEO, milo: an.MILO, CUTS });
+};
+window.DBG = { leo, leoLie, milo, book, cam, T, CLOSE0, SHUT, OPEN0, OPEN1, DUR };
+window.render(0);
+window.READY = true;

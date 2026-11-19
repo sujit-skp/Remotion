@@ -13,7 +13,7 @@ import { HareFilm } from "./Film";
 
 const INK = "#2a1a5e";
 // thick navy outline, a coloured drop, a slight tilt (the Cucu thumbnail lettering)
-const Title: React.FC<{ text: string; x: number; y: number; size: number; fill?: string; drop?: string; rot?: number }> = ({ text, x, y, size, fill = "#ffe14a", drop = "#ff4f7a", rot = -4 }) => (
+export const Title: React.FC<{ text: string; x: number; y: number; size: number; fill?: string; drop?: string; rot?: number }> = ({ text, x, y, size, fill = "#ffe14a", drop = "#ff4f7a", rot = -4 }) => (
   <g transform={`rotate(${rot} ${x} ${y})`}>
     <text x={x} y={y + size * 0.09} textAnchor="middle" fontFamily={TITLE_FONT} fontWeight={800} fontSize={size} fill={drop} stroke={INK} strokeWidth={size * 0.2} strokeLinejoin="round" paintOrder="stroke fill">
       {text}
@@ -23,7 +23,7 @@ const Title: React.FC<{ text: string; x: number; y: number; size: number; fill?:
     </text>
   </g>
 );
-const Art: React.FC<{ src: string; w: number; h: number; children: React.ReactNode }> = ({ src, w, h, children }) => (
+export const Art: React.FC<{ src: string; w: number; h: number; children: React.ReactNode }> = ({ src, w, h, children }) => (
   <AbsoluteFill style={{ backgroundColor: "#000000" }}>
     <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
     <AbsoluteFill>

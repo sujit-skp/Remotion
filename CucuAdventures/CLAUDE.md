@@ -100,6 +100,7 @@ Build every new story to these from the start, and check each one before renderi
 
 **Voice**
 - **Natural pace, never a slow robot**: never use Azure's `sad` speaking style. Keep `(sad)` in the script (it drives the sad acting) but set `"styleMap": { "sad": "friendly" }` on every voice in `cast.json`. After generating, measure words per minute per speaker/style: aim for ~140–160 wpm for the narrator and fix anything slower. Avoid long runs of tiny sentences ("Not one. Not two.") — join them with commas.
+- **Background music stays well under the voice** (user, 2026-11-18: "bgm is very high"): about -27 dB under the voice during speech and -20 dB between lines (-21/-14 was still too loud); measure it in every mix (the pop-up mixer `popup/engine/mix.py` prints "music vs voice").
 - **Every film ends with a fade-out** (2026-10-15): after the last spoken line, ~2 s fade to black of the picture *and* the watermark, with the voice, music and every SFX fading on the same curve (`EndBlack` + `endFade` in `src/Pumpkin/Film.tsx`).
 - **Made for kids = no comments**: never ask viewers to comment; the ending asks them to **subscribe** (on screen and in the narration).
 
