@@ -1,0 +1,5051 @@
+[
+{
+"i": 0,
+"ch": 0,
+"par": 0,
+"w0": 0,
+"start": 0.03,
+"end": 4.47,
+"text": "You can lose 5 million square kilometres and never stop being the biggest country."
+},
+{
+"i": 1,
+"ch": 0,
+"par": 0,
+"w0": 14,
+"start": 4.921,
+"end": 8.765,
+"text": "Russia did, in 1991. But why was it so big?"
+},
+{
+"i": 2,
+"ch": 0,
+"par": 1,
+"w0": 24,
+"start": 9.688,
+"end": 16.688,
+"text": "Look at this map. This giant shape, from Europe all the way to the Pacific Ocean, is still one country."
+},
+{
+"i": 3,
+"ch": 0,
+"par": 1,
+"w0": 44,
+"start": 17.012,
+"end": 19.652,
+"text": "More than seventeen million square kilometres."
+},
+{
+"i": 4,
+"ch": 0,
+"par": 1,
+"w0": 50,
+"start": 20.262,
+"end": 22.901,
+"text": "More than an eighth of all the land people live on."
+},
+{
+"i": 5,
+"ch": 0,
+"par": 1,
+"w0": 61,
+"start": 23.552,
+"end": 30.632,
+"text": "When it's eight in the evening in Kaliningrad, on the western edge, it's already six the next morning in Kamchatka, on the eastern one."
+},
+{
+"i": 6,
+"ch": 0,
+"par": 2,
+"w0": 85,
+"start": 31.548,
+"end": 33.627,
+"text": "And it all started with a dinner invitation."
+},
+{
+"i": 7,
+"ch": 0,
+"par": 2,
+"w0": 93,
+"start": 33.912,
+"end": 35.632,
+"text": "Come to me, brother, in Moscow."
+},
+{
+"i": 8,
+"ch": 0,
+"par": 2,
+"w0": 99,
+"start": 36.392,
+"end": 40.672,
+"text": "In 1147, that's how a Russian prince invited a friend over for a feast."
+},
+{
+"i": 9,
+"ch": 0,
+"par": 2,
+"w0": 113,
+"start": 41.292,
+"end": 44.052,
+"text": "It's the first time anyone ever wrote down the name Moscow."
+},
+{
+"i": 10,
+"ch": 0,
+"par": 2,
+"w0": 124,
+"start": 44.842,
+"end": 47.722,
+"text": "Back then, it was a few wooden houses on a muddy river."
+},
+{
+"i": 11,
+"ch": 0,
+"par": 3,
+"w0": 136,
+"start": 48.267,
+"end": 49.237,
+"text": "And the people who built it?"
+},
+{
+"i": 12,
+"ch": 0,
+"par": 3,
+"w0": 142,
+"start": 49.978,
+"end": 54.871,
+"text": "Viking traders. Mongol khans. A tsar who killed his own son."
+},
+{
+"i": 13,
+"ch": 0,
+"par": 3,
+"w0": 153,
+"start": 55.628,
+"end": 59.588,
+"text": "A two-metre-tall emperor who cut off his nobles' beards with his own hands."
+},
+{
+"i": 14,
+"ch": 0,
+"par": 3,
+"w0": 166,
+"start": 60.238,
+"end": 62.797,
+"text": "A German princess who overthrew her husband."
+},
+{
+"i": 15,
+"ch": 0,
+"par": 3,
+"w0": 173,
+"start": 63.199,
+"end": 67.455,
+"text": "And a man who had his old friends shot, and then erased from the photographs."
+},
+{
+"i": 16,
+"ch": 0,
+"par": 3,
+"w0": 188,
+"start": 68.156,
+"end": 71.739,
+"text": "Honestly, this is not a family you'd want to sit next to at dinner."
+},
+{
+"i": 17,
+"ch": 0,
+"par": 4,
+"w0": 202,
+"start": 72.453,
+"end": 78.161,
+"text": "So here's the question. How did a wooden village on a muddy river end up owning a piece of the world this big?"
+},
+{
+"i": 18,
+"ch": 0,
+"par": 5,
+"w0": 225,
+"start": 79.023,
+"end": 82.903,
+"text": "Ask a Russian, and you might hear: we grew because we had to."
+},
+{
+"i": 19,
+"ch": 0,
+"par": 5,
+"w0": 238,
+"start": 83.227,
+"end": 88.907,
+"text": "Our land is flat and open, and every few centuries, someone came across it to burn our cities."
+},
+{
+"i": 20,
+"ch": 0,
+"par": 5,
+"w0": 256,
+"start": 89.657,
+"end": 96.577,
+"text": "Ask a Pole, a Ukrainian or a Chechen, and you might hear: Russia grew because it swallowed its neighbours."
+},
+{
+"i": 21,
+"ch": 0,
+"par": 5,
+"w0": 275,
+"start": 97.257,
+"end": 104.297,
+"text": "By one estimate, between 1550 and 1700, Russia grew by about thirty-five thousand square kilometres a year."
+},
+{
+"i": 22,
+"ch": 0,
+"par": 5,
+"w0": 292,
+"start": 104.777,
+"end": 109.817,
+"text": "That's roughly one whole Netherlands, every single year, for a hundred and fifty years."
+},
+{
+"i": 23,
+"ch": 0,
+"par": 6,
+"w0": 306,
+"start": 110.483,
+"end": 112.963,
+"text": "Both answers come from real history."
+},
+{
+"i": 24,
+"ch": 0,
+"par": 6,
+"w0": 312,
+"start": 113.377,
+"end": 114.737,
+"text": "So let's tell all of it."
+},
+{
+"i": 25,
+"ch": 0,
+"par": 6,
+"w0": 318,
+"start": 115.367,
+"end": 116.687,
+"text": "And it starts with a river."
+},
+{
+"i": 26,
+"ch": 1,
+"par": 7,
+"w0": 324,
+"start": 117.277,
+"end": 119.516,
+"text": "Twelve hundred years ago, there was no Russia."
+},
+{
+"i": 27,
+"ch": 1,
+"par": 7,
+"w0": 332,
+"start": 120.006,
+"end": 122.046,
+"text": "Just a huge, flat plain."
+},
+{
+"i": 28,
+"ch": 1,
+"par": 7,
+"w0": 337,
+"start": 122.776,
+"end": 128.136,
+"text": "Forest in the north, endless grassland in the south, and no mountains anywhere to hide behind."
+},
+{
+"i": 29,
+"ch": 1,
+"par": 7,
+"w0": 353,
+"start": 128.546,
+"end": 134.706,
+"text": "The people who lived in the forest, the East Slavs, farmed small clearings and traded furs, honey and wax."
+},
+{
+"i": 30,
+"ch": 1,
+"par": 8,
+"w0": 372,
+"start": 135.632,
+"end": 137.232,
+"text": "But this plain had one gift."
+},
+{
+"i": 31,
+"ch": 1,
+"par": 8,
+"w0": 378,
+"start": 137.876,
+"end": 148.126,
+"text": "Rivers. Long, slow rivers, the Volkhov, the Dnieper, the Volga, connected by short stretches of land where you could drag a boat from one river to the next."
+},
+{
+"i": 32,
+"ch": 1,
+"par": 8,
+"w0": 406,
+"start": 148.126,
+"end": 152.246,
+"text": "And in the 800s, strangers started coming down those rivers from the north."
+},
+{
+"i": 33,
+"ch": 1,
+"par": 8,
+"w0": 419,
+"start": 152.446,
+"end": 156.846,
+"text": "Scandinavians. The locals called them Varangians, or Rus."
+},
+{
+"i": 34,
+"ch": 1,
+"par": 8,
+"w0": 427,
+"start": 157.496,
+"end": 160.776,
+"text": "They were traders, and when it paid better, raiders."
+},
+{
+"i": 35,
+"ch": 1,
+"par": 8,
+"w0": 436,
+"start": 161.376,
+"end": 168.616,
+"text": "They had found a road made of water that ran all the way from the Baltic Sea to the richest city in the world, Constantinople."
+},
+{
+"i": 36,
+"ch": 1,
+"par": 8,
+"w0": 461,
+"start": 169.176,
+"end": 171.016,
+"text": "Furs and slaves went south."
+},
+{
+"i": 37,
+"ch": 1,
+"par": 8,
+"w0": 466,
+"start": 171.246,
+"end": 173.366,
+"text": "Silver and silk came back north."
+},
+{
+"i": 38,
+"ch": 1,
+"par": 9,
+"w0": 472,
+"start": 174.092,
+"end": 176.811,
+"text": "Then comes the story every Russian child learns."
+},
+{
+"i": 39,
+"ch": 1,
+"par": 9,
+"w0": 480,
+"start": 177.486,
+"end": 190.365,
+"text": "A chronicle, written by monks in Kyiv about two and a half centuries later, says the local tribes were so tired of fighting each other that, in 862, they sent a message across the sea to a Viking chief named Rurik."
+},
+{
+"i": 40,
+"ch": 1,
+"par": 9,
+"w0": 521,
+"start": 191.026,
+"end": 194.105,
+"text": "Our land is great and rich, but there is no order in it."
+},
+{
+"i": 41,
+"ch": 1,
+"par": 9,
+"w0": 534,
+"start": 194.496,
+"end": 196.336,
+"text": "Come and rule over us."
+},
+{
+"i": 42,
+"ch": 1,
+"par": 9,
+"w0": 539,
+"start": 197.026,
+"end": 197.986,
+"text": "And Rurik came."
+},
+{
+"i": 43,
+"ch": 1,
+"par": 10,
+"w0": 542,
+"start": 198.894,
+"end": 203.519,
+"text": "Did a whole people really just politely invite foreign kings to rule them?"
+},
+{
+"i": 44,
+"ch": 1,
+"par": 10,
+"w0": 555,
+"start": 204.175,
+"end": 207.055,
+"text": "Historians have argued about that for two hundred years."
+},
+{
+"i": 45,
+"ch": 1,
+"par": 10,
+"w0": 564,
+"start": 207.446,
+"end": 210.778,
+"text": "It's a very convenient story for the family that ended up on the throne."
+},
+{
+"i": 46,
+"ch": 1,
+"par": 10,
+"w0": 578,
+"start": 211.474,
+"end": 212.794,
+"text": "But the family was real."
+},
+{
+"i": 47,
+"ch": 1,
+"par": 10,
+"w0": 583,
+"start": 213.364,
+"end": 217.164,
+"text": "Rurik's descendants would rule these lands for more than seven hundred years."
+},
+{
+"i": 48,
+"ch": 1,
+"par": 11,
+"w0": 595,
+"start": 218.07,
+"end": 222.19,
+"text": "They soon moved south, down the Dnieper, to a town on a high riverbank."
+},
+{
+"i": 49,
+"ch": 1,
+"par": 11,
+"w0": 609,
+"start": 222.384,
+"end": 227.824,
+"text": "Kyiv. It became the capital of a loose union of cities that historians call Kyivan Rus."
+},
+{
+"i": 50,
+"ch": 1,
+"par": 11,
+"w0": 625,
+"start": 228.434,
+"end": 232.434,
+"text": "And this is where two modern countries both say: this is where we began."
+},
+{
+"i": 51,
+"ch": 1,
+"par": 11,
+"w0": 639,
+"start": 233.114,
+"end": 235.994,
+"text": "Russians see Kyivan Rus as the first Russian state."
+},
+{
+"i": 52,
+"ch": 1,
+"par": 11,
+"w0": 648,
+"start": 236.614,
+"end": 239.454,
+"text": "Ukrainians see it as the first chapter of Ukraine."
+},
+{
+"i": 53,
+"ch": 1,
+"par": 11,
+"w0": 657,
+"start": 239.934,
+"end": 243.574,
+"text": "Keep that in mind. It comes back at the very end of this story."
+},
+{
+"i": 54,
+"ch": 1,
+"par": 12,
+"w0": 671,
+"start": 244.124,
+"end": 249.124,
+"text": "Around 988, a prince of Kyiv named Vladimir decided his people needed one religion."
+},
+{
+"i": 55,
+"ch": 1,
+"par": 12,
+"w0": 685,
+"start": 249.734,
+"end": 252.398,
+"text": "And according to the chronicle, he went shopping."
+},
+{
+"i": 56,
+"ch": 1,
+"par": 12,
+"w0": 693,
+"start": 252.883,
+"end": 255.683,
+"text": "He sent envoys to look at the faiths of his neighbours."
+},
+{
+"i": 57,
+"ch": 1,
+"par": 12,
+"w0": 704,
+"start": 256.053,
+"end": 260.173,
+"text": "He turned down Islam, the story goes, partly because it banned alcohol."
+},
+{
+"i": 58,
+"ch": 1,
+"par": 12,
+"w0": 716,
+"start": 260.845,
+"end": 264.72,
+"text": "Drinking, he supposedly said, is the joy of the Rus."
+},
+{
+"i": 59,
+"ch": 1,
+"par": 12,
+"w0": 726,
+"start": 265.373,
+"end": 266.813,
+"text": "We cannot live without it."
+},
+{
+"i": 60,
+"ch": 1,
+"par": 12,
+"w0": 731,
+"start": 267.453,
+"end": 276.713,
+"text": "Then his envoys visited the great church of Hagia Sophia in Constantinople, and came back saying: we didn't know whether we were in heaven or on earth."
+},
+{
+"i": 61,
+"ch": 1,
+"par": 12,
+"w0": 758,
+"start": 276.773,
+"end": 277.653,
+"text": "That settled it."
+},
+{
+"i": 62,
+"ch": 1,
+"par": 12,
+"w0": 761,
+"start": 278.353,
+"end": 288.672,
+"text": "Vladimir was baptised, married the Byzantine emperor's sister, threw the wooden idol of the thunder god into the river, and had the people of Kyiv baptised in the same river."
+},
+{
+"i": 63,
+"ch": 1,
+"par": 13,
+"w0": 791,
+"start": 289.559,
+"end": 294.679,
+"text": "Whatever the real reasons, and a royal marriage certainly helped, that choice shaped everything."
+},
+{
+"i": 64,
+"ch": 1,
+"par": 13,
+"w0": 805,
+"start": 295.353,
+"end": 302.633,
+"text": "The Rus got their alphabet, their churches, their icons, and their idea of a holy ruler from Byzantium, not from Rome."
+},
+{
+"i": 65,
+"ch": 1,
+"par": 14,
+"w0": 826,
+"start": 303.329,
+"end": 305.688,
+"text": "But Kyivan Rus had a weakness built in."
+},
+{
+"i": 66,
+"ch": 1,
+"par": 14,
+"w0": 834,
+"start": 306.403,
+"end": 311.243,
+"text": "Power passed between brothers, sons and cousins, and they fought each other constantly."
+},
+{
+"i": 67,
+"ch": 1,
+"par": 14,
+"w0": 847,
+"start": 311.903,
+"end": 315.343,
+"text": "By the 1100s, it had broken into a dozen rival states."
+},
+{
+"i": 68,
+"ch": 1,
+"par": 14,
+"w0": 858,
+"start": 315.963,
+"end": 319.642,
+"text": "That's when our little Moscow first appears, as one line in a chronicle."
+},
+{
+"i": 69,
+"ch": 1,
+"par": 14,
+"w0": 871,
+"start": 320.023,
+"end": 324.663,
+"text": "And it's exactly the moment when the most terrifying army in the world was riding west."
+},
+{
+"i": 70,
+"ch": 2,
+"par": 15,
+"w0": 887,
+"start": 325.459,
+"end": 331.859,
+"text": "In the winter of 1237, an army came out of the east like nothing the Rus had ever seen."
+},
+{
+"i": 71,
+"ch": 2,
+"par": 15,
+"w0": 906,
+"start": 332.503,
+"end": 340.822,
+"text": "The Mongols. A generation earlier, Genghis Khan had united the tribes of the steppe and started building the largest land empire in history."
+},
+{
+"i": 72,
+"ch": 2,
+"par": 15,
+"w0": 929,
+"start": 341.403,
+"end": 345.443,
+"text": "Now his grandson, Batu, led a huge cavalry army west."
+},
+{
+"i": 73,
+"ch": 2,
+"par": 16,
+"w0": 939,
+"start": 345.979,
+"end": 347.939,
+"text": "They came in winter on purpose."
+},
+{
+"i": 74,
+"ch": 2,
+"par": 16,
+"w0": 945,
+"start": 348.563,
+"end": 353.003,
+"text": "The rivers that were roads in summer froze into highways for horses."
+},
+{
+"i": 75,
+"ch": 2,
+"par": 16,
+"w0": 957,
+"start": 353.623,
+"end": 356.943,
+"text": "Ryazan fell first, in December 1237."
+},
+{
+"i": 76,
+"ch": 2,
+"par": 16,
+"w0": 963,
+"start": 357.603,
+"end": 360.483,
+"text": "Then Vladimir. Then town after town."
+},
+{
+"i": 77,
+"ch": 2,
+"par": 16,
+"w0": 969,
+"start": 360.874,
+"end": 364.32,
+"text": "In 1240, Kyiv itself was stormed and burned."
+},
+{
+"i": 78,
+"ch": 2,
+"par": 16,
+"w0": 977,
+"start": 365.023,
+"end": 370.783,
+"text": "A few years later, a papal envoy named Giovanni da Pian del Carpine rode through what was left."
+},
+{
+"i": 79,
+"ch": 2,
+"par": 16,
+"w0": 995,
+"start": 371.473,
+"end": 378.353,
+"text": "He wrote that he saw countless skulls and bones lying on the ground, and that the great city had shrunk to about two hundred houses."
+},
+{
+"i": 80,
+"ch": 2,
+"par": 17,
+"w0": 1020,
+"start": 378.903,
+"end": 381.623,
+"text": "Novgorod, far in the north, was spared."
+},
+{
+"i": 81,
+"ch": 2,
+"par": 17,
+"w0": 1027,
+"start": 382.202,
+"end": 387.082,
+"text": "The spring thaw turned the land around it into a swamp, and the Mongols turned back."
+},
+{
+"i": 82,
+"ch": 2,
+"par": 17,
+"w0": 1043,
+"start": 387.742,
+"end": 390.901,
+"text": "Everywhere else, the princes of Rus had a new master."
+},
+{
+"i": 83,
+"ch": 2,
+"par": 17,
+"w0": 1053,
+"start": 391.212,
+"end": 395.932,
+"text": "The Golden Horde, the western part of the Mongol Empire, ruling from the lower Volga."
+},
+{
+"i": 84,
+"ch": 2,
+"par": 17,
+"w0": 1068,
+"start": 396.592,
+"end": 400.111,
+"text": "Russians would later call the next two and a half centuries the Tatar yoke."
+},
+{
+"i": 85,
+"ch": 2,
+"par": 18,
+"w0": 1082,
+"start": 401.048,
+"end": 402.328,
+"text": "But here's the strange part."
+},
+{
+"i": 86,
+"ch": 2,
+"par": 18,
+"w0": 1087,
+"start": 402.822,
+"end": 404.302,
+"text": "The Mongols didn't move in."
+},
+{
+"i": 87,
+"ch": 2,
+"par": 18,
+"w0": 1092,
+"start": 404.662,
+"end": 406.582,
+"text": "They didn't care much for the cold forests."
+},
+{
+"i": 88,
+"ch": 2,
+"par": 18,
+"w0": 1100,
+"start": 407.202,
+"end": 410.002,
+"text": "They wanted tribute, soldiers and obedience."
+},
+{
+"i": 89,
+"ch": 2,
+"par": 18,
+"w0": 1106,
+"start": 410.652,
+"end": 419.011,
+"text": "So a Russian prince had to travel all the way to the Khan's camp on the steppe, kneel, and receive a permission letter, called a yarlyk, to rule his own city."
+},
+{
+"i": 90,
+"ch": 2,
+"par": 18,
+"w0": 1137,
+"start": 419.592,
+"end": 421.512,
+"text": "Some princes never came back."
+},
+{
+"i": 91,
+"ch": 2,
+"par": 18,
+"w0": 1142,
+"start": 421.712,
+"end": 425.471,
+"text": "And the Mongols left the Church alone, even freeing it from taxes."
+},
+{
+"i": 92,
+"ch": 2,
+"par": 18,
+"w0": 1154,
+"start": 426.152,
+"end": 430.672,
+"text": "So the Church grew rich, and became the one thing still holding the Rus together."
+},
+{
+"i": 93,
+"ch": 2,
+"par": 19,
+"w0": 1169,
+"start": 431.448,
+"end": 433.967,
+"text": "The Mongols also left behind two lessons."
+},
+{
+"i": 94,
+"ch": 2,
+"par": 19,
+"w0": 1176,
+"start": 434.652,
+"end": 436.372,
+"text": "The first one was about the land."
+},
+{
+"i": 95,
+"ch": 2,
+"par": 19,
+"w0": 1183,
+"start": 436.762,
+"end": 441.522,
+"text": "On an open plain with no natural walls, an enemy can ride straight to your door."
+},
+{
+"i": 96,
+"ch": 2,
+"par": 19,
+"w0": 1199,
+"start": 442.092,
+"end": 445.611,
+"text": "The only safe border is one that's very, very far away."
+},
+{
+"i": 97,
+"ch": 2,
+"par": 19,
+"w0": 1210,
+"start": 446.318,
+"end": 449.752,
+"text": "Remember that idea. It's the key to this whole story."
+},
+{
+"i": 98,
+"ch": 2,
+"par": 20,
+"w0": 1220,
+"start": 450.499,
+"end": 452.379,
+"text": "The second lesson was about power."
+},
+{
+"i": 99,
+"ch": 2,
+"par": 20,
+"w0": 1226,
+"start": 452.603,
+"end": 456.562,
+"text": "Under the Mongols, the strongest Russian prince wasn't the bravest one."
+},
+{
+"i": 100,
+"ch": 2,
+"par": 20,
+"w0": 1237,
+"start": 457.233,
+"end": 460.073,
+"text": "It was the one the Khan trusted to collect his taxes."
+},
+{
+"i": 101,
+"ch": 2,
+"par": 20,
+"w0": 1248,
+"start": 460.743,
+"end": 464.703,
+"text": "And the prince who understood that best ruled a small town in the forest."
+},
+{
+"i": 102,
+"ch": 2,
+"par": 20,
+"w0": 1262,
+"start": 465.333,
+"end": 465.933,
+"text": "Moscow."
+},
+{
+"i": 103,
+"ch": 3,
+"par": 21,
+"w0": 1263,
+"start": 466.699,
+"end": 469.299,
+"text": "His name was Ivan, and people called him Kalita."
+},
+{
+"i": 104,
+"ch": 3,
+"par": 21,
+"w0": 1272,
+"start": 469.853,
+"end": 477.453,
+"text": "The money bag. In the 1320s, he won the Khan's favour, and the right to collect the Horde's tribute from the other Russian princes."
+},
+{
+"i": 105,
+"ch": 3,
+"par": 21,
+"w0": 1296,
+"start": 478.103,
+"end": 481.423,
+"text": "It made him rich. And it made his rivals depend on him."
+},
+{
+"i": 106,
+"ch": 3,
+"par": 21,
+"w0": 1308,
+"start": 482.083,
+"end": 485.323,
+"text": "He used the money to buy villages, land and loyalty."
+},
+{
+"i": 107,
+"ch": 3,
+"par": 22,
+"w0": 1318,
+"start": 485.959,
+"end": 488.079,
+"text": "Then he pulled off something even smarter."
+},
+{
+"i": 108,
+"ch": 3,
+"par": 22,
+"w0": 1325,
+"start": 488.683,
+"end": 492.923,
+"text": "He persuaded the head of the Russian Church, the Metropolitan, to live in Moscow."
+},
+{
+"i": 109,
+"ch": 3,
+"par": 22,
+"w0": 1339,
+"start": 493.683,
+"end": 496.883,
+"text": "From then on, Moscow wasn't just the tax office."
+},
+{
+"i": 110,
+"ch": 3,
+"par": 22,
+"w0": 1348,
+"start": 497.483,
+"end": 499.443,
+"text": "It was the holy city of the Rus."
+},
+{
+"i": 111,
+"ch": 3,
+"par": 23,
+"w0": 1356,
+"start": 499.993,
+"end": 506.033,
+"text": "In 1380, Ivan's grandson, Dmitry, did something nobody had dared for a century and a half."
+},
+{
+"i": 112,
+"ch": 3,
+"par": 23,
+"w0": 1372,
+"start": 506.682,
+"end": 513.072,
+"text": "He led an army against a Mongol commander on a field near the river Don, called Kulikovo, and he won."
+},
+{
+"i": 113,
+"ch": 3,
+"par": 23,
+"w0": 1392,
+"start": 513.132,
+"end": 516.452,
+"text": "Russians call him Dmitry Donskoy, Dmitry of the Don."
+},
+{
+"i": 114,
+"ch": 3,
+"par": 23,
+"w0": 1401,
+"start": 516.852,
+"end": 518.892,
+"text": "But don't picture freedom just yet."
+},
+{
+"i": 115,
+"ch": 3,
+"par": 23,
+"w0": 1407,
+"start": 519.551,
+"end": 525.424,
+"text": "Two years later, another khan came back, burned Moscow, and the tribute started again."
+},
+{
+"i": 116,
+"ch": 3,
+"par": 23,
+"w0": 1421,
+"start": 526.052,
+"end": 529.051,
+"text": "What Kulikovo really gave Moscow was a story."
+},
+{
+"i": 117,
+"ch": 3,
+"par": 23,
+"w0": 1429,
+"start": 529.652,
+"end": 532.932,
+"text": "The prince of Moscow was now the champion of all the Rus."
+},
+{
+"i": 118,
+"ch": 3,
+"par": 24,
+"w0": 1441,
+"start": 533.628,
+"end": 538.468,
+"text": "The real turning point came a century later, under Ivan the Third, Ivan the Great."
+},
+{
+"i": 119,
+"ch": 3,
+"par": 24,
+"w0": 1456,
+"start": 539.152,
+"end": 547.272,
+"text": "In 1478, he conquered the old trading republic of Novgorod, and took down the great bell that had called its citizens to their assemblies."
+},
+{
+"i": 120,
+"ch": 3,
+"par": 24,
+"w0": 1480,
+"start": 548.002,
+"end": 549.482,
+"text": "He carted it off to Moscow."
+},
+{
+"i": 121,
+"ch": 3,
+"par": 24,
+"w0": 1486,
+"start": 550.131,
+"end": 551.339,
+"text": "No more assemblies."
+},
+{
+"i": 122,
+"ch": 3,
+"par": 25,
+"w0": 1489,
+"start": 551.996,
+"end": 556.596,
+"text": "And in 1480, the Khan of the Great Horde marched north to make Moscow pay up."
+},
+{
+"i": 123,
+"ch": 3,
+"par": 25,
+"w0": 1505,
+"start": 557.27,
+"end": 560.309,
+"text": "The two armies met on opposite banks of the river Ugra."
+},
+{
+"i": 124,
+"ch": 3,
+"par": 25,
+"w0": 1516,
+"start": 560.98,
+"end": 562.76,
+"text": "And then they just stood there."
+},
+{
+"i": 125,
+"ch": 3,
+"par": 25,
+"w0": 1522,
+"start": 562.82,
+"end": 566.58,
+"text": "For weeks. Arrows, shouting, a few skirmishes."
+},
+{
+"i": 126,
+"ch": 3,
+"par": 25,
+"w0": 1529,
+"start": 566.84,
+"end": 569.679,
+"text": "And as winter came, both sides went home."
+},
+{
+"i": 127,
+"ch": 3,
+"par": 25,
+"w0": 1537,
+"start": 570.27,
+"end": 572.63,
+"text": "History calls it the Great Stand on the Ugra."
+},
+{
+"i": 128,
+"ch": 3,
+"par": 25,
+"w0": 1546,
+"start": 573.32,
+"end": 577.12,
+"text": "Two and a half centuries of Mongol rule didn't end with a great battle."
+},
+{
+"i": 129,
+"ch": 3,
+"par": 25,
+"w0": 1560,
+"start": 577.732,
+"end": 581.732,
+"text": "It ended with a staring contest, and the Horde blinked first."
+},
+{
+"i": 130,
+"ch": 3,
+"par": 26,
+"w0": 1571,
+"start": 582.225,
+"end": 584.425,
+"text": "Ivan the Third also married well."
+},
+{
+"i": 131,
+"ch": 3,
+"par": 26,
+"w0": 1577,
+"start": 585.049,
+"end": 590.089,
+"text": "His wife, Sophia Palaiologina, was the niece of the last Byzantine emperor."
+},
+{
+"i": 132,
+"ch": 3,
+"par": 26,
+"w0": 1589,
+"start": 590.749,
+"end": 597.589,
+"text": "Constantinople had fallen to the Ottoman Turks in 1453, so Moscow started to see itself as its heir."
+},
+{
+"i": 133,
+"ch": 3,
+"par": 26,
+"w0": 1607,
+"start": 598.159,
+"end": 601.439,
+"text": "Ivan took the double-headed eagle of Byzantium as his symbol."
+},
+{
+"i": 134,
+"ch": 3,
+"par": 26,
+"w0": 1617,
+"start": 601.909,
+"end": 607.189,
+"text": "Italian architects rebuilt the Kremlin, with the red brick walls and towers that still stand today."
+},
+{
+"i": 135,
+"ch": 3,
+"par": 26,
+"w0": 1633,
+"start": 607.659,
+"end": 610.939,
+"text": "And a monk named Philotheus wrote a famous line in a letter."
+},
+{
+"i": 136,
+"ch": 3,
+"par": 26,
+"w0": 1645,
+"start": 611.559,
+"end": 614.078,
+"text": "Two Romes have fallen. The third stands."
+},
+{
+"i": 137,
+"ch": 3,
+"par": 26,
+"w0": 1652,
+"start": 614.669,
+"end": 616.029,
+"text": "And there will be no fourth."
+},
+{
+"i": 138,
+"ch": 3,
+"par": 26,
+"w0": 1658,
+"start": 616.269,
+"end": 617.869,
+"text": "Moscow was the third Rome."
+},
+{
+"i": 139,
+"ch": 3,
+"par": 27,
+"w0": 1663,
+"start": 618.775,
+"end": 624.135,
+"text": "In two hundred years, the little wooden town had swallowed its rivals and outlasted its masters."
+},
+{
+"i": 140,
+"ch": 3,
+"par": 27,
+"w0": 1679,
+"start": 624.799,
+"end": 626.918,
+"text": "Now it needed a ruler with a bigger title."
+},
+{
+"i": 141,
+"ch": 3,
+"par": 27,
+"w0": 1688,
+"start": 627.528,
+"end": 630.276,
+"text": "And it got one. With a very bad temper."
+},
+{
+"i": 142,
+"ch": 4,
+"par": 28,
+"w0": 1697,
+"start": 630.826,
+"end": 635.586,
+"text": "In 1547, Ivan the Third's grandson was crowned at the age of sixteen."
+},
+{
+"i": 143,
+"ch": 4,
+"par": 28,
+"w0": 1710,
+"start": 636.065,
+"end": 640.385,
+"text": "He was the first ruler of Moscow to be formally crowned Tsar of All Russia."
+},
+{
+"i": 144,
+"ch": 4,
+"par": 28,
+"w0": 1725,
+"start": 640.965,
+"end": 642.845,
+"text": "The word tsar comes from Caesar."
+},
+{
+"i": 145,
+"ch": 4,
+"par": 28,
+"w0": 1731,
+"start": 643.135,
+"end": 650.615,
+"text": "We know him as Ivan the Terrible, although his Russian nickname, Grozny, means something closer to dreadful, or awe-inspiring."
+},
+{
+"i": 146,
+"ch": 4,
+"par": 28,
+"w0": 1750,
+"start": 651.365,
+"end": 653.205,
+"text": "His reign really has two halves."
+},
+{
+"i": 147,
+"ch": 4,
+"par": 29,
+"w0": 1756,
+"start": 654.131,
+"end": 656.491,
+"text": "The first half looked like a success story."
+},
+{
+"i": 148,
+"ch": 4,
+"par": 29,
+"w0": 1764,
+"start": 657.115,
+"end": 663.515,
+"text": "In 1552, his army besieged Kazan, the capital of a Tatar khanate on the Volga, and took it."
+},
+{
+"i": 149,
+"ch": 4,
+"par": 29,
+"w0": 1782,
+"start": 663.885,
+"end": 667.965,
+"text": "Four years later, Astrakhan, at the mouth of the Volga, fell too."
+},
+{
+"i": 150,
+"ch": 4,
+"par": 29,
+"w0": 1794,
+"start": 668.615,
+"end": 675.255,
+"text": "For the first time, Moscow controlled the whole length of the Volga, the longest river in Europe, right down to the Caspian Sea."
+},
+{
+"i": 151,
+"ch": 4,
+"par": 29,
+"w0": 1817,
+"start": 675.985,
+"end": 677.585,
+"text": "The road to the east was open."
+},
+{
+"i": 152,
+"ch": 4,
+"par": 29,
+"w0": 1824,
+"start": 678.215,
+"end": 682.375,
+"text": "To celebrate taking Kazan, Ivan built a cathedral on Red Square."
+},
+{
+"i": 153,
+"ch": 4,
+"par": 29,
+"w0": 1835,
+"start": 682.635,
+"end": 686.275,
+"text": "The one with the colourful onion domes that's on every postcard of Russia."
+},
+{
+"i": 154,
+"ch": 4,
+"par": 29,
+"w0": 1848,
+"start": 686.785,
+"end": 687.785,
+"text": "Saint Basil's."
+},
+{
+"i": 155,
+"ch": 4,
+"par": 30,
+"w0": 1850,
+"start": 688.631,
+"end": 689.951,
+"text": "Then came the second half."
+},
+{
+"i": 156,
+"ch": 4,
+"par": 30,
+"w0": 1855,
+"start": 690.615,
+"end": 695.735,
+"text": "Ivan became convinced that the boyars, the old noble families, were plotting against him."
+},
+{
+"i": 157,
+"ch": 4,
+"par": 30,
+"w0": 1869,
+"start": 695.935,
+"end": 698.774,
+"text": "In 1565, he split his country in two."
+},
+{
+"i": 158,
+"ch": 4,
+"par": 30,
+"w0": 1877,
+"start": 699.315,
+"end": 705.555,
+"text": "One part became his personal realm, the Oprichnina, policed by his own private guard, the oprichniki."
+},
+{
+"i": 159,
+"ch": 4,
+"par": 30,
+"w0": 1893,
+"start": 706.225,
+"end": 711.505,
+"text": "They dressed in black, rode black horses, and hung a dog's head and a broom from their saddles."
+},
+{
+"i": 160,
+"ch": 4,
+"par": 30,
+"w0": 1911,
+"start": 712.115,
+"end": 714.594,
+"text": "The dog's head, to sniff out traitors."
+},
+{
+"i": 161,
+"ch": 4,
+"par": 30,
+"w0": 1918,
+"start": 714.935,
+"end": 716.855,
+"text": "The broom, to sweep them away."
+},
+{
+"i": 162,
+"ch": 4,
+"par": 30,
+"w0": 1924,
+"start": 717.534,
+"end": 721.619,
+"text": "They tortured and killed nobles, priests and ordinary people."
+},
+{
+"i": 163,
+"ch": 4,
+"par": 30,
+"w0": 1933,
+"start": 722.28,
+"end": 726.6,
+"text": "In 1570, Ivan turned on Novgorod, suspecting it of treason."
+},
+{
+"i": 164,
+"ch": 4,
+"par": 30,
+"w0": 1943,
+"start": 727.299,
+"end": 729.342,
+"text": "His men killed thousands of its people."
+},
+{
+"i": 165,
+"ch": 4,
+"par": 30,
+"w0": 1950,
+"start": 729.752,
+"end": 733.832,
+"text": "Nobody agrees on the exact number, but the city never fully recovered."
+},
+{
+"i": 166,
+"ch": 4,
+"par": 31,
+"w0": 1962,
+"start": 734.788,
+"end": 741.828,
+"text": "And in 1581, in a rage, Ivan struck his own son and heir, also named Ivan, with his staff."
+},
+{
+"i": 167,
+"ch": 4,
+"par": 31,
+"w0": 1981,
+"start": 742.344,
+"end": 744.513,
+"text": "The young man died a few days later."
+},
+{
+"i": 168,
+"ch": 4,
+"par": 31,
+"w0": 1989,
+"start": 745.079,
+"end": 747.879,
+"text": "There's a famous painting of the moment by Ilya Repin."
+},
+{
+"i": 169,
+"ch": 4,
+"par": 31,
+"w0": 1999,
+"start": 748.299,
+"end": 754.499,
+"text": "The old tsar on the floor, clutching his son, his eyes wide with horror at what he's done."
+},
+{
+"i": 170,
+"ch": 4,
+"par": 32,
+"w0": 2017,
+"start": 755.05,
+"end": 764.258,
+"text": "When Ivan died in 1584, the throne went to his other son, Feodor, a gentle, pious man who preferred ringing church bells to ruling."
+},
+{
+"i": 171,
+"ch": 4,
+"par": 32,
+"w0": 2041,
+"start": 764.881,
+"end": 772.547,
+"text": "And when Feodor died without children, in 1598, Rurik's family, after more than seven centuries, simply ran out."
+},
+{
+"i": 172,
+"ch": 4,
+"par": 33,
+"w0": 2059,
+"start": 773.444,
+"end": 779.844,
+"text": "But in Ivan's last years, something happened far from Moscow that would matter more than all his wars put together."
+},
+{
+"i": 173,
+"ch": 4,
+"par": 33,
+"w0": 2079,
+"start": 780.198,
+"end": 782.878,
+"text": "A band of Cossacks crossed the Ural Mountains."
+},
+{
+"i": 174,
+"ch": 5,
+"par": 34,
+"w0": 2087,
+"start": 783.794,
+"end": 787.678,
+"text": "The Ural Mountains are the line on the map between Europe and Asia."
+},
+{
+"i": 175,
+"ch": 5,
+"par": 34,
+"w0": 2100,
+"start": 787.738,
+"end": 791.457,
+"text": "They're old and worn down, more like long hills in many places."
+},
+{
+"i": 176,
+"ch": 5,
+"par": 34,
+"w0": 2112,
+"start": 792.078,
+"end": 799.718,
+"text": "Beyond them lay Siberia. A land of forest, swamp and frozen ground that today makes up about three quarters of Russia."
+},
+{
+"i": 177,
+"ch": 5,
+"par": 34,
+"w0": 2133,
+"start": 800.098,
+"end": 807.898,
+"text": "It was home to many peoples, from the Tatar Khanate of Sibir in the west, to small nations of hunters and reindeer herders further east."
+},
+{
+"i": 178,
+"ch": 5,
+"par": 35,
+"w0": 2158,
+"start": 808.774,
+"end": 810.327,
+"text": "Why would anyone go there?"
+},
+{
+"i": 179,
+"ch": 5,
+"par": 35,
+"w0": 2163,
+"start": 810.777,
+"end": 816.177,
+"text": "One word. Fur. In the brutal cold, animals grow thick, beautiful coats."
+},
+{
+"i": 180,
+"ch": 5,
+"par": 35,
+"w0": 2175,
+"start": 816.837,
+"end": 822.717,
+"text": "Sable, fox, ermine. In Europe and China, a good sable fur was worth a fortune."
+},
+{
+"i": 181,
+"ch": 5,
+"par": 35,
+"w0": 2190,
+"start": 823.197,
+"end": 825.037,
+"text": "Russians called it soft gold."
+},
+{
+"i": 182,
+"ch": 5,
+"par": 36,
+"w0": 2195,
+"start": 825.883,
+"end": 827.643,
+"text": "It started as a private business."
+},
+{
+"i": 183,
+"ch": 5,
+"par": 36,
+"w0": 2201,
+"start": 828.187,
+"end": 835.547,
+"text": "The Stroganovs, a rich merchant family with salt works near the Urals, hired a band of Cossacks led by a man named Yermak."
+},
+{
+"i": 184,
+"ch": 5,
+"par": 36,
+"w0": 2224,
+"start": 836.077,
+"end": 838.317,
+"text": "Cossacks were free men of the frontier."
+},
+{
+"i": 185,
+"ch": 5,
+"par": 36,
+"w0": 2231,
+"start": 838.497,
+"end": 842.577,
+"text": "Runaways, adventurers, half soldiers and half bandits."
+},
+{
+"i": 186,
+"ch": 5,
+"par": 36,
+"w0": 2238,
+"start": 843.237,
+"end": 849.677,
+"text": "Around 1582, Yermak and a few hundred men crossed the Urals by river and attacked the Khanate of Sibir."
+},
+{
+"i": 187,
+"ch": 5,
+"par": 36,
+"w0": 2257,
+"start": 850.227,
+"end": 853.226,
+"text": "They had guns. Their enemies mostly had bows."
+},
+{
+"i": 188,
+"ch": 5,
+"par": 36,
+"w0": 2265,
+"start": 853.807,
+"end": 857.167,
+"text": "They took its capital. Yermak didn't enjoy it for long."
+},
+{
+"i": 189,
+"ch": 5,
+"par": 36,
+"w0": 2275,
+"start": 857.547,
+"end": 866.906,
+"text": "A few years later he was ambushed at night and, the story goes, drowned in the river Irtysh, dragged down by the heavy armour the tsar had sent him as a gift."
+},
+{
+"i": 190,
+"ch": 5,
+"par": 37,
+"w0": 2307,
+"start": 867.456,
+"end": 868.536,
+"text": "But the door was open."
+},
+{
+"i": 191,
+"ch": 5,
+"par": 37,
+"w0": 2312,
+"start": 869.115,
+"end": 872.395,
+"text": "And what came next was one of the fastest expansions in history."
+},
+{
+"i": 192,
+"ch": 5,
+"par": 37,
+"w0": 2324,
+"start": 872.995,
+"end": 879.035,
+"text": "Small groups of Cossacks and fur hunters moved east along the rivers, just like the Vikings had once moved south."
+},
+{
+"i": 193,
+"ch": 5,
+"par": 37,
+"w0": 2344,
+"start": 879.415,
+"end": 881.935,
+"text": "They dragged their boats from one river to the next."
+},
+{
+"i": 194,
+"ch": 5,
+"par": 37,
+"w0": 2354,
+"start": 882.415,
+"end": 890.175,
+"text": "Wherever they stopped, they built a small wooden fort, an ostrog, and made the local peoples pay a tribute in furs, called yasak."
+},
+{
+"i": 195,
+"ch": 5,
+"par": 37,
+"w0": 2377,
+"start": 890.845,
+"end": 893.685,
+"text": "Often, they took hostages to make sure it was paid."
+},
+{
+"i": 196,
+"ch": 5,
+"par": 37,
+"w0": 2387,
+"start": 894.266,
+"end": 899.807,
+"text": "Tomsk. Yeniseysk. Yakutsk. Fort after fort after fort."
+},
+{
+"i": 197,
+"ch": 5,
+"par": 38,
+"w0": 2395,
+"start": 900.354,
+"end": 906.394,
+"text": "And in 1639, a small party of Cossacks led by Ivan Moskvitin reached the Sea of Okhotsk."
+},
+{
+"i": 198,
+"ch": 5,
+"par": 38,
+"w0": 2412,
+"start": 906.838,
+"end": 913.598,
+"text": "The Pacific Ocean. Less than sixty years after Yermak crossed the Urals, Russians had crossed the whole of northern Asia."
+},
+{
+"i": 199,
+"ch": 5,
+"par": 38,
+"w0": 2432,
+"start": 914.278,
+"end": 919.358,
+"text": "At that moment, the English colonies in America were still a thin strip along the Atlantic coast."
+},
+{
+"i": 200,
+"ch": 5,
+"par": 39,
+"w0": 2449,
+"start": 920.284,
+"end": 922.803,
+"text": "So here's the first big answer to our question."
+},
+{
+"i": 201,
+"ch": 5,
+"par": 39,
+"w0": 2458,
+"start": 923.098,
+"end": 932.258,
+"text": "Russia is so big because Siberia was huge, it had no strong state that could stop a few hundred men with guns, and it was full of something Europe would pay anything for."
+},
+{
+"i": 202,
+"ch": 5,
+"par": 39,
+"w0": 2491,
+"start": 932.878,
+"end": 934.278,
+"text": "The rivers made it possible."
+},
+{
+"i": 203,
+"ch": 5,
+"par": 39,
+"w0": 2496,
+"start": 934.838,
+"end": 936.478,
+"text": "The fur made it profitable."
+},
+{
+"i": 204,
+"ch": 5,
+"par": 40,
+"w0": 2501,
+"start": 937.154,
+"end": 940.114,
+"text": "For the native peoples of Siberia, it was a conquest."
+},
+{
+"i": 205,
+"ch": 5,
+"par": 40,
+"w0": 2511,
+"start": 940.448,
+"end": 944.168,
+"text": "Disease, hostage-taking and violence hit many of them hard."
+},
+{
+"i": 206,
+"ch": 5,
+"par": 40,
+"w0": 2520,
+"start": 944.738,
+"end": 947.178,
+"text": "That part rarely makes it onto the postcards."
+},
+{
+"i": 207,
+"ch": 5,
+"par": 41,
+"w0": 2528,
+"start": 948.084,
+"end": 950.964,
+"text": "Back in Moscow, though, nobody had time to celebrate."
+},
+{
+"i": 208,
+"ch": 5,
+"par": 41,
+"w0": 2537,
+"start": 951.588,
+"end": 953.707,
+"text": "Because the country had just fallen apart."
+},
+{
+"i": 209,
+"ch": 6,
+"par": 42,
+"w0": 2544,
+"start": 954.254,
+"end": 958.894,
+"text": "The years after Rurik's family ran out are called the Time of Troubles, and they earned the name."
+},
+{
+"i": 210,
+"ch": 6,
+"par": 42,
+"w0": 2562,
+"start": 959.428,
+"end": 963.537,
+"text": "A powerful noble, Boris Godunov, became tsar."
+},
+{
+"i": 211,
+"ch": 6,
+"par": 42,
+"w0": 2569,
+"start": 963.597,
+"end": 972.277,
+"text": "Then, from 1601 to 1603, the harvests failed again and again, and a terrible famine killed huge numbers of people."
+},
+{
+"i": 212,
+"ch": 6,
+"par": 43,
+"w0": 2589,
+"start": 972.827,
+"end": 976.987,
+"text": "Then a young man appeared who claimed to be Dmitry, Ivan the Terrible's youngest son."
+},
+{
+"i": 213,
+"ch": 6,
+"par": 43,
+"w0": 2604,
+"start": 977.643,
+"end": 982.961,
+"text": "The real Dmitry had died as a boy, years earlier, in mysterious circumstances."
+},
+{
+"i": 214,
+"ch": 6,
+"par": 43,
+"w0": 2617,
+"start": 983.508,
+"end": 988.068,
+"text": "But this Dmitry had Polish backing, and in 1605 he actually took the throne."
+},
+{
+"i": 215,
+"ch": 6,
+"par": 43,
+"w0": 2631,
+"start": 988.512,
+"end": 991.15,
+"text": "He lasted less than a year before he was murdered."
+},
+{
+"i": 216,
+"ch": 6,
+"par": 43,
+"w0": 2641,
+"start": 991.718,
+"end": 996.438,
+"text": "The story goes that his ashes were loaded into a cannon and fired back towards Poland."
+},
+{
+"i": 217,
+"ch": 6,
+"par": 43,
+"w0": 2657,
+"start": 997.17,
+"end": 1001.17,
+"text": "Then, incredibly, a second false Dmitry turned up."
+},
+{
+"i": 218,
+"ch": 6,
+"par": 43,
+"w0": 2665,
+"start": 1001.758,
+"end": 1005.998,
+"text": "Rival tsars, rebel armies and foreign invaders crossed the country."
+},
+{
+"i": 219,
+"ch": 6,
+"par": 43,
+"w0": 2675,
+"start": 1006.308,
+"end": 1011.348,
+"text": "In 1610, a Polish army took Moscow, and Polish soldiers sat inside the Kremlin."
+},
+{
+"i": 220,
+"ch": 6,
+"par": 43,
+"w0": 2689,
+"start": 1012.038,
+"end": 1014.958,
+"text": "Sweden grabbed Novgorod. Russia looked finished."
+},
+{
+"i": 221,
+"ch": 6,
+"par": 44,
+"w0": 2695,
+"start": 1015.894,
+"end": 1018.818,
+"text": "And then, ordinary people saved it."
+},
+{
+"i": 222,
+"ch": 6,
+"par": 44,
+"w0": 2701,
+"start": 1018.878,
+"end": 1029.098,
+"text": "In 1611, a meat merchant from the city of Nizhny Novgorod, Kuzma Minin, started collecting money for a people's army, and found a prince, Dmitry Pozharsky, to lead it."
+},
+{
+"i": 223,
+"ch": 6,
+"par": 44,
+"w0": 2730,
+"start": 1029.158,
+"end": 1032.557,
+"text": "In 1612, their army drove the Poles out of the Kremlin."
+},
+{
+"i": 224,
+"ch": 6,
+"par": 44,
+"w0": 2741,
+"start": 1033.168,
+"end": 1036.887,
+"text": "Their statue still stands on Red Square, in front of Saint Basil's."
+},
+{
+"i": 225,
+"ch": 6,
+"par": 45,
+"w0": 2753,
+"start": 1037.794,
+"end": 1041.914,
+"text": "In 1613, an assembly from across the land chose a new tsar."
+},
+{
+"i": 226,
+"ch": 6,
+"par": 45,
+"w0": 2765,
+"start": 1042.318,
+"end": 1044.477,
+"text": "A sixteen-year-old boy named Michael Romanov."
+},
+{
+"i": 227,
+"ch": 6,
+"par": 45,
+"w0": 2771,
+"start": 1044.958,
+"end": 1048.118,
+"text": "His family would rule Russia for the next three hundred years."
+},
+{
+"i": 228,
+"ch": 6,
+"par": 46,
+"w0": 2782,
+"start": 1049.004,
+"end": 1053.684,
+"text": "To bring back order, the Romanovs made a choice that would haunt Russia for two centuries."
+},
+{
+"i": 229,
+"ch": 6,
+"par": 46,
+"w0": 2798,
+"start": 1054.348,
+"end": 1055.988,
+"text": "They tied the peasants to the land."
+},
+{
+"i": 230,
+"ch": 6,
+"par": 46,
+"w0": 2805,
+"start": 1056.598,
+"end": 1062.998,
+"text": "A law code of 1649 said that peasants who ran away could be hunted down and returned to their lords, forever."
+},
+{
+"i": 231,
+"ch": 6,
+"par": 46,
+"w0": 2826,
+"start": 1063.258,
+"end": 1067.338,
+"text": "Serfs could be bought, sold, and even lost in a game of cards."
+},
+{
+"i": 232,
+"ch": 6,
+"par": 46,
+"w0": 2839,
+"start": 1067.988,
+"end": 1071.467,
+"text": "Millions of Russians would live like that for the next two hundred years."
+},
+{
+"i": 233,
+"ch": 6,
+"par": 46,
+"w0": 2852,
+"start": 1072.121,
+"end": 1077.034,
+"text": "Remember the serfs. They're the hidden engine of everything that comes next."
+},
+{
+"i": 234,
+"ch": 6,
+"par": 46,
+"w0": 2864,
+"start": 1077.56,
+"end": 1084.92,
+"text": "And they explain why so many peasants ran away east and south, beyond the reach of their lords, pushing the frontier even further out."
+},
+{
+"i": 235,
+"ch": 6,
+"par": 47,
+"w0": 2888,
+"start": 1085.576,
+"end": 1088.855,
+"text": "By the end of the 1600s, Russia was enormous."
+},
+{
+"i": 236,
+"ch": 6,
+"par": 47,
+"w0": 2897,
+"start": 1089.46,
+"end": 1093.98,
+"text": "But next to the countries of western Europe, it was also poor, and far behind."
+},
+{
+"i": 237,
+"ch": 6,
+"par": 47,
+"w0": 2912,
+"start": 1094.55,
+"end": 1097.75,
+"text": "And a very tall young tsar was about to take that personally."
+},
+{
+"i": 238,
+"ch": 7,
+"par": 48,
+"w0": 2924,
+"start": 1098.3,
+"end": 1102.259,
+"text": "Peter the First was about two metres tall, and he had the energy to match."
+},
+{
+"i": 239,
+"ch": 7,
+"par": 48,
+"w0": 2939,
+"start": 1102.789,
+"end": 1108.729,
+"text": "As a boy, he loved boats, guns, and the foreigners who lived in Moscow's German quarter."
+},
+{
+"i": 240,
+"ch": 7,
+"par": 48,
+"w0": 2955,
+"start": 1108.789,
+"end": 1112.629,
+"text": "In 1697, he did something no Russian ruler had ever done."
+},
+{
+"i": 241,
+"ch": 7,
+"par": 48,
+"w0": 2966,
+"start": 1113.099,
+"end": 1119.259,
+"text": "He left the country, for a long journey across western Europe, with a huge delegation called the Grand Embassy."
+},
+{
+"i": 242,
+"ch": 7,
+"par": 48,
+"w0": 2985,
+"start": 1119.769,
+"end": 1123.929,
+"text": "He travelled in disguise, as an ordinary sergeant named Peter Mikhailov."
+},
+{
+"i": 243,
+"ch": 7,
+"par": 48,
+"w0": 2996,
+"start": 1124.751,
+"end": 1131.084,
+"text": "A brilliant disguise, apart from the fact that he was two metres tall and everybody knew the tsar was with the group."
+},
+{
+"i": 244,
+"ch": 7,
+"par": 48,
+"w0": 3018,
+"start": 1131.756,
+"end": 1134.795,
+"text": "In the Dutch Republic, he worked as a carpenter in a shipyard."
+},
+{
+"i": 245,
+"ch": 7,
+"par": 48,
+"w0": 3030,
+"start": 1135.226,
+"end": 1138.065,
+"text": "In England, he toured the dockyards of the Royal Navy."
+},
+{
+"i": 246,
+"ch": 7,
+"par": 48,
+"w0": 3040,
+"start": 1138.756,
+"end": 1142.916,
+"text": "He came home convinced that Russia had to become a modern European power."
+},
+{
+"i": 247,
+"ch": 7,
+"par": 48,
+"w0": 3053,
+"start": 1143.556,
+"end": 1144.156,
+"text": "Fast."
+},
+{
+"i": 248,
+"ch": 7,
+"par": 49,
+"w0": 3054,
+"start": 1144.972,
+"end": 1146.292,
+"text": "And he started with beards."
+},
+{
+"i": 249,
+"ch": 7,
+"par": 49,
+"w0": 3059,
+"start": 1146.626,
+"end": 1150.666,
+"text": "Right after he got back, he took a razor and cut off the beards of his own nobles."
+},
+{
+"i": 250,
+"ch": 7,
+"par": 49,
+"w0": 3077,
+"start": 1151.356,
+"end": 1156.476,
+"text": "Later, men who wanted to keep theirs had to pay a beard tax, and carry a token to prove they'd paid."
+},
+{
+"i": 251,
+"ch": 7,
+"par": 49,
+"w0": 3098,
+"start": 1156.956,
+"end": 1158.396,
+"text": "Long Russian robes were out."
+},
+{
+"i": 252,
+"ch": 7,
+"par": 49,
+"w0": 3103,
+"start": 1159.068,
+"end": 1161.734,
+"text": "European coats were in. It sounds funny."
+},
+{
+"i": 253,
+"ch": 7,
+"par": 49,
+"w0": 3110,
+"start": 1162.103,
+"end": 1163.303,
+"text": "It was also a message."
+},
+{
+"i": 254,
+"ch": 7,
+"par": 49,
+"w0": 3115,
+"start": 1163.943,
+"end": 1166.542,
+"text": "The old ways were over, whether you liked it or not."
+},
+{
+"i": 255,
+"ch": 7,
+"par": 50,
+"w0": 3126,
+"start": 1167.439,
+"end": 1170.239,
+"text": "Then, the real goal. The sea."
+},
+{
+"i": 256,
+"ch": 7,
+"par": 50,
+"w0": 3132,
+"start": 1170.933,
+"end": 1175.013,
+"text": "Russia had a gigantic amount of land and almost no coast it could use."
+},
+{
+"i": 257,
+"ch": 7,
+"par": 50,
+"w0": 3146,
+"start": 1175.403,
+"end": 1179.083,
+"text": "Sweden controlled the Baltic. The Ottomans controlled the Black Sea."
+},
+{
+"i": 258,
+"ch": 7,
+"par": 50,
+"w0": 3156,
+"start": 1179.883,
+"end": 1182.522,
+"text": "In 1700, Peter went to war with Sweden."
+},
+{
+"i": 259,
+"ch": 7,
+"par": 50,
+"w0": 3164,
+"start": 1183.233,
+"end": 1190.913,
+"text": "At the first big battle, at Narva, his army was crushed by a much smaller Swedish force under the young King Charles the Twelfth."
+},
+{
+"i": 260,
+"ch": 7,
+"par": 50,
+"w0": 3188,
+"start": 1191.433,
+"end": 1196.193,
+"text": "So Peter rebuilt everything. He melted down church bells to make cannons."
+},
+{
+"i": 261,
+"ch": 7,
+"par": 50,
+"w0": 3200,
+"start": 1196.603,
+"end": 1198.803,
+"text": "He built a navy almost from nothing."
+},
+{
+"i": 262,
+"ch": 7,
+"par": 50,
+"w0": 3207,
+"start": 1199.402,
+"end": 1205.019,
+"text": "And in 1709, at Poltava, in today's Ukraine, he destroyed the Swedish army."
+},
+{
+"i": 263,
+"ch": 7,
+"par": 50,
+"w0": 3220,
+"start": 1205.638,
+"end": 1210.718,
+"text": "The war dragged on until 1721, but Russia had won its window onto the Baltic."
+},
+{
+"i": 264,
+"ch": 7,
+"par": 51,
+"w0": 3235,
+"start": 1211.308,
+"end": 1214.388,
+"text": "Peter had already started building a brand new city on that window."
+},
+{
+"i": 265,
+"ch": 7,
+"par": 51,
+"w0": 3247,
+"start": 1215.017,
+"end": 1220.417,
+"text": "In 1703, on marshy islands at the mouth of the river Neva, he founded Saint Petersburg."
+},
+{
+"i": 266,
+"ch": 7,
+"par": 51,
+"w0": 3263,
+"start": 1221.184,
+"end": 1229.565,
+"text": "Peasants and prisoners were forced to drain the swamps and drive in the foundations, and thousands of them died from disease, cold and exhaustion."
+},
+{
+"i": 267,
+"ch": 7,
+"par": 51,
+"w0": 3287,
+"start": 1230,
+"end": 1232.839,
+"text": "In 1712, Peter moved his capital there."
+},
+{
+"i": 268,
+"ch": 7,
+"par": 51,
+"w0": 3294,
+"start": 1233.43,
+"end": 1236.71,
+"text": "A European city facing west, built on the backs of serfs."
+},
+{
+"i": 269,
+"ch": 7,
+"par": 52,
+"w0": 3305,
+"start": 1237.686,
+"end": 1241.486,
+"text": "In 1721, after beating Sweden, Peter took a new title."
+},
+{
+"i": 270,
+"ch": 7,
+"par": 52,
+"w0": 3315,
+"start": 1242.13,
+"end": 1247.45,
+"text": "Emperor of All Russia. The Tsardom of Muscovy was now officially the Russian Empire."
+},
+{
+"i": 271,
+"ch": 7,
+"par": 53,
+"w0": 3329,
+"start": 1248.056,
+"end": 1249.536,
+"text": "And he kept looking east."
+},
+{
+"i": 272,
+"ch": 7,
+"par": 53,
+"w0": 3334,
+"start": 1250.099,
+"end": 1259.502,
+"text": "Shortly before his death, he ordered a Danish captain in Russian service, Vitus Bering, to sail out from Kamchatka and find out whether Asia and America were joined."
+},
+{
+"i": 273,
+"ch": 7,
+"par": 53,
+"w0": 3362,
+"start": 1260.271,
+"end": 1264.561,
+"text": "Bering sailed through the strait between them, which now carries his name."
+},
+{
+"i": 274,
+"ch": 7,
+"par": 53,
+"w0": 3374,
+"start": 1264.621,
+"end": 1266.501,
+"text": "A later voyage reached Alaska."
+},
+{
+"i": 275,
+"ch": 7,
+"par": 54,
+"w0": 3379,
+"start": 1267.098,
+"end": 1271.309,
+"text": "Peter died in 1725. He'd made Russia a great power."
+},
+{
+"i": 276,
+"ch": 7,
+"par": 54,
+"w0": 3389,
+"start": 1271.75,
+"end": 1275.389,
+"text": "He'd also made the state heavier on its people than ever before."
+},
+{
+"i": 277,
+"ch": 7,
+"par": 54,
+"w0": 3401,
+"start": 1275.89,
+"end": 1281.33,
+"text": "Taxes, soldiers drafted for life, serfs forced to work on his great projects."
+},
+{
+"i": 278,
+"ch": 7,
+"par": 54,
+"w0": 3414,
+"start": 1282.02,
+"end": 1285.86,
+"text": "Rapid change forced from the top, paid for by the people at the bottom."
+},
+{
+"i": 279,
+"ch": 7,
+"par": 54,
+"w0": 3428,
+"start": 1286.092,
+"end": 1289.177,
+"text": "Remember that pattern too. It comes back."
+},
+{
+"i": 280,
+"ch": 7,
+"par": 54,
+"w0": 3435,
+"start": 1289.658,
+"end": 1290.618,
+"text": "More than once."
+},
+{
+"i": 281,
+"ch": 8,
+"par": 55,
+"w0": 3438,
+"start": 1291.424,
+"end": 1294.463,
+"text": "The next great builder of the empire wasn't Russian at all."
+},
+{
+"i": 282,
+"ch": 8,
+"par": 55,
+"w0": 3449,
+"start": 1295.058,
+"end": 1298.898,
+"text": "She was a German princess named Sophie, from a tiny principality."
+},
+{
+"i": 283,
+"ch": 8,
+"par": 55,
+"w0": 3460,
+"start": 1299.278,
+"end": 1304.278,
+"text": "She came to Russia at fourteen, to marry the heir to the throne, the future Peter the Third."
+},
+{
+"i": 284,
+"ch": 8,
+"par": 55,
+"w0": 3478,
+"start": 1305.068,
+"end": 1309.908,
+"text": "She learned Russian, converted to Orthodoxy, took the name Catherine, and waited."
+},
+{
+"i": 285,
+"ch": 8,
+"par": 56,
+"w0": 3490,
+"start": 1310.764,
+"end": 1313.644,
+"text": "Her husband became emperor in 1762."
+},
+{
+"i": 286,
+"ch": 8,
+"par": 56,
+"w0": 3496,
+"start": 1314.158,
+"end": 1321.198,
+"text": "He was unpopular, he adored Prussia, the country Russia had just been fighting, and he was openly planning to get rid of his wife."
+},
+{
+"i": 287,
+"ch": 8,
+"par": 56,
+"w0": 3520,
+"start": 1321.62,
+"end": 1327.017,
+"text": "Bad idea. Within six months, Catherine and the guards regiments overthrew him."
+},
+{
+"i": 288,
+"ch": 8,
+"par": 56,
+"w0": 3532,
+"start": 1327.028,
+"end": 1329.154,
+"text": "A few days later, he was dead."
+},
+{
+"i": 289,
+"ch": 8,
+"par": 56,
+"w0": 3539,
+"start": 1329.83,
+"end": 1331.871,
+"text": "Officially, of a stomach problem."
+},
+{
+"i": 290,
+"ch": 8,
+"par": 56,
+"w0": 3544,
+"start": 1332.558,
+"end": 1334.918,
+"text": "Catherine ruled for the next thirty-four years."
+},
+{
+"i": 291,
+"ch": 8,
+"par": 57,
+"w0": 3551,
+"start": 1335.468,
+"end": 1342.668,
+"text": "She wrote letters to the great thinkers of Europe, Voltaire and Diderot, and bought paintings for the collection that became the Hermitage museum."
+},
+{
+"i": 292,
+"ch": 8,
+"par": 57,
+"w0": 3574,
+"start": 1343.357,
+"end": 1345.916,
+"text": "She talked a lot about reason and law."
+},
+{
+"i": 293,
+"ch": 8,
+"par": 57,
+"w0": 3582,
+"start": 1346.457,
+"end": 1349.576,
+"text": "But she also gave away serfs to her favourites by the thousands."
+},
+{
+"i": 294,
+"ch": 8,
+"par": 57,
+"w0": 3594,
+"start": 1349.978,
+"end": 1361.892,
+"text": "And when a Cossack named Yemelyan Pugachev claimed to be her dead husband, and led a huge peasant uprising in 1773, she crushed it, and Pugachev was executed in Moscow."
+},
+{
+"i": 295,
+"ch": 8,
+"par": 58,
+"w0": 3624,
+"start": 1362.938,
+"end": 1369.818,
+"text": "Above all, Catherine expanded. In wars against the Ottoman Empire, Russia finally reached the Black Sea."
+},
+{
+"i": 296,
+"ch": 8,
+"par": 58,
+"w0": 3640,
+"start": 1370.582,
+"end": 1373.422,
+"text": "In 1783, she annexed Crimea."
+},
+{
+"i": 297,
+"ch": 8,
+"par": 58,
+"w0": 3645,
+"start": 1374.032,
+"end": 1378.832,
+"text": "Her partner, Grigory Potemkin, built new cities and a Black Sea fleet in the south."
+},
+{
+"i": 298,
+"ch": 8,
+"par": 58,
+"w0": 3660,
+"start": 1379.052,
+"end": 1383.452,
+"text": "There's a famous story that he put up fake village fronts along her route to impress her."
+},
+{
+"i": 299,
+"ch": 8,
+"par": 58,
+"w0": 3677,
+"start": 1383.992,
+"end": 1386.711,
+"text": "Historians think it's mostly a myth spread by his enemies."
+},
+{
+"i": 300,
+"ch": 8,
+"par": 58,
+"w0": 3687,
+"start": 1387.392,
+"end": 1389.672,
+"text": "But the phrase Potemkin village stuck."
+},
+{
+"i": 301,
+"ch": 8,
+"par": 59,
+"w0": 3693,
+"start": 1390.488,
+"end": 1403.928,
+"text": "In the west, Russia, Prussia and Austria carved up their neighbour, the Polish-Lithuanian Commonwealth, in three partitions, in 1772, 1793 and 1795, until Poland vanished from the map."
+},
+{
+"i": 302,
+"ch": 8,
+"par": 59,
+"w0": 3721,
+"start": 1404.202,
+"end": 1405.882,
+"text": "Russia took the biggest share."
+},
+{
+"i": 303,
+"ch": 8,
+"par": 59,
+"w0": 3726,
+"start": 1406.482,
+"end": 1413.122,
+"text": "For Poles, it was the start of more than a century of foreign rule, and of uprisings that were crushed one after another."
+},
+{
+"i": 304,
+"ch": 8,
+"par": 60,
+"w0": 3749,
+"start": 1413.888,
+"end": 1421.568,
+"text": "And in the far east, Russian fur hunters had crossed to Alaska, chasing sea otters, and built their first permanent settlement there."
+},
+{
+"i": 305,
+"ch": 8,
+"par": 60,
+"w0": 3771,
+"start": 1422.152,
+"end": 1425.072,
+"text": "Russia's empire now stretched across three continents."
+},
+{
+"i": 306,
+"ch": 8,
+"par": 61,
+"w0": 3778,
+"start": 1425.809,
+"end": 1432.489,
+"text": "When Catherine died in 1796, Russia was the biggest country on Earth and one of the great powers of Europe."
+},
+{
+"i": 307,
+"ch": 8,
+"par": 61,
+"w0": 3798,
+"start": 1433.187,
+"end": 1437.907,
+"text": "And very soon, the most famous general in Europe decided it needed to be taught a lesson."
+},
+{
+"i": 308,
+"ch": 9,
+"par": 62,
+"w0": 3815,
+"start": 1438.843,
+"end": 1446.163,
+"text": "In June 1812, Napoleon Bonaparte crossed into the Russian Empire with one of the largest armies Europe had ever seen."
+},
+{
+"i": 309,
+"ch": 9,
+"par": 62,
+"w0": 3835,
+"start": 1446.877,
+"end": 1453.677,
+"text": "Estimates run from about six hundred thousand to almost seven hundred thousand men, from France and from all the countries he controlled."
+},
+{
+"i": 310,
+"ch": 9,
+"par": 62,
+"w0": 3857,
+"start": 1454.099,
+"end": 1459.099,
+"text": "And yes. Our host would like everyone to know that the hat is a complete coincidence."
+},
+{
+"i": 311,
+"ch": 9,
+"par": 63,
+"w0": 3873,
+"start": 1459.689,
+"end": 1465.209,
+"text": "Napoleon's plan was simple. One big battle, one quick victory, then peace on his terms."
+},
+{
+"i": 312,
+"ch": 9,
+"par": 63,
+"w0": 3888,
+"start": 1465.798,
+"end": 1467.598,
+"text": "The Russians refused to give it to him."
+},
+{
+"i": 313,
+"ch": 9,
+"par": 63,
+"w0": 3896,
+"start": 1468.238,
+"end": 1472.718,
+"text": "They retreated. And retreated. Burning crops and villages behind them."
+},
+{
+"i": 314,
+"ch": 9,
+"par": 63,
+"w0": 3906,
+"start": 1473.058,
+"end": 1480.338,
+"text": "Napoleon's army got further and further from its supplies, losing men every day to hunger, heat, disease and desertion."
+},
+{
+"i": 315,
+"ch": 9,
+"par": 64,
+"w0": 3925,
+"start": 1481.194,
+"end": 1490.674,
+"text": "Finally, on the 7th of September, near the village of Borodino, about a hundred and twenty kilometres from Moscow, the Russian commander, Mikhail Kutuzov, stood and fought."
+},
+{
+"i": 316,
+"ch": 9,
+"par": 64,
+"w0": 3952,
+"start": 1491.238,
+"end": 1495.038,
+"text": "It was one of the bloodiest single days of the whole Napoleonic era."
+},
+{
+"i": 317,
+"ch": 9,
+"par": 64,
+"w0": 3965,
+"start": 1495.638,
+"end": 1498.237,
+"text": "Tens of thousands of men fell on both sides."
+},
+{
+"i": 318,
+"ch": 9,
+"par": 64,
+"w0": 3974,
+"start": 1498.658,
+"end": 1503.418,
+"text": "Napoleon held the field. But the Russian army pulled back in order, still alive."
+},
+{
+"i": 319,
+"ch": 9,
+"par": 64,
+"w0": 3988,
+"start": 1504.038,
+"end": 1508.198,
+"text": "A week later, Napoleon rode into Moscow, and found it almost empty."
+},
+{
+"i": 320,
+"ch": 9,
+"par": 64,
+"w0": 4000,
+"start": 1508.857,
+"end": 1515.964,
+"text": "Then fires broke out across the city, very likely set on purpose by the Russians themselves, and most of Moscow burned."
+},
+{
+"i": 321,
+"ch": 9,
+"par": 65,
+"w0": 4021,
+"start": 1516.997,
+"end": 1521.397,
+"text": "Napoleon waited in the Kremlin for Tsar Alexander the First to ask for peace."
+},
+{
+"i": 322,
+"ch": 9,
+"par": 65,
+"w0": 4035,
+"start": 1521.761,
+"end": 1528.321,
+"text": "The letter never came. In October, with no food and winter on the way, Napoleon ordered a retreat."
+},
+{
+"i": 323,
+"ch": 9,
+"par": 65,
+"w0": 4053,
+"start": 1528.951,
+"end": 1532.15,
+"text": "It became one of the great disasters of military history."
+},
+{
+"i": 324,
+"ch": 9,
+"par": 65,
+"w0": 4063,
+"start": 1532.641,
+"end": 1535.521,
+"text": "Cossacks and peasant fighters attacked the columns."
+},
+{
+"i": 325,
+"ch": 9,
+"par": 65,
+"w0": 4070,
+"start": 1536.018,
+"end": 1540.698,
+"text": "The cold came early. Horses died, and men froze and starved."
+},
+{
+"i": 326,
+"ch": 9,
+"par": 65,
+"w0": 4081,
+"start": 1541.111,
+"end": 1547.271,
+"text": "At the Berezina river, in November, what was left of the army barely escaped across two makeshift bridges."
+},
+{
+"i": 327,
+"ch": 9,
+"par": 65,
+"w0": 4099,
+"start": 1547.951,
+"end": 1552.111,
+"text": "Of the hundreds of thousands who marched in, only a small fraction came out."
+},
+{
+"i": 328,
+"ch": 9,
+"par": 65,
+"w0": 4113,
+"start": 1552.841,
+"end": 1557.681,
+"text": "Estimates range from about twenty thousand to just over a hundred thousand, depending on who's counted."
+},
+{
+"i": 329,
+"ch": 9,
+"par": 66,
+"w0": 4129,
+"start": 1558.597,
+"end": 1560.517,
+"text": "And here's the lesson Russia took from it."
+},
+{
+"i": 330,
+"ch": 9,
+"par": 66,
+"w0": 4137,
+"start": 1560.861,
+"end": 1564.66,
+"text": "The same open plain that let invaders in had also swallowed them."
+},
+{
+"i": 331,
+"ch": 9,
+"par": 66,
+"w0": 4149,
+"start": 1565.241,
+"end": 1568.4,
+"text": "Distance and winter had beaten the greatest army in Europe."
+},
+{
+"i": 332,
+"ch": 9,
+"par": 66,
+"w0": 4159,
+"start": 1569.141,
+"end": 1575.341,
+"text": "In 1814, Russian soldiers marched into Paris, and Tsar Alexander rode in as one of the victors."
+},
+{
+"i": 333,
+"ch": 9,
+"par": 66,
+"w0": 4176,
+"start": 1575.991,
+"end": 1578.11,
+"text": "Russia had never been more powerful."
+},
+{
+"i": 334,
+"ch": 9,
+"par": 67,
+"w0": 4182,
+"start": 1578.66,
+"end": 1579.78,
+"text": "But there was a twist."
+},
+{
+"i": 335,
+"ch": 9,
+"par": 67,
+"w0": 4187,
+"start": 1580.349,
+"end": 1583.669,
+"text": "Thousands of young Russian officers had now seen western Europe."
+},
+{
+"i": 336,
+"ch": 9,
+"par": 67,
+"w0": 4197,
+"start": 1584.299,
+"end": 1588.659,
+"text": "Countries without serfs. Countries with parliaments and constitutions."
+},
+{
+"i": 337,
+"ch": 9,
+"par": 67,
+"w0": 4205,
+"start": 1589.069,
+"end": 1591.388,
+"text": "And they came home asking an uncomfortable question."
+},
+{
+"i": 338,
+"ch": 9,
+"par": 67,
+"w0": 4213,
+"start": 1592.012,
+"end": 1595.156,
+"text": "If we beat Napoleon, why are we still living like this?"
+},
+{
+"i": 339,
+"ch": 10,
+"par": 68,
+"w0": 4224,
+"start": 1596.101,
+"end": 1603.141,
+"text": "In December 1825, some of those officers led their troops onto Senate Square in Saint Petersburg, demanding a constitution."
+},
+{
+"i": 340,
+"ch": 10,
+"par": 68,
+"w0": 4243,
+"start": 1603.795,
+"end": 1607.314,
+"text": "The new tsar, Nicholas the First, answered with cannon fire."
+},
+{
+"i": 341,
+"ch": 10,
+"par": 68,
+"w0": 4253,
+"start": 1607.615,
+"end": 1611.975,
+"text": "Five leaders were hanged, and more than a hundred were exiled to Siberia."
+},
+{
+"i": 342,
+"ch": 10,
+"par": 68,
+"w0": 4266,
+"start": 1612.515,
+"end": 1614.355,
+"text": "They're remembered as the Decembrists."
+},
+{
+"i": 343,
+"ch": 10,
+"par": 68,
+"w0": 4271,
+"start": 1614.995,
+"end": 1621.075,
+"text": "Nicholas then ruled for thirty years like a strict drill sergeant, with censorship and a secret police."
+},
+{
+"i": 344,
+"ch": 10,
+"par": 69,
+"w0": 4288,
+"start": 1621.901,
+"end": 1623.821,
+"text": "Meanwhile, the empire kept growing."
+},
+{
+"i": 345,
+"ch": 10,
+"par": 69,
+"w0": 4293,
+"start": 1624.215,
+"end": 1631.455,
+"text": "In the Caucasus mountains, between the Black Sea and the Caspian, Russia fought a long and brutal war against the mountain peoples."
+},
+{
+"i": 346,
+"ch": 10,
+"par": 69,
+"w0": 4315,
+"start": 1632.145,
+"end": 1637.225,
+"text": "In Chechnya and Dagestan, an imam named Shamil held out for about twenty-five years."
+},
+{
+"i": 347,
+"ch": 10,
+"par": 69,
+"w0": 4329,
+"start": 1637.855,
+"end": 1645.455,
+"text": "And in 1864, most of the Circassian people of the north-west Caucasus were driven out of their homeland to the Ottoman Empire."
+},
+{
+"i": 348,
+"ch": 10,
+"par": 69,
+"w0": 4351,
+"start": 1646.114,
+"end": 1647.816,
+"text": "Huge numbers died on the way."
+},
+{
+"i": 349,
+"ch": 10,
+"par": 69,
+"w0": 4357,
+"start": 1648.179,
+"end": 1651.114,
+"text": "Circassians today remember it as a genocide."
+},
+{
+"i": 350,
+"ch": 10,
+"par": 70,
+"w0": 4364,
+"start": 1651.894,
+"end": 1655.334,
+"text": "Then came a war that showed how weak the giant really was."
+},
+{
+"i": 351,
+"ch": 10,
+"par": 70,
+"w0": 4376,
+"start": 1656.038,
+"end": 1662.678,
+"text": "In the Crimean War, from 1853 to 1856, Russia fought the Ottomans, Britain and France."
+},
+{
+"i": 352,
+"ch": 10,
+"par": 70,
+"w0": 4391,
+"start": 1663.388,
+"end": 1666.348,
+"text": "The British and French had steamships and modern rifles."
+},
+{
+"i": 353,
+"ch": 10,
+"par": 70,
+"w0": 4400,
+"start": 1666.808,
+"end": 1671.128,
+"text": "Russia had serf soldiers, old muskets, and no railway to the front."
+},
+{
+"i": 354,
+"ch": 10,
+"par": 70,
+"w0": 4412,
+"start": 1671.838,
+"end": 1673.478,
+"text": "Its soldiers had to walk there."
+},
+{
+"i": 355,
+"ch": 10,
+"par": 70,
+"w0": 4418,
+"start": 1674.138,
+"end": 1676.257,
+"text": "Russia lost, on its own soil."
+},
+{
+"i": 356,
+"ch": 10,
+"par": 71,
+"w0": 4424,
+"start": 1677.094,
+"end": 1680.213,
+"text": "The new tsar, Alexander the Second, drew the lesson."
+},
+{
+"i": 357,
+"ch": 10,
+"par": 71,
+"w0": 4433,
+"start": 1680.658,
+"end": 1683.937,
+"text": "In 1861, he signed the order that freed the serfs."
+},
+{
+"i": 358,
+"ch": 10,
+"par": 71,
+"w0": 4443,
+"start": 1684.598,
+"end": 1686.398,
+"text": "More than twenty million people."
+},
+{
+"i": 359,
+"ch": 10,
+"par": 71,
+"w0": 4448,
+"start": 1686.988,
+"end": 1690.507,
+"text": "On paper, one of the biggest acts of liberation in history."
+},
+{
+"i": 360,
+"ch": 10,
+"par": 71,
+"w0": 4459,
+"start": 1691.138,
+"end": 1698.818,
+"text": "In practice, the freed peasants had to pay for their land in instalments, for decades, and many ended up with less land than before."
+},
+{
+"i": 361,
+"ch": 10,
+"par": 72,
+"w0": 4483,
+"start": 1699.368,
+"end": 1703.368,
+"text": "And six years later, the same tsar sold Alaska to the United States."
+},
+{
+"i": 362,
+"ch": 10,
+"par": 72,
+"w0": 4496,
+"start": 1704.007,
+"end": 1706.086,
+"text": "For seven point two million dollars."
+},
+{
+"i": 363,
+"ch": 10,
+"par": 72,
+"w0": 4502,
+"start": 1706.717,
+"end": 1708.467,
+"text": "About two cents an acre."
+},
+{
+"i": 364,
+"ch": 10,
+"par": 72,
+"w0": 4507,
+"start": 1708.527,
+"end": 1714.007,
+"text": "It was far away, impossible to defend, and its sea otters had been hunted almost to the end."
+},
+{
+"i": 365,
+"ch": 10,
+"par": 72,
+"w0": 4525,
+"start": 1714.707,
+"end": 1719.187,
+"text": "Within a few decades, gold rushes in the region made the deal look very different."
+},
+{
+"i": 366,
+"ch": 10,
+"par": 72,
+"w0": 4540,
+"start": 1719.717,
+"end": 1722.276,
+"text": "But by then, Russia was busy elsewhere."
+},
+{
+"i": 367,
+"ch": 10,
+"par": 73,
+"w0": 4547,
+"start": 1722.973,
+"end": 1726.132,
+"text": "Instead, it pushed south, into Central Asia."
+},
+{
+"i": 368,
+"ch": 10,
+"par": 73,
+"w0": 4554,
+"start": 1726.427,
+"end": 1731.747,
+"text": "Tashkent fell in 1865. Then Samarkand, Bukhara, Khiva."
+},
+{
+"i": 369,
+"ch": 10,
+"par": 73,
+"w0": 4562,
+"start": 1732.257,
+"end": 1735.497,
+"text": "The ancient cities of the Silk Road came under Russian rule."
+},
+{
+"i": 370,
+"ch": 10,
+"par": 73,
+"w0": 4573,
+"start": 1736.157,
+"end": 1739.836,
+"text": "The British, watching from India, called the rivalry the Great Game."
+},
+{
+"i": 371,
+"ch": 10,
+"par": 73,
+"w0": 4584,
+"start": 1740.407,
+"end": 1746.447,
+"text": "And to hold this whole enormous empire together, Russia started building one of the great wonders of the age."
+},
+{
+"i": 372,
+"ch": 10,
+"par": 73,
+"w0": 4603,
+"start": 1746.827,
+"end": 1756.506,
+"text": "The Trans-Siberian Railway. Begun in 1891, its main line, from Moscow to Vladivostok on the Pacific, is about nine thousand three hundred kilometres long."
+},
+{
+"i": 373,
+"ch": 10,
+"par": 74,
+"w0": 4627,
+"start": 1757.463,
+"end": 1760.542,
+"text": "But at home, reform had come too slowly for some."
+},
+{
+"i": 374,
+"ch": 10,
+"par": 74,
+"w0": 4637,
+"start": 1761.157,
+"end": 1767.197,
+"text": "Revolutionary groups formed. One of them, called the People's Will, hunted Alexander the Second for years."
+},
+{
+"i": 375,
+"ch": 10,
+"par": 74,
+"w0": 4653,
+"start": 1767.884,
+"end": 1773.543,
+"text": "On the 13th of March 1881, in Saint Petersburg, a bomb was thrown at his carriage."
+},
+{
+"i": 376,
+"ch": 10,
+"par": 74,
+"w0": 4669,
+"start": 1773.883,
+"end": 1776.722,
+"text": "It missed him. He got out to check on the wounded."
+},
+{
+"i": 377,
+"ch": 10,
+"par": 74,
+"w0": 4680,
+"start": 1777.432,
+"end": 1780.325,
+"text": "A second bomber threw another bomb, right at his feet."
+},
+{
+"i": 378,
+"ch": 10,
+"par": 74,
+"w0": 4690,
+"start": 1781.03,
+"end": 1785.115,
+"text": "The tsar who freed the serfs was killed by the people he'd tried to win over."
+},
+{
+"i": 379,
+"ch": 10,
+"par": 74,
+"w0": 4706,
+"start": 1785.634,
+"end": 1787.753,
+"text": "His son answered with harsh repression."
+},
+{
+"i": 380,
+"ch": 10,
+"par": 74,
+"w0": 4712,
+"start": 1788.044,
+"end": 1790.564,
+"text": "And the road to revolution got a lot shorter."
+},
+{
+"i": 381,
+"ch": 11,
+"par": 75,
+"w0": 4721,
+"start": 1791.48,
+"end": 1795.96,
+"text": "The last tsar, Nicholas the Second, came to the throne in 1894."
+},
+{
+"i": 382,
+"ch": 11,
+"par": 75,
+"w0": 4733,
+"start": 1796.524,
+"end": 1800.684,
+"text": "He was a loving husband, a devoted father, and a terrible ruler."
+},
+{
+"i": 383,
+"ch": 11,
+"par": 75,
+"w0": 4745,
+"start": 1801.174,
+"end": 1805.334,
+"text": "He believed God had given him his power, and that he didn't have to share it with anyone."
+},
+{
+"i": 384,
+"ch": 11,
+"par": 76,
+"w0": 4763,
+"start": 1806,
+"end": 1810.44,
+"text": "In 1904, Russia went to war with Japan over Manchuria and Korea."
+},
+{
+"i": 385,
+"ch": 11,
+"par": 76,
+"w0": 4775,
+"start": 1811.124,
+"end": 1813.603,
+"text": "Everybody expected the giant to win easily."
+},
+{
+"i": 386,
+"ch": 11,
+"par": 76,
+"w0": 4782,
+"start": 1814.124,
+"end": 1817.243,
+"text": "Instead, Japan smashed Russia's Pacific fleet."
+},
+{
+"i": 387,
+"ch": 11,
+"par": 76,
+"w0": 4788,
+"start": 1817.854,
+"end": 1820.094,
+"text": "So Russia sent its Baltic fleet to help."
+},
+{
+"i": 388,
+"ch": 11,
+"par": 76,
+"w0": 4796,
+"start": 1820.445,
+"end": 1829.253,
+"text": "It sailed almost all the way around the world, for seven months, only to be destroyed in a single afternoon at Tsushima, in May 1905."
+},
+{
+"i": 389,
+"ch": 11,
+"par": 77,
+"w0": 4821,
+"start": 1829.803,
+"end": 1840.402,
+"text": "At home, in January 1905, thousands of workers marched peacefully towards the Winter Palace in Saint Petersburg, carrying icons and portraits of the tsar, to ask him for help."
+},
+{
+"i": 390,
+"ch": 11,
+"par": 77,
+"w0": 4850,
+"start": 1840.969,
+"end": 1847.096,
+"text": "Soldiers opened fire. The official count was about a hundred dead, and other estimates were far higher."
+},
+{
+"i": 391,
+"ch": 11,
+"par": 77,
+"w0": 4867,
+"start": 1847.698,
+"end": 1849.418,
+"text": "It's remembered as Bloody Sunday."
+},
+{
+"i": 392,
+"ch": 11,
+"par": 77,
+"w0": 4872,
+"start": 1849.798,
+"end": 1852.597,
+"text": "Strikes and revolts spread across the empire."
+},
+{
+"i": 393,
+"ch": 11,
+"par": 77,
+"w0": 4879,
+"start": 1853.178,
+"end": 1857.858,
+"text": "To survive, Nicholas promised a parliament, the Duma, and some basic rights."
+},
+{
+"i": 394,
+"ch": 11,
+"par": 77,
+"w0": 4891,
+"start": 1858.578,
+"end": 1861.137,
+"text": "Then he spent the next years trying to take them back."
+},
+{
+"i": 395,
+"ch": 11,
+"par": 78,
+"w0": 4902,
+"start": 1861.984,
+"end": 1865.103,
+"text": "In 1914, Russia went into the First World War."
+},
+{
+"i": 396,
+"ch": 11,
+"par": 78,
+"w0": 4911,
+"start": 1865.399,
+"end": 1872.165,
+"text": "It was a catastrophe. In the first weeks, at Tannenberg, a whole Russian army was surrounded and destroyed."
+},
+{
+"i": 397,
+"ch": 11,
+"par": 78,
+"w0": 4929,
+"start": 1872.909,
+"end": 1880.356,
+"text": "Over the next years, millions of soldiers were killed, wounded or captured, some sent into battle without enough rifles."
+},
+{
+"i": 398,
+"ch": 11,
+"par": 78,
+"w0": 4948,
+"start": 1881.062,
+"end": 1884.181,
+"text": "In 1915, Nicholas made a fatal decision."
+},
+{
+"i": 399,
+"ch": 11,
+"par": 78,
+"w0": 4955,
+"start": 1884.692,
+"end": 1894.811,
+"text": "He took personal command of the army himself, and left the government to his wife, Alexandra, and her strange adviser, a Siberian holy man named Grigory Rasputin."
+},
+{
+"i": 400,
+"ch": 11,
+"par": 78,
+"w0": 4982,
+"start": 1895.232,
+"end": 1900.952,
+"text": "Rasputin seemed able to ease the illness of the tsar's only son, Alexei, who had haemophilia."
+},
+{
+"i": 401,
+"ch": 11,
+"par": 78,
+"w0": 4998,
+"start": 1901.631,
+"end": 1905.545,
+"text": "Rumours about him destroyed what was left of the family's reputation."
+},
+{
+"i": 402,
+"ch": 11,
+"par": 78,
+"w0": 5009,
+"start": 1906.237,
+"end": 1912.024,
+"text": "In December 1916, a group of aristocrats lured Rasputin to a palace and murdered him."
+},
+{
+"i": 403,
+"ch": 11,
+"par": 79,
+"w0": 5024,
+"start": 1912.948,
+"end": 1914.348,
+"text": "It didn't save the monarchy."
+},
+{
+"i": 404,
+"ch": 11,
+"par": 79,
+"w0": 5029,
+"start": 1914.662,
+"end": 1922.902,
+"text": "In February 1917, by the old Russian calendar, bread queues in the capital turned into protests, then into a revolution."
+},
+{
+"i": 405,
+"ch": 11,
+"par": 79,
+"w0": 5049,
+"start": 1923.442,
+"end": 1926.441,
+"text": "Soldiers refused to shoot, and joined the crowds."
+},
+{
+"i": 406,
+"ch": 11,
+"par": 79,
+"w0": 5057,
+"start": 1927.142,
+"end": 1931.302,
+"text": "Within days, Nicholas gave up the throne, in his own train carriage."
+},
+{
+"i": 407,
+"ch": 11,
+"par": 79,
+"w0": 5069,
+"start": 1931.954,
+"end": 1935.62,
+"text": "Three hundred years of Romanov rule ended in a railway car."
+},
+{
+"i": 408,
+"ch": 12,
+"par": 80,
+"w0": 5080,
+"start": 1936.17,
+"end": 1939.65,
+"text": "A new government took over, and decided to keep fighting the war."
+},
+{
+"i": 409,
+"ch": 12,
+"par": 80,
+"w0": 5092,
+"start": 1940.119,
+"end": 1947.679,
+"text": "In April, the German government, hoping to knock Russia out of the war, helped a radical exile travel home from Switzerland in a sealed train."
+},
+{
+"i": 410,
+"ch": 12,
+"par": 80,
+"w0": 5117,
+"start": 1948.359,
+"end": 1949.799,
+"text": "His name was Vladimir Lenin."
+},
+{
+"i": 411,
+"ch": 12,
+"par": 80,
+"w0": 5122,
+"start": 1950.229,
+"end": 1954.469,
+"text": "His party, the Bolsheviks, promised exactly what people wanted to hear."
+},
+{
+"i": 412,
+"ch": 12,
+"par": 80,
+"w0": 5133,
+"start": 1955.069,
+"end": 1963.948,
+"text": "Peace, land and bread. And in October 1917, by the old calendar, they seized the key points of the capital and stormed the Winter Palace."
+},
+{
+"i": 413,
+"ch": 12,
+"par": 80,
+"w0": 5158,
+"start": 1964.63,
+"end": 1967.671,
+"text": "It was much less dramatic than the films later made it look."
+},
+{
+"i": 414,
+"ch": 12,
+"par": 80,
+"w0": 5170,
+"start": 1968.291,
+"end": 1968.971,
+"text": "But it worked."
+},
+{
+"i": 415,
+"ch": 12,
+"par": 81,
+"w0": 5173,
+"start": 1969.667,
+"end": 1973.026,
+"text": "Lenin got Russia out of the war, at an enormous price."
+},
+{
+"i": 416,
+"ch": 12,
+"par": 81,
+"w0": 5184,
+"start": 1973.591,
+"end": 1980.991,
+"text": "In March 1918, at Brest-Litovsk, his government signed away Poland, the Baltic lands, Finland and Ukraine."
+},
+{
+"i": 417,
+"ch": 12,
+"par": 81,
+"w0": 5200,
+"start": 1981.691,
+"end": 1983.611,
+"text": "About a third of the empire's people."
+},
+{
+"i": 418,
+"ch": 12,
+"par": 81,
+"w0": 5207,
+"start": 1984.191,
+"end": 1993.11,
+"text": "Then a brutal civil war broke out, between Lenin's Reds and the Whites, a mix of monarchists, liberals and generals, backed on and off by foreign troops."
+},
+{
+"i": 419,
+"ch": 12,
+"par": 81,
+"w0": 5234,
+"start": 1993.562,
+"end": 2004.711,
+"text": "In July 1918, as the Whites got closer, the Bolsheviks shot Nicholas, Alexandra, their five children and four people who had stayed with them, in a cellar in the city of Yekaterinburg."
+},
+{
+"i": 420,
+"ch": 12,
+"par": 82,
+"w0": 5266,
+"start": 2005.609,
+"end": 2009.949,
+"text": "The Reds won. Fighting, hunger and disease had killed millions."
+},
+{
+"i": 421,
+"ch": 12,
+"par": 82,
+"w0": 5276,
+"start": 2010.598,
+"end": 2016.678,
+"text": "And at the end of 1922, the Bolsheviks put the pieces of the old empire back together as a new country."
+},
+{
+"i": 422,
+"ch": 12,
+"par": 82,
+"w0": 5297,
+"start": 2017.298,
+"end": 2019.698,
+"text": "The Union of Soviet Socialist Republics."
+},
+{
+"i": 423,
+"ch": 12,
+"par": 82,
+"w0": 5303,
+"start": 2020.068,
+"end": 2023.347,
+"text": "Most of the land the tsars had conquered was back under one flag."
+},
+{
+"i": 424,
+"ch": 12,
+"par": 82,
+"w0": 5316,
+"start": 2023.977,
+"end": 2025.394,
+"text": "It was just a red one now."
+},
+{
+"i": 425,
+"ch": 13,
+"par": 83,
+"w0": 5323,
+"start": 2026.288,
+"end": 2034.245,
+"text": "Lenin died in 1924. The man who won the fight to replace him was a Georgian revolutionary who had renamed himself Stalin."
+},
+{
+"i": 426,
+"ch": 13,
+"par": 83,
+"w0": 5345,
+"start": 2034.933,
+"end": 2042.493,
+"text": "Man of steel. Stalin was sure the Soviet Union had to become an industrial power, fast, or be crushed by its enemies."
+},
+{
+"i": 427,
+"ch": 13,
+"par": 83,
+"w0": 5367,
+"start": 2042.943,
+"end": 2045.423,
+"text": "In 1931, he said it out loud."
+},
+{
+"i": 428,
+"ch": 13,
+"par": 83,
+"w0": 5374,
+"start": 2045.993,
+"end": 2049.353,
+"text": "We are fifty or a hundred years behind the advanced countries."
+},
+{
+"i": 429,
+"ch": 13,
+"par": 83,
+"w0": 5385,
+"start": 2049.993,
+"end": 2052.793,
+"text": "We must make good this distance in ten years."
+},
+{
+"i": 430,
+"ch": 13,
+"par": 83,
+"w0": 5394,
+"start": 2053.383,
+"end": 2055.422,
+"text": "Either we do it, or they crush us."
+},
+{
+"i": 431,
+"ch": 13,
+"par": 84,
+"w0": 5402,
+"start": 2055.972,
+"end": 2058.291,
+"text": "To pay for factories, he needed grain."
+},
+{
+"i": 432,
+"ch": 13,
+"par": 84,
+"w0": 5409,
+"start": 2058.871,
+"end": 2062.831,
+"text": "So from 1929, the peasants were forced into collective farms."
+},
+{
+"i": 433,
+"ch": 13,
+"par": 84,
+"w0": 5419,
+"start": 2063.48,
+"end": 2069.565,
+"text": "Better-off peasants, called kulaks, were shot, or deported with their families to Siberia and Kazakhstan."
+},
+{
+"i": 434,
+"ch": 13,
+"par": 84,
+"w0": 5434,
+"start": 2069.967,
+"end": 2073.447,
+"text": "Harvests collapsed, but the state kept taking the grain anyway."
+},
+{
+"i": 435,
+"ch": 13,
+"par": 84,
+"w0": 5444,
+"start": 2074.116,
+"end": 2079.265,
+"text": "In 1932 and 1933, a man-made famine killed millions of people."
+},
+{
+"i": 436,
+"ch": 13,
+"par": 84,
+"w0": 5455,
+"start": 2079.938,
+"end": 2082.298,
+"text": "Ukraine and Kazakhstan were hit the hardest."
+},
+{
+"i": 437,
+"ch": 13,
+"par": 84,
+"w0": 5462,
+"start": 2082.957,
+"end": 2089.085,
+"text": "Ukrainians call it the Holodomor, death by hunger, and many countries recognise it as a genocide."
+},
+{
+"i": 438,
+"ch": 13,
+"par": 84,
+"w0": 5478,
+"start": 2089.393,
+"end": 2094.457,
+"text": "In Kazakhstan, by many estimates, more than a third of all Kazakhs died."
+},
+{
+"i": 439,
+"ch": 13,
+"par": 85,
+"w0": 5491,
+"start": 2095.385,
+"end": 2101.425,
+"text": "At the same time, the five-year plans built steel cities, dams and factories at astonishing speed."
+},
+{
+"i": 440,
+"ch": 13,
+"par": 85,
+"w0": 5507,
+"start": 2102.029,
+"end": 2103.829,
+"text": "Much of it was built by prisoners."
+},
+{
+"i": 441,
+"ch": 13,
+"par": 85,
+"w0": 5514,
+"start": 2104.399,
+"end": 2109.599,
+"text": "The Gulag, a huge system of labour camps, spread across Siberia and the Arctic."
+},
+{
+"i": 442,
+"ch": 13,
+"par": 85,
+"w0": 5528,
+"start": 2109.899,
+"end": 2114.699,
+"text": "Prisoners mined gold, cut timber and dug canals, often with hand tools."
+},
+{
+"i": 443,
+"ch": 13,
+"par": 85,
+"w0": 5540,
+"start": 2115.379,
+"end": 2121.331,
+"text": "By one widely cited estimate, around eighteen million people passed through the camps under Stalin."
+},
+{
+"i": 444,
+"ch": 13,
+"par": 85,
+"w0": 5555,
+"start": 2121.391,
+"end": 2125.049,
+"text": "In 1937 and 1938 came the Great Terror."
+},
+{
+"i": 445,
+"ch": 13,
+"par": 85,
+"w0": 5563,
+"start": 2125.74,
+"end": 2132.463,
+"text": "According to the secret police's own records, more than six hundred and eighty thousand people were shot in those two years."
+},
+{
+"i": 446,
+"ch": 13,
+"par": 85,
+"w0": 5584,
+"start": 2132.866,
+"end": 2135.066,
+"text": "Including most of the army's top commanders."
+},
+{
+"i": 447,
+"ch": 13,
+"par": 85,
+"w0": 5591,
+"start": 2135.698,
+"end": 2138.024,
+"text": "And those photographs we mentioned at the start?"
+},
+{
+"i": 448,
+"ch": 13,
+"par": 85,
+"w0": 5599,
+"start": 2138.084,
+"end": 2141.324,
+"text": "Stalin's censors really did paint his fallen comrades out of them."
+},
+{
+"i": 449,
+"ch": 13,
+"par": 86,
+"w0": 5610,
+"start": 2142.24,
+"end": 2143.84,
+"text": "Peter the Great's pattern was back."
+},
+{
+"i": 450,
+"ch": 13,
+"par": 86,
+"w0": 5616,
+"start": 2144.204,
+"end": 2147.483,
+"text": "Rapid change from the top, paid for by the people at the bottom."
+},
+{
+"i": 451,
+"ch": 13,
+"par": 86,
+"w0": 5629,
+"start": 2148.084,
+"end": 2151.163,
+"text": "Only now, the price was counted in millions of lives."
+},
+{
+"i": 452,
+"ch": 13,
+"par": 87,
+"w0": 5639,
+"start": 2152.074,
+"end": 2157.053,
+"text": "And the army Stalin had just gutted was about to face the biggest invasion in history."
+},
+{
+"i": 453,
+"ch": 14,
+"par": 88,
+"w0": 5655,
+"start": 2157.902,
+"end": 2162.342,
+"text": "In 1939, he'd signed a pact with Hitler and split eastern Europe with him."
+},
+{
+"i": 454,
+"ch": 14,
+"par": 88,
+"w0": 5669,
+"start": 2162.566,
+"end": 2166.436,
+"text": "Stalin ignored warning after warning that Hitler would turn on him."
+},
+{
+"i": 455,
+"ch": 14,
+"par": 88,
+"w0": 5680,
+"start": 2166.496,
+"end": 2169.495,
+"text": "On the 22nd of June 1941, he did."
+},
+{
+"i": 456,
+"ch": 14,
+"par": 88,
+"w0": 5688,
+"start": 2170.096,
+"end": 2176.236,
+"text": "Around three million German and allied soldiers crossed the border, from the Baltic to the Black Sea."
+},
+{
+"i": 457,
+"ch": 14,
+"par": 88,
+"w0": 5705,
+"start": 2176.296,
+"end": 2179.176,
+"text": "The Soviet army was caught completely unprepared."
+},
+{
+"i": 458,
+"ch": 14,
+"par": 88,
+"w0": 5712,
+"start": 2179.416,
+"end": 2183.375,
+"text": "By the autumn, the Germans were outside Leningrad and closing in on Moscow."
+},
+{
+"i": 459,
+"ch": 14,
+"par": 89,
+"w0": 5725,
+"start": 2183.925,
+"end": 2188.685,
+"text": "Leningrad, Peter's old capital, was surrounded for about eight hundred and seventy days."
+},
+{
+"i": 460,
+"ch": 14,
+"par": 89,
+"w0": 5738,
+"start": 2189.414,
+"end": 2192.614,
+"text": "People ate wallpaper paste and leather belts to stay alive."
+},
+{
+"i": 461,
+"ch": 14,
+"par": 89,
+"w0": 5748,
+"start": 2193.214,
+"end": 2196.893,
+"text": "In winter, the lifeline was a road across the frozen Lake Ladoga."
+},
+{
+"i": 462,
+"ch": 14,
+"par": 89,
+"w0": 5760,
+"start": 2197.384,
+"end": 2199.264,
+"text": "They called it the Road of Life."
+},
+{
+"i": 463,
+"ch": 14,
+"par": 89,
+"w0": 5767,
+"start": 2199.648,
+"end": 2203.988,
+"text": "Soviet figures counted around six hundred and thirty thousand civilian dead."
+},
+{
+"i": 464,
+"ch": 14,
+"par": 89,
+"w0": 5778,
+"start": 2204.638,
+"end": 2207.478,
+"text": "Many historians think the real number was closer to a million."
+},
+{
+"i": 465,
+"ch": 14,
+"par": 90,
+"w0": 5789,
+"start": 2208.444,
+"end": 2218.683,
+"text": "But Moscow held. In December 1941, fresh Soviet divisions, many brought from Siberia, counter-attacked in the deep cold and pushed the Germans back."
+},
+{
+"i": 466,
+"ch": 14,
+"par": 90,
+"w0": 5812,
+"start": 2218.858,
+"end": 2221.378,
+"text": "Russia's oldest allies had come back."
+},
+{
+"i": 467,
+"ch": 14,
+"par": 90,
+"w0": 5818,
+"start": 2221.808,
+"end": 2223.488,
+"text": "Distance, and winter."
+},
+{
+"i": 468,
+"ch": 14,
+"par": 91,
+"w0": 5821,
+"start": 2224.344,
+"end": 2226.863,
+"text": "The turning point came at Stalingrad, on the Volga."
+},
+{
+"i": 469,
+"ch": 14,
+"par": 91,
+"w0": 5830,
+"start": 2227.458,
+"end": 2232.978,
+"text": "From the summer of 1942, the city was fought over street by street, house by house."
+},
+{
+"i": 470,
+"ch": 14,
+"par": 91,
+"w0": 5846,
+"start": 2233.358,
+"end": 2236.838,
+"text": "In November, the Soviets encircled the German Sixth Army."
+},
+{
+"i": 471,
+"ch": 14,
+"par": 91,
+"w0": 5855,
+"start": 2237.438,
+"end": 2240.957,
+"text": "In February 1943, what was left of it surrendered."
+},
+{
+"i": 472,
+"ch": 14,
+"par": 91,
+"w0": 5864,
+"start": 2241.638,
+"end": 2247.398,
+"text": "From then on, the Red Army pushed west, all the way to Berlin, in April 1945."
+},
+{
+"i": 473,
+"ch": 14,
+"par": 92,
+"w0": 5880,
+"start": 2248.194,
+"end": 2250.634,
+"text": "The cost is almost impossible to imagine."
+},
+{
+"i": 474,
+"ch": 14,
+"par": 92,
+"w0": 5887,
+"start": 2251.059,
+"end": 2256.548,
+"text": "Most estimates put the Soviet Union's dead at around twenty-seven million people, soldiers and civilians."
+},
+{
+"i": 475,
+"ch": 14,
+"par": 92,
+"w0": 5902,
+"start": 2257.22,
+"end": 2259.779,
+"text": "About one in every seven people in the country."
+},
+{
+"i": 476,
+"ch": 14,
+"par": 92,
+"w0": 5911,
+"start": 2260.32,
+"end": 2262.839,
+"text": "Almost every family lost someone."
+},
+{
+"i": 477,
+"ch": 14,
+"par": 92,
+"w0": 5916,
+"start": 2263.32,
+"end": 2267.8,
+"text": "In Russia, the 9th of May, Victory Day, is still the biggest day of the year."
+},
+{
+"i": 478,
+"ch": 14,
+"par": 93,
+"w0": 5932,
+"start": 2268.346,
+"end": 2271.946,
+"text": "And when the guns went quiet, the Red Army was standing in the middle of Europe."
+},
+{
+"i": 479,
+"ch": 14,
+"par": 93,
+"w0": 5948,
+"start": 2272.62,
+"end": 2273.7,
+"text": "It wasn't going home."
+},
+{
+"i": 480,
+"ch": 15,
+"par": 94,
+"w0": 5952,
+"start": 2274.626,
+"end": 2279.466,
+"text": "After the war, the countries the Red Army had taken from the Nazis stayed under Moscow's control."
+},
+{
+"i": 481,
+"ch": 15,
+"par": 94,
+"w0": 5969,
+"start": 2280.08,
+"end": 2285.24,
+"text": "Poland, East Germany, Czechoslovakia, Hungary, Romania, Bulgaria."
+},
+{
+"i": 482,
+"ch": 15,
+"par": 94,
+"w0": 5976,
+"start": 2285.64,
+"end": 2288.999,
+"text": "Winston Churchill said an iron curtain had come down across Europe."
+},
+{
+"i": 483,
+"ch": 15,
+"par": 94,
+"w0": 5987,
+"start": 2289.69,
+"end": 2293.85,
+"text": "And for Moscow, the oldest lesson of all had finally come true."
+},
+{
+"i": 484,
+"ch": 15,
+"par": 94,
+"w0": 5999,
+"start": 2294.44,
+"end": 2297.76,
+"text": "A wall of countries now stood between Russia and the West."
+},
+{
+"i": 485,
+"ch": 15,
+"par": 94,
+"w0": 6010,
+"start": 2298.34,
+"end": 2302.98,
+"text": "The Mongols, the Poles, Napoleon and Hitler had all come across that plain."
+},
+{
+"i": 486,
+"ch": 15,
+"par": 94,
+"w0": 6023,
+"start": 2303.34,
+"end": 2306.179,
+"text": "Now the border was very, very far away."
+},
+{
+"i": 487,
+"ch": 15,
+"par": 95,
+"w0": 6031,
+"start": 2306.73,
+"end": 2312.006,
+"text": "In 1949, the Soviet Union tested its first atomic bomb, and the Cold War was on."
+},
+{
+"i": 488,
+"ch": 15,
+"par": 95,
+"w0": 6047,
+"start": 2312.645,
+"end": 2315.485,
+"text": "For a while, it looked like the Soviets might be winning."
+},
+{
+"i": 489,
+"ch": 15,
+"par": 95,
+"w0": 6058,
+"start": 2316.055,
+"end": 2319.855,
+"text": "In 1957, they launched Sputnik, the first satellite."
+},
+{
+"i": 490,
+"ch": 15,
+"par": 95,
+"w0": 6066,
+"start": 2320.165,
+"end": 2324.165,
+"text": "In 1961, Yuri Gagarin became the first human in space."
+},
+{
+"i": 491,
+"ch": 15,
+"par": 95,
+"w0": 6076,
+"start": 2324.845,
+"end": 2330.925,
+"text": "In 1962, Soviet missiles in Cuba brought the world closer to nuclear war than ever before."
+},
+{
+"i": 492,
+"ch": 15,
+"par": 96,
+"w0": 6092,
+"start": 2331.828,
+"end": 2334.252,
+"text": "Stalin had died in 1953."
+},
+{
+"i": 493,
+"ch": 15,
+"par": 96,
+"w0": 6097,
+"start": 2334.668,
+"end": 2342.308,
+"text": "His successor, Nikita Khrushchev, denounced his crimes in a secret speech, and millions of prisoners came home from the Gulag."
+},
+{
+"i": 494,
+"ch": 15,
+"par": 96,
+"w0": 6117,
+"start": 2342.368,
+"end": 2347.928,
+"text": "In 1954, Khrushchev also moved Crimea from the Russian republic to the Ukrainian one."
+},
+{
+"i": 495,
+"ch": 15,
+"par": 96,
+"w0": 6131,
+"start": 2348.51,
+"end": 2351.175,
+"text": "Inside one country, it looked like paperwork."
+},
+{
+"i": 496,
+"ch": 15,
+"par": 96,
+"w0": 6138,
+"start": 2351.574,
+"end": 2352.225,
+"text": "Remember it."
+},
+{
+"i": 497,
+"ch": 15,
+"par": 97,
+"w0": 6140,
+"start": 2353.251,
+"end": 2355.571,
+"text": "But the Soviet system had a basic problem."
+},
+{
+"i": 498,
+"ch": 15,
+"par": 97,
+"w0": 6148,
+"start": 2355.915,
+"end": 2360.755,
+"text": "It could build rockets and tanks, but not enough good shoes, cars or apartments."
+},
+{
+"i": 499,
+"ch": 15,
+"par": 97,
+"w0": 6162,
+"start": 2361.395,
+"end": 2364.914,
+"text": "Under Leonid Brezhnev, life got calmer, and slower."
+},
+{
+"i": 500,
+"ch": 15,
+"par": 97,
+"w0": 6170,
+"start": 2365.445,
+"end": 2368.004,
+"text": "People later called it the Era of Stagnation."
+},
+{
+"i": 501,
+"ch": 15,
+"par": 97,
+"w0": 6178,
+"start": 2368.695,
+"end": 2374.935,
+"text": "The queues got longer, the leaders got older, and the economy lived more and more on selling oil and gas."
+},
+{
+"i": 502,
+"ch": 15,
+"par": 97,
+"w0": 6198,
+"start": 2375.315,
+"end": 2381.595,
+"text": "In 1979, Soviet troops went into Afghanistan, and stayed for almost ten years in a war they couldn't win."
+},
+{
+"i": 503,
+"ch": 15,
+"par": 98,
+"w0": 6217,
+"start": 2382.601,
+"end": 2385.481,
+"text": "In 1985, a younger leader took over."
+},
+{
+"i": 504,
+"ch": 15,
+"par": 98,
+"w0": 6224,
+"start": 2385.865,
+"end": 2389.665,
+"text": "Mikhail Gorbachev. He tried to save the system with two new words."
+},
+{
+"i": 505,
+"ch": 15,
+"par": 98,
+"w0": 6236,
+"start": 2390.265,
+"end": 2394.505,
+"text": "Glasnost, openness. And perestroika, rebuilding."
+},
+{
+"i": 506,
+"ch": 15,
+"par": 98,
+"w0": 6241,
+"start": 2394.765,
+"end": 2402.645,
+"text": "Then, in April 1986, a reactor exploded at Chernobyl, in Ukraine, and the authorities' first instinct was to hide it."
+},
+{
+"i": 507,
+"ch": 15,
+"par": 98,
+"w0": 6261,
+"start": 2403.395,
+"end": 2406.914,
+"text": "For many people, that was proof the system was lying to them."
+},
+{
+"i": 508,
+"ch": 15,
+"par": 99,
+"w0": 6273,
+"start": 2407.701,
+"end": 2411.541,
+"text": "Once people could speak, the peoples of the empire spoke about freedom."
+},
+{
+"i": 509,
+"ch": 15,
+"par": 99,
+"w0": 6285,
+"start": 2412.145,
+"end": 2416.545,
+"text": "In 1989, eastern Europe broke away, and the Berlin Wall came down."
+},
+{
+"i": 510,
+"ch": 15,
+"par": 99,
+"w0": 6297,
+"start": 2416.865,
+"end": 2418.785,
+"text": "Gorbachev didn't send the tanks."
+},
+{
+"i": 511,
+"ch": 15,
+"par": 99,
+"w0": 6302,
+"start": 2419.375,
+"end": 2422.494,
+"text": "Then the Soviet republics started declaring independence."
+},
+{
+"i": 512,
+"ch": 15,
+"par": 99,
+"w0": 6309,
+"start": 2423.145,
+"end": 2426.505,
+"text": "In August 1991, hardliners tried a coup."
+},
+{
+"i": 513,
+"ch": 15,
+"par": 99,
+"w0": 6316,
+"start": 2427.295,
+"end": 2434.935,
+"text": "Crowds came out to defend the parliament in Moscow, and Boris Yeltsin, the president of the Russian republic, climbed onto a tank to speak to them."
+},
+{
+"i": 514,
+"ch": 15,
+"par": 99,
+"w0": 6342,
+"start": 2435.265,
+"end": 2437.185,
+"text": "The coup collapsed in three days."
+},
+{
+"i": 515,
+"ch": 15,
+"par": 99,
+"w0": 6348,
+"start": 2437.845,
+"end": 2439.045,
+"text": "And so did the Union."
+},
+{
+"i": 516,
+"ch": 15,
+"par": 100,
+"w0": 6353,
+"start": 2439.595,
+"end": 2445.475,
+"text": "On the 25th of December 1991, Gorbachev resigned, and the red flag came down over the Kremlin."
+},
+{
+"i": 517,
+"ch": 15,
+"par": 100,
+"w0": 6370,
+"start": 2446.094,
+"end": 2448.574,
+"text": "The Soviet Union broke into fifteen countries."
+},
+{
+"i": 518,
+"ch": 15,
+"par": 100,
+"w0": 6377,
+"start": 2449.204,
+"end": 2454.044,
+"text": "Russia lost about five million square kilometres, and about half of the Soviet population."
+},
+{
+"i": 519,
+"ch": 15,
+"par": 101,
+"w0": 6391,
+"start": 2454.66,
+"end": 2456.22,
+"text": "And yet, here's the thing."
+},
+{
+"i": 520,
+"ch": 15,
+"par": 101,
+"w0": 6396,
+"start": 2456.884,
+"end": 2462.324,
+"text": "Even after losing all of that, Russia was still, by far, the largest country on Earth."
+},
+{
+"i": 521,
+"ch": 15,
+"par": 101,
+"w0": 6412,
+"start": 2462.834,
+"end": 2466.674,
+"text": "Because the biggest piece of the empire had never been in Europe at all."
+},
+{
+"i": 522,
+"ch": 15,
+"par": 101,
+"w0": 6426,
+"start": 2467.134,
+"end": 2471.414,
+"text": "It was Siberia. Soft gold, and a few hundred men with guns."
+},
+{
+"i": 523,
+"ch": 16,
+"par": 102,
+"w0": 6438,
+"start": 2472.06,
+"end": 2474.54,
+"text": "The 1990s were brutal for most Russians."
+},
+{
+"i": 524,
+"ch": 16,
+"par": 102,
+"w0": 6445,
+"start": 2475.144,
+"end": 2478.424,
+"text": "The economy was thrown into capitalism almost overnight."
+},
+{
+"i": 525,
+"ch": 16,
+"par": 102,
+"w0": 6453,
+"start": 2479.084,
+"end": 2488.323,
+"text": "Prices soared, savings vanished, and a handful of well-connected businessmen, the oligarchs, bought up oil, gas and metal companies for a fraction of their value."
+},
+{
+"i": 526,
+"ch": 16,
+"par": 102,
+"w0": 6478,
+"start": 2489.084,
+"end": 2494.004,
+"text": "In 1994, Yeltsin sent the army into Chechnya, which had declared independence."
+},
+{
+"i": 527,
+"ch": 16,
+"par": 102,
+"w0": 6490,
+"start": 2494.505,
+"end": 2498.675,
+"text": "It was a disaster, and a second war followed in 1999."
+},
+{
+"i": 528,
+"ch": 16,
+"par": 102,
+"w0": 6501,
+"start": 2499.286,
+"end": 2502.046,
+"text": "In 1998, Russia couldn't pay its debts."
+},
+{
+"i": 529,
+"ch": 16,
+"par": 103,
+"w0": 6508,
+"start": 2502.952,
+"end": 2512.352,
+"text": "On the last day of 1999, a tired Yeltsin resigned on television and handed power to his prime minister, a former KGB officer named Vladimir Putin."
+},
+{
+"i": 530,
+"ch": 16,
+"par": 103,
+"w0": 6534,
+"start": 2512.906,
+"end": 2518.626,
+"text": "With oil prices rising, the economy recovered, and many Russians felt stable for the first time in years."
+},
+{
+"i": 531,
+"ch": 16,
+"par": 103,
+"w0": 6552,
+"start": 2519.006,
+"end": 2521.166,
+"text": "But power gathered in the Kremlin again."
+},
+{
+"i": 532,
+"ch": 16,
+"par": 103,
+"w0": 6559,
+"start": 2521.836,
+"end": 2528.956,
+"text": "Independent television was brought under control, critics were jailed or forced abroad, and elections became less and less free."
+},
+{
+"i": 533,
+"ch": 16,
+"par": 104,
+"w0": 6578,
+"start": 2529.842,
+"end": 2541.322,
+"text": "In 2014, after Ukraine's pro-Russian president fled a revolution in Kyiv, Russian troops seized Crimea, the peninsula Khrushchev had moved sixty years earlier, and Russia annexed it."
+},
+{
+"i": 534,
+"ch": 16,
+"par": 104,
+"w0": 6605,
+"start": 2541.986,
+"end": 2543.946,
+"text": "Fighting broke out in eastern Ukraine."
+},
+{
+"i": 535,
+"ch": 16,
+"par": 104,
+"w0": 6611,
+"start": 2544.357,
+"end": 2550.102,
+"text": "And on the 24th of February 2022, Russia launched a full-scale invasion of Ukraine."
+},
+{
+"i": 536,
+"ch": 16,
+"par": 104,
+"w0": 6625,
+"start": 2550.553,
+"end": 2553.192,
+"text": "The biggest war in Europe since 1945."
+},
+{
+"i": 537,
+"ch": 16,
+"par": 104,
+"w0": 6632,
+"start": 2553.793,
+"end": 2556.512,
+"text": "As we record this, that war is still going on."
+},
+{
+"i": 538,
+"ch": 16,
+"par": 105,
+"w0": 6642,
+"start": 2557.449,
+"end": 2559.089,
+"text": "So, back to our question."
+},
+{
+"i": 539,
+"ch": 16,
+"par": 105,
+"w0": 6647,
+"start": 2559.352,
+"end": 2563.934,
+"text": "How did a wooden village on a muddy river end up owning more than an eighth of the land people live on?"
+},
+{
+"i": 540,
+"ch": 16,
+"par": 106,
+"w0": 6669,
+"start": 2564.484,
+"end": 2565.484,
+"text": "Now we can answer it."
+},
+{
+"i": 541,
+"ch": 16,
+"par": 106,
+"w0": 6674,
+"start": 2566.093,
+"end": 2570.533,
+"text": "The land was flat and open, with rivers for roads, and nothing to stop it."
+},
+{
+"i": 542,
+"ch": 16,
+"par": 106,
+"w0": 6689,
+"start": 2571.273,
+"end": 2577.353,
+"text": "Siberia was huge, rich in soft gold, and had no strong state to stand in the way."
+},
+{
+"i": 543,
+"ch": 16,
+"par": 106,
+"w0": 6706,
+"start": 2577.643,
+"end": 2583.683,
+"text": "A state that could make its people pay almost any price, serfs, soldiers and prisoners, kept pushing."
+},
+{
+"i": 544,
+"ch": 16,
+"par": 106,
+"w0": 6723,
+"start": 2584.283,
+"end": 2586.243,
+"text": "And behind all of it was fear."
+},
+{
+"i": 545,
+"ch": 16,
+"par": 106,
+"w0": 6730,
+"start": 2586.783,
+"end": 2591.863,
+"text": "The Mongols, the Poles, Napoleon and Hitler all came across the same plain."
+},
+{
+"i": 546,
+"ch": 16,
+"par": 106,
+"w0": 6743,
+"start": 2592.473,
+"end": 2597.913,
+"text": "So Russia's rulers kept drawing the same lesson: the only safe border is a distant one."
+},
+{
+"i": 547,
+"ch": 16,
+"par": 106,
+"w0": 6759,
+"start": 2598.143,
+"end": 2599.863,
+"text": "And they kept pushing it further out."
+},
+{
+"i": 548,
+"ch": 16,
+"par": 107,
+"w0": 6766,
+"start": 2600.762,
+"end": 2603.935,
+"text": "But a big country isn't the same thing as a happy one."
+},
+{
+"i": 549,
+"ch": 16,
+"par": 107,
+"w0": 6778,
+"start": 2604.572,
+"end": 2608.137,
+"text": "And this story looks very different depending on where you stand."
+},
+{
+"i": 550,
+"ch": 16,
+"par": 107,
+"w0": 6789,
+"start": 2608.81,
+"end": 2611.678,
+"text": "For many Russians, it's a story of survival."
+},
+{
+"i": 551,
+"ch": 16,
+"par": 107,
+"w0": 6797,
+"start": 2611.937,
+"end": 2618.415,
+"text": "Of invasions and winters and sacrifice, and a nation that refused to disappear."
+},
+{
+"i": 552,
+"ch": 16,
+"par": 107,
+"w0": 6810,
+"start": 2619.004,
+"end": 2628.744,
+"text": "For Poles, Ukrainians, Chechens, Circassians, Kazakhs and the peoples of Siberia, it's very often a story of being conquered."
+},
+{
+"i": 553,
+"ch": 16,
+"par": 107,
+"w0": 6829,
+"start": 2629.252,
+"end": 2631.687,
+"text": "Both memories come from real history."
+},
+{
+"i": 554,
+"ch": 16,
+"par": 108,
+"w0": 6835,
+"start": 2632.593,
+"end": 2636.593,
+"text": "Remember Kyiv, and the old argument over who inherited Kyivan Rus?"
+},
+{
+"i": 555,
+"ch": 16,
+"par": 108,
+"w0": 6846,
+"start": 2637.038,
+"end": 2640.429,
+"text": "Today, that argument is being fought with tanks and drones."
+},
+{
+"i": 556,
+"ch": 16,
+"par": 108,
+"w0": 6856,
+"start": 2641.118,
+"end": 2652.64,
+"text": "Eight hundred and seventy-nine years after a prince wrote, come to me, brother, in Moscow, the country that grew from that wooden town is still asking the question it has asked for centuries."
+},
+{
+"i": 557,
+"ch": 16,
+"par": 108,
+"w0": 6889,
+"start": 2653.337,
+"end": 2654.89,
+"text": "Where should Russia's border be?"
+},
+{
+"i": 558,
+"ch": 16,
+"par": 108,
+"w0": 6894,
+"start": 2655.474,
+"end": 2657.386,
+"text": "And that chapter hasn't been written yet."
+},
+{
+"i": 559,
+"ch": 16,
+"par": 109,
+"w0": 6901,
+"start": 2657.992,
+"end": 2664.575,
+"text": "Next time, we cross the continent to the country that sent the most famous hat in history all the way to Moscow."
+},
+{
+"i": 560,
+"ch": 16,
+"par": 109,
+"w0": 6923,
+"start": 2665.256,
+"end": 2665.816,
+"text": "France."
+}
+]

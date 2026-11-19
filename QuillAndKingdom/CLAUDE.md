@@ -1,0 +1,41 @@
+# Quill & Kingdom History (YouTube @QuillAndKingdom)
+
+Fourth channel (started 2026-11-18): long illustrated history documentaries in the "The Entire History of X in N Minutes"
+format (40–60 min), like HistorySuitcase / Ziro History. English. The user's old empty @HeavenWorshipSongs channel was
+renamed to this.
+
+- **Every video follows `docs/VIDEO-RULES.md`** (format, screen-time mix, pacing, shot types, script, description).
+  Read it before planning a story; when a new reference analysis or our own analytics change a rule, update that file
+  and its changelog (user, 2026-11-18: "we will follow the same and update in future").
+- **Every story ships a Bazinga-style package** (user, 2026-11-19): `Package.md` with 5 title + thumbnail pairs,
+  the full description order (hashtags first, What you'll learn, Questions, all chapters, editing-service block,
+  sources, credits, subscribe line), tags, pinned comment, 20 comments + 20 replies, and a community post (4 square
+  cards + caption + poll). Full rules: `docs/VIDEO-RULES.md` §6; reference `Stories/01_Russia/Package.md`.
+- Remotion workspace like the others (root `npm install` only). `npx remotion studio` from this folder.
+- Channel art lives in `Quill & Kingdom History/` (logo, banner, host, watermark), drawn in `src/branding/`
+  (`art.tsx` palette + quill, `HostV4.tsx` the host, `Channel.tsx` the stills). Re-render with
+  `npx remotion still src/index.ts <QK-Logo|QK-Watermark|QK-Banner|QK-HostSheet|QK-HostFace|QK-HostSolo> "<out.png>" --image-format=png`.
+- Stories go in `Stories/<NN Title>/` with the usual `media/` layout (root CLAUDE.md).
+
+## The host — v4 (user, 2026-11-18, second session) — `src/branding/HostV4.tsx`
+The user disliked v3 ("in Bazinga Reality we have a good host"), the quill ("not looking good"), the moustache and the
+round face. v4 is built like the Bazinga host (`exp_vids/src/core/Host.tsx`): big head on a thin one-line stick body,
+stick limbs with line hands. Ours: **V-shaped face** (wide forehead, soft pointed chin), **no moustache**, the black
+**bicorne** (gold trim, crimson cockade) kept as the signature, crimson sash + small royal-blue coat tails + gold belt
+(`body="stick"`, used in the film; `body="tunic"` is the alternative), and a **big reaper's scythe** held upright in the
+resting (left) hand with the blade sweeping over his head. The other hand points (`point` = arm angle, index finger out);
+`armsUp` for surprise (drops the scythe). Moods grumpy / happy / smug / surprised; `talk` opens the mouth.
+Height ≈ 760 × scale to the blade top — keep the blade inside the frame (close-ups use scale ≈ 1.1).
+Channel art uses v4 since 2026-11-18 (user: "update our logo and banner and host details also watermark"): the logo/
+watermark badge shows him from the waist up with the scythe blade arcing over the bicorne inside the gold ring; the banner
+has him pointing at the scroll. `Host.tsx` (v3) is now only used by the old 01 Russia preview frames.
+Rejected looks: v1 beret + cape + blush ("too kiddish"); v2 pure line body; v3 round face + brush moustache + giant quill.
+
+## Scene figures (user, 2026-11-18)
+Same stick construction as the host (`src/kit/People.tsx`). **Never a plain box body**: every figure wears a shaped
+garment (shoulders, fitted waist, flared hem) with details that say who they are (belt, collar, buttons, fur collar,
+crossbelts, cartridge rows, ermine trim…). **Women always have visible hair** (long hair under a crown, or a
+headscarf). Who someone is shows through headwear + garment + one colour, not new character designs.
+
+Palette: royal blue #2552c4, gold #f7bd2f, crimson #dc3b33, parchment #f7e8c6, ink #2a1d12. Fonts: Cinzel (titles),
+Cormorant Garamond italic (taglines).

@@ -1,0 +1,216 @@
+# Quill & Kingdom History — video rules
+
+Every long video on this channel follows these rules. They come from measuring a breakout video in our format
+(see "Where the numbers come from" below), not from guesses. When we analyse another reference video or learn
+from our own analytics, update the numbers here and add a line to the changelog at the bottom.
+
+Numbers marked **(measured)** were measured from the reference video. Numbers marked **(our rule)** are our own
+choices or come from the repo-wide rules (root `CLAUDE.md`).
+
+---
+
+## 1. Format
+
+| Rule | Value |
+|---|---|
+| Length | **40–60 min** (reference 49:34; every HistorySuitcase upload is 47–60 min, Ziro History 35–70) |
+| Resolution | 1920×1080 or above, 30 fps (reference: 1080p30) |
+| Chapters | **one every ~3 min** (reference: 16 chapters in 49:34 (measured)); the first chapter is the hook, about 1 min |
+| Title shape | **"The Entire History of X in N Minutes"** (12 of 19 standout videos in this niche); second choice: **"Why X Got Rich While Y Stayed Poor"** (Ziro's 301K and 223K) |
+| N in the title | the real runtime, rounded down |
+
+### Topic choice
+1. **A country, empire, war or revolution with a ready-made audience** (people from there and its diaspora search for their own history). Countries are the backbone.
+2. **Comparisons** ("why X rich, Y poor") are the strongest second type.
+3. **Topics in the news** get a boost (the reference hit 100K just after Israel's October 2026 election). Recent events stay "as of recording".
+4. Check the topic isn't a recent upload on HistorySuitcase / Ziro History / Animated History; if it is, take a different angle.
+
+---
+
+## 2. Screen-time mix (measured, ±5 points is fine)
+
+| What's on screen | Share | In a 45-min film |
+|---|---|---|
+| Illustrated 2D scenes (flat sets + stick-figure people, no host) | **29%** | ~13 min |
+| Host explainer cards (host on parchment with numbers, icons, mini-diagrams) | **24%** | ~11 min |
+| Host close-up over a blurred background (emphasis beat) | **5%** | ~2 min |
+| Satellite maps, no host | **21%** | ~9.5 min |
+| Satellite maps with the host pointing | **7%** | ~3 min |
+| Flat vector maps / diagrams | **2%** | ~1 min |
+| Archival photos, footage, documents | **12%** | ~5.5 min |
+| Text-only cards | **1%** | ~0.5 min |
+
+- **The host is on screen about 36% of the film.** He carries the explaining; scenes and maps carry the story.
+- **No 3D and no stock video.**
+- Don't stay in one type for long: the reference changes type nearly every shot.
+
+---
+
+## 3. Pacing (measured)
+
+| Rule | Value |
+|---|---|
+| Average shot between hard cuts | **~9 s** (median 8 s) |
+| First minute | faster: **~7 s** per shot |
+| Middle | ~8–8.5 s |
+| Last third | can slow to ~10 s |
+| Motion | **No shot is fully still.** Scenes and maps always drift or pan slowly. Archival gets a slow push (Ken Burns). Host cards are the calmest: only the host and the popping elements move. Flat diagrams may hold still. |
+
+---
+
+## 4. How each shot type is built
+
+### Illustrated 2D scenes
+- Flat 2D set with sky and clouds, buildings of the place and era, stick-figure people.
+- Who people are (era, group) shows through **headwear and one clothing colour**, not new character designs.
+- A **paper-tape label** at the top names the place or moment ("OLD CITY OF JERUSALEM", "JAFFA, 1948").
+- Use these for every "here is what life / this event looked like" beat.
+
+### Host explainer cards
+- Parchment background. The host stands at the side (left or right) and points with his quill.
+- One idea per card: a **big red number** with a short caption ("580,000+ / killed, claimed Cassius Dio / likely exaggerated"), a mini-timeline, 2–3 icons, a split "A vs B" box, or a small framed photo.
+- Card title in caps at the top ("THE PERSIAN BARGAIN", "BRITAIN'S FIRST CENSUS").
+- Numbers count up when they appear.
+
+### Host close-up over a blurred background
+- The host, large and centred, over a blurred copy of the previous shot, with a caps heading ("NOT GENTLE RULERS", "A TURNING POINT").
+- About **one every 2 minutes** (the reference has ~23 in 50 min). Use it for twists, judgements and chapter turns.
+
+### Satellite maps
+- A **real satellite base map** (public-domain / free imagery only), reused for many shots of the same region.
+- Drawn on top: coloured region fills, invasion and migration arrows, dashed routes, small place labels, a **date pill top-left** ("800s BCE", "1187 CE").
+- The camera drifts slowly; fills and arrows animate in.
+- About a quarter of map time has the host pointing from the side.
+
+### Flat vector maps
+- Only for small areas where satellite detail adds nothing (city plans, a border strip, a tunnel route).
+
+### Archival
+- **Never full screen**: the photo is framed in the centre over a blurred copy of itself, with a tape caption label (what it is, where it is kept).
+- A slow push in, with a highlight box on the key detail (e.g. the one line of an inscription).
+- Wikimedia Commons public-domain / CC only, with the source in the description (root rule "real photo first" for named people).
+
+### Text-only cards
+- Only for the gravest moments (genocide, mass death): a dark background, a candle or a single symbol, quiet text. No host, no jokes.
+
+---
+
+## 5. Script
+
+| Rule | Value |
+|---|---|
+| Narration speed | **our rule:** andrew-hd at 1× (no rate changes), aim 140–160 words/min. The reference runs ~168 wpm; we get its energy from short sentences, not speed. |
+| Length | about **6,500–7,500 words** for a 45-min film at our speed |
+| Hook (first ~60 s) | (1) **open on the place** with one plain question ("Who does this land belong to?"); (2) **2–3 short human voices** with opposite answers; (3) **one striking number card** ("captured and recaptured 44 times, by one count"); (4) the **object or turning point** that starts the story; (5) the promise of what the film covers. Hook score 80–90 on `hookscore.py`. |
+| Structure | **Chain of cause and effect**: every chapter ends with the reason the next one happens. No "In year X… then in year Y…" lists. |
+| Fairness | On contested history, give **each side's experience side by side** (e.g. 1948 = War of Independence *and* Nakba). Attribute every disputed number to who reported it ("according to…", "by one count", "likely exaggerated"). |
+| Facts | The root **STRICT quality gate** applies to every date, number and quote: sourced, or hedged, or cut. |
+| Ending | **Bookend**: return to the opening question and the same people from the hook; end open and thoughtful, not with "like and subscribe". |
+| Comment question | Put it in the **description** (the reference doesn't speak it). |
+
+---
+
+## 6. Description and package
+
+Every story ships a full `Package.md` in the Bazinga Reality layout (user, 2026-11-19: "create a package file like we
+do in Bazinga reality"). Headings exactly as in `publisher/PACKAGE-FORMAT.md`, `channel: quill-and-kingdom`.
+Reference: `Stories/01_Russia/Package.md`. Every line in it (bullets, cards, comments, replies) states only what the
+film says; check each against `Story Script.txt` / `research.md`.
+
+**`## YOUTUBE · Video`**: the joined 4K film, thumbnail, `made-for-kids: no`, `ai-content: no` (yes only when an
+AI-looking image is used, in the film or the chosen thumbnail), `captions: voiceover.srt`, `language: en`,
+`category: Education`.
+
+**`## YOUTUBE · Titles`**: write 10, keep the best 5, **each paired with a thumbnail**. Lint every pair with
+`python -I -X utf8 tools/yt-skills/yt-package/title.py --title "…" --thumb "<thumbnail text>"` and list them in a
+`| # | Title | Thumbnail | Thumbnail text | Score |` table, ⭐ on the recommended one. Then a "Not kept" line with
+each dropped title's score and why. Title 1 keeps the "The Entire History of X in N Minutes" shape (§1). The
+thumbnail style repeats the country's name, so the linter's "duplicate" note is expected; say so.
+
+**`## YOUTUBE · Description`** (≤ 5,000 characters with emoji counted as 2, no `<` or `>`; measure it), in this order:
+1. **3 hashtags first** (`#History #<Country> #Documentary`).
+2. **The hook paragraph**: the opening lines of the story in 2–3 sentences.
+3. **What the film covers + fairness line**: one paragraph naming the span in order, then "…gives each side's
+   experience side by side… casualty figures are attributed to the sources that reported them, legends are told as
+   legends, historical borders on the maps are approximate, and recent events are described as they stood at the
+   time of recording."
+4. **WHAT YOU'LL LEARN:** 6–8 bullets (•), one concrete thing each.
+5. **QUESTIONS THIS VIDEO ANSWERS:** 4–6 bullets, worded the way people search ("Why is X so big?").
+6. **TIMESTAMPS:** every chapter (§1: one every ~3 min, first at 0:00). This channel keeps all chapters; it does not
+   group them into 5–7 like Bazinga.
+7. **The editing-service block**, word for word (never dropped to save space; trim the credits instead):
+   ```
+   ━━━━━━━━━━━━━━
+   🎬 WANT VIDEOS LIKE THIS FOR YOUR CHANNEL?
+   Animated explainers, stories and Shorts at friendly, affordable rates.
+   💬 Comment below and we'll reach out!
+   ━━━━━━━━━━━━━━
+   ```
+8. **SOURCES:** the source and what it supports, compact.
+9. **MAPS AND IMAGES:** map sources, then image credits grouped by licence (Public domain / CC0 / CC BY / CC BY-SA …,
+   author in brackets); user-supplied images named as "supplied by the channel and shown briefly".
+10. **The comment question**: "Which moment in X's history did the most to …, and why? Share your view in the
+    comments, and please keep the discussion respectful."
+11. The subscribe line, word for word: "Subscribe to Quill & Kingdom History for the whole story of a country in one sitting."
+12. 2 more hashtags (`#<Country>History #QuillAndKingdom`), 5 in total.
+
+No AI disclaimer paragraph, and **never** "[NO AI]" anywhere (we use an AI voice).
+
+**`## YOUTUBE · Tags`**: 20–25 tags, under 500 characters (country/empire name + "history", the eras, key events,
+"why is X so big"-style questions).
+
+**`## YOUTUBE · Pinned Comment`**: the comment question with 2–3 choices from the film + 👇.
+
+**`## YOUTUBE · Comments`**: 20 in a casual viewer voice with emojis: 5 one-line, 10 two-line, 5 three-line. Mix
+favourite moments, the host's jokes, viewers from the countries on both sides thanking us for fairness, and a request
+for the next country (match the film's teaser).
+**`## YOUTUBE · Replies`**: 20, two lines each, in the channel voice (`tools/yt-skills/voices/quill-and-kingdom.md`):
+calm, dry humour, never flippant about deaths; any fact in a reply must be in the film.
+
+**`## YOUTUBE · Community Post`**: 4 square cards, a caption and a poll.
+- Cards: `media/images/community-post/card1–4.png`, designed at 1080×1080, rendered `--scale=2 --frame=15` →
+  2160×2160 PNG. Card 1 = the hook, cards 2–3 = key takeaways, card 4 = a takeaway + "Full video on the channel now ▶".
+  Each card: big Cinzel title, the host (v4) pointing at a flat map (or a scene), a royal-blue caption strip,
+  "QUILL & KINGDOM HISTORY" tag and an n/4 marker. Borders follow the film's rules (e.g. Crimea hatched on today's
+  maps, Ukrainian on maps before 2014). Code pattern: `src/stories/russia/community.tsx` (comps `RU-Post1–4`). Look at
+  every card full size: no overlapping labels, nothing touching the map frame, nothing cropped.
+- Caption: the hook, the film's 2–3 answers as emoji bullets, a question, `Full video on the channel now ▶ "<title>"`,
+  5 hashtags. Poll: one question, 4 options.
+
+**`## SHORT n`** sections only when Shorts are made (YouTube + Instagram, captions 1,900–2,100 characters, as in
+`publisher/PACKAGE-FORMAT.md`). **`## EXTRAS · Notes`**: thumbnail warnings (AI-looking or third-party images,
+`ai-content` changes), unused images and why, and any rule this story bends.
+
+---
+
+## 7. Audio (our rules; not measured from the reference)
+
+- Voice: andrew-hd, `--wav`, short pauses (root rules).
+- Music bed: calm and documentary-like, **~27 dB under the voice during speech**, ~20 dB between lines (root `bgm-level` rule). Darker drone only for wars and destruction.
+- SFX: light and frequent (paper rustles, map whooshes, quill scratches, pops on number cards); heavy hits rare. Measure every mix (root STRICT quality gate).
+
+---
+
+## 8. What we don't copy
+- The reference host's look (conical hat, orange sash). Ours is the bicorne host (`QuillAndKingdom/CLAUDE.md`).
+- Their wording and their exact scene designs.
+
+---
+
+## Where the numbers come from
+
+**v1 reference:** HistorySuitcase, *3000 Years of Israel History in 49 Minutes* (`_VTribjIjHc`, uploaded 2026-11-02, ~102K views, 2,038 likes, 241 comments on 2026-11-18). Second video of a brand-new channel; its other uploads (same format) got 5–36K, so the topic and timing helped too.
+
+**Method (repeat it for every new reference, so the numbers stay comparable):**
+1. `yt-dlp --skip-download --write-info-json --write-auto-subs` gives metadata, chapters, the description and the transcript (words/min = words ÷ minutes, `[music]` tags removed).
+2. Download a ≤480p video-only copy. `ffmpeg … select='gt(scene,0.25)'` gives the hard cuts and the average shot length.
+3. Split shots longer than 10 s into ≤10 s segments, take one frame from the middle of each, tile them into numbered contact sheets, label every segment by type (the §2 categories), and weight each label by its duration.
+4. Motion: the median frame-to-frame difference (1 fps, 160 px greyscale) per segment, per type.
+
+The report that first described this video (`Downloads/forensic_video_analysis_report.md`, AI-written) was checked against the real video and was mostly wrong about the content. Don't use it as a source.
+
+---
+
+## Changelog
+- **v1 — 2026-11-18**: first version, from the HistorySuitcase Israel video analysis.
+- **v2 — 2026-11-19**: §6 rewritten. The package now follows the Bazinga Reality layout (user: "create a package file like we do in Bazinga reality" → "write all these in Quill rule"): 5 title + thumbnail pairs linted together, hashtags first, What you'll learn / Questions bullets, the editing-service block, 20 comments + 20 replies, a 4-card community post with caption and poll. Chapters stay one every ~3 min.

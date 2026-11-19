@@ -4,6 +4,8 @@
 - `CucuAdventures/` — second channel (**Cucu Adventures**; the folder was called `myth3d` before 2026-10-04): English kids' stories in **flat 2D SVG vector** style (not 3D). **No Hindi here** — Hindi is only for DevKathaHQ (user, 2026-10-22). **Read `CucuAdventures/CLAUDE.md` before working there.** Never put this work in `exp_vids`.
 - `DevKathaHQ/` — third channel (**Dev Katha HQ**): Hindi mythological katha videos made from 3D CGI stills the user generates in Google Flow from Claude's prompts, plus Claude's voiceover, music, SFX and motion. **Read `DevKathaHQ/CLAUDE.md` and `DevKathaHQ/docs/WORKFLOW.md` before working there.**
 
+- `QuillAndKingdom/` — fourth channel (**Quill & Kingdom History**, @QuillAndKingdom, started 2026-11-18): long English history documentaries ("The Entire History of X in N Minutes") with a stick-figure host (v4: bicorne, V-shaped face, no moustache, reaper's scythe). **Read `QuillAndKingdom/CLAUDE.md` before working there.** Package rules: `QuillAndKingdom/docs/VIDEO-RULES.md` §6 (Bazinga-style).
+
 - `tools/` — shared by every project. Keys go in `Remotion/.env` (git-ignored); never print or commit them.
   - `tts.mjs` — Azure (default) / ElevenLabs voiceover → WAV/MP3 + word-timing JSON + SRT.
   - `dialogue.mjs` — multi-voice dialogue: script lines `SPEAKER: [tag] text` with `@SPEAKER <voice>` cast lines → one WAV + per-line/word timings (for lip sync) + SRT.

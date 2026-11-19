@@ -1,0 +1,10 @@
+{
+ "lonW": 125.0,
+ "lonE": 235.0,
+ "latS": 40.0,
+ "latN": 74.0,
+ "parallel": 58.0,
+ "width": 4096,
+ "height": 2389,
+ "source": "NASA Blue Marble Next Generation (July 2004, topo + bathy), public domain"
+}
