@@ -1,0 +1,454 @@
+{
+ "_": "Single source of the edit (seconds on the film clock = timeline.json). Read by src/Promo.tsx (picture) and mix.py (SFX). img: sN = Flow scene N (public/img/sN.jpg), p-*/v-* = free Pixabay stock (media/stock/SOURCES.txt); the shop's posters/clips are NOT used (user: they are for status posts). overlay = a stock clip screen-blended on top from overlayAt. enter: fade | flash | swipe | zoom | slam | dark | magic. text styles: head (top headline), label (product pill, bottom), list (stacked pills), name (big gold shop name), tag (tagline), seal (EMI stamp), address, phone, digits.",
+ "total": 59.93,
+ "shots": [
+  {
+   "from": 0.0,
+   "to": 3.0,
+   "img": "v-diya",
+   "enter": "fade",
+   "kb": "in",
+   "garland": true,
+   "sfx": [
+    {
+     "t": 0.15,
+     "s": "shimmer"
+    }
+   ]
+  },
+  {
+   "from": 3.0,
+   "to": 5.03,
+   "img": "s2",
+   "enter": "flash",
+   "kb": "in",
+   "texts": [
+    {
+     "t": 3.0,
+     "to": 3.85,
+     "style": "head",
+     "text": "बिहिया वालों!"
+    },
+    {
+     "t": 3.88,
+     "style": "head",
+     "text": "घर बसाना हो..."
+    }
+   ]
+  },
+  {
+   "from": 5.03,
+   "to": 6.9,
+   "img": "s3",
+   "enter": "magic",
+   "kb": "out",
+   "texts": [
+    {
+     "t": 5.06,
+     "style": "head",
+     "text": "या घर सजाना हो..."
+    }
+   ]
+  },
+  {
+   "from": 6.9,
+   "to": 8.7,
+   "img": "s1",
+   "enter": "slam",
+   "kb": "in",
+   "garland": true,
+   "dim": 0.35,
+   "texts": [
+    {
+     "t": 6.98,
+     "style": "name",
+     "text": "माँ महथिन|इंटरप्राइजेज"
+    }
+   ]
+  },
+  {
+   "from": 8.7,
+   "to": 11.85,
+   "img": "s4",
+   "enter": "swipe",
+   "texts": [
+    {
+     "t": 8.73,
+     "to": 10.5,
+     "style": "head",
+     "text": "घर का हर ज़रूरी सामान"
+    },
+    {
+     "t": 10.55,
+     "style": "head",
+     "text": "एक ही छत के नीचे!"
+    }
+   ],
+   "kb": "right"
+  },
+  {
+   "from": 11.85,
+   "to": 13.4,
+   "img": "v-livingroom",
+   "enter": "zoom",
+   "kb": "in"
+  },
+  {
+   "from": 13.4,
+   "to": 14.85,
+   "img": "s10",
+   "enter": "swipe",
+   "kb": "in",
+   "texts": [
+    {
+     "t": 13.55,
+     "style": "label",
+     "text": "ड्रेसिंग टेबल"
+    }
+   ]
+  },
+  {
+   "from": 14.85,
+   "to": 16.0,
+   "img": "s5",
+   "enter": "flash",
+   "kb": "in",
+   "texts": [
+    {
+     "t": 14.9,
+     "style": "label",
+     "text": "पलंग • गद्दा"
+    }
+   ]
+  },
+  {
+   "from": 16.0,
+   "to": 16.95,
+   "img": "s6",
+   "enter": "swipe",
+   "kb": "in",
+   "texts": [
+    {
+     "t": 16.05,
+     "style": "label",
+     "text": "सोफ़ा सेट"
+    }
+   ]
+  },
+  {
+   "from": 16.95,
+   "to": 17.55,
+   "img": "s7",
+   "enter": "swipe",
+   "kb": "in",
+   "texts": [
+    {
+     "t": 16.98,
+     "style": "label",
+     "text": "अलमीरा"
+    }
+   ]
+  },
+  {
+   "from": 17.55,
+   "to": 18.85,
+   "img": "s8",
+   "enter": "swipe",
+   "kb": "in",
+   "texts": [
+    {
+     "t": 17.6,
+     "style": "label",
+     "text": "फाइबर कुर्सी • टेबल • स्टूल"
+    }
+   ]
+  },
+  {
+   "from": 18.85,
+   "to": 20.9,
+   "img": "s9",
+   "enter": "swipe",
+   "kb": "in",
+   "texts": [
+    {
+     "t": 19.0,
+     "style": "label",
+     "text": "तकिया • चादर • कंबल • मच्छरदानी"
+    }
+   ]
+  },
+  {
+   "from": 20.9,
+   "to": 23.0,
+   "img": "s11",
+   "enter": "zoom",
+   "kb": "in",
+   "texts": [
+    {
+     "t": 21.1,
+     "style": "label",
+     "text": "ट्रॉली बैग • मिल्टन बोतल सेट • फ्रिज स्टैंड"
+    }
+   ]
+  },
+  {
+   "from": 23.0,
+   "to": 24.21,
+   "img": "s12",
+   "enter": "dark",
+   "kb": "in",
+   "texts": [
+    {
+     "t": 23.23,
+     "style": "head",
+     "text": "और अब..."
+    }
+   ]
+  },
+  {
+   "from": 24.21,
+   "to": 26.03,
+   "img": "s13",
+   "enter": "slam",
+   "kb": "in",
+   "texts": [
+    {
+     "t": 24.25,
+     "style": "head",
+     "text": "इलेक्ट्रॉनिक्स की पूरी रेंज!"
+    }
+   ]
+  },
+  {
+   "from": 26.03,
+   "to": 26.61,
+   "img": "s14",
+   "enter": "flash",
+   "kb": "in",
+   "texts": [
+    {
+     "t": 26.05,
+     "style": "label",
+     "text": "फ्रिज"
+    }
+   ]
+  },
+  {
+   "from": 26.61,
+   "to": 27.22,
+   "img": "s15",
+   "enter": "flash",
+   "kb": "in",
+   "texts": [
+    {
+     "t": 26.63,
+     "style": "label",
+     "text": "कूलर • 60 लीटर"
+    }
+   ]
+  },
+  {
+   "from": 27.22,
+   "to": 28.21,
+   "img": "s16",
+   "enter": "flash",
+   "kb": "in",
+   "texts": [
+    {
+     "t": 27.24,
+     "style": "label",
+     "text": "वाशिंग मशीन • 7 kg"
+    }
+   ]
+  },
+  {
+   "from": 28.21,
+   "to": 29.2,
+   "img": "s17",
+   "enter": "flash",
+   "kb": "in",
+   "texts": [
+    {
+     "t": 28.23,
+     "style": "label",
+     "text": "32\" स्मार्ट LED टीवी"
+    }
+   ]
+  },
+  {
+   "from": 29.2,
+   "to": 32.0,
+   "img": "s18",
+   "enter": "swipe",
+   "kb": "in",
+   "texts": [
+    {
+     "t": 29.88,
+     "style": "list",
+     "text": "मिक्सर ग्राइंडर • 500 W"
+    },
+    {
+     "t": 30.44,
+     "style": "list",
+     "text": "इंडक्शन चूल्हा • 2200 W"
+    },
+    {
+     "t": 31.37,
+     "style": "list",
+     "text": "इलेक्ट्रिक केतली • 1.5 लीटर"
+    },
+    {
+     "t": 31.78,
+     "style": "list",
+     "text": "आयरन • 1000 W"
+    }
+   ]
+  },
+  {
+   "from": 32.0,
+   "to": 33.5,
+   "img": "p-tvwall",
+   "enter": "zoom",
+   "kb": "in"
+  },
+  {
+   "from": 33.5,
+   "to": 35.0,
+   "img": "p-fridgekitchen",
+   "enter": "swipe",
+   "kb": "in"
+  },
+  {
+   "from": 35.0,
+   "to": 38.7,
+   "img": "s19",
+   "enter": "swipe",
+   "kb": "in",
+   "texts": [
+    {
+     "t": 35.35,
+     "style": "head",
+     "text": "सब कुछ किफायती दामों पर"
+    },
+    {
+     "t": 36.99,
+     "style": "seal",
+     "text": "आसान|किस्तों पर|उपलब्ध"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 35.6,
+     "s": "cash"
+    }
+   ],
+   "overlay": "v-confetti",
+   "overlayAt": 36.99
+  },
+  {
+   "from": 38.7,
+   "to": 39.8,
+   "img": "p-garland",
+   "enter": "flash",
+   "kb": "in"
+  },
+  {
+   "from": 39.8,
+   "to": 40.9,
+   "img": "v-rangoli",
+   "enter": "swipe",
+   "kb": "in"
+  },
+  {
+   "from": 40.9,
+   "to": 46.8,
+   "img": "s20",
+   "enter": "zoom",
+   "kb": "in",
+   "dim": 0.25,
+   "texts": [
+    {
+     "t": 40.95,
+     "style": "head",
+     "text": "आज ही पधारें!"
+    },
+    {
+     "t": 42.18,
+     "style": "address",
+     "text": "राज दरबार के ठीक सामने,|डाक बंगला चौक,|बिहिया (भोजपुर)"
+    }
+   ]
+  },
+  {
+   "from": 46.8,
+   "to": 53.8,
+   "img": "v-bokeh",
+   "enter": "swipe",
+   "kb": "in",
+   "dim": 0.15,
+   "texts": [
+    {
+     "t": 46.86,
+     "style": "head",
+     "text": "संपर्क करें"
+    },
+    {
+     "t": 47.8,
+     "style": "tag",
+     "text": "प्रो. बिरेन्द्र जी"
+    },
+    {
+     "t": 48.8,
+     "style": "digits",
+     "text": "8051|992|412",
+     "times": [
+      48.8,
+      50.44,
+      51.31
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 46.9,
+     "s": "phone"
+    }
+   ]
+  },
+  {
+   "from": 53.8,
+   "to": 59.93,
+   "img": "s1",
+   "enter": "magic",
+   "kb": "in",
+   "blur": 10,
+   "dim": 0.4,
+   "garland": true,
+   "texts": [
+    {
+     "t": 53.83,
+     "style": "name",
+     "text": "माँ महथिन|इंटरप्राइजेज"
+    },
+    {
+     "t": 55.62,
+     "style": "tag",
+     "text": "आपके घर का भरोसेमंद साथी!"
+    },
+    {
+     "t": 57.3,
+     "style": "footer",
+     "text": "📞 8051992412|राज दरबार के ठीक सामने, डाक बंगला चौक, बिहिया (भोजपुर)"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 53.83,
+     "s": "bell"
+    }
+   ],
+   "overlay": "v-confetti",
+   "overlayAt": 53.83
+  }
+ ]
+}
