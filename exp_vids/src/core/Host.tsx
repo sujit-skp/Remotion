@@ -34,6 +34,9 @@ export interface HostProps {
   readonly mood?: HostMood;
   /** 0 = mouth closed, 1 = wide open (narrator speaking). */
   readonly talk?: number;
+  /** Optional lip-sync mouth (Story 11 v2): explicit open-mouth size + upper-teeth strip 0–1. Overrides the `talk` ellipse
+   *  while talk > 0.05; omitted = the old talk ellipse (other stories unchanged). */
+  readonly mouthShape?: { readonly rx: number; readonly ry: number; readonly teeth?: number };
   readonly blink?: boolean;
   /** Eye direction, -1 (left) … 1 (right); `lookUp` raises the pupils (thinking). */
   readonly look?: number;
@@ -108,6 +111,7 @@ export const Host: React.FC<HostProps> = ({
   scale = 1,
   mood = "happy",
   talk = 0,
+  mouthShape,
   blink = false,
   look = 0,
   lookUp = false,
@@ -191,7 +195,26 @@ export const Host: React.FC<HostProps> = ({
   };
   const t = Math.max(0, Math.min(1, talk));
   const my = HEAD_Y + 34;
-  const mouth =
+  const lip = mouthShape && t > 0.05 && !surprised ? mouthShape : null;
+  const mouth = lip ? (
+    lip.ry < 2 ? (
+      <path d={`M ${-lip.rx} ${my + 1} Q 0 ${my + 4} ${lip.rx} ${my + 1}`} />
+    ) : (
+      <g>
+        <ellipse cx={0} cy={my + 1} rx={lip.rx} ry={lip.ry} fill={C.mouth} />
+        {lip.ry > 5 && <ellipse cx={0} cy={my + 1 + lip.ry * 0.45} rx={lip.rx * 0.55} ry={lip.ry * 0.35} fill={C.tongue} stroke="none" />}
+        {(lip.teeth ?? 0) > 0.05 && (
+          <path
+            d={`M ${-lip.rx * 0.78} ${my + 1 - lip.ry * 0.72} Q 0 ${my + 1 - lip.ry * 1.02} ${lip.rx * 0.78} ${my + 1 - lip.ry * 0.72} L ${lip.rx * 0.7} ${my + 1 - lip.ry * 0.3} Q 0 ${my + 1 - lip.ry * 0.42} ${-lip.rx * 0.7} ${my + 1 - lip.ry * 0.3} Z`}
+            fill="#ffffff"
+            stroke="none"
+            opacity={lip.teeth}
+          />
+        )}
+        <ellipse cx={0} cy={my + 1} rx={lip.rx} ry={lip.ry} fill="none" />
+      </g>
+    )
+  ) :
     surprised || t > 0.05 ? (
       <g>
         <ellipse

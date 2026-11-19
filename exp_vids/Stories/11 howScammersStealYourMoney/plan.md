@@ -4,6 +4,78 @@ Source: the user's production bible `howScammersStealYourMoney.md` (keep untouch
 chapters, an ETHAN / PINK BRAIN skit per chapter). Template: Story 10 (`Stories/10 …/` + `src/NoSleep/`): `script-beats.md`
 master → `scripts/gen-scripts.py` → `voiceover script.txt`, `skits.txt`, `Story Script.txt`; `review.md`.
 
+## v2 — "Cybercrime Neon" (user, 2026-11-16)
+
+### ▶ RESUME HERE (2026-11-18 00:40) — Part 1 v2 APPROVED ("this is much better"); next = Part 2 v2
+- Done: Part 1 v2 round 3 (calm neon, one shooting star) → `mediav2/part01-v2-4K.mp4` (details in "v2 ROUND 3 — DONE IN CODE").
+- Next: Part 2 v2 (`SC-Part2` range in src/Scam), then 3 … 11, one at a time, following "Later parts" below, with the
+  **neon rules that the user approved**:
+  1. NeonLine tubes are static + crisp (no flicker/breathing); draw-on only when a prop appears.
+  2. At most ONE shooting star on screen at any frame: tag only the hero prop of each beat (`star="id"`, add the id + pass length
+     to `PASS` in lib/neonFx.tsx), list the beats in a per-scene `sparkPlan([[start, end, id], …])` and wrap the scene's `<Svg>` in
+     `<SparkPlan now={now} wins={…}>`. No star on pop-ups/chips/cards, none during full-screen slide dives, and never the same
+     prop twice in both halves of a ScreenThrough (two copies = two stars). Check: print the windows → 0 overlaps.
+  3. Render sharp: `node ../tools/render-parts.mjs SCV2-PartN "Stories/11 howScammersStealYourMoney/mediav2/partNN-v2-4K.mp4" --4k --max 400 --cq 13`
+     (from exp_vids/). If Chrome crashes mid-render, just re-run (Part 1's 1st try died at frame ~3,900, the retry was fine).
+  4. Before the 4K: stills check + a short 720p test of the busiest stretch; after: ffprobe + ebur128 + a frame every 3 s + one
+     full-size crop of a neon edge.
+- Open question for the user: the hook TV slide shows $197 B and then $442 B a few seconds later (pre-existing, not touched).
+- Nothing committed yet (src/ScamV2, tools/render-parts.mjs --cq); commit only when the user asks.
+
+- Ask: v1 film is done; v2 in the user's neon palette (#080B16 bg, cyan #00E5FF, blue #246BFD, purple #A855F7, pink #FF2E88,
+  red #FF3B3B, green #00FFA3, secondary text #AAB4CC). Output in `mediav2/`.
+- Code: `src/ScamV2/` (copy of src/Scam hook + part1 + lib; comp `SCV2-Part1` in Root). `lib/neon.ts` = neon PAL (same keys as
+  core PAL); scene hex literals remapped by `scripts/recolor-v2.py` (lights → dark navy, saturated → nearest neon, browns → dark
+  indigo, skin kept). Characters keep their own colours + `Rim` (light rim + cyan glow, lib/cast.tsx); PinkBrain + host rimmed.
+- **Round 2 feedback (user, 2026-11-16, after the first 4K render):** the two frame pictures were only examples — NO full-frame
+  border overlay; put NEON ON THE PROPS in every scene, THROUGHOUT THE STORY (lamps, screens/TVs, the globe's outer ring, pop-ups);
+  texts must be readable; host never winks, a little smaller again; mouth must look like it syncs the words.
+  Done: `lib/neonFx.tsx` NeonLine (draw-on, glow, flicker, running spark) on: flat floor lamp + light pool, sofa, table, every
+  Window frame, wall TV bezel, globe ring + orbit, FBI bar, case-file frame, HQ screen bezel, desk lamp, desk edge, plant pot,
+  binder, padlock, head-room screen/console/lever knobs, phones, every Chip (draws on with its pop), NameTag, LabCard, EraBadge,
+  principle cards, method cards, news card, laptop, envelope, Lea photo frame. Dim source text (#434C69) → #AAB4CC; hand captions
+  white. Host ×0.75 of v1 (`HOST_V2_SCALE`), "wink" → "happy", lip sync = visemes from the word letters (lib/host.tsx; core Host
+  got an optional `mouthShape` prop — other stories unchanged).
+- **Later parts:** copy partN into src/ScamV2, run recolor-v2.py on it, then add NeonLine to that part's props/sets (Paris1925,
+  BankBranch, DuskStreet, SmallTown, Compound, HKOffice in lib/sets.tsx have no neon yet), stills check, render.
+- Part 1 v2 round-2 render DONE 2026-11-17 00:20: `mediav2/part01-v2-4K.mp4` 3840×2160, 30 fps, 185.0 s, −23.6 LUFS, peak −4.0 dBFS,
+  220 MB; 15 frames looked at (neon props, readable text, host smaller + lip sync).
+
+### v2 ROUND 3 — DONE IN CODE (2026-11-17 ~23:55)
+- `lib/neonFx.tsx`: static tubes (no breathing/flicker), tight halo (blur 0.55 × w, width 1.7 × w — user: "crystal clear, not blurry"),
+  star = white dot (1.6 × w) + small glow + 6-segment fading tail (5 % of the path), eased, fades in/out; `run`/`twin`/`phase` removed.
+- `sparkPlan()` + `<SparkPlan>`: star ids `lamp` `tv` `globe` `console` `binder` `hqscreen`; windows per scene in hook.tsx
+  (HOOK_STARS) and part1/ch1.tsx (A_STARS, B_STARS) — 6 windows in Part 1, 0 overlaps; no star during full-screen slide dives.
+- `tools/render-parts.mjs`: new `--cq <n>` (NVENC quality, default 18) + spatial AQ; Part 1 v2 4K rendered with `--cq 13`.
+- **Part 1 v2 4K RE-RENDERED (2026-11-18 00:35)**: `mediav2/part01-v2-4K.mp4` 3840×2160 30 fps, 185.0 s, 352 MB, −23.6 LUFS,
+  LRA 4.8, peak −4.0 dBFS; frame every 3 s + full-size crop checked (crisp). 1st try crashed in Chrome at ~frame 3,900
+  (transient; those frames render fine alone) — the retry went through. 720p tests deleted. Awaiting user review.
+
+### v2 ROUND 3 — NEON TOO BUSY (user, 2026-11-17 night) — DONE 2026-11-18
+User feedback on the round-2 render (screenshots: the HQ wall-screen bezel top edge with a fat purple spark; a cyan bezel corner
+with a thick white bar running down it):
+- "At a time there should be only ONE, and it should be slow and smooth. As of now it looks like everything is moving."
+- "The neon thing should not be a big pipe, it should be a DOT like a shooting star."
+- The HQ screen spark (ss2) is "very big and very fast".
+
+Fix plan (all in `src/ScamV2/lib/neonFx.tsx` + call sites; nothing else changes):
+1. **Calm static tubes.** NeonLine draws the tube only: no breathing, no flicker. Thinner halo (blur ≈ 1 × w, halo width
+   ≈ 2 × w instead of 3.2 ×, opacity ~0.5); core w unchanged, white-hot core thinner. Draw-on when a prop/pop-up appears stays
+   (one-time, it is the "appear" animation).
+2. **Spark = a shooting star, not a pipe.** Small bright head (dot ≈ 1.6 × w, white with a small coloured glow) + a short tail
+   that fades out behind it (5–6 dash segments of falling opacity and width, total tail ≈ 4–6 % of the path). No thick dash.
+3. **Slow + smooth.** One pass of the star takes ~6–9 s along its line (screens/bezels ~9 s, lamps ~6 s), eased in/out, fading in
+   at the start and out at the end of its pass — never a hard loop.
+4. **Only ONE star on screen at a time.** Remove `run` loops and `twin` everywhere. Add a spark director: NeonLine gets an optional
+   `spark?: readonly [start, end]` (absolute voice seconds) and only draws its star inside that window. Each scene/set assigns
+   windows in turn from one list per scene (e.g. `sparkSchedule(sceneStart, sceneEnd, ["lamp", "tv", "window", …])` → one
+   prop at a time, ~7 s pass, ~3–5 s rest in between), so at most one star moves in any frame. Pop-up chips/cards get no
+   running star (their draw-on is enough); the spark goes to the hero prop of the beat (lamp in the opening shot, TV bezel while
+   it shows the money slides, globe ring on the $442 B slide, HQ screen while Trump presents, lever console in the head room).
+5. **Check before render:** a contact sheet every 2 s + a short 720p test of 0:00–0:30 and the HQ stretch (~1:00–1:20) to see
+   the motion, then the 4K render with `node ../tools/render-parts.mjs SCV2-Part1 "Stories/11 howScammersStealYourMoney/mediav2/part01-v2-4K.mp4" --4k --max 400 --force`
+   (from exp_vids/), then ffprobe + ebur128 + frames, delete the 720p test.
+
 ## ✅ STORY 11 FILM COMPLETE (2026-11-13, 14:10)
 - **Final film**: `media/videos/How Scammers Steal Your Money - FULL-4K.mp4` — h264 3840×2160, 30 fps, 1807.80 s video / 1807.87 s AAC audio (30:08), 928 MB, −23.8 LUFS integrated, LRA 4.7 LU, true peak −4.0 dBFS. Built by `renders/join-full.sh` (audio in 3 chunks, edges 0 / 19869 / 39541 / 54236; leftovers deleted).
 - **Whole-film check on the FINAL file**: a frame every 3 s (603 frames, 11 sheets) looked at — no black/broken frames, joins continuous, last 2 s fade to black.
