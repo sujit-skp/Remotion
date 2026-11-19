@@ -14,6 +14,7 @@
 //   --gpu                  prefer the GPU path: frames drawn in Chrome on the GPU (--gl=angle, JPEG frames), encoded with
 //                          NVENC through Remotion's bundled ffmpeg; falls back to the CPU if this machine has no NVENC
 //   --cpu                  force the CPU path (x264)
+//   --cq <n>               (GPU path) NVENC quality, default 18; lower = sharper/bigger (13 for crisp thin neon lines)
 //   --grade "<vf>"         (with --gpu) a colour filter applied by the system ffmpeg on the way to the encoder, e.g. "eq=saturation=1.28"
 //   --list                 show the parts and exit
 //   --keep-parts           keep the pieces, audio and list in parts/ (default: removed after the join; multi-piece
@@ -35,7 +36,7 @@ const opt = (k, d) => {
   return i >= 0 ? args[i + 1] : d;
 };
 const flag = (k) => args.includes(`--${k}`);
-const [comp, outArg] = args.filter((a, i) => !a.startsWith("--") && !args[i - 1]?.match(/^--(vo|max|only|grade)$/));
+const [comp, outArg] = args.filter((a, i) => !a.startsWith("--") && !args[i - 1]?.match(/^--(vo|max|only|grade|cq)$/));
 if (!comp || !outArg) {
   console.log(fs.readFileSync(new URL(import.meta.url), "utf8").split("\n").filter((l) => l.startsWith("//")).map((l) => l.slice(3)).join("\n"));
   process.exit(1);
@@ -107,7 +108,7 @@ const gpuPart = async (i, s, e) => {
   const m = first.match(/^(.*?)(\d+)\.jpeg$/);
   const pattern = path.join(frames, `${m[1]}%0${m[2].length}d.jpeg`);
   const start = String(Number(m[2]));
-  const enc = ["-hide_banner", "-loglevel", "error", "-y", "-c:v", "h264_nvenc", "-preset", "p4", "-rc", "vbr", "-cq", "18", "-b:v", "0", "-pix_fmt", "yuv420p", file(i)];
+  const enc = ["-hide_banner", "-loglevel", "error", "-y", "-c:v", "h264_nvenc", "-preset", "p4", "-rc", "vbr", "-cq", String(opt("cq") ?? 18), "-spatial-aq", "1", "-b:v", "0", "-pix_fmt", "yuv420p", file(i)];
   const grade = opt("grade");
   if (grade) {
     // the system ffmpeg grades, Remotion's ffmpeg encodes on the GPU (raw frames through a pipe, in an AVI wrapper)

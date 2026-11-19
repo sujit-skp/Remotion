@@ -272,8 +272,22 @@ for (const [i, line] of lines.entries()) {
     sections.push({ n: line.sectionNo, title: line.section, start: +(prev ? clock - GAP.section / 2 : 0).toFixed(3) });
   }
   process.stdout.write(`[${i + 1}/${lines.length}] ${line.speaker.padEnd(11)} ${line.text.slice(0, 48)} ... `);
-  const { samples, words } = await render(line);
+  const { samples, words: rawWords } = await render(line);
   const dur = samples.length / SR;
+  // Azure's HD voices sometimes report the last word(s) of a line with zero length or starting after the audio
+  // ends (the words ARE spoken; checked with tools/vo-verify.mjs, Story 10). Spread those words over the time
+  // between the last good word and the end of the line so captions and lip sync stay right.
+  const words = rawWords.map((w) => ({ ...w, end: Math.min(w.end, dur - 0.01) }));
+  let firstBad = words.findIndex((w, k) => w.end - w.start <= 0.001 || w.start >= dur - 0.02 || (k > 0 && w.start < words[k - 1].start));
+  if (firstBad >= 0) {
+    const from = firstBad > 0 ? Math.min(words[firstBad - 1].end, dur - 0.05 * (words.length - firstBad)) : 0;
+    if (firstBad > 0) words[firstBad - 1].end = Math.min(words[firstBad - 1].end, from);
+    const step = Math.max(0.05, (dur - 0.06 - from) / (words.length - firstBad));
+    for (let k = firstBad; k < words.length; k++) {
+      words[k].start = from + (k - firstBad) * step;
+      words[k].end = words[k].start + step * 0.9;
+    }
+  }
   parts.push(samples);
   outLines.push({
     id: i,

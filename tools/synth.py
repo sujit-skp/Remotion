@@ -566,6 +566,38 @@ def s_roar(L):
     return reverb(pan(s, 0), 1.0, 0.2)
 
 
+def s_sneeze(L):
+    """Cartoon sneeze: two rising breathy 'ah' build-ups, then a sharp noisy 'CHOO' falling into 'oo' (Story 10 lion)."""
+    L = L or 1.9
+    out = np.zeros(int(L * SR))
+
+    def voiced(sec, f_a, f_b, formants, breath=0.35):
+        tt = t(sec)
+        u = tt / sec
+        f0 = f_a + (f_b - f_a) * u
+        ph = 2 * np.pi * np.cumsum(f0) / SR
+        src = sum(np.sin(h * ph) / h for h in range(1, 18))
+        v = sum(moving_band(src, [F], 0.5) * g for F, g in formants)
+        v = v / (np.abs(v).max() + 1e-9) + breath * moving_band(shaped_noise(sec, 0.6), [1400], 1.4)
+        return v
+
+    # ah ... ah ... (rising, breathy)
+    for k, (start, sec, f) in enumerate([(0.0, 0.32, 210), (0.42, 0.42, 260)]):
+        a = voiced(sec, f, f * 1.35, [(800, 1.0), (1200, 0.6)], 0.5) * np.sin(np.pi * t(sec) / sec) ** 0.8 * (0.45 + 0.2 * k)
+        i = int(start * SR)
+        out[i : i + len(a)] += a
+    # CH: sharp hiss burst
+    i = int(0.95 * SR)
+    ch = moving_band(shaped_noise(0.14, 0.0), [3800, 2600], 1.2) * env_ad(int(0.14 * SR), 0.004, 0.06) * 1.3
+    out[i : i + len(ch)] += ch
+    # OO: voiced, pitch falling, round vowel
+    j = i + int(0.08 * SR)
+    sec = min(0.55, L - 0.95 - 0.1)
+    oo = voiced(sec, 330, 180, [(350, 1.0), (750, 0.4)], 0.25) * env_ad(int(sec * SR), 0.01, 0.22) * 0.9
+    out[j : j + len(oo)] += oo[: len(out) - j]
+    return reverb(pan(np.tanh(1.4 * out), 0), 0.6, 0.12)
+
+
 def s_siren(L):
     """Alarm siren wailing up and down."""
     L = L or 2.4
@@ -1525,6 +1557,7 @@ SOUNDS = {
     "notify": (s_notify, "07-science-tech", -34.0, "two-note phone notification"),
     "fire": (s_fire, "03-impacts-tension", -30.0, "fire catching: whoomph + crackle (length)"),
     "snore": (s_snore, "02-reactions-comedy", -32.0, "cartoon snore, repeats (length)"),
+    "sneeze": (s_sneeze, "02-reactions-comedy", -24.0, "cartoon sneeze: ah... ah... choo!"),
     "roar": (s_roar, "08-nature-animals", -26.0, "big cartoon roar (length)"),
     "siren": (s_siren, "03-impacts-tension", -32.0, "alarm siren wail (length)"),
     "flies": (s_flies, "08-nature-animals", -36.0, "buzzing flies circling (length)"),
