@@ -1,0 +1,1751 @@
+1
+00:00:00,029 --> 00:00:02,707
+You could lose a night to four words from your boss, and
+
+2
+00:00:02,707 --> 00:00:04,494
+never notice what it costs your brain.
+
+3
+00:00:05,094 --> 00:00:07,181
+What does overthinking actually do?
+
+4
+00:00:07,781 --> 00:00:08,364
+Meet Noah.
+
+5
+00:00:08,781 --> 00:00:12,072
+It's ten forty-seven on a Tuesday night, and his boss just sent
+
+6
+00:00:12,072 --> 00:00:12,822
+him a text.
+
+7
+00:00:12,947 --> 00:00:13,906
+Four words.
+
+8
+00:00:14,156 --> 00:00:15,155
+Can we talk tomorrow?
+
+9
+00:00:15,528 --> 00:00:16,451
+No emoji.
+
+10
+00:00:16,875 --> 00:00:21,336
+No" nothing serious." Just a question mark, sitting there.
+
+11
+00:00:21,936 --> 00:00:23,241
+Noah reads it once.
+
+12
+00:00:23,371 --> 00:00:24,109
+Then again.
+
+13
+00:00:24,631 --> 00:00:26,675
+Then he checks when she was last online.
+
+14
+00:00:27,197 --> 00:00:30,589
+Then he opens his last email to her, the one from Friday,
+
+15
+00:00:30,631 --> 00:00:32,023
+and reads that too.
+
+16
+00:00:32,566 --> 00:00:35,632
+Psychologists have a name for what's starting in his head.
+
+17
+00:00:35,855 --> 00:00:37,855
+Repetitive negative thinking.
+
+18
+00:00:38,255 --> 00:00:40,832
+Going over the past is called rumination.
+
+19
+00:00:41,099 --> 00:00:43,810
+Running through the future is called worry.
+
+20
+00:00:44,166 --> 00:00:46,432
+Most of us just call it overthinking.
+
+21
+00:00:47,032 --> 00:00:51,240
+So tonight, we're going to follow Noah's brain, hour by hour, until
+
+22
+00:00:51,241 --> 00:00:51,907
+the meeting.
+
+23
+00:00:52,116 --> 00:00:57,073
+What overthinking does to his body, his sleep, his decisions and his
+
+24
+00:00:57,074 --> 00:00:57,657
+mood.
+
+25
+00:00:57,907 --> 00:01:01,182
+And what the research says actually breaks the loop.
+
+26
+00:01:01,207 --> 00:01:03,914
+Spoiler: the meeting is not what he thinks.
+
+27
+00:01:04,467 --> 00:01:07,532
+To see where the loop comes from, we have to go inside
+
+28
+00:01:07,532 --> 00:01:08,288
+Noah's head.
+
+29
+00:01:08,857 --> 00:01:13,031
+For a long time, scientists studied the brain by giving people tasks.
+
+30
+00:01:13,379 --> 00:01:14,379
+Solve this.
+
+31
+00:01:14,510 --> 00:01:15,466
+Press that.
+
+32
+00:01:15,640 --> 00:01:17,204
+Then they looked at what lit up.
+
+33
+00:01:17,804 --> 00:01:20,017
+But some brain areas did something odd.
+
+34
+00:01:20,173 --> 00:01:22,152
+They got busier when the task stopped.
+
+35
+00:01:22,534 --> 00:01:28,844
+In 2001, neurologist Marcus Raichle and his team at Washington University in St. Louis described
+
+36
+00:01:28,845 --> 00:01:30,978
+a" default mode" of brain function.
+
+37
+00:01:31,378 --> 00:01:34,221
+Today it's called the default mode network.
+
+38
+00:01:34,601 --> 00:01:37,252
+It's the part of the brain that switches on when you're not
+
+39
+00:01:37,253 --> 00:01:39,122
+busy with the outside world.
+
+40
+00:01:39,340 --> 00:01:40,600
+When you daydream.
+
+41
+00:01:40,774 --> 00:01:41,643
+Remember.
+
+42
+00:01:41,861 --> 00:01:43,381
+Imagine tomorrow.
+
+43
+00:01:43,730 --> 00:01:46,513
+Think about yourself, and about other people.
+
+44
+00:01:47,113 --> 00:01:48,320
+That's not a flaw.
+
+45
+00:01:48,779 --> 00:01:53,112
+It's how you plan, learn from mistakes and understand people.
+
+46
+00:01:53,651 --> 00:01:56,358
+But it also means your brain has an engine that never really
+
+47
+00:01:56,359 --> 00:01:57,026
+idles.
+
+48
+00:01:57,151 --> 00:01:59,568
+And it loves unfinished business.
+
+49
+00:01:59,859 --> 00:02:01,548
+How often does that engine run?
+
+50
+00:02:02,148 --> 00:02:07,925
+In 2010, Harvard psychologists Matthew Killingsworth and Daniel Gilbert built an iPhone app
+
+51
+00:02:07,926 --> 00:02:10,680
+that pinged people at random moments of the day.
+
+52
+00:02:11,238 --> 00:02:14,369
+About two thousand two hundred and fifty adults answered.
+
+53
+00:02:14,456 --> 00:02:18,672
+Nearly forty-seven percent of the time, their minds were somewhere other than
+
+54
+00:02:18,673 --> 00:02:19,933
+what they were doing.
+
+55
+00:02:20,392 --> 00:02:23,479
+And people were less happy while their minds wandered than when they
+
+56
+00:02:23,479 --> 00:02:24,217
+were focused.
+
+57
+00:02:24,217 --> 00:02:27,218
+The title of their paper said it plainly.
+
+58
+00:02:27,436 --> 00:02:30,086
+A wandering mind is an unhappy mind.
+
+59
+00:02:30,682 --> 00:02:33,847
+Here's how much we dislike being alone with our thoughts.
+
+60
+00:02:34,306 --> 00:02:38,516
+In a 2014 study at the University of Virginia, people sat in
+
+61
+00:02:38,516 --> 00:02:42,139
+a bare room for fifteen minutes with nothing to do but think.
+
+62
+00:02:42,349 --> 00:02:45,347
+There was a button that gave them a mild electric shock.
+
+63
+00:02:45,741 --> 00:02:48,613
+They had already felt the shock, and said they would pay money
+
+64
+00:02:48,613 --> 00:02:49,624
+not to feel it again.
+
+65
+00:02:50,224 --> 00:02:52,684
+Twelve of the eighteen men pressed it anyway.
+
+66
+00:02:52,723 --> 00:02:54,492
+So did six of the twenty-four women.
+
+67
+00:02:55,092 --> 00:02:57,874
+Mind-wandering isn't always overthinking.
+
+68
+00:02:57,961 --> 00:03:00,135
+Sometimes it's a happy daydream.
+
+69
+00:03:00,484 --> 00:03:04,570
+But when the wandering mind finds something unfinished, something that might be
+
+70
+00:03:04,571 --> 00:03:06,918
+a threat, it stops wandering.
+
+71
+00:03:07,006 --> 00:03:07,918
+It circles.
+
+72
+00:03:08,518 --> 00:03:11,778
+And tonight, Noah's mind has found four words.
+
+73
+00:03:12,330 --> 00:03:13,829
+Brain, relax.
+
+74
+00:03:14,330 --> 00:03:16,370
+It's probably just a text about the schedule.
+
+75
+00:03:16,464 --> 00:03:17,130
+Probably!
+
+76
+00:03:17,612 --> 00:03:19,908
+Probably is the most dangerous word in the language.
+
+77
+00:03:20,464 --> 00:03:21,686
+What if it's the other thing?
+
+78
+00:03:21,671 --> 00:03:22,629
+What other thing?
+
+79
+00:03:22,710 --> 00:03:23,488
+I don't know yet.
+
+80
+00:03:23,858 --> 00:03:25,932
+Give me ten hours, and I'll find something.
+
+81
+00:03:26,286 --> 00:03:29,068
+At eleven thirty, Noah makes a decision.
+
+82
+00:03:29,372 --> 00:03:31,025
+He's going to stop thinking about it.
+
+83
+00:03:31,519 --> 00:03:33,852
+That's the worst decision he'll make all night.
+
+84
+00:03:34,452 --> 00:03:39,518
+In 1863, the Russian writer Fyodor Dostoevsky put a little challenge in a
+
+85
+00:03:39,519 --> 00:03:40,629
+travel essay.
+
+86
+00:03:40,896 --> 00:03:44,095
+Try not to think of a polar bear, he wrote, and you'll
+
+87
+00:03:44,095 --> 00:03:47,028
+see that the cursed thing comes to mind every minute.
+
+88
+00:03:47,401 --> 00:03:51,835
+More than a hundred years later, an American psychologist named Daniel Wegner
+
+89
+00:03:51,836 --> 00:03:53,009
+decided to test it.
+
+90
+00:03:53,609 --> 00:03:58,586
+In 1987, his volunteers sat alone and said everything that came into their
+
+91
+00:03:58,587 --> 00:04:01,341
+heads, out loud, for five minutes.
+
+92
+00:04:01,698 --> 00:04:04,275
+Their only job was to not think of a white bear.
+
+93
+00:04:04,276 --> 00:04:07,696
+Every time it popped up anyway, they rang a bell.
+
+94
+00:04:08,286 --> 00:04:09,862
+They rang it more than once a minute.
+
+95
+00:04:10,407 --> 00:04:11,883
+Then came the strange part.
+
+96
+00:04:12,155 --> 00:04:14,718
+When those same people were later allowed to think about the bear,
+
+97
+00:04:14,873 --> 00:04:17,281
+they thought about it more than people who had never tried to
+
+98
+00:04:17,281 --> 00:04:18,173
+push it away.
+
+99
+00:04:18,445 --> 00:04:21,140
+Wegner called it an ironic process.
+
+100
+00:04:21,358 --> 00:04:24,227
+To keep a thought out, part of your mind has to keep
+
+101
+00:04:24,228 --> 00:04:26,315
+checking whether the thought is there.
+
+102
+00:04:26,358 --> 00:04:28,705
+And checking for it brings it back.
+
+103
+00:04:29,257 --> 00:04:33,047
+So every time Noah tells himself, don't think about the meeting, a
+
+104
+00:04:33,048 --> 00:04:35,715
+little guard in his head goes, the meeting?
+
+105
+00:04:35,799 --> 00:04:37,257
+Let me just check on the meeting.
+
+106
+00:04:37,822 --> 00:04:39,333
+There's a second hook.
+
+107
+00:04:39,511 --> 00:04:41,066
+Unfinished goals nag.
+
+108
+00:04:41,666 --> 00:04:44,155
+In 2011, psychologists E.
+
+109
+00:04:44,155 --> 00:04:44,332
+J.
+
+110
+00:04:44,333 --> 00:04:49,886
+Masicampo and Roy Baumeister found that unfinished tasks kept popping into people's
+
+111
+00:04:49,887 --> 00:04:53,177
+minds while they tried to do something else, and made them worse
+
+112
+00:04:53,177 --> 00:04:54,199
+at that other thing.
+
+113
+00:04:54,752 --> 00:04:56,732
+But something switched the nagging off.
+
+114
+00:04:56,771 --> 00:04:58,441
+Not finishing the task.
+
+115
+00:04:58,442 --> 00:05:01,431
+Just making a specific plan for when and how to do it.
+
+116
+00:05:01,724 --> 00:05:02,598
+Remember that one.
+
+117
+00:05:03,057 --> 00:05:04,890
+Noah doesn't have a plan.
+
+118
+00:05:05,349 --> 00:05:06,681
+He has a question mark.
+
+119
+00:05:07,224 --> 00:05:09,483
+And there's a third hook, the sneakiest one.
+
+120
+00:05:10,006 --> 00:05:11,485
+Worrying feels useful.
+
+121
+00:05:12,085 --> 00:05:17,373
+Psychologist Adrian Wells, who studies worry, found that many chronic worriers hold
+
+122
+00:05:17,374 --> 00:05:22,172
+beliefs like" worrying helps me cope," or" if I worry, I'll be
+
+123
+00:05:22,173 --> 00:05:25,951
+prepared." So the brain treats worry like work.
+
+124
+00:05:26,342 --> 00:05:30,950
+Psychologist Thomas Borkovec found that worry has a quiet payoff.
+
+125
+00:05:31,124 --> 00:05:32,776
+Worry is mostly words.
+
+126
+00:05:33,168 --> 00:05:37,122
+Talking to yourself in words keeps the scary pictures, and the racing
+
+127
+00:05:37,123 --> 00:05:40,123
+heart that comes with them, a little further away.
+
+128
+00:05:40,441 --> 00:05:44,353
+That small relief rewards the worrying, so it comes back.
+
+129
+00:05:44,398 --> 00:05:48,223
+But the fear underneath never gets looked at properly, so it never
+
+130
+00:05:48,224 --> 00:05:49,093
+gets smaller.
+
+131
+00:05:49,632 --> 00:05:53,257
+Brain, I'm not thinking about the meeting anymore.
+
+132
+00:05:53,194 --> 00:05:53,694
+Great!
+
+133
+00:05:54,079 --> 00:05:54,847
+Me neither.
+
+134
+00:05:55,194 --> 00:05:56,809
+I'm not thinking about it really hard.
+
+135
+00:05:56,812 --> 00:05:59,268
+Then why is the projector showing her face?
+
+136
+00:05:59,274 --> 00:06:00,120
+That's the guard.
+
+137
+00:06:00,582 --> 00:06:02,811
+He's making sure we're not thinking about her face.
+
+138
+00:06:03,273 --> 00:06:04,467
+Very important job.
+
+139
+00:06:04,864 --> 00:06:05,990
+It's twelve forty.
+
+140
+00:06:06,339 --> 00:06:07,154
+Nothing has happened.
+
+141
+00:06:07,754 --> 00:06:09,578
+Noah is lying in a quiet room.
+
+142
+00:06:09,929 --> 00:06:11,754
+And his body is getting ready for a fight.
+
+143
+00:06:12,354 --> 00:06:15,241
+Your stress response doesn't need a real event.
+
+144
+00:06:15,643 --> 00:06:17,331
+A thought about one will do.
+
+145
+00:06:17,931 --> 00:06:23,670
+In 2006, psychologists Jos Brosschot, William Gerin and Julian Thayer gave this a
+
+146
+00:06:23,671 --> 00:06:27,060
+name: the perseverative cognition hypothesis.
+
+147
+00:06:27,489 --> 00:06:28,644
+The idea is simple.
+
+148
+00:06:28,956 --> 00:06:31,355
+A stressful moment lasts a few minutes.
+
+149
+00:06:31,356 --> 00:06:34,733
+But every time you think it over, you switch the stress response
+
+150
+00:06:34,733 --> 00:06:35,444
+back on.
+
+151
+00:06:35,844 --> 00:06:39,667
+Worry and rumination can stretch a short stress into hours.
+
+152
+00:06:40,267 --> 00:06:42,353
+You can see it in blood pressure.
+
+153
+00:06:42,571 --> 00:06:47,615
+In a 2002 study, Laura Glynn, Nicholas Christenfeld and William Gerin found
+
+154
+00:06:47,615 --> 00:06:52,135
+that after emotional tasks, people's blood pressure was slower to come back
+
+155
+00:06:52,136 --> 00:06:55,571
+down, and it went up again when they thought those tasks over.
+
+156
+00:06:56,171 --> 00:07:00,838
+People given a simple distraction, who couldn't ruminate as easily, recovered better.
+
+157
+00:07:01,438 --> 00:07:06,771
+In 2016, a review of dozens of studies on worry and rumination came
+
+158
+00:07:06,771 --> 00:07:08,193
+to the same picture.
+
+159
+00:07:08,194 --> 00:07:12,636
+Overthinking went with higher blood pressure, a faster heart rate, and higher
+
+160
+00:07:12,637 --> 00:07:14,905
+levels of the stress hormone cortisol.
+
+161
+00:07:15,088 --> 00:07:16,870
+One worried night won't hurt you.
+
+162
+00:07:17,001 --> 00:07:18,782
+Your body is built for spikes.
+
+163
+00:07:19,382 --> 00:07:23,294
+What worries researchers is the spikes that never get time to settle.
+
+164
+00:07:23,894 --> 00:07:26,643
+Noah's body thinks the meeting has already started.
+
+165
+00:07:26,936 --> 00:07:30,561
+A meeting with no agenda, no end time, and nobody else in
+
+166
+00:07:30,561 --> 00:07:31,061
+the room.
+
+167
+00:07:31,579 --> 00:07:33,060
+Noah, heart rate's up.
+
+168
+00:07:33,505 --> 00:07:34,023
+Good.
+
+169
+00:07:34,505 --> 00:07:35,949
+We need energy for the meeting.
+
+170
+00:07:35,916 --> 00:07:37,624
+The meeting is in eight hours.
+
+171
+00:07:37,698 --> 00:07:39,290
+Then we have eight hours to get ready.
+
+172
+00:07:39,735 --> 00:07:40,513
+Pump harder!
+
+173
+00:07:40,487 --> 00:07:41,237
+Ready for what?
+
+174
+00:07:42,445 --> 00:07:43,943
+I'm lying under a blanket.
+
+175
+00:07:44,040 --> 00:07:44,770
+Exactly.
+
+176
+00:07:45,040 --> 00:07:46,731
+The blanket won't see us coming.
+
+177
+00:07:47,007 --> 00:07:48,528
+One fifty-five AM.
+
+178
+00:07:48,616 --> 00:07:50,136
+Noah checks the time.
+
+179
+00:07:50,223 --> 00:07:52,919
+Then he works out how much sleep he'll get if he falls
+
+180
+00:07:52,920 --> 00:07:54,268
+asleep right now.
+
+181
+00:07:54,728 --> 00:07:56,770
+Every overthinker knows this math.
+
+182
+00:07:56,852 --> 00:07:58,186
+It's never good news.
+
+183
+00:07:58,786 --> 00:08:04,608
+In 2002, psychologist Allison Harvey described a loop that keeps insomnia going.
+
+184
+00:08:04,786 --> 00:08:06,608
+It starts with worry in bed.
+
+185
+00:08:06,964 --> 00:08:08,830
+Worry raises arousal.
+
+186
+00:08:08,919 --> 00:08:12,919
+Then the worried brain starts watching itself for signs that sleep isn't
+
+187
+00:08:12,919 --> 00:08:13,452
+coming.
+
+188
+00:08:13,802 --> 00:08:15,149
+You check the clock.
+
+189
+00:08:15,150 --> 00:08:16,236
+You notice your heartbeat.
+
+190
+00:08:16,237 --> 00:08:18,585
+You notice you're still awake.
+
+191
+00:08:18,976 --> 00:08:22,019
+And every check gives you something new to worry about.
+
+192
+00:08:22,563 --> 00:08:27,184
+People with insomnia often describe their minds at bedtime as busy and
+
+193
+00:08:27,185 --> 00:08:28,607
+hard to control.
+
+194
+00:08:28,830 --> 00:08:31,985
+And the worry moves on from the first problem to a new
+
+195
+00:08:31,985 --> 00:08:32,873
+one.
+
+196
+00:08:32,874 --> 00:08:34,918
+The worry about not sleeping.
+
+197
+00:08:35,427 --> 00:08:39,156
+Here's a result for anyone who lies awake running through tomorrow.
+
+198
+00:08:39,194 --> 00:08:44,048
+In 2018, a team led by Michael Scullin at Baylor University brought fifty-seven
+
+199
+00:08:44,049 --> 00:08:45,523
+young adults into a sleep lab.
+
+200
+00:08:46,123 --> 00:08:49,644
+Before lights out, half of them spent five minutes writing a to-do
+
+201
+00:08:49,645 --> 00:08:51,123
+list for the next few days.
+
+202
+00:08:51,645 --> 00:08:54,471
+The other half wrote about tasks they had already finished.
+
+203
+00:08:54,875 --> 00:08:57,186
+The to-do writers fell asleep faster.
+
+204
+00:08:57,407 --> 00:09:01,052
+And the more specific their lists, the faster they fell asleep.
+
+205
+00:09:01,652 --> 00:09:05,068
+It's one small study of healthy young sleepers, so it's not a
+
+206
+00:09:05,068 --> 00:09:05,901
+cure.
+
+207
+00:09:05,943 --> 00:09:07,901
+But it fits what Masicampo found.
+
+208
+00:09:08,152 --> 00:09:11,025
+Writing the plan down seems to tell your brain it can stop
+
+209
+00:09:11,026 --> 00:09:11,651
+holding it.
+
+210
+00:09:12,251 --> 00:09:14,585
+Noah, of course, doesn't write a list.
+
+211
+00:09:14,793 --> 00:09:17,918
+He writes three versions of a resignation letter in his head.
+
+212
+00:09:18,323 --> 00:09:21,321
+Brain, it's two in the morning.
+
+213
+00:09:21,614 --> 00:09:22,404
+Please.
+
+214
+00:09:22,781 --> 00:09:23,947
+Let us sleep.
+
+215
+00:09:23,916 --> 00:09:24,531
+Sure!
+
+216
+00:09:24,724 --> 00:09:26,300
+I'll just switch off this one thought.
+
+217
+00:09:26,955 --> 00:09:27,722
+And this one.
+
+218
+00:09:28,378 --> 00:09:29,108
+And this one.
+
+219
+00:09:29,215 --> 00:09:32,840
+Why is there a new one every time you switch one off?
+
+220
+00:09:32,740 --> 00:09:33,432
+Teamwork!
+
+221
+00:09:33,851 --> 00:09:36,371
+At three ten, Noah decides to get ahead of it.
+
+222
+00:09:36,590 --> 00:09:38,632
+He'll plan exactly what to say.
+
+223
+00:09:38,807 --> 00:09:40,503
+Every version of the meeting.
+
+224
+00:09:40,720 --> 00:09:41,763
+Every answer.
+
+225
+00:09:42,344 --> 00:09:45,552
+If he thinks it through enough, he'll find the perfect answer.
+
+226
+00:09:45,844 --> 00:09:48,094
+That's the promise overthinking makes.
+
+227
+00:09:48,344 --> 00:09:49,136
+Let's check it.
+
+228
+00:09:49,736 --> 00:09:56,580
+In 1991, psychologists Timothy Wilson and Jonathan Schooler gave students five strawberry jams
+
+229
+00:09:56,580 --> 00:09:57,158
+to taste.
+
+230
+00:09:57,158 --> 00:10:01,490
+The jams came from a Consumer Reports ranking, picked from near the
+
+231
+00:10:01,491 --> 00:10:03,222
+top to near the bottom.
+
+232
+00:10:03,418 --> 00:10:05,635
+Some students just tasted and rated them.
+
+233
+00:10:05,766 --> 00:10:08,766
+Others first wrote down why they liked or disliked each one.
+
+234
+00:10:09,366 --> 00:10:12,820
+The students who simply tasted came closer to the experts' ranking.
+
+235
+00:10:12,860 --> 00:10:15,657
+The ones who analysed their reasons drifted away from it.
+
+236
+00:10:16,257 --> 00:10:19,991
+Two years later, Wilson and his colleagues let people choose a poster
+
+237
+00:10:19,991 --> 00:10:20,968
+to take home.
+
+238
+00:10:21,191 --> 00:10:24,967
+The ones who first listed their reasons chose differently, and about three
+
+239
+00:10:24,967 --> 00:10:27,678
+weeks later, they were less happy with what they'd picked.
+
+240
+00:10:28,278 --> 00:10:31,930
+Their explanation: when you list reasons, you grab the ones that are
+
+241
+00:10:31,931 --> 00:10:33,322
+easy to put into words.
+
+242
+00:10:33,539 --> 00:10:36,104
+They're not always the ones that really matter to you.
+
+243
+00:10:36,423 --> 00:10:39,577
+Overthinking can also break skills you already have.
+
+244
+00:10:39,711 --> 00:10:45,001
+Psychologists Sian Beilock and Thomas Carr trained students at golf putting until
+
+245
+00:10:45,001 --> 00:10:45,934
+they were good at it.
+
+246
+00:10:46,156 --> 00:10:48,111
+Then they added pressure.
+
+247
+00:10:48,711 --> 00:10:53,363
+Under pressure, people start watching and steering a skill step by step,
+
+248
+00:10:53,451 --> 00:10:55,711
+a skill that runs best on autopilot.
+
+249
+00:10:56,016 --> 00:10:58,102
+That's their explanation for choking.
+
+250
+00:10:58,612 --> 00:11:01,778
+The students who had practised in front of a video camera, already
+
+251
+00:11:01,778 --> 00:11:03,945
+used to being watched, didn't choke.
+
+252
+00:11:04,545 --> 00:11:07,167
+Then there's the hunt for the perfect choice.
+
+253
+00:11:07,388 --> 00:11:13,610
+In 2006, Sheena Iyengar, Rachel Wells and Barry Schwartz followed college seniors looking
+
+254
+00:11:13,611 --> 00:11:14,810
+for their first jobs.
+
+255
+00:11:15,247 --> 00:11:18,546
+The ones who always try to find the very best option, called
+
+256
+00:11:18,547 --> 00:11:23,128
+maximizers, landed jobs with starting salaries about twenty percent higher.
+
+257
+00:11:23,728 --> 00:11:25,292
+And they felt worse about it.
+
+258
+00:11:25,554 --> 00:11:29,162
+Less satisfied, both during the search and after it.
+
+259
+00:11:29,762 --> 00:11:34,892
+And when overthinking turns into brooding, problem solving itself gets worse.
+
+260
+00:11:35,371 --> 00:11:41,499
+In 1995, Sonja Lyubomirsky and Susan Nolen-Hoeksema asked people in a low mood
+
+261
+00:11:41,500 --> 00:11:44,718
+to either ruminate for a few minutes, or distract themselves.
+
+262
+00:11:45,318 --> 00:11:48,541
+Then everyone tried to solve everyday problems with other people.
+
+263
+00:11:48,580 --> 00:11:50,832
+The ruminators came up with worse solutions.
+
+264
+00:11:50,949 --> 00:11:53,783
+The distracted group did about as well as people who weren't low
+
+265
+00:11:53,784 --> 00:11:54,365
+at all.
+
+266
+00:11:54,598 --> 00:11:58,806
+So Noah's three AM masterplan, with all its branches, is probably not
+
+267
+00:11:58,806 --> 00:11:59,889
+his best work.
+
+268
+00:12:00,223 --> 00:12:03,514
+Brain, what if she says the project is late?
+
+269
+00:12:03,509 --> 00:12:05,149
+Then you say the project is early.
+
+270
+00:12:05,389 --> 00:12:06,549
+In a different time zone.
+
+271
+00:12:06,690 --> 00:12:07,647
+That's not a thing.
+
+272
+00:12:07,703 --> 00:12:09,263
+It's a thing at three in the morning.
+
+273
+00:12:09,555 --> 00:12:11,033
+Four twenty AM.
+
+274
+00:12:11,164 --> 00:12:12,424
+The thoughts are changing.
+
+275
+00:12:12,684 --> 00:12:14,598
+They're not about the meeting anymore.
+
+276
+00:12:14,642 --> 00:12:15,598
+They're about Noah.
+
+277
+00:12:16,198 --> 00:12:18,067
+Why does this always happen to me?
+
+278
+00:12:18,242 --> 00:12:20,719
+Why can't I just relax like everyone else?
+
+279
+00:12:21,285 --> 00:12:22,459
+Notice the word.
+
+280
+00:12:22,894 --> 00:12:23,502
+Why.
+
+281
+00:12:24,102 --> 00:12:28,144
+The scientist who did more than anyone to understand this was Susan
+
+282
+00:12:28,145 --> 00:12:33,477
+Nolen-Hoeksema, a psychologist who worked at Stanford, Michigan, and later Yale.
+
+283
+00:12:33,851 --> 00:12:37,634
+She described rumination as going over and over how you feel, and
+
+284
+00:12:37,634 --> 00:12:41,807
+why, and what it means, without moving to do something about it.
+
+285
+00:12:42,219 --> 00:12:46,491
+And in 1989, an earthquake gave her an experiment nobody would ever plan.
+
+286
+00:12:47,091 --> 00:12:50,869
+Two weeks before the Loma Prieta earthquake shook the San Francisco Bay
+
+287
+00:12:50,869 --> 00:12:54,557
+Area, she and Jannay Morrow had happened to measure the moods and
+
+288
+00:12:54,558 --> 00:12:57,891
+coping styles of one hundred and thirty-seven Stanford students.
+
+289
+00:12:58,491 --> 00:13:00,621
+After the quake, they followed them up.
+
+290
+00:13:01,143 --> 00:13:05,317
+Ten days later, and again seven weeks later, the students who already
+
+291
+00:13:05,317 --> 00:13:09,750
+tended to ruminate had more depression and stress symptoms, even after their
+
+292
+00:13:09,751 --> 00:13:11,969
+earlier levels were taken into account.
+
+293
+00:13:12,221 --> 00:13:15,525
+Her later research found that rumination predicted who would go on to
+
+294
+00:13:15,525 --> 00:13:19,481
+develop depression, not just how long a low mood would last.
+
+295
+00:13:20,058 --> 00:13:22,769
+But not all thinking about your feelings is harmful.
+
+296
+00:13:23,125 --> 00:13:26,769
+In 2003, her team split rumination into two kinds.
+
+297
+00:13:26,858 --> 00:13:29,613
+Brooding is the passive, judging kind.
+
+298
+00:13:29,925 --> 00:13:31,256
+Why am I like this?
+
+299
+00:13:31,658 --> 00:13:34,945
+Reflection is the curious, problem-solving kind.
+
+300
+00:13:35,346 --> 00:13:37,747
+What's going on, and what can I do?
+
+301
+00:13:38,247 --> 00:13:41,202
+Over time, brooding went with more depression.
+
+302
+00:13:41,508 --> 00:13:42,594
+Reflection didn't.
+
+303
+00:13:43,194 --> 00:13:45,682
+Brain scans fit the same picture.
+
+304
+00:13:45,682 --> 00:13:50,659
+A 2015 review by Paul Hamilton, Ian Gotlib and their colleagues found
+
+305
+00:13:50,660 --> 00:13:55,104
+that in depression, the default mode network, our idle engine from the
+
+306
+00:13:55,104 --> 00:13:59,193
+start, is more tightly linked to a small region behind the forehead
+
+307
+00:13:59,193 --> 00:14:04,748
+called the subgenual prefrontal cortex, an area tied to sad mood.
+
+308
+00:14:05,307 --> 00:14:08,610
+And the tighter that link, the more people tended to ruminate.
+
+309
+00:14:09,133 --> 00:14:12,306
+It's as if the brain's engine for thinking about yourself gets hooked
+
+310
+00:14:12,307 --> 00:14:15,132
+up to a sad feeling, and keeps turning.
+
+311
+00:14:15,687 --> 00:14:18,229
+One bad night doesn't make anyone depressed.
+
+312
+00:14:18,478 --> 00:14:20,729
+Noah is just tired and worried.
+
+313
+00:14:20,812 --> 00:14:25,060
+But researchers treat brooding, as a long-term habit, as a risk factor
+
+314
+00:14:25,061 --> 00:14:25,978
+for depression.
+
+315
+00:14:26,508 --> 00:14:29,173
+If nights like this are most of your nights, or you've felt
+
+316
+00:14:29,174 --> 00:14:32,466
+low for weeks, talk to a doctor or a therapist.
+
+317
+00:14:32,550 --> 00:14:33,842
+That's not overthinking.
+
+318
+00:14:33,967 --> 00:14:35,174
+That's a good decision.
+
+319
+00:14:35,532 --> 00:14:37,184
+Noah, why are we like this?
+
+320
+00:14:37,223 --> 00:14:39,389
+Brain, that's a why question.
+
+321
+00:14:39,473 --> 00:14:40,638
+Those are the bad ones.
+
+322
+00:14:40,719 --> 00:14:41,103
+Fine.
+
+323
+00:14:41,681 --> 00:14:42,758
+How are we like this?
+
+324
+00:14:42,876 --> 00:14:43,542
+Better.
+
+325
+00:14:44,251 --> 00:14:45,750
+Now ask what we can do about it.
+
+326
+00:14:46,232 --> 00:14:47,357
+Five thirty AM.
+
+327
+00:14:47,565 --> 00:14:48,646
+The birds start.
+
+328
+00:14:48,647 --> 00:14:51,190
+And Noah finally tries something different.
+
+329
+00:14:51,273 --> 00:14:53,690
+Here's what the research says actually helps.
+
+330
+00:14:54,281 --> 00:14:55,081
+Tool one.
+
+331
+00:14:55,201 --> 00:14:56,561
+Switch from why to how.
+
+332
+00:14:57,161 --> 00:15:01,738
+British psychologist Ed Watkins has found that rumination usually runs in an
+
+333
+00:15:01,739 --> 00:15:03,071
+abstract mode.
+
+334
+00:15:03,428 --> 00:15:04,494
+Why did this happen?
+
+335
+00:15:04,983 --> 00:15:06,315
+What does it say about me?
+
+336
+00:15:06,915 --> 00:15:11,803
+Concrete thinking asks what exactly happened, step by step, and what you
+
+337
+00:15:11,804 --> 00:15:12,691
+can do next.
+
+338
+00:15:12,976 --> 00:15:17,628
+In experiments, concrete thinking made upsetting events sting less.
+
+339
+00:15:17,889 --> 00:15:22,628
+And Watkins has tested concreteness training as a self-help treatment for depression.
+
+340
+00:15:23,103 --> 00:15:26,486
+For Noah, why does she hate me becomes: what did she actually
+
+341
+00:15:26,486 --> 00:15:26,871
+write?
+
+342
+00:15:27,333 --> 00:15:28,141
+Four words.
+
+343
+00:15:28,449 --> 00:15:29,487
+What will I do?
+
+344
+00:15:29,756 --> 00:15:31,371
+Go in at nine, and listen.
+
+345
+00:15:31,971 --> 00:15:32,771
+Tool two.
+
+346
+00:15:33,131 --> 00:15:34,570
+Give the worry an appointment.
+
+347
+00:15:35,170 --> 00:15:41,036
+In 1983, Thomas Borkovec and his colleagues asked self-described worriers to save their
+
+348
+00:15:41,037 --> 00:15:45,524
+worries for one thirty-minute worry period a day, at the same time
+
+349
+00:15:45,570 --> 00:15:47,258
+and in the same place.
+
+350
+00:15:47,437 --> 00:15:50,192
+When a worry came up at other times, they put it off
+
+351
+00:15:50,192 --> 00:15:50,947
+until then.
+
+352
+00:15:51,320 --> 00:15:54,711
+After four weeks, their daily worrying had gone down.
+
+353
+00:15:55,103 --> 00:15:59,711
+Later studies are mixed, especially for people with anxiety disorders, so treat
+
+354
+00:15:59,711 --> 00:16:02,059
+it as an experiment, not a promise.
+
+355
+00:16:02,659 --> 00:16:03,539
+Tool three.
+
+356
+00:16:03,619 --> 00:16:05,579
+Write it down, and make it specific.
+
+357
+00:16:06,179 --> 00:16:10,400
+You've already met Masicampo's specific plans and Scullin's to-do lists.
+
+358
+00:16:10,668 --> 00:16:11,868
+Here's one more.
+
+359
+00:16:12,001 --> 00:16:17,690
+In 2011, Gerardo Ramirez and Sian Beilock asked students to spend ten minutes
+
+360
+00:16:17,690 --> 00:16:21,111
+writing about their worries, right before an important exam.
+
+361
+00:16:21,711 --> 00:16:25,450
+The most anxious students who wrote did better than anxious students who
+
+362
+00:16:25,451 --> 00:16:25,929
+didn't.
+
+363
+00:16:26,364 --> 00:16:29,320
+Putting the worry on paper seems to free up the mind for
+
+364
+00:16:29,320 --> 00:16:30,406
+the job in front of it.
+
+365
+00:16:30,780 --> 00:16:31,700
+Tool four.
+
+366
+00:16:31,780 --> 00:16:33,619
+Get absorbed in something else.
+
+367
+00:16:34,219 --> 00:16:36,085
+Not to push the thought away.
+
+368
+00:16:36,307 --> 00:16:37,683
+Remember the white bear.
+
+369
+00:16:37,996 --> 00:16:40,574
+But to give your mind something better to hold.
+
+370
+00:16:41,063 --> 00:16:46,973
+In Nolen-Hoeksema's experiments, rumination deepened a low mood, and distraction lifted it.
+
+371
+00:16:47,573 --> 00:16:48,653
+Tool five.
+
+372
+00:16:48,733 --> 00:16:49,813
+Go outside.
+
+373
+00:16:50,413 --> 00:16:55,657
+In 2015, Gregory Bratman and his colleagues at Stanford sent thirty-eight adults on
+
+374
+00:16:55,657 --> 00:16:57,168
+a ninety-minute walk.
+
+375
+00:16:57,302 --> 00:16:59,924
+Half walked through green parkland with oak trees.
+
+376
+00:17:00,234 --> 00:17:02,501
+The other half walked along a busy road.
+
+377
+00:17:02,841 --> 00:17:07,840
+Only the nature walkers reported less rumination afterwards, and in brain scans,
+
+378
+00:17:08,015 --> 00:17:12,319
+activity in that same subgenual prefrontal cortex went down.
+
+379
+00:17:12,919 --> 00:17:14,210
+It's one small study.
+
+380
+00:17:14,544 --> 00:17:15,625
+But a walk is cheap.
+
+381
+00:17:16,225 --> 00:17:17,905
+Tool six, for the long run.
+
+382
+00:17:18,264 --> 00:17:19,425
+Train your attention.
+
+383
+00:17:19,959 --> 00:17:24,847
+Mindfulness-based cognitive therapy teaches people to notice a thought as a thought,
+
+384
+00:17:24,937 --> 00:17:27,026
+and let it pass without following it.
+
+385
+00:17:27,559 --> 00:17:31,825
+In a 2000 trial led by John Teasdale, an eight-week course cut
+
+386
+00:17:31,826 --> 00:17:34,536
+the risk of relapse for people who had been depressed three or
+
+387
+00:17:34,537 --> 00:17:35,424
+more times.
+
+388
+00:17:35,775 --> 00:17:37,483
+Notice what's missing from the list.
+
+389
+00:17:37,733 --> 00:17:38,982
+Thinking harder.
+
+390
+00:17:39,483 --> 00:17:42,482
+None of these tools ask you to finally solve the thought by
+
+391
+00:17:42,483 --> 00:17:44,398
+thinking it over one more time.
+
+392
+00:17:44,683 --> 00:17:45,974
+Brain, I wrote it down.
+
+393
+00:17:46,099 --> 00:17:46,932
+Nine o'clock.
+
+394
+00:17:47,640 --> 00:17:48,223
+Go in.
+
+395
+00:17:48,807 --> 00:17:49,433
+Listen.
+
+396
+00:17:50,099 --> 00:17:51,224
+Ask questions.
+
+397
+00:17:51,206 --> 00:17:51,860
+And then?
+
+398
+00:17:51,936 --> 00:17:53,376
+And then we find out.
+
+399
+00:17:53,816 --> 00:17:54,536
+Not now.
+
+400
+00:17:54,614 --> 00:17:55,114
+Oh.
+
+401
+00:17:55,653 --> 00:17:57,343
+So can I have the rest of the night off?
+
+402
+00:17:57,423 --> 00:17:58,506
+What's left of it.
+
+403
+00:17:59,381 --> 00:18:00,047
+Go.
+
+404
+00:18:00,516 --> 00:18:01,408
+Nine AM.
+
+405
+00:18:01,720 --> 00:18:03,544
+Noah knocks on his boss's door.
+
+406
+00:18:03,699 --> 00:18:04,592
+Dana looks up.
+
+407
+00:18:05,170 --> 00:18:07,745
+She wants to know if he'll lead the big client presentation next
+
+408
+00:18:07,746 --> 00:18:08,323
+month.
+
+409
+00:18:08,592 --> 00:18:11,631
+Her colleague is going on leave, and she thought of him first.
+
+410
+00:18:12,231 --> 00:18:14,523
+Every disaster he rehearsed last night.
+
+411
+00:18:14,690 --> 00:18:15,731
+None of them happened.
+
+412
+00:18:16,147 --> 00:18:18,547
+That isn't just a happy ending for a cartoon.
+
+413
+00:18:18,679 --> 00:18:23,969
+In a 2020 study, psychologists Lucas LaFreniere and Michelle Newman asked twenty-nine
+
+414
+00:18:23,969 --> 00:18:28,012
+people with generalized anxiety disorder to write down their worries for ten
+
+415
+00:18:28,012 --> 00:18:30,812
+days, and then to check what actually happened.
+
+416
+00:18:31,412 --> 00:18:34,479
+More than ninety-one percent of their worries did not come true.
+
+417
+00:18:34,713 --> 00:18:36,383
+For many of them, none did.
+
+418
+00:18:36,983 --> 00:18:40,635
+And the people whose worries proved wrong more often got more out
+
+419
+00:18:40,636 --> 00:18:41,505
+of their treatment.
+
+420
+00:18:42,018 --> 00:18:44,949
+So what does overthinking actually do to your brain?
+
+421
+00:18:45,334 --> 00:18:48,463
+It takes an engine built for planning and memory, and points it
+
+422
+00:18:48,463 --> 00:18:49,071
+at a loop.
+
+423
+00:18:49,637 --> 00:18:53,246
+It keeps your stress response running long after the moment has passed.
+
+424
+00:18:53,247 --> 00:18:56,160
+It turns bedtime into a night shift.
+
+425
+00:18:56,552 --> 00:19:00,290
+It makes your choices worse, while feeling like hard work.
+
+426
+00:19:00,334 --> 00:19:03,333
+And as a habit, brooding is linked to depression.
+
+427
+00:19:03,933 --> 00:19:05,683
+But thinking isn't the enemy.
+
+428
+00:19:06,016 --> 00:19:11,058
+Reflection, the curious, concrete kind that ends in a next step, is
+
+429
+00:19:11,058 --> 00:19:12,140
+how people learn.
+
+430
+00:19:12,516 --> 00:19:16,515
+The trick is to notice when you've stopped solving and started circling.
+
+431
+00:19:17,115 --> 00:19:19,990
+So the next time it's late, and four words are keeping you
+
+432
+00:19:19,990 --> 00:19:22,406
+awake, try four words of your own.
+
+433
+00:19:22,865 --> 00:19:23,782
+What can I do?
+
+434
+00:19:24,382 --> 00:19:27,715
+And if the answer is nothing, not tonight, then the meeting in
+
+435
+00:19:27,716 --> 00:19:28,590
+your head can wait.
+
+436
+00:19:28,966 --> 00:19:31,298
+It's almost always worse than the real one.
+
+437
+00:19:31,531 --> 00:19:35,299
+If this helped, subscribe for more real science and ridiculous drawings.
+
+438
+00:19:35,570 --> 00:19:36,608
+And maybe go to bed.

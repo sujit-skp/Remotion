@@ -11,6 +11,16 @@ import { FranceCheck, FranceFilm } from "./stories/france/film";
 import { FILM_SECONDS as FR_SECONDS } from "./stories/france/kit";
 import { FrThumb1, FrThumb2, FrThumb3, FrThumb4, FrThumb5, FrThumb6, FrThumb7, FrTh1, FrTh2, FrTh3, FrTh4 } from "./stories/france/thumbs";
 import { FrPost1, FrPost2, FrPost3, FrPost4 } from "./stories/france/community";
+import * as IlPrev from "./stories/israel/preview";
+import { IlPost1, IlPost2, IlPost3, IlPost4 } from "./stories/israel/community";
+import { IlTh1, IlTh2, IlTh3, IlTh4 } from "./stories/israel/thumbs";
+import { IsraelCheck, IsraelFilm } from "./stories/israel/film";
+import { FILM_SECONDS as IL_SECONDS } from "./stories/israel/kit";
+import * as InPrev from "./stories/india/preview";
+import { InPost1, InPost2, InPost3, InPost4 } from "./stories/india/community";
+import { InTh1, InTh2, InTh3, InTh4 } from "./stories/india/thumbs";
+import { IndiaCheck, IndiaFilm } from "./stories/india/film";
+import { FILM_SECONDS as IN_SECONDS } from "./stories/india/kit";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -54,6 +64,35 @@ export const RemotionRoot: React.FC = () => (
     ))}
     {[FrPost1, FrPost2, FrPost3, FrPost4].map((T, i) => (
       <Composition key={`frp${i}`} id={`FR-Post${i + 1}`} component={T} durationInFrames={30} fps={30} width={1080} height={1080} />
+    ))}
+    {/* 03 Israel — the film (render in parts with tools/render-parts.mjs) */}
+    <Composition id="IL-Film" component={IsraelFilm} durationInFrames={Math.round(IL_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="IL-Check" component={IsraelCheck} durationInFrames={Math.round(IL_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    {/* 03 Israel — look sheets */}
+    <Composition id="IL-CastA" component={IlPrev.IsraelCastA} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="IL-CastB" component={IlPrev.IsraelCastB} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="IL-CastClose" component={IlPrev.IsraelCastClose} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ i: 0 }} />
+    {[IlTh1, IlTh2, IlTh3, IlTh4].map((T, i) => (
+      <Composition key={`ilth${i}`} id={`IL-Th${i + 1}`} component={T} durationInFrames={30} fps={30} width={1920} height={1080} />
+    ))}
+    {[IlPost1, IlPost2, IlPost3, IlPost4].map((T, i) => (
+      <Composition key={`ilp${i}`} id={`IL-Post${i + 1}`} component={T} durationInFrames={30} fps={30} width={1080} height={1080} />
+    ))}
+    <Composition id="IL-Sets" component={IlPrev.IsraelSets} durationInFrames={IlPrev.SET_SHEET.length} fps={30} width={1920} height={1080} />
+    {/* 04 India — the film (render in parts with tools/render-parts.mjs) */}
+    <Composition id="IN-Film" component={IndiaFilm} durationInFrames={Math.round(IN_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="IN-Check" component={IndiaCheck} durationInFrames={Math.round(IN_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    {/* 04 India — look sheets */}
+    <Composition id="IN-CastA" component={InPrev.IndiaCastA} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="IN-CastB" component={InPrev.IndiaCastB} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="IN-CastC" component={InPrev.IndiaCastC} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="IN-CastClose" component={InPrev.IndiaCastClose} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ i: 0 }} />
+    <Composition id="IN-Sets" component={InPrev.IndiaSets} durationInFrames={InPrev.SET_SHEET.length} fps={30} width={1920} height={1080} />
+    {[InTh1, InTh2, InTh3, InTh4].map((T, i) => (
+      <Composition key={`inth${i}`} id={`IN-Th${i + 1}`} component={T} durationInFrames={30} fps={30} width={1920} height={1080} />
+    ))}
+    {[InPost1, InPost2, InPost3, InPost4].map((T, i) => (
+      <Composition key={`inp${i}`} id={`IN-Post${i + 1}`} component={T} durationInFrames={30} fps={30} width={1080} height={1080} />
     ))}
     <Composition id="RU-Sheet" component={RuPrev.PrevSheet} durationInFrames={1} fps={30} width={1920} height={2160} />
   </>

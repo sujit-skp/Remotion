@@ -16,6 +16,8 @@ export type SfxName =
   | "aura-hum-synth" | "aura-hum-synth1" | "aura-hum-synth2" | "boom-synth" | "boom-synth1" | "boom-synth2" | "boom-synth3" | "churn-synth" | "churn-synth1" | "churn-synth2" | "divine-hit-synth" | "divine-hit-synth1" | "divine-hit-synth2" | "gong-synth" | "gong-synth1" | "heartbeat-synth" | "heartbeat-synth1" | "heartbeat-synth2" | "heavenly-shimmer-synth" | "heavenly-shimmer-synth1" | "heavenly-shimmer-synth2" | "heavenly-shimmer-synth3" | "heavenly-shimmer-synth4" | "heavenly-shimmer-synth5" | "hiss-synth" | "hiss-synth1" | "hiss-synth2" | "poison-smoke-synth" | "poison-smoke-synth1" | "poison-smoke-synth2" | "riser-synth" | "riser-synth1" | "rumble-low" | "rumble-low1" | "rumble-low2" | "sea-waves-synth" | "sea-waves-synth1" | "shankh-synth" | "shankh-synth1" | "singing-bowl" | "singing-bowl1" | "singing-bowl2" | "sparkle-twinkle" | "sparkle-twinkle1" | "sparkle-twinkle2" | "stone-grind-synth" | "stone-grind-synth1" | "stone-grind-synth2" | "temple-bell" | "temple-bell1" | "temple-bell2" | "temple-bell3" | "war-drums-synth" | "war-drums-synth1" | "wind-synth" | "wind-synth1" | "wind-synth2"
   // generated with tools/synth.py
   | "phone-buzz" | "notification" | "notification1"
+  // Story 12 desk-bell family (tools/synth.py ding --name deskbell, matched to ding)
+  | "deskbell" | "deskbell1" | "deskbell2"
   | "bell-synth" | "bowl-synth" | "sparkle-synth" | "thud-synth" | "rumble-synth"
   | "fire-synth" | "snore-synth" | "sneeze-synth" | "sneeze-synth1" | "sneeze-synth2" | "roar-synth" | "roar-synth1" | "siren-synth" | "flies-synth"
   // farm / animal sounds (tools/synth.py, shared with CucuAdventures)

@@ -10,6 +10,7 @@
 //   --720                  --scale=0.6667 --crf=23 (quick test render)
 //   --only 2,5             re-render just these parts (after a fix), then re-join
 //   --force                re-render every part even if it exists
+//   --no-join              (with --only) never join, even when this was the last missing part (join later, audio in chunks)
 //   (default)              picks the render path for this machine: GPU when NVENC works (NVIDIA GPU), else CPU (x264)
 //   --gpu                  prefer the GPU path: frames drawn in Chrome on the GPU (--gl=angle, JPEG frames), encoded with
 //                          NVENC through Remotion's bundled ffmpeg; falls back to the CPU if this machine has no NVENC
@@ -149,7 +150,9 @@ for (const [i, [s, e]] of parts.entries()) {
   else run(["remotion", "render", comp, file(i), `--frames=${s}-${e}`, "--muted", ...quality, ...extra]);
 }
 const missing = parts.map((_, i) => i).filter((i) => !fs.existsSync(file(i)));
-if (missing.length) {
+// --no-join (with --only): stop after the part previews even when every part exists — for long films whose full audio
+// must be rendered in chunks by a separate join script (one 45-min audio render swaps on an 8 GB machine)
+if (missing.length || (only && flag("no-join"))) {
   if (only) {
     console.log(`\nPart(s) ${only.map((n) => n + 1).join(", ")} rendered in parts/!`);
     for (const i of only) {

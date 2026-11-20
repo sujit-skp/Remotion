@@ -1,0 +1,112 @@
+// Chapter 20 — The door (41:06–43:13): the answer in three parts (the map, the mixing, the sea door and 1947), back to
+// the Khyber, India today, and the tease for 05 USA.
+import type { Shot } from "../../../kit/film";
+import { PL, SU, wt, zLat } from "../shotkit";
+
+const HIMALAYA: [number, number][] = [[73.5, 35.6], [76.5, 34.6], [79.5, 31.4], [82.5, 29.4], [85.5, 28.2], [88.5, 27.8], [92.0, 27.9], [95.5, 28.6]];
+
+export const ch20: Shot[] = [
+  {
+    b: 457,
+    kind: "card",
+    note: "Back to the question",
+    title: "THE QUESTION",
+    host: "r",
+    mood: "happy",
+    body: { quote: "How did so many peoples who came through one door end up as one country?" },
+  },
+  {
+    b: 459,
+    kind: "map",
+    map: "su",
+    note: "Answer 1, the map: the mountain wall, the northwest door, the rivers and the monsoon",
+    c0: [80.0, 24.0],
+    z0: zLat(SU, 26),
+    c1: [80.0, 24.0],
+    z1: zLat(SU, 24),
+    host: "l",
+    mood: "happy",
+    layers: [
+      { text: [82.0, 13.0], label: "1. THE MAP", size: 58, color: "#ffffff", at: 0.02 },
+      { line: HIMALAYA, color: "#ffffff", w: 10, t: wt(460, 1), dur: 0.25 },
+      { pulse: PL.khyber, color: "#f7bd2f", t: wt(461, 3) },
+      { arrow: [[66.0, 12.0], [72.0, 16.0], [77.0, 22.0]], color: "#bfe6ff", t: wt(462, 4) },
+    ],
+  },
+  {
+    b: 463,
+    kind: "card",
+    note: "Answer 2, the mixing",
+    title: "2. THE MIXING",
+    host: "r",
+    mood: "happy",
+    body: { list: ["the Indus cities + the steppe", "Greeks who prayed to Vasudeva", "Kushans who put the Buddha on coins", "Turks whose soldiers' language became Urdu", "the Ramayana, in Persian"] },
+  },
+  { b: 469, kind: "close", note: "Host close-up: THEY CHANGED EACH OTHER", heading: "THEY CHANGED EACH OTHER", mood: "happy" },
+  {
+    b: 472,
+    kind: "scene",
+    note: "Answer 3: those who came by sea, and left — a ship sails away",
+    set: "coast",
+    bare: true,
+    tint: "dusk",
+    tape: "3. THE SEA DOOR",
+    sub: "they came, and left",
+    focus: [1100, 640],
+    figs: [{ x: 460, y: 1010, hat: "topi", coat: "#a89a6a", moustache: "#e9e1d0", mood: "calm", s: 0.84, facing: -1 }],
+    props: [{ k: "ship", x: 1350, y: 590, s: 0.45 }],
+  },
+  {
+    b: 475,
+    kind: "scene",
+    note: "In fighting them, Indians of every language and faith learned to see themselves as one people",
+    set: "raj",
+    tape: "ONE PEOPLE",
+    focus: [900, 720],
+    figs: [
+      { x: 460, y: 1010, hat: "gandhicap", coat: "#fbfbf6", hair: "#2a1d12", mood: "happy", anim: "cheer", s: 0.84 },
+      { x: 700, y: 1010, hat: "none", dress: true, outfit: "sari", coat: "#2f8a6a", hair: "#1f1a16", mood: "happy", anim: "cheer", s: 0.8 },
+      { x: 940, y: 1010, hat: "dastar", coat: "#f2c94c", beard: "#2a1d12", mood: "happy", anim: "cheer", s: 0.84 },
+      { x: 1180, y: 1010, hat: "none", outfit: "kurta", coat: "#3f6a4a", beard: "#2a1d12", mood: "happy", anim: "cheer", s: 0.84 },
+    ],
+  },
+  {
+    b: 476,
+    kind: "text",
+    note: "Text card: 1947, the split; the wounds still open",
+    lines: ["1947", "the land that had absorbed so much", "split in two", "and the wounds of that night are still open"],
+  },
+  {
+    b: 478,
+    kind: "scene",
+    note: "Back to the Khyber today: the empty road between the ridges",
+    set: "khyber",
+    tape: "THE KHYBER TODAY",
+    sub: "Pakistan–Afghanistan border",
+    focus: [900, 700],
+  },
+  {
+    b: 481,
+    kind: "card",
+    note: "India today: 1.4 billion people, 22 official languages, almost every faith",
+    title: "INDIA TODAY",
+    host: "l",
+    mood: "happy",
+    body: { list: ["more than 1.4 billion people", "22 official languages", "almost every faith on Earth"] },
+  },
+  {
+    b: 482,
+    kind: "scene",
+    note: "It argues loudly every day, but it's still here: a mixed crowd in a modern street",
+    set: "metro",
+    tape: "STILL HERE",
+    focus: [900, 760],
+    figs: [
+      { x: 460, y: 1010, hat: "none", outfit: "kurta", coat: "#f08a24", hair: "#bdb6aa", beard: "#bdb6aa", mood: "happy", rightArm: 120, s: 0.84 },
+      { x: 700, y: 1010, hat: "none", dress: true, outfit: "sari", coat: "#c0262a", hair: "#1f1a16", mood: "happy", s: 0.8 },
+      { x: 940, y: 1010, hat: "dastar", outfit: "jacket", coat: "#3a3a48", beard: "#2a1d12", mood: "happy", s: 0.84, facing: -1 },
+      { x: 1180, y: 1010, hat: "none", outfit: "jacket", coat: "#3f9a6a", hair: "#1f1a16", mood: "happy", leftArm: 120, s: 0.84, facing: -1 },
+    ],
+  },
+  { b: 484, kind: "close", note: "Host close-up: next time — the United States", heading: "NEXT: THE UNITED STATES", mood: "happy" },
+];

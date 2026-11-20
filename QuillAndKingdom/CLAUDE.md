@@ -42,3 +42,10 @@ headscarf). Who someone is shows through headwear + garment + one colour, not ne
 
 Palette: royal blue #2552c4, gold #f7bd2f, crimson #dc3b33, parchment #f7e8c6, ink #2a1d12. Fonts: Cinzel (titles),
 Cormorant Garamond italic (taglines).
+
+## Upload schedule (user, 2026-11-20)
+**Long-form only, no Shorts. Two films a week**, aimed at English-speaking viewers (US, UK, Canada, Australia).
+Schedule them in YouTube Studio (times in IST; US Eastern in brackets):
+- **Wednesday 12:30 AM IST** (Tuesday 2 PM ET) and **Saturday 7:30 PM IST** (Saturday 9 AM ET, 2 PM UK).
+- US daylight saving (from 2027-03-14 to the first Sunday of November): use **11:30 PM Tue** and **6:30 PM Sat** IST.
+- After ~5–10 uploads, move the slots to just before the peak in Studio → Analytics → Audience → "When your viewers are on YouTube".

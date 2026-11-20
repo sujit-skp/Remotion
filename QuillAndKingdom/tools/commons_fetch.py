@@ -60,7 +60,7 @@ def fetch_image(url):
     err = None
     for u in tries:
         try:
-            return get(u, timeout=60, waits=(0, 8, 20))  # short back-off: a stuck size falls through to the next
+            return get(u, timeout=60, waits=(0, 20, 60))  # back-off: a stuck size falls through to the next
         except Exception as e:
             err = e
             print(f"   .. {u.rsplit('/', 1)[-1][:60]}: {str(e)[:60]} — trying a smaller size")

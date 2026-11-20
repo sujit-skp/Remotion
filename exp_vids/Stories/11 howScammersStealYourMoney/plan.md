@@ -6,12 +6,27 @@ master → `scripts/gen-scripts.py` → `voiceover script.txt`, `skits.txt`, `St
 
 ## v2 — "Cybercrime Neon" (user, 2026-11-16)
 
-### ▶▶ NEXT SESSION — ONLY RENDERING + QC REMAIN (2026-11-19, user near usage limit)
+### ✅ v2 FILM DONE 2026-11-19 23:45 (see the FINAL FILM lines below) — earlier note: ONLY RENDERING + QC REMAIN (2026-11-19, user near usage limit)
 - Done in 4K + QC passed: Parts 1–5 (`mediav2/part01…05-v2-4K.mp4`). Part 6 4K was rendering at the stop
   (`mediav2/part06-v2-4K.mp4`; check it exists, else re-run it). All 11 parts are CODED + registered (SCV2-Part1…11, SCV2-Full).
 - Stills checked: Parts 2–6 dense; Parts 7–11 at a frame every 6 s (2026-11-19): no blockers found.
 - **Part 6 v2 4K DONE + QC PASSED**: `part06-v2-4K.mp4` 3840×2160 30 fps, 169.03 s (exp. 169.048), 211 MB, −23.1 LUFS,
   LRA 4.9, peak −4.4 dBFS; 57 frames looked at; P5→P6 join continuous (the pink dots mid-frame are the coral wipe starts).
+- **Part 7 v2 4K DONE + QC PASSED** (queue, 21:51): `part07-v2-4K.mp4` 3840×2160 30 fps, 167.77 s (exp. 167.779), 153 MB,
+  −24.0 LUFS, peak −5.2 dBFS; no black frames; 56 frames looked at; P6→P7 join continuous.
+- **Parts 8, 9, 10 v2 4K DONE + QC PASSED** (queue): P8 167.67 s (exp 167.646) −23.8 LUFS peak −5.5; P9 156.73 s (exp 156.74)
+  −24.0 LUFS peak −5.7; P10 151.73 s (exp 151.72) −23.7 LUFS peak −5.2; all 3840×2160 30 fps, no black frames; frames every
+  3 s looked at; joins 7→8, 8→9, 9→10 continuous (P8 opens with the coral wipe dot starting — same as v1, left as is).
+- **Part 11 v2 4K DONE + QC PASSED**: 181.37 s (exp 181.384), −24.1 LUFS, peak −6.8 dBFS, no black frames, frames every
+  3 s looked at, 10→11 join continuous, last frame fades to dark. ALL 11 PARTS DONE (queue finished 23:08).
+- **Final join running** (`renders/join-full-v2.sh`: SCV2-Full audio in 3 chunks → concat → mux, 2 s audio fade) →
+  `mediav2/How Scammers Steal Your Money v2 - FULL-4K.mp4`.
+- **FINAL FILM v2 JOINED (2026-11-19 23:27)**: `mediav2/How Scammers Steal Your Money v2 - FULL-4K.mp4` — h264 3840×2160
+  30 fps, video 1807.80 s / AAC audio 1807.87 s (30:08), 2.24 GB, −23.8 LUFS, LRA 4.7 LU, peak −4.0 dBFS (= v1's numbers).
+  Temp audio deleted by the script. Whole-film check on the FINAL file: no black stretches (blackdetect), both sides of
+  all 10 joins continuous, a frame every 10 s overview looked at, last 2 s fade to dark navy. **STORY 11 v2 COMPLETE.**
+  Not committed (src/ScamV2, recolor-v2.py, v2-render-queue.sh, join-full-v2.sh, render-parts --cq) — commit when asked.
+  Open: hook TV slide $197 B → $442 B (pre-existing, user to decide). Parts kept in mediav2/ for re-render-only-what-changes.
 - **Queue STARTED 2026-11-19** (`scripts/v2-render-queue.sh 7 8 9 10 11`): waits for Part 6, then renders 7→11 unattended.
   Check `mediav2/queue.log`; if it stopped, re-run the script with the parts still missing.
 - To finish: `bash "Stories/11 howScammersStealYourMoney/scripts/v2-render-queue.sh" 7 8 9 10 11` from exp_vids/ (waits for a

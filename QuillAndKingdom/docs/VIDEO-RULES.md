@@ -177,7 +177,8 @@ calm, dry humour, never flippant about deaths; any fact in a reply must be in th
 - Caption: the hook, the film's 2–3 answers as emoji bullets, a question, `Full video on the channel now ▶ "<title>"`,
   5 hashtags. Poll: one question, 4 options.
 
-**`## SHORT n`** sections only when Shorts are made (YouTube + Instagram, captions 1,900–2,100 characters, as in
+**No Shorts on this channel** (user, 2026-11-20: long-form only, two films a week). **`## SHORT n`** sections only if
+the user asks for Shorts again (YouTube + Instagram, captions 1,900–2,100 characters, as in
 `publisher/PACKAGE-FORMAT.md`). **`## EXTRAS · Notes`**: thumbnail warnings (AI-looking or third-party images,
 `ai-content` changes), unused images and why, and any rule this story bends.
 

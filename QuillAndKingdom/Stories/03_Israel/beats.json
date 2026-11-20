@@ -1,0 +1,4763 @@
+[
+{
+"i": 0,
+"ch": 0,
+"par": 0,
+"w0": 0,
+"start": 0.03,
+"end": 2.469,
+"text": "You can visit Armageddon before the world ends."
+},
+{
+"i": 1,
+"ch": 0,
+"par": 0,
+"w0": 8,
+"start": 3.129,
+"end": 4.449,
+"text": "It's a hill in Israel."
+},
+{
+"i": 2,
+"ch": 0,
+"par": 0,
+"w0": 13,
+"start": 5.069,
+"end": 8.509,
+"text": "34 battles in 4,000 years, and you'd never guess why."
+},
+{
+"i": 3,
+"ch": 0,
+"par": 0,
+"w0": 23,
+"start": 8.838,
+"end": 9.575,
+"text": "Why there?"
+},
+{
+"i": 4,
+"ch": 0,
+"par": 1,
+"w0": 25,
+"start": 10.282,
+"end": 12.042,
+"text": "The hill is called Megiddo."
+},
+{
+"i": 5,
+"ch": 0,
+"par": 1,
+"w0": 30,
+"start": 12.576,
+"end": 16.536,
+"text": "In Hebrew, Har Megiddo. In Greek, Armageddon."
+},
+{
+"i": 6,
+"ch": 0,
+"par": 1,
+"w0": 37,
+"start": 17.246,
+"end": 22.886,
+"text": "The Book of Revelation picked it for the last battle of all because it was already famous for battles."
+},
+{
+"i": 7,
+"ch": 0,
+"par": 1,
+"w0": 56,
+"start": 23.216,
+"end": 30.136,
+"text": "By one historian's count, at least thirty-four have been fought here and in the valley below, from the Bronze Age to the twentieth century."
+},
+{
+"i": 8,
+"ch": 0,
+"par": 2,
+"w0": 80,
+"start": 30.902,
+"end": 39.422,
+"text": "Look at this map. This narrow strip between the Mediterranean Sea and the desert is Israel, with the Palestinian territories of the West Bank and Gaza."
+},
+{
+"i": 9,
+"ch": 0,
+"par": 2,
+"w0": 106,
+"start": 40.006,
+"end": 42.565,
+"text": "All of it together is a little smaller than Belgium."
+},
+{
+"i": 10,
+"ch": 0,
+"par": 2,
+"w0": 116,
+"start": 43.006,
+"end": 48.126,
+"text": "And yet empire after empire has marched in, fought here, and marched out again."
+},
+{
+"i": 11,
+"ch": 0,
+"par": 3,
+"w0": 130,
+"start": 48.821,
+"end": 50.296,
+"text": "And the people in this story?"
+},
+{
+"i": 12,
+"ch": 0,
+"par": 3,
+"w0": 136,
+"start": 50.854,
+"end": 53.654,
+"text": "A pharaoh who took a shortcut through a mountain pass."
+},
+{
+"i": 13,
+"ch": 0,
+"par": 3,
+"w0": 146,
+"start": 54.354,
+"end": 58.194,
+"text": "A king who rode out to stop a pharaoh, and never came back."
+},
+{
+"i": 14,
+"ch": 0,
+"par": 3,
+"w0": 159,
+"start": 58.704,
+"end": 63.504,
+"text": "A Jewish rebel whose letters turned up in a desert cave eighteen centuries later."
+},
+{
+"i": 15,
+"ch": 0,
+"par": 3,
+"w0": 173,
+"start": 63.824,
+"end": 66.944,
+"text": "A Kurdish sultan who took Jerusalem back from the Crusaders."
+},
+{
+"i": 16,
+"ch": 0,
+"par": 3,
+"w0": 183,
+"start": 67.604,
+"end": 71.964,
+"text": "A journalist from Vienna who wrote a country into existence on paper."
+},
+{
+"i": 17,
+"ch": 0,
+"par": 3,
+"w0": 195,
+"start": 72.504,
+"end": 75.704,
+"text": "And a man in a two-cornered hat, stopped at the walls of Acre."
+},
+{
+"i": 18,
+"ch": 0,
+"par": 3,
+"w0": 208,
+"start": 76.433,
+"end": 84.681,
+"text": "Yes, him again. Honestly, this little strip of land has had more visitors with armies than most countries have had tourists."
+},
+{
+"i": 19,
+"ch": 0,
+"par": 4,
+"w0": 229,
+"start": 85.319,
+"end": 90.056,
+"text": "So here's the question. Why has this small strip of land been fought over for so long?"
+},
+{
+"i": 20,
+"ch": 0,
+"par": 5,
+"w0": 246,
+"start": 90.646,
+"end": 94.485,
+"text": "Ask an empire builder, and you'd hear: because it's the bridge."
+},
+{
+"i": 21,
+"ch": 0,
+"par": 5,
+"w0": 257,
+"start": 95.105,
+"end": 102.825,
+"text": "The main land road between Africa and Asia runs through here, between Egypt in the south and the great powers of Syria and Iraq in the north."
+},
+{
+"i": 22,
+"ch": 0,
+"par": 5,
+"w0": 284,
+"start": 103.395,
+"end": 106.595,
+"text": "Ask a believer, and you might hear: because it's holy."
+},
+{
+"i": 23,
+"ch": 0,
+"par": 5,
+"w0": 294,
+"start": 106.915,
+"end": 116.755,
+"text": "In one small corner of Jerusalem lie the holiest site in Judaism, the third holiest site in Islam, and the place where Christians believe Jesus was crucified and rose again."
+},
+{
+"i": 24,
+"ch": 0,
+"par": 5,
+"w0": 324,
+"start": 117.315,
+"end": 119.554,
+"text": "And ask the people who live here today."
+},
+{
+"i": 25,
+"ch": 0,
+"par": 5,
+"w0": 332,
+"start": 120.095,
+"end": 126.495,
+"text": "An Israeli might tell you: this is where our people became a people, and the one place on Earth where we are not a minority."
+},
+{
+"i": 26,
+"ch": 0,
+"par": 5,
+"w0": 357,
+"start": 127.095,
+"end": 133.815,
+"text": "A Palestinian might tell you: our families lived in these towns and villages for centuries, and in 1948 we lost them."
+},
+{
+"i": 27,
+"ch": 0,
+"par": 6,
+"w0": 378,
+"start": 134.321,
+"end": 136.521,
+"text": "All of those answers come from real history."
+},
+{
+"i": 28,
+"ch": 0,
+"par": 6,
+"w0": 386,
+"start": 137.055,
+"end": 138.255,
+"text": "So let's tell all of it."
+},
+{
+"i": 29,
+"ch": 0,
+"par": 6,
+"w0": 392,
+"start": 138.855,
+"end": 141.215,
+"text": "And it starts with a pharaoh, and a shortcut."
+},
+{
+"i": 30,
+"ch": 1,
+"par": 7,
+"w0": 401,
+"start": 142.101,
+"end": 145.14,
+"text": "Four thousand years ago, this land was called Canaan."
+},
+{
+"i": 31,
+"ch": 1,
+"par": 7,
+"w0": 410,
+"start": 145.515,
+"end": 151.715,
+"text": "It was a patchwork of small city-states, each with its own walls, its own king and its own gods."
+},
+{
+"i": 32,
+"ch": 1,
+"par": 7,
+"w0": 429,
+"start": 152.345,
+"end": 158.785,
+"text": "Hazor. Megiddo. Gezer. Jerusalem. And it had a problem it would never escape."
+},
+{
+"i": 33,
+"ch": 1,
+"par": 7,
+"w0": 442,
+"start": 159.445,
+"end": 160.885,
+"text": "To the south was Egypt."
+},
+{
+"i": 34,
+"ch": 1,
+"par": 7,
+"w0": 447,
+"start": 161.595,
+"end": 165.675,
+"text": "To the north and east were the empires of Syria and Mesopotamia."
+},
+{
+"i": 35,
+"ch": 1,
+"par": 7,
+"w0": 459,
+"start": 165.965,
+"end": 169.764,
+"text": "Any army marching from one to the other had to come through here."
+},
+{
+"i": 36,
+"ch": 1,
+"par": 7,
+"w0": 472,
+"start": 170.345,
+"end": 174.305,
+"text": "Along the coast ran the great road that the Romans would later call the Way of the Sea."
+},
+{
+"i": 37,
+"ch": 1,
+"par": 7,
+"w0": 490,
+"start": 175.005,
+"end": 179.245,
+"text": "Where that road turned inland, it squeezed through a narrow pass in the hills."
+},
+{
+"i": 38,
+"ch": 1,
+"par": 7,
+"w0": 504,
+"start": 179.945,
+"end": 182.504,
+"text": "And guarding the end of that pass stood Megiddo."
+},
+{
+"i": 39,
+"ch": 1,
+"par": 8,
+"w0": 513,
+"start": 183.054,
+"end": 194.774,
+"text": "In about 1457 BC, or a little earlier, depending on how you count the reigns of the pharaohs, a young pharaoh named Thutmose the Third marched north to crush a revolt of Canaanite kings gathered at Megiddo."
+},
+{
+"i": 40,
+"ch": 1,
+"par": 8,
+"w0": 550,
+"start": 195.293,
+"end": 197.012,
+"text": "There were three roads over the hills."
+},
+{
+"i": 41,
+"ch": 1,
+"par": 8,
+"w0": 557,
+"start": 197.693,
+"end": 201.172,
+"text": "His generals begged him to take one of the two long, safe ones."
+},
+{
+"i": 42,
+"ch": 1,
+"par": 8,
+"w0": 570,
+"start": 201.613,
+"end": 207.973,
+"text": "Thutmose took the short one, a pass so narrow that his army had to march in single file, horse behind horse."
+},
+{
+"i": 43,
+"ch": 1,
+"par": 8,
+"w0": 591,
+"start": 208.363,
+"end": 210.522,
+"text": "The Canaanites were waiting on the other roads."
+},
+{
+"i": 44,
+"ch": 1,
+"par": 8,
+"w0": 599,
+"start": 211.193,
+"end": 214.073,
+"text": "Thutmose came out of the pass beside them, and routed them."
+},
+{
+"i": 45,
+"ch": 1,
+"par": 8,
+"w0": 610,
+"start": 214.643,
+"end": 219.683,
+"text": "We know this because he had the whole campaign carved on the walls of his temple at Karnak, in Egypt."
+},
+{
+"i": 46,
+"ch": 1,
+"par": 8,
+"w0": 630,
+"start": 220.163,
+"end": 223.323,
+"text": "It's the first battle in history recorded in this much detail."
+},
+{
+"i": 47,
+"ch": 1,
+"par": 9,
+"w0": 641,
+"start": 224.059,
+"end": 226.419,
+"text": "Then his soldiers stopped to loot the enemy camp."
+},
+{
+"i": 48,
+"ch": 1,
+"par": 9,
+"w0": 650,
+"start": 227.043,
+"end": 232.683,
+"text": "The Canaanite kings escaped into the city, and the people inside hauled them up over the walls by their clothes."
+},
+{
+"i": 49,
+"ch": 1,
+"par": 9,
+"w0": 670,
+"start": 233.393,
+"end": 235.193,
+"text": "So the siege took seven months."
+},
+{
+"i": 50,
+"ch": 1,
+"par": 9,
+"w0": 676,
+"start": 235.614,
+"end": 241.196,
+"text": "Lesson one of military history: finish the battle, then collect the souvenirs."
+},
+{
+"i": 51,
+"ch": 1,
+"par": 10,
+"w0": 688,
+"start": 242.126,
+"end": 246.126,
+"text": "For three centuries after that, Canaan was mostly ruled by Egypt."
+},
+{
+"i": 52,
+"ch": 1,
+"par": 10,
+"w0": 699,
+"start": 246.72,
+"end": 251.2,
+"text": "Then, around 1200 BC, the whole Bronze Age world fell apart."
+},
+{
+"i": 53,
+"ch": 1,
+"par": 10,
+"w0": 710,
+"start": 251.689,
+"end": 254.156,
+"text": "Cities burned from Greece to Syria."
+},
+{
+"i": 54,
+"ch": 1,
+"par": 10,
+"w0": 716,
+"start": 254.506,
+"end": 258.385,
+"text": "Raiders the Egyptians called the Sea Peoples came by land and by sea."
+},
+{
+"i": 55,
+"ch": 1,
+"par": 10,
+"w0": 729,
+"start": 259.186,
+"end": 264.306,
+"text": "One group of them settled on the southern coast, in Gaza, Ashkelon and Ashdod."
+},
+{
+"i": 56,
+"ch": 1,
+"par": 10,
+"w0": 743,
+"start": 264.786,
+"end": 266.986,
+"text": "The Bible calls them the Philistines."
+},
+{
+"i": 57,
+"ch": 1,
+"par": 10,
+"w0": 749,
+"start": 267.532,
+"end": 268.706,
+"text": "Remember that name."
+},
+{
+"i": 58,
+"ch": 1,
+"par": 11,
+"w0": 752,
+"start": 269.16,
+"end": 276.84,
+"text": "And in about 1208 BC, a pharaoh named Merneptah put up a victory stone listing the peoples he claimed to have crushed in Canaan."
+},
+{
+"i": 59,
+"ch": 1,
+"par": 11,
+"w0": 776,
+"start": 277.454,
+"end": 279.334,
+"text": "One of the names on it is Israel."
+},
+{
+"i": 60,
+"ch": 1,
+"par": 11,
+"w0": 784,
+"start": 279.854,
+"end": 283.134,
+"text": "It's the oldest certain mention of Israel outside the Bible."
+},
+{
+"i": 61,
+"ch": 1,
+"par": 11,
+"w0": 794,
+"start": 283.604,
+"end": 286.004,
+"text": "The sign next to the name doesn't mark a city."
+},
+{
+"i": 62,
+"ch": 1,
+"par": 11,
+"w0": 804,
+"start": 286.354,
+"end": 291.114,
+"text": "It marks a people. \"Israel is laid waste,\" Merneptah boasted."
+},
+{
+"i": 63,
+"ch": 1,
+"par": 11,
+"w0": 814,
+"start": 291.734,
+"end": 294.293,
+"text": "\"Its seed is not.\" He was wrong about that."
+},
+{
+"i": 64,
+"ch": 1,
+"par": 12,
+"w0": 823,
+"start": 294.843,
+"end": 301.443,
+"text": "Who were they? From around this time, archaeologists find hundreds of small new villages appearing in the central hills."
+},
+{
+"i": 65,
+"ch": 1,
+"par": 12,
+"w0": 842,
+"start": 302.042,
+"end": 307.202,
+"text": "Simple houses, terraced fields, and, curiously, almost no pig bones."
+},
+{
+"i": 66,
+"ch": 1,
+"par": 12,
+"w0": 852,
+"start": 307.842,
+"end": 312.322,
+"text": "The Bible tells of a people who escaped from slavery in Egypt and conquered the land."
+},
+{
+"i": 67,
+"ch": 1,
+"par": 12,
+"w0": 868,
+"start": 312.752,
+"end": 320.072,
+"text": "Many archaeologists think most early Israelites were people who already lived in Canaan, and slowly came to see themselves as one people."
+},
+{
+"i": 68,
+"ch": 1,
+"par": 12,
+"w0": 890,
+"start": 320.632,
+"end": 323.111,
+"text": "Either way, a nation was forming in the hills."
+},
+{
+"i": 69,
+"ch": 1,
+"par": 12,
+"w0": 899,
+"start": 323.792,
+"end": 327.311,
+"text": "And the Philistines on the coast were about to push into those same hills."
+},
+{
+"i": 70,
+"ch": 2,
+"par": 13,
+"w0": 913,
+"start": 328.248,
+"end": 333.288,
+"text": "According to the Bible, the tribes of Israel asked for a king to lead them against the Philistines."
+},
+{
+"i": 71,
+"ch": 2,
+"par": 13,
+"w0": 931,
+"start": 333.653,
+"end": 340.376,
+"text": "The first, Saul, died fighting them on Mount Gilboa, at the edge of the valley below Megiddo."
+},
+{
+"i": 72,
+"ch": 2,
+"par": 13,
+"w0": 948,
+"start": 341.109,
+"end": 346.215,
+"text": "Then came David, the shepherd boy who killed the Philistine giant Goliath with a sling."
+},
+{
+"i": 73,
+"ch": 2,
+"par": 13,
+"w0": 963,
+"start": 346.719,
+"end": 351.319,
+"text": "David, the Bible says, took a hilltop town called Jerusalem and made it his capital."
+},
+{
+"i": 74,
+"ch": 2,
+"par": 13,
+"w0": 978,
+"start": 351.879,
+"end": 354.799,
+"text": "His son Solomon built a temple there for the God of Israel."
+},
+{
+"i": 75,
+"ch": 2,
+"par": 14,
+"w0": 990,
+"start": 355.395,
+"end": 359.755,
+"text": "How much of that happened the way it's told is one of the great arguments of archaeology."
+},
+{
+"i": 76,
+"ch": 2,
+"par": 14,
+"w0": 1007,
+"start": 360.229,
+"end": 363.229,
+"text": "Some scholars see a real kingdom ruled from Jerusalem."
+},
+{
+"i": 77,
+"ch": 2,
+"par": 14,
+"w0": 1016,
+"start": 363.969,
+"end": 367.369,
+"text": "Others see a small hill chiefdom that later writers made grand."
+},
+{
+"i": 78,
+"ch": 2,
+"par": 14,
+"w0": 1027,
+"start": 368.079,
+"end": 376.839,
+"text": "But in 1993, at Tel Dan in the far north, archaeologists found pieces of a stone carved in the 800s BC by an enemy king of Aram."
+},
+{
+"i": 79,
+"ch": 2,
+"par": 14,
+"w0": 1054,
+"start": 377.24,
+"end": 381.623,
+"text": "He boasted that he had killed a king of Israel, and a king of the House of David."
+},
+{
+"i": 80,
+"ch": 2,
+"par": 14,
+"w0": 1072,
+"start": 382.284,
+"end": 386.404,
+"text": "It's the oldest widely accepted mention of David outside the Bible."
+},
+{
+"i": 81,
+"ch": 2,
+"par": 14,
+"w0": 1083,
+"start": 386.884,
+"end": 389.124,
+"text": "So his family, at least, was real."
+},
+{
+"i": 82,
+"ch": 2,
+"par": 15,
+"w0": 1090,
+"start": 389.674,
+"end": 393.354,
+"text": "What's certain is that by the 800s BC there were two kingdoms."
+},
+{
+"i": 83,
+"ch": 2,
+"par": 15,
+"w0": 1102,
+"start": 393.883,
+"end": 398.123,
+"text": "Israel in the north, bigger and richer, with its capital at Samaria."
+},
+{
+"i": 84,
+"ch": 2,
+"par": 15,
+"w0": 1114,
+"start": 398.483,
+"end": 402.923,
+"text": "And Judah in the south, smaller and poorer, with Jerusalem and the Temple."
+},
+{
+"i": 85,
+"ch": 2,
+"par": 15,
+"w0": 1127,
+"start": 403.463,
+"end": 408.583,
+"text": "The Bible remembers most of the northern kings as villains, and King Ahab as one of the worst."
+},
+{
+"i": 86,
+"ch": 2,
+"par": 15,
+"w0": 1145,
+"start": 409.163,
+"end": 420.683,
+"text": "But an Assyrian king's own inscription says that in 853 BC, Ahab of Israel brought two thousand chariots to fight him at a place called Qarqar, more than any other king in the alliance against him."
+},
+{
+"i": 87,
+"ch": 2,
+"par": 15,
+"w0": 1181,
+"start": 421.375,
+"end": 422.916,
+"text": "Not bad, for a villain."
+},
+{
+"i": 88,
+"ch": 2,
+"par": 16,
+"w0": 1186,
+"start": 423.619,
+"end": 429.539,
+"text": "And in these two small kingdoms, something happened that would outlast every empire in this story."
+},
+{
+"i": 89,
+"ch": 2,
+"par": 16,
+"w0": 1202,
+"start": 430.103,
+"end": 438.583,
+"text": "The Israelites came to worship one God alone, and to write down their laws, their history, their poetry and their arguments with that God."
+},
+{
+"i": 90,
+"ch": 2,
+"par": 16,
+"w0": 1226,
+"start": 439.243,
+"end": 442.443,
+"text": "Over centuries, those writings became the Hebrew Bible."
+},
+{
+"i": 91,
+"ch": 2,
+"par": 16,
+"w0": 1234,
+"start": 443.093,
+"end": 450.613,
+"text": "Today, billions of people, Jews, Christians and Muslims, trace their faith back to stories first told in these hills."
+},
+{
+"i": 92,
+"ch": 2,
+"par": 17,
+"w0": 1253,
+"start": 451.269,
+"end": 455.469,
+"text": "But two small kingdoms on the bridge between empires were in a dangerous spot."
+},
+{
+"i": 93,
+"ch": 2,
+"par": 17,
+"w0": 1267,
+"start": 456.053,
+"end": 460.253,
+"text": "And the most frightening empire the world had yet seen was rising in the north."
+},
+{
+"i": 94,
+"ch": 3,
+"par": 18,
+"w0": 1282,
+"start": 461.218,
+"end": 466.281,
+"text": "Assyria, in what is now northern Iraq, ruled by terror, and was proud of it."
+},
+{
+"i": 95,
+"ch": 3,
+"par": 18,
+"w0": 1297,
+"start": 466.819,
+"end": 472.099,
+"text": "Its kings carved pictures of their sieges, and of what they did to prisoners, on their palace walls."
+},
+{
+"i": 96,
+"ch": 3,
+"par": 18,
+"w0": 1315,
+"start": 472.54,
+"end": 478.625,
+"text": "In 722 BC, the Assyrians took Samaria and destroyed the northern kingdom of Israel."
+},
+{
+"i": 97,
+"ch": 3,
+"par": 18,
+"w0": 1329,
+"start": 479.289,
+"end": 484.089,
+"text": "King Sargon the Second boasted that he deported more than twenty-seven thousand people."
+},
+{
+"i": 98,
+"ch": 3,
+"par": 18,
+"w0": 1342,
+"start": 484.519,
+"end": 486.959,
+"text": "The deported tribes vanished into the empire."
+},
+{
+"i": 99,
+"ch": 3,
+"par": 18,
+"w0": 1349,
+"start": 487.589,
+"end": 489.389,
+"text": "They're the lost ten tribes of legend."
+},
+{
+"i": 100,
+"ch": 3,
+"par": 19,
+"w0": 1356,
+"start": 489.939,
+"end": 495.339,
+"text": "Judah was next. In 701 BC, King Sennacherib of Assyria marched south."
+},
+{
+"i": 101,
+"ch": 3,
+"par": 19,
+"w0": 1368,
+"start": 495.978,
+"end": 498.698,
+"text": "King Hezekiah of Judah got ready for a siege."
+},
+{
+"i": 102,
+"ch": 3,
+"par": 19,
+"w0": 1377,
+"start": 499.378,
+"end": 506.938,
+"text": "He had a tunnel cut through solid rock, more than half a kilometre long, to bring the water of a spring inside the walls of Jerusalem."
+},
+{
+"i": 103,
+"ch": 3,
+"par": 19,
+"w0": 1403,
+"start": 507.198,
+"end": 510.358,
+"text": "Two teams dug from opposite ends and met in the middle."
+},
+{
+"i": 104,
+"ch": 3,
+"par": 19,
+"w0": 1414,
+"start": 510.828,
+"end": 517.868,
+"text": "In 1880, an inscription was found inside the tunnel describing the moment the diggers heard each other's voices through the rock."
+},
+{
+"i": 105,
+"ch": 3,
+"par": 19,
+"w0": 1435,
+"start": 518.428,
+"end": 521.308,
+"text": "You can still walk through it today, knee deep in water."
+},
+{
+"i": 106,
+"ch": 3,
+"par": 20,
+"w0": 1446,
+"start": 522.044,
+"end": 530.003,
+"text": "Sennacherib took Lachish, Judah's second city, and he was so proud of it that he covered a room of his palace at Nineveh with carvings of the siege."
+},
+{
+"i": 107,
+"ch": 3,
+"par": 20,
+"w0": 1474,
+"start": 530.448,
+"end": 532.128,
+"text": "You can see them in the British Museum."
+},
+{
+"i": 108,
+"ch": 3,
+"par": 20,
+"w0": 1482,
+"start": 532.728,
+"end": 533.888,
+"text": "But he didn't take Jerusalem."
+},
+{
+"i": 109,
+"ch": 3,
+"par": 20,
+"w0": 1487,
+"start": 534.678,
+"end": 539.158,
+"text": "His own records say he shut Hezekiah up inside it \"like a bird in a cage\"."
+},
+{
+"i": 110,
+"ch": 3,
+"par": 20,
+"w0": 1503,
+"start": 539.638,
+"end": 542.478,
+"text": "The Bible says an angel struck down his army."
+},
+{
+"i": 111,
+"ch": 3,
+"par": 20,
+"w0": 1512,
+"start": 542.788,
+"end": 547.788,
+"text": "Either way, Sennacherib went home with Hezekiah's tribute, and Jerusalem survived."
+},
+{
+"i": 112,
+"ch": 3,
+"par": 21,
+"w0": 1523,
+"start": 548.544,
+"end": 550.784,
+"text": "A century later, the bridge struck again."
+},
+{
+"i": 113,
+"ch": 3,
+"par": 21,
+"w0": 1530,
+"start": 551.528,
+"end": 559.327,
+"text": "In 609 BC, Pharaoh Necho of Egypt marched north up the coast road to help the last of the Assyrians against a new power, Babylon."
+},
+{
+"i": 114,
+"ch": 3,
+"par": 21,
+"w0": 1555,
+"start": 560.028,
+"end": 563.228,
+"text": "Josiah, king of Judah, rode out to stop him."
+},
+{
+"i": 115,
+"ch": 3,
+"par": 21,
+"w0": 1564,
+"start": 563.442,
+"end": 566.08,
+"text": "At Megiddo. Josiah was killed there."
+},
+{
+"i": 116,
+"ch": 3,
+"par": 21,
+"w0": 1570,
+"start": 566.728,
+"end": 572.336,
+"text": "Remember him? He was the king who rode out to stop a pharaoh, and never came back."
+},
+{
+"i": 117,
+"ch": 3,
+"par": 22,
+"w0": 1587,
+"start": 573.167,
+"end": 578.327,
+"text": "Babylon won anyway. In 597 BC, King Nebuchadnezzar took Jerusalem."
+},
+{
+"i": 118,
+"ch": 3,
+"par": 22,
+"w0": 1597,
+"start": 579.061,
+"end": 581.62,
+"text": "When Judah rebelled again, he came back."
+},
+{
+"i": 119,
+"ch": 3,
+"par": 22,
+"w0": 1604,
+"start": 581.932,
+"end": 591.592,
+"text": "In 587 or 586 BC, the Babylonians burned Jerusalem and destroyed Solomon's Temple, and thousands of Judeans were marched off to Babylon."
+},
+{
+"i": 120,
+"ch": 3,
+"par": 22,
+"w0": 1626,
+"start": 592.3,
+"end": 598.9,
+"text": "\"By the rivers of Babylon, there we sat down,\" says a psalm, \"yea, we wept, when we remembered Zion.\""
+},
+{
+"i": 121,
+"ch": 3,
+"par": 23,
+"w0": 1645,
+"start": 599.45,
+"end": 600.53,
+"text": "It should have been the end."
+},
+{
+"i": 122,
+"ch": 3,
+"par": 23,
+"w0": 1651,
+"start": 601.109,
+"end": 604.389,
+"text": "Conquered peoples usually melted into the empire that took them."
+},
+{
+"i": 123,
+"ch": 3,
+"par": 23,
+"w0": 1661,
+"start": 604.872,
+"end": 614.48,
+"text": "Remember the ten tribes. But the exiles in Babylon held on to their scriptures, their Sabbath and their laws, without a temple and without a land."
+},
+{
+"i": 124,
+"ch": 3,
+"par": 23,
+"w0": 1687,
+"start": 614.798,
+"end": 617.757,
+"text": "They became the people we call the Jews, after Judah."
+},
+{
+"i": 125,
+"ch": 3,
+"par": 23,
+"w0": 1697,
+"start": 618.498,
+"end": 620.418,
+"text": "And they prayed towards Jerusalem."
+},
+{
+"i": 126,
+"ch": 3,
+"par": 23,
+"w0": 1702,
+"start": 620.928,
+"end": 624.768,
+"text": "Then, in 539 BC, Babylon itself fell."
+},
+{
+"i": 127,
+"ch": 4,
+"par": 24,
+"w0": 1709,
+"start": 625.554,
+"end": 628.954,
+"text": "The man who took Babylon was Cyrus the Great of Persia."
+},
+{
+"i": 128,
+"ch": 4,
+"par": 24,
+"w0": 1720,
+"start": 629.348,
+"end": 632.428,
+"text": "He let deported peoples go home and rebuild their temples."
+},
+{
+"i": 129,
+"ch": 4,
+"par": 24,
+"w0": 1730,
+"start": 633.057,
+"end": 640.14,
+"text": "A clay cylinder in his name boasts about it, and the Bible calls him the Lord's anointed, which is quite a compliment for a foreign king."
+},
+{
+"i": 130,
+"ch": 4,
+"par": 24,
+"w0": 1756,
+"start": 640.826,
+"end": 646.546,
+"text": "Some of the Judeans went back, and by about 516 BC they had finished a second Temple in Jerusalem."
+},
+{
+"i": 131,
+"ch": 4,
+"par": 24,
+"w0": 1775,
+"start": 647.026,
+"end": 651.826,
+"text": "Persia ruled for two centuries, and its little province of Judah was small and quiet."
+},
+{
+"i": 132,
+"ch": 4,
+"par": 24,
+"w0": 1790,
+"start": 652.196,
+"end": 656.276,
+"text": "But by now, many Jews lived outside it, in Babylon and in Egypt."
+},
+{
+"i": 133,
+"ch": 4,
+"par": 24,
+"w0": 1803,
+"start": 656.886,
+"end": 658.846,
+"text": "They still do, all over the world."
+},
+{
+"i": 134,
+"ch": 4,
+"par": 25,
+"w0": 1810,
+"start": 659.632,
+"end": 663.952,
+"text": "In 332 BC, Alexander the Great marched down the coast on his way to Egypt."
+},
+{
+"i": 135,
+"ch": 4,
+"par": 25,
+"w0": 1825,
+"start": 664.696,
+"end": 669.376,
+"text": "Two cities refused to open their gates, Tyre and Gaza, and both were stormed."
+},
+{
+"i": 136,
+"ch": 4,
+"par": 25,
+"w0": 1839,
+"start": 669.747,
+"end": 673.406,
+"text": "When Alexander died, his generals carved up his empire."
+},
+{
+"i": 137,
+"ch": 4,
+"par": 25,
+"w0": 1848,
+"start": 673.993,
+"end": 677.512,
+"text": "The Ptolemies took Egypt. The Seleucids took Syria."
+},
+{
+"i": 138,
+"ch": 4,
+"par": 25,
+"w0": 1856,
+"start": 678.045,
+"end": 679.092,
+"text": "And the land in between?"
+},
+{
+"i": 139,
+"ch": 4,
+"par": 25,
+"w0": 1861,
+"start": 679.711,
+"end": 681.991,
+"text": "They fought over it for more than a century."
+},
+{
+"i": 140,
+"ch": 4,
+"par": 25,
+"w0": 1870,
+"start": 682.171,
+"end": 684.651,
+"text": "Historians count six Syrian Wars."
+},
+{
+"i": 141,
+"ch": 4,
+"par": 25,
+"w0": 1875,
+"start": 685.271,
+"end": 686.631,
+"text": "The bridge, again."
+},
+{
+"i": 142,
+"ch": 4,
+"par": 26,
+"w0": 1878,
+"start": 687.517,
+"end": 690.437,
+"text": "In 200 BC, the Seleucids won it for good."
+},
+{
+"i": 143,
+"ch": 4,
+"par": 26,
+"w0": 1887,
+"start": 691.001,
+"end": 697.161,
+"text": "Greek culture spread, with theatres, gymnasiums and Greek names, and many Jews embraced some of it."
+},
+{
+"i": 144,
+"ch": 4,
+"par": 26,
+"w0": 1903,
+"start": 697.521,
+"end": 701.641,
+"text": "Then a Seleucid king, Antiochus the Fourth, went much further."
+},
+{
+"i": 145,
+"ch": 4,
+"par": 26,
+"w0": 1913,
+"start": 702.211,
+"end": 708.651,
+"text": "In 167 BC he banned circumcision and the Sabbath, and set up an altar to the Greek god Zeus in the Temple."
+},
+{
+"i": 146,
+"ch": 4,
+"par": 27,
+"w0": 1935,
+"start": 709.457,
+"end": 712.976,
+"text": "An old priest named Mattathias and his five sons rose up."
+},
+{
+"i": 147,
+"ch": 4,
+"par": 27,
+"w0": 1946,
+"start": 713.451,
+"end": 717.931,
+"text": "One son, Judah, was nicknamed Maccabee, probably meaning \"the hammer\"."
+},
+{
+"i": 148,
+"ch": 4,
+"par": 27,
+"w0": 1956,
+"start": 718.221,
+"end": 722.861,
+"text": "In 164 BC the rebels took back Jerusalem and purified the Temple."
+},
+{
+"i": 149,
+"ch": 4,
+"par": 27,
+"w0": 1968,
+"start": 723.401,
+"end": 726.271,
+"text": "Jews remember it every year at Hanukkah."
+},
+{
+"i": 150,
+"ch": 4,
+"par": 27,
+"w0": 1975,
+"start": 726.271,
+"end": 732.431,
+"text": "The famous story of one day's oil burning for eight days comes from the Talmud, written down centuries later."
+},
+{
+"i": 151,
+"ch": 4,
+"par": 28,
+"w0": 1994,
+"start": 732.981,
+"end": 738.981,
+"text": "The Maccabees' family, the Hasmoneans, went on to rule an independent Jewish kingdom for about eighty years."
+},
+{
+"i": 152,
+"ch": 4,
+"par": 28,
+"w0": 2011,
+"start": 739.59,
+"end": 745.43,
+"text": "They conquered their neighbours, and forced one of them, the Idumeans in the south, to convert to Judaism."
+},
+{
+"i": 153,
+"ch": 4,
+"par": 28,
+"w0": 2029,
+"start": 745.91,
+"end": 755.038,
+"text": "Remember the Idumeans. Then two Hasmonean brothers fought a civil war over the throne, and both asked the new superpower of the Mediterranean to settle it."
+},
+{
+"i": 154,
+"ch": 4,
+"par": 28,
+"w0": 2055,
+"start": 755.442,
+"end": 756.682,
+"text": "That was a mistake."
+},
+{
+"i": 155,
+"ch": 5,
+"par": 29,
+"w0": 2059,
+"start": 757.428,
+"end": 770.187,
+"text": "In 63 BC, the Roman general Pompey arrived, settled the quarrel by taking Jerusalem himself, and walked into the Holy of Holies, the innermost room of the Temple, where only the high priest could go, once a year."
+},
+{
+"i": 156,
+"ch": 5,
+"par": 29,
+"w0": 2097,
+"start": 770.772,
+"end": 774.572,
+"text": "He found it empty. No statue, no god he could see."
+},
+{
+"i": 157,
+"ch": 5,
+"par": 29,
+"w0": 2108,
+"start": 775.142,
+"end": 776.702,
+"text": "He left the treasure alone."
+},
+{
+"i": 158,
+"ch": 5,
+"par": 29,
+"w0": 2113,
+"start": 776.992,
+"end": 779.072,
+"text": "But the Jews never forgot the insult."
+},
+{
+"i": 159,
+"ch": 5,
+"par": 30,
+"w0": 2120,
+"start": 780.028,
+"end": 782.507,
+"text": "Rome ruled through kings it chose."
+},
+{
+"i": 160,
+"ch": 5,
+"par": 30,
+"w0": 2126,
+"start": 783.082,
+"end": 788.882,
+"text": "The most famous was Herod, and Herod was an Idumean, from the people the Hasmoneans had converted."
+},
+{
+"i": 161,
+"ch": 5,
+"par": 30,
+"w0": 2143,
+"start": 789.522,
+"end": 792.722,
+"text": "Herod was a brilliant builder and a terrifying ruler."
+},
+{
+"i": 162,
+"ch": 5,
+"par": 30,
+"w0": 2152,
+"start": 792.992,
+"end": 800.952,
+"text": "He built the port of Caesarea, a palace on top of the desert rock of Masada, and he rebuilt the Temple on a vast stone platform."
+},
+{
+"i": 163,
+"ch": 5,
+"par": 30,
+"w0": 2178,
+"start": 801.472,
+"end": 803.792,
+"text": "Its western retaining wall still stands."
+},
+{
+"i": 164,
+"ch": 5,
+"par": 30,
+"w0": 2184,
+"start": 804.441,
+"end": 809.207,
+"text": "It's the Western Wall. He also had his wife and three of his own sons killed."
+},
+{
+"i": 165,
+"ch": 5,
+"par": 30,
+"w0": 2200,
+"start": 809.719,
+"end": 814.999,
+"text": "The emperor Augustus supposedly joked that it was better to be Herod's pig than Herod's son."
+},
+{
+"i": 166,
+"ch": 5,
+"par": 31,
+"w0": 2216,
+"start": 815.739,
+"end": 823.058,
+"text": "A few decades after Herod died, a Jewish preacher from Galilee, Jesus of Nazareth, came to Jerusalem at Passover."
+},
+{
+"i": 167,
+"ch": 5,
+"par": 31,
+"w0": 2235,
+"start": 823.558,
+"end": 828.038,
+"text": "The Roman governor, Pontius Pilate, had him crucified, around the year 30."
+},
+{
+"i": 168,
+"ch": 5,
+"par": 31,
+"w0": 2247,
+"start": 828.558,
+"end": 833.038,
+"text": "In 1961, a stone carved with Pilate's name was found at Caesarea."
+},
+{
+"i": 169,
+"ch": 5,
+"par": 31,
+"w0": 2259,
+"start": 833.727,
+"end": 836.705,
+"text": "Jesus's followers said he had risen from the dead."
+},
+{
+"i": 170,
+"ch": 5,
+"par": 31,
+"w0": 2268,
+"start": 837.025,
+"end": 843.065,
+"text": "Within three centuries, their faith, Christianity, would be the religion of the Roman emperor himself."
+},
+{
+"i": 171,
+"ch": 5,
+"par": 32,
+"w0": 2283,
+"start": 843.615,
+"end": 846.335,
+"text": "Under the Roman governors, the anger grew."
+},
+{
+"i": 172,
+"ch": 5,
+"par": 32,
+"w0": 2290,
+"start": 846.904,
+"end": 852.064,
+"text": "Heavy taxes, insults to the Temple, rebels and men claiming to be the messiah."
+},
+{
+"i": 173,
+"ch": 5,
+"par": 32,
+"w0": 2304,
+"start": 852.824,
+"end": 856.144,
+"text": "In the year 66, the Jews of Judea revolted."
+},
+{
+"i": 174,
+"ch": 5,
+"par": 32,
+"w0": 2313,
+"start": 856.524,
+"end": 863.244,
+"text": "Rome sent its best general, Vespasian, and when he went home to become emperor, his son Titus took over."
+},
+{
+"i": 175,
+"ch": 5,
+"par": 32,
+"w0": 2332,
+"start": 863.923,
+"end": 867.751,
+"text": "In the year 70, Titus took Jerusalem and the Temple burned."
+},
+{
+"i": 176,
+"ch": 5,
+"par": 32,
+"w0": 2343,
+"start": 868.475,
+"end": 875.24,
+"text": "The Jewish historian Josephus, who watched from the Roman side, put the number of dead in the siege at more than a million."
+},
+{
+"i": 177,
+"ch": 5,
+"par": 32,
+"w0": 2366,
+"start": 875.881,
+"end": 879.761,
+"text": "Most historians think that's far too high, but the city was ruined."
+},
+{
+"i": 178,
+"ch": 5,
+"par": 32,
+"w0": 2378,
+"start": 880.151,
+"end": 886.071,
+"text": "In Rome, you can still see the Arch of Titus, with the Temple's great seven-branched lampstand carried in his triumph."
+},
+{
+"i": 179,
+"ch": 5,
+"par": 33,
+"w0": 2398,
+"start": 887.037,
+"end": 892.477,
+"text": "The last rebels held out on Herod's old fortress of Masada until 73 or 74."
+},
+{
+"i": 180,
+"ch": 5,
+"par": 33,
+"w0": 2413,
+"start": 892.941,
+"end": 899.661,
+"text": "According to Josephus, when the Romans finally broke in, the defenders had chosen to die rather than become slaves."
+},
+{
+"i": 181,
+"ch": 5,
+"par": 33,
+"w0": 2432,
+"start": 900.341,
+"end": 902.701,
+"text": "Some archaeologists doubt parts of his story."
+},
+{
+"i": 182,
+"ch": 5,
+"par": 33,
+"w0": 2439,
+"start": 903.051,
+"end": 904.571,
+"text": "But Masada became a symbol."
+},
+{
+"i": 183,
+"ch": 5,
+"par": 33,
+"w0": 2444,
+"start": 905.201,
+"end": 907.041,
+"text": "And the Temple was never rebuilt."
+},
+{
+"i": 184,
+"ch": 5,
+"par": 33,
+"w0": 2450,
+"start": 907.681,
+"end": 911.2,
+"text": "Jews still mourn its destruction on a fast day every summer."
+},
+{
+"i": 185,
+"ch": 5,
+"par": 33,
+"w0": 2461,
+"start": 911.691,
+"end": 914.651,
+"text": "And in Judea, one more revolt was still to come."
+},
+{
+"i": 186,
+"ch": 6,
+"par": 34,
+"w0": 2471,
+"start": 915.357,
+"end": 921.717,
+"text": "In the 130s, the emperor Hadrian decided to rebuild Jerusalem as a Roman city, with a temple to Jupiter."
+},
+{
+"i": 187,
+"ch": 6,
+"par": 34,
+"w0": 2490,
+"start": 922.231,
+"end": 924.75,
+"text": "Roman writers say that's what set off the next revolt."
+},
+{
+"i": 188,
+"ch": 6,
+"par": 34,
+"w0": 2500,
+"start": 925.371,
+"end": 930.731,
+"text": "In 132, the Jews of Judea rose again, led by a man named Shimon bar Kosiba."
+},
+{
+"i": 189,
+"ch": 6,
+"par": 34,
+"w0": 2516,
+"start": 931.491,
+"end": 934.57,
+"text": "His followers called him Bar Kokhba, son of the star."
+},
+{
+"i": 190,
+"ch": 6,
+"par": 34,
+"w0": 2526,
+"start": 934.951,
+"end": 938.951,
+"text": "For about three years, he ruled an independent Judea and minted his own coins."
+},
+{
+"i": 191,
+"ch": 6,
+"par": 34,
+"w0": 2540,
+"start": 939.65,
+"end": 947.352,
+"text": "In 1960 and 1961, in a cave in the desert near the Dead Sea, archaeologists found his letters to his commanders."
+},
+{
+"i": 192,
+"ch": 6,
+"par": 34,
+"w0": 2561,
+"start": 947.925,
+"end": 950.845,
+"text": "A rebel's own voice, eighteen centuries later."
+},
+{
+"i": 193,
+"ch": 6,
+"par": 35,
+"w0": 2568,
+"start": 951.395,
+"end": 953.915,
+"text": "Rome crushed the revolt in 135."
+},
+{
+"i": 194,
+"ch": 6,
+"par": 35,
+"w0": 2574,
+"start": 954.511,
+"end": 963.574,
+"text": "The Roman historian Cassius Dio claimed that five hundred and eighty thousand Jews were killed in the fighting, and that nine hundred and eighty-five villages were destroyed."
+},
+{
+"i": 195,
+"ch": 6,
+"par": 35,
+"w0": 2601,
+"start": 964.254,
+"end": 967.773,
+"text": "The numbers may be exaggerated, but Judea was devastated."
+},
+{
+"i": 196,
+"ch": 6,
+"par": 35,
+"w0": 2610,
+"start": 968.074,
+"end": 976.394,
+"text": "Hadrian banned Jews from Jerusalem, gave the city a Roman name, Aelia Capitolina, and renamed the province Syria Palaestina."
+},
+{
+"i": 197,
+"ch": 6,
+"par": 35,
+"w0": 2629,
+"start": 977.054,
+"end": 980.494,
+"text": "The name came from the Philistines, the old enemies on the coast."
+},
+{
+"i": 198,
+"ch": 6,
+"par": 35,
+"w0": 2641,
+"start": 980.987,
+"end": 986.943,
+"text": "Remember them? Greek writers had already used the name Palestine for the region centuries before."
+},
+{
+"i": 199,
+"ch": 6,
+"par": 35,
+"w0": 2656,
+"start": 987.387,
+"end": 991.547,
+"text": "Many historians think Hadrian's renaming was meant to wipe Judea off the map."
+},
+{
+"i": 200,
+"ch": 6,
+"par": 35,
+"w0": 2669,
+"start": 991.757,
+"end": 992.997,
+"text": "It didn't wipe out the people."
+},
+{
+"i": 201,
+"ch": 6,
+"par": 35,
+"w0": 2675,
+"start": 993.647,
+"end": 996.007,
+"text": "But it gave the land the other name it still carries."
+},
+{
+"i": 202,
+"ch": 6,
+"par": 36,
+"w0": 2686,
+"start": 996.943,
+"end": 1000.102,
+"text": "Jewish life moved north, to Galilee, and abroad."
+},
+{
+"i": 203,
+"ch": 6,
+"par": 36,
+"w0": 2694,
+"start": 1000.737,
+"end": 1007.737,
+"text": "Around the year 200, rabbis in Galilee wrote down the oral law in a book called the Mishnah, and later the Jerusalem Talmud."
+},
+{
+"i": 204,
+"ch": 6,
+"par": 36,
+"w0": 2717,
+"start": 1008.207,
+"end": 1012.407,
+"text": "Judaism became a faith that lived in books, and in the hope of return."
+},
+{
+"i": 205,
+"ch": 6,
+"par": 37,
+"w0": 2731,
+"start": 1013.343,
+"end": 1015.103,
+"text": "Then Rome changed its religion."
+},
+{
+"i": 206,
+"ch": 6,
+"par": 37,
+"w0": 2736,
+"start": 1015.737,
+"end": 1024.217,
+"text": "The emperor Constantine became a Christian, and in the 320s his mother, Helena, toured the land looking for the places of Jesus's life."
+},
+{
+"i": 207,
+"ch": 6,
+"par": 37,
+"w0": 2759,
+"start": 1024.787,
+"end": 1029.587,
+"text": "Over the spot believed to be his tomb, Constantine built the Church of the Holy Sepulchre."
+},
+{
+"i": 208,
+"ch": 6,
+"par": 37,
+"w0": 2775,
+"start": 1030.107,
+"end": 1037.507,
+"text": "Pilgrims came from all over the empire, monks filled the desert with monasteries, and Palestine became the Holy Land."
+},
+{
+"i": 209,
+"ch": 6,
+"par": 37,
+"w0": 2794,
+"start": 1038.137,
+"end": 1041.216,
+"text": "Today six churches share the Holy Sepulchre."
+},
+{
+"i": 210,
+"ch": 6,
+"par": 37,
+"w0": 2801,
+"start": 1041.949,
+"end": 1049.366,
+"text": "A wooden ladder has stood on a ledge above its entrance since at least the 1700s, because moving it would need all of them to agree."
+},
+{
+"i": 211,
+"ch": 6,
+"par": 38,
+"w0": 2827,
+"start": 1050.261,
+"end": 1056.901,
+"text": "In 614, the Persians invaded, helped by local Jews who hoped for better rule, and took Jerusalem."
+},
+{
+"i": 212,
+"ch": 6,
+"par": 38,
+"w0": 2844,
+"start": 1057.125,
+"end": 1060.884,
+"text": "The Byzantine emperor Heraclius won it all back by 630."
+},
+{
+"i": 213,
+"ch": 6,
+"par": 38,
+"w0": 2854,
+"start": 1061.505,
+"end": 1064.905,
+"text": "But Rome and Persia had fought each other almost to exhaustion."
+},
+{
+"i": 214,
+"ch": 6,
+"par": 38,
+"w0": 2865,
+"start": 1065.555,
+"end": 1068.755,
+"text": "And in the desert to the south, a new power was rising."
+},
+{
+"i": 215,
+"ch": 7,
+"par": 39,
+"w0": 2877,
+"start": 1069.305,
+"end": 1076.785,
+"text": "In Arabia, the Prophet Muhammad had preached a new faith, Islam, which honoured Abraham, Moses, David and Jesus as prophets."
+},
+{
+"i": 216,
+"ch": 7,
+"par": 39,
+"w0": 2897,
+"start": 1077.404,
+"end": 1082.724,
+"text": "The Quran tells of a Night Journey, in which Muhammad was carried from Mecca to \"the farthest mosque\"."
+},
+{
+"i": 217,
+"ch": 7,
+"par": 39,
+"w0": 2915,
+"start": 1083.444,
+"end": 1088.564,
+"text": "Muslim tradition places that mosque in Jerusalem, and says Muhammad rose to heaven from there."
+},
+{
+"i": 218,
+"ch": 7,
+"par": 39,
+"w0": 2930,
+"start": 1088.764,
+"end": 1094.484,
+"text": "For a time, the first Muslims even prayed facing Jerusalem, before the direction of prayer was changed to Mecca."
+},
+{
+"i": 219,
+"ch": 7,
+"par": 40,
+"w0": 2949,
+"start": 1095.419,
+"end": 1102.568,
+"text": "Muhammad died in 632. Four years later, Arab armies destroyed a Byzantine army at the Yarmouk river."
+},
+{
+"i": 220,
+"ch": 7,
+"par": 40,
+"w0": 2966,
+"start": 1103.191,
+"end": 1110.711,
+"text": "Jerusalem held out, then surrendered, in 637 or 638, to the caliph Umar, who came in person."
+},
+{
+"i": 221,
+"ch": 7,
+"par": 40,
+"w0": 2983,
+"start": 1111.341,
+"end": 1121.66,
+"text": "The story goes that the patriarch Sophronius showed him the Church of the Holy Sepulchre, and when the time came to pray, Umar went outside, so that later Muslims wouldn't turn the church into a mosque."
+},
+{
+"i": 222,
+"ch": 7,
+"par": 40,
+"w0": 3019,
+"start": 1122.061,
+"end": 1125.221,
+"text": "It's a legend. But the church is still a church."
+},
+{
+"i": 223,
+"ch": 7,
+"par": 40,
+"w0": 3029,
+"start": 1125.751,
+"end": 1131.391,
+"text": "And Jews, kept out of Jerusalem by the Romans and the Byzantines, were allowed to live in the city again."
+},
+{
+"i": 224,
+"ch": 7,
+"par": 41,
+"w0": 3049,
+"start": 1132.297,
+"end": 1137.017,
+"text": "On the old Temple Mount, which the Christians had left as a ruin, the new rulers built."
+},
+{
+"i": 225,
+"ch": 7,
+"par": 41,
+"w0": 3066,
+"start": 1137.691,
+"end": 1150.331,
+"text": "In 691 or 692, the caliph Abd al-Malik finished the Dome of the Rock, over a stone sacred to Jews as the heart of the Temple, and to Muslims as the place of Muhammad's journey to heaven."
+},
+{
+"i": 226,
+"ch": 7,
+"par": 41,
+"w0": 3103,
+"start": 1150.661,
+"end": 1153.781,
+"text": "It's one of the oldest Islamic monuments still standing."
+},
+{
+"i": 227,
+"ch": 7,
+"par": 41,
+"w0": 3112,
+"start": 1154.441,
+"end": 1156.721,
+"text": "Next to it rose the al-Aqsa Mosque."
+},
+{
+"i": 228,
+"ch": 7,
+"par": 41,
+"w0": 3119,
+"start": 1157.491,
+"end": 1159.65,
+"text": "Jews call that hill the Temple Mount."
+},
+{
+"i": 229,
+"ch": 7,
+"par": 41,
+"w0": 3126,
+"start": 1160.291,
+"end": 1162.77,
+"text": "Muslims call it the Noble Sanctuary."
+},
+{
+"i": 230,
+"ch": 7,
+"par": 41,
+"w0": 3132,
+"start": 1163.011,
+"end": 1166.171,
+"text": "Same hill. Two names. Remember that hill."
+},
+{
+"i": 231,
+"ch": 7,
+"par": 42,
+"w0": 3139,
+"start": 1166.721,
+"end": 1170.801,
+"text": "The Arabs called the province Filastin, and built a new capital at Ramla."
+},
+{
+"i": 232,
+"ch": 7,
+"par": 42,
+"w0": 3152,
+"start": 1171.46,
+"end": 1177.18,
+"text": "Over centuries, Arabic replaced Aramaic and Greek, and slowly most of the people became Muslim."
+},
+{
+"i": 233,
+"ch": 7,
+"par": 42,
+"w0": 3167,
+"start": 1177.66,
+"end": 1183.38,
+"text": "For long stretches, the three faiths lived side by side, unequal but mostly at peace."
+},
+{
+"i": 234,
+"ch": 7,
+"par": 42,
+"w0": 3182,
+"start": 1183.78,
+"end": 1191.18,
+"text": "There were exceptions. In 1009, a Fatimid caliph in Cairo, al-Hakim, had the Church of the Holy Sepulchre torn down."
+},
+{
+"i": 235,
+"ch": 7,
+"par": 42,
+"w0": 3202,
+"start": 1191.81,
+"end": 1198.53,
+"text": "Then, in the 1070s, Turkish warriors from Central Asia, the Seljuks, swept into the region and took Jerusalem."
+},
+{
+"i": 236,
+"ch": 7,
+"par": 42,
+"w0": 3220,
+"start": 1199.11,
+"end": 1202.55,
+"text": "The Christian emperor in Constantinople asked the Pope for help."
+},
+{
+"i": 237,
+"ch": 7,
+"par": 42,
+"w0": 3230,
+"start": 1203.02,
+"end": 1204.94,
+"text": "He got far more than he asked for."
+},
+{
+"i": 238,
+"ch": 8,
+"par": 43,
+"w0": 3238,
+"start": 1205.486,
+"end": 1212.406,
+"text": "In 1095, at Clermont, in France, Pope Urban the Second called on Christians to march east and take Jerusalem."
+},
+{
+"i": 239,
+"ch": 8,
+"par": 43,
+"w0": 3257,
+"start": 1213.16,
+"end": 1219.0,
+"text": "Tens of thousands went. On the way, crusader bands massacred Jewish communities in the Rhineland."
+},
+{
+"i": 240,
+"ch": 8,
+"par": 43,
+"w0": 3272,
+"start": 1219.66,
+"end": 1223.82,
+"text": "In July 1099, after a terrible march, they stormed Jerusalem."
+},
+{
+"i": 241,
+"ch": 8,
+"par": 43,
+"w0": 3282,
+"start": 1224.529,
+"end": 1230.018,
+"text": "Christian and Muslim chroniclers both describe a massacre of the city's Muslims and Jews."
+},
+{
+"i": 242,
+"ch": 8,
+"par": 43,
+"w0": 3296,
+"start": 1230.432,
+"end": 1234.773,
+"text": "A Muslim historian writing more than a century later put the dead at seventy thousand."
+},
+{
+"i": 243,
+"ch": 8,
+"par": 43,
+"w0": 3311,
+"start": 1235.476,
+"end": 1238.356,
+"text": "Modern historians think the real number was far lower."
+},
+{
+"i": 244,
+"ch": 8,
+"par": 43,
+"w0": 3320,
+"start": 1238.796,
+"end": 1242.116,
+"text": "But the city was emptied of its Muslim and Jewish inhabitants."
+},
+{
+"i": 245,
+"ch": 8,
+"par": 44,
+"w0": 3331,
+"start": 1243.082,
+"end": 1245.641,
+"text": "The crusaders founded the Kingdom of Jerusalem."
+},
+{
+"i": 246,
+"ch": 8,
+"par": 44,
+"w0": 3338,
+"start": 1245.896,
+"end": 1254.015,
+"text": "They turned the Dome of the Rock into a church, and gave the al-Aqsa Mosque to a new order of fighting monks, who took their name from the Temple of Solomon."
+},
+{
+"i": 247,
+"ch": 8,
+"par": 44,
+"w0": 3369,
+"start": 1254.686,
+"end": 1258.806,
+"text": "The Templars. If you watched our film on France, you know how that ended."
+},
+{
+"i": 248,
+"ch": 8,
+"par": 45,
+"w0": 3383,
+"start": 1259.602,
+"end": 1262.962,
+"text": "For eighty-eight years the kingdom held on, behind its castles."
+},
+{
+"i": 249,
+"ch": 8,
+"par": 45,
+"w0": 3393,
+"start": 1263.676,
+"end": 1269.116,
+"text": "Then the Muslim world united behind Saladin, a Kurdish sultan who ruled Egypt and Syria."
+},
+{
+"i": 250,
+"ch": 8,
+"par": 45,
+"w0": 3408,
+"start": 1269.397,
+"end": 1280.587,
+"text": "On the fourth of July 1187, on a dry hill called the Horns of Hattin, above the Sea of Galilee, Saladin's army trapped the crusaders, cut off from water, and destroyed them."
+},
+{
+"i": 251,
+"ch": 8,
+"par": 45,
+"w0": 3440,
+"start": 1281.092,
+"end": 1285.892,
+"text": "In October, Jerusalem surrendered. Saladin let its people buy their freedom."
+},
+{
+"i": 252,
+"ch": 8,
+"par": 45,
+"w0": 3451,
+"start": 1286.342,
+"end": 1288.421,
+"text": "Those who couldn't pay were enslaved."
+},
+{
+"i": 253,
+"ch": 8,
+"par": 45,
+"w0": 3457,
+"start": 1289.111,
+"end": 1292.26,
+"text": "But there was no massacre, as there had been in 1099."
+},
+{
+"i": 254,
+"ch": 8,
+"par": 46,
+"w0": 3468,
+"start": 1292.85,
+"end": 1299.25,
+"text": "Europe answered with the Third Crusade, led by Richard the Lionheart of England and Philip Augustus of France."
+},
+{
+"i": 255,
+"ch": 8,
+"par": 46,
+"w0": 3486,
+"start": 1299.859,
+"end": 1302.139,
+"text": "Yes, the same Philip who took Normandy."
+},
+{
+"i": 256,
+"ch": 8,
+"par": 46,
+"w0": 3493,
+"start": 1302.709,
+"end": 1304.828,
+"text": "They took Acre in 1191."
+},
+{
+"i": 257,
+"ch": 8,
+"par": 46,
+"w0": 3498,
+"start": 1305.119,
+"end": 1308.918,
+"text": "Twice Richard came close to Jerusalem, and twice he turned back."
+},
+{
+"i": 258,
+"ch": 8,
+"par": 46,
+"w0": 3509,
+"start": 1309.539,
+"end": 1312.379,
+"text": "In the end, he and Saladin signed a truce."
+},
+{
+"i": 259,
+"ch": 8,
+"par": 46,
+"w0": 3518,
+"start": 1312.809,
+"end": 1316.609,
+"text": "The crusaders kept the coast, and Christian pilgrims could visit Jerusalem."
+},
+{
+"i": 260,
+"ch": 8,
+"par": 46,
+"w0": 3529,
+"start": 1317.349,
+"end": 1322.469,
+"text": "The crusader states clung on to the coast for another century, with Acre as their capital."
+},
+{
+"i": 261,
+"ch": 8,
+"par": 46,
+"w0": 3545,
+"start": 1322.819,
+"end": 1327.699,
+"text": "And on the far side of Asia, an army bigger than any crusade was about to come west."
+},
+{
+"i": 262,
+"ch": 9,
+"par": 47,
+"w0": 3563,
+"start": 1328.624,
+"end": 1331.645,
+"text": "In 1258, the Mongols destroyed Baghdad."
+},
+{
+"i": 263,
+"ch": 9,
+"par": 47,
+"w0": 3569,
+"start": 1332.264,
+"end": 1333.904,
+"text": "Then they came for Syria."
+},
+{
+"i": 264,
+"ch": 9,
+"par": 47,
+"w0": 3574,
+"start": 1334.454,
+"end": 1342.094,
+"text": "In Egypt, power had just been seized by the Mamluks, soldiers bought as slave boys, trained for war, and freed to serve."
+},
+{
+"i": 265,
+"ch": 9,
+"par": 47,
+"w0": 3596,
+"start": 1342.324,
+"end": 1350.204,
+"text": "In September 1260, the Mamluks met the Mongols at Ain Jalut, the Spring of Goliath, at the far end of the same valley as Megiddo."
+},
+{
+"i": 266,
+"ch": 9,
+"par": 47,
+"w0": 3621,
+"start": 1350.684,
+"end": 1356.484,
+"text": "And the Mamluks won. It was one of the first great defeats the Mongols had ever suffered in open battle."
+},
+{
+"i": 267,
+"ch": 9,
+"par": 47,
+"w0": 3641,
+"start": 1356.964,
+"end": 1359.764,
+"text": "The bridge had been held, this time, from the south."
+},
+{
+"i": 268,
+"ch": 9,
+"par": 48,
+"w0": 3651,
+"start": 1360.52,
+"end": 1362.679,
+"text": "Then the Mamluks turned on the crusaders."
+},
+{
+"i": 269,
+"ch": 9,
+"par": 48,
+"w0": 3658,
+"start": 1363.024,
+"end": 1370.344,
+"text": "In 1291, Acre fell, and the Mamluks pulled down the coastal cities so that no crusader army could land there again."
+},
+{
+"i": 270,
+"ch": 9,
+"par": 48,
+"w0": 3679,
+"start": 1370.954,
+"end": 1375.274,
+"text": "For more than two centuries, the land was a quiet province ruled from Cairo."
+},
+{
+"i": 271,
+"ch": 9,
+"par": 49,
+"w0": 3693,
+"start": 1376.11,
+"end": 1381.79,
+"text": "In 1516, the Ottoman Turks beat the Mamluks in Syria, and the next year they took Egypt."
+},
+{
+"i": 272,
+"ch": 9,
+"par": 49,
+"w0": 3710,
+"start": 1382.454,
+"end": 1386.254,
+"text": "The bridge changed hands again, this time for four hundred years."
+},
+{
+"i": 273,
+"ch": 9,
+"par": 49,
+"w0": 3721,
+"start": 1386.624,
+"end": 1392.984,
+"text": "Sultan Suleiman the Magnificent rebuilt the walls of Jerusalem between 1537 and 1541."
+},
+{
+"i": 274,
+"ch": 9,
+"par": 49,
+"w0": 3734,
+"start": 1393.424,
+"end": 1396.063,
+"text": "They're the walls that stand around the Old City today."
+},
+{
+"i": 275,
+"ch": 9,
+"par": 50,
+"w0": 3744,
+"start": 1396.613,
+"end": 1399.133,
+"text": "The land wasn't one province under the Ottomans."
+},
+{
+"i": 276,
+"ch": 9,
+"par": 50,
+"w0": 3752,
+"start": 1399.802,
+"end": 1404.842,
+"text": "It was split into districts, run from Damascus, from Sidon, and later from Beirut."
+},
+{
+"i": 277,
+"ch": 9,
+"par": 50,
+"w0": 3766,
+"start": 1405.502,
+"end": 1411.502,
+"text": "Most people were Arabic-speaking Muslim farmers in hill villages, with Christian and Jewish communities in the towns."
+},
+{
+"i": 278,
+"ch": 9,
+"par": 50,
+"w0": 3783,
+"start": 1411.922,
+"end": 1419.842,
+"text": "Jews expelled from Spain in 1492 came to the hill town of Safed, in Galilee, which became a world centre of Jewish mysticism."
+},
+{
+"i": 279,
+"ch": 9,
+"par": 50,
+"w0": 3806,
+"start": 1420.352,
+"end": 1422.871,
+"text": "Christian pilgrims kept coming to the holy places."
+},
+{
+"i": 280,
+"ch": 9,
+"par": 50,
+"w0": 3814,
+"start": 1423.562,
+"end": 1426.842,
+"text": "And for most of three centuries, the great empires were busy elsewhere."
+},
+{
+"i": 281,
+"ch": 9,
+"par": 51,
+"w0": 3826,
+"start": 1427.758,
+"end": 1433.158,
+"text": "Then, in 1799, a man in a two-cornered hat came marching up the old coast road."
+},
+{
+"i": 282,
+"ch": 10,
+"par": 52,
+"w0": 3842,
+"start": 1433.868,
+"end": 1436.988,
+"text": "Napoleon Bonaparte had conquered Egypt the year before."
+},
+{
+"i": 283,
+"ch": 10,
+"par": 52,
+"w0": 3850,
+"start": 1437.512,
+"end": 1443.632,
+"text": "Now an Ottoman army was gathering against him in Syria, and he decided to strike first, up the old road."
+},
+{
+"i": 284,
+"ch": 10,
+"par": 52,
+"w0": 3870,
+"start": 1444.252,
+"end": 1448.572,
+"text": "In February 1799 he marched in with about thirteen thousand men."
+},
+{
+"i": 285,
+"ch": 10,
+"par": 52,
+"w0": 3881,
+"start": 1449.321,
+"end": 1457.83,
+"text": "He took Gaza, then Jaffa, where his troops sacked the town, and where he had thousands of prisoners who had surrendered executed on the beach."
+},
+{
+"i": 286,
+"ch": 10,
+"par": 52,
+"w0": 3906,
+"start": 1457.995,
+"end": 1459.915,
+"text": "Then plague broke out in his army."
+},
+{
+"i": 287,
+"ch": 10,
+"par": 53,
+"w0": 3913,
+"start": 1460.831,
+"end": 1466.911,
+"text": "At Acre, the Ottoman governor, Ahmad al-Jazzar, nicknamed the Butcher, refused to surrender."
+},
+{
+"i": 288,
+"ch": 10,
+"par": 53,
+"w0": 3926,
+"start": 1467.525,
+"end": 1474.845,
+"text": "A British naval squadron under Sir Sidney Smith captured the ships carrying Napoleon's heavy siege guns, and helped defend the walls."
+},
+{
+"i": 289,
+"ch": 10,
+"par": 53,
+"w0": 3947,
+"start": 1475.525,
+"end": 1478.765,
+"text": "From March to May, the French attacked again and again."
+},
+{
+"i": 290,
+"ch": 10,
+"par": 53,
+"w0": 3957,
+"start": 1479.145,
+"end": 1487.264,
+"text": "Meanwhile, in April, at the foot of Mount Tabor, in that same valley, French troops crushed an Ottoman army that had come to relieve Acre."
+},
+{
+"i": 291,
+"ch": 10,
+"par": 53,
+"w0": 3982,
+"start": 1488.025,
+"end": 1489.945,
+"text": "One more battle for the valley's list."
+},
+{
+"i": 292,
+"ch": 10,
+"par": 53,
+"w0": 3989,
+"start": 1490.525,
+"end": 1492.085,
+"text": "But it didn't save the siege."
+},
+{
+"i": 293,
+"ch": 10,
+"par": 53,
+"w0": 3995,
+"start": 1492.685,
+"end": 1497.045,
+"text": "Acre held. In May, Napoleon gave up and marched back to Egypt."
+},
+{
+"i": 294,
+"ch": 10,
+"par": 53,
+"w0": 4007,
+"start": 1497.396,
+"end": 1503.229,
+"text": "So the man in the most famous hat in history was stopped by a governor called the Butcher and a British sea captain."
+},
+{
+"i": 295,
+"ch": 10,
+"par": 54,
+"w0": 4030,
+"start": 1503.779,
+"end": 1513.659,
+"text": "The bridge kept working. In 1831, the ruler of Egypt, Muhammad Ali, broke with his Ottoman masters and sent his son Ibrahim up the same road."
+},
+{
+"i": 296,
+"ch": 10,
+"par": 54,
+"w0": 4056,
+"start": 1514.188,
+"end": 1517.907,
+"text": "He took Acre after a long siege, and the whole of Syria with it."
+},
+{
+"i": 297,
+"ch": 10,
+"par": 54,
+"w0": 4070,
+"start": 1518.618,
+"end": 1524.898,
+"text": "In 1840, a British and Austrian fleet bombarded Acre again, this time to give it back to the Ottomans."
+},
+{
+"i": 298,
+"ch": 10,
+"par": 54,
+"w0": 4089,
+"start": 1525.339,
+"end": 1529.213,
+"text": "Acre, apparently, was a very popular place to point cannons at."
+},
+{
+"i": 299,
+"ch": 10,
+"par": 55,
+"w0": 4100,
+"start": 1530.111,
+"end": 1532.19,
+"text": "Then Europe arrived without armies."
+},
+{
+"i": 300,
+"ch": 10,
+"par": 55,
+"w0": 4105,
+"start": 1532.814,
+"end": 1541.856,
+"text": "Consuls, missionaries, and scholars with a Bible in one hand and a measuring tape in the other, mapping every village for the British Palestine Exploration Fund."
+},
+{
+"i": 301,
+"ch": 10,
+"par": 55,
+"w0": 4131,
+"start": 1542.473,
+"end": 1544.913,
+"text": "Steamships brought pilgrims and tourists."
+},
+{
+"i": 302,
+"ch": 10,
+"par": 55,
+"w0": 4136,
+"start": 1545.283,
+"end": 1547.763,
+"text": "And the churches quarrelled over the holy places."
+},
+{
+"i": 303,
+"ch": 10,
+"par": 55,
+"w0": 4144,
+"start": 1548.463,
+"end": 1555.063,
+"text": "A fight between Catholic and Orthodox monks over the keys of the Church of the Nativity in Bethlehem helped start the Crimean War."
+},
+{
+"i": 304,
+"ch": 10,
+"par": 55,
+"w0": 4167,
+"start": 1555.663,
+"end": 1562.623,
+"text": "In 1852, the Sultan froze the rights of every church at the holy sites, in an arrangement called the Status Quo."
+},
+{
+"i": 305,
+"ch": 10,
+"par": 55,
+"w0": 4188,
+"start": 1563.283,
+"end": 1565.603,
+"text": "It still applies. Remember that ladder."
+},
+{
+"i": 306,
+"ch": 10,
+"par": 56,
+"w0": 4194,
+"start": 1566.239,
+"end": 1572.919,
+"text": "And a new idea was spreading across the world: that every people is a nation, and every nation should rule itself."
+},
+{
+"i": 307,
+"ch": 10,
+"par": 56,
+"w0": 4215,
+"start": 1573.463,
+"end": 1576.462,
+"text": "It was about to reach this land from two directions at once."
+},
+{
+"i": 308,
+"ch": 11,
+"par": 57,
+"w0": 4227,
+"start": 1577.319,
+"end": 1582.319,
+"text": "In 1881, revolutionaries assassinated Tsar Alexander the Second of Russia."
+},
+{
+"i": 309,
+"ch": 11,
+"par": 57,
+"w0": 4237,
+"start": 1582.913,
+"end": 1586.353,
+"text": "Waves of attacks on Jews, called pogroms, followed."
+},
+{
+"i": 310,
+"ch": 11,
+"par": 57,
+"w0": 4245,
+"start": 1586.683,
+"end": 1588.962,
+"text": "Most Jews who fled went to America."
+},
+{
+"i": 311,
+"ch": 11,
+"par": 57,
+"w0": 4252,
+"start": 1589.573,
+"end": 1594.693,
+"text": "But in 1882, a few thousand idealists went to Ottoman Palestine, to farm."
+},
+{
+"i": 312,
+"ch": 11,
+"par": 57,
+"w0": 4265,
+"start": 1595.373,
+"end": 1598.932,
+"text": "They called it the First Aliyah, the first going up."
+},
+{
+"i": 313,
+"ch": 11,
+"par": 57,
+"w0": 4275,
+"start": 1599.563,
+"end": 1613.523,
+"text": "At the time, by most estimates, about twenty-four thousand Jews lived in the land, most of them in the old holy cities of Jerusalem, Hebron, Safed and Tiberias, among some four hundred and fifty thousand Muslim and Christian Arabs."
+},
+{
+"i": 314,
+"ch": 11,
+"par": 58,
+"w0": 4314,
+"start": 1614.113,
+"end": 1620.273,
+"text": "In 1894, in Paris, a French Jewish officer, Alfred Dreyfus, was falsely convicted of treason."
+},
+{
+"i": 315,
+"ch": 11,
+"par": 58,
+"w0": 4329,
+"start": 1620.939,
+"end": 1625.023,
+"text": "At his public disgrace, crowds shouted \"Death to the Jews\"."
+},
+{
+"i": 316,
+"ch": 11,
+"par": 58,
+"w0": 4339,
+"start": 1625.689,
+"end": 1628.929,
+"text": "Watching was a journalist from Vienna, Theodor Herzl."
+},
+{
+"i": 317,
+"ch": 11,
+"par": 58,
+"w0": 4347,
+"start": 1629.199,
+"end": 1632.158,
+"text": "He had once thought Jews could simply blend into Europe."
+},
+{
+"i": 318,
+"ch": 11,
+"par": 58,
+"w0": 4357,
+"start": 1632.879,
+"end": 1637.879,
+"text": "He later said the Dreyfus affair changed his mind, though historians think other things did too."
+},
+{
+"i": 319,
+"ch": 11,
+"par": 58,
+"w0": 4373,
+"start": 1638.429,
+"end": 1641.789,
+"text": "In 1896 he published a short book, The Jewish State."
+},
+{
+"i": 320,
+"ch": 11,
+"par": 58,
+"w0": 4383,
+"start": 1642.479,
+"end": 1647.159,
+"text": "In 1897, he gathered the First Zionist Congress in Basel, in Switzerland."
+},
+{
+"i": 321,
+"ch": 11,
+"par": 58,
+"w0": 4395,
+"start": 1647.549,
+"end": 1656.789,
+"text": "Afterwards, he wrote in his diary: \"At Basel I founded the Jewish State.\" Perhaps in five years, he added, and certainly in fifty, everyone would see it."
+},
+{
+"i": 322,
+"ch": 11,
+"par": 58,
+"w0": 4422,
+"start": 1657.455,
+"end": 1658.499,
+"text": "Remember that number."
+},
+{
+"i": 323,
+"ch": 11,
+"par": 59,
+"w0": 4425,
+"start": 1659.397,
+"end": 1666.117,
+"text": "The settlers brought back Hebrew, a language that for many centuries had been used for prayer and study, but not spoken at home."
+},
+{
+"i": 324,
+"ch": 11,
+"par": 59,
+"w0": 4448,
+"start": 1666.753,
+"end": 1673.711,
+"text": "Eliezer Ben-Yehuda raised his son to speak only Hebrew, which at the time meant the boy had almost nobody to talk to."
+},
+{
+"i": 325,
+"ch": 11,
+"par": 59,
+"w0": 4470,
+"start": 1674.158,
+"end": 1680.878,
+"text": "In 1909, sixty-six families met on the sand dunes outside Jaffa and shared out their building plots with a lottery of seashells."
+},
+{
+"i": 326,
+"ch": 11,
+"par": 59,
+"w0": 4492,
+"start": 1681.418,
+"end": 1683.988,
+"text": "That neighbourhood became Tel Aviv."
+},
+{
+"i": 327,
+"ch": 11,
+"par": 59,
+"w0": 4497,
+"start": 1683.988,
+"end": 1690.428,
+"text": "In 1910, the first kibbutz, a farm owned and run by everyone who worked it, was founded by the Sea of Galilee."
+},
+{
+"i": 328,
+"ch": 11,
+"par": 60,
+"w0": 4519,
+"start": 1691.354,
+"end": 1692.794,
+"text": "But this was not an empty land."
+},
+{
+"i": 329,
+"ch": 11,
+"par": 60,
+"w0": 4526,
+"start": 1693.158,
+"end": 1699.478,
+"text": "Palestinian Arabs had their towns and families, their olive groves and orange groves, going back generations."
+},
+{
+"i": 330,
+"ch": 11,
+"par": 60,
+"w0": 4542,
+"start": 1700.188,
+"end": 1708.187,
+"text": "Much of the land the settlers bought came from big landowners who lived in Beirut or Damascus, and some of the Arab farmers who worked it lost their living."
+},
+{
+"i": 331,
+"ch": 11,
+"par": 60,
+"w0": 4571,
+"start": 1708.738,
+"end": 1715.858,
+"text": "Arab newspapers, like one founded in Jaffa in 1911 and named Filastin, warned against selling land to the Zionists."
+},
+{
+"i": 332,
+"ch": 11,
+"par": 60,
+"w0": 4590,
+"start": 1716.538,
+"end": 1721.658,
+"text": "At the same time, Arabs across the Ottoman Empire were forming their own national movement."
+},
+{
+"i": 333,
+"ch": 11,
+"par": 60,
+"w0": 4605,
+"start": 1721.958,
+"end": 1723.638,
+"text": "They wanted to rule themselves too."
+},
+{
+"i": 334,
+"ch": 11,
+"par": 61,
+"w0": 4611,
+"start": 1724.554,
+"end": 1729.354,
+"text": "Two peoples were waking up as nations, on the same soil, in the same years."
+},
+{
+"i": 335,
+"ch": 11,
+"par": 61,
+"w0": 4626,
+"start": 1729.988,
+"end": 1735.708,
+"text": "And then a world war came, and the empire that had held both of them for four hundred years fell apart."
+},
+{
+"i": 336,
+"ch": 12,
+"par": 62,
+"w0": 4647,
+"start": 1736.258,
+"end": 1740.217,
+"text": "In 1914, the Ottomans joined the First World War on Germany's side."
+},
+{
+"i": 337,
+"ch": 12,
+"par": 62,
+"w0": 4659,
+"start": 1740.707,
+"end": 1741.987,
+"text": "Britain needed allies."
+},
+{
+"i": 338,
+"ch": 12,
+"par": 62,
+"w0": 4662,
+"start": 1742.697,
+"end": 1754.217,
+"text": "In 1915 and 1916, in letters to Sharif Hussein of Mecca, the British high commissioner in Egypt, Henry McMahon, promised to support Arab independence if the Arabs rose against the Turks."
+},
+{
+"i": 339,
+"ch": 12,
+"par": 62,
+"w0": 4693,
+"start": 1754.617,
+"end": 1758.137,
+"text": "Whether that promise included Palestine has been argued about ever since."
+},
+{
+"i": 340,
+"ch": 12,
+"par": 62,
+"w0": 4704,
+"start": 1758.797,
+"end": 1763.197,
+"text": "In 1916, the Arab Revolt began, with a British officer named T."
+},
+{
+"i": 341,
+"ch": 12,
+"par": 62,
+"w0": 4716,
+"start": 1763.907,
+"end": 1765.547,
+"text": "E. Lawrence riding alongside it."
+},
+{
+"i": 342,
+"ch": 12,
+"par": 62,
+"w0": 4721,
+"start": 1766.197,
+"end": 1775.397,
+"text": "Meanwhile, in a secret deal called Sykes-Picot, Britain and France planned to divide the region between themselves, with Palestine under some kind of international rule."
+},
+{
+"i": 343,
+"ch": 12,
+"par": 63,
+"w0": 4746,
+"start": 1776.023,
+"end": 1782.743,
+"text": "And on the second of November 1917, the British Foreign Secretary, Arthur Balfour, sent a letter to Lord Rothschild."
+},
+{
+"i": 344,
+"ch": 12,
+"par": 63,
+"w0": 4765,
+"start": 1783.497,
+"end": 1795.896,
+"text": "His Majesty's Government, it said, viewed with favour the establishment in Palestine of a national home for the Jewish people, and nothing would be done to harm the civil and religious rights of the existing non-Jewish communities in Palestine."
+},
+{
+"i": 345,
+"ch": 12,
+"par": 63,
+"w0": 4804,
+"start": 1796.597,
+"end": 1803.317,
+"text": "Sixty-seven words. Three promises about one small land, from one government, in about two years."
+},
+{
+"i": 346,
+"ch": 12,
+"par": 63,
+"w0": 4819,
+"start": 1803.968,
+"end": 1805.509,
+"text": "What could possibly go wrong?"
+},
+{
+"i": 347,
+"ch": 12,
+"par": 64,
+"w0": 4824,
+"start": 1806.198,
+"end": 1810.037,
+"text": "In December 1917, General Edmund Allenby took Jerusalem."
+},
+{
+"i": 348,
+"ch": 12,
+"par": 64,
+"w0": 4832,
+"start": 1810.772,
+"end": 1815.092,
+"text": "He got off his horse and walked in through the Jaffa Gate on foot, as a mark of respect."
+},
+{
+"i": 349,
+"ch": 12,
+"par": 64,
+"w0": 4851,
+"start": 1815.722,
+"end": 1822.122,
+"text": "Nineteen years earlier, the German Kaiser had wanted to ride in, so the Ottomans had opened a gap in the wall beside the gate for him."
+},
+{
+"i": 350,
+"ch": 12,
+"par": 64,
+"w0": 4877,
+"start": 1822.772,
+"end": 1830.132,
+"text": "In September 1918, Allenby crushed the last Ottoman armies in the valley below Megiddo, and he called the battle Megiddo."
+},
+{
+"i": 351,
+"ch": 12,
+"par": 64,
+"w0": 4897,
+"start": 1830.542,
+"end": 1834.341,
+"text": "Afterwards, he took the title Viscount Allenby of Megiddo."
+},
+{
+"i": 352,
+"ch": 12,
+"par": 64,
+"w0": 4906,
+"start": 1834.822,
+"end": 1836.462,
+"text": "The bridge, one more time."
+},
+{
+"i": 353,
+"ch": 12,
+"par": 65,
+"w0": 4911,
+"start": 1837.012,
+"end": 1843.332,
+"text": "After the war, the League of Nations gave Britain a mandate to rule Palestine, and wrote the Balfour Declaration into it."
+},
+{
+"i": 354,
+"ch": 12,
+"par": 65,
+"w0": 4932,
+"start": 1843.851,
+"end": 1849.611,
+"text": "Britain's first census, in 1922, counted about seven hundred and fifty-seven thousand people."
+},
+{
+"i": 355,
+"ch": 12,
+"par": 65,
+"w0": 4945,
+"start": 1850.101,
+"end": 1855.461,
+"text": "About seventy-eight percent were Muslims, almost ten percent Christians, and about eleven percent Jews."
+},
+{
+"i": 356,
+"ch": 12,
+"par": 65,
+"w0": 4959,
+"start": 1855.871,
+"end": 1863.511,
+"text": "Britain had promised a national home to one people, in a land where another people was the large majority, and it had promised to protect both."
+},
+{
+"i": 357,
+"ch": 12,
+"par": 65,
+"w0": 4985,
+"start": 1864.111,
+"end": 1868.111,
+"text": "It would spend the next thirty years finding out that it couldn't keep both promises."
+},
+{
+"i": 358,
+"ch": 13,
+"par": 66,
+"w0": 5000,
+"start": 1868.927,
+"end": 1874.727,
+"text": "The violence started early. Riots in Jerusalem in 1920, and in Jaffa in 1921."
+},
+{
+"i": 359,
+"ch": 13,
+"par": 66,
+"w0": 5014,
+"start": 1875.351,
+"end": 1883.35,
+"text": "In 1929, a quarrel over Jewish prayer at the Western Wall, the wall of that same hill, turned into riots across the country."
+},
+{
+"i": 360,
+"ch": 13,
+"par": 66,
+"w0": 5037,
+"start": 1883.522,
+"end": 1886.203,
+"text": "In Hebron, sixty-seven Jews were killed."
+},
+{
+"i": 361,
+"ch": 13,
+"par": 66,
+"w0": 5043,
+"start": 1886.832,
+"end": 1890.431,
+"text": "Some Arab families hid their Jewish neighbours and saved their lives."
+},
+{
+"i": 362,
+"ch": 13,
+"par": 66,
+"w0": 5054,
+"start": 1891.132,
+"end": 1893.851,
+"text": "But the ancient Jewish community of Hebron was gone."
+},
+{
+"i": 363,
+"ch": 13,
+"par": 67,
+"w0": 5063,
+"start": 1894.828,
+"end": 1900.228,
+"text": "In 1933, Hitler came to power in Germany, and Jewish immigration to Palestine surged."
+},
+{
+"i": 364,
+"ch": 13,
+"par": 67,
+"w0": 5077,
+"start": 1900.492,
+"end": 1904.492,
+"text": "By the end of the 1930s, Jews were nearly a third of the population."
+},
+{
+"i": 365,
+"ch": 13,
+"par": 67,
+"w0": 5091,
+"start": 1904.992,
+"end": 1913.672,
+"text": "In 1936, the Arabs of Palestine began a general strike that grew into an armed revolt, against British rule and against Jewish immigration."
+},
+{
+"i": 366,
+"ch": 13,
+"par": 67,
+"w0": 5114,
+"start": 1914.132,
+"end": 1920.452,
+"text": "It lasted three years. Britain crushed it with troops, mass arrests, demolished homes and hangings."
+},
+{
+"i": 367,
+"ch": 13,
+"par": 67,
+"w0": 5129,
+"start": 1921.141,
+"end": 1927.949,
+"text": "By one estimate, about five thousand Palestinian Arabs were killed, along with hundreds of Jews and British soldiers."
+},
+{
+"i": 368,
+"ch": 13,
+"par": 67,
+"w0": 5147,
+"start": 1928.322,
+"end": 1931.761,
+"text": "The revolt broke the Palestinian leadership for a generation."
+},
+{
+"i": 369,
+"ch": 13,
+"par": 68,
+"w0": 5156,
+"start": 1932.608,
+"end": 1938.008,
+"text": "In 1937, a British commission led by Lord Peel proposed something new: partition."
+},
+{
+"i": 370,
+"ch": 13,
+"par": 68,
+"w0": 5169,
+"start": 1938.692,
+"end": 1943.132,
+"text": "A small Jewish state, an Arab state, and a British zone around Jerusalem."
+},
+{
+"i": 371,
+"ch": 13,
+"par": 68,
+"w0": 5182,
+"start": 1943.652,
+"end": 1946.852,
+"text": "Jewish leaders argued over it and were ready to negotiate."
+},
+{
+"i": 372,
+"ch": 13,
+"par": 68,
+"w0": 5192,
+"start": 1947.172,
+"end": 1955.691,
+"text": "Arab leaders rejected it. Then, in 1939, with war against Germany coming and Arab goodwill needed, Britain changed course."
+},
+{
+"i": 373,
+"ch": 13,
+"par": 68,
+"w0": 5211,
+"start": 1956.202,
+"end": 1962.722,
+"text": "A new policy, the White Paper, limited Jewish immigration to seventy-five thousand people over five years."
+},
+{
+"i": 374,
+"ch": 13,
+"par": 69,
+"w0": 5227,
+"start": 1963.618,
+"end": 1966.217,
+"text": "It came at the worst moment in Jewish history."
+},
+{
+"i": 375,
+"ch": 13,
+"par": 69,
+"w0": 5236,
+"start": 1966.921,
+"end": 1972.495,
+"text": "During the Second World War, Nazi Germany and its allies murdered six million Jews."
+},
+{
+"i": 376,
+"ch": 13,
+"par": 69,
+"w0": 5250,
+"start": 1972.93,
+"end": 1975.289,
+"text": "About a third of all the Jews in the world."
+},
+{
+"i": 377,
+"ch": 13,
+"par": 70,
+"w0": 5260,
+"start": 1975.839,
+"end": 1982.479,
+"text": "After the war, hundreds of thousands of survivors were living in camps in Europe, and many of them wanted to go to Palestine."
+},
+{
+"i": 378,
+"ch": 13,
+"par": 70,
+"w0": 5283,
+"start": 1983.128,
+"end": 1985.807,
+"text": "Britain kept the limits and turned back the ships."
+},
+{
+"i": 379,
+"ch": 13,
+"par": 70,
+"w0": 5292,
+"start": 1986.438,
+"end": 1993.518,
+"text": "In 1947, it sent one ship, the Exodus, with about four and a half thousand survivors on board, back to Germany."
+},
+{
+"i": 380,
+"ch": 13,
+"par": 70,
+"w0": 5313,
+"start": 1993.848,
+"end": 1996.687,
+"text": "Jewish underground groups were now fighting the British."
+},
+{
+"i": 381,
+"ch": 13,
+"par": 70,
+"w0": 5321,
+"start": 1997.228,
+"end": 2007.788,
+"text": "In July 1946, one of them, the Irgun, bombed the British headquarters in the King David Hotel in Jerusalem, killing ninety-one people, British, Arab and Jewish."
+},
+{
+"i": 382,
+"ch": 13,
+"par": 70,
+"w0": 5347,
+"start": 2008.278,
+"end": 2013.718,
+"text": "In February 1947, an exhausted Britain handed the problem to the new United Nations."
+},
+{
+"i": 383,
+"ch": 14,
+"par": 71,
+"w0": 5361,
+"start": 2014.684,
+"end": 2028.404,
+"text": "On the twenty-ninth of November 1947, the United Nations General Assembly voted, thirty-three to thirteen, with ten abstaining, to divide Palestine into a Jewish state and an Arab state, with Jerusalem under international rule."
+},
+{
+"i": 384,
+"ch": 14,
+"par": 71,
+"w0": 5395,
+"start": 2028.848,
+"end": 2035.768,
+"text": "Jews were about a third of the population, and the plan gave their state more than half the land, much of it the Negev desert."
+},
+{
+"i": 385,
+"ch": 14,
+"par": 71,
+"w0": 5420,
+"start": 2036.478,
+"end": 2043.078,
+"text": "Jewish leaders accepted. Arab leaders, in Palestine and in the Arab states around it, rejected it."
+},
+{
+"i": 386,
+"ch": 14,
+"par": 71,
+"w0": 5436,
+"start": 2043.078,
+"end": 2045.637,
+"text": "Each side still tells that moment differently."
+},
+{
+"i": 387,
+"ch": 14,
+"par": 71,
+"w0": 5443,
+"start": 2046.128,
+"end": 2049.607,
+"text": "For one, it was a fair compromise that the other side refused."
+},
+{
+"i": 388,
+"ch": 14,
+"par": 71,
+"w0": 5455,
+"start": 2049.898,
+"end": 2053.978,
+"text": "For the other, it was a plan to give away most of their homeland without their consent."
+},
+{
+"i": 389,
+"ch": 14,
+"par": 72,
+"w0": 5472,
+"start": 2054.934,
+"end": 2056.534,
+"text": "Fighting broke out the next day."
+},
+{
+"i": 390,
+"ch": 14,
+"par": 72,
+"w0": 5478,
+"start": 2057.178,
+"end": 2060.058,
+"text": "Village against village, convoy against road."
+},
+{
+"i": 391,
+"ch": 14,
+"par": 72,
+"w0": 5484,
+"start": 2060.688,
+"end": 2068.607,
+"text": "On the ninth of April 1948, fighters of the Irgun and another underground group attacked the Arab village of Deir Yassin, near Jerusalem."
+},
+{
+"i": 392,
+"ch": 14,
+"par": 72,
+"w0": 5507,
+"start": 2068.899,
+"end": 2072.771,
+"text": "Modern estimates put the dead at around a hundred, many of them civilians."
+},
+{
+"i": 393,
+"ch": 14,
+"par": 72,
+"w0": 5520,
+"start": 2073.489,
+"end": 2082.297,
+"text": "Four days later, Arab fighters ambushed a convoy to the Hadassah hospital in Jerusalem and killed seventy-eight people, most of them doctors and nurses."
+},
+{
+"i": 394,
+"ch": 14,
+"par": 72,
+"w0": 5544,
+"start": 2083.027,
+"end": 2084.667,
+"text": "Fear spread across the country."
+},
+{
+"i": 395,
+"ch": 14,
+"par": 73,
+"w0": 5549,
+"start": 2085.543,
+"end": 2094.383,
+"text": "On the fourteenth of May 1948, the day before the British left, David Ben-Gurion read out Israel's declaration of independence in a museum in Tel Aviv."
+},
+{
+"i": 396,
+"ch": 14,
+"par": 73,
+"w0": 5575,
+"start": 2094.847,
+"end": 2098.286,
+"text": "Herzl, remember, had said fifty years."
+},
+{
+"i": 397,
+"ch": 14,
+"par": 73,
+"w0": 5581,
+"start": 2098.927,
+"end": 2107.246,
+"text": "It was fifty-one. The next day, the armies of Egypt, Transjordan, Syria and Iraq, with forces from Lebanon, invaded."
+},
+{
+"i": 398,
+"ch": 14,
+"par": 74,
+"w0": 5600,
+"start": 2107.796,
+"end": 2110.316,
+"text": "Israel won, at a heavy price."
+},
+{
+"i": 399,
+"ch": 14,
+"par": 74,
+"w0": 5606,
+"start": 2110.854,
+"end": 2116.13,
+"text": "About six thousand Israelis were killed, roughly one percent of its Jewish population."
+},
+{
+"i": 400,
+"ch": 14,
+"par": 74,
+"w0": 5619,
+"start": 2116.73,
+"end": 2122.81,
+"text": "When the fighting stopped in 1949, Jordan held the West Bank and East Jerusalem, with the Old City."
+},
+{
+"i": 401,
+"ch": 14,
+"par": 74,
+"w0": 5637,
+"start": 2123.09,
+"end": 2129.81,
+"text": "Egypt held Gaza. The ceasefire lines, drawn in green on the maps, became Israel's borders."
+},
+{
+"i": 402,
+"ch": 14,
+"par": 74,
+"w0": 5652,
+"start": 2130.43,
+"end": 2131.35,
+"text": "The Green Line."
+},
+{
+"i": 403,
+"ch": 14,
+"par": 75,
+"w0": 5655,
+"start": 2132.195,
+"end": 2136.578,
+"text": "For Palestinians, 1948 is the Nakba, the catastrophe."
+},
+{
+"i": 404,
+"ch": 14,
+"par": 75,
+"w0": 5663,
+"start": 2137.219,
+"end": 2143.979,
+"text": "Around seven hundred thousand Palestinian Arabs, about half of all the Arabs of Palestine, fled or were driven out."
+},
+{
+"i": 405,
+"ch": 14,
+"par": 75,
+"w0": 5682,
+"start": 2144.279,
+"end": 2149.279,
+"text": "Some fled the fighting. Many were expelled, as in the towns of Lydda and Ramle that July."
+},
+{
+"i": 406,
+"ch": 14,
+"par": 75,
+"w0": 5699,
+"start": 2149.936,
+"end": 2153.679,
+"text": "Around four hundred villages were emptied, and most were later destroyed."
+},
+{
+"i": 407,
+"ch": 14,
+"par": 75,
+"w0": 5710,
+"start": 2154.405,
+"end": 2156.645,
+"text": "Israel didn't let the refugees come back."
+},
+{
+"i": 408,
+"ch": 14,
+"par": 75,
+"w0": 5717,
+"start": 2157.215,
+"end": 2163.575,
+"text": "Today their descendants number in the millions, and some families still keep the keys to the houses they left in 1948."
+},
+{
+"i": 409,
+"ch": 14,
+"par": 76,
+"w0": 5738,
+"start": 2164.281,
+"end": 2167.481,
+"text": "For Israelis, 1948 is the War of Independence."
+},
+{
+"i": 410,
+"ch": 14,
+"par": 76,
+"w0": 5746,
+"start": 2168.115,
+"end": 2177.595,
+"text": "A people that had just lost a third of its number in the Holocaust fought for its life, and won, and had a country of its own for the first time in nearly two thousand years."
+},
+{
+"i": 411,
+"ch": 14,
+"par": 76,
+"w0": 5782,
+"start": 2178.215,
+"end": 2187.535,
+"text": "And over the next twenty years, hundreds of thousands of Jews left the Arab world, from Morocco to Iraq, many of them pushed out by hostility after 1948."
+},
+{
+"i": 412,
+"ch": 14,
+"par": 76,
+"w0": 5810,
+"start": 2188.205,
+"end": 2189.805,
+"text": "Most of them came to Israel."
+},
+{
+"i": 413,
+"ch": 14,
+"par": 77,
+"w0": 5816,
+"start": 2190.331,
+"end": 2193.77,
+"text": "One war. Two names. Two memories."
+},
+{
+"i": 414,
+"ch": 14,
+"par": 77,
+"w0": 5822,
+"start": 2194.455,
+"end": 2196.375,
+"text": "Both come from real history."
+},
+{
+"i": 415,
+"ch": 14,
+"par": 77,
+"w0": 5827,
+"start": 2197.015,
+"end": 2200.054,
+"text": "And a dividing line that neither side saw as final."
+},
+{
+"i": 416,
+"ch": 15,
+"par": 78,
+"w0": 5837,
+"start": 2200.911,
+"end": 2207.951,
+"text": "In its first few years, Israel's Jewish population doubled, as immigrants poured in from Europe and the Arab world."
+},
+{
+"i": 417,
+"ch": 15,
+"par": 78,
+"w0": 5856,
+"start": 2208.175,
+"end": 2214.215,
+"text": "The Palestinian refugees lived in camps, in Gaza, the West Bank, Jordan, Lebanon and Syria."
+},
+{
+"i": 418,
+"ch": 15,
+"par": 78,
+"w0": 5871,
+"start": 2214.905,
+"end": 2223.345,
+"text": "In 1964, the Palestine Liberation Organization was founded, and soon a young engineer named Yasser Arafat and his Fatah movement were leading it."
+},
+{
+"i": 419,
+"ch": 15,
+"par": 79,
+"w0": 5894,
+"start": 2223.895,
+"end": 2235.174,
+"text": "In May 1967, Egypt's president, Gamal Abdel Nasser, ordered United Nations peacekeepers out of the Sinai, moved in his army, and closed the Straits of Tiran to Israeli ships."
+},
+{
+"i": 420,
+"ch": 15,
+"par": 79,
+"w0": 5923,
+"start": 2235.803,
+"end": 2242.229,
+"text": "On the fifth of June, Israel struck first, and destroyed most of Egypt's air force on the ground within hours."
+},
+{
+"i": 421,
+"ch": 15,
+"par": 79,
+"w0": 5943,
+"start": 2242.942,
+"end": 2245.142,
+"text": "Jordan and Syria joined the war."
+},
+{
+"i": 422,
+"ch": 15,
+"par": 79,
+"w0": 5949,
+"start": 2245.362,
+"end": 2253.441,
+"text": "In six days, Israel took the Sinai and Gaza from Egypt, the West Bank and East Jerusalem from Jordan, and the Golan Heights from Syria."
+},
+{
+"i": 423,
+"ch": 15,
+"par": 79,
+"w0": 5974,
+"start": 2254.042,
+"end": 2257.762,
+"text": "On the seventh of June, Israeli paratroopers reached the Western Wall."
+},
+{
+"i": 424,
+"ch": 15,
+"par": 79,
+"w0": 5985,
+"start": 2258.392,
+"end": 2261.192,
+"text": "Jews hadn't been able to pray there since 1948."
+},
+{
+"i": 425,
+"ch": 15,
+"par": 79,
+"w0": 5994,
+"start": 2261.892,
+"end": 2268.572,
+"text": "Then Israel left the hill above it, the Temple Mount, the Noble Sanctuary, in the hands of a Muslim religious trust."
+},
+{
+"i": 426,
+"ch": 15,
+"par": 79,
+"w0": 6015,
+"start": 2268.862,
+"end": 2270.782,
+"text": "Same hill. Two names."
+},
+{
+"i": 427,
+"ch": 15,
+"par": 80,
+"w0": 6019,
+"start": 2271.618,
+"end": 2276.178,
+"text": "For Palestinians, 1967 is the Naksa, the setback."
+},
+{
+"i": 428,
+"ch": 15,
+"par": 80,
+"w0": 6027,
+"start": 2276.802,
+"end": 2283.522,
+"text": "Hundreds of thousands more fled or were displaced, and those in the West Bank and Gaza came under Israeli military rule."
+},
+{
+"i": 429,
+"ch": 15,
+"par": 80,
+"w0": 6048,
+"start": 2284.162,
+"end": 2288.242,
+"text": "Within months, the first Israeli settlements were built in the occupied land."
+},
+{
+"i": 430,
+"ch": 15,
+"par": 80,
+"w0": 6060,
+"start": 2288.562,
+"end": 2296.761,
+"text": "At a summit in Khartoum, Arab leaders answered with three noes: no peace with Israel, no recognition, no negotiations."
+},
+{
+"i": 431,
+"ch": 15,
+"par": 80,
+"w0": 6079,
+"start": 2297.402,
+"end": 2304.562,
+"text": "At the United Nations, Resolution 242 called for Israel to withdraw from territories it had taken, in return for peace."
+},
+{
+"i": 432,
+"ch": 15,
+"par": 80,
+"w0": 6099,
+"start": 2305.192,
+"end": 2309.672,
+"text": "Land for peace. It became the formula behind every peace deal since."
+},
+{
+"i": 433,
+"ch": 15,
+"par": 81,
+"w0": 6111,
+"start": 2310.598,
+"end": 2318.238,
+"text": "In 1972, at the Olympic Games in Munich, Palestinian gunmen of a group called Black September took Israeli athletes hostage."
+},
+{
+"i": 434,
+"ch": 15,
+"par": 81,
+"w0": 6131,
+"start": 2318.663,
+"end": 2321.004,
+"text": "Eleven members of the Israeli team were killed."
+},
+{
+"i": 435,
+"ch": 15,
+"par": 81,
+"w0": 6139,
+"start": 2321.593,
+"end": 2328.993,
+"text": "In October 1973, on Yom Kippur, the holiest day in the Jewish year, Egypt and Syria attacked by surprise."
+},
+{
+"i": 436,
+"ch": 15,
+"par": 81,
+"w0": 6158,
+"start": 2329.652,
+"end": 2336.928,
+"text": "Israel fought back and won, but more than two and a half thousand of its soldiers died, and the country's confidence was shaken."
+},
+{
+"i": 437,
+"ch": 15,
+"par": 82,
+"w0": 6181,
+"start": 2337.478,
+"end": 2340.038,
+"text": "Then came a surprise of a very different kind."
+},
+{
+"i": 438,
+"ch": 15,
+"par": 82,
+"w0": 6190,
+"start": 2340.767,
+"end": 2348.447,
+"text": "In November 1977, Egypt's president, Anwar Sadat, flew to Jerusalem and spoke in Israel's parliament, the Knesset."
+},
+{
+"i": 439,
+"ch": 15,
+"par": 82,
+"w0": 6207,
+"start": 2349.017,
+"end": 2355.137,
+"text": "The leader of the country that had fought Israel in four wars walked into the enemy's parliament and talked about peace."
+},
+{
+"i": 440,
+"ch": 15,
+"par": 82,
+"w0": 6228,
+"start": 2355.537,
+"end": 2364.297,
+"text": "In 1978, at Camp David, the American president Jimmy Carter kept Sadat and Israel's prime minister, Menachem Begin, together for thirteen days."
+},
+{
+"i": 441,
+"ch": 15,
+"par": 82,
+"w0": 6250,
+"start": 2365.017,
+"end": 2369.737,
+"text": "In 1979 they signed a peace treaty, and Israel gave back all of Sinai."
+},
+{
+"i": 442,
+"ch": 15,
+"par": 82,
+"w0": 6264,
+"start": 2370.417,
+"end": 2374.897,
+"text": "In 1981, Sadat was assassinated by Islamist soldiers of his own army."
+},
+{
+"i": 443,
+"ch": 15,
+"par": 82,
+"w0": 6276,
+"start": 2375.567,
+"end": 2378.566,
+"text": "But the peace between Egypt and Israel has held ever since."
+},
+{
+"i": 444,
+"ch": 16,
+"par": 83,
+"w0": 6287,
+"start": 2379.283,
+"end": 2383.002,
+"text": "In 1982, Israel invaded Lebanon to drive out the PLO."
+},
+{
+"i": 445,
+"ch": 16,
+"par": 83,
+"w0": 6297,
+"start": 2383.651,
+"end": 2394.543,
+"text": "In September, in the Palestinian refugee camps of Sabra and Shatila in Beirut, a Lebanese Christian militia allied to Israel killed hundreds of Palestinian and Lebanese civilians."
+},
+{
+"i": 446,
+"ch": 16,
+"par": 83,
+"w0": 6324,
+"start": 2395.238,
+"end": 2398.078,
+"text": "Estimates range from several hundred to a few thousand."
+},
+{
+"i": 447,
+"ch": 16,
+"par": 83,
+"w0": 6333,
+"start": 2398.688,
+"end": 2406.048,
+"text": "An Israeli inquiry found that the defence minister, Ariel Sharon, bore personal responsibility for not preventing it, and he resigned his post."
+},
+{
+"i": 448,
+"ch": 16,
+"par": 83,
+"w0": 6355,
+"start": 2406.408,
+"end": 2409.408,
+"text": "Out of that war came a new enemy in southern Lebanon."
+},
+{
+"i": 449,
+"ch": 16,
+"par": 83,
+"w0": 6366,
+"start": 2410.058,
+"end": 2410.658,
+"text": "Hezbollah."
+},
+{
+"i": 450,
+"ch": 16,
+"par": 84,
+"w0": 6367,
+"start": 2411.654,
+"end": 2417.394,
+"text": "In December 1987, Palestinians in the West Bank and Gaza rose up."
+},
+{
+"i": 451,
+"ch": 16,
+"par": 84,
+"w0": 6379,
+"start": 2416.598,
+"end": 2418.558,
+"text": "The Intifada, the shaking off."
+},
+{
+"i": 452,
+"ch": 16,
+"par": 84,
+"w0": 6384,
+"start": 2418.908,
+"end": 2422.428,
+"text": "Stones, strikes and boycotts against the occupation."
+},
+{
+"i": 453,
+"ch": 16,
+"par": 84,
+"w0": 6391,
+"start": 2423.088,
+"end": 2428.528,
+"text": "In the same month, a new Islamist movement was founded in Gaza, rejecting Israel's existence."
+},
+{
+"i": 454,
+"ch": 16,
+"par": 84,
+"w0": 6406,
+"start": 2429.098,
+"end": 2435.218,
+"text": "Hamas. In 1988, the PLO accepted the idea of two states side by side."
+},
+{
+"i": 455,
+"ch": 16,
+"par": 85,
+"w0": 6420,
+"start": 2436.054,
+"end": 2445.574,
+"text": "On the thirteenth of September 1993, on the White House lawn, Israel's prime minister, Yitzhak Rabin, and Yasser Arafat shook hands on the Oslo Accords."
+},
+{
+"i": 456,
+"ch": 16,
+"par": 85,
+"w0": 6445,
+"start": 2446.008,
+"end": 2450.208,
+"text": "The PLO recognised Israel. Israel recognised the PLO."
+},
+{
+"i": 457,
+"ch": 16,
+"par": 85,
+"w0": 6453,
+"start": 2450.888,
+"end": 2454.367,
+"text": "A Palestinian Authority would govern parts of the West Bank and Gaza."
+},
+{
+"i": 458,
+"ch": 16,
+"par": 85,
+"w0": 6465,
+"start": 2455.038,
+"end": 2461.118,
+"text": "And the hardest questions, borders, Jerusalem, refugees and settlements, were left for later."
+},
+{
+"i": 459,
+"ch": 16,
+"par": 85,
+"w0": 6478,
+"start": 2461.638,
+"end": 2464.518,
+"text": "A year later, Jordan made peace with Israel too."
+},
+{
+"i": 460,
+"ch": 16,
+"par": 86,
+"w0": 6487,
+"start": 2465.068,
+"end": 2467.907,
+"text": "Extremists on both sides went to war on the deal."
+},
+{
+"i": 461,
+"ch": 16,
+"par": 86,
+"w0": 6497,
+"start": 2468.526,
+"end": 2474.271,
+"text": "In 1994, an Israeli settler shot dead twenty-nine Palestinians at prayer in Hebron."
+},
+{
+"i": 462,
+"ch": 16,
+"par": 86,
+"w0": 6510,
+"start": 2474.934,
+"end": 2477.814,
+"text": "Hamas sent suicide bombers onto Israeli buses."
+},
+{
+"i": 463,
+"ch": 16,
+"par": 86,
+"w0": 6517,
+"start": 2478.195,
+"end": 2486.493,
+"text": "And on the fourth of November 1995, after a peace rally in Tel Aviv, Rabin was shot dead by a young Israeli Jewish extremist."
+},
+{
+"i": 464,
+"ch": 16,
+"par": 87,
+"w0": 6541,
+"start": 2487.335,
+"end": 2494.055,
+"text": "In the summer of 2000, at Camp David, talks between Israel's prime minister, Ehud Barak, and Arafat failed."
+},
+{
+"i": 465,
+"ch": 16,
+"par": 87,
+"w0": 6559,
+"start": 2494.729,
+"end": 2496.649,
+"text": "Each side still blames the other."
+},
+{
+"i": 466,
+"ch": 16,
+"par": 87,
+"w0": 6565,
+"start": 2497.179,
+"end": 2503.339,
+"text": "In September, Ariel Sharon, now leading the opposition, visited the Temple Mount, the Noble Sanctuary."
+},
+{
+"i": 467,
+"ch": 16,
+"par": 87,
+"w0": 6580,
+"start": 2503.701,
+"end": 2509.875,
+"text": "Remember that hill? Protests broke out, and turned into a second, far bloodier Intifada."
+},
+{
+"i": 468,
+"ch": 16,
+"par": 87,
+"w0": 6594,
+"start": 2510.547,
+"end": 2516.887,
+"text": "By most counts, about a thousand Israelis and more than three thousand Palestinians were killed over the next five years."
+},
+{
+"i": 469,
+"ch": 16,
+"par": 87,
+"w0": 6614,
+"start": 2517.581,
+"end": 2523.981,
+"text": "Israel built a separation barrier, wall in some places and fence in others, along and inside the West Bank."
+},
+{
+"i": 470,
+"ch": 16,
+"par": 88,
+"w0": 6633,
+"start": 2524.687,
+"end": 2529.967,
+"text": "In 2005, Israel pulled its soldiers and about eight thousand settlers out of Gaza."
+},
+{
+"i": 471,
+"ch": 16,
+"par": 88,
+"w0": 6647,
+"start": 2530.301,
+"end": 2538.3,
+"text": "In 2006, Hamas won the Palestinian parliamentary elections, and in 2007 it seized Gaza by force from its rivals in Fatah."
+},
+{
+"i": 472,
+"ch": 16,
+"par": 88,
+"w0": 6668,
+"start": 2539.081,
+"end": 2541.64,
+"text": "Israel and Egypt put Gaza under a blockade."
+},
+{
+"i": 473,
+"ch": 16,
+"par": 88,
+"w0": 6676,
+"start": 2542.331,
+"end": 2550.891,
+"text": "Rockets flew out of Gaza, and Israel went to war there again and again: in 2008, 2012, 2014 and 2021."
+},
+{
+"i": 474,
+"ch": 16,
+"par": 88,
+"w0": 6696,
+"start": 2551.481,
+"end": 2555.0,
+"text": "Meanwhile, the settlements in the West Bank and East Jerusalem kept growing."
+},
+{
+"i": 475,
+"ch": 16,
+"par": 88,
+"w0": 6708,
+"start": 2555.401,
+"end": 2562.281,
+"text": "And in 2020, in the Abraham Accords, the United Arab Emirates, Bahrain and Morocco opened full relations with Israel."
+},
+{
+"i": 476,
+"ch": 16,
+"par": 88,
+"w0": 6727,
+"start": 2562.931,
+"end": 2567.237,
+"text": "Many thought the Palestinian question could simply be stepped around."
+},
+{
+"i": 477,
+"ch": 16,
+"par": 89,
+"w0": 6737,
+"start": 2567.237,
+"end": 2569.157,
+"text": "Then came the seventh of October."
+},
+{
+"i": 478,
+"ch": 17,
+"par": 90,
+"w0": 6743,
+"start": 2569.987,
+"end": 2581.507,
+"text": "On the seventh of October 2023, a Jewish holiday, gunmen led by Hamas broke through the fence around Gaza and attacked Israeli towns, kibbutzim, army posts and a music festival."
+},
+{
+"i": 479,
+"ch": 17,
+"par": 90,
+"w0": 6773,
+"start": 2581.802,
+"end": 2588.695,
+"text": "They killed nearly twelve hundred people, most of them civilians, and took two hundred and fifty-one hostages into Gaza."
+},
+{
+"i": 480,
+"ch": 17,
+"par": 90,
+"w0": 6792,
+"start": 2589.261,
+"end": 2592.181,
+"text": "It was the deadliest day for Jews since the Holocaust."
+},
+{
+"i": 481,
+"ch": 17,
+"par": 91,
+"w0": 6802,
+"start": 2592.731,
+"end": 2597.811,
+"text": "Israel went to war in Gaza, to destroy Hamas and bring the hostages home."
+},
+{
+"i": 482,
+"ch": 17,
+"par": 91,
+"w0": 6816,
+"start": 2598.22,
+"end": 2600.1,
+"text": "The war went on for two years."
+},
+{
+"i": 483,
+"ch": 17,
+"par": 91,
+"w0": 6823,
+"start": 2600.619,
+"end": 2607.598,
+"text": "Gaza's Health Ministry, part of the Hamas-run government, counts more than seventy-four thousand Palestinians killed."
+},
+{
+"i": 484,
+"ch": 17,
+"par": 91,
+"w0": 6838,
+"start": 2607.914,
+"end": 2612.354,
+"text": "Its figures don't separate fighters from civilians, and Israel disputes them."
+},
+{
+"i": 485,
+"ch": 17,
+"par": 91,
+"w0": 6849,
+"start": 2612.963,
+"end": 2618.665,
+"text": "In August 2025, a United Nations-backed food monitor confirmed famine in Gaza City."
+},
+{
+"i": 486,
+"ch": 17,
+"par": 91,
+"w0": 6862,
+"start": 2619.325,
+"end": 2625.452,
+"text": "Israel rejected that finding. A United Nations commission of inquiry accused Israel of genocide."
+},
+{
+"i": 487,
+"ch": 17,
+"par": 91,
+"w0": 6876,
+"start": 2626.112,
+"end": 2632.409,
+"text": "Israel rejects that too, and a genocide case brought by South Africa is before the International Court of Justice."
+},
+{
+"i": 488,
+"ch": 17,
+"par": 92,
+"w0": 6895,
+"start": 2633.068,
+"end": 2636.308,
+"text": "The war spread. Hezbollah fired from Lebanon."
+},
+{
+"i": 489,
+"ch": 17,
+"par": 92,
+"w0": 6902,
+"start": 2636.992,
+"end": 2645.512,
+"text": "Iran fired missiles straight at Israel, and in June 2025, Israel and the United States struck Iran in a war of twelve days."
+},
+{
+"i": 490,
+"ch": 17,
+"par": 92,
+"w0": 6925,
+"start": 2646.192,
+"end": 2651.592,
+"text": "In October 2025, a ceasefire under an American plan stopped the main fighting in Gaza."
+},
+{
+"i": 491,
+"ch": 17,
+"par": 92,
+"w0": 6940,
+"start": 2652.242,
+"end": 2657.962,
+"text": "The living hostages came home that month, and the remains of the last one in January 2026."
+},
+{
+"i": 492,
+"ch": 17,
+"par": 92,
+"w0": 6957,
+"start": 2658.312,
+"end": 2663.272,
+"text": "In February 2026, Israel and the United States went to war with Iran again."
+},
+{
+"i": 493,
+"ch": 17,
+"par": 92,
+"w0": 6971,
+"start": 2664.011,
+"end": 2672.307,
+"text": "Iran's supreme leader, Ali Khamenei, was killed in the first strikes, Hezbollah joined in, and Israel fought a new war in Lebanon."
+},
+{
+"i": 494,
+"ch": 17,
+"par": 92,
+"w0": 6993,
+"start": 2672.961,
+"end": 2674.841,
+"text": "The ceasefires since have been fragile."
+},
+{
+"i": 495,
+"ch": 18,
+"par": 93,
+"w0": 6999,
+"start": 2675.817,
+"end": 2681.577,
+"text": "As we record this, in November 2026, an Israeli election has left no side with a majority."
+},
+{
+"i": 496,
+"ch": 18,
+"par": 93,
+"w0": 7016,
+"start": 2681.931,
+"end": 2690.411,
+"text": "The president has asked Gadi Eisenkot, a former army chief, to try to form a government, and Benjamin Netanyahu stays on as caretaker prime minister until someone does."
+},
+{
+"i": 497,
+"ch": 18,
+"par": 93,
+"w0": 7044,
+"start": 2690.981,
+"end": 2697.501,
+"text": "The Gaza ceasefire is close to breaking, and this week Israeli tanks moved into central Gaza for the first time since it began."
+},
+{
+"i": 498,
+"ch": 18,
+"par": 93,
+"w0": 7067,
+"start": 2698.211,
+"end": 2703.731,
+"text": "Israel now has about ten point three million people, and about one in five of them are Arab citizens."
+},
+{
+"i": 499,
+"ch": 18,
+"par": 93,
+"w0": 7086,
+"start": 2704.411,
+"end": 2708.851,
+"text": "About three quarters of a million Israeli settlers live in the West Bank and East Jerusalem."
+},
+{
+"i": 500,
+"ch": 18,
+"par": 93,
+"w0": 7102,
+"start": 2709.081,
+"end": 2712.44,
+"text": "And more than a hundred and fifty countries recognise a State of Palestine."
+},
+{
+"i": 501,
+"ch": 18,
+"par": 94,
+"w0": 7115,
+"start": 2713.267,
+"end": 2714.707,
+"text": "So, back to our question."
+},
+{
+"i": 502,
+"ch": 18,
+"par": 94,
+"w0": 7120,
+"start": 2715.351,
+"end": 2718.418,
+"text": "Why has this small strip of land been fought over for so long?"
+},
+{
+"i": 503,
+"ch": 18,
+"par": 95,
+"w0": 7133,
+"start": 2718.968,
+"end": 2720.528,
+"text": "Part of the answer is the map."
+},
+{
+"i": 504,
+"ch": 18,
+"par": 95,
+"w0": 7140,
+"start": 2721.157,
+"end": 2723.716,
+"text": "This is the bridge between Africa and Asia."
+},
+{
+"i": 505,
+"ch": 18,
+"par": 95,
+"w0": 7148,
+"start": 2724.407,
+"end": 2737.406,
+"text": "Pharaohs, Assyrians, Babylonians, Greeks, Romans, Arabs, Crusaders, Mongols, Mamluks, Ottomans, Napoleon and the British all came through it, because it was the road to somewhere else."
+},
+{
+"i": 506,
+"ch": 18,
+"par": 96,
+"w0": 7174,
+"start": 2738.083,
+"end": 2740.203,
+"text": "Part of the answer is one hill in Jerusalem."
+},
+{
+"i": 507,
+"ch": 18,
+"par": 96,
+"w0": 7183,
+"start": 2740.877,
+"end": 2743.476,
+"text": "The Temple Mount. The Noble Sanctuary."
+},
+{
+"i": 508,
+"ch": 18,
+"par": 96,
+"w0": 7189,
+"start": 2743.957,
+"end": 2746.837,
+"text": "A short walk from the church where the ladder still hasn't moved."
+},
+{
+"i": 509,
+"ch": 18,
+"par": 96,
+"w0": 7201,
+"start": 2747.417,
+"end": 2756.337,
+"text": "When a few acres are that holy to that many people, even a quarrel over keys, or a prayer at a wall, or one politician's visit, can start a war."
+},
+{
+"i": 510,
+"ch": 18,
+"par": 96,
+"w0": 7231,
+"start": 2756.627,
+"end": 2757.387,
+"text": "And it has."
+},
+{
+"i": 511,
+"ch": 18,
+"par": 97,
+"w0": 7234,
+"start": 2758.303,
+"end": 2760.911,
+"text": "But the oldest reason has become the newest."
+},
+{
+"i": 512,
+"ch": 18,
+"par": 97,
+"w0": 7242,
+"start": 2761.559,
+"end": 2764.341,
+"text": "For the empires, this land was a road."
+},
+{
+"i": 513,
+"ch": 18,
+"par": 97,
+"w0": 7250,
+"start": 2764.958,
+"end": 2767.696,
+"text": "They came, they fought, and they left."
+},
+{
+"i": 514,
+"ch": 18,
+"par": 97,
+"w0": 7257,
+"start": 2768.05,
+"end": 2769.962,
+"text": "For two peoples, it's home."
+},
+{
+"i": 515,
+"ch": 18,
+"par": 97,
+"w0": 7262,
+"start": 2770.672,
+"end": 2781.406,
+"text": "For Jews, it's the land where their people became a people and wrote the Bible, the place they prayed towards for two thousand years, and the refuge they built after the Holocaust."
+},
+{
+"i": 516,
+"ch": 18,
+"par": 97,
+"w0": 7294,
+"start": 2781.406,
+"end": 2792.188,
+"text": "For Palestinians, it's the land their families farmed for centuries, the towns and villages of their grandparents, and a catastrophe in 1948 that they still live with every day."
+},
+{
+"i": 517,
+"ch": 18,
+"par": 97,
+"w0": 7323,
+"start": 2792.789,
+"end": 2795.224,
+"text": "Both memories come from real history."
+},
+{
+"i": 518,
+"ch": 18,
+"par": 97,
+"w0": 7329,
+"start": 2795.447,
+"end": 2797.534,
+"text": "And neither people is going anywhere."
+},
+{
+"i": 519,
+"ch": 18,
+"par": 98,
+"w0": 7335,
+"start": 2798.476,
+"end": 2801.997,
+"text": "Remember Armageddon? The hill of Megiddo is still there."
+},
+{
+"i": 520,
+"ch": 18,
+"par": 98,
+"w0": 7344,
+"start": 2802.679,
+"end": 2809.635,
+"text": "Archaeologists have dug down through it and found more than twenty cities, each one built on the ruins of the one before."
+},
+{
+"i": 521,
+"ch": 18,
+"par": 98,
+"w0": 7366,
+"start": 2810.257,
+"end": 2815.17,
+"text": "Canaanites, Egyptians, Israelites, Assyrians, Persians."
+},
+{
+"i": 522,
+"ch": 18,
+"par": 98,
+"w0": 7371,
+"start": 2815.575,
+"end": 2818.531,
+"text": "Every empire left a layer, and then it left."
+},
+{
+"i": 523,
+"ch": 18,
+"par": 98,
+"w0": 7380,
+"start": 2819.024,
+"end": 2821.197,
+"text": "The empires could always leave."
+},
+{
+"i": 524,
+"ch": 18,
+"par": 98,
+"w0": 7385,
+"start": 2821.562,
+"end": 2825.125,
+"text": "The two peoples living on top of the last layer can't."
+},
+{
+"i": 525,
+"ch": 18,
+"par": 98,
+"w0": 7396,
+"start": 2825.904,
+"end": 2830.947,
+"text": "So whatever the answer to our question turns out to be, it won't be written by an empire."
+},
+{
+"i": 526,
+"ch": 18,
+"par": 98,
+"w0": 7414,
+"start": 2831.28,
+"end": 2832.932,
+"text": "It will have to be written by them."
+},
+{
+"i": 527,
+"ch": 18,
+"par": 99,
+"w0": 7422,
+"start": 2833.74,
+"end": 2842.86,
+"text": "Next time, we go to a land that invader after invader entered through the same mountain passes in the northwest, and that so often ended up changing them instead."
+},
+{
+"i": 528,
+"ch": 18,
+"par": 99,
+"w0": 7451,
+"start": 2843.534,
+"end": 2844.014,
+"text": "India."
+}
+]

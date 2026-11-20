@@ -1,0 +1,4376 @@
+[
+{
+"i": 0,
+"ch": 0,
+"par": 0,
+"w0": 0,
+"start": 0.03,
+"end": 4.15,
+"text": "You can drive into India the way 2,500 years of conquerors did."
+},
+{
+"i": 1,
+"ch": 0,
+"par": 0,
+"w0": 12,
+"start": 4.639,
+"end": 6.959,
+"text": "1 pass. Some lost everything."
+},
+{
+"i": 2,
+"ch": 0,
+"par": 0,
+"w0": 17,
+"start": 7.479,
+"end": 9.719,
+"text": "You'd never guess what India did to the rest."
+},
+{
+"i": 3,
+"ch": 0,
+"par": 0,
+"w0": 26,
+"start": 9.988,
+"end": 10.531,
+"text": "Why?"
+},
+{
+"i": 4,
+"ch": 0,
+"par": 1,
+"w0": 27,
+"start": 11.336,
+"end": 13.376,
+"text": "The pass is called the Khyber."
+},
+{
+"i": 5,
+"ch": 0,
+"par": 1,
+"w0": 33,
+"start": 13.95,
+"end": 20.43,
+"text": "It's about fifty kilometres of road through bare brown mountains, on today's border between Pakistan and Afghanistan."
+},
+{
+"i": 6,
+"ch": 0,
+"par": 1,
+"w0": 50,
+"start": 21.15,
+"end": 24.229,
+"text": "For most of history, this was the front door of India."
+},
+{
+"i": 7,
+"ch": 0,
+"par": 2,
+"w0": 61,
+"start": 24.776,
+"end": 28.215,
+"text": "Look at this map. The Indian subcontinent is walled in."
+},
+{
+"i": 8,
+"ch": 0,
+"par": 2,
+"w0": 71,
+"start": 28.9,
+"end": 32.419,
+"text": "The Himalayas, the highest mountains on Earth, across the north."
+},
+{
+"i": 9,
+"ch": 0,
+"par": 2,
+"w0": 81,
+"start": 33.1,
+"end": 34.7,
+"text": "Jungles and hills in the east."
+},
+{
+"i": 10,
+"ch": 0,
+"par": 2,
+"w0": 87,
+"start": 35.35,
+"end": 36.99,
+"text": "The ocean on two sides."
+},
+{
+"i": 11,
+"ch": 0,
+"par": 2,
+"w0": 92,
+"start": 37.37,
+"end": 40.49,
+"text": "But in the northwest corner, the wall has a few gaps."
+},
+{
+"i": 12,
+"ch": 0,
+"par": 2,
+"w0": 103,
+"start": 41.11,
+"end": 44.229,
+"text": "The Khyber, the Bolan, and a handful of others."
+},
+{
+"i": 13,
+"ch": 0,
+"par": 2,
+"w0": 112,
+"start": 44.72,
+"end": 50.84,
+"text": "And behind them lie the great river plains of the Indus and the Ganges, watered every summer by the monsoon."
+},
+{
+"i": 14,
+"ch": 0,
+"par": 2,
+"w0": 132,
+"start": 51.52,
+"end": 53.8,
+"text": "Some of the richest farmland on the planet."
+},
+{
+"i": 15,
+"ch": 0,
+"par": 3,
+"w0": 140,
+"start": 54.376,
+"end": 56.856,
+"text": "So they came. Persian kings."
+},
+{
+"i": 16,
+"ch": 0,
+"par": 3,
+"w0": 145,
+"start": 57.5,
+"end": 63.1,
+"text": "Alexander the Great. Greeks, Huns, Turks, Afghans and Mughals."
+},
+{
+"i": 17,
+"ch": 0,
+"par": 3,
+"w0": 154,
+"start": 63.8,
+"end": 66.319,
+"text": "And then, by sea, the British."
+},
+{
+"i": 18,
+"ch": 0,
+"par": 4,
+"w0": 160,
+"start": 67.008,
+"end": 68.405,
+"text": "And the people in this story?"
+},
+{
+"i": 19,
+"ch": 0,
+"par": 4,
+"w0": 166,
+"start": 68.711,
+"end": 72.831,
+"text": "An emperor who won a war, and then carved an apology into a rock."
+},
+{
+"i": 20,
+"ch": 0,
+"par": 4,
+"w0": 180,
+"start": 73.341,
+"end": 76.38,
+"text": "A Greek ambassador who put up a pillar to an Indian god."
+},
+{
+"i": 21,
+"ch": 0,
+"par": 4,
+"w0": 192,
+"start": 77.041,
+"end": 80.56,
+"text": "A Tamil king who sent a fleet across the Bay of Bengal."
+},
+{
+"i": 22,
+"ch": 0,
+"par": 4,
+"w0": 204,
+"start": 81.191,
+"end": 83.23,
+"text": "A conqueror who wept over a melon."
+},
+{
+"i": 23,
+"ch": 0,
+"par": 4,
+"w0": 211,
+"start": 83.761,
+"end": 85.681,
+"text": "A trading company with its own army."
+},
+{
+"i": 24,
+"ch": 0,
+"par": 4,
+"w0": 218,
+"start": 86.341,
+"end": 90.661,
+"text": "And a thin lawyer in homespun cloth who walked to the sea to pick up a lump of salt."
+},
+{
+"i": 25,
+"ch": 0,
+"par": 4,
+"w0": 237,
+"start": 91.337,
+"end": 96.753,
+"text": "Honestly, India's history has more twists than its mountain roads, and that is saying something."
+},
+{
+"i": 26,
+"ch": 0,
+"par": 5,
+"w0": 252,
+"start": 97.566,
+"end": 102.537,
+"text": "So here's the question. How did so many peoples who came through one door end up as one country?"
+},
+{
+"i": 27,
+"ch": 0,
+"par": 6,
+"w0": 271,
+"start": 103.039,
+"end": 109.559,
+"text": "Ask a priest on the steps of the Ganges at Varanasi, and you might hear: India is older than all its conquerors."
+},
+{
+"i": 28,
+"ch": 0,
+"par": 6,
+"w0": 293,
+"start": 110.263,
+"end": 117.583,
+"text": "Ask a family in the old lanes of Delhi whose ancestors came with the Mughals: we didn't conquer India, we became it."
+},
+{
+"i": 29,
+"ch": 0,
+"par": 6,
+"w0": 315,
+"start": 118.213,
+"end": 125.693,
+"text": "Ask a teacher in Chennai: Tamil was a language of poetry two thousand years ago, and nobody from the north defines India for us."
+},
+{
+"i": 30,
+"ch": 0,
+"par": 7,
+"w0": 339,
+"start": 126.243,
+"end": 131.323,
+"text": "Today, 1.4 billion people live in India, more than in any other country."
+},
+{
+"i": 31,
+"ch": 0,
+"par": 7,
+"w0": 352,
+"start": 131.702,
+"end": 137.422,
+"text": "22 official languages. The most Hindus on Earth, and one of the largest Muslim populations."
+},
+{
+"i": 32,
+"ch": 0,
+"par": 7,
+"w0": 367,
+"start": 137.956,
+"end": 138.849,
+"text": "How did that happen?"
+},
+{
+"i": 33,
+"ch": 0,
+"par": 8,
+"w0": 371,
+"start": 139.474,
+"end": 141.954,
+"text": "All of those answers come from real history."
+},
+{
+"i": 34,
+"ch": 0,
+"par": 8,
+"w0": 379,
+"start": 142.408,
+"end": 143.688,
+"text": "So let's tell all of it."
+},
+{
+"i": 35,
+"ch": 0,
+"par": 8,
+"w0": 385,
+"start": 144.298,
+"end": 146.618,
+"text": "And it starts with a city that had no palace."
+},
+{
+"i": 36,
+"ch": 1,
+"par": 9,
+"w0": 395,
+"start": 147.564,
+"end": 156.324,
+"text": "About 4,500 years ago, along the Indus River, in what is now Pakistan and northwest India, people built some of the first cities on Earth."
+},
+{
+"i": 37,
+"ch": 1,
+"par": 9,
+"w0": 420,
+"start": 156.668,
+"end": 161.628,
+"text": "Harappa. Mohenjo-daro. Later, Dholavira and Rakhigarhi."
+},
+{
+"i": 38,
+"ch": 1,
+"par": 9,
+"w0": 426,
+"start": 162.398,
+"end": 168.158,
+"text": "At its height, this civilisation covered more ground than ancient Egypt and Mesopotamia put together."
+},
+{
+"i": 39,
+"ch": 1,
+"par": 10,
+"w0": 441,
+"start": 169.004,
+"end": 171.884,
+"text": "And it was tidy. The streets ran in a grid."
+},
+{
+"i": 40,
+"ch": 1,
+"par": 10,
+"w0": 451,
+"start": 172.378,
+"end": 177.098,
+"text": "The houses had bathrooms, and the bathrooms drained into covered sewers under the streets."
+},
+{
+"i": 41,
+"ch": 1,
+"par": 10,
+"w0": 465,
+"start": 177.468,
+"end": 183.148,
+"text": "The bricks came in the same proportions from one end of the civilisation to the other, and so did the weights in the markets."
+},
+{
+"i": 42,
+"ch": 1,
+"par": 10,
+"w0": 489,
+"start": 183.888,
+"end": 187.968,
+"text": "At Mohenjo-daro there's a great public bath, waterproofed with tar."
+},
+{
+"i": 43,
+"ch": 1,
+"par": 11,
+"w0": 499,
+"start": 188.754,
+"end": 190.034,
+"text": "But here's the strange part."
+},
+{
+"i": 44,
+"ch": 1,
+"par": 11,
+"w0": 504,
+"start": 190.558,
+"end": 193.117,
+"text": "Archaeologists have found no grand palaces."
+},
+{
+"i": 45,
+"ch": 1,
+"par": 11,
+"w0": 510,
+"start": 193.418,
+"end": 198.858,
+"text": "No giant royal tombs. No statues of a king boasting about the enemies he crushed."
+},
+{
+"i": 46,
+"ch": 1,
+"par": 11,
+"w0": 525,
+"start": 199.508,
+"end": 202.067,
+"text": "Someone was clearly in charge of all that planning."
+},
+{
+"i": 47,
+"ch": 1,
+"par": 11,
+"w0": 534,
+"start": 202.548,
+"end": 203.828,
+"text": "We just don't know who."
+},
+{
+"i": 48,
+"ch": 1,
+"par": 11,
+"w0": 539,
+"start": 204.358,
+"end": 205.638,
+"text": "We can't even read their writing."
+},
+{
+"i": 49,
+"ch": 1,
+"par": 11,
+"w0": 545,
+"start": 206.068,
+"end": 213.708,
+"text": "Thousands of little stone seals carry their script, with pictures of bulls, elephants and a mysterious one-horned animal."
+},
+{
+"i": 50,
+"ch": 1,
+"par": 11,
+"w0": 563,
+"start": 214.298,
+"end": 215.858,
+"text": "Nobody has deciphered it yet."
+},
+{
+"i": 51,
+"ch": 1,
+"par": 12,
+"w0": 568,
+"start": 216.714,
+"end": 221.194,
+"text": "Then, from about 1900 BC, the great cities slowly emptied."
+},
+{
+"i": 52,
+"ch": 1,
+"par": 12,
+"w0": 578,
+"start": 221.798,
+"end": 223.638,
+"text": "The rivers may have shifted course."
+},
+{
+"i": 53,
+"ch": 1,
+"par": 12,
+"w0": 584,
+"start": 223.868,
+"end": 225.308,
+"text": "The rains may have failed."
+},
+{
+"i": 54,
+"ch": 1,
+"par": 12,
+"w0": 589,
+"start": 225.875,
+"end": 228.257,
+"text": "There's no sign of one great invasion."
+},
+{
+"i": 55,
+"ch": 1,
+"par": 12,
+"w0": 596,
+"start": 228.764,
+"end": 232.164,
+"text": "People simply drifted east and south, into villages."
+},
+{
+"i": 56,
+"ch": 1,
+"par": 13,
+"w0": 604,
+"start": 232.98,
+"end": 237.82,
+"text": "And around the same time, through the mountains of the northwest, new people were arriving."
+},
+{
+"i": 57,
+"ch": 2,
+"par": 14,
+"w0": 619,
+"start": 238.33,
+"end": 243.41,
+"text": "They spoke an early form of Sanskrit, a language with cousins thousands of kilometres away."
+},
+{
+"i": 58,
+"ch": 2,
+"par": 14,
+"w0": 634,
+"start": 243.874,
+"end": 246.394,
+"text": "The Sanskrit word for father is pitar."
+},
+{
+"i": 59,
+"ch": 2,
+"par": 14,
+"w0": 641,
+"start": 247.004,
+"end": 250.204,
+"text": "In Latin it's pater. In old Persian, pita."
+},
+{
+"i": 60,
+"ch": 2,
+"par": 14,
+"w0": 649,
+"start": 250.854,
+"end": 255.654,
+"text": "That family of languages, Indo-European, stretches from Ireland to Bengal."
+},
+{
+"i": 61,
+"ch": 2,
+"par": 15,
+"w0": 659,
+"start": 256.204,
+"end": 262.884,
+"text": "How these Indo-Aryan speakers came, and how many, is one of the most argued-over questions in Indian history."
+},
+{
+"i": 62,
+"ch": 2,
+"par": 15,
+"w0": 677,
+"start": 263.413,
+"end": 274.693,
+"text": "In 2019, geneticists studying hundreds of ancient skeletons found that people from the Central Asian steppe began mixing into South Asia's population from about four thousand years ago."
+},
+{
+"i": 63,
+"ch": 2,
+"par": 15,
+"w0": 705,
+"start": 275.343,
+"end": 281.903,
+"text": "They also found that most of the ancestry of Indians today goes back to older peoples, including the people of the Indus cities."
+},
+{
+"i": 64,
+"ch": 2,
+"par": 15,
+"w0": 728,
+"start": 282.363,
+"end": 284.883,
+"text": "So it wasn't a conquest that wiped anyone out."
+},
+{
+"i": 65,
+"ch": 2,
+"par": 15,
+"w0": 737,
+"start": 285.593,
+"end": 286.873,
+"text": "It was a slow mixing."
+},
+{
+"i": 66,
+"ch": 2,
+"par": 15,
+"w0": 742,
+"start": 287.569,
+"end": 290.829,
+"text": "Remember that word. India will do a lot of it."
+},
+{
+"i": 67,
+"ch": 2,
+"par": 16,
+"w0": 752,
+"start": 291.687,
+"end": 297.087,
+"text": "The newcomers composed hymns to their gods: Indra of the thunder, Agni of the fire."
+},
+{
+"i": 68,
+"ch": 2,
+"par": 16,
+"w0": 767,
+"start": 297.351,
+"end": 306.231,
+"text": "The oldest collection, the Rigveda, was memorised and passed down by word of mouth, syllable by syllable, for centuries before anyone wrote it down."
+},
+{
+"i": 69,
+"ch": 2,
+"par": 16,
+"w0": 791,
+"start": 306.831,
+"end": 314.271,
+"text": "One late hymn describes society as four classes, the varnas: priests, warriors, traders, and labourers."
+},
+{
+"i": 70,
+"ch": 2,
+"par": 16,
+"w0": 806,
+"start": 314.931,
+"end": 324.09,
+"text": "Over the next two thousand years, that idea would harden into caste, with thousands of birth groups, each with its own rules about work, marriage and food."
+},
+{
+"i": 71,
+"ch": 2,
+"par": 16,
+"w0": 833,
+"start": 324.631,
+"end": 328.791,
+"text": "It's one of the longest-lasting and most painful structures in Indian life."
+},
+{
+"i": 72,
+"ch": 2,
+"par": 17,
+"w0": 845,
+"start": 329.307,
+"end": 334.307,
+"text": "Slowly, the centre of gravity moved east, from the Indus to the Ganges."
+},
+{
+"i": 73,
+"ch": 2,
+"par": 17,
+"w0": 858,
+"start": 334.891,
+"end": 339.091,
+"text": "Settlers cleared the forests with iron axes and planted rice."
+},
+{
+"i": 74,
+"ch": 2,
+"par": 17,
+"w0": 868,
+"start": 339.681,
+"end": 341.281,
+"text": "Rice feeds a lot of people."
+},
+{
+"i": 75,
+"ch": 2,
+"par": 17,
+"w0": 874,
+"start": 341.831,
+"end": 343.391,
+"text": "A lot of people make kingdoms."
+},
+{
+"i": 76,
+"ch": 2,
+"par": 17,
+"w0": 880,
+"start": 343.801,
+"end": 346.841,
+"text": "And kingdoms, as usual, start fighting each other."
+},
+{
+"i": 77,
+"ch": 3,
+"par": 18,
+"w0": 888,
+"start": 347.637,
+"end": 354.397,
+"text": "By about 600 BC, northern India was split into sixteen great kingdoms and republics, the Mahajanapadas."
+},
+{
+"i": 78,
+"ch": 3,
+"par": 18,
+"w0": 904,
+"start": 355.081,
+"end": 357.64,
+"text": "Cities grew again. Coins appeared."
+},
+{
+"i": 79,
+"ch": 3,
+"par": 18,
+"w0": 909,
+"start": 358.101,
+"end": 361.141,
+"text": "And so did a lot of people asking big questions."
+},
+{
+"i": 80,
+"ch": 3,
+"par": 19,
+"w0": 919,
+"start": 361.691,
+"end": 367.291,
+"text": "One of them was a prince of a small republic near the foothills of the Himalayas, in what is now Nepal."
+},
+{
+"i": 81,
+"ch": 3,
+"par": 19,
+"w0": 940,
+"start": 367.75,
+"end": 369.75,
+"text": "His name was Siddhartha Gautama."
+},
+{
+"i": 82,
+"ch": 3,
+"par": 19,
+"w0": 945,
+"start": 370.34,
+"end": 375.42,
+"text": "The story goes that his father kept him inside the palace so he would never see suffering."
+},
+{
+"i": 83,
+"ch": 3,
+"par": 19,
+"w0": 962,
+"start": 375.651,
+"end": 384.076,
+"text": "When he finally went out, he saw an old man, a sick man and a dead man, and he gave up his crown to find out why life hurts."
+},
+{
+"i": 84,
+"ch": 3,
+"par": 19,
+"w0": 991,
+"start": 384.755,
+"end": 390.755,
+"text": "After years of searching, he sat under a tree at Bodh Gaya and, his followers say, woke up."
+},
+{
+"i": 85,
+"ch": 3,
+"par": 19,
+"w0": 1009,
+"start": 391.295,
+"end": 393.814,
+"text": "He became the Buddha, the awakened one."
+},
+{
+"i": 86,
+"ch": 3,
+"par": 19,
+"w0": 1016,
+"start": 394.295,
+"end": 398.415,
+"text": "His answer: suffering comes from craving, and there's a path out of it."
+},
+{
+"i": 87,
+"ch": 3,
+"par": 20,
+"w0": 1029,
+"start": 398.921,
+"end": 405.601,
+"text": "Around the same time, another prince's son, Mahavira, taught the Jain path: never harm any living thing."
+},
+{
+"i": 88,
+"ch": 3,
+"par": 20,
+"w0": 1046,
+"start": 406.155,
+"end": 410.355,
+"text": "Some Jain monks still sweep the ground in front of them so they won't step on an insect."
+},
+{
+"i": 89,
+"ch": 3,
+"par": 21,
+"w0": 1064,
+"start": 411.201,
+"end": 413.961,
+"text": "Meanwhile, at the northwest door, someone knocked."
+},
+{
+"i": 90,
+"ch": 3,
+"par": 21,
+"w0": 1071,
+"start": 414.695,
+"end": 420.855,
+"text": "In about 518 BC, the Persian king Darius the Great made the Indus valley a province of his empire."
+},
+{
+"i": 91,
+"ch": 3,
+"par": 21,
+"w0": 1090,
+"start": 421.265,
+"end": 430.185,
+"text": "The Greek historian Herodotus wrote that the Indians paid the largest tribute of all Persia's peoples: three hundred and sixty talents of gold dust a year."
+},
+{
+"i": 92,
+"ch": 3,
+"par": 21,
+"w0": 1116,
+"start": 430.795,
+"end": 435.915,
+"text": "India had just been put on the map of the wider world, and the map said: rich."
+},
+{
+"i": 93,
+"ch": 3,
+"par": 22,
+"w0": 1133,
+"start": 436.701,
+"end": 441.821,
+"text": "In the Ganges valley, one kingdom, Magadha, swallowed its neighbours one by one."
+},
+{
+"i": 94,
+"ch": 3,
+"par": 22,
+"w0": 1146,
+"start": 442.345,
+"end": 447.105,
+"text": "And far to the west, a young Macedonian king had just finished conquering Persia."
+},
+{
+"i": 95,
+"ch": 3,
+"par": 22,
+"w0": 1160,
+"start": 447.515,
+"end": 449.435,
+"text": "He wanted to see what lay beyond it."
+},
+{
+"i": 96,
+"ch": 4,
+"par": 23,
+"w0": 1168,
+"start": 450.351,
+"end": 456.951,
+"text": "In 326 BC, Alexander the Great came down through the passes of the northwest with his army."
+},
+{
+"i": 97,
+"ch": 4,
+"par": 23,
+"w0": 1185,
+"start": 456.245,
+"end": 463.805,
+"text": "At the Hydaspes River, today's Jhelum in Pakistan, he met a local king the Greeks called Porus, who had war elephants."
+},
+{
+"i": 98,
+"ch": 4,
+"par": 23,
+"w0": 1206,
+"start": 464.305,
+"end": 466.665,
+"text": "Alexander won, but it was a hard fight."
+},
+{
+"i": 99,
+"ch": 4,
+"par": 23,
+"w0": 1214,
+"start": 467.065,
+"end": 478.225,
+"text": "According to the Greek historian Arrian, when Porus was brought before him and asked how he wished to be treated, he answered: \"Like a king.\" Alexander liked that so much he gave him his kingdom back."
+},
+{
+"i": 100,
+"ch": 4,
+"par": 23,
+"w0": 1250,
+"start": 478.807,
+"end": 482.097,
+"text": "Quite a compliment, from a man who usually kept everything."
+},
+{
+"i": 101,
+"ch": 4,
+"par": 24,
+"w0": 1260,
+"start": 482.647,
+"end": 485.566,
+"text": "Then Alexander wanted to push on, to the Ganges."
+},
+{
+"i": 102,
+"ch": 4,
+"par": 24,
+"w0": 1269,
+"start": 486.196,
+"end": 489.596,
+"text": "His soldiers refused. They had marched for eight years."
+},
+{
+"i": 103,
+"ch": 4,
+"par": 24,
+"w0": 1278,
+"start": 490.146,
+"end": 493.825,
+"text": "They had heard about the huge armies and the elephants waiting further east."
+},
+{
+"i": 104,
+"ch": 4,
+"par": 24,
+"w0": 1291,
+"start": 494.156,
+"end": 498.676,
+"text": "At the Beas River, the greatest conqueror in the ancient world turned around."
+},
+{
+"i": 105,
+"ch": 4,
+"par": 24,
+"w0": 1304,
+"start": 499.355,
+"end": 502.503,
+"text": "He died in Babylon three years later, aged thirty-two."
+},
+{
+"i": 106,
+"ch": 4,
+"par": 25,
+"w0": 1313,
+"start": 503.612,
+"end": 506.131,
+"text": "Alexander's officers didn't keep India for long."
+},
+{
+"i": 107,
+"ch": 4,
+"par": 25,
+"w0": 1320,
+"start": 506.856,
+"end": 516.136,
+"text": "A young man named Chandragupta Maurya, helped by a sharp-minded adviser remembered as Chanakya, seized the throne of Magadha and pushed the Greeks back."
+},
+{
+"i": 108,
+"ch": 4,
+"par": 25,
+"w0": 1344,
+"start": 516.326,
+"end": 522.006,
+"text": "When Alexander's general Seleucus came to take back the Indian provinces, they made a deal instead."
+},
+{
+"i": 109,
+"ch": 4,
+"par": 25,
+"w0": 1360,
+"start": 522.756,
+"end": 531.075,
+"text": "According to the Greek geographer Strabo, Seleucus handed over a huge stretch of land in the northwest, and got five hundred war elephants in return."
+},
+{
+"i": 110,
+"ch": 4,
+"par": 25,
+"w0": 1385,
+"start": 531.756,
+"end": 535.916,
+"text": "Then he took those elephants west and used them to win a war for his own empire."
+},
+{
+"i": 111,
+"ch": 4,
+"par": 25,
+"w0": 1402,
+"start": 536.568,
+"end": 540.068,
+"text": "Everybody went home happy, especially the elephant traders."
+},
+{
+"i": 112,
+"ch": 4,
+"par": 26,
+"w0": 1410,
+"start": 540.688,
+"end": 546.648,
+"text": "So for the first time, almost the whole of northern India was ruled from one capital, Pataliputra, on the Ganges."
+},
+{
+"i": 113,
+"ch": 4,
+"par": 26,
+"w0": 1430,
+"start": 547.362,
+"end": 550.162,
+"text": "And it was about to be ruled by Chandragupta's grandson."
+},
+{
+"i": 114,
+"ch": 4,
+"par": 26,
+"w0": 1440,
+"start": 550.812,
+"end": 555.228,
+"text": "A man who would win the bloodiest war of his age, and regret it."
+},
+{
+"i": 115,
+"ch": 5,
+"par": 27,
+"w0": 1454,
+"start": 555.228,
+"end": 562.788,
+"text": "His name was Ashoka. In about 261 BC, he invaded Kalinga, a kingdom on the east coast, in today's Odisha."
+},
+{
+"i": 116,
+"ch": 5,
+"par": 27,
+"w0": 1474,
+"start": 563.182,
+"end": 566.021,
+"text": "We know what happened next because Ashoka told us himself."
+},
+{
+"i": 117,
+"ch": 5,
+"par": 27,
+"w0": 1484,
+"start": 566.531,
+"end": 575.466,
+"text": "In an inscription carved on rock, he says one hundred and fifty thousand people were carried away, one hundred thousand were killed, and many times that number died."
+},
+{
+"i": 118,
+"ch": 5,
+"par": 28,
+"w0": 1512,
+"start": 576.374,
+"end": 578.933,
+"text": "And then he says something no emperor had said before."
+},
+{
+"i": 119,
+"ch": 5,
+"par": 28,
+"w0": 1522,
+"start": 579.568,
+"end": 585.208,
+"text": "He was sorry. He writes that the killing and the deportation of people caused him deep sorrow and regret."
+},
+{
+"i": 120,
+"ch": 5,
+"par": 28,
+"w0": 1541,
+"start": 585.678,
+"end": 598.438,
+"text": "He turned to the teachings of the Buddha, and he spent the rest of his reign trying to rule by what he called dhamma: kindness to all living beings, respect for every religion, care for the poor, the old and even animals."
+},
+{
+"i": 121,
+"ch": 5,
+"par": 28,
+"w0": 1583,
+"start": 599.118,
+"end": 602.518,
+"text": "He had wells dug and shade trees planted along the roads."
+},
+{
+"i": 122,
+"ch": 5,
+"par": 28,
+"w0": 1594,
+"start": 603.138,
+"end": 607.378,
+"text": "He sent monks as far as Sri Lanka, where Buddhism still thrives today."
+},
+{
+"i": 123,
+"ch": 5,
+"par": 29,
+"w0": 1607,
+"start": 607.928,
+"end": 615.488,
+"text": "And he wrote all of it on rocks and stone pillars across his empire, from Afghanistan to Karnataka, in the languages people spoke."
+},
+{
+"i": 124,
+"ch": 5,
+"par": 29,
+"w0": 1630,
+"start": 616.117,
+"end": 619.317,
+"text": "Then, for two thousand years, nobody could read them."
+},
+{
+"i": 125,
+"ch": 5,
+"par": 29,
+"w0": 1639,
+"start": 619.817,
+"end": 629.576,
+"text": "The script was forgotten. Only in 1837 did a British scholar, James Prinsep, crack it, and the world rediscovered an emperor India itself had almost forgotten."
+},
+{
+"i": 126,
+"ch": 5,
+"par": 30,
+"w0": 1665,
+"start": 630.293,
+"end": 636.653,
+"text": "Today, the lion capital from the top of one of Ashoka's pillars, at Sarnath, is the national emblem of India."
+},
+{
+"i": 127,
+"ch": 5,
+"par": 30,
+"w0": 1685,
+"start": 637.187,
+"end": 641.547,
+"text": "It's on every banknote. And the wheel from it sits in the middle of the Indian flag."
+},
+{
+"i": 128,
+"ch": 5,
+"par": 31,
+"w0": 1702,
+"start": 642.535,
+"end": 644.826,
+"text": "But kindness isn't a dynasty plan."
+},
+{
+"i": 129,
+"ch": 5,
+"par": 31,
+"w0": 1708,
+"start": 645.461,
+"end": 650.311,
+"text": "Within fifty years of Ashoka's death, the Maurya Empire had fallen apart."
+},
+{
+"i": 130,
+"ch": 5,
+"par": 31,
+"w0": 1720,
+"start": 650.549,
+"end": 653.828,
+"text": "And through the northwest door came a whole new crowd of visitors."
+},
+{
+"i": 131,
+"ch": 5,
+"par": 31,
+"w0": 1732,
+"start": 654.449,
+"end": 655.769,
+"text": "Many of them Greeks."
+},
+{
+"i": 132,
+"ch": 6,
+"par": 32,
+"w0": 1736,
+"start": 656.595,
+"end": 661.155,
+"text": "After Alexander, Greek kingdoms ruled in Bactria, today's Afghanistan."
+},
+{
+"i": 133,
+"ch": 6,
+"par": 32,
+"w0": 1745,
+"start": 661.879,
+"end": 664.759,
+"text": "And in the second century BC, they crossed into India."
+},
+{
+"i": 134,
+"ch": 6,
+"par": 32,
+"w0": 1755,
+"start": 665.099,
+"end": 667.938,
+"text": "One of their kings, Menander, ruled from Punjab."
+},
+{
+"i": 135,
+"ch": 6,
+"par": 32,
+"w0": 1763,
+"start": 668.629,
+"end": 679.628,
+"text": "In a famous Buddhist text, the Questions of King Milinda, a Greek king argues with a Buddhist monk named Nagasena, and in the end, the story says, the king becomes a follower of the Buddha."
+},
+{
+"i": 136,
+"ch": 6,
+"par": 33,
+"w0": 1798,
+"start": 680.585,
+"end": 690.185,
+"text": "And at Vidisha, in central India, there's a stone pillar put up in about 110 BC by a Greek ambassador named Heliodorus, son of Dion, from Taxila."
+},
+{
+"i": 137,
+"ch": 6,
+"par": 33,
+"w0": 1825,
+"start": 690.879,
+"end": 696.399,
+"text": "He calls himself a devotee of Vasudeva, the god of gods, the deity later linked with Vishnu."
+},
+{
+"i": 138,
+"ch": 6,
+"par": 33,
+"w0": 1842,
+"start": 696.949,
+"end": 701.349,
+"text": "A Greek, praying to an Indian god, a century before Christ."
+},
+{
+"i": 139,
+"ch": 6,
+"par": 33,
+"w0": 1853,
+"start": 701.955,
+"end": 705.476,
+"text": "Remember Heliodorus. He's what this story keeps doing."
+},
+{
+"i": 140,
+"ch": 6,
+"par": 34,
+"w0": 1861,
+"start": 706.4,
+"end": 709.84,
+"text": "Then came the Kushans, horse nomads from Central Asia."
+},
+{
+"i": 141,
+"ch": 6,
+"par": 34,
+"w0": 1870,
+"start": 710.404,
+"end": 717.164,
+"text": "Their greatest king, Kanishka, put Greek, Persian and Indian gods side by side on his coins, and the Buddha too."
+},
+{
+"i": 142,
+"ch": 6,
+"par": 34,
+"w0": 1890,
+"start": 717.564,
+"end": 726.083,
+"text": "In Gandhara, around Peshawar, artists who knew Greek sculpture carved some of the earliest human images of the Buddha, with wavy hair and Greek-style robes."
+},
+{
+"i": 143,
+"ch": 6,
+"par": 35,
+"w0": 1915,
+"start": 726.633,
+"end": 728.673,
+"text": "And money poured in from the other direction."
+},
+{
+"i": 144,
+"ch": 6,
+"par": 35,
+"w0": 1923,
+"start": 729.222,
+"end": 736.822,
+"text": "Roman ships sailed to the ports of south India with the monsoon winds and came back with pepper, pearls, cotton and spices."
+},
+{
+"i": 145,
+"ch": 6,
+"par": 35,
+"w0": 1945,
+"start": 737.472,
+"end": 741.472,
+"text": "Hoards of Roman gold coins still turn up in Tamil Nadu and Kerala."
+},
+{
+"i": 146,
+"ch": 6,
+"par": 35,
+"w0": 1958,
+"start": 741.792,
+"end": 749.112,
+"text": "A Tamil poem from the time describes the beautiful ships of the Yavanas, the westerners, arriving with gold and leaving with pepper."
+},
+{
+"i": 147,
+"ch": 6,
+"par": 35,
+"w0": 1980,
+"start": 749.722,
+"end": 756.722,
+"text": "In Rome, the writer Pliny the Elder complained that India took at least fifty million sesterces out of the empire every year."
+},
+{
+"i": 148,
+"ch": 6,
+"par": 35,
+"w0": 2002,
+"start": 757.372,
+"end": 759.931,
+"text": "Rome was buying. India was selling."
+},
+{
+"i": 149,
+"ch": 6,
+"par": 36,
+"w0": 2008,
+"start": 760.688,
+"end": 762.568,
+"text": "So by now the pattern was set."
+},
+{
+"i": 150,
+"ch": 6,
+"par": 36,
+"w0": 2015,
+"start": 762.892,
+"end": 765.412,
+"text": "Outsiders came through the door, and stayed."
+},
+{
+"i": 151,
+"ch": 6,
+"par": 36,
+"w0": 2022,
+"start": 766.082,
+"end": 770.962,
+"text": "And the ones who stayed ended up praying, carving and trading like Indians."
+},
+{
+"i": 152,
+"ch": 6,
+"par": 36,
+"w0": 2035,
+"start": 771.622,
+"end": 778.022,
+"text": "Meanwhile, in the Ganges valley, a new family was about to give India what many call its golden age."
+},
+{
+"i": 153,
+"ch": 7,
+"par": 37,
+"w0": 2054,
+"start": 778.848,
+"end": 784.568,
+"text": "The Gupta Empire ruled much of northern India from about 320 AD to the middle of the 500s."
+},
+{
+"i": 154,
+"ch": 7,
+"par": 37,
+"w0": 2072,
+"start": 784.942,
+"end": 790.262,
+"text": "It's the age of the playwright Kalidasa, often called the greatest poet of classical Sanskrit."
+},
+{
+"i": 155,
+"ch": 7,
+"par": 37,
+"w0": 2087,
+"start": 790.972,
+"end": 792.932,
+"text": "Of the cave paintings at Ajanta."
+},
+{
+"i": 156,
+"ch": 7,
+"par": 37,
+"w0": 2093,
+"start": 793.582,
+"end": 795.661,
+"text": "And of a lot of very good maths."
+},
+{
+"i": 157,
+"ch": 7,
+"par": 38,
+"w0": 2101,
+"start": 796.548,
+"end": 808.387,
+"text": "In 499 AD, a mathematician named Aryabhata, aged twenty-three by his own account, wrote that the Earth spins on its axis, and that's why the stars seem to move across the sky."
+},
+{
+"i": 158,
+"ch": 7,
+"par": 38,
+"w0": 2133,
+"start": 808.692,
+"end": 818.252,
+"text": "And Indian mathematicians developed something you use every single day: a number system with ten digits, where a digit's place tells you its value, and a symbol for nothing."
+},
+{
+"i": 159,
+"ch": 7,
+"par": 38,
+"w0": 2162,
+"start": 818.722,
+"end": 826.242,
+"text": "Zero. In 628, the astronomer Brahmagupta wrote down rules for calculating with zero as a number in its own right."
+},
+{
+"i": 160,
+"ch": 7,
+"par": 39,
+"w0": 2182,
+"start": 827.078,
+"end": 830.918,
+"text": "Arab scholars later learned these numbers and called them Indian numerals."
+},
+{
+"i": 161,
+"ch": 7,
+"par": 39,
+"w0": 2193,
+"start": 831.442,
+"end": 835.143,
+"text": "Europe learned them from the Arabs, and called them Arabic numerals."
+},
+{
+"i": 162,
+"ch": 7,
+"par": 39,
+"w0": 2204,
+"start": 835.143,
+"end": 838.392,
+"text": "Which is a bit like crediting the postman for writing the letter."
+},
+{
+"i": 163,
+"ch": 7,
+"par": 40,
+"w0": 2216,
+"start": 839.126,
+"end": 844.326,
+"text": "And at Nalanda, in Bihar, monks built one of the great centres of learning in the world."
+},
+{
+"i": 164,
+"ch": 7,
+"par": 40,
+"w0": 2233,
+"start": 844.76,
+"end": 852.4,
+"text": "When the Chinese pilgrim Xuanzang came in the 600s, he described thousands of monks and students, and he stayed for years."
+},
+{
+"i": 165,
+"ch": 7,
+"par": 41,
+"w0": 2254,
+"start": 852.95,
+"end": 855.229,
+"text": "But the door in the northwest was still open."
+},
+{
+"i": 166,
+"ch": 7,
+"par": 41,
+"w0": 2263,
+"start": 855.889,
+"end": 858.729,
+"text": "In the late 400s, the Huns came through it."
+},
+{
+"i": 167,
+"ch": 7,
+"par": 41,
+"w0": 2272,
+"start": 859.339,
+"end": 863.659,
+"text": "Not Attila's Huns, but their cousins, the people Indians called Hunas."
+},
+{
+"i": 168,
+"ch": 7,
+"par": 41,
+"w0": 2283,
+"start": 864.059,
+"end": 867.338,
+"text": "They didn't destroy the empire on their own, but they bled it."
+},
+{
+"i": 169,
+"ch": 7,
+"par": 41,
+"w0": 2295,
+"start": 867.989,
+"end": 874.029,
+"text": "By the 550s, the Gupta Empire was gone, and northern India split into rival kingdoms again."
+},
+{
+"i": 170,
+"ch": 7,
+"par": 42,
+"w0": 2311,
+"start": 874.995,
+"end": 877.074,
+"text": "The south, though, was just getting started."
+},
+{
+"i": 171,
+"ch": 7,
+"par": 42,
+"w0": 2318,
+"start": 877.599,
+"end": 879.615,
+"text": "And it was looking at the sea."
+},
+{
+"i": 172,
+"ch": 8,
+"par": 43,
+"w0": 2325,
+"start": 879.615,
+"end": 889.695,
+"text": "South India had its own great dynasties: the Cheras, the Pandyas, the Pallavas, and above all, the Cholas, from the fertile delta of the Kaveri River in Tamil Nadu."
+},
+{
+"i": 173,
+"ch": 8,
+"par": 44,
+"w0": 2354,
+"start": 890.655,
+"end": 896.655,
+"text": "Around 1010, the Chola king Rajaraja the First finished the Brihadeeswara temple at Thanjavur."
+},
+{
+"i": 174,
+"ch": 8,
+"par": 44,
+"w0": 2368,
+"start": 897.149,
+"end": 904.589,
+"text": "Its tower rises about sixty-six metres, and at its top sits a capstone of granite thought to weigh around eighty tonnes."
+},
+{
+"i": 175,
+"ch": 8,
+"par": 44,
+"w0": 2389,
+"start": 905.289,
+"end": 907.848,
+"text": "Nobody is quite sure how they got it up there."
+},
+{
+"i": 176,
+"ch": 8,
+"par": 44,
+"w0": 2399,
+"start": 908.11,
+"end": 912.735,
+"text": "The best guess is a very long ramp, and a very patient workforce."
+},
+{
+"i": 177,
+"ch": 8,
+"par": 45,
+"w0": 2412,
+"start": 913.579,
+"end": 915.819,
+"text": "His son, Rajendra, went further."
+},
+{
+"i": 178,
+"ch": 8,
+"par": 45,
+"w0": 2417,
+"start": 916.473,
+"end": 925.593,
+"text": "In 1025, his fleet crossed the Bay of Bengal and raided the ports of Srivijaya, a rich trading empire in Sumatra and the Malay Peninsula."
+},
+{
+"i": 179,
+"ch": 8,
+"par": 45,
+"w0": 2442,
+"start": 926.273,
+"end": 933.593,
+"text": "A Chola inscription boasts that he caught the king of Kadaram, today's Kedah in Malaysia, along with his elephants and his treasure."
+},
+{
+"i": 180,
+"ch": 8,
+"par": 45,
+"w0": 2464,
+"start": 933.893,
+"end": 937.973,
+"text": "Rajendra took the title Kadaram Kondan: the one who took Kadaram."
+},
+{
+"i": 181,
+"ch": 8,
+"par": 46,
+"w0": 2475,
+"start": 938.779,
+"end": 945.339,
+"text": "India's culture had already sailed east long before the Cholas, carried mostly by traders and priests, not armies."
+},
+{
+"i": 182,
+"ch": 8,
+"par": 46,
+"w0": 2493,
+"start": 946.023,
+"end": 952.063,
+"text": "Across Southeast Asia, kings took Sanskrit names, and old Javanese poets retold the Ramayana."
+},
+{
+"i": 183,
+"ch": 8,
+"par": 46,
+"w0": 2507,
+"start": 952.653,
+"end": 959.453,
+"text": "The largest religious monument on Earth, Angkor Wat in Cambodia, was built in the 1100s as a temple to Vishnu."
+},
+{
+"i": 184,
+"ch": 8,
+"par": 46,
+"w0": 2527,
+"start": 959.943,
+"end": 964.583,
+"text": "And Indonesia's national airline is named Garuda, after the eagle that Vishnu rides."
+},
+{
+"i": 185,
+"ch": 8,
+"par": 47,
+"w0": 2540,
+"start": 965.489,
+"end": 968.769,
+"text": "So in the south, India was changing the world outside."
+},
+{
+"i": 186,
+"ch": 8,
+"par": 47,
+"w0": 2550,
+"start": 969.423,
+"end": 974.103,
+"text": "But in the north, the door in the mountains was about to open to a new kind of conqueror."
+},
+{
+"i": 187,
+"ch": 9,
+"par": 48,
+"w0": 2569,
+"start": 974.929,
+"end": 978.889,
+"text": "In 711, Arab armies took Sindh, at the mouth of the Indus."
+},
+{
+"i": 188,
+"ch": 9,
+"par": 48,
+"w0": 2581,
+"start": 979.343,
+"end": 981.823,
+"text": "That brought Islam to the edge of India."
+},
+{
+"i": 189,
+"ch": 9,
+"par": 48,
+"w0": 2589,
+"start": 982.423,
+"end": 987.463,
+"text": "Muslim traders were already settling peacefully along the coasts of Kerala and Gujarat."
+},
+{
+"i": 190,
+"ch": 9,
+"par": 49,
+"w0": 2602,
+"start": 988.013,
+"end": 989.893,
+"text": "But the next blow came through the Khyber."
+},
+{
+"i": 191,
+"ch": 9,
+"par": 49,
+"w0": 2610,
+"start": 990.512,
+"end": 997.392,
+"text": "From the year 1000, Mahmud, the Turkic ruler of Ghazni in Afghanistan, raided India about seventeen times."
+},
+{
+"i": 192,
+"ch": 9,
+"par": 49,
+"w0": 2627,
+"start": 998.052,
+"end": 1001.531,
+"text": "He was after treasure, and the temples of north India held a lot of it."
+},
+{
+"i": 193,
+"ch": 9,
+"par": 49,
+"w0": 2642,
+"start": 1001.972,
+"end": 1007.332,
+"text": "In 1025 and 1026, he sacked the temple of Somnath, on the coast of Gujarat."
+},
+{
+"i": 194,
+"ch": 9,
+"par": 49,
+"w0": 2657,
+"start": 1008.002,
+"end": 1010.602,
+"text": "His chroniclers boasted of the loot."
+},
+{
+"i": 195,
+"ch": 9,
+"par": 49,
+"w0": 2663,
+"start": 1010.602,
+"end": 1014.362,
+"text": "For many Hindus, Somnath became a lasting symbol of loss."
+},
+{
+"i": 196,
+"ch": 9,
+"par": 49,
+"w0": 2673,
+"start": 1015.052,
+"end": 1020.812,
+"text": "The temple was rebuilt again and again, most recently after independence, in 1951."
+},
+{
+"i": 197,
+"ch": 9,
+"par": 50,
+"w0": 2686,
+"start": 1021.428,
+"end": 1032.107,
+"text": "Mahmud also brought along one of the greatest scholars of the age, al-Biruni, who learned Sanskrit and wrote a whole book about India: its sciences, its religions, its calendars."
+},
+{
+"i": 198,
+"ch": 9,
+"par": 50,
+"w0": 2715,
+"start": 1032.752,
+"end": 1034.232,
+"text": "He was sharp about it, too."
+},
+{
+"i": 199,
+"ch": 9,
+"par": 50,
+"w0": 2721,
+"start": 1034.802,
+"end": 1041.162,
+"text": "Indians, he wrote, believed there was no country like theirs, no kings like theirs, no science like theirs."
+},
+{
+"i": 200,
+"ch": 9,
+"par": 50,
+"w0": 2739,
+"start": 1041.802,
+"end": 1043.082,
+"text": "He meant it as a complaint."
+},
+{
+"i": 201,
+"ch": 9,
+"par": 50,
+"w0": 2745,
+"start": 1043.473,
+"end": 1045.139,
+"text": "It reads a bit like a compliment."
+},
+{
+"i": 202,
+"ch": 9,
+"par": 51,
+"w0": 2752,
+"start": 1045.957,
+"end": 1054.637,
+"text": "In 1191, another Afghan ruler, Muhammad of Ghor, came through the passes and met the Rajput king Prithviraj Chauhan at Tarain, north of Delhi."
+},
+{
+"i": 203,
+"ch": 9,
+"par": 51,
+"w0": 2776,
+"start": 1055.371,
+"end": 1061.221,
+"text": "Muhammad lost, badly. A year later he came back, to the same field, and won."
+},
+{
+"i": 204,
+"ch": 9,
+"par": 51,
+"w0": 2791,
+"start": 1061.221,
+"end": 1071.781,
+"text": "In 1206, his former slave general, Qutb ud-Din Aibak, became the first Sultan of Delhi, and the tower he started, the Qutb Minar, still stands over the city."
+},
+{
+"i": 205,
+"ch": 9,
+"par": 52,
+"w0": 2819,
+"start": 1072.447,
+"end": 1074.687,
+"text": "The Delhi Sultanate lasted three centuries."
+},
+{
+"i": 206,
+"ch": 9,
+"par": 52,
+"w0": 2825,
+"start": 1075.331,
+"end": 1079.411,
+"text": "It produced Razia, the only woman ever to rule as Sultan of Delhi."
+},
+{
+"i": 207,
+"ch": 9,
+"par": 52,
+"w0": 2838,
+"start": 1080.121,
+"end": 1091.001,
+"text": "And it did something remarkable: when the Mongols, who had flattened Baghdad and half of Asia, came through the passes again and again, the armies of Sultan Alauddin Khalji beat them back."
+},
+{
+"i": 208,
+"ch": 9,
+"par": 52,
+"w0": 2870,
+"start": 1091.671,
+"end": 1093.591,
+"text": "India's door, for once, held."
+},
+{
+"i": 209,
+"ch": 9,
+"par": 53,
+"w0": 2875,
+"start": 1094.247,
+"end": 1096.646,
+"text": "But the sultans who stayed were starting to change."
+},
+{
+"i": 210,
+"ch": 9,
+"par": 53,
+"w0": 2884,
+"start": 1097.231,
+"end": 1101.271,
+"text": "They spoke Persian at court, and soldiers in the bazaar mixed it with the local Hindi."
+},
+{
+"i": 211,
+"ch": 9,
+"par": 53,
+"w0": 2900,
+"start": 1102.021,
+"end": 1106.301,
+"text": "Out of that mixing came Hindustani, the ancestor of both Hindi and Urdu."
+},
+{
+"i": 212,
+"ch": 9,
+"par": 53,
+"w0": 2913,
+"start": 1107.001,
+"end": 1113.751,
+"text": "And then, in 1398, a Turkic warlord came through the door who had no intention of staying at all."
+},
+{
+"i": 213,
+"ch": 10,
+"par": 54,
+"w0": 2932,
+"start": 1113.751,
+"end": 1116.71,
+"text": "His name was Timur, also known as Tamerlane."
+},
+{
+"i": 214,
+"ch": 10,
+"par": 54,
+"w0": 2940,
+"start": 1117.34,
+"end": 1123.42,
+"text": "In 1398, he crossed into India, defeated the Sultan's army outside Delhi and sacked the city."
+},
+{
+"i": 215,
+"ch": 10,
+"par": 54,
+"w0": 2956,
+"start": 1124.009,
+"end": 1131.584,
+"text": "His own court historians claimed that before the battle he had about a hundred thousand prisoners put to death, so they couldn't rise up behind his army."
+},
+{
+"i": 216,
+"ch": 10,
+"par": 54,
+"w0": 2983,
+"start": 1131.94,
+"end": 1135.87,
+"text": "Then he went home with the loot, the craftsmen and the elephants."
+},
+{
+"i": 217,
+"ch": 10,
+"par": 54,
+"w0": 2995,
+"start": 1135.87,
+"end": 1137.79,
+"text": "Delhi took a century to recover."
+},
+{
+"i": 218,
+"ch": 10,
+"par": 54,
+"w0": 3001,
+"start": 1138.446,
+"end": 1142.271,
+"text": "Remember Timur. His great-great-great-grandson is coming."
+},
+{
+"i": 219,
+"ch": 10,
+"par": 55,
+"w0": 3007,
+"start": 1143.217,
+"end": 1149.257,
+"text": "Far to the south, a Hindu empire was rising instead: Vijayanagara, the City of Victory."
+},
+{
+"i": 220,
+"ch": 10,
+"par": 55,
+"w0": 3022,
+"start": 1149.581,
+"end": 1153.061,
+"text": "Its capital, at Hampi, was one of the largest cities in the world."
+},
+{
+"i": 221,
+"ch": 10,
+"par": 55,
+"w0": 3035,
+"start": 1153.711,
+"end": 1160.391,
+"text": "A Portuguese visitor in the 1520s, Domingo Paes, wrote that it was as big as Rome, and very beautiful to see."
+},
+{
+"i": 222,
+"ch": 10,
+"par": 55,
+"w0": 3056,
+"start": 1161.021,
+"end": 1166.181,
+"text": "Today its ruins, giant boulders and stone temples, cover a whole landscape."
+},
+{
+"i": 223,
+"ch": 10,
+"par": 56,
+"w0": 3068,
+"start": 1167.077,
+"end": 1171.197,
+"text": "And across India, ordinary people were starting a quieter revolution."
+},
+{
+"i": 224,
+"ch": 10,
+"par": 56,
+"w0": 3078,
+"start": 1171.481,
+"end": 1180.68,
+"text": "The poets of bhakti, devotion, sang that God could be reached with love, not just through priests and rituals, and that caste meant nothing to God."
+},
+{
+"i": 225,
+"ch": 10,
+"par": 56,
+"w0": 3104,
+"start": 1181.211,
+"end": 1186.731,
+"text": "In Varanasi, a weaver named Kabir mocked both Hindu and Muslim holy men in the same poem."
+},
+{
+"i": 226,
+"ch": 10,
+"par": 56,
+"w0": 3121,
+"start": 1187.461,
+"end": 1195.901,
+"text": "In Punjab, Guru Nanak, born in 1469, taught that there is one God for all people, and founded the faith of the Sikhs."
+},
+{
+"i": 227,
+"ch": 10,
+"par": 57,
+"w0": 3144,
+"start": 1196.867,
+"end": 1204.107,
+"text": "And in 1498, a Portuguese captain named Vasco da Gama sailed around Africa and landed at Calicut, in Kerala."
+},
+{
+"i": 228,
+"ch": 10,
+"par": 57,
+"w0": 3163,
+"start": 1204.431,
+"end": 1207.991,
+"text": "It was the first time anyone had reached India from Europe by sea."
+},
+{
+"i": 229,
+"ch": 10,
+"par": 57,
+"w0": 3176,
+"start": 1208.761,
+"end": 1210.84,
+"text": "Nobody in India paid him much attention."
+},
+{
+"i": 230,
+"ch": 10,
+"par": 57,
+"w0": 3183,
+"start": 1211.511,
+"end": 1214.791,
+"text": "The Zamorin of Calicut was not very impressed by his gifts."
+},
+{
+"i": 231,
+"ch": 10,
+"par": 57,
+"w0": 3194,
+"start": 1215.461,
+"end": 1218.98,
+"text": "But for the first time in history, there was a second door into India."
+},
+{
+"i": 232,
+"ch": 10,
+"par": 57,
+"w0": 3208,
+"start": 1219.181,
+"end": 1220.421,
+"text": "And it was made of water."
+},
+{
+"i": 233,
+"ch": 11,
+"par": 58,
+"w0": 3214,
+"start": 1221.343,
+"end": 1226.212,
+"text": "Remember Timur? In 1526, his descendant came through the Khyber."
+},
+{
+"i": 234,
+"ch": 11,
+"par": 58,
+"w0": 3224,
+"start": 1226.824,
+"end": 1231.504,
+"text": "His name was Babur. On his mother's side, he also descended from Genghis Khan."
+},
+{
+"i": 235,
+"ch": 11,
+"par": 58,
+"w0": 3238,
+"start": 1232.186,
+"end": 1235.186,
+"text": "And he was, frankly, having a terrible career."
+},
+{
+"i": 236,
+"ch": 11,
+"par": 58,
+"w0": 3246,
+"start": 1235.422,
+"end": 1239.301,
+"text": "He had won and lost the great city of Samarkand three times."
+},
+{
+"i": 237,
+"ch": 11,
+"par": 58,
+"w0": 3258,
+"start": 1239.952,
+"end": 1242.511,
+"text": "He settled for Kabul. Then he looked east."
+},
+{
+"i": 238,
+"ch": 11,
+"par": 59,
+"w0": 3266,
+"start": 1243.061,
+"end": 1250.021,
+"text": "On the 21st of April 1526, at Panipat, north of Delhi, Babur met Ibrahim Lodi, the Sultan of Delhi."
+},
+{
+"i": 239,
+"ch": 11,
+"par": 59,
+"w0": 3285,
+"start": 1250.7,
+"end": 1257.1,
+"text": "By Babur's own count, he had about twelve thousand men, against an army of a hundred thousand and a thousand elephants."
+},
+{
+"i": 240,
+"ch": 11,
+"par": 59,
+"w0": 3306,
+"start": 1257.75,
+"end": 1261.47,
+"text": "But Babur had something new: cannons and matchlock guns."
+},
+{
+"i": 241,
+"ch": 11,
+"par": 59,
+"w0": 3315,
+"start": 1261.821,
+"end": 1268.587,
+"text": "The elephants panicked. By noon, the Sultan was dead, and Babur had founded the Mughal Empire."
+},
+{
+"i": 242,
+"ch": 11,
+"par": 60,
+"w0": 3331,
+"start": 1269.52,
+"end": 1279.08,
+"text": "And then, he complained. Babur kept a diary, the Baburnama, one of the first autobiographies by a king anywhere, and it's brutally honest."
+},
+{
+"i": 243,
+"ch": 11,
+"par": 60,
+"w0": 3354,
+"start": 1279.714,
+"end": 1287.873,
+"text": "Hindustan, he wrote, had no good horses, no grapes, no musk melons, no ice and no cold water, no good bread."
+},
+{
+"i": 244,
+"ch": 11,
+"par": 60,
+"w0": 3375,
+"start": 1288.474,
+"end": 1294.274,
+"text": "When someone brought him a melon from Kabul, he wrote, he cut it, ate it, and wept the whole time."
+},
+{
+"i": 245,
+"ch": 11,
+"par": 60,
+"w0": 3395,
+"start": 1294.485,
+"end": 1297.818,
+"text": "Here's a man who conquered India, and missed the fruit."
+},
+{
+"i": 246,
+"ch": 11,
+"par": 61,
+"w0": 3405,
+"start": 1298.796,
+"end": 1301.956,
+"text": "He also loved gardens, and built them wherever he went."
+},
+{
+"i": 247,
+"ch": 11,
+"par": 61,
+"w0": 3415,
+"start": 1302.662,
+"end": 1308.066,
+"text": "He died in 1530, and asked to be buried in Kabul, under the open sky."
+},
+{
+"i": 248,
+"ch": 11,
+"par": 62,
+"w0": 3430,
+"start": 1309.005,
+"end": 1311.564,
+"text": "His son, Humayun, lost everything."
+},
+{
+"i": 249,
+"ch": 11,
+"par": 62,
+"w0": 3435,
+"start": 1311.769,
+"end": 1316.489,
+"text": "An Afghan general, Sher Shah Suri, threw him out of India in 1540."
+},
+{
+"i": 250,
+"ch": 11,
+"par": 62,
+"w0": 3448,
+"start": 1317.099,
+"end": 1323.099,
+"text": "Sher Shah built roads and a new silver coin he called the rupiya, the ancestor of today's rupee."
+},
+{
+"i": 251,
+"ch": 11,
+"par": 62,
+"w0": 3466,
+"start": 1323.903,
+"end": 1332.444,
+"text": "Humayun spent fifteen years in exile, came back in 1555, and a few months later fell down the stairs of his library and died."
+},
+{
+"i": 252,
+"ch": 11,
+"par": 63,
+"w0": 3490,
+"start": 1333.375,
+"end": 1336.175,
+"text": "So his throne passed to a thirteen-year-old boy."
+},
+{
+"i": 253,
+"ch": 11,
+"par": 63,
+"w0": 3498,
+"start": 1336.429,
+"end": 1340.469,
+"text": "And that boy turned out to be the most interesting ruler India had seen since Ashoka."
+},
+{
+"i": 254,
+"ch": 12,
+"par": 64,
+"w0": 3514,
+"start": 1341.325,
+"end": 1343.285,
+"text": "His name was Akbar, the Great."
+},
+{
+"i": 255,
+"ch": 12,
+"par": 64,
+"w0": 3520,
+"start": 1343.959,
+"end": 1348.679,
+"text": "He won his first big battle as a teenager, at Panipat again, in 1556."
+},
+{
+"i": 256,
+"ch": 12,
+"par": 64,
+"w0": 3534,
+"start": 1349.229,
+"end": 1354.229,
+"text": "He spent the next fifty years building an empire that stretched from Afghanistan to the Deccan."
+},
+{
+"i": 257,
+"ch": 12,
+"par": 65,
+"w0": 3550,
+"start": 1354.885,
+"end": 1357.365,
+"text": "But Akbar's real idea was how to rule it."
+},
+{
+"i": 258,
+"ch": 12,
+"par": 65,
+"w0": 3559,
+"start": 1358.009,
+"end": 1361.088,
+"text": "He was a Muslim ruling a land where most people were Hindus."
+},
+{
+"i": 259,
+"ch": 12,
+"par": 65,
+"w0": 3571,
+"start": 1361.719,
+"end": 1366.879,
+"text": "So in 1564, he abolished the jizya, the special tax that non-Muslims paid."
+},
+{
+"i": 260,
+"ch": 12,
+"par": 65,
+"w0": 3584,
+"start": 1367.509,
+"end": 1372.149,
+"text": "He married Rajput princesses, and made Rajput kings his generals and governors."
+},
+{
+"i": 261,
+"ch": 12,
+"par": 65,
+"w0": 3596,
+"start": 1372.479,
+"end": 1378.119,
+"text": "Hindus ran his finances. He ordered the Mahabharata and the Ramayana translated into Persian."
+},
+{
+"i": 262,
+"ch": 12,
+"par": 66,
+"w0": 3610,
+"start": 1378.669,
+"end": 1393.589,
+"text": "At his new red sandstone city, Fatehpur Sikri, he built a House of Worship, and invited Sunni and Shia scholars, Hindu priests, Jains, Zoroastrians and Jesuit priests from Portugal to argue about God in front of him, often late into the night."
+},
+{
+"i": 263,
+"ch": 12,
+"par": 66,
+"w0": 3652,
+"start": 1394.058,
+"end": 1397.217,
+"text": "He called his policy sulh-i kul: peace with all."
+},
+{
+"i": 264,
+"ch": 12,
+"par": 66,
+"w0": 3661,
+"start": 1397.868,
+"end": 1401.788,
+"text": "And he did all of this, most historians believe, without being able to read."
+},
+{
+"i": 265,
+"ch": 12,
+"par": 66,
+"w0": 3675,
+"start": 1402.228,
+"end": 1404.748,
+"text": "He had books read aloud to him, every day."
+},
+{
+"i": 266,
+"ch": 12,
+"par": 67,
+"w0": 3684,
+"start": 1405.614,
+"end": 1406.894,
+"text": "Not everyone loved him."
+},
+{
+"i": 267,
+"ch": 12,
+"par": 67,
+"w0": 3688,
+"start": 1407.458,
+"end": 1417.697,
+"text": "The Rajput king Maharana Pratap of Mewar refused to submit, fought Akbar's army at Haldighati in 1576, and kept fighting from the hills for the rest of his life."
+},
+{
+"i": 268,
+"ch": 12,
+"par": 67,
+"w0": 3717,
+"start": 1418.158,
+"end": 1421.518,
+"text": "In Rajasthan, he's remembered as a hero who never bowed."
+},
+{
+"i": 269,
+"ch": 12,
+"par": 68,
+"w0": 3727,
+"start": 1422.184,
+"end": 1425.983,
+"text": "But Akbar's empire held, and it got very rich."
+},
+{
+"i": 270,
+"ch": 12,
+"par": 68,
+"w0": 3736,
+"start": 1426.458,
+"end": 1434.738,
+"text": "By one economic historian's estimate, Angus Maddison's, India produced about a quarter of everything the world made around 1700."
+},
+{
+"i": 271,
+"ch": 12,
+"par": 68,
+"w0": 3755,
+"start": 1435.308,
+"end": 1437.628,
+"text": "European merchants were lining up at the door."
+},
+{
+"i": 272,
+"ch": 12,
+"par": 68,
+"w0": 3763,
+"start": 1438.258,
+"end": 1440.218,
+"text": "Except this time, they came by sea."
+},
+{
+"i": 273,
+"ch": 12,
+"par": 68,
+"w0": 3770,
+"start": 1440.728,
+"end": 1447.648,
+"text": "And the Mughals were about to build the most beautiful building in the world, and start to lose their empire, both in the same generation."
+},
+{
+"i": 274,
+"ch": 13,
+"par": 69,
+"w0": 3795,
+"start": 1448.424,
+"end": 1452.584,
+"text": "Akbar's grandson, Shah Jahan, loved his wife Mumtaz Mahal."
+},
+{
+"i": 275,
+"ch": 13,
+"par": 69,
+"w0": 3804,
+"start": 1453.235,
+"end": 1459.872,
+"text": "When she died in 1631 giving birth to their fourteenth child, he built her a tomb at Agra: the Taj Mahal."
+},
+{
+"i": 276,
+"ch": 13,
+"par": 69,
+"w0": 3825,
+"start": 1460.462,
+"end": 1465.182,
+"text": "White marble, inlaid with precious stones, perfectly balanced on every side."
+},
+{
+"i": 277,
+"ch": 13,
+"par": 69,
+"w0": 3836,
+"start": 1465.542,
+"end": 1470.142,
+"text": "It took about twenty years and, by tradition, twenty thousand workers."
+},
+{
+"i": 278,
+"ch": 13,
+"par": 69,
+"w0": 3847,
+"start": 1470.752,
+"end": 1474.872,
+"text": "He also had a Peacock Throne made, covered in gold and jewels."
+},
+{
+"i": 279,
+"ch": 13,
+"par": 69,
+"w0": 3859,
+"start": 1475.508,
+"end": 1476.682,
+"text": "Remember that throne."
+},
+{
+"i": 280,
+"ch": 13,
+"par": 70,
+"w0": 3862,
+"start": 1477.628,
+"end": 1486.819,
+"text": "His son Aurangzeb won a war of succession against his brothers, had his elder brother Dara Shikoh executed, and locked his father up in Agra Fort."
+},
+{
+"i": 281,
+"ch": 13,
+"par": 70,
+"w0": 3888,
+"start": 1487.195,
+"end": 1492.755,
+"text": "Shah Jahan spent his last years, the story goes, looking out at the Taj across the river."
+},
+{
+"i": 282,
+"ch": 13,
+"par": 70,
+"w0": 3905,
+"start": 1493.325,
+"end": 1496.844,
+"text": "Dara, by the way, had translated the Upanishads into Persian."
+},
+{
+"i": 283,
+"ch": 13,
+"par": 70,
+"w0": 3915,
+"start": 1497.525,
+"end": 1500.725,
+"text": "The two brothers were almost two versions of what India could be."
+},
+{
+"i": 284,
+"ch": 13,
+"par": 71,
+"w0": 3927,
+"start": 1501.275,
+"end": 1505.955,
+"text": "Aurangzeb ruled for forty-nine years, and the empire reached its largest size."
+},
+{
+"i": 285,
+"ch": 13,
+"par": 71,
+"w0": 3939,
+"start": 1506.394,
+"end": 1509.993,
+"text": "He's also the most argued-about ruler in Indian history."
+},
+{
+"i": 286,
+"ch": 13,
+"par": 71,
+"w0": 3948,
+"start": 1510.498,
+"end": 1518.455,
+"text": "He brought back the jizya in 1679, and destroyed a number of temples, including the Kashi Vishwanath temple in Varanasi."
+},
+{
+"i": 287,
+"ch": 13,
+"par": 71,
+"w0": 3968,
+"start": 1519.038,
+"end": 1526.198,
+"text": "One historian, Richard Eaton, counted about eighty documented temple desecrations by Muslim rulers across five and a half centuries."
+},
+{
+"i": 288,
+"ch": 13,
+"par": 71,
+"w0": 3987,
+"start": 1526.918,
+"end": 1529.118,
+"text": "Others say the real number was far higher."
+},
+{
+"i": 289,
+"ch": 13,
+"par": 71,
+"w0": 3995,
+"start": 1529.718,
+"end": 1532.558,
+"text": "To many Indians today, Aurangzeb was a bigot."
+},
+{
+"i": 290,
+"ch": 13,
+"par": 71,
+"w0": 4003,
+"start": 1533.218,
+"end": 1537.618,
+"text": "To others, a pious and frugal ruler who also gave grants to Hindu temples."
+},
+{
+"i": 291,
+"ch": 13,
+"par": 71,
+"w0": 4017,
+"start": 1538.028,
+"end": 1540.628,
+"text": "Both sides can point to real records."
+},
+{
+"i": 292,
+"ch": 13,
+"par": 72,
+"w0": 4024,
+"start": 1541.524,
+"end": 1544.764,
+"text": "What's certain is that his empire was fighting on every side."
+},
+{
+"i": 293,
+"ch": 13,
+"par": 72,
+"w0": 4035,
+"start": 1545.418,
+"end": 1551.098,
+"text": "In the Deccan, a Maratha chief named Shivaji built a kingdom of hill forts and fast cavalry."
+},
+{
+"i": 294,
+"ch": 13,
+"par": 72,
+"w0": 4052,
+"start": 1551.618,
+"end": 1559.537,
+"text": "Arrested at Aurangzeb's court in Agra in 1666, he escaped, the story goes, hidden in a basket of sweets."
+},
+{
+"i": 295,
+"ch": 13,
+"par": 72,
+"w0": 4071,
+"start": 1559.888,
+"end": 1562.368,
+"text": "He was crowned king in 1674."
+},
+{
+"i": 296,
+"ch": 13,
+"par": 72,
+"w0": 4077,
+"start": 1562.937,
+"end": 1568.724,
+"text": "In Punjab, the ninth Sikh Guru, Tegh Bahadur, was executed in Delhi in 1675."
+},
+{
+"i": 297,
+"ch": 13,
+"par": 72,
+"w0": 4091,
+"start": 1569.332,
+"end": 1575.692,
+"text": "His son, Guru Gobind Singh, founded the Khalsa, the brotherhood of baptised Sikhs, in 1699."
+},
+{
+"i": 298,
+"ch": 13,
+"par": 73,
+"w0": 4106,
+"start": 1576.657,
+"end": 1581.422,
+"text": "When Aurangzeb died in 1707, the empire started breaking apart."
+},
+{
+"i": 299,
+"ch": 13,
+"par": 73,
+"w0": 4116,
+"start": 1581.596,
+"end": 1584.756,
+"text": "Governors became kings. The Marathas rode north."
+},
+{
+"i": 300,
+"ch": 13,
+"par": 73,
+"w0": 4123,
+"start": 1585.326,
+"end": 1588.206,
+"text": "And at the door in the mountains, someone was watching."
+},
+{
+"i": 301,
+"ch": 14,
+"par": 74,
+"w0": 4133,
+"start": 1588.982,
+"end": 1596.981,
+"text": "In 1739, the Persian ruler Nadir Shah came through the passes, crushed the Mughal army at Karnal, and entered Delhi."
+},
+{
+"i": 302,
+"ch": 14,
+"par": 74,
+"w0": 4153,
+"start": 1597.695,
+"end": 1601.355,
+"text": "When some of his soldiers were killed in a riot, he ordered a massacre."
+},
+{
+"i": 303,
+"ch": 14,
+"par": 74,
+"w0": 4167,
+"start": 1601.793,
+"end": 1606.005,
+"text": "Tens of thousands of people died in a single day, by most estimates."
+},
+{
+"i": 304,
+"ch": 14,
+"par": 74,
+"w0": 4180,
+"start": 1606.492,
+"end": 1612.612,
+"text": "He went home with the treasury, the Peacock Throne, and a huge diamond called the Koh-i-Noor, the Mountain of Light."
+},
+{
+"i": 305,
+"ch": 14,
+"par": 74,
+"w0": 4200,
+"start": 1613.398,
+"end": 1614.485,
+"text": "Remember the diamond."
+},
+{
+"i": 306,
+"ch": 14,
+"par": 75,
+"w0": 4203,
+"start": 1615.451,
+"end": 1619.87,
+"text": "But the real danger to India wasn't coming through the mountains this time."
+},
+{
+"i": 307,
+"ch": 14,
+"par": 75,
+"w0": 4216,
+"start": 1619.215,
+"end": 1620.895,
+"text": "It was already sitting in the ports."
+},
+{
+"i": 308,
+"ch": 14,
+"par": 76,
+"w0": 4223,
+"start": 1621.445,
+"end": 1628.125,
+"text": "On the last day of 1600, Queen Elizabeth the First gave a charter to a company of London merchants: the East India Company."
+},
+{
+"i": 309,
+"ch": 14,
+"par": 76,
+"w0": 4246,
+"start": 1628.534,
+"end": 1636.693,
+"text": "For a century and a half, it was just a trading company, buying cotton cloth, indigo and tea, with warehouses at Surat, Madras, Bombay and Calcutta."
+},
+{
+"i": 310,
+"ch": 14,
+"par": 76,
+"w0": 4272,
+"start": 1637.384,
+"end": 1639.943,
+"text": "But to guard its warehouses, it hired soldiers."
+},
+{
+"i": 311,
+"ch": 14,
+"par": 76,
+"w0": 4280,
+"start": 1640.354,
+"end": 1642.673,
+"text": "Mostly Indian soldiers, called sepoys."
+},
+{
+"i": 312,
+"ch": 14,
+"par": 77,
+"w0": 4285,
+"start": 1643.6,
+"end": 1653.879,
+"text": "In 1757, at Plassey in Bengal, the Company's commander, Robert Clive, with about three thousand men, faced the Nawab of Bengal's army of around fifty thousand."
+},
+{
+"i": 313,
+"ch": 14,
+"par": 77,
+"w0": 4311,
+"start": 1654.534,
+"end": 1658.934,
+"text": "But Clive had made a secret deal with the Nawab's own commander, Mir Jafar."
+},
+{
+"i": 314,
+"ch": 14,
+"par": 77,
+"w0": 4325,
+"start": 1659.444,
+"end": 1663.444,
+"text": "When the fighting started, most of Mir Jafar's troops just stood and watched."
+},
+{
+"i": 315,
+"ch": 14,
+"par": 77,
+"w0": 4338,
+"start": 1663.854,
+"end": 1665.934,
+"text": "The battle was won before it started."
+},
+{
+"i": 316,
+"ch": 14,
+"par": 77,
+"w0": 4345,
+"start": 1666.544,
+"end": 1670.584,
+"text": "Mir Jafar became Nawab, and paid the Company and its officers a fortune."
+},
+{
+"i": 317,
+"ch": 14,
+"par": 78,
+"w0": 4358,
+"start": 1671.59,
+"end": 1678.95,
+"text": "In 1765, the Mughal emperor gave the Company the right to collect the taxes of Bengal, one of the richest provinces on Earth."
+},
+{
+"i": 318,
+"ch": 14,
+"par": 78,
+"w0": 4381,
+"start": 1679.434,
+"end": 1681.993,
+"text": "A company of shareholders in London now ran a country."
+},
+{
+"i": 319,
+"ch": 14,
+"par": 78,
+"w0": 4391,
+"start": 1682.405,
+"end": 1686.788,
+"text": "Five years later, in 1770, famine struck Bengal."
+},
+{
+"i": 320,
+"ch": 14,
+"par": 78,
+"w0": 4399,
+"start": 1687.421,
+"end": 1694.782,
+"text": "By the Company's own governor's estimate, about a third of the people in the affected areas died, and the Company kept collecting taxes."
+},
+{
+"i": 321,
+"ch": 14,
+"par": 78,
+"w0": 4422,
+"start": 1695.52,
+"end": 1699.28,
+"text": "English even picked up a new word from India at about this time: loot."
+},
+{
+"i": 322,
+"ch": 14,
+"par": 79,
+"w0": 4436,
+"start": 1700.253,
+"end": 1711.146,
+"text": "Not everyone gave in. In Mysore, Hyder Ali and his son Tipu Sultan fought the Company in four wars, and Tipu died defending his capital in 1799."
+},
+{
+"i": 323,
+"ch": 14,
+"par": 79,
+"w0": 4463,
+"start": 1711.568,
+"end": 1719.727,
+"text": "In Punjab, Maharaja Ranjit Singh built a Sikh empire, and in 1834 his armies took Peshawar, at the foot of the Khyber Pass."
+},
+{
+"i": 324,
+"ch": 14,
+"par": 79,
+"w0": 4486,
+"start": 1720.448,
+"end": 1723.168,
+"text": "For once, the door was in Indian hands."
+},
+{
+"i": 325,
+"ch": 14,
+"par": 79,
+"w0": 4494,
+"start": 1723.867,
+"end": 1728.292,
+"text": "But after his death, the Company took Punjab too, in 1849."
+},
+{
+"i": 326,
+"ch": 14,
+"par": 79,
+"w0": 4505,
+"start": 1728.959,
+"end": 1734.999,
+"text": "And the Koh-i-Noor, which had found its way back to Ranjit Singh, was shipped to London and given to Queen Victoria."
+},
+{
+"i": 327,
+"ch": 14,
+"par": 80,
+"w0": 4526,
+"start": 1735.515,
+"end": 1740.115,
+"text": "By then, the Company ruled most of India, either directly or through local princes."
+},
+{
+"i": 328,
+"ch": 14,
+"par": 80,
+"w0": 4540,
+"start": 1740.789,
+"end": 1743.989,
+"text": "And the sepoys who had won it for them were getting very angry."
+},
+{
+"i": 329,
+"ch": 15,
+"par": 81,
+"w0": 4553,
+"start": 1744.539,
+"end": 1749.579,
+"text": "In 1857, the Company issued its sepoys a new rifle, the Enfield."
+},
+{
+"i": 330,
+"ch": 15,
+"par": 81,
+"w0": 4565,
+"start": 1749.988,
+"end": 1752.507,
+"text": "To load it, you bit open a paper cartridge."
+},
+{
+"i": 331,
+"ch": 15,
+"par": 81,
+"w0": 4574,
+"start": 1753.128,
+"end": 1759.968,
+"text": "A rumour spread that the cartridges were greased with cow fat, sacred to Hindus, and pig fat, forbidden to Muslims."
+},
+{
+"i": 332,
+"ch": 15,
+"par": 81,
+"w0": 4594,
+"start": 1760.348,
+"end": 1769.828,
+"text": "It came on top of years of anger: lands taken, kingdoms annexed, high taxes, and a feeling that the British wanted to turn Indians Christian."
+},
+{
+"i": 333,
+"ch": 15,
+"par": 82,
+"w0": 4619,
+"start": 1770.753,
+"end": 1778.285,
+"text": "On the 10th of May 1857, at Meerut, sepoys rose up, shot their officers, and marched to Delhi."
+},
+{
+"i": 334,
+"ch": 15,
+"par": 82,
+"w0": 4637,
+"start": 1779.016,
+"end": 1785.736,
+"text": "There they declared the old Mughal emperor, Bahadur Shah Zafar, a gentle poet in his eighties, their leader."
+},
+{
+"i": 335,
+"ch": 15,
+"par": 82,
+"w0": 4655,
+"start": 1786.416,
+"end": 1790.336,
+"text": "Across north India, soldiers, princes and peasants rose with them."
+},
+{
+"i": 336,
+"ch": 15,
+"par": 82,
+"w0": 4665,
+"start": 1790.686,
+"end": 1793.125,
+"text": "The British called it the Indian Mutiny."
+},
+{
+"i": 337,
+"ch": 15,
+"par": 82,
+"w0": 4672,
+"start": 1793.716,
+"end": 1796.875,
+"text": "Many Indians today call it the First War of Independence."
+},
+{
+"i": 338,
+"ch": 15,
+"par": 82,
+"w0": 4682,
+"start": 1797.666,
+"end": 1800.546,
+"text": "It was both a mutiny and much more than one."
+},
+{
+"i": 339,
+"ch": 15,
+"par": 83,
+"w0": 4692,
+"start": 1801.422,
+"end": 1803.662,
+"text": "It was terribly cruel on both sides."
+},
+{
+"i": 340,
+"ch": 15,
+"par": 83,
+"w0": 4699,
+"start": 1804.087,
+"end": 1807.406,
+"text": "At Kanpur, rebels killed British women and children."
+},
+{
+"i": 341,
+"ch": 15,
+"par": 83,
+"w0": 4707,
+"start": 1808.173,
+"end": 1816.172,
+"text": "British troops took revenge by burning villages, hanging suspects by the hundreds, and tying rebels to the mouths of cannons and firing them."
+},
+{
+"i": 342,
+"ch": 15,
+"par": 83,
+"w0": 4730,
+"start": 1816.783,
+"end": 1822.903,
+"text": "At Jhansi, the young widowed queen, Rani Lakshmibai, put on armour and fought the British herself."
+},
+{
+"i": 343,
+"ch": 15,
+"par": 83,
+"w0": 4746,
+"start": 1823.442,
+"end": 1828.676,
+"text": "She died in battle in 1858, and she's still one of India's best-loved heroes."
+},
+{
+"i": 344,
+"ch": 15,
+"par": 84,
+"w0": 4760,
+"start": 1829.389,
+"end": 1838.751,
+"text": "The British retook Delhi. Bahadur Shah Zafar, the last Mughal emperor, was exiled to Rangoon in Burma, where he died in 1862."
+},
+{
+"i": 345,
+"ch": 15,
+"par": 84,
+"w0": 4782,
+"start": 1839.375,
+"end": 1845.911,
+"text": "Lines often credited to him lament that he couldn't find even two yards of ground in his own land to be buried in."
+},
+{
+"i": 346,
+"ch": 15,
+"par": 85,
+"w0": 4805,
+"start": 1845.911,
+"end": 1850.871,
+"text": "And in London, the government decided the East India Company could no longer be trusted with India."
+},
+{
+"i": 347,
+"ch": 15,
+"par": 85,
+"w0": 4822,
+"start": 1851.485,
+"end": 1854.684,
+"text": "In 1858, the British Crown took over directly."
+},
+{
+"i": 348,
+"ch": 15,
+"par": 85,
+"w0": 4830,
+"start": 1854.945,
+"end": 1858.945,
+"text": "Queen Victoria became, in 1877, Empress of India."
+},
+{
+"i": 349,
+"ch": 15,
+"par": 85,
+"w0": 4838,
+"start": 1859.405,
+"end": 1860.965,
+"text": "The British Raj had begun."
+},
+{
+"i": 350,
+"ch": 15,
+"par": 85,
+"w0": 4843,
+"start": 1861.635,
+"end": 1865.435,
+"text": "And the people it ruled were about to learn a new language: politics."
+},
+{
+"i": 351,
+"ch": 16,
+"par": 86,
+"w0": 4856,
+"start": 1865.985,
+"end": 1871.225,
+"text": "The Raj built railways: by 1900, India had one of the biggest rail networks in the world."
+},
+{
+"i": 352,
+"ch": 16,
+"par": 86,
+"w0": 4873,
+"start": 1871.774,
+"end": 1876.014,
+"text": "It built telegraphs, universities, a civil service and canals."
+},
+{
+"i": 353,
+"ch": 16,
+"par": 86,
+"w0": 4882,
+"start": 1876.734,
+"end": 1879.333,
+"text": "Supporters of the Raj still point to all that."
+},
+{
+"i": 354,
+"ch": 16,
+"par": 86,
+"w0": 4891,
+"start": 1879.594,
+"end": 1889.434,
+"text": "Critics answer that India paid for all of it, that the railways were built to carry cotton to the ports and troops to trouble, and that the Raj's taxes and policies hurt Indian industry."
+},
+{
+"i": 355,
+"ch": 16,
+"par": 86,
+"w0": 4925,
+"start": 1890.043,
+"end": 1897.447,
+"text": "In the famines of the late 1870s and late 1890s, millions of Indians died while grain was still being exported."
+},
+{
+"i": 356,
+"ch": 16,
+"par": 87,
+"w0": 4945,
+"start": 1898.236,
+"end": 1900.915,
+"text": "But the Raj also did something it hadn't planned."
+},
+{
+"i": 357,
+"ch": 16,
+"par": 87,
+"w0": 4954,
+"start": 1901.63,
+"end": 1909.15,
+"text": "It brought together educated Indians from every corner of the country, gave them a common language in English, and sent them to the same colleges."
+},
+{
+"i": 358,
+"ch": 16,
+"par": 87,
+"w0": 4979,
+"start": 1909.55,
+"end": 1913.469,
+"text": "In 1885, a group of them founded the Indian National Congress."
+},
+{
+"i": 359,
+"ch": 16,
+"par": 87,
+"w0": 4990,
+"start": 1914.13,
+"end": 1917.01,
+"text": "At first, they just politely asked for a bigger say."
+},
+{
+"i": 360,
+"ch": 16,
+"par": 87,
+"w0": 5000,
+"start": 1917.58,
+"end": 1924.78,
+"text": "In 1905, the British split Bengal in two, and Bengalis exploded in protest, boycotting British goods."
+},
+{
+"i": 361,
+"ch": 16,
+"par": 87,
+"w0": 5016,
+"start": 1925.3,
+"end": 1927.14,
+"text": "The British reversed it in 1911."
+},
+{
+"i": 362,
+"ch": 16,
+"par": 87,
+"w0": 5022,
+"start": 1927.6,
+"end": 1934.6,
+"text": "In 1906, Muslim leaders founded the All-India Muslim League, worried about being outnumbered in any future India."
+},
+{
+"i": 363,
+"ch": 16,
+"par": 88,
+"w0": 5039,
+"start": 1935.456,
+"end": 1942.456,
+"text": "In the First World War, more than a million Indians served in Britain's armies, in France, in Mesopotamia and at Gallipoli."
+},
+{
+"i": 364,
+"ch": 16,
+"par": 88,
+"w0": 5060,
+"start": 1943.23,
+"end": 1948.75,
+"text": "Indians expected a reward. Instead, they got laws that allowed arrest without trial."
+},
+{
+"i": 365,
+"ch": 16,
+"par": 89,
+"w0": 5073,
+"start": 1949.686,
+"end": 1957.326,
+"text": "On the 13th of April 1919, in the city of Amritsar, thousands of people gathered in a walled garden called Jallianwala Bagh."
+},
+{
+"i": 366,
+"ch": 16,
+"par": 89,
+"w0": 5095,
+"start": 1957.85,
+"end": 1959.37,
+"text": "Many had come for a festival."
+},
+{
+"i": 367,
+"ch": 16,
+"par": 89,
+"w0": 5101,
+"start": 1959.99,
+"end": 1967.55,
+"text": "A British general, Reginald Dyer, marched his troops in, blocked the main exit, and ordered them to fire into the crowd, without warning."
+},
+{
+"i": 368,
+"ch": 16,
+"par": 89,
+"w0": 5124,
+"start": 1968.13,
+"end": 1974.57,
+"text": "They fired until their ammunition ran low: one thousand six hundred and fifty rounds, by Dyer's own count."
+},
+{
+"i": 369,
+"ch": 16,
+"par": 89,
+"w0": 5142,
+"start": 1975.249,
+"end": 1978.142,
+"text": "The official figure was three hundred and seventy-nine dead."
+},
+{
+"i": 370,
+"ch": 16,
+"par": 89,
+"w0": 5151,
+"start": 1978.552,
+"end": 1980.752,
+"text": "Indian estimates put it at around a thousand."
+},
+{
+"i": 371,
+"ch": 16,
+"par": 90,
+"w0": 5159,
+"start": 1981.608,
+"end": 1985.768,
+"text": "After Amritsar, many Indians who had trusted Britain stopped trusting it."
+},
+{
+"i": 372,
+"ch": 16,
+"par": 90,
+"w0": 5170,
+"start": 1986.382,
+"end": 1989.702,
+"text": "Among them was a lawyer who had recently come home from South Africa."
+},
+{
+"i": 373,
+"ch": 17,
+"par": 91,
+"w0": 5183,
+"start": 1990.292,
+"end": 1992.052,
+"text": "His name was Mohandas Gandhi."
+},
+{
+"i": 374,
+"ch": 17,
+"par": 91,
+"w0": 5188,
+"start": 1992.753,
+"end": 1998.295,
+"text": "In South Africa, he had been thrown off a train for sitting in a first-class carriage while being Indian."
+},
+{
+"i": 375,
+"ch": 17,
+"par": 91,
+"w0": 5207,
+"start": 1998.936,
+"end": 2008.895,
+"text": "He'd spent twenty years there fighting racist laws, and invented a method he called satyagraha: holding firmly to the truth, with no violence, and accepting the punishment."
+},
+{
+"i": 376,
+"ch": 17,
+"par": 92,
+"w0": 5234,
+"start": 2009.452,
+"end": 2017.932,
+"text": "Back in India, he gave up suits for simple homespun cloth, and asked every Indian to spin and weave their own instead of buying British cloth."
+},
+{
+"i": 377,
+"ch": 17,
+"par": 92,
+"w0": 5260,
+"start": 2018.476,
+"end": 2023.076,
+"text": "And in 1930, he picked the most ordinary target imaginable: salt."
+},
+{
+"i": 378,
+"ch": 17,
+"par": 92,
+"w0": 5271,
+"start": 2023.676,
+"end": 2026.916,
+"text": "The British taxed it, and Indians weren't allowed to make their own."
+},
+{
+"i": 379,
+"ch": 17,
+"par": 92,
+"w0": 5283,
+"start": 2027.576,
+"end": 2033.616,
+"text": "So Gandhi, aged sixty, walked about three hundred and eighty-five kilometres from his ashram to the sea at Dandi."
+},
+{
+"i": 380,
+"ch": 17,
+"par": 92,
+"w0": 5302,
+"start": 2034.186,
+"end": 2037.945,
+"text": "It took twenty-four days. The world's newspapers followed him."
+},
+{
+"i": 381,
+"ch": 17,
+"par": 92,
+"w0": 5311,
+"start": 2038.476,
+"end": 2042.316,
+"text": "On the beach, he picked up a lump of natural salt, and broke the law."
+},
+{
+"i": 382,
+"ch": 17,
+"par": 92,
+"w0": 5326,
+"start": 2042.876,
+"end": 2046.116,
+"text": "Within months, tens of thousands of Indians were in jail."
+},
+{
+"i": 383,
+"ch": 17,
+"par": 92,
+"w0": 5336,
+"start": 2046.788,
+"end": 2050.33,
+"text": "An empire, beaten in the newspapers by a man holding salt."
+},
+{
+"i": 384,
+"ch": 17,
+"par": 93,
+"w0": 5347,
+"start": 2051.061,
+"end": 2053.221,
+"text": "But Gandhi wasn't the only voice."
+},
+{
+"i": 385,
+"ch": 17,
+"par": 93,
+"w0": 5353,
+"start": 2053.655,
+"end": 2065.894,
+"text": "Dr Bhimrao Ambedkar, born into a caste treated as untouchable, earned doctorates in New York and London, and argued that independence would mean nothing for millions of Indians if caste didn't end too."
+},
+{
+"i": 386,
+"ch": 17,
+"par": 93,
+"w0": 5386,
+"start": 2066.535,
+"end": 2072.255,
+"text": "Subhas Chandra Bose wanted to fight, and later raised an Indian National Army alongside Japan."
+},
+{
+"i": 387,
+"ch": 17,
+"par": 93,
+"w0": 5401,
+"start": 2072.985,
+"end": 2077.945,
+"text": "And Muhammad Ali Jinnah, once a Congress man, came to believe that Muslims needed a country of their own."
+},
+{
+"i": 388,
+"ch": 17,
+"par": 93,
+"w0": 5420,
+"start": 2078.355,
+"end": 2082.035,
+"text": "In 1940, his Muslim League demanded it: Pakistan."
+},
+{
+"i": 389,
+"ch": 17,
+"par": 94,
+"w0": 5428,
+"start": 2083.041,
+"end": 2090.081,
+"text": "In the Second World War, about two and a half million Indians volunteered for Britain's army, the largest volunteer army in history."
+},
+{
+"i": 390,
+"ch": 17,
+"par": 94,
+"w0": 5450,
+"start": 2090.735,
+"end": 2096.775,
+"text": "In 1942, Congress launched the Quit India movement, and the British jailed its leaders for the rest of the war."
+},
+{
+"i": 391,
+"ch": 17,
+"par": 94,
+"w0": 5470,
+"start": 2097.412,
+"end": 2101.198,
+"text": "And in 1943, in Bengal, famine struck again."
+},
+{
+"i": 392,
+"ch": 17,
+"par": 94,
+"w0": 5478,
+"start": 2101.645,
+"end": 2111.048,
+"text": "Estimates vary widely, but most put the dead at around two to three million, as wartime policies, rice shortages and official failures made things worse."
+},
+{
+"i": 393,
+"ch": 17,
+"par": 95,
+"w0": 5503,
+"start": 2112.011,
+"end": 2115.411,
+"text": "By 1945, Britain was exhausted and broke."
+},
+{
+"i": 394,
+"ch": 17,
+"par": 95,
+"w0": 5510,
+"start": 2116.055,
+"end": 2117.175,
+"text": "It had to leave India."
+},
+{
+"i": 395,
+"ch": 17,
+"par": 95,
+"w0": 5515,
+"start": 2117.845,
+"end": 2120.098,
+"text": "The only question was: leave it as what?"
+},
+{
+"i": 396,
+"ch": 18,
+"par": 96,
+"w0": 5523,
+"start": 2120.648,
+"end": 2125.048,
+"text": "In August 1946, the Muslim League called a Direct Action Day."
+},
+{
+"i": 397,
+"ch": 18,
+"par": 96,
+"w0": 5534,
+"start": 2125.537,
+"end": 2130.097,
+"text": "In Calcutta, it turned into days of killing between Hindus and Muslims."
+},
+{
+"i": 398,
+"ch": 18,
+"par": 96,
+"w0": 5546,
+"start": 2130.756,
+"end": 2133.393,
+"text": "Thousands died. The violence spread."
+},
+{
+"i": 399,
+"ch": 18,
+"par": 96,
+"w0": 5551,
+"start": 2133.68,
+"end": 2141.6,
+"text": "The last viceroy, Lord Mountbatten, arrived in 1947 and decided to move fast: independence, and partition, by August."
+},
+{
+"i": 400,
+"ch": 18,
+"par": 97,
+"w0": 5569,
+"start": 2142.526,
+"end": 2149.286,
+"text": "A British lawyer, Cyril Radcliffe, who had never been to India, was given about five weeks to draw the borders through Punjab and Bengal."
+},
+{
+"i": 401,
+"ch": 18,
+"par": 97,
+"w0": 5593,
+"start": 2149.87,
+"end": 2152.75,
+"text": "The new borders were only published two days after independence."
+},
+{
+"i": 402,
+"ch": 18,
+"par": 98,
+"w0": 5603,
+"start": 2153.596,
+"end": 2170.092,
+"text": "At midnight, as the 14th of August 1947 turned into the 15th, India's first Prime Minister, Jawaharlal Nehru, told the assembly: \"At the stroke of the midnight hour, when the world sleeps, India will awake to life and freedom.\" Pakistan had become independent the day before."
+},
+{
+"i": 403,
+"ch": 18,
+"par": 99,
+"w0": 5649,
+"start": 2170.966,
+"end": 2173.485,
+"text": "For both countries, it's independence day."
+},
+{
+"i": 404,
+"ch": 18,
+"par": 99,
+"w0": 5655,
+"start": 2173.96,
+"end": 2176.959,
+"text": "For millions of families, it's also the day of Partition."
+},
+{
+"i": 405,
+"ch": 18,
+"par": 99,
+"w0": 5665,
+"start": 2177.56,
+"end": 2182.36,
+"text": "As the borders came down, Hindus and Sikhs fled east, and Muslims fled west."
+},
+{
+"i": 406,
+"ch": 18,
+"par": 99,
+"w0": 5679,
+"start": 2182.531,
+"end": 2185.169,
+"text": "Trains arrived at stations full of the dead."
+},
+{
+"i": 407,
+"ch": 18,
+"par": 99,
+"w0": 5687,
+"start": 2185.757,
+"end": 2188.564,
+"text": "Women were abducted and killed on both sides."
+},
+{
+"i": 408,
+"ch": 18,
+"par": 99,
+"w0": 5695,
+"start": 2189.284,
+"end": 2193.764,
+"text": "Somewhere between two hundred thousand and two million people died."
+},
+{
+"i": 409,
+"ch": 18,
+"par": 99,
+"w0": 5705,
+"start": 2193.764,
+"end": 2197.283,
+"text": "Somewhere between ten and twenty million were forced from their homes."
+},
+{
+"i": 410,
+"ch": 18,
+"par": 99,
+"w0": 5716,
+"start": 2197.684,
+"end": 2200.483,
+"text": "It's one of the largest migrations in human history."
+},
+{
+"i": 411,
+"ch": 18,
+"par": 99,
+"w0": 5725,
+"start": 2201.014,
+"end": 2205.134,
+"text": "Families on both sides of the border still tell the stories of the homes they left."
+},
+{
+"i": 412,
+"ch": 18,
+"par": 100,
+"w0": 5741,
+"start": 2205.91,
+"end": 2211.27,
+"text": "Gandhi spent independence day not celebrating, but fasting in Calcutta to stop the killing."
+},
+{
+"i": 413,
+"ch": 18,
+"par": 100,
+"w0": 5755,
+"start": 2211.983,
+"end": 2219.94,
+"text": "On the 30th of January 1948, he was shot dead in Delhi by a Hindu nationalist who blamed him for being too kind to Muslims."
+},
+{
+"i": 414,
+"ch": 18,
+"par": 101,
+"w0": 5780,
+"start": 2220.535,
+"end": 2226.695,
+"text": "Then there was Kashmir. Its Hindu Maharaja ruled a Muslim-majority kingdom, and couldn't decide which country to join."
+},
+{
+"i": 415,
+"ch": 18,
+"par": 101,
+"w0": 5798,
+"start": 2227.459,
+"end": 2231.499,
+"text": "In October 1947, tribal fighters from Pakistan invaded."
+},
+{
+"i": 416,
+"ch": 18,
+"par": 101,
+"w0": 5806,
+"start": 2232.109,
+"end": 2236.029,
+"text": "The Maharaja signed his kingdom over to India, and India sent troops."
+},
+{
+"i": 417,
+"ch": 18,
+"par": 101,
+"w0": 5818,
+"start": 2236.619,
+"end": 2240.499,
+"text": "The war ended with a ceasefire line that still divides Kashmir today."
+},
+{
+"i": 418,
+"ch": 18,
+"par": 101,
+"w0": 5830,
+"start": 2240.729,
+"end": 2243.568,
+"text": "India says all of Kashmir is legally Indian."
+},
+{
+"i": 419,
+"ch": 18,
+"par": 101,
+"w0": 5838,
+"start": 2244.259,
+"end": 2247.459,
+"text": "Pakistan says Kashmiris were promised a vote that never came."
+},
+{
+"i": 420,
+"ch": 18,
+"par": 101,
+"w0": 5848,
+"start": 2247.969,
+"end": 2249.609,
+"text": "Both have fought over it since."
+},
+{
+"i": 421,
+"ch": 18,
+"par": 102,
+"w0": 5854,
+"start": 2250.159,
+"end": 2252.359,
+"text": "And yet, India held together."
+},
+{
+"i": 422,
+"ch": 18,
+"par": 102,
+"w0": 5859,
+"start": 2252.848,
+"end": 2258.448,
+"text": "More than five hundred princely states were persuaded, pressured and in a few cases forced to join."
+},
+{
+"i": 423,
+"ch": 18,
+"par": 102,
+"w0": 5876,
+"start": 2259.198,
+"end": 2269.437,
+"text": "On the 26th of January 1950, India became a republic, with one of the longest written constitutions in the world, drafted under the chairmanship of Dr Ambedkar."
+},
+{
+"i": 424,
+"ch": 18,
+"par": 102,
+"w0": 5903,
+"start": 2269.768,
+"end": 2271.128,
+"text": "Every adult got the vote."
+},
+{
+"i": 425,
+"ch": 18,
+"par": 102,
+"w0": 5908,
+"start": 2271.718,
+"end": 2280.318,
+"text": "In the first election, in 1951 and 1952, about a hundred and seventy-three million people were registered, most of whom couldn't read."
+},
+{
+"i": 426,
+"ch": 18,
+"par": 102,
+"w0": 5930,
+"start": 2280.818,
+"end": 2283.498,
+"text": "So every party got a picture symbol."
+},
+{
+"i": 427,
+"ch": 18,
+"par": 102,
+"w0": 5937,
+"start": 2283.498,
+"end": 2286.017,
+"text": "India's door was finally in Indian hands."
+},
+{
+"i": 428,
+"ch": 18,
+"par": 102,
+"w0": 5944,
+"start": 2286.468,
+"end": 2289.524,
+"text": "Now it had to work out what was behind it."
+},
+{
+"i": 429,
+"ch": 19,
+"par": 103,
+"w0": 5954,
+"start": 2289.524,
+"end": 2291.524,
+"text": "The young republic had a rough start."
+},
+{
+"i": 430,
+"ch": 19,
+"par": 103,
+"w0": 5961,
+"start": 2291.998,
+"end": 2296.158,
+"text": "In 1962, it lost a short war with China in the high Himalayas."
+},
+{
+"i": 431,
+"ch": 19,
+"par": 103,
+"w0": 5974,
+"start": 2296.848,
+"end": 2300.007,
+"text": "In 1965, it fought Pakistan to a draw."
+},
+{
+"i": 432,
+"ch": 19,
+"par": 103,
+"w0": 5982,
+"start": 2300.418,
+"end": 2309.138,
+"text": "In 1971, it helped East Pakistan break away to become Bangladesh, after a brutal war there, and ninety-three thousand Pakistani soldiers surrendered."
+},
+{
+"i": 433,
+"ch": 19,
+"par": 104,
+"w0": 6004,
+"start": 2309.974,
+"end": 2317.374,
+"text": "At home, the Green Revolution brought new seeds and fertiliser, and India, which had relied on food imports, learned to feed itself."
+},
+{
+"i": 434,
+"ch": 19,
+"par": 104,
+"w0": 6026,
+"start": 2317.848,
+"end": 2325.727,
+"text": "In 1975, Prime Minister Indira Gandhi, Nehru's daughter, declared an Emergency, jailed her opponents and censored the press."
+},
+{
+"i": 435,
+"ch": 19,
+"par": 104,
+"w0": 6044,
+"start": 2326.398,
+"end": 2330.037,
+"text": "Two years later, she called an election, and the voters threw her out."
+},
+{
+"i": 436,
+"ch": 19,
+"par": 104,
+"w0": 6057,
+"start": 2330.368,
+"end": 2335.128,
+"text": "That moment, many Indians say, is when they knew the democracy was real."
+},
+{
+"i": 437,
+"ch": 19,
+"par": 105,
+"w0": 6070,
+"start": 2336.004,
+"end": 2346.484,
+"text": "The 1980s were dark. In 1984, Indira Gandhi sent the army into the Golden Temple at Amritsar, the holiest shrine of the Sikhs, to remove armed separatists."
+},
+{
+"i": 438,
+"ch": 19,
+"par": 105,
+"w0": 6097,
+"start": 2347.167,
+"end": 2351.209,
+"text": "Months later, she was shot dead by two of her own Sikh bodyguards."
+},
+{
+"i": 439,
+"ch": 19,
+"par": 105,
+"w0": 6110,
+"start": 2351.885,
+"end": 2359.331,
+"text": "In the riots that followed, mobs killed thousands of Sikhs, nearly three thousand in Delhi alone by official figures."
+},
+{
+"i": 440,
+"ch": 19,
+"par": 105,
+"w0": 6129,
+"start": 2359.755,
+"end": 2369.954,
+"text": "In 1992, Hindu activists tore down the Babri Masjid, a sixteenth-century mosque at Ayodhya that many Hindus believe stands on the birthplace of the god Rama."
+},
+{
+"i": 441,
+"ch": 19,
+"par": 105,
+"w0": 6155,
+"start": 2370.477,
+"end": 2373.668,
+"text": "Riots across India killed around two thousand people."
+},
+{
+"i": 442,
+"ch": 19,
+"par": 105,
+"w0": 6163,
+"start": 2374.364,
+"end": 2381.428,
+"text": "In 2002, riots in Gujarat killed more than a thousand people, most of them Muslims, by official figures."
+},
+{
+"i": 443,
+"ch": 19,
+"par": 106,
+"w0": 6181,
+"start": 2381.978,
+"end": 2384.178,
+"text": "But India was changing in other ways too."
+},
+{
+"i": 444,
+"ch": 19,
+"par": 106,
+"w0": 6189,
+"start": 2384.767,
+"end": 2389.847,
+"text": "In 1991, close to running out of foreign currency, it opened up its economy."
+},
+{
+"i": 445,
+"ch": 19,
+"par": 106,
+"w0": 6203,
+"start": 2390.367,
+"end": 2394.207,
+"text": "Cities filled with call centres, software firms and new money."
+},
+{
+"i": 446,
+"ch": 19,
+"par": 106,
+"w0": 6213,
+"start": 2394.437,
+"end": 2397.236,
+"text": "In 1998, it tested nuclear weapons."
+},
+{
+"i": 447,
+"ch": 19,
+"par": 106,
+"w0": 6219,
+"start": 2397.927,
+"end": 2405.766,
+"text": "So did Pakistan. In 2019, the Supreme Court gave the Ayodhya site for a Hindu temple, which opened in 2024."
+},
+{
+"i": 448,
+"ch": 19,
+"par": 107,
+"w0": 6239,
+"start": 2406.623,
+"end": 2412.023,
+"text": "In 2023, India passed China as the most populous country on Earth, by the United Nations' estimate."
+},
+{
+"i": 449,
+"ch": 19,
+"par": 107,
+"w0": 6256,
+"start": 2412.767,
+"end": 2418.367,
+"text": "The same year, India landed a spacecraft near the south pole of the Moon, the first country ever to do so."
+},
+{
+"i": 450,
+"ch": 19,
+"par": 107,
+"w0": 6277,
+"start": 2418.687,
+"end": 2430.126,
+"text": "In 2024, about nine hundred and seventy million people were eligible to vote, the largest election in history, and Narendra Modi won a third term as Prime Minister, now relying on coalition partners."
+},
+{
+"i": 451,
+"ch": 19,
+"par": 107,
+"w0": 6310,
+"start": 2430.786,
+"end": 2437.126,
+"text": "In April 2025, gunmen killed twenty-six people, mostly tourists, at Pahalgam in Kashmir."
+},
+{
+"i": 452,
+"ch": 19,
+"par": 107,
+"w0": 6323,
+"start": 2437.715,
+"end": 2441.194,
+"text": "India blamed Pakistan and struck targets across the border."
+},
+{
+"i": 453,
+"ch": 19,
+"par": 107,
+"w0": 6332,
+"start": 2441.715,
+"end": 2443.955,
+"text": "Four days of fighting ended in a ceasefire."
+},
+{
+"i": 454,
+"ch": 19,
+"par": 108,
+"w0": 6340,
+"start": 2444.591,
+"end": 2453.19,
+"text": "As we record this, in November 2026, India is one of the five largest economies in the world, and still home to some of the world's poorest people."
+},
+{
+"i": 455,
+"ch": 19,
+"par": 108,
+"w0": 6368,
+"start": 2453.865,
+"end": 2460.425,
+"text": "In this year's state elections, the BJP won West Bengal for the first time, and a film star's new party took Tamil Nadu."
+},
+{
+"i": 456,
+"ch": 19,
+"par": 108,
+"w0": 6391,
+"start": 2461.125,
+"end": 2465.845,
+"text": "And India and Pakistan, born at the same midnight, still argue over Kashmir."
+},
+{
+"i": 457,
+"ch": 20,
+"par": 109,
+"w0": 6404,
+"start": 2466.721,
+"end": 2468.281,
+"text": "So, back to our question."
+},
+{
+"i": 458,
+"ch": 20,
+"par": 109,
+"w0": 6409,
+"start": 2468.722,
+"end": 2472.372,
+"text": "How did so many peoples who came through one door end up as one country?"
+},
+{
+"i": 459,
+"ch": 20,
+"par": 110,
+"w0": 6424,
+"start": 2473.211,
+"end": 2474.811,
+"text": "Part of the answer is the map."
+},
+{
+"i": 460,
+"ch": 20,
+"par": 110,
+"w0": 6431,
+"start": 2475.235,
+"end": 2477.635,
+"text": "The mountains made India a world of its own."
+},
+{
+"i": 461,
+"ch": 20,
+"par": 110,
+"w0": 6440,
+"start": 2478.305,
+"end": 2482.625,
+"text": "The door in the northwest let people in, but not easily, and not all at once."
+},
+{
+"i": 462,
+"ch": 20,
+"par": 110,
+"w0": 6456,
+"start": 2483.075,
+"end": 2486.954,
+"text": "And the rivers and the monsoon made it worth coming, and worth staying."
+},
+{
+"i": 463,
+"ch": 20,
+"par": 111,
+"w0": 6469,
+"start": 2487.504,
+"end": 2489.064,
+"text": "Part of the answer is the mixing."
+},
+{
+"i": 464,
+"ch": 20,
+"par": 111,
+"w0": 6476,
+"start": 2489.373,
+"end": 2492.253,
+"text": "The people of the Indus cities and the newcomers from the steppe."
+},
+{
+"i": 465,
+"ch": 20,
+"par": 111,
+"w0": 6488,
+"start": 2492.993,
+"end": 2494.593,
+"text": "Greeks who prayed to Vasudeva."
+},
+{
+"i": 466,
+"ch": 20,
+"par": 111,
+"w0": 6493,
+"start": 2495.003,
+"end": 2497.282,
+"text": "Kushans who put the Buddha on their coins."
+},
+{
+"i": 467,
+"ch": 20,
+"par": 111,
+"w0": 6501,
+"start": 2497.913,
+"end": 2501.333,
+"text": "Turks whose soldiers' language became Urdu."
+},
+{
+"i": 468,
+"ch": 20,
+"par": 111,
+"w0": 6507,
+"start": 2501.333,
+"end": 2504.812,
+"text": "A Mughal emperor who had the Ramayana translated into Persian."
+},
+{
+"i": 469,
+"ch": 20,
+"par": 111,
+"w0": 6517,
+"start": 2505.493,
+"end": 2507.572,
+"text": "India didn't stay the same when they arrived."
+},
+{
+"i": 470,
+"ch": 20,
+"par": 111,
+"w0": 6525,
+"start": 2507.863,
+"end": 2509.383,
+"text": "But they didn't stay the same either."
+},
+{
+"i": 471,
+"ch": 20,
+"par": 111,
+"w0": 6532,
+"start": 2509.943,
+"end": 2513.223,
+"text": "Many who came through the door to conquer India ended up Indian."
+},
+{
+"i": 472,
+"ch": 20,
+"par": 112,
+"w0": 6544,
+"start": 2514.175,
+"end": 2517.609,
+"text": "And part of the answer is the people who came by sea, and left."
+},
+{
+"i": 473,
+"ch": 20,
+"par": 112,
+"w0": 6558,
+"start": 2518.16,
+"end": 2520.204,
+"text": "The British never became Indian."
+},
+{
+"i": 474,
+"ch": 20,
+"par": 112,
+"w0": 6563,
+"start": 2520.652,
+"end": 2526.782,
+"text": "They ruled India from outside, and they took a great deal with them, including that diamond, which is still in London."
+},
+{
+"i": 475,
+"ch": 20,
+"par": 112,
+"w0": 6584,
+"start": 2527.447,
+"end": 2533.012,
+"text": "But in fighting them, Indians from every language and faith learned to see themselves as one people."
+},
+{
+"i": 476,
+"ch": 20,
+"par": 112,
+"w0": 6601,
+"start": 2533.612,
+"end": 2539.873,
+"text": "Not everyone, though. In 1947, the land that had absorbed so much split in two."
+},
+{
+"i": 477,
+"ch": 20,
+"par": 112,
+"w0": 6616,
+"start": 2540.542,
+"end": 2542.672,
+"text": "And the wounds of that night are still open."
+},
+{
+"i": 478,
+"ch": 20,
+"par": 113,
+"w0": 6625,
+"start": 2543.401,
+"end": 2546.965,
+"text": "Remember the Khyber? Today it's not even in India."
+},
+{
+"i": 479,
+"ch": 20,
+"par": 113,
+"w0": 6634,
+"start": 2547.504,
+"end": 2553.025,
+"text": "It's on the border between Pakistan and Afghanistan, and trucks go through it, not armies."
+},
+{
+"i": 480,
+"ch": 20,
+"par": 113,
+"w0": 6649,
+"start": 2553.764,
+"end": 2558.938,
+"text": "The door that let in 2,500 years of conquerors now leads somewhere else."
+},
+{
+"i": 481,
+"ch": 20,
+"par": 113,
+"w0": 6662,
+"start": 2559.498,
+"end": 2566.628,
+"text": "India today has more than 1.4 billion people, 22 official languages, and almost every faith on Earth."
+},
+{
+"i": 482,
+"ch": 20,
+"par": 113,
+"w0": 6679,
+"start": 2566.935,
+"end": 2570.717,
+"text": "It argues with itself loudly, every single day."
+},
+{
+"i": 483,
+"ch": 20,
+"par": 113,
+"w0": 6687,
+"start": 2571.231,
+"end": 2577.492,
+"text": "But it's still here. And it was built by everyone who ever came through the door, and decided to stay."
+},
+{
+"i": 484,
+"ch": 20,
+"par": 114,
+"w0": 6707,
+"start": 2578.449,
+"end": 2587.608,
+"text": "Next time, we cross an ocean, to a country built by people who all came through one door or another, and who've argued ever since about who belongs."
+},
+{
+"i": 485,
+"ch": 20,
+"par": 114,
+"w0": 6735,
+"start": 2588.173,
+"end": 2589.373,
+"text": "The United States."
+}
+]

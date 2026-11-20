@@ -148,3 +148,12 @@ estimate", "by most counts"); UN findings given with Israel's rejection.
 |---|---|---|
 | Tel Megiddo: more than twenty city layers (counts 20–26 depending on grouping); Canaanite, Egyptian-era, Israelite, Assyrian, Persian levels; UNESCO Biblical Tells (2005) | Checked | [Tel Megiddo (NWE)](https://www.newworldencyclopedia.org/entry/Tel_Megiddo); [BAS, NEAEHL: Megiddo](https://library.biblicalarchaeology.org/book/the-new-encyclopedia-of-archaeological-excavations-in-the-holy-land/megiddo/) |
 | Next country = 04 India (Stories/ order); invaders through the northwest passes | Standard | |
+
+## Maps and imagery (for the description's MAPS AND IMAGES block)
+| Map | Source | Licence |
+|---|---|---|
+| `il-land`, `il-valley`, `il-overview`, `il-west` | Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2017) — layer `s2cloudless-2017` (WGS84), licence read from EOX's WMTS capabilities on 2026-11-19 | CC BY 4.0 (credit required; the 2018+ layers are non-commercial and are NOT used) |
+| `il-mideast` | NASA Blue Marble Next Generation (July 2004, topo + bathy) | Public domain |
+| Borders / coastlines | Natural Earth | Public domain |
+Historical borders on the maps are approximate; present-day maps show the 1949 Green Line with the Golan Heights, East
+Jerusalem and the West Bank hatched as occupied (as Crimea was hatched in 01 Russia).

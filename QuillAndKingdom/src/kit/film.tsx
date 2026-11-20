@@ -456,7 +456,9 @@ const CardContent: React.FC<{ body: CardBody; c: Ctx; x0: number; x1: number; ha
       const target = parseFloat(m[2].replace(/,/g, ""));
       const dec = (m[2].split(".")[1] ?? "").length;
       const v = target * ease(f);
-      shown = m[1] + v.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + m[3];
+      // years ("c. 1457 BC") never get a thousands comma: group only when the source has one or the number is ≥ 10,000
+      const useGrouping = m[2].includes(",") || target >= 10000;
+      shown = m[1] + v.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping }) + m[3];
     }
     return (
       <div style={{ position: "absolute", left: cx, top: hasTitle ? 360 : 300, transform: "translate(-50%, 0)", textAlign: "center", width: W }}>

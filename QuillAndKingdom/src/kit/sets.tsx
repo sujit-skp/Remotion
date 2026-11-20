@@ -8,7 +8,9 @@ import { Person, type PersonProps } from "./People";
 import { HAND, Tape } from "./ui";
 import type { Ctx } from "./film";
 
-export type SetName = "village" | "hall" | "plain" | "river" | "study" | "kremlin" | "paris" | "gaul" | "medieval" | "cathedral" | "palace";
+export type SetName = "village" | "hall" | "plain" | "river" | "study" | "kremlin" | "paris" | "gaul" | "medieval" | "cathedral" | "palace"
+  | "tel" | "jerusalem" | "temple" | "hills" | "desert" | "coast" | "babylon" | "dunes" | "camp" | "assembly" | "city"
+  | "khyber" | "indus" | "ghats" | "paddy" | "mughal" | "gopuram" | "raj" | "delhi" | "metro";
 export type Tint = "day" | "dusk" | "night" | "winter" | "fire" | "grey";
 
 export interface Fig extends Partial<Omit<PersonProps, "x" | "y">> {
@@ -56,7 +58,13 @@ export type PropKind =
   | "vase"
   | "banner"
   | "cannon"
-  | "oak";
+  | "oak"
+  | "lectern"
+  // 04 India
+  | "elephant"
+  | "charkha"
+  | "ship"
+  | "pillar";
 export interface PropSpec {
   k: PropKind;
   x: number;
@@ -81,6 +89,9 @@ export interface SceneSpec {
   pan?: -1 | 0 | 1;
   focus?: [number, number];
   fort?: boolean;
+  /** coast set: the bare shore, no town (no walls, dome or minaret), for times before Acre (e.g. the Sea Peoples);
+   *  gopuram set: Hampi's boulder hills instead of the temple tank (Vijayanagara) */
+  bare?: boolean;
 }
 
 const INK = P.ink;
@@ -238,6 +249,56 @@ const PlaneTree: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1
   </g>
 );
 
+// ---- 03 Israel scenery helpers (base at (x, y))
+const Olive: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`} {...st}>
+    <path d="M -10 0 Q -16 -60 -4 -110 L 8 -110 Q 2 -60 12 0 Z" fill="#7a5a3a" />
+    <path d="M -2 -100 Q -30 -120 -40 -140 M 4 -104 Q 30 -126 44 -132" fill="none" strokeWidth={5} stroke="#7a5a3a" />
+    {[[-50, -150, 42], [0, -178, 50], [52, -150, 40], [-24, -130, 34], [28, -128, 34]].map(([cx, cy, r], i) => (
+      <circle key={i} cx={cx} cy={cy} r={r} fill={i % 2 ? "#8fa86a" : "#7d9a5c"} strokeWidth={3} />
+    ))}
+  </g>
+);
+const Cypress: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`} {...st}>
+    <rect x={-6} y={-24} width={12} height={24} fill="#6b4a2b" strokeWidth={2.5} />
+    <path d="M 0 -250 Q 34 -150 26 -40 Q 0 -20 -26 -40 Q -34 -150 0 -250 Z" fill="#2f5f3a" />
+  </g>
+);
+const Palm: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`} {...st}>
+    <path d="M -10 0 Q -2 -140 22 -260 L 34 -258 Q 12 -140 10 0 Z" fill="#9a7048" />
+    {[-150, -110, -60, -20, 20, 60].map((a, i) => (
+      <path key={i} d={`M 28 -258 q ${Math.cos((a * Math.PI) / 180) * 60} ${Math.sin((a * Math.PI) / 180) * 40 - 30} ${Math.cos((a * Math.PI) / 180) * 120} ${Math.sin((a * Math.PI) / 180) * 70 + 30} q ${-Math.cos((a * Math.PI) / 180) * 50} -10 ${-Math.cos((a * Math.PI) / 180) * 120} ${-Math.sin((a * Math.PI) / 180) * 70 - 30} Z`} fill={i % 2 ? "#3f8a4a" : "#4f9a56"} strokeWidth={3} />
+    ))}
+  </g>
+);
+const Willow: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`} {...st}>
+    <path d="M -12 0 Q -6 -90 -2 -170 L 10 -170 Q 10 -90 14 0 Z" fill="#7a5a3a" />
+    <path d="M -120 -60 Q -110 -220 4 -230 Q 118 -220 124 -60 Q 90 -120 60 -70 Q 30 -130 4 -70 Q -26 -130 -60 -70 Q -90 -120 -120 -60 Z" fill="#7fa65a" />
+    {[-90, -50, -10, 30, 70, 100].map((lx) => (
+      <path key={lx} d={`M ${lx} -150 Q ${lx + 6} -100 ${lx - 2} -40`} fill="none" stroke="#5f8a44" strokeWidth={3} />
+    ))}
+  </g>
+);
+const StoneHouse: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`} {...st}>
+    <rect x={-70} y={-100} width={140} height={100} fill="#e8dcc0" />
+    <rect x={-76} y={-108} width={152} height={12} fill="#d9c9a4" strokeWidth={3} />
+    <path d="M -18 0 L -18 -46 Q 0 -66 18 -46 L 18 0 Z" fill="#6b4a2b" />
+    <rect x={-52} y={-78} width={22} height={22} fill="#5a7a9a" strokeWidth={3} />
+    <rect x={30} y={-78} width={22} height={22} fill="#5a7a9a" strokeWidth={3} />
+  </g>
+);
+const Tent: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`} {...st}>
+    <path d="M -110 0 L -60 -110 L 70 -110 L 120 0 Z" fill="#f2ecdc" />
+    <path d="M -60 -110 L -20 0 M 70 -110 L 40 0" fill="none" strokeWidth={3} />
+    <path d="M -10 0 L 10 -70 L 30 0 Z" fill="#8a7a5a" strokeWidth={3} />
+  </g>
+);
+
 const Prop: React.FC<{ p: PropSpec; c: Ctx; tint: Tint }> = ({ p, c, tint }) => {
   const s = p.s ?? 1;
   const f = p.f ?? 1;
@@ -252,6 +313,14 @@ const Prop: React.FC<{ p: PropSpec; c: Ctx; tint: Tint }> = ({ p, c, tint }) => 
       return <Cloud x={p.x + c.sec * 5} y={p.y} s={s} />;
     case "roundhouse":
       return <RoundHouse x={p.x} y={p.y} s={s} />;
+    case "lectern": // a speaker's lectern (draw it in `front` so it hides the speaker's legs)
+      return (
+        <g transform={`translate(${p.x} ${p.y}) scale(${p.s ?? 1})`} {...st}>
+          <path d="M -130 0 L -110 -190 L 110 -190 L 130 0 Z" fill="#7a5232" strokeWidth={4} />
+          <rect x={-140} y={-210} width={280} height={26} rx={4} fill="#5a3a22" strokeWidth={4} />
+          <path d="M -80 -150 L 80 -150" stroke="#9a7048" strokeWidth={5} />
+        </g>
+      );
     case "oak":
       return <PlaneTree x={p.x} y={p.y} s={s} />;
     case "vase": // a fine church vase (the vase of Soissons): gold body, handles, engraved band
@@ -271,6 +340,70 @@ const Prop: React.FC<{ p: PropSpec; c: Ctx; tint: Tint }> = ({ p, c, tint }) => 
           <line x1={0} y1={0} x2={0} y2={-330} strokeWidth={6} />
           <path d={`M 0 -320 L 120 ${-310 + 6 * Math.sin(c.sec * 2)} L 96 -262 L 120 ${-214 + 6 * Math.sin(c.sec * 2 + 1)} L 0 -220 Z`} fill={p.c ?? P.royal} />
           {!p.c && [[30, -296], [70, -280], [36, -250]].map(([lx, ly]) => <Lis key={lx * 10 + ly} x={lx} y={ly} s={0.55} />)}
+        </g>,
+      );
+    case "elephant": { // Indian war / royal elephant, side view, slow sway; c = colour of the saddle cloth (none if "none")
+      const sw = Math.sin(c.sec * 1.6) * 4;
+      return T(
+        <g {...st}>
+          {[-90, -40, 60, 105].map((lx, i) => (
+            <path key={lx} d={`M ${lx} -150 L ${lx + (i % 2 ? sw : -sw)} -4 L ${lx + 34 + (i % 2 ? sw : -sw)} -4 L ${lx + 34} -150 Z`} fill="#8c8f96" />
+          ))}
+          <ellipse cx={0} cy={-210} rx={170} ry={110} fill="#9a9da4" />
+          <path d="M -168 -230 Q -196 -200 -186 -150" fill="none" stroke="#8c8f96" strokeWidth={10} />
+          <circle cx={150} cy={-260} r={78} fill="#9a9da4" />
+          <path d={`M 196 -230 Q 250 -170 ${236 + sw} -70 Q ${232 + sw} -46 ${214 + sw} -56 Q 220 -150 186 -200 Z`} fill="#9a9da4" />
+          <path d="M 110 -310 Q 60 -300 64 -230 Q 78 -186 120 -200 Q 130 -260 110 -310 Z" fill="#8c8f96" />
+          <path d="M 190 -210 Q 226 -196 236 -170" fill="none" stroke="#fbfbf6" strokeWidth={10} />
+          <circle cx={172} cy={-280} r={6} fill={INK} />
+          {p.c !== "none" && <path d="M -90 -310 Q 0 -330 90 -310 L 96 -200 Q 0 -186 -96 -200 Z" fill={p.c ?? P.crimson} strokeWidth={3} />}
+          {p.c !== "none" && <path d="M -96 -206 Q 0 -192 96 -206" fill="none" stroke={P.gold} strokeWidth={6} />}
+        </g>,
+      );
+    }
+    case "charkha": // Gandhi's spinning wheel: a spoked wheel on a low wooden frame, the spindle and thread
+      return T(
+        <g {...st}>
+          <rect x={-120} y={-20} width={240} height={20} fill="#8a5a32" />
+          <line x1={-60} y1={-20} x2={-60} y2={-120} strokeWidth={8} />
+          <g transform={`translate(-60 -120) rotate(${(c.sec * 60) % 360})`}>
+            <circle r={78} fill="none" strokeWidth={6} />
+            {[0, 30, 60, 90, 120, 150].map((a) => (
+              <line key={a} x1={-78 * Math.cos((a * Math.PI) / 180)} y1={-78 * Math.sin((a * Math.PI) / 180)} x2={78 * Math.cos((a * Math.PI) / 180)} y2={78 * Math.sin((a * Math.PI) / 180)} strokeWidth={3} />
+            ))}
+          </g>
+          <rect x={60} y={-60} width={50} height={40} fill="#a8794a" />
+          <path d="M -60 -198 Q 40 -150 86 -60" fill="none" stroke="#fbfbf6" strokeWidth={2} />
+        </g>,
+      );
+    case "ship": // a three-masted sailing ship (East Indiaman / trading ship) rocking on the swell; c = sail colour
+      return T(
+        <g {...st} transform={`rotate(${Math.sin(c.sec * 1.2) * 2})`}>
+          <path d="M -260 -60 L 260 -60 L 220 30 Q 0 50 -230 30 Z" fill="#6b4226" />
+          <path d="M -260 -60 L 260 -60" strokeWidth={5} />
+          {[-180, -100, -20, 60, 140].map((x) => (
+            <rect key={x} x={x} y={-42} width={26} height={18} fill="#2a1d12" strokeWidth={2} />
+          ))}
+          {[-150, 10, 170].map((mx, i) => (
+            <g key={mx}>
+              <line x1={mx} y1={-60} x2={mx} y2={i === 1 ? -420 : -360} strokeWidth={7} />
+              {[0, 1].map((k) => (
+                <path key={k} d={`M ${mx - 80 + k * 10} ${(i === 1 ? -400 : -340) + k * 140} L ${mx + 80 - k * 10} ${(i === 1 ? -400 : -340) + k * 140} Q ${mx + 92 + 6 * Math.sin(c.sec)} ${(i === 1 ? -340 : -280) + k * 140} ${mx + 80 - k * 10} ${(i === 1 ? -280 : -220) + k * 120} L ${mx - 80 + k * 10} ${(i === 1 ? -280 : -220) + k * 120} Z`} fill={p.c ?? "#fbfbf6"} strokeWidth={3} />
+              ))}
+            </g>
+          ))}
+          <path d={`M 10 -420 l 0 -30 l ${40 + 6 * Math.sin(c.sec * 3)} 12 Z`} fill={P.crimson} strokeWidth={2} />
+        </g>,
+      );
+    case "pillar": // a polished stone pillar of the Maurya kind: tall shaft, bell capital, a seated lion on top
+      return T(
+        <g {...st}>
+          <path d="M -26 0 L -20 -560 L 20 -560 L 26 0 Z" fill="#e6dccb" />
+          <path d="M -40 -560 Q 0 -620 40 -560 Z" fill="#d9ccb4" />
+          <rect x={-44} y={-596} width={88} height={20} fill="#cfc0a4" />
+          <path d="M -36 -596 L -36 -650 Q -20 -690 10 -680 Q 40 -676 40 -640 L 40 -596 Z" fill="#d9ccb4" />
+          <circle cx={18} cy={-656} r={18} fill="#d9ccb4" />
+          <path d="M 6 -668 L 0 -680 M 20 -674 L 24 -688" strokeWidth={3} />
         </g>,
       );
     case "cannon": // 15th-century bombard on a wooden carriage
@@ -761,6 +894,358 @@ const SetBack: React.FC<{ spec: SceneSpec; tint: Tint; c: Ctx }> = ({ spec, tint
           </g>
         </>
       );
+    // ---------------- 03 Israel
+    case "tel": // Megiddo: a flat-topped mound with Bronze Age walls and gate over the green Jezreel valley; Carmel left, Tabor right
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <path d="M -200 560 Q 120 400 520 450 Q 700 470 860 540 L 860 620 L -200 620 Z" fill={tint === "night" ? "#3a4a68" : "#86a6b6"} {...st} strokeWidth={3} />
+          <path d="M 1360 580 Q 1560 330 1780 580 Z" fill={tint === "night" ? "#3e5068" : "#93b2a6"} {...st} strokeWidth={3} />
+          <rect x={-200} y={560} width={2320} height={760} fill={tint === "night" ? "#3f5a3a" : "#b5cd78"} />
+          {Array.from({ length: 9 }, (_, i) => (
+            <path
+              key={i}
+              d={`M ${700 + i * 160} 580 L ${780 + i * 160} 580 L ${700 + i * 260} 760 L ${560 + i * 260} 760 Z`}
+              fill={["#a6c466", "#d7c47c", "#8fb85e", "#c9b06a"][i % 4]}
+              {...st}
+              strokeWidth={2}
+            />
+          ))}
+          <path d="M 560 760 L 2120 760" stroke={INK} strokeWidth={2} />
+          <path d="M -200 1300 L -200 700 Q -80 610 120 590 L 620 580 Q 820 590 920 690 Q 1000 800 1040 1300 Z" fill="#c9a66a" {...st} strokeWidth={4} />
+          <path d="M -60 640 Q 260 600 820 640" fill="none" stroke="#a8864e" strokeWidth={5} />
+          {/* city wall on top of the tel, with a gate between two towers */}
+          <g {...st}>
+            <rect x={-40} y={500} width={820} height={96} fill="#d9c49a" />
+            {Array.from({ length: 17 }, (_, i) => (
+              <rect key={i} x={-40 + i * 50} y={482} width={28} height={20} fill="#d9c49a" strokeWidth={3} />
+            ))}
+            <rect x={300} y={430} width={80} height={166} fill="#cfb88a" />
+            <rect x={440} y={430} width={80} height={166} fill="#cfb88a" />
+            <rect x={380} y={500} width={60} height={96} fill="#5a4030" />
+            {Array.from({ length: 6 }, (_, i) => (
+              <line key={i} x1={-40} y1={516 + i * 14} x2={780} y2={516 + i * 14} stroke="#b9a274" strokeWidth={2} />
+            ))}
+          </g>
+          <path d="M 1000 1300 Q 1400 760 2120 760 L 2120 1300 Z" fill={tint === "night" ? "#3a5034" : "#a9c46c"} {...st} strokeWidth={4} />
+          <Olive x={1830} y={1000} s={0.9} />
+        </>
+      );
+    case "jerusalem": // the Old City: Suleiman's walls, the Jaffa Gate tower, the citadel minaret, the Dome of the Rock above
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <path d="M -200 520 Q 400 380 1000 430 Q 1500 470 2120 400 L 2120 640 L -200 640 Z" fill={tint === "night" ? "#4a4a5a" : "#b9b48a"} {...st} strokeWidth={3} />
+          {Array.from({ length: 14 }, (_, i) => (
+            <circle key={i} cx={40 + i * 150} cy={470 - Math.sin(i / 2) * 20} r={16} fill={tint === "night" ? "#3a4a3a" : "#7f9a5a"} {...st} strokeWidth={2} />
+          ))}
+          {/* the Dome of the Rock: octagon with blue tiles, a tiled drum, the golden dome, a crescent finial */}
+          <g {...st} transform="translate(0 66)">
+            <rect x={740} y={490} width={520} height={34} fill="#e8dcc0" />
+            {Array.from({ length: 8 }, (_, i) => (
+              <path key={i} d={`M ${752 + i * 62} 524 L ${752 + i * 62} 504 Q ${783 + i * 62} 486 ${814 + i * 62} 504 L ${814 + i * 62} 524`} fill="none" strokeWidth={2.5} />
+            ))}
+            <path d="M 800 490 L 800 340 L 880 320 L 1120 320 L 1200 340 L 1200 490 Z" fill="#2f6fb5" />
+            <path d="M 880 320 L 880 490 M 1120 320 L 1120 490" strokeWidth={3} />
+            <rect x={800} y={340} width={400} height={26} fill="#f4efe2" strokeWidth={3} />
+            {Array.from({ length: 12 }, (_, i) => (
+              <circle key={i} cx={815 + i * 33} cy={420} r={7} fill="#7fd0e0" strokeWidth={2} />
+            ))}
+            <rect x={900} y={262} width={200} height={60} fill="#2f6fb5" />
+            {Array.from({ length: 6 }, (_, i) => (
+              <rect key={i} x={914 + i * 30} y={276} width={14} height={30} rx={7} fill="#f4efe2" strokeWidth={2} />
+            ))}
+            <path d="M 892 268 Q 888 120 1000 104 Q 1112 120 1108 268 Z" fill={P.gold} />
+            <path d="M 940 230 Q 944 150 1000 130" fill="none" stroke={P.goldLight} strokeWidth={9} />
+            <line x1={1000} y1={104} x2={1000} y2={62} strokeWidth={4} />
+            <path d="M 990 58 A 13 13 0 1 0 1012 66 A 10 10 0 1 1 990 58 Z" fill={P.gold} strokeWidth={2} />
+          </g>
+          {/* al-Aqsa's grey dome to the south (right) */}
+          <g {...st}>
+            <rect x={1420} y={430} width={300} height={100} fill="#e2d6b8" />
+            <path d="M 1500 432 Q 1500 360 1560 352 Q 1620 360 1620 432 Z" fill="#9aa4ae" />
+          </g>
+          {[640, 1330, 1780].map((x) => (
+            <Cypress key={x} x={x} y={600} s={0.9} />
+          ))}
+          {/* the citadel ("Tower of David") minaret behind the wall */}
+          <g {...st}>
+            <rect x={200} y={300} width={70} height={300} fill="#dcc79a" />
+            <rect x={186} y={300} width={98} height={18} fill="#cdb685" />
+            <rect x={210} y={250} width={50} height={52} fill="#dcc79a" />
+            <path d="M 210 252 Q 235 210 260 252 Z" fill="#9aa4ae" />
+          </g>
+          {/* Suleiman's wall with pointed merlons and the Jaffa Gate tower */}
+          <g {...st}>
+            <rect x={-200} y={590} width={2320} height={170} fill="#dcc79a" strokeWidth={4} />
+            {Array.from({ length: 47 }, (_, i) => (
+              <path key={i} d={`M ${-200 + i * 50} 590 L ${-200 + i * 50} 566 Q ${-187 + i * 50} 552 ${-174 + i * 50} 566 L ${-174 + i * 50} 590`} fill="#dcc79a" strokeWidth={3} />
+            ))}
+            {Array.from({ length: 7 }, (_, i) => (
+              <line key={i} x1={-200} y1={612 + i * 22} x2={2120} y2={612 + i * 22} stroke="#c4ae7e" strokeWidth={2} />
+            ))}
+            <rect x={340} y={500} width={220} height={260} fill="#d4bd8c" strokeWidth={4} />
+            <path d="M 400 760 L 400 660 Q 450 610 500 660 L 500 760 Z" fill="#5a4030" />
+            {Array.from({ length: 5 }, (_, i) => (
+              <path key={i} d={`M ${342 + i * 44} 500 L ${342 + i * 44} 480 Q ${358 + i * 44} 468 ${374 + i * 44} 480 L ${374 + i * 44} 500`} fill="#d4bd8c" strokeWidth={3} />
+            ))}
+          </g>
+          <path d="M -200 760 L 2120 760 L 2120 1300 L -200 1300 Z" fill={tint === "night" ? "#6a6458" : "#d8c9a4"} {...st} strokeWidth={4} />
+          {Array.from({ length: 24 }, (_, i) => (
+            <line key={i} x1={-200 + i * 100} y1={770} x2={-300 + i * 110} y2={1100} stroke="#c6b58e" strokeWidth={3} />
+          ))}
+        </>
+      );
+    case "temple": // Herod's Temple on its great platform (porticoes, gold-topped sanctuary), the city below
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <path d="M -200 500 Q 500 400 1100 440 Q 1600 470 2120 420 L 2120 640 L -200 640 Z" fill="#b9b48a" {...st} strokeWidth={3} />
+          <g {...st}>
+            {/* the platform wall of huge stones */}
+            <rect x={160} y={520} width={1600} height={200} fill="#e2d2aa" strokeWidth={4} />
+            {Array.from({ length: 5 }, (_, r) =>
+              Array.from({ length: 12 }, (_, k) => {
+                const x0 = 160 + k * 133 + (r % 2) * 66;
+                const w = Math.min(133, 1760 - x0);
+                return w > 0 ? <rect key={`${r}${k}`} x={x0} y={520 + r * 40} width={w} height={40} fill="none" stroke="#c7b48a" strokeWidth={2.5} /> : null;
+              }),
+            )}
+            {/* porticoes (colonnades) along the edge */}
+            <rect x={160} y={440} width={1600} height={22} fill="#f4efe2" />
+            {Array.from({ length: 33 }, (_, i) => (
+              <rect key={i} x={172 + i * 48} y={462} width={14} height={58} fill="#f4efe2" strokeWidth={2.5} />
+            ))}
+            {/* the sanctuary */}
+            <rect x={740} y={300} width={440} height={220} fill="#f7f3e8" />
+            <rect x={850} y={130} width={220} height={390} fill="#fbfbf6" />
+            <rect x={850} y={130} width={220} height={20} fill={P.gold} />
+            {Array.from({ length: 9 }, (_, i) => (
+              <line key={i} x1={858 + i * 26} y1={130} x2={858 + i * 26} y2={112} stroke={P.goldDeep} strokeWidth={4} />
+            ))}
+            <rect x={740} y={300} width={440} height={14} fill={P.gold} strokeWidth={3} />
+            <path d="M 915 520 L 915 260 L 1005 260 L 1005 520 Z" fill="#5a4030" />
+            <path d="M 925 270 Q 960 300 995 270" fill="none" stroke={P.gold} strokeWidth={6} />
+          </g>
+          <path d="M -200 760 Q 960 720 2120 760 L 2120 1300 L -200 1300 Z" fill="#d8c9a4" {...st} strokeWidth={4} />
+          <StoneHouse x={90} y={800} s={0.9} />
+          <StoneHouse x={1830} y={800} s={0.9} />
+        </>
+      );
+    case "hills": // the hill country: terraces, olive trees, a village of flat-roofed stone houses
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <path d="M -200 560 Q 300 360 900 460 Q 1400 520 2120 380 L 2120 700 L -200 700 Z" fill={tint === "night" ? "#4a5040" : "#c3b67c"} {...st} strokeWidth={3} />
+          {[0, 1, 2, 3].map((k) => (
+            <path key={k} d={`M -200 ${600 + k * 26} Q 300 ${420 + k * 30} 900 ${520 + k * 24} Q 1400 ${580 + k * 22} 2120 ${440 + k * 30}`} fill="none" stroke="#a89a62" strokeWidth={3} />
+          ))}
+          <StoneHouse x={1180} y={520} s={0.7} />
+          <StoneHouse x={1300} y={510} s={0.8} />
+          <StoneHouse x={1430} y={500} s={0.65} />
+          <StoneHouse x={1540} y={490} s={0.75} />
+          {[200, 520, 820].map((x, i) => (
+            <Olive key={x} x={x} y={560 + i * 10} s={0.55} />
+          ))}
+          <path d="M -200 700 Q 960 640 2120 700 L 2120 1300 L -200 1300 Z" fill={GROUND[tint] === "#9cc56a" ? "#c9b57a" : GROUND[tint]} {...st} strokeWidth={4} />
+          {[0, 1].map((k) => (
+            <path key={k} d={`M -200 ${790 + k * 90} Q 960 ${740 + k * 90} 2120 ${790 + k * 90}`} fill="none" stroke="#a8955c" strokeWidth={4} />
+          ))}
+          <Olive x={1700} y={960} s={1.15} />
+          <Olive x={160} y={980} s={1.0} />
+        </>
+      );
+    case "desert": // the Judean desert: Masada's flat rock, the Dead Sea and the hills of Moab, caves in the cliff
+      return (
+        <>
+          <path d="M -200 470 Q 400 400 1000 440 Q 1600 420 2120 450 L 2120 560 L -200 560 Z" fill={tint === "night" ? "#4a3a5a" : "#c9a0aa"} {...st} strokeWidth={3} />
+          <rect x={-200} y={540} width={2320} height={50} fill={tint === "night" ? "#2a4a6a" : "#58a8cc"} {...st} strokeWidth={3} />
+          <path d="M 1080 720 L 1170 430 Q 1360 404 1560 412 L 1660 720 Z" fill="#c08a5a" {...st} strokeWidth={4} />
+          {[0, 1, 2, 3].map((k) => (
+            <path key={k} d={`M ${1150 - k * 10} ${480 + k * 50} Q 1370 ${470 + k * 50} ${1590 + k * 14} ${480 + k * 50}`} fill="none" stroke="#a87048" strokeWidth={3} />
+          ))}
+          <path d="M 1180 430 L 1200 410 L 1250 410 L 1260 428" fill="#d9b48a" {...st} strokeWidth={2.5} />
+          <path d="M -200 260 Q 160 290 420 360 Q 560 430 640 720 L -200 720 Z" fill="#cfa772" {...st} strokeWidth={4} />
+          {[[120, 420], [300, 470], [200, 560]].map(([x, y]) => (
+            <ellipse key={`${x}${y}`} cx={x} cy={y} rx={34} ry={26} fill="#3a2a1e" {...st} strokeWidth={3} />
+          ))}
+          {[0, 1, 2].map((k) => (
+            <path key={k} d={`M -200 ${330 + k * 90} Q 200 ${350 + k * 90} ${470 + k * 30} ${420 + k * 100}`} fill="none" stroke="#b08a56" strokeWidth={3} />
+          ))}
+          <path d="M -200 720 Q 960 680 2120 720 L 2120 1300 L -200 1300 Z" fill={tint === "night" ? "#7a6a52" : "#e3c48e"} {...st} strokeWidth={4} />
+          {Array.from({ length: 10 }, (_, i) => (
+            <path key={i} d={`M ${-100 + i * 230} ${820 + (i % 3) * 70} q 30 -10 60 0`} fill="none" stroke="#c9a46a" strokeWidth={3} />
+          ))}
+        </>
+      );
+    case "coast": // Acre: thick sea walls with round bastions, a green dome and a slim minaret, the harbour, palms
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <rect x={-200} y={520} width={2320} height={800} fill={tint === "night" ? "#1f3f66" : "#3f8fd0"} />
+          {Array.from({ length: 12 }, (_, i) => (
+            <path key={i} d={`M ${-100 + i * 190 + ((c.sec * 24) % 60)} ${560 + (i % 3) * 30} q 22 -9 44 0`} stroke="#bfe0f7" strokeWidth={4} fill="none" />
+          ))}
+          {spec.bare ? (
+            <path d="M -200 690 Q 600 660 1300 720 Q 1600 750 2120 770 L 2120 1300 L -200 1300 Z" fill="#ecd9a6" {...st} strokeWidth={4} />
+          ) : (
+          <g {...st}>
+            <path d="M -200 600 L 1200 600 L 1200 520 L -200 520 Z" fill="#e2d2aa" />
+            <StoneHouse x={60} y={530} s={0.75} />
+            <StoneHouse x={330} y={524} s={0.85} />
+            <StoneHouse x={880} y={528} s={0.7} />
+            <rect x={600} y={330} width={20} height={200} fill="#f4efe2" />
+            <path d="M 596 330 L 610 290 L 624 330 Z" fill="#9aa4ae" />
+            <rect x={592} y={400} width={36} height={10} fill="#f4efe2" strokeWidth={2.5} />
+            <rect x={650} y={430} width={180} height={100} fill="#f4efe2" />
+            <path d="M 660 432 Q 660 340 740 332 Q 820 340 820 432 Z" fill="#3f9a6a" />
+            <path d="M -200 600 L 1260 600 Q 1340 640 1360 760 L -200 760 Z" fill="#d6c08e" strokeWidth={4} />
+            {Array.from({ length: 6 }, (_, i) => (
+              <line key={i} x1={-200} y1={622 + i * 22} x2={1300 + i * 10} y2={622 + i * 22} stroke="#bfa877" strokeWidth={2} />
+            ))}
+            {[300, 900].map((bx) => (
+              <g key={bx}>
+                <rect x={bx - 70} y={560} width={140} height={200} rx={20} fill="#cdb685" strokeWidth={4} />
+                {Array.from({ length: 4 }, (_, i) => (
+                  <rect key={i} x={bx - 68 + i * 36} y={544} width={24} height={20} fill="#cdb685" strokeWidth={3} />
+                ))}
+              </g>
+            ))}
+          </g>
+          )}
+          <Palm x={1500} y={760} s={1.0} />
+          <Palm x={1720} y={790} s={0.85} />
+          <path d="M -200 760 L 1360 760 Q 1600 800 2120 820 L 2120 1300 L -200 1300 Z" fill="#e6d3a0" {...st} strokeWidth={4} />
+        </>
+      );
+    case "babylon": // Babylon: the blue Ishtar Gate with rows of gold animals, palms, the river with willows
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <rect x={-200} y={560} width={2320} height={760} fill="#e3c88e" />
+          <g {...st}>
+            {[600, 1140].map((tx) => (
+              <g key={tx}>
+                <rect x={tx} y={170} width={180} height={470} fill="#2a5db0" strokeWidth={4} />
+                {Array.from({ length: 4 }, (_, i) => (
+                  <path key={i} d={`M ${tx + i * 45} 170 L ${tx + i * 45} 140 L ${tx + 12 + i * 45} 140 L ${tx + 12 + i * 45} 125 L ${tx + 33 + i * 45} 125 L ${tx + 33 + i * 45} 140 L ${tx + 45 + i * 45} 140 L ${tx + 45 + i * 45} 170`} fill="#2a5db0" strokeWidth={3} />
+                ))}
+              </g>
+            ))}
+            <rect x={780} y={260} width={360} height={380} fill="#2f66bd" strokeWidth={4} />
+            <path d="M 870 640 L 870 450 Q 960 360 1050 450 L 1050 640 Z" fill="#3a2a1e" />
+            {Array.from({ length: 12 }, (_, r) => (
+              <line key={r} x1={600} y1={190 + r * 38} x2={1320} y2={190 + r * 38} stroke="#244f98" strokeWidth={2} />
+            ))}
+            {[230, 330].map((ry) =>
+              [618, 700, 800, 880, 980, 1060, 1160, 1240].map((ax, i) => (
+                <g key={`${ry}${i}`} transform={`translate(${ax} ${ry})`}>
+                  <path d="M 0 0 q 18 -10 36 0 l 6 -8 l 4 10 l -6 4 l 0 14 l -6 0 l 0 -10 l -24 0 l 0 10 l -6 0 l 0 -14 Z" fill={P.gold} strokeWidth={2} />
+                </g>
+              )),
+            )}
+            <rect x={780} y={250} width={360} height={14} fill="#f4efe2" strokeWidth={2.5} />
+          </g>
+          <Palm x={340} y={640} s={0.95} />
+          <Palm x={1580} y={650} s={1.05} />
+          <path d="M -200 860 Q 900 800 2120 870 L 2120 1060 Q 900 990 -200 1050 Z" fill="#4f9fd8" {...st} strokeWidth={4} />
+          {[0, 1, 2].map((i) => (
+            <path key={i} d={`M ${300 + i * 520 + ((c.sec * 30) % 60)} ${920 + (i % 2) * 30} q 20 -8 40 0`} stroke="#bfe0f7" strokeWidth={4} fill="none" />
+          ))}
+          <Willow x={140} y={880} s={1.0} />
+          <Willow x={1820} y={890} s={0.9} />
+        </>
+      );
+    case "dunes": // the sand dunes north of Jaffa, 1909: sea on the left, old Jaffa on its hill in the distance
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <rect x={-200} y={540} width={2320} height={140} fill="#3f8fd0" />
+          <g {...st} strokeWidth={2.5}>
+            <path d="M -200 560 Q -60 470 120 500 Q 220 520 260 560 Z" fill="#cdb685" />
+            <rect x={-40} y={470} width={40} height={50} fill="#e8dcc0" />
+            <rect x={40} y={440} width={14} height={70} fill="#f4efe2" />
+            <rect x={110} y={480} width={50} height={36} fill="#e8dcc0" />
+          </g>
+          <path d="M -200 640 Q 300 560 800 610 Q 1300 660 2120 560 L 2120 1300 L -200 1300 Z" fill="#ecd9a6" {...st} strokeWidth={4} />
+          <path d="M -200 820 Q 500 700 1100 790 Q 1600 860 2120 760 L 2120 1300 L -200 1300 Z" fill="#f2e2b4" {...st} strokeWidth={4} />
+          {Array.from({ length: 14 }, (_, i) => (
+            <path key={i} d={`M ${-120 + i * 160} ${700 + (i % 4) * 60} q 40 -12 80 0`} fill="none" stroke="#d8c08a" strokeWidth={3} />
+          ))}
+          {[[700, 760], [980, 790], [1260, 770], [1540, 800]].map(([x, y]) => (
+            <line key={x} x1={x} y1={y} x2={x} y2={y - 46} stroke="#6b4426" strokeWidth={6} />
+          ))}
+        </>
+      );
+    case "camp": // a refugee camp of 1948–49: rows of canvas tents on a dry hillside, washing lines
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <path d="M -200 520 Q 500 420 1100 470 Q 1600 500 2120 430 L 2120 640 L -200 640 Z" fill="#b8a678" {...st} strokeWidth={3} />
+          <rect x={-200} y={600} width={2320} height={700} fill="#cdb98c" />
+          {[0, 1, 2].map((row) =>
+            Array.from({ length: 9 - row * 2 }, (_, i) => (
+              <Tent key={`${row}${i}`} x={60 + i * (230 + row * 40) + row * 80} y={640 + row * 110} s={0.55 + row * 0.22} />
+            )),
+          )}
+          <path d="M 300 880 Q 520 900 740 880" fill="none" stroke={INK} strokeWidth={2.5} />
+          {[360, 430, 520, 610, 680].map((x, i) => (
+            <rect key={x} x={x} y={886 + (i % 2) * 4} width={30} height={34} fill={["#dc3b33", "#fbfbf6", "#2552c4", "#f7bd2f", "#fbfbf6"][i]} {...st} strokeWidth={2} />
+          ))}
+          <path d="M -200 980 Q 960 940 2120 980 L 2120 1300 L -200 1300 Z" fill="#d8c69a" {...st} strokeWidth={4} />
+        </>
+      );
+    case "assembly": // a 1947 world assembly hall: gold back wall, green rostrum, tiers of delegates' desks (no emblem)
+      return (
+        <>
+          <rect x={-200} y={-200} width={2320} height={1500} fill="#3a4a6a" />
+          <rect x={360} y={60} width={1200} height={620} fill="#d9b45a" {...st} strokeWidth={5} />
+          {Array.from({ length: 11 }, (_, i) => (
+            <line key={i} x1={360 + i * 109} y1={60} x2={360 + i * 109} y2={680} stroke="#b8923e" strokeWidth={4} />
+          ))}
+          <rect x={760} y={260} width={400} height={420} fill="#2f6b4a" {...st} strokeWidth={4} />
+          <rect x={800} y={300} width={320} height={60} fill="#3a7d58" {...st} strokeWidth={3} />
+          <rect x={-200} y={60} width={560} height={620} fill="#2f3a56" {...st} strokeWidth={4} />
+          <rect x={1560} y={60} width={560} height={620} fill="#2f3a56" {...st} strokeWidth={4} />
+          {[0, 1, 2].map((k) => (
+            <path key={k} d={`M -200 ${760 + k * 110} Q 960 ${700 + k * 110} 2120 ${760 + k * 110} L 2120 ${800 + k * 110} Q 960 ${740 + k * 110} -200 ${800 + k * 110} Z`} fill="#8a5a36" {...st} strokeWidth={3} />
+          ))}
+          <path d="M -200 680 L 2120 680 L 2120 760 Q 960 700 -200 760 Z" fill="#4a5a7a" {...st} strokeWidth={3} />
+        </>
+      );
+    case "city": // Tel Aviv today: white Bauhaus blocks with round balconies, glass towers, palms, the beach promenade
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <rect x={-200} y={600} width={500} height={700} fill="#3f8fd0" />
+          <g {...st}>
+            {[[520, 120, 150], [700, 200, 120], [1260, 80, 170], [1460, 160, 130], [1650, 240, 120]].map(([x, top, w]) => (
+              <g key={x}>
+                <rect x={x} y={top} width={w} height={640 - top} fill={tint === "night" ? "#2a3f66" : "#7fb2e0"} />
+                {Array.from({ length: Math.floor((640 - top) / 40) }, (_, r) => (
+                  <line key={r} x1={x} y1={top + 20 + r * 40} x2={x + w} y2={top + 20 + r * 40} stroke={tint === "night" ? "#ffe08a" : "#bfe0f7"} strokeWidth={3} />
+                ))}
+              </g>
+            ))}
+            {[[300, 430, 260], [860, 400, 330], [1800, 420, 300]].map(([x, top, w]) => (
+              <g key={x}>
+                <rect x={x} y={top} width={w} height={760 - top} fill="#fbfbf6" />
+                {Array.from({ length: Math.floor((760 - top) / 70) }, (_, r) => (
+                  <g key={r}>
+                    <path d={`M ${x + 10} ${top + 40 + r * 70} L ${x + w - 60} ${top + 40 + r * 70} Q ${x + w - 10} ${top + 40 + r * 70} ${x + w - 10} ${top + 70 + r * 70} L ${x + 10} ${top + 70 + r * 70} Z`} fill="#eef1f3" strokeWidth={2.5} />
+                    <rect x={x + 30} y={top + 14 + r * 70} width={w - 120} height={20} fill="#9ec8e8" strokeWidth={2} />
+                  </g>
+                ))}
+              </g>
+            ))}
+          </g>
+          <path d="M -200 760 L 2120 760 L 2120 1300 L -200 1300 Z" fill="#d6cbb6" {...st} strokeWidth={4} />
+          <path d="M -200 860 L 2120 860" stroke="#bdb19a" strokeWidth={5} />
+          <Palm x={200} y={790} s={0.9} />
+          <Palm x={1180} y={790} s={0.95} />
+          <Palm x={1700} y={800} s={0.85} />
+        </>
+      );
     case "plain": // the great flat plain: nothing but grass to the horizon
       return (
         <>
@@ -883,6 +1368,371 @@ const SetBack: React.FC<{ spec: SceneSpec; tint: Tint; c: Ctx }> = ({ spec, tint
           {Array.from({ length: 10 }, (_, i) => (
             <line key={i} x1={-200 + i * 260} y1={760} x2={-500 + i * 300} y2={1100} stroke="#7a5230" strokeWidth={4} />
           ))}
+        </>
+      );
+    // ------------------------------------------------------------ 04 India (generic architecture of each era;
+    // named landmarks — Taj Mahal, Qutb Minar, Brihadeeswara — are shown as real photos, never drawn)
+    case "khyber": // the Khyber Pass: bare brown ridges on both sides, a dusty road winding up the valley, a small fort on a spur
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <path d="M -200 420 L 200 300 L 520 380 L 860 260 L 1180 360 L 1500 250 L 1820 340 L 2120 300 L 2120 700 L -200 700 Z" fill={tint === "night" ? "#4a4058" : "#c2a888"} {...st} strokeWidth={3} />
+          <path d="M -200 700 L 2120 700 L 2120 1300 L -200 1300 Z" fill={tint === "night" ? "#6a5a44" : "#d8bf90"} {...st} strokeWidth={3} />
+          <path d="M -200 1300 L -200 300 Q 120 160 360 330 Q 560 470 820 1300 Z" fill={tint === "night" ? "#5a4636" : "#a77c55"} {...st} strokeWidth={4} />
+          <path d="M 1000 1300 Q 1240 520 1500 300 Q 1700 160 2120 260 L 2120 1300 Z" fill={tint === "night" ? "#54402f" : "#9a6f4a"} {...st} strokeWidth={4} />
+          {[0, 1, 2, 3].map((k) => (
+            <path key={k} d={`M -200 ${420 + k * 110} Q 160 ${340 + k * 120} ${430 + k * 70} ${520 + k * 150}`} fill="none" stroke="#8a6440" strokeWidth={3} />
+          ))}
+          {[0, 1, 2, 3].map((k) => (
+            <path key={`r${k}`} d={`M 2120 ${380 + k * 120} Q 1720 ${330 + k * 120} ${1430 - k * 60} ${500 + k * 160}`} fill="none" stroke="#7d5a3a" strokeWidth={3} />
+          ))}
+          <path d="M 560 1300 Q 700 900 880 760 Q 1000 650 940 560 Q 900 500 980 440" fill="none" stroke="#f1e2c0" strokeWidth={60} strokeLinecap="round" />
+          <path d="M 560 1300 Q 700 900 880 760 Q 1000 650 940 560 Q 900 500 980 440" fill="none" stroke="#d9c69c" strokeWidth={2} strokeDasharray="18 22" />
+          <g {...st}>
+            <rect x={1460} y={330} width={220} height={90} fill="#c9a77a" />
+            {[1460, 1680].map((tx) => (
+              <rect key={tx} x={tx - 26} y={300} width={52} height={120} rx={22} fill="#c09a6c" />
+            ))}
+            {Array.from({ length: 7 }, (_, i) => (
+              <rect key={i} x={1466 + i * 30} y={316} width={18} height={16} fill="#c9a77a" strokeWidth={2.5} />
+            ))}
+            <rect x={1552} y={370} width={34} height={50} rx={16} fill="#3a2418" />
+          </g>
+          {[[300, 960], [1300, 900], [1700, 1000], [420, 760]].map(([x, y]) => (
+            <path key={`${x}`} d={`M ${x - 24} ${y} q 10 -30 24 -8 q 14 -26 24 8 Z`} fill="#7d8a4a" {...st} strokeWidth={2.5} />
+          ))}
+        </>
+      );
+    case "indus": // an Indus city, c. 2500 BC: flat-roofed baked-brick houses on a grid, the citadel mound, a stepped bath, the river
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <rect x={-200} y={440} width={2320} height={40} fill="#58a8cc" {...st} strokeWidth={3} />
+          <path d="M -200 480 L 2120 480 L 2120 1300 L -200 1300 Z" fill="#d9b98a" {...st} strokeWidth={4} />
+          <path d="M 1180 600 L 1260 430 L 1860 430 L 1960 600 Z" fill="#c4935e" {...st} strokeWidth={4} />
+          {Array.from({ length: 5 }, (_, i) => (
+            <line key={i} x1={1230 - i * 8} y1={470 + i * 26} x2={1890 + i * 14} y2={470 + i * 26} stroke="#a87a48" strokeWidth={2.5} />
+          ))}
+          <g {...st}>
+            {[[1320, 340, 160, 90], [1520, 360, 120, 70], [1680, 330, 150, 100]].map(([x, y, w, h]) => (
+              <rect key={x} x={x} y={y} width={w} height={h} fill="#b8673a" />
+            ))}
+          </g>
+          {[0, 1, 2].map((row) =>
+            Array.from({ length: 5 }, (_, i) => {
+              const x = -120 + i * 250 + row * 40;
+              const y = 520 + row * 70;
+              return (
+                <g key={`${row}${i}`} {...st} strokeWidth={3}>
+                  <rect x={x} y={y - 70} width={190} height={70} fill={row % 2 ? "#c47a46" : "#b8693c"} />
+                  {[0, 1, 2].map((k) => (
+                    <line key={k} x1={x} y1={y - 52 + k * 18} x2={x + 190} y2={y - 52 + k * 18} stroke="#934f2a" strokeWidth={1.5} />
+                  ))}
+                  <rect x={x + 80} y={y - 40} width={26} height={40} fill="#4a2a18" />
+                  <rect x={x + 30} y={y - 58} width={20} height={14} fill="#4a2a18" strokeWidth={2} />
+                </g>
+              );
+            }),
+          )}
+          <g {...st}>
+            <rect x={1240} y={760} width={560} height={240} fill="#b8693c" strokeWidth={4} />
+            {[0, 1, 2, 3].map((k) => (
+              <rect key={k} x={1240 + k * 30} y={760 + k * 22} width={560 - k * 60} height={240 - k * 44} fill={k === 3 ? "#5aa8cf" : "#c47a46"} strokeWidth={2.5} />
+            ))}
+            {[0, 1, 2].map((k) => (
+              <path key={`w${k}`} d={`M ${1380 + k * 90 + ((c.sec * 14) % 30)} 900 q 14 -6 28 0`} stroke="#d6ecf7" strokeWidth={3} fill="none" />
+            ))}
+          </g>
+          <path d="M -200 1040 L 2120 1040" stroke="#b9996a" strokeWidth={4} />
+        </>
+      );
+    case "ghats": // a holy river town: stone steps (ghats) down to a wide river, temple towers with saffron flags, little boats
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <rect x={-200} y={430} width={2320} height={40} fill={tint === "dusk" ? "#e8c890" : "#e6d6a8"} {...st} strokeWidth={3} />
+          <rect x={-200} y={470} width={2320} height={330} fill={tint === "night" ? "#24456a" : tint === "dusk" ? "#d98a4a" : "#5a9cc2"} />
+          {Array.from({ length: 12 }, (_, i) => (
+            <path key={i} d={`M ${-100 + i * 190 + ((c.sec * 18) % 60)} ${520 + (i % 4) * 60} q 22 -8 44 0`} stroke="#d9ecf7" strokeWidth={3} fill="none" opacity={0.8} />
+          ))}
+          {[[300, 540, 1], [1000, 520, -1], [1650, 545, 1]].map(([x, y, f], i) => (
+            <g key={i} transform={`translate(${x + Math.sin(c.sec * 0.6 + i) * 20} ${y}) scale(${f} 1)`} {...st}>
+              <path d="M -110 0 Q 0 30 110 0 L 90 24 Q 0 44 -90 24 Z" fill="#8a5a32" />
+              <path d="M -30 0 L -20 -40 L 30 -40 L 36 0" fill="#e0a04a" strokeWidth={2.5} />
+            </g>
+          ))}
+          <g {...st}>
+            {Array.from({ length: 15 }, (_, k) => (
+              <path key={k} d={`M -200 ${800 + k * 34} L 2120 ${800 + k * 34} L 2120 ${834 + k * 34} L -200 ${834 + k * 34} Z`} fill={k % 2 ? "#d8c49a" : "#cdb88c"} strokeWidth={2.5} />
+            ))}
+            {[[160, 1.0], [700, 1.25], [1300, 0.95], [1780, 1.1]].map(([x, sc], i) => (
+              <g key={i} transform={`translate(${x} 800) scale(${sc})`}>
+                <rect x={-80} y={-150} width={160} height={150} fill="#e9d4ae" />
+                <path d="M -60 -150 Q -70 -300 0 -360 Q 70 -300 60 -150 Z" fill="#e6c48e" />
+                {[0, 1, 2, 3].map((r) => (
+                  <path key={r} d={`M ${-58 + r * 4} ${-180 - r * 40} Q 0 ${-190 - r * 44} ${58 - r * 4} ${-180 - r * 40}`} fill="none" stroke="#b8935e" strokeWidth={2.5} />
+                ))}
+                <line x1={0} y1={-360} x2={0} y2={-420} strokeWidth={4} />
+                <path d={`M 0 -420 l ${36 + 5 * Math.sin(c.sec * 3 + i)} 10 l -36 10 Z`} fill="#f08a24" strokeWidth={2} />
+                <rect x={-22} y={-90} width={44} height={90} rx={20} fill="#5a3a22" />
+              </g>
+            ))}
+            {[460, 1020, 1540].map((x) => (
+              <g key={x}>
+                <line x1={x} y1={900} x2={x} y2={830} strokeWidth={4} />
+                <path d={`M ${x - 70} 840 Q ${x} 780 ${x + 70} 840 Z`} fill={x === 1020 ? "#f2c94c" : "#e8e2cf"} />
+              </g>
+            ))}
+          </g>
+        </>
+      );
+    case "paddy": // a Ganges-plain village: thatched mud huts, a great banyan tree, rice paddies with water, palms
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <path d="M -200 540 L 2120 540 L 2120 1300 L -200 1300 Z" fill={tint === "night" ? "#2f4a30" : "#7fbf5a"} {...st} strokeWidth={4} />
+          {Array.from({ length: 5 }, (_, r) => (
+            <path key={r} d={`M -200 ${600 + r * 70} L 2120 ${590 + r * 72}`} stroke="#a8d0e0" strokeWidth={10} opacity={0.6} />
+          ))}
+          {Array.from({ length: 50 }, (_, i) => (
+            <path key={`s${i}`} d={`M ${(i * 157) % 2100 - 100} ${620 + ((i * 53) % 330)} l -5 -16 m 5 16 l 0 -20 m 0 20 l 6 -15`} stroke="#4f8f3a" strokeWidth={3} fill="none" />
+          ))}
+          <g {...st}>
+            <path d="M 300 620 Q 260 480 290 420 L 340 420 Q 360 500 330 620 Z" fill="#6b4a2b" />
+            {[[-80, 0], [0, -60], [80, 10], [-150, 60], [150, 60]].map(([dx, dy], i) => (
+              <ellipse key={i} cx={310 + dx} cy={330 + dy} rx={160} ry={100} fill={i % 2 ? "#3f7a3a" : "#4a8a40"} />
+            ))}
+            {[200, 260, 360, 420].map((x) => (
+              <line key={x} x1={x} y1={380} x2={x + 6} y2={600} stroke="#6b4a2b" strokeWidth={3} />
+            ))}
+            {[[1000, 560, 1], [1250, 580, 0.85], [1480, 556, 1.05]].map(([x, y, sc]) => (
+              <g key={x} transform={`translate(${x} ${y}) scale(${sc})`}>
+                <rect x={-90} y={-90} width={180} height={90} fill="#c99a6a" />
+                <path d="M -120 -84 Q 0 -200 120 -84 Z" fill="#d9b25a" />
+                {[0, 1, 2].map((k) => (
+                  <path key={k} d={`M ${-100 + k * 20} -100 Q 0 ${-170 + k * 20} ${100 - k * 20} -100`} fill="none" stroke="#a8823a" strokeWidth={2.5} />
+                ))}
+                <rect x={-20} y={-60} width={40} height={60} rx={14} fill="#4a2a18" />
+              </g>
+            ))}
+          </g>
+          <Palm x={1760} y={600} s={1.0} />
+          <Palm x={1900} y={640} s={0.85} />
+        </>
+      );
+    case "mughal": // a Mughal garden: red sandstone arcade, a long water channel with fountains and cypresses, a white domed pavilion
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <path d="M -200 600 L 2120 600 L 2120 1300 L -200 1300 Z" fill={GROUND[tint]} {...st} strokeWidth={4} />
+          <g {...st}>
+            <rect x={760} y={330} width={400} height={270} fill="#f6f1e6" />
+            <path d="M 820 330 Q 820 160 960 130 Q 1100 160 1100 330 Z" fill="#f6f1e6" />
+            <line x1={960} y1={130} x2={960} y2={90} strokeWidth={5} />
+            <circle cx={960} cy={86} r={8} fill={P.gold} />
+            {[790, 1130].map((x) => (
+              <g key={x}>
+                <rect x={x - 26} y={290} width={52} height={40} fill="#f6f1e6" />
+                <path d={`M ${x - 30} 292 Q ${x} 240 ${x + 30} 292 Z`} fill="#f6f1e6" />
+              </g>
+            ))}
+            <path d="M 900 600 L 900 470 Q 960 400 1020 470 L 1020 600 Z" fill="#3a3040" />
+            {[810, 1070].map((x) => (
+              <path key={x} d={`M ${x} 560 L ${x} 470 Q ${x + 20} 440 ${x + 40} 470 L ${x + 40} 560 Z`} fill="#3a3040" strokeWidth={3} />
+            ))}
+            <path d="M -200 600 L 640 600 L 640 380 L -200 380 Z" fill="#b5523a" />
+            {[0, 1, 2, 3, 4, 5].map((k) => (
+              <path key={k} d={`M ${-160 + k * 130} 600 L ${-160 + k * 130} 480 Q ${-110 + k * 130} 420 ${-60 + k * 130} 480 L ${-60 + k * 130} 600 Z`} fill="#6a2a1e" strokeWidth={3} />
+            ))}
+            <rect x={-200} y={360} width={840} height={24} fill="#c4664a" />
+            <path d="M 2120 600 L 1280 600 L 1280 400 L 2120 400 Z" fill="#b5523a" />
+            {[0, 1, 2, 3, 4].map((k) => (
+              <path key={`r${k}`} d={`M ${1320 + k * 160} 600 L ${1320 + k * 160} 490 Q ${1370 + k * 160} 430 ${1420 + k * 160} 490 L ${1420 + k * 160} 600 Z`} fill="#6a2a1e" strokeWidth={3} />
+            ))}
+          </g>
+          <path d="M 900 600 L 1020 600 L 1300 1300 L 620 1300 Z" fill="#5aa8cf" {...st} strokeWidth={4} />
+          {[0, 1, 2].map((k) => (
+            <g key={k}>
+              <line x1={960} y1={720 + k * 180} x2={960} y2={690 + k * 180 - 20 - 8 * Math.sin(c.sec * 6 + k)} stroke="#e6f4fb" strokeWidth={4} />
+              <circle cx={960} cy={684 + k * 180 - 8 * Math.sin(c.sec * 6 + k)} r={6} fill="#e6f4fb" />
+            </g>
+          ))}
+          {[[700, 700], [1220, 700]].map(([x, y]) => (
+            <Cypress key={`${x}${y}`} x={x} y={y} s={1.1} />
+          ))}
+        </>
+      );
+    case "gopuram": // a South Indian stone temple: a tiered pyramid tower (vimana) with a dome on top, enclosure wall, coconut palms,
+      // a temple tank in front; bare = Hampi (Vijayanagara): boulder hills instead of the tank
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          {spec.bare &&
+            [[-60, 520, 260], [240, 470, 200], [1580, 500, 240], [1860, 470, 210], [1720, 380, 140]].map(([x, y, r], i) => (
+              <ellipse key={i} cx={x} cy={y} rx={r} ry={r * 0.72} fill={i % 2 ? "#c99a6a" : "#b9875a"} {...st} strokeWidth={4} />
+            ))}
+          <path d="M -200 600 L 2120 600 L 2120 1300 L -200 1300 Z" fill={tint === "night" ? "#4a4a3a" : "#d8c49a"} {...st} strokeWidth={4} />
+          <g {...st}>
+            {Array.from({ length: 7 }, (_, k) => {
+              const w = 420 - k * 50;
+              const y = 600 - 70 - k * 56;
+              return (
+                <g key={k}>
+                  <rect x={960 - w / 2} y={y} width={w} height={56} fill={k % 2 ? "#c9a67a" : "#bf9a6c"} />
+                  {Array.from({ length: Math.max(2, 7 - k) }, (_, j) => (
+                    <rect key={j} x={960 - w / 2 + 14 + j * ((w - 40) / Math.max(1, 6 - k))} y={y + 14} width={18} height={26} fill="#8a6a44" strokeWidth={2} />
+                  ))}
+                </g>
+              );
+            })}
+            <rect x={760} y={530} width={400} height={70} fill="#c9a67a" />
+            <path d="M 870 208 Q 960 120 1050 208 Z" fill="#bf9a6c" />
+            <line x1={960} y1={140} x2={960} y2={96} strokeWidth={5} />
+            <circle cx={960} cy={92} r={10} fill={P.gold} />
+            <rect x={926} y={540} width={68} height={60} rx={10} fill="#3a2418" />
+            <path d="M -200 640 L 620 640 L 620 580 L -200 580 Z" fill="#cdb084" />
+            <path d="M 1300 640 L 2120 640 L 2120 580 L 1300 580 Z" fill="#cdb084" />
+          </g>
+          {!spec.bare && (
+            <g {...st}>
+              {[0, 1, 2, 3].map((k) => (
+                <rect key={k} x={560 + k * 24} y={780 + k * 18} width={800 - k * 48} height={220 - k * 36} fill={k === 3 ? "#5aa8cf" : "#c9b08a"} strokeWidth={3} />
+              ))}
+            </g>
+          )}
+          <Palm x={360} y={640} s={1.1} />
+          <Palm x={1580} y={650} s={1.0} />
+          <Palm x={1760} y={680} s={0.9} />
+        </>
+      );
+    case "raj": // a Raj-era city: a Victorian Gothic building with arches and a clock tower, a railway embankment with a steam train
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <path d="M -200 560 L 2120 560 L 2120 1300 L -200 1300 Z" fill={tint === "night" ? "#4a4a3a" : "#cdbb92"} {...st} strokeWidth={4} />
+          <g {...st}>
+            <rect x={300} y={300} width={900} height={260} fill="#e8d8b8" />
+            <rect x={650} y={120} width={200} height={440} fill="#e2cfa8" />
+            <path d="M 640 120 L 750 20 L 860 120 Z" fill="#7a4a3a" />
+            <circle cx={750} cy={200} r={50} fill="#fbfbf6" />
+            <line x1={750} y1={200} x2={750} y2={164} strokeWidth={4} />
+            <line x1={750} y1={200} x2={774} y2={210} strokeWidth={4} />
+            {Array.from({ length: 9 }, (_, i) => (
+              <path key={i} d={`M ${320 + i * 100} 560 L ${320 + i * 100} 460 Q ${360 + i * 100} 410 ${400 + i * 100} 460 L ${400 + i * 100} 560 Z`} fill={i === 4 ? "#e2cfa8" : "#7a5a44"} strokeWidth={3} />
+            ))}
+            {Array.from({ length: 9 }, (_, i) => (
+              <path key={`u${i}`} d={`M ${330 + i * 100} 400 L ${330 + i * 100} 340 Q ${360 + i * 100} 310 ${390 + i * 100} 340 L ${390 + i * 100} 400 Z`} fill="#7a5a44" strokeWidth={2.5} />
+            ))}
+            <path d="M 290 300 L 750 250 L 1210 300 Z" fill="#a85a3a" />
+          </g>
+          <path d="M -200 600 L 2120 600 L 2120 660 L -200 660 Z" fill="#9a8a6a" {...st} strokeWidth={3} />
+          <line x1={-200} y1={592} x2={2120} y2={592} stroke="#5a5a5a" strokeWidth={6} />
+          {(() => {
+            const tx = ((c.sec * 90) % 2800) - 900;
+            return (
+              <g transform={`translate(${tx} -120)`} {...st}>
+                {[0, 1, 2].map((k) => (
+                  <g key={k}>
+                    <rect x={-260 - k * 230} y={600} width={210} height={100} rx={8} fill={k % 2 ? "#7a2a22" : "#8a3a2a"} />
+                    {[0, 1, 2].map((w) => (
+                      <rect key={w} x={-240 - k * 230 + w * 64} y={620} width={44} height={34} fill="#f2e2b0" strokeWidth={2.5} />
+                    ))}
+                    {[-230, -90].map((wx) => (
+                      <circle key={wx} cx={wx - k * 230} cy={704} r={16} fill="#2a2a2a" />
+                    ))}
+                  </g>
+                ))}
+                <rect x={-20} y={610} width={200} height={90} rx={10} fill="#2f3a40" />
+                <rect x={100} y={560} width={80} height={60} fill="#2f3a40" />
+                <rect x={20} y={570} width={30} height={40} fill="#2f3a40" />
+                <circle cx={40} cy={704} r={22} fill="#2a2a2a" />
+                <circle cx={140} cy={704} r={22} fill="#2a2a2a" />
+                <circle cx={36} cy={540 - ((c.sec * 30) % 40)} r={22 + ((c.sec * 20) % 20)} fill="#e8e4dc" stroke="none" opacity={0.85} />
+              </g>
+            );
+          })()}
+          {[1400, 1700, 2000].map((x) => (
+            <g key={x} {...st}>
+              <line x1={x} y1={600} x2={x} y2={420} strokeWidth={5} />
+              <line x1={x - 30} y1={440} x2={x + 30} y2={440} strokeWidth={4} />
+            </g>
+          ))}
+          <path d="M 1400 440 Q 1550 460 1700 440 Q 1850 460 2000 440" fill="none" stroke={INK} strokeWidth={2} />
+        </>
+      );
+    case "delhi": // a walled Indo-Islamic city of the sultans: grey-red stone walls with round bastions, an arched gate, domed tombs behind
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <g {...st}>
+            {[[420, 360, 1], [1500, 380, 0.85], [1100, 330, 0.7]].map(([x, y, sc], i) => (
+              <g key={i} transform={`translate(${x} ${y}) scale(${sc})`}>
+                <rect x={-110} y={0} width={220} height={140} fill="#d9c4a0" />
+                <path d="M -100 0 Q -100 -130 0 -150 Q 100 -130 100 0 Z" fill={i === 1 ? "#e9e2cf" : "#c9b48a"} />
+                <line x1={0} y1={-150} x2={0} y2={-180} strokeWidth={4} />
+              </g>
+            ))}
+          </g>
+          <path d="M -200 600 L 2120 600 L 2120 1300 L -200 1300 Z" fill={GROUND[tint]} {...st} strokeWidth={4} />
+          <g {...st}>
+            <rect x={-200} y={440} width={2320} height={180} fill="#a8765a" />
+            {Array.from({ length: 40 }, (_, i) => (
+              <path key={i} d={`M ${-200 + i * 60} 440 l 0 -26 q 15 -16 30 0 l 0 26 Z`} fill="#a8765a" strokeWidth={3} />
+            ))}
+            {[120, 620, 1300, 1800].map((x) => (
+              <g key={x}>
+                <rect x={x - 70} y={400} width={140} height={220} rx={50} fill="#9a6a4e" />
+                {Array.from({ length: 4 }, (_, i) => (
+                  <path key={i} d={`M ${x - 64 + i * 36} 400 l 0 -22 q 12 -14 24 0 l 0 22 Z`} fill="#9a6a4e" strokeWidth={2.5} />
+                ))}
+              </g>
+            ))}
+            <path d="M 880 620 L 880 470 Q 960 380 1040 470 L 1040 620 Z" fill="#3a2418" />
+            <path d="M 850 470 Q 960 340 1070 470" fill="none" stroke="#e9d4ae" strokeWidth={8} />
+          </g>
+        </>
+      );
+    case "metro": // an Indian city today: high-rise towers, a flyover with traffic, auto-rickshaws, a palm, a hoarding
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <g {...st}>
+            {[[-120, 160, 180], [100, 230, 150], [300, 120, 200], [560, 260, 170], [1200, 140, 190], [1430, 220, 160], [1640, 100, 210], [1900, 240, 170]].map(([x, top, w], i) => (
+              <g key={i}>
+                <rect x={x} y={top} width={w} height={720 - top} fill={["#d6dde6", "#c9d6e2", "#e3ddd2", "#bfcbd8"][i % 4]} />
+                {Array.from({ length: Math.floor((680 - top) / 50) }, (_, r) =>
+                  Array.from({ length: Math.floor(w / 40) }, (_, q) => (
+                    <rect key={`${r}${q}`} x={x + 10 + q * 40} y={top + 16 + r * 50} width={24} height={30} fill="#7fa6c8" strokeWidth={1.5} />
+                  )),
+                )}
+              </g>
+            ))}
+          </g>
+          <path d="M -200 720 L 2120 720 L 2120 1300 L -200 1300 Z" fill="#9a9a96" {...st} strokeWidth={4} />
+          <g {...st}>
+            <rect x={-200} y={560} width={2320} height={40} fill="#c4c2bc" />
+            {[200, 760, 1320, 1880].map((x) => (
+              <rect key={x} x={x - 22} y={600} width={44} height={120} fill="#b4b2ac" />
+            ))}
+            {[0, 1, 2, 3].map((k) => {
+              const x = ((c.sec * 140 + k * 600) % 2600) - 300;
+              return <rect key={k} x={x} y={530} width={110} height={34} rx={10} fill={[P.crimson, P.royal, "#f2c94c", "#3f9a6a"][k]} strokeWidth={3} />;
+            })}
+          </g>
+          {[150, 1560].map((x, k) => {
+            return (
+              // parked at the road's far left and right, behind the people's line and clear of every figure (x 360–1300
+              // in all India shots), fully in frame — at y 1075 they were cut off by the frame bottom, and when they drove
+              // they passed behind heads and across feet (India QC, 2026-11-20)
+              <g key={`a${k}`} transform={`translate(${x} 830) scale(0.62)`} {...st}>
+                <path d="M -80 0 L -80 -90 Q -40 -130 40 -120 L 80 -60 L 80 0 Z" fill="#f2c94c" />
+                <path d="M -80 -90 Q -40 -130 40 -120 L 30 -100 Q -40 -110 -70 -84 Z" fill="#2f2f2f" />
+                <circle cx={-50} cy={6} r={20} fill="#2a2a2a" />
+                <circle cx={56} cy={6} r={20} fill="#2a2a2a" />
+              </g>
+            );
+          })}
+          <Palm x={1720} y={760} s={0.95} />
         </>
       );
     case "kremlin": // the Moscow Kremlin from across the river: red brick crenellated walls, towers, golden domes

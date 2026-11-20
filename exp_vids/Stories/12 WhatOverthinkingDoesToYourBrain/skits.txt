@@ -1,0 +1,47 @@
+# Story 12 skits for tools/dialogue.mjs (cast as in scripts/build-vo.py; gaps 80 ms)
+@NOAH en-US-Adam:DragonHDLatestNeural
+@BRAIN en-US-Tyler:DragonHDLatestNeural pitch=+6%
+
+# SKIT 1
+NOAH: [wry humor] Brain, relax. It's probably just a text about the schedule.
+BRAIN: [urgent] Probably! Probably is the most dangerous word in the language. What if it's the other thing?
+NOAH: [wry humor] What other thing?
+BRAIN: [urgent] I don't know yet. Give me ten hours, and I'll find something.
+
+# SKIT 2
+NOAH: [wry humor] Brain, I'm not thinking about the meeting anymore.
+BRAIN: [playful] Great! Me neither. I'm not thinking about it really hard.
+NOAH: [wry humor] Then why is the projector showing her face?
+BRAIN: [playful] That's the guard. He's making sure we're not thinking about her face. Very important job.
+
+# SKIT 3
+BRAIN: [urgent] Noah, heart rate's up. Good. We need energy for the meeting.
+NOAH: [wry humor] The meeting is in eight hours.
+BRAIN: [urgent] Then we have eight hours to get ready. Pump harder!
+NOAH: [wry humor] Ready for what? I'm lying under a blanket.
+BRAIN: [playful] Exactly. The blanket won't see us coming.
+
+# SKIT 4
+NOAH: [wry humor] Brain, it's two in the morning. Please. Let us sleep.
+BRAIN: [playful] Sure! I'll just switch off this one thought. And this one. And this one.
+NOAH: [wry humor] Why is there a new one every time you switch one off?
+BRAIN: [playful] Teamwork!
+
+# SKIT 5
+NOAH: [wry humor] Brain, what if she says the project is late?
+BRAIN: [confident] Then you say the project is early. In a different time zone.
+NOAH: [wry humor] That's not a thing.
+BRAIN: [confident] It's a thing at three in the morning.
+
+# SKIT 6
+BRAIN: [thoughtful reflection] Noah, why are we like this?
+NOAH: [wry humor] Brain, that's a why question. Those are the bad ones.
+BRAIN: [playful] Fine. How are we like this?
+NOAH: [warm encouragement] Better. Now ask what we can do about it.
+
+# SKIT 7
+NOAH: [wry humor] Brain, I wrote it down. Nine o'clock. Go in. Listen. Ask questions.
+BRAIN: [playful] And then?
+NOAH: [confident] And then we find out. Not now.
+BRAIN: [playful] Oh. So can I have the rest of the night off?
+NOAH: [warm encouragement] What's left of it. Go.
