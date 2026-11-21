@@ -212,6 +212,38 @@ Why do the French keep tearing down their rulers?
 - A divided country today 🗳️
 - All of the above 🇫🇷
 
+## FACEBOOK · Post
+### Video title
+The Entire History of France in 43 Minutes
+
+### Description (about 1,600 characters with emoji counted as 2, under the 2,200 limit)
+Three kings and two emperors thrown out in under 80 years, and the French never stopped rebelling. So why do the French keep tearing down the people who rule them? 👑🔥
+
+This film tells the whole story in order, from Caesar's Gaul and the Franks to the kings of Paris, Versailles, the Revolution, Napoleon, two world wars, the end of empire and France today, in one 43-minute sitting.
+
+📜 In this film:
+🗺️ How a small strip of land around Paris grew into France
+🏰 Why Louis XIV moved the government to Versailles after fleeing Paris as a boy
+🍰 Why "let them eat cake" was never Marie Antoinette's line
+📏 How the Revolution gave the world the metric system, and a ten-day week
+🎩 Why Napoleon wasn't actually short
+🪞 What happened in the Hall of Mirrors in 1871 and 1919
+⛓️ Why France made Haiti pay for its freedom
+
+France's history looks very different depending on where you stand, so the film gives each side its say: the French story of liberty, and the Haitians, Algerians, Vietnamese, the people of the Vendée and the victims of Vichy who remember being crushed by it.
+
+👇 Which moment did the most to make the French tear down their rulers: the boy king's night flight from Paris in 1649, the storming of the Bastille, or something else? Tell us in the comments, and please keep it respectful.
+
+🔔 Follow Quill & Kingdom History for the whole story of a country in one sitting.
+▶ Also on YouTube: [YouTube link]
+
+#History #France #FrenchHistory #HistoryDocumentary #WorldHistory #Documentary #FrenchRevolution #Napoleon #Versailles #Paris #HistoryBuff #QuillAndKingdom
+
+### Notes
+- The first two lines show before "See more", so the hook sits there.
+- Upload the video natively (Facebook pushes native video far more than YouTube links); put the YouTube link in the first comment instead of the post if reach drops.
+- Every fact is taken from the YouTube description above (same sources); nothing new added.
+
 ## EXTRAS · Notes
 - Chapters: 18, one every ~2.5 min (VIDEO-RULES §1). This channel keeps all chapters in the description.
 - Thumbnails: Th1 is the default. Th1–Th3 use portrait art the user made (AI-generated paintings of Louis XVI, Napoleon and the current president; no watermark found), 8K PNGs from `src/stories/france/thumbs.tsx` (comps `FR-Th1–3`, `--scale=4 --frame=15`). ai-content stays "no": that YouTube label is about the video itself, whose archive images are all real public-domain/CC works. The user deleted the older public-domain Thumb-1–4 PNGs on 2026-11-19 (comps `FR-Thumb1–4` still exist if they are wanted again).

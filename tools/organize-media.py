@@ -1,7 +1,7 @@
 """Move every media file of a story into its media/ folder (the layout CucuAdventures stories 2-3 use) and fix
 the paths that point at them.
 
-    python -X utf8 tools/organize-media.py "exp_vids/Stories/04 WhyIgnoringWorks" [more story folders] [--dry]
+    python -X utf8 tools/organize-media.py "BazingaReality/Stories/04 WhyIgnoringWorks" [more story folders] [--dry]
 
 Layout
     media/videos/            films           media/videos/parts/   part renders     media/videos/shorts/   Shorts

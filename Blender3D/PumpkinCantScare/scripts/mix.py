@@ -8,7 +8,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent.parent
 ROOT = HERE.parent.parent
-SFX = ROOT / "exp_vids/public/sfx/norm"
+SFX = ROOT / "BazingaReality/public/sfx/norm"
 SR, DUR = 48000, 30.0
 N = int(SR * DUR)
 

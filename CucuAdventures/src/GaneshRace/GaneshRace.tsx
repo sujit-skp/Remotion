@@ -362,7 +362,7 @@ const Petals: React.FC<{ readonly t: number; readonly cam: Cam }> = ({ t, cam })
   );
 };
 
-// ---------- Sound effects (shared library in Stories/sfx → exp_vids/public/sfx) ----------
+// ---------- Sound effects (shared library in Stories/sfx → BazingaReality/public/sfx) ----------
 const FILE_LEVEL: Record<string, number> = { "heavenly-shimmer1": 0.019, "heavenly-shimmer2": 0.032 };
 const SFX: { at: number; name: string; len?: number }[] = [
   { at: 0.3, name: "heavenly-shimmer" },

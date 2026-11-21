@@ -6,6 +6,7 @@ import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import { loadFont } from "@remotion/google-fonts/Montserrat";
 import land from "../../../public/maps/outline-land.json";
+import { RedEye } from "../israel/thumbs";
 
 const { fontFamily: MONT } = loadFont("normal", { weights: ["800", "900"], subsets: ["latin"] });
 const LAND = land as { rings: number[][][]; names: string[] };
@@ -50,9 +51,12 @@ export interface ThumbProps {
   /** where the torn edge meets the left side (y) and the top (x) */
   tearY?: number;
   tearX?: number;
+  /** the Israel-thumbnail red eye on the person's LEFT eye (viewer's right): pupil in 1920×1080 coords + size */
+  eye?: [number, number];
+  eyeK?: number;
 }
 
-export const RussiaThumb: React.FC<ThumbProps> = ({ img, title, sub, h, right = 20, titleSize = 190, tearY = 560, tearX = 1120 }) => {
+export const RussiaThumb: React.FC<ThumbProps> = ({ img, title, sub, h, right = 20, titleSize = 190, tearY = 560, tearX = 1120, eye, eyeK = 0.5 }) => {
   const edge = torn(0, tearY, tearX, 0, title.length * 7 + 3);
   const panel = `M 0 0 L ${tearX} 0 L ${edge.reverse().join(" L ")} Z`;
   const white = `M 0 0 L ${tearX + 26} 0 L ${torn(0, tearY + 26, tearX + 26, 0, title.length * 7 + 11).reverse().join(" L ")} Z`;
@@ -113,6 +117,11 @@ export const RussiaThumb: React.FC<ThumbProps> = ({ img, title, sub, h, right = 
             "drop-shadow(5px 0 0 #fff) drop-shadow(-5px 0 0 #fff) drop-shadow(0 -5px 0 #fff) drop-shadow(0 18px 30px rgba(0,0,0,0.55))",
         }}
       />
+      {eye ? (
+        <svg viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+          <RedEye x={eye[0]} y={eye[1]} k={eyeK} />
+        </svg>
+      ) : null}
     </AbsoluteFill>
   );
 };
@@ -122,7 +131,8 @@ export const THUMBS: ThumbProps[] = [
   { img: "putin2.png", title: "WHY SO\nBIG?", sub: "HISTORY OF RUSSIA", h: 770, right: 0, titleSize: 170, tearY: 720, tearX: 1200 },
   { img: "putin1.png", title: "RUSSIA", sub: "IN 44 MINUTES", h: 820, right: 0 },
   { img: "putin4.png", title: "HOW IT GOT\nSO BIG", sub: "17,000,000 KM²", h: 840, right: 0, titleSize: 132, tearY: 720, tearX: 1340 },
-  { img: "putin4.png", title: "RUSSIA", sub: "862 – TODAY", h: 860, right: 0 },
+  // 5: + the red glow on Putin's left eye (user, 2026-11-21)
+  { img: "putin4.png", title: "RUSSIA", sub: "862 – TODAY", h: 860, right: 0, eye: [1339.5, 386.3] },
   // 6: the illustrated Putin cut out of the user's reference thumbnail (Sample_Th.jpg), upscaled ×4 — user's request
   { img: "putin5.png", title: "RUSSIA", sub: "862 – TODAY", h: 900, right: 0 },
 ];

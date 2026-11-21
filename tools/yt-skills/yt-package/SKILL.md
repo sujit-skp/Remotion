@@ -19,7 +19,7 @@ python -I -X utf8 title.py titles.txt            # one per line, ranked
 
 ## Before you write
 
-1. Work out which channel this is for from the folder: `exp_vids` = Bazinga Reality, `CucuAdventures`
+1. Work out which channel this is for from the folder: `BazingaReality` = Bazinga Reality, `CucuAdventures`
    = Cucu Adventures (kids, made for kids), `DevKathaHQ` = Dev Katha HQ (Hindi katha). Read that
    channel's voice file in `tools/yt-skills/voices/` (repo root `Remotion/`) and the project's
    `CLAUDE.md`. Never ask the user for sample videos; the voice files and past scripts are enough.

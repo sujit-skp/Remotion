@@ -43,10 +43,10 @@ media/
 *.exr
 
 # ...except the sound-effect library, which every video needs (small, ~2 MB)
-!exp_vids/public/sfx/
-!exp_vids/public/sfx/*.mp3
+!BazingaReality/public/sfx/
+!BazingaReality/public/sfx/*.mp3
 # the grouped duplicates are not needed
-exp_vids/public/sfx/category/
+BazingaReality/public/sfx/category/
 
 # ...and the Cucu Adventures channel logo used as the kids-video watermark (small, ~260 KB)
 !CucuAdventures/Stories/cucu-logo-watermark.png

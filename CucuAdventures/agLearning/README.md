@@ -327,7 +327,7 @@ export const musicLevel = (t: number) => {
 
 ### 3. Level-Matched SFX
 - **Peak Standard:** All SFX are normalized to **-14 dB peak** via `tools/sfxnorm.py`.
-- **Shared Library:** Missing sounds are generated via `python ../tools/synth.py <sound>` into `exp_vids/public/sfx/`, normalized, and hard-linked into `CucuAdventures/public/sfx/norm/`.
+- **Shared Library:** Missing sounds are generated via `python ../tools/synth.py <sound>` into `BazingaReality/public/sfx/`, normalized, and hard-linked into `CucuAdventures/public/sfx/norm/`.
 - **Audio Cue Structure:**
   ```ts
   <Sequence from={Math.round(cue.at * FPS)} durationInFrames={frames}>

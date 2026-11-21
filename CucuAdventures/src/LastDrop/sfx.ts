@@ -1,4 +1,4 @@
-// Sound-effect cues, timed off the voiceover. Every sound lives in the shared library public/sfx/ (hard links to exp_vids/public/sfx).
+// Sound-effect cues, timed off the voiceover. Every sound lives in the shared library public/sfx/ (hard links to BazingaReality/public/sfx).
 // Each scene exports its own S<n>_CUES; the iris whoosh between scenes is added here.
 import { LINES, SECTIONS } from "./timing";
 import { Cue, each } from "./cues";

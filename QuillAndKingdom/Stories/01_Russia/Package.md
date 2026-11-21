@@ -208,6 +208,38 @@ What made Russia so big?
 - Rulers who never stopped pushing 👑
 - All of the above 🗺️
 
+## FACEBOOK · Post
+### Video title
+The Entire History of Russia in 44 Minutes
+
+### Description (about 1,550 characters with emoji counted as 2, under the 2,200 limit)
+In 1147, Moscow was a few wooden houses on a muddy river, first written down in a dinner invitation. Today Russia is the biggest country on Earth. How did that happen? 🪵➡️🗺️
+
+Russia lost five million square kilometres in 1991 and was still the biggest country in the world. This film tells the whole story in order, from Viking traders on the rivers to Russia today, in one 44-minute sitting.
+
+📜 In this film:
+🏹 How the Mongols turned Moscow into the Khan's tax collector
+🦊 How Cossacks chasing fur reached the Pacific in under 60 years
+🪒 Why Peter the Great cut off his nobles' beards
+❄️ How distance and winter destroyed Napoleon's army in 1812
+💣 Why the tsar who freed the serfs was killed by a bomb
+🏭 How Stalin's famines and the Gulag paid for his factories
+🗺️ Why Russia was still the biggest country after 1991
+
+Russia's history looks very different depending on where you stand, so the film gives each side its say: Russians who remember invasions and survival, and Poles, Ukrainians, Chechens, Circassians, Kazakhs and the peoples of Siberia who remember conquest.
+
+👇 Which moment did the most to make Russia so big: the fur rush across Siberia, Peter's window on the Baltic, or something else? Tell us in the comments, and please keep it respectful.
+
+🔔 Follow Quill & Kingdom History for the whole story of a country in one sitting.
+▶ Also on YouTube: [YouTube link]
+
+#History #Russia #RussianHistory #HistoryDocumentary #WorldHistory #Documentary #SovietUnion #PeterTheGreat #Napoleon #Siberia #HistoryBuff #QuillAndKingdom
+
+### Notes
+- The first two lines show before "See more", so the hook sits there.
+- Upload the video natively (Facebook pushes native video far more than YouTube links); put the YouTube link in the first comment instead of the post if reach drops.
+- Every fact is taken from the YouTube description above (same sources); nothing new added.
+
 ## EXTRAS · Notes
 - Chapters: 17, one every ~3 min (VIDEO-RULES §1, measured from the niche's reference video). Bazinga Reality uses 5–7; this channel's own rule wins here.
 - Thumbnails: Thumb-1 is the default (real royalty-free photo). Thumb-4 and Thumb-5 use the AI-looking Putin image 4; if either is chosen, set `ai-content: yes`. Thumb-6 uses the illustrated Putin cut out of the reference image Sample_Th.jpg (third-party artwork; check you may use it before publishing). All six paint Crimea red as part of Russia, while the film and the community cards show it as Ukrainian territory (hatched on today's maps).

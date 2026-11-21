@@ -1,0 +1,16 @@
+# BGM zones for Story 12 (Story 09 build-bgm.py pattern + tools/nightmusic.py, seed 12). One line per zone change: <spoken phrase> | <mood>
+# mood = night (hook, night hours, sleep) · spin (thought loops, worry, rumination) · lab (studies, explanations) · dawn (tools, morning, close)
+# The phrase is found in voiceover.json (first match after the previous zone). Skits are always silent.
+You could lose a night to four words | night
+Psychologists have a name for what's starting | spin
+To see where the loop comes from | night
+In 2001, neurologist Marcus Raichle | lab
+Here's how much we dislike being alone | spin
+In 1863, the Russian writer | lab
+And there's a third hook | spin
+In 2006, psychologists Jos Brosschot | lab
+Noah's body thinks the meeting has already started | spin
+One fifty-five AM | night
+In 2018, a team led by | lab
+Four twenty AM | night
+Five thirty AM | dawn

@@ -1,4 +1,4 @@
-// Sound-effect cues, timed off the voiceover. Every sound lives in the shared library public/sfx/ (hard links to exp_vids/public/sfx).
+// Sound-effect cues, timed off the voiceover. Every sound lives in the shared library public/sfx/ (hard links to BazingaReality/public/sfx).
 // Goldie's own honks are in the voiceover (tools/cast.mjs plays the honk sounds for her lines).
 import { L, LINES, S, W } from "./timing";
 

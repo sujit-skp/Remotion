@@ -36,11 +36,11 @@
 - At the end: join the 9 parts (video concat + one audio pass of the full Pumpkin comp), then Shorts, thumbnails (8K PNG), pins, Package.md.
 - FIX FIRST TOMORROW (user, 2026-10-14): Part 3 at 0:03 the bell "ding-dong" is inaudible. Cause: the cue plays public/sfx/bell-synth.mp3,
   which peaks at only -32 dB (11.7 s, soft swell), so it's lost under the voice and music. Fix: synthesise a real two-note
-  village-bell "ding-dong" into the shared library (tools/synth.py → exp_vids/public/sfx, add to SfxName, hard-link into
+  village-bell "ding-dong" into the shared library (tools/synth.py → BazingaReality/public/sfx, add to SfxName, hard-link into
   CucuAdventures/public/sfx), use it in PART3_CUES at W(22, "dingdong") (and later for the Mayor's bell), then re-render Part 3 (--only not needed: one piece).
 
 ## 2026-10-15
-- Bell fixed: new shared sound `dingdong` (tools/synth.py s_dingdong, peak -12 dB, two bright strikes) in exp_vids/public/sfx
+- Bell fixed: new shared sound `dingdong` (tools/synth.py s_dingdong, peak -12 dB, two bright strikes) in BazingaReality/public/sfx
   (+ SfxName, + hard link in CucuAdventures/public/sfx); Part 3 cue uses it at full level. Part 3 re-rendering in 4K.
 - Part 4 (5:23 – L(59).start-0.15 ≈ 6:51, scenes/Part4.tsx) built: one continuous forest scene. Tickles staged at x 1600, s 0.7 so
   his crown is always fully in frame (two-shots zoom ≤ 1.5). Dense stills check passed. 4K render queued after Part 3.

@@ -4,7 +4,7 @@ description: >-
   Score a new story/script for YouTube retention (hook, structure, pacing, payoff, channel voice),
   rewrite it to fix the weak spots, re-score, then continue the normal video pipeline. Use FIRST,
   before any voiceover, plan or build, whenever the user hands over a new story or script in any
-  Remotion project (exp_vids / Bazinga Reality, CucuAdventures / Cucu Adventures, DevKathaHQ /
+  Remotion project (BazingaReality / Bazinga Reality, CucuAdventures / Cucu Adventures, DevKathaHQ /
   Dev Katha HQ), or says "score this story", "review my script", "improve this story".
 ---
 
@@ -20,7 +20,7 @@ Tools live in `tools/yt-skills/` under the repo root (`Remotion/`). Run them wit
 ## 1. Read
 
 - The user's story file, untouched.
-- The channel's voice file: `tools/yt-skills/voices/bazinga-reality.md` (exp_vids),
+- The channel's voice file: `tools/yt-skills/voices/bazinga-reality.md` (BazingaReality),
   `cucu-adventures.md` (CucuAdventures) or `dev-katha-hq.md` (DevKathaHQ).
 - The project's `CLAUDE.md` (and `DevKathaHQ/docs/WORKFLOW.md`): their story rules win over this skill.
 - `tools/yt-skills/yt-script/SKILL.md` and `hooks.json` (the 21 formulas + their rules).
@@ -64,7 +64,7 @@ STRONG. If a check is still low, fix it once more, then move on.
 Save in the story folder:
 - the user's original kept as-is (if the pipeline file has the same name, copy it to
   `<name> - original.txt` first; never overwrite the only copy);
-- the edited script under the name the project's pipeline reads (exp_vids `story script.txt`,
+- the edited script under the name the project's pipeline reads (BazingaReality `story script.txt`,
   CucuAdventures `Story Script.txt`; DevKathaHQ: the review feeds Step 1 "Refine the story", so the
   edits go into `scenes.txt` / `story-refined.txt` through the normal build);
 - `review.md`: the before/after score table, the five hooks with their scores, and a short list of

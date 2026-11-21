@@ -1,5 +1,5 @@
 // Sound-cue helpers shared by every scene's cue list (scenes export S<n>_CUES; sfx.ts gathers them).
-// Every sound is a file in the shared library public/sfx/<name>.mp3 (hard links to exp_vids/public/sfx).
+// Every sound is a file in the shared library public/sfx/<name>.mp3 (hard links to BazingaReality/public/sfx).
 export interface Cue {
   readonly at: number; // seconds in the film
   readonly name: string; // library file name without .mp3

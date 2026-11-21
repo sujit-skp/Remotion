@@ -4,7 +4,7 @@
 **Studio (this story only):** `npx remotion studio src/goose.ts`.
 **Look (round 2 feedback):** its own "Golden Valley" world (not the Red Hen meadow), thin self-coloured outlines on everything (like `Little-Red-Hen-SelfOutline`), new front-facing boots, Goldie's neck as one smooth shape with a full golden collar.
 **Voiceover:** 16:53, 201 lines (`tools/cast.mjs`; Goldie's honks are library SFX played by cast.mjs). **Music:** `music.mp3` (kidsmusic.py, 17 min).
-Media hard-linked into `public/goose/`. All new sounds are in the shared library `exp_vids/public/sfx` (honk, honk-sad/-ask/-scared, rooster, cluck, bleat, clink, creak, tractor, rain).
+Media hard-linked into `public/goose/`. All new sounds are in the shared library `BazingaReality/public/sfx` (honk, honk-sad/-ask/-scared, rooster, cluck, bleat, clink, creak, tractor, rain).
 
 ## Cast
 Jack (straw hat, ginger hair, mustard shirt, teal patched overalls, holey boots → new boots later) · Goldie (white goose, golden ribbon) ·

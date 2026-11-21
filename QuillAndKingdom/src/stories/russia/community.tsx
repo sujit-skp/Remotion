@@ -1,4 +1,4 @@
-// 01 Russia — YouTube community-post carousel (4 cards, 1:1), Bazinga Reality pattern (exp_vids/src/TrickBrain/community.tsx):
+// 01 Russia — YouTube community-post carousel (4 cards, 1:1), Bazinga Reality pattern (BazingaReality/src/TrickBrain/community.tsx):
 // card 1 = the hook, cards 2–3 = key takeaways, card 4 = takeaway + "Full video on the channel now ▶".
 // Each card: big title, the host, a flat map, a one-line caption strip, the channel tag and an n/4 marker.
 // Every line states only what the film says (Story Script.txt). Crimea follows the film: Ukrainian territory,

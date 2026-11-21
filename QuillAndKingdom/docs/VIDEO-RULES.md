@@ -177,6 +177,21 @@ calm, dry humour, never flippant about deaths; any fact in a reply must be in th
 - Caption: the hook, the film's 2–3 answers as emoji bullets, a question, `Full video on the channel now ▶ "<title>"`,
   5 hashtags. Poll: one question, 4 options.
 
+**`## FACEBOOK · Post`** (user, 2026-11-21), placed just before `## EXTRAS · Notes`, three sub-sections:
+- `### Video title`: the recommended YouTube title.
+- `### Description (about N characters with emoji counted as 2, under the 2,200 limit)`: **hard limit 2,200
+  characters** (measure as UTF-16 length, so emoji count as 2; aim ~1,500–1,800). Order: the hook in the first two
+  lines (they show before "See more") + 2 emoji; one line of the story in order + "in one N-minute sitting";
+  `📜 In this film:` + the 7 What-you'll-learn bullets, each with its own emoji; the each-side's-experience line;
+  the pinned-comment question with "Tell us in the comments, and please keep it respectful."; `🔔 Follow Quill &
+  Kingdom History for the whole story of a country in one sitting.`; `▶ Also on YouTube: [YouTube link]`; ~12
+  hashtags (#History #<Country> #<Country>History #HistoryDocumentary #WorldHistory #Documentary, 4–5 topic tags,
+  #HistoryBuff #QuillAndKingdom). No timestamps, sources or editing-service block. Every fact comes from the YouTube
+  description (nothing new).
+- `### Notes`: hook sits before "See more"; upload natively and move the YouTube link to the first comment if reach
+  drops; facts copied from the YouTube description; for heated topics (e.g. Israel) turn on comment filtering.
+Reference: `Stories/01_Russia/Package.md`.
+
 **No Shorts on this channel** (user, 2026-11-20: long-form only, two films a week). **`## SHORT n`** sections only if
 the user asks for Shorts again (YouTube + Instagram, captions 1,900–2,100 characters, as in
 `publisher/PACKAGE-FORMAT.md`). **`## EXTRAS · Notes`**: thumbnail warnings (AI-looking or third-party images,
@@ -217,3 +232,4 @@ The report that first described this video (`Downloads/forensic_video_analysis_r
 - **v1 — 2026-11-18**: first version, from the HistorySuitcase Israel video analysis.
 - **2026-11-19**: §7 — every story has its own music beds (user).
 - **v2 — 2026-11-19**: §6 rewritten. The package now follows the Bazinga Reality layout (user: "create a package file like we do in Bazinga reality" → "write all these in Quill rule"): 5 title + thumbnail pairs linted together, hashtags first, What you'll learn / Questions bullets, the editing-service block, 20 comments + 20 replies, a 4-card community post with caption and poll. Chapters stay one every ~3 min.
+- **2026-11-21**: §6 — every package gets a `## FACEBOOK · Post` section (title, description ≤ 2,200 characters with hashtags, notes) (user). Added to 01–04.

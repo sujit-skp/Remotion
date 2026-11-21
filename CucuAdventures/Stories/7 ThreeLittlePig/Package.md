@@ -193,7 +193,7 @@ Help Penny set the last 3 bricks before the biggest sneeze! 🧱🐷 Full story 
 ---
 
 ## 📱 EXTRAS · Shorts notes
-- Made the exp_vids Story 07/08 way (user, 2026-10-27): each Short ≤ 30 s (24.8 s, 26.0 s, 26.6 s), a new spoken hook scored with hookscore.py (Short 1: 79, Short 2: 81, Short 3: 79, all STRONG), its own voiceover (`shorts/<short>/script.txt`, every voice at 1×), one continuous vertical set opening on the whole scene, the camera gliding to each beat and back; no cuts, no captions, big stamp words in the top band only.
+- Made the BazingaReality Story 07/08 way (user, 2026-10-27): each Short ≤ 30 s (24.8 s, 26.0 s, 26.6 s), a new spoken hook scored with hookscore.py (Short 1: 79, Short 2: 81, Short 3: 79, all STRONG), its own voiceover (`shorts/<short>/script.txt`, every voice at 1×), one continuous vertical set opening on the whole scene, the camera gliding to each beat and back; no cuts, no captions, big stamp words in the top band only.
 - Every fact comes from the film's script (straw house + kazoo, jam glue + 3 feathers + Scooter's stick ride, 3 arch bricks + Tilly + honey tea).
 - Render: `bash "Stories/7 ThreeLittlePig/shorts/make-shorts.sh"` (4K 2160×3840, -14 LUFS).
 

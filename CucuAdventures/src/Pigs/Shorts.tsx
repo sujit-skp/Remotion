@@ -1,5 +1,5 @@
 // The three Shorts of "The Three Little Pigs and the Big Sneezy Wolf" (each ≤ 30 s, 1080×1920, rendered --scale=2 → 2160×3840).
-// Made the exp_vids Story 07/08 way (user, 2026-10-27): a new spoken hook (scored ≥ 72) and its own voiceover
+// Made the BazingaReality Story 07/08 way (user, 2026-10-27): a new spoken hook (scored ≥ 72) and its own voiceover
 // (Stories/7 ThreeLittlePig/shorts/<short>/), ONE continuous set built for the vertical frame, opening on the whole set; the
 // camera glides to each beat and pulls back to the whole set at the end. No cuts, no captions: only big stamp words in the top
 // band. In every held close-up each character is fully in or fully out.

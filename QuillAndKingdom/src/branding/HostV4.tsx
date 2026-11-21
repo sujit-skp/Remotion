@@ -1,5 +1,5 @@
 // Quill & Kingdom host v4 (user, 2026-11-18: "I don't like our host — in Bazinga Reality we have a good host").
-// Built like the Bazinga host (exp_vids/src/core/Host.tsx): a big head on a slim stick body, thin stick limbs with
+// Built like the Bazinga host (BazingaReality/src/core/Host.tsx): a big head on a slim stick body, thin stick limbs with
 // line hands, one signature on the head, one bold accent. Ours: the black bicorne (channel signature), a V-shaped
 // face (wide forehead, soft pointed chin), NO moustache, and a big reaper's scythe held upright in the resting hand
 // with the curved blade sweeping over his head. The other hand is free to point at things (index finger out).

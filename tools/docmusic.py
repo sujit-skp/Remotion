@@ -1,6 +1,6 @@
 """Quiet, seamless documentary beds for English explainers (Bazinga Reality), D minor, mixed to sit under narration.
 
-    py -3.11 tools/docmusic.py --out-dir "exp_vids/Stories/<story>/media/audio/bgm"            all three moods
+    py -3.11 tools/docmusic.py --out-dir "BazingaReality/Stories/<story>/media/audio/bgm"            all three moods
     py -3.11 tools/docmusic.py --mood pulse --out-dir <dir> --seed 3                          one mood, another take
 
 Moods (each a bar-aligned loop; everything wraps round the end, so the file tiles without a click):

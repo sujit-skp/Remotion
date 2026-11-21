@@ -3,7 +3,7 @@
 **Film:** `src/LastDrop/` · Studio entry `npx remotion studio src/lastdrop.ts` · composition `Last-Drop` (with the Cucu watermark).
 **Voiceover:** 24:28, 368 lines, 17 sections (`tools/cast.mjs`; cast.json: narrator Jenny, Max Jason, Emma Ana, Wally Tony …;
 pitch shifts kept ≤ ±12% so nothing sounds robotic; sad style mapped to friendly; narrator 150 wpm). **Music:** `music.mp3` (kidsmusic.py, 108 bpm).
-Media hard-linked into `public/lastdrop/`. New shared SFX (exp_vids/public/sfx): drip, tap-run, splash, gurgle, squeak, bubbles, spray, pour, clank, scrub, timer, cheer, woof, tweet, splat.
+Media hard-linked into `public/lastdrop/`. New shared SFX (BazingaReality/public/sfx): drip, tap-run, splash, gurgle, squeak, bubbles, spray, pour, clank, scrub, timer, cheer, woof, tweet, splat.
 Line index for builders: `lines.txt`.
 
 ## Build

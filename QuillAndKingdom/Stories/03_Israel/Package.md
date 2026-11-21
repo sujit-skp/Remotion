@@ -211,6 +211,39 @@ Why has this small land been fought over for so long?
 - Two peoples, one home 🏡
 - All of the above ⛰️
 
+## FACEBOOK · Post
+### Video title
+The Entire History of Israel in 47 Minutes
+
+### Description (about 1,700 characters with emoji counted as 2, under the 2,200 limit)
+You can visit Armageddon. It's a real hill in Israel called Megiddo, and armies have fought around it in at least 34 battles over 4,000 years. So why has this small strip of land been fought over for so long? 🗺️⚔️
+
+This film tells the whole story in order: Canaan and the pharaohs, the kingdoms of Israel and Judah, Babylon, Rome and the Temple, Islam, the Crusades, the Ottomans, the British Mandate, 1948, 1967, Oslo, October 7 and today, in one 47-minute sitting.
+
+📜 In this film:
+⛰️ Why the word Armageddon comes from a real hill
+🏹 How a pharaoh's shortcut won the first battle recorded in detail
+🪨 The oldest certain mention of Israel outside the Bible
+🏺 Why the name Palestine comes from the Philistines
+🪜 Why a wooden ladder hasn't moved since at least the 1700s
+📜 How Britain promised one small land three times in two years
+⚖️ Why 1948 and 1967 have two names each
+
+The film gives each side's experience side by side: 1948 as Israel's War of Independence and the Palestinian Nakba, 1967 as the Six-Day War and the Naksa. Casualty figures are attributed to the sources that reported them, and recent events are described as they stood at the time of recording.
+
+👇 Which did the most to make this land so fought over: the road between Africa and Asia, one hill in Jerusalem with two names, or two peoples who both call it home? Tell us in the comments, and please keep it respectful.
+
+🔔 Follow Quill & Kingdom History for the whole story of a country in one sitting.
+▶ Also on YouTube: [YouTube link]
+
+#History #Israel #Palestine #IsraelHistory #MiddleEastHistory #HistoryDocumentary #WorldHistory #Documentary #Jerusalem #AncientHistory #HistoryBuff #QuillAndKingdom
+
+### Notes
+- The first two lines show before "See more", so the hook sits there.
+- Upload the video natively (Facebook pushes native video far more than YouTube links); put the YouTube link in the first comment instead of the post if reach drops.
+- Every fact is taken from the YouTube description above (same sources); nothing new added.
+- This topic draws heated comments on Facebook: turn on comment filtering (Page settings → Moderation, profanity filter + blocked words) before posting.
+
 ## EXTRAS · Notes
 - Chapters: 19, one every ~2.5 min (VIDEO-RULES §1). All chapters are in the description.
 - Description length: 4,904 characters with emoji counted as 2 (measured 2026-11-20); no `<` or `>`.

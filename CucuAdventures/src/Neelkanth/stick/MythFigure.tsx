@@ -2,7 +2,7 @@ import React from "react";
 import { useCurrentFrame } from "remotion";
 import { Pt } from "../../GaneshRace/theme";
 
-// Colourful stick figure with clothes, in the exp_vids family style:
+// Colourful stick figure with clothes, in the BazingaReality family style:
 // round head, dot eyes, bold ink limbs — dressed in dhoti, saree, tiger skin, sashes, crowns.
 export const INK = "#1b1a2e";
 

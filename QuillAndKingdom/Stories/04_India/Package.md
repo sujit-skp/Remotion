@@ -227,6 +227,38 @@ How did so many peoples end up as one India?
 - The fight against the British ✊
 - All of the above 🇮🇳
 
+## FACEBOOK · Post
+### Video title
+The Entire History of India in 43 Minutes
+
+### Description (about 1,550 characters with emoji counted as 2, under the 2,200 limit)
+For 2,500 years, conquerors came into India through one mountain pass, the Khyber. Some lost everything. Many of the ones who stayed ended up Indian. So how did so many peoples who came through one door end up as one country? 🏔️🇮🇳
+
+This film tells the whole story in order: the Indus cities, the Buddha, Alexander, Ashoka, the Guptas and zero, the Cholas at sea, the Delhi Sultanate, the Mughals, Shivaji and the Sikh Gurus, the East India Company, 1857, the Raj, Gandhi, Partition, the republic and today, in one 43-minute sitting.
+
+📜 In this film:
+🏙️ Why the Indus cities had drains but no palaces
+🪨 How an emperor apologised for a war, in stone
+🏛️ Why a Greek ambassador put up a pillar to an Indian god
+0️⃣ Where zero really comes from
+🍈 Why the first Mughal emperor wept over a melon
+🚢 How a trading company ended up ruling a country
+🧂 Why a lump of salt shook an empire
+
+The film gives each side's experience side by side: 1857 as the Indian Mutiny and the First War of Independence, 1947 as independence and Partition, Kashmir as India's and Pakistan's claims.
+
+👇 What did the most to make so many newcomers into one India: the mountain wall with one door, centuries of mixing, or the fight against the British? Tell us in the comments, and please keep it respectful.
+
+🔔 Follow Quill & Kingdom History for the whole story of a country in one sitting.
+▶ Also on YouTube: [YouTube link]
+
+#History #India #IndianHistory #HistoryDocumentary #WorldHistory #Documentary #AncientIndia #Mughals #BritishRaj #Gandhi #HistoryBuff #QuillAndKingdom
+
+### Notes
+- The first two lines show before "See more", so the hook sits there.
+- Upload the video natively (Facebook pushes native video far more than YouTube links); put the YouTube link in the first comment instead of the post if reach drops.
+- Every fact is taken from the YouTube description above (same sources); nothing new added.
+
 ## EXTRAS · Notes
 - Chapters: 21, one every ~2 min (VIDEO-RULES §1 asks ~3 min; kept because each chapter is a clear era). All chapters in the description.
 - ❗ The user was asleep while this film was made (2026-11-20 night): the script-OK and look-sheet-OK stops were skipped.

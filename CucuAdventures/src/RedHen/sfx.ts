@@ -1,4 +1,4 @@
-// Sound-effect cues, timed off the voiceover. Library sounds live in public/sfx/ (hard links to exp_vids);
+// Sound-effect cues, timed off the voiceover. Library sounds live in public/sfx/ (hard links to BazingaReality);
 // "rh-*" sounds were synthesised for this story into Stories/1 THE LITTLE RED HEN/sfx/ (hard-linked into public/redhen/).
 import { L, LINES, S, W } from "./timing";
 

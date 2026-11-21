@@ -100,9 +100,9 @@ voice *= 10 ** ((-16 - rms_db(vs[np.abs(vs) > 10 ** (-40 / 20)])) / 20)
 song *= 10 ** ((-18 - rms_db(song)) / 20)
 mix = song * gain[:, None] + voice[:, None]
 
-# ---------- SFX from src/shots.json (shared library exp_vids/public/sfx/norm, all -14 dB peak)
+# ---------- SFX from src/shots.json (shared library BazingaReality/public/sfx/norm, all -14 dB peak)
 import glob, os
-SFXDIR = os.path.join("..", "..", "..", "exp_vids", "public", "sfx", "norm")
+SFXDIR = os.path.join("..", "..", "..", "BazingaReality", "public", "sfx", "norm")
 FAM = {  # family -> variants (3+ each; the least recently used one is picked, never the same file within 30 s)
     "move": ["whoosh", "swipe", "whoosh-synth", "swipe-v", "whoosh-synth1", "swipe-v1", "whoosh-synth2", "swipe-v2", "whoosh-soft", "swipe-v3",
              "whoosh-soft-synth", "swipe-synth", "whoosh-soft-synth1", "swipe-synth1", "whoosh-soft-synth2", "swipe-synth2"],

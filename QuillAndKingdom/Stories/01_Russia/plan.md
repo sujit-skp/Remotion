@@ -83,7 +83,7 @@ Map shots need region crops: `tools/crop_map.py <name> lonW lonE latS latN [--wi
 - Archival images: hard-link into `public/stories/01_Russia/` (`ln -f`), never copy.
 - Motion: nothing fully still — maps drift, scenes pan slowly, archival gets a slow push; host talks while the narrator speaks.
 - Audio: voice + a calm music bed ~27 dB under the voice in speech (root `bgm-level` rule) + light SFX
-  (paper, quill scratches, map whooshes, pops on number cards) from the shared library (`exp_vids/public/sfx`).
+  (paper, quill scratches, map whooshes, pops on number cards) from the shared library (`BazingaReality/public/sfx`).
 - Register compositions per part in `src/Root.tsx`; keep parts ≤ 2.5 min for `tools/render-parts.mjs`.
 
 ### Step 4 — QA before any render (root STRICT quality gate)

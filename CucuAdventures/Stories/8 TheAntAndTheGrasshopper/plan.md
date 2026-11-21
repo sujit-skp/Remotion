@@ -214,7 +214,7 @@ Counter (top right, `Counter`) shows 90/100 from "ten more"; Part 2 must count i
 ## Sound
 - Voice + music (ducked under every line) + SFX cues `[t, name, vol]` from `public/sfx/norm/` (level-matched library).
 - **Check every cue before a render** (rule: bells/chimes ≥ 18 dB and other SFX ≥ 10 dB under the voice, 400 ms RMS). Part 1 needed lower boings/sparkles/shimmer/ding; final values are in Film.tsx `SFX`. The check script used this session was a scratch file; to redo it, decode the voice WAV and each cue's `public/sfx/norm/<name>.mp3` × vol and compare loudest 400 ms RMS against the voice's median speech RMS (−20.9 dB).
-- New shared sounds made this session (`tools/synth.py boing` / `fiddle`, 3 variants each, in `exp_vids/public/sfx` + SfxName + linked + normalised): `boing-synth(1,2)`, `fiddle-synth(1,2)`. Rotate variants; the same file never within ~30 s.
+- New shared sounds made this session (`tools/synth.py boing` / `fiddle`, 3 variants each, in `BazingaReality/public/sfx` + SfxName + linked + normalised): `boing-synth(1,2)`, `fiddle-synth(1,2)`. Rotate variants; the same file never within ~30 s.
 
 ## Render
 - Review renders: 720p (`npx remotion render src/ants.ts AN-Part1 <out> --scale=0.6667 --crf=20 --gl=angle`).

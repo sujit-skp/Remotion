@@ -1,13 +1,13 @@
 """Shared procedural sound-effect generator for all Remotion projects (numpy + ffmpeg, no licences).
 
     python tools/synth.py --list
-    python tools/synth.py whoosh --variants 3 --to exp_vids          -> exp_vids/public/sfx/whoosh-synth.mp3, -synth1, -synth2
+    python tools/synth.py whoosh --variants 3 --to BazingaReality          -> BazingaReality/public/sfx/whoosh-synth.mp3, -synth1, -synth2
     python tools/synth.py ding --name soft-ding --length 2 --to CucuAdventures
-    python tools/synth.py riser --length 4 --match tension-riser --to exp_vids
+    python tools/synth.py riser --length 4 --match tension-riser --to BazingaReality
     python tools/synth.py bell --to "C:/some/folder"
 
 Options
-    --to       exp_vids | CucuAdventures | <folder>   (projects go to <project>/public/sfx; exp_vids also copies into category/)
+    --to       BazingaReality | CucuAdventures | <folder>   (projects go to <project>/public/sfx; BazingaReality also copies into category/)
     --name     base file name (default <sound>-synth)
     --variants N files: name, name1, name2 ... each with its own random seed
     --length   seconds, for sounds that have a length (whoosh, riser, wind, drone, heartbeat, tick ...)
@@ -15,9 +15,9 @@ Options
     --match    use the peak level of an existing file in the target sfx folder (e.g. --match whoosh)
     --seed     base random seed (default 1)
 
-Levels: the exp_vids library is pre-mixed quietly (peaks about -24 to -45 dB), and the code applies no
+Levels: the BazingaReality library is pre-mixed quietly (peaks about -24 to -45 dB), and the code applies no
 volume presets, so every file is written at its sound's library peak to sit correctly under the voice.
-After adding files to exp_vids, add the new names to SfxName in src/ExtremeWealth/lib/sfx.tsx.
+After adding files to BazingaReality, add the new names to SfxName in src/ExtremeWealth/lib/sfx.tsx.
 """
 
 import argparse
@@ -1490,7 +1490,7 @@ def s_crunch(L):
     return reverb(pan(out, rng.uniform(-0.3, 0.3)), 0.6, 0.12)
 
 
-# name: (function, category folder in exp_vids, library peak dBFS, description)
+# name: (function, category folder in BazingaReality, library peak dBFS, description)
 def s_boing(L):
     """cartoon spring: a wobbling pitch glide; each seed its own pitch, wobble speed and length"""
     d = L or rng.uniform(0.45, 0.7)
@@ -1654,7 +1654,7 @@ def main():
     ap = argparse.ArgumentParser(description="Procedural SFX for Remotion projects")
     ap.add_argument("sound", nargs="?")
     ap.add_argument("--list", action="store_true")
-    ap.add_argument("--to", default="exp_vids")
+    ap.add_argument("--to", default="BazingaReality")
     ap.add_argument("--name")
     ap.add_argument("--variants", type=int, default=1)
     ap.add_argument("--length", type=float)
@@ -1670,7 +1670,7 @@ def main():
     if a.sound not in SOUNDS:
         sys.exit(f"unknown sound '{a.sound}' — run with --list")
 
-    project = a.to if a.to in ("exp_vids", "CucuAdventures") else None
+    project = a.to if a.to in ("BazingaReality", "CucuAdventures") else None
     out_dir = os.path.join(REPO, a.to, "public", "sfx") if project else os.path.abspath(a.to)
     os.makedirs(out_dir, exist_ok=True)
     fn, cat, lib_peak, _ = SOUNDS[a.sound]
@@ -1685,7 +1685,7 @@ def main():
         name = base if v == 0 else f"{base}{v}"
         path = os.path.join(out_dir, f"{name}.mp3")
         dur = write(fn(a.length), path, peak)
-        if project == "exp_vids":
+        if project == "BazingaReality":
             cdir = os.path.join(out_dir, "category", cat)
             os.makedirs(cdir, exist_ok=True)
             shutil.copy(path, cdir)

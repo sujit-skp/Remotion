@@ -137,7 +137,7 @@ const Person: React.FC<{ img: string; w: number; h: number; left: number; top: n
 /** The red eye like Trump's in PREVIEW-not-for-upload-th1.png (user, 2026-11-20): an intense pure-red glow over the eye area
  *  (multiplied in, so the eye itself stays visible — user: "eye little visible"), a small white-hot dot with a red ring, and
  *  a thin red light streak across the face. Sizes are in the cut-out's pixels; k scales it to a bigger/smaller face. */
-const RedEye: React.FC<{ x: number; y: number; k?: number }> = ({ x, y, k = 1 }) => (
+export const RedEye: React.FC<{ x: number; y: number; k?: number }> = ({ x, y, k = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${k})`}>
     <defs>
       <radialGradient id="ilth-red">

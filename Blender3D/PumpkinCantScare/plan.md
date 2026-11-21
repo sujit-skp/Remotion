@@ -8,7 +8,7 @@ Pipeline
 - Voice: `node tools/cast.mjs "Blender3D/PumpkinCantScare/Story Script.txt"` (Aria narrator, Jason +12 Pip, Ana ghost, Maisie bat; all rate 0)
   → move voiceover.wav to media/audio/.
 - Music: `python -X utf8 tools/kidsmusic.py --seconds 31 --bpm 120 --key 2 --seed 31 --out media/audio/music.mp3` (120 bpm = dance beat every 12 frames).
-- Mix: `python -X utf8 scripts/mix.py` (SFX from exp_vids/public/sfx/norm, auto-levelled 13/16/19 dB under the voice, -14 LUFS).
+- Mix: `python -X utf8 scripts/mix.py` (SFX from BazingaReality/public/sfx/norm, auto-levelled 13/16/19 dB under the voice, -14 LUFS).
 - Render: `blender -b pumpkin_short.blend -o "//media/videos/frames/f_####" -F JPEG -s 1 -e 720 -a`, then ffmpeg (x264 crf 16 + mix.wav).
   Re-render only the changed frame range; delete frames after the MP4 is verified.
 

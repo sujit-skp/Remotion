@@ -1,8 +1,8 @@
 """Level-matched copies of the shared SFX library: every sound at the same peak, so a cue's volume means the same thing
 for every sound (the raw library peaks anywhere from -38 dB to -2 dB; a -32 dB bell got lost under the voice in the
-Pumpkin film). The originals in exp_vids/public/sfx stay as they are (exp_vids mixes them as-is).
+Pumpkin film). The originals in BazingaReality/public/sfx stay as they are (BazingaReality mixes them as-is).
 
-    python -X utf8 tools/sfxnorm.py                 # (re)build exp_vids/public/sfx/norm/*.mp3 at -14 dB peak, skip up-to-date files
+    python -X utf8 tools/sfxnorm.py                 # (re)build BazingaReality/public/sfx/norm/*.mp3 at -14 dB peak, skip up-to-date files
     python -X utf8 tools/sfxnorm.py --peak -12      # another target
     python -X utf8 tools/sfxnorm.py --link CucuAdventures   # also hard-link the norm folder into <project>/public/sfx/norm
 
@@ -14,7 +14,7 @@ import re
 import subprocess
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = os.path.join(ROOT, "exp_vids", "public", "sfx")
+SRC = os.path.join(ROOT, "BazingaReality", "public", "sfx")
 OUT = os.path.join(SRC, "norm")
 
 

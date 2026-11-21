@@ -1,0 +1,18 @@
+Continue Story 09 (BazingaReality/Stories/09 WhatTotalIsolationActuallyDoes). Read BazingaReality/CLAUDE.md, then the
+"RESUME HERE — status 2026-10-30" section at the top of the story's plan.md, and carry on from its NEXT list:
+
+The full film is DONE and verified (media/videos/What Total Isolation Actually Does to Your Brain - FULL-4K.mp4).
+Everything else is prepared but NOT rendered yet (I asked for no renders overnight):
+
+1. The 3 Shorts (promo-reel style, src/IsolationShorts/, comps TI-Short1..3, my colour palette): audio is final
+   (media/audio/shorts/sN/mix.wav). Nobody has looked at the picture yet. First a stills check of each Short with
+   shorts/scripts/render.mjs N --stills (sheet + full-size stills of every new prop), fix anything wrong, re-check,
+   then 720p review copies (render.mjs N --720) for me to watch. 4K only after my OK.
+2. Thumbnails (4 long-form 8K + 3 Shorts 8K) and the 4 community cards: code is written (see plan.md
+   "Thumbnails/cards") — render them, look at every one at full size, fix, re-render.
+3. Package.md is written (see plan.md) — show me the 5 title + thumbnail pairs.
+
+Rules for this session: check that nothing else is using the GPU before a render; one heavy job at a time
+(8 GB RAM); delete old %TEMP%\remotion-webpack-bundle-* folders after renders; if the laptop runs hot, rest it
+15 minutes after a render. Give me a short status update every 15 minutes while rendering. Don't commit until I ask.
+Open question for me: is the Instagram handle @bazingareality?

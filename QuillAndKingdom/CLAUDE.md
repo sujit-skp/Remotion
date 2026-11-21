@@ -9,8 +9,9 @@ renamed to this.
   and its changelog (user, 2026-11-18: "we will follow the same and update in future").
 - **Every story ships a Bazinga-style package** (user, 2026-11-19): `Package.md` with 5 title + thumbnail pairs,
   the full description order (hashtags first, What you'll learn, Questions, all chapters, editing-service block,
-  sources, credits, subscribe line), tags, pinned comment, 20 comments + 20 replies, and a community post (4 square
-  cards + caption + poll). Full rules: `docs/VIDEO-RULES.md` §6; reference `Stories/01_Russia/Package.md`.
+  sources, credits, subscribe line), tags, pinned comment, 20 comments + 20 replies, a community post (4 square
+  cards + caption + poll), and a `## FACEBOOK · Post` section (title + description with hashtags, **≤ 2,200
+  characters**, emoji counted as 2; user, 2026-11-21). Full rules: `docs/VIDEO-RULES.md` §6; reference `Stories/01_Russia/Package.md`.
 - Remotion workspace like the others (root `npm install` only). `npx remotion studio` from this folder.
 - Channel art lives in `Quill & Kingdom History/` (logo, banner, host, watermark), drawn in `src/branding/`
   (`art.tsx` palette + quill, `HostV4.tsx` the host, `Channel.tsx` the stills). Re-render with
@@ -22,7 +23,7 @@ renamed to this.
 
 ## The host — v4 (user, 2026-11-18, second session) — `src/branding/HostV4.tsx`
 The user disliked v3 ("in Bazinga Reality we have a good host"), the quill ("not looking good"), the moustache and the
-round face. v4 is built like the Bazinga host (`exp_vids/src/core/Host.tsx`): big head on a thin one-line stick body,
+round face. v4 is built like the Bazinga host (`BazingaReality/src/core/Host.tsx`): big head on a thin one-line stick body,
 stick limbs with line hands. Ours: **V-shaped face** (wide forehead, soft pointed chin), **no moustache**, the black
 **bicorne** (gold trim, crimson cockade) kept as the signature, crimson sash + small royal-blue coat tails + gold belt
 (`body="stick"`, used in the film; `body="tunic"` is the alternative), and a **big reaper's scythe** held upright in the

@@ -1,13 +1,13 @@
 # Voice + music + sound effects for a paper-popup film → one WAV.
 # Paper foley is synthesised (after the lemo-opuscar paper-popup demo's mix.py, MIT); animal/character sounds come from
-# the shared library (exp_vids/public/sfx). House rules: every effect ≥ 10 dB under the voice (400 ms RMS), bells and
+# the shared library (BazingaReality/public/sfx). House rules: every effect ≥ 10 dB under the voice (400 ms RMS), bells and
 # sparkles ≥ 18 dB under; music ducked under speech; the last 2 s fade out (picture fades in hud.js on the same curve).
 #   python -X utf8 mix.py <events.json> <voice.wav> <music.mp3> <out.wav> [--report]
 import json, sys, os, subprocess, tempfile, numpy as np
 from scipy.io import wavfile
 from scipy.signal import butter, sosfilt, fftconvolve
 EVJ, VOICE, MUSIC, OUT = sys.argv[1:5]
-HERE = os.path.dirname(os.path.abspath(__file__)); LIB = os.path.normpath(os.path.join(HERE, '../../../exp_vids/public/sfx'))
+HERE = os.path.dirname(os.path.abspath(__file__)); LIB = os.path.normpath(os.path.join(HERE, '../../../BazingaReality/public/sfx'))
 SR = 48000
 rng = np.random.default_rng(5)
 

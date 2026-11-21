@@ -9,7 +9,7 @@ then replaced by a 5x5 median so no hairline outline is left. Pixels outside the
 
 Usage:  python -X utf8 tools/gemini-dewm.py <in.png> [<in2.png> ...] --out <folder>
         python -X utf8 tools/gemini-dewm.py <in.png> ... --inplace
-        --flow   preset for Google Flow 2752x1536 stills (exp_vids Story 11, 2026-11-12): a 48 px star, 89 px from the
+        --flow   preset for Google Flow 2752x1536 stills (BazingaReality Story 11, 2026-11-12): a 48 px star, 89 px from the
                  right/bottom edges, alpha 0.34 (measured). Or set --size N --margin M --alpha A yourself.
 Built for Cucu Story 9 (2026-11-11); check a zoomed crop afterwards.
 """

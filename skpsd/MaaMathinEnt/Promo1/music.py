@@ -1,6 +1,6 @@
 """Second BGM for Promo1 ("groove" version): the Wohna promo 2 drop groove (120 BPM, D - A - Bm - G, sidechained pads,
 claps, open hats, off-beat bass, 16th FM plucks with dotted echo, bells). Instruments + master copied from
-exp_vids/Stories/00 Wohna/promo2/scripts/music.py; arrangement re-timed to this promo's timeline.json (same VO
+BazingaReality/Stories/00 Wohna/promo2/scripts/music.py; arrangement re-timed to this promo's timeline.json (same VO
 timing as the chhath-geet mix, so one video fits both audios):
   0 s bells + pad, light groove from the hook  ->  drops out on "और अब..."  ->  riser  ->  full drop on
   "इलेक्ट्रॉनिक्स"  ->  clap roll into the closing line  ->  resolve (final chord, boom, rising bells) on "माँ महथिन...".

@@ -3,5 +3,5 @@ The Tiny Mouse Who Saved the King (v2, paper pop-up book) — third-party materi
 - Poly Haven (CC0): HDRI "Lythwood Lounge", texture "American Walnut Veneer", models "Desk Lamp Arm 01", "Tea Set 01".
 - Fonts (SIL OFL 1.1, Google Fonts): Fredoka, Lilita One.
 - Three.js (MIT), Playwright-core (Apache-2.0), ffmpeg.
-- Voices: Azure TTS (Andrew HD narrator, Davis = Leo, Jason = Milo). Music: tools/kidsmusic.py (procedural, ours). SFX: synthesised paper foley (popup/engine/mix.py) + shared library exp_vids/public/sfx (ours).
+- Voices: Azure TTS (Andrew HD narrator, Davis = Leo, Jason = Milo). Music: tools/kidsmusic.py (procedural, ours). SFX: synthesised paper foley (popup/engine/mix.py) + shared library BazingaReality/public/sfx (ours).
 - Characters, sets and story: ours.

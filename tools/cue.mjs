@@ -16,7 +16,7 @@ const SCENE_OFFSETS = {
 };
 
 function parseArgs(args) {
-  let voiceFile = "exp_vids/src/TrickBrain3/voiceover.json";
+  let voiceFile = "BazingaReality/src/TrickBrain3/voiceover.json";
   let after = 0;
   let afterLabel = "0s";
   let fps = 30;
@@ -69,7 +69,7 @@ Usage:
 
 Options:
   -a, --after <seconds|scene>   Start searching at or after timestamp or scene (e.g. 575.667 or S9)
-  -f, --file  <path>            Path to voiceover.json (default: exp_vids/src/TrickBrain3/voiceover.json)
+  -f, --file  <path>            Path to voiceover.json (default: BazingaReality/src/TrickBrain3/voiceover.json)
   --fps       <number>          Frames per second (default: 30)
 
 Examples:

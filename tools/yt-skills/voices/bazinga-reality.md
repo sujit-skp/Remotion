@@ -1,4 +1,4 @@
-# Voice — Bazinga Reality (`exp_vids/`)
+# Voice — Bazinga Reality (`BazingaReality/`)
 
 English psychology / science / "how your mind and body really work" explainers, **10–15 minutes** (user, 2026-10-09; expand thin scripts with real, cited research),
 told over 2D stick-figure animation. No face on camera: an AI narrator (usually Andrew HD) reads

@@ -1,9 +1,9 @@
-Copy everything below into Claude Code (started in the exp_vids folder), after filling in the <...> parts.
+Copy everything below into Claude Code (started in the BazingaReality folder), after filling in the <...> parts.
 -----------------------------------------------------------------------------------------------------------
 
-New Bazinga Reality story. The script is in - exp_vids/Stories/<NN> <Story Name>/Story Script - original.txt
+New Bazinga Reality story. The script is in - BazingaReality/Stories/<NN> <Story Name>/Story Script - original.txt
 
-Follow exp_vids/CLAUDE.md -> "The story pipeline" (the Story 04 process):
+Follow BazingaReality/CLAUDE.md -> "The story pipeline" (the Story 04 process):
 1. Story review with the YouTube skills: score, rewrite, re-score, aim for a 90+ natural hook,
    10-15 min with real cited research. Save review.md and script-beats.md.
 2. Ask me which voice, then make the voiceover (tight pauses).

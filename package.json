@@ -4,7 +4,7 @@
   "private": true,
   "description": "All video projects share one node_modules here (npm workspaces)",
   "workspaces": [
-    "exp_vids",
+    "BazingaReality",
     "CucuAdventures",
     "DevKathaHQ",
     "QuillAndKingdom",
