@@ -48,6 +48,9 @@ def seq(parts):   # [(offset s, clip)] → one buffer
     for o, c in parts: i = int(o * SR); b[i:i + len(c)] += c
     return b
 def lib(name): return load(os.path.join(LIB, name + '.mp3'))
+def libn(name): return load(os.path.join(LIB, 'norm', name + '.mp3'))   # level-matched copy (-14 dB peak, tools/sfxnorm.py)
+def trim(x, d):   # cut a clip to d seconds with an 80 ms fade-out
+    n = min(len(x), int(d * SR)); y = x[:n].copy(); f = min(n, int(.08 * SR)); y[n - f:] *= np.linspace(1, 0, f)[:, None] if y.ndim == 2 else np.linspace(1, 0, f); return y
 VAR = {}
 def rot(names):   # rotate variants so the same file never plays twice in a row
     k = names[0]; i = VAR.get(k, 0); VAR[k] = i + 1; return names[i % len(names)]
@@ -105,9 +108,56 @@ for e in ev['ev']:
     elif ty == 'musicdip': DIPS.append((t, e['d']))
     elif ty == 'yawn': pass   # the narrator says it; no sound on top
     elif ty == 'cut': pass
+    # --- Story 11 (Pip and Mum's footprints) ---
+    elif ty == 'step': put(t, st(tap(1100) * .8, rng.uniform(-.2, .2)), 19, 'step')
+    elif ty == 'stomp': tq = tt(.4); put(t, st(np.sin(2 * np.pi * 55 * tq) * ex(tq, .003, .09) + lp(noise(len(tq)), 400) * ex(tq, .002, .04) * .4), 16, 'stomp')
+    elif ty == 'pat': put(t, st(tap(1700) * .6), 21, 'pat')
+    elif ty == 'trumpet':
+        if e.get('low') or e.get('half'):
+            x = libn(rot(['trumpet-low-synth', 'trumpet-low-synth1', 'trumpet-low-synth2']))
+            if e.get('half'): x = trim(x, .42)
+        else: x = libn(rot(['trumpet-synth', 'trumpet-synth1', 'trumpet-synth2']))
+        put(t, x, 11, 'trumpet')
+    elif ty == 'clonk': put(t, verb(st(seq([(0, tap(450)), (0, bell(330, .35, .5))])), .15), 17 if e.get('soft') else 13, 'clonk')
+    elif ty == 'pebble': put(t + rng.uniform(0, .03), st(tap(2300) * .7, rng.uniform(-.3, .3)), 18, 'pebble')
+    elif ty == 'scrub': put(t, trim(libn(rot(['scrub', 'scrub-synth', 'scrub-synth1'])), e.get('d', 1.5)), 16, 'scrub')
+    elif ty == 'water': put(t, trim(libn('pour'), e.get('d', 3)), 19, 'water')
+    elif ty == 'breeze': put(t, trim(libn(rot(['wind-synth', 'wind-synth1'])), e.get('d', 2.4)), 16, 'breeze')
+    elif ty == 'splash': put(t, libn(rot(['splash', 'splash1'])), 15, 'splash')
+    elif ty == 'peep': put(t, libn(rot(['peep-synth', 'peep-synth1', 'peep-synth2'])), 15, 'peep')
+    elif ty == 'quack': put(t, libn(rot(['quack-synth', 'quack-synth1', 'quack-synth2'])), 13, 'quack')
+    elif ty == 'strain': d = .6; tq = tt(d); rate = 30 + 40 * (tq / d); clk = (np.sin(2 * np.pi * np.cumsum(rate) / SR) > .97).astype(float); put(t, st(bp(clk + noise(len(tq)) * .05, 250, 900, 3) * np.sin(np.pi * tq / d) ** .6), 17, 'strain')
+    elif ty == 'roll': d = e.get('d', 1.5); tq = tt(d); x = bp(noise(len(tq)), 150, 700) * (.5 + .5 * np.abs(np.sin(2 * np.pi * 4 * tq))) * np.minimum(1, (d - tq) / .2); put(t, st(x), 16, 'roll')
+    elif ty == 'plonk': put(t, libn(rot(['bonk', 'thud-synth'])), 12, 'plonk')
+    elif ty == 'wobble': put(t, verb(st(boing(180, 300, .5)), .15), 15, 'wobble')
+    elif ty == 'spray': put(t, trim(libn('spray'), e.get('d', 3)), 18, 'spray')
+    elif ty == 'slide': x = swish(.9, 600, 2600); put(t, verb(st(x * .8 + np.pad(boing(400, 1100, .3), (0, len(x) - int(.3 * SR)))), .15), 14, 'slide')
+    # --- Story 12 (Nella and the bridge) ---
+    elif ty == 'woodstep': put(t, st(tap(700) * .8 + np.sin(2 * np.pi * 180 * tt(.12)) * ex(tt(.12), .001, .04) * .5, rng.uniform(-.2, .2)), 18, 'woodstep')
+    elif ty == 'wade': put(t + rng.uniform(0, .03), trim(libn(rot(['splash', 'splash1'])), .35), 21, 'wade')
+    elif ty == 'patter': put(t, seq([(k * .045, tap(2600) * .5) for k in range(4)]), 22, 'patter')
+    elif ty == 'plip': tq = tt(.25); put(t, verb(st(sweep(1700, 900, tq) * ex(tq, .002, .05)), .3), 17, 'plip')
+    elif ty == 'plop': tq = tt(.4); put(t, verb(st(sweep(650, 240, tq) * ex(tq, .003, .09) + bp(noise(len(tq)), 400, 2500) * ex(tq, .002, .03) * .4), .25), 15, 'plop')
+    elif ty == 'bump': tq = tt(.3); tp = tap(500); x = np.sin(2 * np.pi * 120 * tq) * ex(tq, .002, .08) + np.pad(tp, (0, max(0, len(tq) - len(tp))))[:len(tq)] * .6; put(t, verb(st(x), .15), 15, 'bump')
+    elif ty == 'woodtap': put(t, verb(st(tap(1000) + np.pad(np.sin(2 * np.pi * 420 * tt(.08)) * ex(tt(.08), .001, .02), (0, len(tap(1000)) - int(.08 * SR))) * .5), .12), 16, 'woodtap')
+    elif ty == 'clunk': tq = tt(.5); put(t, verb(st(np.sin(2 * np.pi * 95 * tq) * ex(tq, .002, .12) + lp(noise(len(tq)), 700) * ex(tq, .001, .04) * .7), .18), 13, 'clunk')
+    elif ty == 'tick': put(t, trim(libn(rot(['clock-tick-synth', 'clock-tick-synth1', 'clock-tick-synth2'])), .9), 20, 'tick')
+    elif ty == 'nail': put(t, verb(st(bell(3300, .5, .6) + np.pad(bell(2200, .4, .4), (0, int(.1 * SR)))), .3), CHIME, 'nail')
+    elif ty == 'row': put(t, trim(libn(rot(['splash', 'splash1'])), .6), 18, 'row')
+    elif ty == 'hammer': put(t, st(tap(1500) + np.pad(bell(1250, .1, .3), (0, max(0, len(tap(1500)) - int(.1 * SR))))[:len(tap(1500))]), 18, 'hammer')
+    elif ty == 'stamp':
+        tq = tt(.5); x = np.sin(2 * np.pi * 70 * tq) * ex(tq, .002, .1) + lp(noise(len(tq)), 900) * ex(tq, .001, .04) * .6
+        put(t, verb(st(x), .55 if e.get('echo') else .15), 19 if e.get('echo') else 13, 'stamp-echo' if e.get('echo') else 'stamp')
+    elif ty == 'knock': put(t, verb(st(seq([(0, tap(1400)), (.16, tap(1400)), (.5, tap(1250) * .7), (.66, tap(1250) * .7)])), .5), 18, 'knock')
+    elif ty == 'note':
+        d = e['d']; tq = tt(d + .25); f = e['f']; vib = 1 + .008 * np.sin(2 * np.pi * 5.5 * tq) * np.minimum(1, tq / .2)
+        ph = np.cumsum(f * vib) / SR; saw = sum(np.sin(2 * np.pi * k * ph) / k for k in range(1, 9))
+        env = np.minimum(1, tq / .03) * np.minimum(1, np.maximum(0, (d + .2 - tq) / .2)); x = lp(saw * env, 3000 if not e.get('echo') else 1600)
+        if e.get('echo'): put(t, verb(st(x, .6), .6), 20, 'tune-echo')
+        else: put(t, verb(st(x, -.2), .18), 12, 'tune')
 
 # effects bus limiter: where several effects overlap, hold their summed 400 ms level at least 10.5 dB under the voice
-_lim = ref * 10 ** (-11.2 / 20); _hop = win // 4; _g = np.ones(N // _hop + 2)
+_lim = ref * 10 ** (-12.2 / 20); _hop = win // 4; _g = np.ones(N // _hop + 2)
 for j, i in enumerate(range(0, N, _hop)):
     seg_ = sfx[i:i + win]; rr = np.sqrt(np.mean(seg_.mean(1) ** 2)) if len(seg_) else 0
     if rr > _lim: _g[j] = _lim / rr

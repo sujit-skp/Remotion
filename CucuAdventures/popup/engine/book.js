@@ -38,7 +38,7 @@ export function coverCanvases(drawIcon, o = {}) {
   both((k, col) => { k.strokeStyle = col; k.lineWidth = 10; k.strokeRect(90, 90, w - 180, h - 180); k.lineWidth = 4; k.strokeRect(120, 120, w - 240, h - 240);
     for (const [cx, cy] of [[120, 120], [w - 120, 120], [120, h - 120], [w - 120, h - 120]]) { k.beginPath(); k.arc(cx, cy, 34, 0, Math.PI * 2); k.fillStyle = col; k.fill(); } });
   both((k, col) => { k.fillStyle = col; k.textAlign = 'center'; k.textBaseline = 'alphabetic';
-    for (const [txt, font, y] of (o.lines || [])) { k.font = font; k.fillText(txt, w * .63, h * y); } });
+    for (const [txt, font, y] of (o.lines || [])) { k.font = font; k.fillText(txt, w * (o.tx ?? .63), h * y); } });   // o.tx: title centre (fraction of the width)
   // round illustration (paper-coloured ground + Pip)
   const cx = w * .24, cy = h * .52, r = 330;
   both((k, col) => { k.beginPath(); k.arc(cx, cy, r + 26, 0, Math.PI * 2); k.lineWidth = 14; k.strokeStyle = col; k.stroke(); });

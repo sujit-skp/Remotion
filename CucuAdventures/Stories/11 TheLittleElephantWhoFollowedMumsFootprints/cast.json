@@ -1,0 +1,32 @@
+{
+  "lang": "en-US",
+  "gaps": {
+    "line": 0.32,
+    "sameSpeaker": 0.22,
+    "section": 1.1,
+    "lead": 0.3,
+    "tail": 2.4
+  },
+  "voices": {
+    "NARRATOR": {
+      "voice": "en-US-Andrew:DragonHDLatestNeural",
+      "pitch": 0,
+      "rate": 0
+    },
+    "PIP": {
+      "voice": "en-US-JasonNeural",
+      "pitch": 8,
+      "rate": 0
+    },
+    "MUM": {
+      "voice": "en-US-JennyNeural",
+      "pitch": 0,
+      "rate": 0
+    },
+    "TORTOISE": {
+      "voice": "en-US-DavisNeural",
+      "pitch": -4,
+      "rate": 0
+    }
+  }
+}

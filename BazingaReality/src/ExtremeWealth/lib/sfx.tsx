@@ -23,6 +23,8 @@ export type SfxName =
   // farm / animal sounds (tools/synth.py, shared with CucuAdventures)
   | "honk" | "honk1" | "honk2" | "honk-sad" | "honk-sad1" | "honk-sad2" | "honk-ask" | "honk-ask1" | "honk-ask2" | "honk-scared" | "honk-scared1" | "honk-scared2"
   | "rooster" | "rooster1" | "cluck" | "cluck1" | "bleat" | "bleat1" | "clink" | "clink1" | "creak" | "creak1" | "tractor" | "rain"
+  | "trumpet-synth" | "trumpet-synth1" | "trumpet-synth2" | "trumpet-low-synth" | "trumpet-low-synth1" | "trumpet-low-synth2"
+  | "quack-synth" | "quack-synth1" | "quack-synth2" | "peep-synth" | "peep-synth1" | "peep-synth2"
   // water + everyday sounds for The Last Drop (tools/synth.py, shared with CucuAdventures)
   | "drip" | "drip1" | "drip2" | "tap-run" | "splash" | "splash1" | "gurgle" | "squeak" | "squeak1" | "bubbles" | "spray" | "pour" | "clank" | "clank1" | "scrub" | "timer" | "cheer" | "cheer1" | "woof" | "woof1" | "tweet" | "splat" | "splat1"
   // synthesised variants of the everyday sounds (tools/synth.py --match <original>), rotated with the original

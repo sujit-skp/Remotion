@@ -14,9 +14,14 @@ sr, x = wavfile.read(wav); x = x.astype(np.float32) / (32768.0 if x.dtype == np.
 lines, off = [], 0.0
 TIGHT = '--tight' in sys.argv   # gaps: 0.2 s between lines, 0.45 s between sections, join-in pauses x0.62 (1.0-1.5 s)
 TAIL = float(sys.argv[sys.argv.index('--tail') + 1]) if '--tail' in sys.argv else 2.6
+# --gap LINE,SECTION: open short gaps to at least these seconds (a brisk voice gets breathing room without changing its speed)
+GAP = [float(v) for v in sys.argv[sys.argv.index('--gap') + 1].split(',')] if '--gap' in sys.argv else None
 prev = None
 for l in d['lines']:
     if until is not None and l['id'] > until: break
+    if GAP and prev is not None:
+        g = l['start'] - prev['end']; want = GAP[1] if l['section'] != prev['section'] else GAP[0]
+        if g < want: off += want - g
     if TIGHT and prev is not None:
         g = l['start'] - prev['end']
         want = min(1.3, max(.9, g * .55)) if g >= 1.2 and l['section'] == prev['section'] else (.45 if l['section'] != prev['section'] else .2)

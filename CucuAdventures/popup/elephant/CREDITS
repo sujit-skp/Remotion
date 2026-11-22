@@ -1,0 +1,9 @@
+The Little Elephant Who Followed Mum's Footprints (paper pop-up book) — third-party material
+- Engine code adapted from Lemo-Opuscar "Paper Pop-up Book" demo by Lemomo (LemoLab), MIT (popup/engine/LICENSE-MIT.txt). Films made with it need no credit.
+- Poly Haven (CC0): HDRI "Lythwood Lounge", texture "American Walnut Veneer", models "Desk Lamp Arm 01", "Tea Set 01".
+- Fonts (SIL OFL 1.1, Google Fonts): Fredoka, Lilita One.
+- Three.js (MIT), Playwright-core (Apache-2.0), ffmpeg.
+- Voices: Azure TTS (Andrew HD narrator, Jason = Pip, Jenny = Mum, Davis = Tortoise). Music: tools/kidsmusic.py (procedural, ours; 96 bpm, key 5, seed 11).
+  SFX: synthesised paper foley (popup/engine/mix.py) + shared library BazingaReality/public/sfx (ours; trumpet, trumpet-low, quack, peep added for this film with tools/synth.py).
+- Characters (Pip, Mum, Tortoise, the hippo cook, Mother Duck, three ducklings), sets and props: drawn in code in art.js / main.js (ours).
+  Sets follow the user's scene references (Stories/11 …/Scenes/01-Opening.png, 02-Reveal.png); story script: the user's.

@@ -749,6 +749,53 @@ def s_bleat(L):
     return reverb(pan(s * amp, 0), 0.5, 0.1)
 
 
+def s_trumpet(L, low=False):
+    """Elephant trumpet: a brassy, nasal blast with a pitch rise and a rough edge. low=True: a soft low
+    'come-and-find-me' hoot (two of these in a row make Mum's call in CucuAdventures Story 11)."""
+    L = L or (0.75 if low else 1.0) * rng.uniform(0.92, 1.08)
+    tt = t(L)
+    u = tt / L
+    if low:
+        f0 = rng.uniform(150, 165) * (1 + 0.18 * np.sin(np.pi * np.minimum(u / 0.45, 1) * 0.5) - 0.12 * np.maximum(0, u - 0.6) / 0.4)
+        F = [np.full(len(tt), 520.0), np.full(len(tt), 1050.0), np.full(len(tt), 2300.0)]
+        rough, amp = 0.25, np.minimum(1, u / 0.12) * np.minimum(1, (1 - u) / 0.3) ** 1.3
+    else:
+        f0 = rng.uniform(420, 470) * (1 + 0.55 * np.sin(np.pi * np.minimum(u / 0.35, 1) * 0.5) - 0.25 * np.maximum(0, u - 0.55) / 0.45)
+        F = [np.interp(u, [0, 0.3, 1], [700, 1100, 900]), np.interp(u, [0, 0.3, 1], [1500, 2100, 1700]), np.full(len(tt), 3200.0)]
+        rough, amp = 0.9, np.minimum(1, u / 0.05) * np.minimum(1, (1 - u) / 0.35) ** 1.2
+    f0 = f0 * (1 + 0.025 * np.sin(2 * np.pi * 6.5 * tt))
+    s = voice(tt, f0, F, bw=(200, 280, 450), noise_amt=0.06 if not low else 0.02, harm=30, rough=rough)
+    return reverb(pan(s * amp, 0), 1.0, 0.18)
+
+
+def s_quack(L):
+    """Mother duck: two nasal 'quack's (fast formant sweep, buzzy)."""
+    out = []
+    for i in range(2):
+        d = rng.uniform(0.16, 0.2)
+        tt = t(d)
+        u = tt / d
+        f0 = rng.uniform(240, 280) * (1 - 0.15 * u)
+        F1 = np.interp(u, [0, 0.25, 1], [500, 1000, 700])
+        F2 = np.interp(u, [0, 0.25, 1], [1200, 1700, 1300])
+        s = voice(tt, f0, [F1, F2, np.full(len(tt), 2800.0)], bw=(160, 220, 380), noise_amt=0.05, rough=1.0)
+        out += [s * np.minimum(1, u / 0.06) * np.minimum(1, (1 - u) / 0.35), np.zeros(int(rng.uniform(0.07, 0.11) * SR))]
+    return reverb(pan(np.concatenate(out), 0), 0.4, 0.06)
+
+
+def s_peep(L):
+    """Ducklings: three or four tiny high 'peep's that glide up."""
+    out = []
+    for i in range(int(rng.integers(3, 5))):
+        d = rng.uniform(0.07, 0.11)
+        tt = t(d)
+        u = tt / d
+        f = rng.uniform(2600, 3300) * (1 + 0.25 * u - 0.15 * u * u)
+        s = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.25 * np.sin(4 * np.pi * np.cumsum(f) / SR)
+        out += [s * np.minimum(1, u / 0.15) * np.minimum(1, (1 - u) / 0.4), np.zeros(int(rng.uniform(0.05, 0.12) * SR))]
+    return reverb(pan(np.concatenate(out), 0), 0.3, 0.05)
+
+
 def s_clink(L):
     """Bright metallic tap on gold: a few inharmonic high partials with fast decay."""
     tt = t(L or 0.9)
@@ -1574,6 +1621,10 @@ SOUNDS = {
     "rooster": (s_rooster, "08-nature-animals", -30.0, "cock-a-doodle-doo"),
     "cluck": (s_cluck, "08-nature-animals", -32.0, "hen clucks: buk-buk-bawk"),
     "bleat": (s_bleat, "08-nature-animals", -32.0, "goat maa-aa (length)"),
+    "trumpet": (s_trumpet, "08-nature-animals", -28.0, "elephant trumpet, bright and brassy"),
+    "trumpet-low": (lambda L: s_trumpet(L, low=True), "08-nature-animals", -30.0, "soft low elephant hoot (a mum's call)"),
+    "quack": (s_quack, "08-nature-animals", -30.0, "duck: quack, quack"),
+    "peep": (s_peep, "08-nature-animals", -34.0, "ducklings peeping"),
     "clink": (s_clink, "06-everyday-objects", -32.0, "bright metallic tap on gold"),
     "tractor": (s_tractor, "06-everyday-objects", -32.0, "little tractor putt-putt engine (length)"),
     "creak": (s_creak, "06-everyday-objects", -32.0, "wooden door creak (length)"),

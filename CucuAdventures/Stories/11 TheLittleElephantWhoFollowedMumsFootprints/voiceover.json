@@ -1,0 +1,4793 @@
+{
+ "duration": 241.064,
+ "sections": [
+  {
+   "n": 1,
+   "title": "The vanishing tracks",
+   "start": 0,
+   "end": 26.101
+  },
+  {
+   "n": 2,
+   "title": "Three little crescents",
+   "start": 26.101,
+   "end": 77.366
+  },
+  {
+   "n": 3,
+   "title": "The mint clue",
+   "start": 77.366,
+   "end": 131.468
+  },
+  {
+   "n": 4,
+   "title": "A nest in the balance",
+   "start": 131.468,
+   "end": 185.463
+  },
+  {
+   "n": 5,
+   "title": "Where is number three?",
+   "start": 185.463,
+   "end": 209.526
+  },
+  {
+   "n": 6,
+   "title": "Little feet lead home",
+   "start": 209.526,
+   "end": 241.064
+  }
+ ],
+ "lines": [
+  {
+   "id": 0,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Can you help Pip find Mum? Her footprints go into the meadow, but none come back out.",
+   "start": 0.3,
+   "end": 5.043,
+   "words": [
+    {
+     "w": "Can",
+     "s": 0.33,
+     "e": 0.49
+    },
+    {
+     "w": "you",
+     "s": 0.49,
+     "e": 0.57
+    },
+    {
+     "w": "help",
+     "s": 0.57,
+     "e": 0.77
+    },
+    {
+     "w": "Pip",
+     "s": 0.77,
+     "e": 1.09
+    },
+    {
+     "w": "find",
+     "s": 1.09,
+     "e": 1.45
+    },
+    {
+     "w": "Mum?",
+     "s": 1.45,
+     "e": 2.01
+    },
+    {
+     "w": "Her",
+     "s": 2.21,
+     "e": 2.41
+    },
+    {
+     "w": "footprints",
+     "s": 2.41,
+     "e": 2.89
+    },
+    {
+     "w": "go",
+     "s": 2.89,
+     "e": 3.05
+    },
+    {
+     "w": "into",
+     "s": 3.05,
+     "e": 3.209
+    },
+    {
+     "w": "the",
+     "s": 3.209,
+     "e": 3.33
+    },
+    {
+     "w": "meadow,",
+     "s": 3.33,
+     "e": 3.769
+    },
+    {
+     "w": "but",
+     "s": 3.85,
+     "e": 4.05
+    },
+    {
+     "w": "none",
+     "s": 4.05,
+     "e": 4.249
+    },
+    {
+     "w": "come",
+     "s": 4.249,
+     "e": 4.45
+    },
+    {
+     "w": "back",
+     "s": 4.45,
+     "e": 4.69
+    },
+    {
+     "w": "out.",
+     "s": 4.69,
+     "e": 5.033
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Pip put his foot inside Mum's footprint.",
+   "start": 5.263,
+   "end": 7.308,
+   "words": [
+    {
+     "w": "Pip",
+     "s": 5.293,
+     "e": 5.493
+    },
+    {
+     "w": "put",
+     "s": 5.493,
+     "e": 5.693
+    },
+    {
+     "w": "his",
+     "s": 5.693,
+     "e": 5.853
+    },
+    {
+     "w": "foot",
+     "s": 5.853,
+     "e": 6.093
+    },
+    {
+     "w": "inside",
+     "s": 6.093,
+     "e": 6.533
+    },
+    {
+     "w": "Mum's",
+     "s": 6.533,
+     "e": 6.813
+    },
+    {
+     "w": "footprint.",
+     "s": 6.813,
+     "e": 7.298
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "It fitted.",
+   "start": 7.528,
+   "end": 8.134,
+   "words": [
+    {
+     "w": "It",
+     "s": 7.558,
+     "e": 7.718
+    },
+    {
+     "w": "fitted.",
+     "s": 7.718,
+     "e": 8.124
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "So did his other foot.",
+   "start": 8.354,
+   "end": 9.511,
+   "words": [
+    {
+     "w": "So",
+     "s": 8.384,
+     "e": 8.624
+    },
+    {
+     "w": "did",
+     "s": 8.624,
+     "e": 8.784
+    },
+    {
+     "w": "his",
+     "s": 8.784,
+     "e": 8.944
+    },
+    {
+     "w": "other",
+     "s": 8.944,
+     "e": 9.184
+    },
+    {
+     "w": "foot.",
+     "s": 9.184,
+     "e": 9.501
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "So did the tortoise who happened to be walking past.",
+   "start": 9.731,
+   "end": 12.384,
+   "words": [
+    {
+     "w": "So",
+     "s": 9.761,
+     "e": 10.041
+    },
+    {
+     "w": "did",
+     "s": 10.041,
+     "e": 10.161
+    },
+    {
+     "w": "the",
+     "s": 10.161,
+     "e": 10.281
+    },
+    {
+     "w": "tortoise",
+     "s": 10.281,
+     "e": 10.761
+    },
+    {
+     "w": "who",
+     "s": 10.761,
+     "e": 10.921
+    },
+    {
+     "w": "happened",
+     "s": 10.921,
+     "e": 11.281
+    },
+    {
+     "w": "to",
+     "s": 11.281,
+     "e": 11.361
+    },
+    {
+     "w": "be",
+     "s": 11.361,
+     "e": 11.521
+    },
+    {
+     "w": "walking",
+     "s": 11.521,
+     "e": 11.881
+    },
+    {
+     "w": "past.",
+     "s": 11.881,
+     "e": 12.374
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "section": 1,
+   "speaker": "TORTOISE",
+   "style": null,
+   "text": "Room for one more?",
+   "start": 12.704,
+   "end": 13.876,
+   "words": [
+    {
+     "w": "Room",
+     "s": 12.704,
+     "e": 12.998
+    },
+    {
+     "w": "for",
+     "s": 13.01,
+     "e": 13.173
+    },
+    {
+     "w": "one",
+     "s": 13.185,
+     "e": 13.398
+    },
+    {
+     "w": "more?",
+     "s": 13.41,
+     "e": 13.866
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Pip giggled.",
+   "start": 14.196,
+   "end": 14.937,
+   "words": [
+    {
+     "w": "Pip",
+     "s": 14.226,
+     "e": 14.506
+    },
+    {
+     "w": "giggled.",
+     "s": 14.506,
+     "e": 14.927
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Then he noticed something odd.",
+   "start": 15.157,
+   "end": 16.782,
+   "words": [
+    {
+     "w": "Then",
+     "s": 15.187,
+     "e": 15.387
+    },
+    {
+     "w": "he",
+     "s": 15.387,
+     "e": 15.507
+    },
+    {
+     "w": "noticed",
+     "s": 15.507,
+     "e": 15.787
+    },
+    {
+     "w": "something",
+     "s": 15.787,
+     "e": 16.187
+    },
+    {
+     "w": "odd.",
+     "s": 16.227,
+     "e": 16.772
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The footprints went into the meadow.",
+   "start": 17.002,
+   "end": 18.771,
+   "words": [
+    {
+     "w": "The",
+     "s": 17.032,
+     "e": 17.232
+    },
+    {
+     "w": "footprints",
+     "s": 17.232,
+     "e": 17.792
+    },
+    {
+     "w": "went",
+     "s": 17.792,
+     "e": 17.992
+    },
+    {
+     "w": "into",
+     "s": 17.992,
+     "e": 18.192
+    },
+    {
+     "w": "the",
+     "s": 18.192,
+     "e": 18.312
+    },
+    {
+     "w": "meadow.",
+     "s": 18.312,
+     "e": 18.752
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Nothing came out.",
+   "start": 18.991,
+   "end": 19.924,
+   "words": [
+    {
+     "w": "Nothing",
+     "s": 19.021,
+     "e": 19.421
+    },
+    {
+     "w": "came",
+     "s": 19.421,
+     "e": 19.621
+    },
+    {
+     "w": "out.",
+     "s": 19.621,
+     "e": 19.914
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "From somewhere beyond the reeds came two low notes.",
+   "start": 20.144,
+   "end": 23.449,
+   "words": [
+    {
+     "w": "From",
+     "s": 20.174,
+     "e": 20.374
+    },
+    {
+     "w": "somewhere",
+     "s": 20.374,
+     "e": 20.854
+    },
+    {
+     "w": "beyond",
+     "s": 20.854,
+     "e": 21.254
+    },
+    {
+     "w": "the",
+     "s": 21.254,
+     "e": 21.414
+    },
+    {
+     "w": "reeds",
+     "s": 21.414,
+     "e": 21.894
+    },
+    {
+     "w": "came",
+     "s": 21.894,
+     "e": 22.214
+    },
+    {
+     "w": "two",
+     "s": 22.214,
+     "e": 22.573
+    },
+    {
+     "w": "low",
+     "s": 22.573,
+     "e": 22.854
+    },
+    {
+     "w": "notes.",
+     "s": 22.854,
+     "e": 23.439
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "That was Mum's come-and-find-me call.",
+   "start": 23.669,
+   "end": 25.551,
+   "words": [
+    {
+     "w": "That",
+     "s": 23.699,
+     "e": 23.939
+    },
+    {
+     "w": "was",
+     "s": 23.939,
+     "e": 24.099
+    },
+    {
+     "w": "Mum's",
+     "s": 24.099,
+     "e": 24.419
+    },
+    {
+     "w": "come-and-find-me",
+     "s": 24.419,
+     "e": 25.099
+    },
+    {
+     "w": "call.",
+     "s": 25.099,
+     "e": 25.541
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "At the fork, big round marks went left.",
+   "start": 26.651,
+   "end": 29.016,
+   "words": [
+    {
+     "w": "At",
+     "s": 26.681,
+     "e": 26.801
+    },
+    {
+     "w": "the",
+     "s": 26.801,
+     "e": 26.961
+    },
+    {
+     "w": "fork,",
+     "s": 26.961,
+     "e": 27.441
+    },
+    {
+     "w": "big",
+     "s": 27.481,
+     "e": 27.761
+    },
+    {
+     "w": "round",
+     "s": 27.761,
+     "e": 28.041
+    },
+    {
+     "w": "marks",
+     "s": 28.041,
+     "e": 28.361
+    },
+    {
+     "w": "went",
+     "s": 28.361,
+     "e": 28.601
+    },
+    {
+     "w": "left.",
+     "s": 28.601,
+     "e": 29.006
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Long thin marks went right.",
+   "start": 29.236,
+   "end": 30.868,
+   "words": [
+    {
+     "w": "Long",
+     "s": 29.266,
+     "e": 29.626
+    },
+    {
+     "w": "thin",
+     "s": 29.626,
+     "e": 29.866
+    },
+    {
+     "w": "marks",
+     "s": 29.866,
+     "e": 30.266
+    },
+    {
+     "w": "went",
+     "s": 30.266,
+     "e": 30.466
+    },
+    {
+     "w": "right.",
+     "s": 30.466,
+     "e": 30.858
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Pip bolted left and bumped his nose against a cooking pot.",
+   "start": 31.088,
+   "end": 34.149,
+   "words": [
+    {
+     "w": "Pip",
+     "s": 31.158,
+     "e": 31.318
+    },
+    {
+     "w": "bolted",
+     "s": 31.358,
+     "e": 31.718
+    },
+    {
+     "w": "left",
+     "s": 31.718,
+     "e": 32.118
+    },
+    {
+     "w": "and",
+     "s": 32.118,
+     "e": 32.318
+    },
+    {
+     "w": "bumped",
+     "s": 32.318,
+     "e": 32.598
+    },
+    {
+     "w": "his",
+     "s": 32.598,
+     "e": 32.758
+    },
+    {
+     "w": "nose",
+     "s": 32.758,
+     "e": 33.078
+    },
+    {
+     "w": "against",
+     "s": 33.078,
+     "e": 33.397
+    },
+    {
+     "w": "a",
+     "s": 33.397,
+     "e": 33.437
+    },
+    {
+     "w": "cooking",
+     "s": 33.437,
+     "e": 33.798
+    },
+    {
+     "w": "pot.",
+     "s": 33.798,
+     "e": 34.139
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "A whole row of pots stood upside down in the mud.",
+   "start": 34.369,
+   "end": 37.317,
+   "words": [
+    {
+     "w": "A",
+     "s": 34.399,
+     "e": 34.479
+    },
+    {
+     "w": "whole",
+     "s": 34.479,
+     "e": 34.879
+    },
+    {
+     "w": "row",
+     "s": 34.879,
+     "e": 35.159
+    },
+    {
+     "w": "of",
+     "s": 35.159,
+     "e": 35.319
+    },
+    {
+     "w": "pots",
+     "s": 35.319,
+     "e": 35.719
+    },
+    {
+     "w": "stood",
+     "s": 35.719,
+     "e": 35.999
+    },
+    {
+     "w": "upside",
+     "s": 35.999,
+     "e": 36.479
+    },
+    {
+     "w": "down",
+     "s": 36.479,
+     "e": 36.758
+    },
+    {
+     "w": "in",
+     "s": 36.758,
+     "e": 36.838
+    },
+    {
+     "w": "the",
+     "s": 36.838,
+     "e": 36.959
+    },
+    {
+     "w": "mud.",
+     "s": 36.959,
+     "e": 37.307
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The cook lifted one.",
+   "start": 37.537,
+   "end": 38.511,
+   "words": [
+    {
+     "w": "The",
+     "s": 37.567,
+     "e": 37.767
+    },
+    {
+     "w": "cook",
+     "s": 37.767,
+     "e": 37.967
+    },
+    {
+     "w": "lifted",
+     "s": 37.967,
+     "e": 38.247
+    },
+    {
+     "w": "one.",
+     "s": 38.247,
+     "e": 38.501
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "A perfect round hole!",
+   "start": 38.731,
+   "end": 40.004,
+   "words": [
+    {
+     "w": "A",
+     "s": 38.761,
+     "e": 38.921
+    },
+    {
+     "w": "perfect",
+     "s": 38.921,
+     "e": 39.321
+    },
+    {
+     "w": "round",
+     "s": 39.321,
+     "e": 39.641
+    },
+    {
+     "w": "hole!",
+     "s": 39.641,
+     "e": 39.994
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "section": 2,
+   "speaker": "PIP",
+   "style": null,
+   "text": "Mum doesn't have handles,",
+   "start": 40.324,
+   "end": 41.662,
+   "words": [
+    {
+     "w": "Mum",
+     "s": 40.324,
+     "e": 40.578
+    },
+    {
+     "w": "doesn't",
+     "s": 40.591,
+     "e": 40.878
+    },
+    {
+     "w": "have",
+     "s": 40.891,
+     "e": 41.016
+    },
+    {
+     "w": "handles,",
+     "s": 41.028,
+     "e": 41.641
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "What did Mum's real footprints have?",
+   "start": 41.982,
+   "end": 43.724,
+   "words": [
+    {
+     "w": "What",
+     "s": 42.012,
+     "e": 42.172
+    },
+    {
+     "w": "did",
+     "s": 42.172,
+     "e": 42.292
+    },
+    {
+     "w": "Mum's",
+     "s": 42.292,
+     "e": 42.572
+    },
+    {
+     "w": "real",
+     "s": 42.572,
+     "e": 42.892
+    },
+    {
+     "w": "footprints",
+     "s": 42.892,
+     "e": 43.372
+    },
+    {
+     "w": "have?",
+     "s": 43.372,
+     "e": 43.714
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "He went back and looked at the very first one.",
+   "start": 43.944,
+   "end": 46.223,
+   "words": [
+    {
+     "w": "He",
+     "s": 43.974,
+     "e": 44.054
+    },
+    {
+     "w": "went",
+     "s": 44.054,
+     "e": 44.294
+    },
+    {
+     "w": "back",
+     "s": 44.294,
+     "e": 44.614
+    },
+    {
+     "w": "and",
+     "s": 44.614,
+     "e": 44.734
+    },
+    {
+     "w": "looked",
+     "s": 44.734,
+     "e": 44.974
+    },
+    {
+     "w": "at",
+     "s": 44.974,
+     "e": 45.054
+    },
+    {
+     "w": "the",
+     "s": 45.054,
+     "e": 45.214
+    },
+    {
+     "w": "very",
+     "s": 45.214,
+     "e": 45.574
+    },
+    {
+     "w": "first",
+     "s": 45.574,
+     "e": 45.934
+    },
+    {
+     "w": "one.",
+     "s": 45.934,
+     "e": 46.213
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Three little half moons along the edge.",
+   "start": 46.443,
+   "end": 48.535,
+   "words": [
+    {
+     "w": "Three",
+     "s": 46.473,
+     "e": 46.753
+    },
+    {
+     "w": "little",
+     "s": 46.753,
+     "e": 46.993
+    },
+    {
+     "w": "half",
+     "s": 46.993,
+     "e": 47.273
+    },
+    {
+     "w": "moons",
+     "s": 47.273,
+     "e": 47.633
+    },
+    {
+     "w": "along",
+     "s": 47.633,
+     "e": 47.913
+    },
+    {
+     "w": "the",
+     "s": 47.913,
+     "e": 47.993
+    },
+    {
+     "w": "edge.",
+     "s": 47.993,
+     "e": 48.525
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Toenails!",
+   "start": 48.755,
+   "end": 49.419,
+   "words": [
+    {
+     "w": "Toenails!",
+     "s": 48.785,
+     "e": 49.409
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Can you put three fingertips beside each other and press them against your knee?",
+   "start": 49.639,
+   "end": 53.061,
+   "words": [
+    {
+     "w": "Can",
+     "s": 49.669,
+     "e": 49.829
+    },
+    {
+     "w": "you",
+     "s": 49.829,
+     "e": 49.909
+    },
+    {
+     "w": "put",
+     "s": 49.909,
+     "e": 50.069
+    },
+    {
+     "w": "three",
+     "s": 50.069,
+     "e": 50.429
+    },
+    {
+     "w": "fingertips",
+     "s": 50.429,
+     "e": 50.949
+    },
+    {
+     "w": "beside",
+     "s": 50.949,
+     "e": 51.269
+    },
+    {
+     "w": "each",
+     "s": 51.269,
+     "e": 51.429
+    },
+    {
+     "w": "other",
+     "s": 51.429,
+     "e": 51.789
+    },
+    {
+     "w": "and",
+     "s": 51.789,
+     "e": 52.028
+    },
+    {
+     "w": "press",
+     "s": 52.028,
+     "e": 52.229
+    },
+    {
+     "w": "them",
+     "s": 52.229,
+     "e": 52.389
+    },
+    {
+     "w": "against",
+     "s": 52.389,
+     "e": 52.829
+    },
+    {
+     "w": "your",
+     "s": 52.829,
+     "e": 53.011
+    },
+    {
+     "w": "knee?",
+     "s": 53.011,
+     "e": 53.056
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "That's how close the nail marks were.",
+   "start": 53.281,
+   "end": 54.896,
+   "words": [
+    {
+     "w": "That's",
+     "s": 53.311,
+     "e": 53.551
+    },
+    {
+     "w": "how",
+     "s": 53.551,
+     "e": 53.671
+    },
+    {
+     "w": "close",
+     "s": 53.671,
+     "e": 54.031
+    },
+    {
+     "w": "the",
+     "s": 54.031,
+     "e": 54.151
+    },
+    {
+     "w": "nail",
+     "s": 54.151,
+     "e": 54.351
+    },
+    {
+     "w": "marks",
+     "s": 54.351,
+     "e": 54.631
+    },
+    {
+     "w": "were.",
+     "s": 54.631,
+     "e": 54.886
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Pip did it in the mud with three pebbles.",
+   "start": 55.116,
+   "end": 57.118,
+   "words": [
+    {
+     "w": "Pip",
+     "s": 55.146,
+     "e": 55.386
+    },
+    {
+     "w": "did",
+     "s": 55.386,
+     "e": 55.506
+    },
+    {
+     "w": "it",
+     "s": 55.506,
+     "e": 55.626
+    },
+    {
+     "w": "in",
+     "s": 55.626,
+     "e": 55.706
+    },
+    {
+     "w": "the",
+     "s": 55.706,
+     "e": 55.826
+    },
+    {
+     "w": "mud",
+     "s": 55.826,
+     "e": 56.106
+    },
+    {
+     "w": "with",
+     "s": 56.106,
+     "e": 56.346
+    },
+    {
+     "w": "three",
+     "s": 56.346,
+     "e": 56.626
+    },
+    {
+     "w": "pebbles.",
+     "s": 56.626,
+     "e": 57.108
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "section": 2,
+   "speaker": "PIP",
+   "style": null,
+   "text": "A picture we can carry,",
+   "start": 57.438,
+   "end": 58.712,
+   "words": [
+    {
+     "w": "A",
+     "s": 57.438,
+     "e": 57.558
+    },
+    {
+     "w": "picture",
+     "s": 57.571,
+     "e": 57.921
+    },
+    {
+     "w": "we",
+     "s": 57.933,
+     "e": 58.021
+    },
+    {
+     "w": "can",
+     "s": 58.033,
+     "e": 58.171
+    },
+    {
+     "w": "carry,",
+     "s": 58.183,
+     "e": 58.658
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "But when he picked them up they were just three pebbles again.",
+   "start": 59.032,
+   "end": 61.728,
+   "words": [
+    {
+     "w": "But",
+     "s": 59.062,
+     "e": 59.182
+    },
+    {
+     "w": "when",
+     "s": 59.182,
+     "e": 59.342
+    },
+    {
+     "w": "he",
+     "s": 59.342,
+     "e": 59.422
+    },
+    {
+     "w": "picked",
+     "s": 59.422,
+     "e": 59.662
+    },
+    {
+     "w": "them",
+     "s": 59.662,
+     "e": 59.822
+    },
+    {
+     "w": "up",
+     "s": 59.822,
+     "e": 60.142
+    },
+    {
+     "w": "they",
+     "s": 60.142,
+     "e": 60.342
+    },
+    {
+     "w": "were",
+     "s": 60.342,
+     "e": 60.502
+    },
+    {
+     "w": "just",
+     "s": 60.502,
+     "e": 60.702
+    },
+    {
+     "w": "three",
+     "s": 60.702,
+     "e": 61.022
+    },
+    {
+     "w": "pebbles",
+     "s": 61.022,
+     "e": 61.381
+    },
+    {
+     "w": "again.",
+     "s": 61.381,
+     "e": 61.718
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Tortoise had a better idea.",
+   "start": 61.948,
+   "end": 63.34,
+   "words": [
+    {
+     "w": "Tortoise",
+     "s": 61.978,
+     "e": 62.378
+    },
+    {
+     "w": "had",
+     "s": 62.378,
+     "e": 62.498
+    },
+    {
+     "w": "a",
+     "s": 62.498,
+     "e": 62.578
+    },
+    {
+     "w": "better",
+     "s": 62.578,
+     "e": 62.858
+    },
+    {
+     "w": "idea.",
+     "s": 62.858,
+     "e": 63.33
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "He pressed a dry leaf flat across the real print and rubbed it with the side of a soft twig.",
+   "start": 63.56,
+   "end": 68.205,
+   "words": [
+    {
+     "w": "He",
+     "s": 63.63,
+     "e": 63.71
+    },
+    {
+     "w": "pressed",
+     "s": 63.71,
+     "e": 64.03
+    },
+    {
+     "w": "a",
+     "s": 64.03,
+     "e": 64.07
+    },
+    {
+     "w": "dry",
+     "s": 64.07,
+     "e": 64.35
+    },
+    {
+     "w": "leaf",
+     "s": 64.35,
+     "e": 64.55
+    },
+    {
+     "w": "flat",
+     "s": 64.55,
+     "e": 64.95
+    },
+    {
+     "w": "across",
+     "s": 64.95,
+     "e": 65.31
+    },
+    {
+     "w": "the",
+     "s": 65.31,
+     "e": 65.43
+    },
+    {
+     "w": "real",
+     "s": 65.43,
+     "e": 65.71
+    },
+    {
+     "w": "print",
+     "s": 65.71,
+     "e": 66.15
+    },
+    {
+     "w": "and",
+     "s": 66.23,
+     "e": 66.429
+    },
+    {
+     "w": "rubbed",
+     "s": 66.429,
+     "e": 66.71
+    },
+    {
+     "w": "it",
+     "s": 66.71,
+     "e": 66.79
+    },
+    {
+     "w": "with",
+     "s": 66.79,
+     "e": 66.949
+    },
+    {
+     "w": "the",
+     "s": 66.949,
+     "e": 67.029
+    },
+    {
+     "w": "side",
+     "s": 67.029,
+     "e": 67.31
+    },
+    {
+     "w": "of",
+     "s": 67.31,
+     "e": 67.389
+    },
+    {
+     "w": "a",
+     "s": 67.389,
+     "e": 67.429
+    },
+    {
+     "w": "soft",
+     "s": 67.429,
+     "e": 67.79
+    },
+    {
+     "w": "twig.",
+     "s": 67.79,
+     "e": 68.195
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Three dark crescents appeared on the leaf.",
+   "start": 68.425,
+   "end": 70.775,
+   "words": [
+    {
+     "w": "Three",
+     "s": 68.455,
+     "e": 68.895
+    },
+    {
+     "w": "dark",
+     "s": 68.895,
+     "e": 69.175
+    },
+    {
+     "w": "crescents",
+     "s": 69.175,
+     "e": 69.695
+    },
+    {
+     "w": "appeared",
+     "s": 69.695,
+     "e": 70.135
+    },
+    {
+     "w": "on",
+     "s": 70.135,
+     "e": 70.215
+    },
+    {
+     "w": "the",
+     "s": 70.215,
+     "e": 70.375
+    },
+    {
+     "w": "leaf.",
+     "s": 70.375,
+     "e": 70.765
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Pip held it gently by its stem.",
+   "start": 70.995,
+   "end": 72.889,
+   "words": [
+    {
+     "w": "Pip",
+     "s": 71.025,
+     "e": 71.305
+    },
+    {
+     "w": "held",
+     "s": 71.305,
+     "e": 71.505
+    },
+    {
+     "w": "it",
+     "s": 71.505,
+     "e": 71.625
+    },
+    {
+     "w": "gently",
+     "s": 71.625,
+     "e": 72.065
+    },
+    {
+     "w": "by",
+     "s": 72.065,
+     "e": 72.265
+    },
+    {
+     "w": "its",
+     "s": 72.265,
+     "e": 72.385
+    },
+    {
+     "w": "stem.",
+     "s": 72.385,
+     "e": 72.879
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Out of a whole elephant, he now had one little piece of Mum to guide him.",
+   "start": 73.109,
+   "end": 76.816,
+   "words": [
+    {
+     "w": "Out",
+     "s": 73.139,
+     "e": 73.299
+    },
+    {
+     "w": "of",
+     "s": 73.299,
+     "e": 73.379
+    },
+    {
+     "w": "a",
+     "s": 73.379,
+     "e": 73.419
+    },
+    {
+     "w": "whole",
+     "s": 73.419,
+     "e": 73.659
+    },
+    {
+     "w": "elephant,",
+     "s": 73.659,
+     "e": 74.379
+    },
+    {
+     "w": "he",
+     "s": 74.419,
+     "e": 74.619
+    },
+    {
+     "w": "now",
+     "s": 74.619,
+     "e": 74.899
+    },
+    {
+     "w": "had",
+     "s": 74.899,
+     "e": 75.059
+    },
+    {
+     "w": "one",
+     "s": 75.059,
+     "e": 75.339
+    },
+    {
+     "w": "little",
+     "s": 75.339,
+     "e": 75.578
+    },
+    {
+     "w": "piece",
+     "s": 75.578,
+     "e": 75.859
+    },
+    {
+     "w": "of",
+     "s": 75.859,
+     "e": 75.978
+    },
+    {
+     "w": "Mum",
+     "s": 75.978,
+     "e": 76.219
+    },
+    {
+     "w": "to",
+     "s": 76.219,
+     "e": 76.339
+    },
+    {
+     "w": "guide",
+     "s": 76.339,
+     "e": 76.619
+    },
+    {
+     "w": "him.",
+     "s": 76.619,
+     "e": 76.806
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The thin marks had crescents beside them.",
+   "start": 77.916,
+   "end": 80.141,
+   "words": [
+    {
+     "w": "The",
+     "s": 77.946,
+     "e": 78.146
+    },
+    {
+     "w": "thin",
+     "s": 78.146,
+     "e": 78.386
+    },
+    {
+     "w": "marks",
+     "s": 78.386,
+     "e": 78.786
+    },
+    {
+     "w": "had",
+     "s": 78.786,
+     "e": 78.946
+    },
+    {
+     "w": "crescents",
+     "s": 78.946,
+     "e": 79.466
+    },
+    {
+     "w": "beside",
+     "s": 79.466,
+     "e": 79.866
+    },
+    {
+     "w": "them.",
+     "s": 79.866,
+     "e": 80.131
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Mum had been dragging something.",
+   "start": 80.361,
+   "end": 82.015,
+   "words": [
+    {
+     "w": "Mum",
+     "s": 80.391,
+     "e": 80.511
+    },
+    {
+     "w": "had",
+     "s": 80.511,
+     "e": 80.711
+    },
+    {
+     "w": "been",
+     "s": 80.711,
+     "e": 81.031
+    },
+    {
+     "w": "dragging",
+     "s": 81.031,
+     "e": 81.551
+    },
+    {
+     "w": "something.",
+     "s": 81.551,
+     "e": 82.005
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Pip followed them to a puddle so wide it held an upside-down sky.",
+   "start": 82.235,
+   "end": 86.086,
+   "words": [
+    {
+     "w": "Pip",
+     "s": 82.305,
+     "e": 82.465
+    },
+    {
+     "w": "followed",
+     "s": 82.465,
+     "e": 82.865
+    },
+    {
+     "w": "them",
+     "s": 82.865,
+     "e": 83.025
+    },
+    {
+     "w": "to",
+     "s": 83.025,
+     "e": 83.185
+    },
+    {
+     "w": "a",
+     "s": 83.185,
+     "e": 83.305
+    },
+    {
+     "w": "puddle",
+     "s": 83.305,
+     "e": 83.625
+    },
+    {
+     "w": "so",
+     "s": 83.625,
+     "e": 84.025
+    },
+    {
+     "w": "wide",
+     "s": 84.025,
+     "e": 84.425
+    },
+    {
+     "w": "it",
+     "s": 84.425,
+     "e": 84.544
+    },
+    {
+     "w": "held",
+     "s": 84.544,
+     "e": 84.785
+    },
+    {
+     "w": "an",
+     "s": 84.785,
+     "e": 84.905
+    },
+    {
+     "w": "upside-down",
+     "s": 84.905,
+     "e": 85.584
+    },
+    {
+     "w": "sky.",
+     "s": 85.584,
+     "e": 86.076
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "On this side, mud.",
+   "start": 86.306,
+   "end": 87.933,
+   "words": [
+    {
+     "w": "On",
+     "s": 86.336,
+     "e": 86.576
+    },
+    {
+     "w": "this",
+     "s": 86.576,
+     "e": 86.736
+    },
+    {
+     "w": "side,",
+     "s": 86.736,
+     "e": 87.376
+    },
+    {
+     "w": "mud.",
+     "s": 87.416,
+     "e": 87.923
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "On the other side, dry stones.",
+   "start": 88.153,
+   "end": 90.177,
+   "words": [
+    {
+     "w": "On",
+     "s": 88.183,
+     "e": 88.303
+    },
+    {
+     "w": "the",
+     "s": 88.303,
+     "e": 88.423
+    },
+    {
+     "w": "other",
+     "s": 88.423,
+     "e": 88.663
+    },
+    {
+     "w": "side,",
+     "s": 88.663,
+     "e": 89.143
+    },
+    {
+     "w": "dry",
+     "s": 89.223,
+     "e": 89.543
+    },
+    {
+     "w": "stones.",
+     "s": 89.543,
+     "e": 90.167
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "section": 3,
+   "speaker": "TORTOISE",
+   "style": null,
+   "text": "You've run out of footprints,",
+   "start": 90.497,
+   "end": 91.854,
+   "words": [
+    {
+     "w": "You've",
+     "s": 90.497,
+     "e": 90.745
+    },
+    {
+     "w": "run",
+     "s": 90.757,
+     "e": 90.92
+    },
+    {
+     "w": "out",
+     "s": 90.932,
+     "e": 91.045
+    },
+    {
+     "w": "of",
+     "s": 91.057,
+     "e": 91.12
+    },
+    {
+     "w": "footprints,",
+     "s": 91.132,
+     "e": 91.82
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Pip sniffed.",
+   "start": 92.174,
+   "end": 92.963,
+   "words": [
+    {
+     "w": "Pip",
+     "s": 92.244,
+     "e": 92.444
+    },
+    {
+     "w": "sniffed.",
+     "s": 92.444,
+     "e": 92.953
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "A crushed mint leaf floated past.",
+   "start": 93.183,
+   "end": 95.178,
+   "words": [
+    {
+     "w": "A",
+     "s": 93.213,
+     "e": 93.333
+    },
+    {
+     "w": "crushed",
+     "s": 93.333,
+     "e": 93.733
+    },
+    {
+     "w": "mint",
+     "s": 93.733,
+     "e": 94.053
+    },
+    {
+     "w": "leaf",
+     "s": 94.053,
+     "e": 94.213
+    },
+    {
+     "w": "floated",
+     "s": 94.213,
+     "e": 94.653
+    },
+    {
+     "w": "past.",
+     "s": 94.653,
+     "e": 95.168
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Mum always stopped to scratch her ankle in the mint.",
+   "start": 95.398,
+   "end": 98.122,
+   "words": [
+    {
+     "w": "Mum",
+     "s": 95.428,
+     "e": 95.548
+    },
+    {
+     "w": "always",
+     "s": 95.548,
+     "e": 96.188
+    },
+    {
+     "w": "stopped",
+     "s": 96.188,
+     "e": 96.668
+    },
+    {
+     "w": "to",
+     "s": 96.668,
+     "e": 96.748
+    },
+    {
+     "w": "scratch",
+     "s": 96.748,
+     "e": 97.108
+    },
+    {
+     "w": "her",
+     "s": 97.108,
+     "e": 97.228
+    },
+    {
+     "w": "ankle",
+     "s": 97.228,
+     "e": 97.588
+    },
+    {
+     "w": "in",
+     "s": 97.588,
+     "e": 97.668
+    },
+    {
+     "w": "the",
+     "s": 97.668,
+     "e": 97.787
+    },
+    {
+     "w": "mint.",
+     "s": 97.787,
+     "e": 98.112
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The mint grew downstream, beside the crossing.",
+   "start": 98.342,
+   "end": 101.033,
+   "words": [
+    {
+     "w": "The",
+     "s": 98.372,
+     "e": 98.532
+    },
+    {
+     "w": "mint",
+     "s": 98.532,
+     "e": 98.812
+    },
+    {
+     "w": "grew",
+     "s": 98.812,
+     "e": 99.052
+    },
+    {
+     "w": "downstream,",
+     "s": 99.052,
+     "e": 100.012
+    },
+    {
+     "w": "beside",
+     "s": 100.092,
+     "e": 100.412
+    },
+    {
+     "w": "the",
+     "s": 100.412,
+     "e": 100.532
+    },
+    {
+     "w": "crossing.",
+     "s": 100.532,
+     "e": 101.023
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "A breeze blew the leaf in his trunk against his cheek.",
+   "start": 101.253,
+   "end": 104.039,
+   "words": [
+    {
+     "w": "A",
+     "s": 101.283,
+     "e": 101.403
+    },
+    {
+     "w": "breeze",
+     "s": 101.403,
+     "e": 101.883
+    },
+    {
+     "w": "blew",
+     "s": 101.883,
+     "e": 102.123
+    },
+    {
+     "w": "the",
+     "s": 102.123,
+     "e": 102.283
+    },
+    {
+     "w": "leaf",
+     "s": 102.283,
+     "e": 102.563
+    },
+    {
+     "w": "in",
+     "s": 102.563,
+     "e": 102.643
+    },
+    {
+     "w": "his",
+     "s": 102.643,
+     "e": 102.803
+    },
+    {
+     "w": "trunk",
+     "s": 102.803,
+     "e": 103.163
+    },
+    {
+     "w": "against",
+     "s": 103.163,
+     "e": 103.483
+    },
+    {
+     "w": "his",
+     "s": 103.483,
+     "e": 103.602
+    },
+    {
+     "w": "cheek.",
+     "s": 103.602,
+     "e": 104.029
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "For a moment both mint patches on the far bank looked alike.",
+   "start": 104.259,
+   "end": 107.714,
+   "words": [
+    {
+     "w": "For",
+     "s": 104.289,
+     "e": 104.489
+    },
+    {
+     "w": "a",
+     "s": 104.489,
+     "e": 104.529
+    },
+    {
+     "w": "moment",
+     "s": 104.529,
+     "e": 105.009
+    },
+    {
+     "w": "both",
+     "s": 105.049,
+     "e": 105.369
+    },
+    {
+     "w": "mint",
+     "s": 105.369,
+     "e": 105.649
+    },
+    {
+     "w": "patches",
+     "s": 105.649,
+     "e": 106.049
+    },
+    {
+     "w": "on",
+     "s": 106.049,
+     "e": 106.169
+    },
+    {
+     "w": "the",
+     "s": 106.169,
+     "e": 106.288
+    },
+    {
+     "w": "far",
+     "s": 106.288,
+     "e": 106.568
+    },
+    {
+     "w": "bank",
+     "s": 106.568,
+     "e": 106.929
+    },
+    {
+     "w": "looked",
+     "s": 106.929,
+     "e": 107.168
+    },
+    {
+     "w": "alike.",
+     "s": 107.168,
+     "e": 107.704
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "One had tall, straight stems.",
+   "start": 107.934,
+   "end": 110.063,
+   "words": [
+    {
+     "w": "One",
+     "s": 107.964,
+     "e": 108.244
+    },
+    {
+     "w": "had",
+     "s": 108.244,
+     "e": 108.484
+    },
+    {
+     "w": "tall,",
+     "s": 108.484,
+     "e": 108.964
+    },
+    {
+     "w": "straight",
+     "s": 108.964,
+     "e": 109.444
+    },
+    {
+     "w": "stems.",
+     "s": 109.444,
+     "e": 110.053
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The other looked as though somebody had combed a path through it.",
+   "start": 110.283,
+   "end": 113.1,
+   "words": [
+    {
+     "w": "The",
+     "s": 110.313,
+     "e": 110.433
+    },
+    {
+     "w": "other",
+     "s": 110.433,
+     "e": 110.673
+    },
+    {
+     "w": "looked",
+     "s": 110.673,
+     "e": 110.913
+    },
+    {
+     "w": "as",
+     "s": 110.913,
+     "e": 111.033
+    },
+    {
+     "w": "though",
+     "s": 111.033,
+     "e": 111.313
+    },
+    {
+     "w": "somebody",
+     "s": 111.313,
+     "e": 111.673
+    },
+    {
+     "w": "had",
+     "s": 111.673,
+     "e": 111.833
+    },
+    {
+     "w": "combed",
+     "s": 111.833,
+     "e": 112.193
+    },
+    {
+     "w": "a",
+     "s": 112.193,
+     "e": 112.233
+    },
+    {
+     "w": "path",
+     "s": 112.233,
+     "e": 112.632
+    },
+    {
+     "w": "through",
+     "s": 112.632,
+     "e": 112.953
+    },
+    {
+     "w": "it.",
+     "s": 112.953,
+     "e": 113.09
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Pip held up his picture.",
+   "start": 113.32,
+   "end": 114.551,
+   "words": [
+    {
+     "w": "Pip",
+     "s": 113.39,
+     "e": 113.59
+    },
+    {
+     "w": "held",
+     "s": 113.59,
+     "e": 113.79
+    },
+    {
+     "w": "up",
+     "s": 113.79,
+     "e": 113.91
+    },
+    {
+     "w": "his",
+     "s": 113.91,
+     "e": 114.07
+    },
+    {
+     "w": "picture.",
+     "s": 114.07,
+     "e": 114.541
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Beside the bent mint were three crescents pressed into a strip of clay.",
+   "start": 114.771,
+   "end": 118.434,
+   "words": [
+    {
+     "w": "Beside",
+     "s": 114.801,
+     "e": 115.161
+    },
+    {
+     "w": "the",
+     "s": 115.161,
+     "e": 115.281
+    },
+    {
+     "w": "bent",
+     "s": 115.281,
+     "e": 115.521
+    },
+    {
+     "w": "mint",
+     "s": 115.521,
+     "e": 115.841
+    },
+    {
+     "w": "were",
+     "s": 115.881,
+     "e": 116.081
+    },
+    {
+     "w": "three",
+     "s": 116.081,
+     "e": 116.361
+    },
+    {
+     "w": "crescents",
+     "s": 116.361,
+     "e": 116.881
+    },
+    {
+     "w": "pressed",
+     "s": 116.881,
+     "e": 117.281
+    },
+    {
+     "w": "into",
+     "s": 117.281,
+     "e": 117.521
+    },
+    {
+     "w": "a",
+     "s": 117.521,
+     "e": 117.56
+    },
+    {
+     "w": "strip",
+     "s": 117.56,
+     "e": 117.881
+    },
+    {
+     "w": "of",
+     "s": 117.881,
+     "e": 118.001
+    },
+    {
+     "w": "clay.",
+     "s": 118.001,
+     "e": 118.424
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Tortoise could have crossed straight through the puddle, but Pip went round the shallow edge where his feet could feel the ground.",
+   "start": 118.654,
+   "end": 123.96,
+   "words": [
+    {
+     "w": "Tortoise",
+     "s": 118.684,
+     "e": 119.084
+    },
+    {
+     "w": "could",
+     "s": 119.084,
+     "e": 119.244
+    },
+    {
+     "w": "have",
+     "s": 119.244,
+     "e": 119.404
+    },
+    {
+     "w": "crossed",
+     "s": 119.404,
+     "e": 119.644
+    },
+    {
+     "w": "straight",
+     "s": 119.644,
+     "e": 120.084
+    },
+    {
+     "w": "through",
+     "s": 120.084,
+     "e": 120.404
+    },
+    {
+     "w": "the",
+     "s": 120.404,
+     "e": 120.484
+    },
+    {
+     "w": "puddle,",
+     "s": 120.484,
+     "e": 120.724
+    },
+    {
+     "w": "but",
+     "s": 120.764,
+     "e": 121.043
+    },
+    {
+     "w": "Pip",
+     "s": 121.043,
+     "e": 121.284
+    },
+    {
+     "w": "went",
+     "s": 121.284,
+     "e": 121.443
+    },
+    {
+     "w": "round",
+     "s": 121.443,
+     "e": 121.724
+    },
+    {
+     "w": "the",
+     "s": 121.724,
+     "e": 121.844
+    },
+    {
+     "w": "shallow",
+     "s": 121.844,
+     "e": 122.204
+    },
+    {
+     "w": "edge",
+     "s": 122.204,
+     "e": 122.404
+    },
+    {
+     "w": "where",
+     "s": 122.404,
+     "e": 122.603
+    },
+    {
+     "w": "his",
+     "s": 122.603,
+     "e": 122.724
+    },
+    {
+     "w": "feet",
+     "s": 122.724,
+     "e": 122.924
+    },
+    {
+     "w": "could",
+     "s": 122.924,
+     "e": 123.124
+    },
+    {
+     "w": "feel",
+     "s": 123.124,
+     "e": 123.364
+    },
+    {
+     "w": "the",
+     "s": 123.364,
+     "e": 123.484
+    },
+    {
+     "w": "ground.",
+     "s": 123.484,
+     "e": 123.95
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The two met beside the clay.",
+   "start": 124.18,
+   "end": 125.85,
+   "words": [
+    {
+     "w": "The",
+     "s": 124.21,
+     "e": 124.37
+    },
+    {
+     "w": "two",
+     "s": 124.37,
+     "e": 124.61
+    },
+    {
+     "w": "met",
+     "s": 124.61,
+     "e": 124.97
+    },
+    {
+     "w": "beside",
+     "s": 124.97,
+     "e": 125.29
+    },
+    {
+     "w": "the",
+     "s": 125.29,
+     "e": 125.41
+    },
+    {
+     "w": "clay.",
+     "s": 125.41,
+     "e": 125.84
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "This time they heard one trumpet note.",
+   "start": 126.07,
+   "end": 128.102,
+   "words": [
+    {
+     "w": "This",
+     "s": 126.1,
+     "e": 126.34
+    },
+    {
+     "w": "time",
+     "s": 126.34,
+     "e": 126.66
+    },
+    {
+     "w": "they",
+     "s": 126.66,
+     "e": 126.78
+    },
+    {
+     "w": "heard",
+     "s": 126.78,
+     "e": 127.02
+    },
+    {
+     "w": "one",
+     "s": 127.02,
+     "e": 127.3
+    },
+    {
+     "w": "trumpet",
+     "s": 127.3,
+     "e": 127.74
+    },
+    {
+     "w": "note.",
+     "s": 127.74,
+     "e": 128.092
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Mum had started the second and stopped halfway through.",
+   "start": 128.322,
+   "end": 130.918,
+   "words": [
+    {
+     "w": "Mum",
+     "s": 128.352,
+     "e": 128.552
+    },
+    {
+     "w": "had",
+     "s": 128.552,
+     "e": 128.672
+    },
+    {
+     "w": "started",
+     "s": 128.672,
+     "e": 128.992
+    },
+    {
+     "w": "the",
+     "s": 128.992,
+     "e": 129.152
+    },
+    {
+     "w": "second",
+     "s": 129.152,
+     "e": 129.552
+    },
+    {
+     "w": "and",
+     "s": 129.552,
+     "e": 129.672
+    },
+    {
+     "w": "stopped",
+     "s": 129.672,
+     "e": 130.112
+    },
+    {
+     "w": "halfway",
+     "s": 130.112,
+     "e": 130.512
+    },
+    {
+     "w": "through.",
+     "s": 130.512,
+     "e": 130.908
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Behind the mint, Mum stood quite still.",
+   "start": 132.018,
+   "end": 134.574,
+   "words": [
+    {
+     "w": "Behind",
+     "s": 132.048,
+     "e": 132.408
+    },
+    {
+     "w": "the",
+     "s": 132.408,
+     "e": 132.528
+    },
+    {
+     "w": "mint,",
+     "s": 132.528,
+     "e": 132.928
+    },
+    {
+     "w": "Mum",
+     "s": 133.128,
+     "e": 133.448
+    },
+    {
+     "w": "stood",
+     "s": 133.448,
+     "e": 133.768
+    },
+    {
+     "w": "quite",
+     "s": 133.768,
+     "e": 134.128
+    },
+    {
+     "w": "still.",
+     "s": 134.128,
+     "e": 134.564
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "A long branch lay across her back.",
+   "start": 134.794,
+   "end": 136.633,
+   "words": [
+    {
+     "w": "A",
+     "s": 134.824,
+     "e": 134.944
+    },
+    {
+     "w": "long",
+     "s": 134.944,
+     "e": 135.224
+    },
+    {
+     "w": "branch",
+     "s": 135.224,
+     "e": 135.624
+    },
+    {
+     "w": "lay",
+     "s": 135.624,
+     "e": 135.784
+    },
+    {
+     "w": "across",
+     "s": 135.784,
+     "e": 136.104
+    },
+    {
+     "w": "her",
+     "s": 136.104,
+     "e": 136.264
+    },
+    {
+     "w": "back.",
+     "s": 136.264,
+     "e": 136.623
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "At its far end, three ducklings clung to a nest above the water.",
+   "start": 136.853,
+   "end": 140.533,
+   "words": [
+    {
+     "w": "At",
+     "s": 136.883,
+     "e": 137.003
+    },
+    {
+     "w": "its",
+     "s": 137.003,
+     "e": 137.203
+    },
+    {
+     "w": "far",
+     "s": 137.203,
+     "e": 137.483
+    },
+    {
+     "w": "end,",
+     "s": 137.483,
+     "e": 137.923
+    },
+    {
+     "w": "three",
+     "s": 137.963,
+     "e": 138.283
+    },
+    {
+     "w": "ducklings",
+     "s": 138.283,
+     "e": 138.803
+    },
+    {
+     "w": "clung",
+     "s": 138.803,
+     "e": 139.123
+    },
+    {
+     "w": "to",
+     "s": 139.123,
+     "e": 139.282
+    },
+    {
+     "w": "a",
+     "s": 139.282,
+     "e": 139.363
+    },
+    {
+     "w": "nest",
+     "s": 139.363,
+     "e": 139.722
+    },
+    {
+     "w": "above",
+     "s": 139.722,
+     "e": 139.963
+    },
+    {
+     "w": "the",
+     "s": 139.963,
+     "e": 140.083
+    },
+    {
+     "w": "water.",
+     "s": 140.083,
+     "e": 140.523
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "section": 4,
+   "speaker": "MUM",
+   "style": null,
+   "text": "If I move, their house tips,",
+   "start": 140.853,
+   "end": 142.625,
+   "words": [
+    {
+     "w": "If",
+     "s": 140.853,
+     "e": 140.991
+    },
+    {
+     "w": "I",
+     "s": 141.003,
+     "e": 141.091
+    },
+    {
+     "w": "move,",
+     "s": 141.103,
+     "e": 141.491
+    },
+    {
+     "w": "their",
+     "s": 141.666,
+     "e": 141.816
+    },
+    {
+     "w": "house",
+     "s": 141.828,
+     "e": 142.091
+    },
+    {
+     "w": "tips,",
+     "s": 142.103,
+     "e": 142.603
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "section": 4,
+   "speaker": "MUM",
+   "style": null,
+   "text": "Can you find something to hold this end?",
+   "start": 142.845,
+   "end": 144.524,
+   "words": [
+    {
+     "w": "Can",
+     "s": 142.845,
+     "e": 142.98
+    },
+    {
+     "w": "you",
+     "s": 142.992,
+     "e": 143.08
+    },
+    {
+     "w": "find",
+     "s": 143.092,
+     "e": 143.33
+    },
+    {
+     "w": "something",
+     "s": 143.342,
+     "e": 143.63
+    },
+    {
+     "w": "to",
+     "s": 143.642,
+     "e": 143.717
+    },
+    {
+     "w": "hold",
+     "s": 143.73,
+     "e": 143.942
+    },
+    {
+     "w": "this",
+     "s": 143.955,
+     "e": 144.155
+    },
+    {
+     "w": "end?",
+     "s": 144.167,
+     "e": 144.514
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Pip pushed with his forehead.",
+   "start": 144.844,
+   "end": 146.23,
+   "words": [
+    {
+     "w": "Pip",
+     "s": 144.914,
+     "e": 145.074
+    },
+    {
+     "w": "pushed",
+     "s": 145.074,
+     "e": 145.434
+    },
+    {
+     "w": "with",
+     "s": 145.434,
+     "e": 145.594
+    },
+    {
+     "w": "his",
+     "s": 145.594,
+     "e": 145.714
+    },
+    {
+     "w": "forehead.",
+     "s": 145.714,
+     "e": 146.22
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Too heavy.",
+   "start": 146.45,
+   "end": 147.034,
+   "words": [
+    {
+     "w": "Too",
+     "s": 146.48,
+     "e": 146.68
+    },
+    {
+     "w": "heavy.",
+     "s": 146.68,
+     "e": 147.024
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "He fetched the cooking pot.",
+   "start": 147.254,
+   "end": 148.544,
+   "words": [
+    {
+     "w": "He",
+     "s": 147.284,
+     "e": 147.404
+    },
+    {
+     "w": "fetched",
+     "s": 147.404,
+     "e": 147.724
+    },
+    {
+     "w": "the",
+     "s": 147.724,
+     "e": 147.844
+    },
+    {
+     "w": "cooking",
+     "s": 147.844,
+     "e": 148.164
+    },
+    {
+     "w": "pot.",
+     "s": 148.164,
+     "e": 148.534
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Too round.",
+   "start": 148.764,
+   "end": 149.446,
+   "words": [
+    {
+     "w": "Too",
+     "s": 148.794,
+     "e": 149.034
+    },
+    {
+     "w": "round.",
+     "s": 149.034,
+     "e": 149.436
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "It rolled straight back to the cook.",
+   "start": 149.666,
+   "end": 151.357,
+   "words": [
+    {
+     "w": "It",
+     "s": 149.696,
+     "e": 149.856
+    },
+    {
+     "w": "rolled",
+     "s": 149.856,
+     "e": 150.136
+    },
+    {
+     "w": "straight",
+     "s": 150.136,
+     "e": 150.616
+    },
+    {
+     "w": "back",
+     "s": 150.616,
+     "e": 150.776
+    },
+    {
+     "w": "to",
+     "s": 150.776,
+     "e": 150.896
+    },
+    {
+     "w": "the",
+     "s": 150.896,
+     "e": 151.016
+    },
+    {
+     "w": "cook.",
+     "s": 151.016,
+     "e": 151.347
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Plonk!",
+   "start": 151.577,
+   "end": 152.141,
+   "words": [
+    {
+     "w": "Plonk!",
+     "s": 151.647,
+     "e": 152.131
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Tortoise looked at the fork in a fallen branch.",
+   "start": 152.361,
+   "end": 154.744,
+   "words": [
+    {
+     "w": "Tortoise",
+     "s": 152.391,
+     "e": 152.751
+    },
+    {
+     "w": "looked",
+     "s": 152.751,
+     "e": 152.991
+    },
+    {
+     "w": "at",
+     "s": 152.991,
+     "e": 153.071
+    },
+    {
+     "w": "the",
+     "s": 153.071,
+     "e": 153.231
+    },
+    {
+     "w": "fork",
+     "s": 153.231,
+     "e": 153.551
+    },
+    {
+     "w": "in",
+     "s": 153.551,
+     "e": 153.671
+    },
+    {
+     "w": "a",
+     "s": 153.671,
+     "e": 153.751
+    },
+    {
+     "w": "fallen",
+     "s": 153.751,
+     "e": 154.151
+    },
+    {
+     "w": "branch.",
+     "s": 154.151,
+     "e": 154.734
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "section": 4,
+   "speaker": "TORTOISE",
+   "style": null,
+   "text": "That looks like two arms.",
+   "start": 155.064,
+   "end": 156.556,
+   "words": [
+    {
+     "w": "That",
+     "s": 155.064,
+     "e": 155.347
+    },
+    {
+     "w": "looks",
+     "s": 155.359,
+     "e": 155.522
+    },
+    {
+     "w": "like",
+     "s": 155.534,
+     "e": 155.759
+    },
+    {
+     "w": "two",
+     "s": 155.772,
+     "e": 155.972
+    },
+    {
+     "w": "arms.",
+     "s": 155.984,
+     "e": 156.522
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "section": 4,
+   "speaker": "PIP",
+   "style": null,
+   "text": "Does your back hurt?",
+   "start": 156.876,
+   "end": 157.902,
+   "words": [
+    {
+     "w": "Does",
+     "s": 156.876,
+     "e": 157.052
+    },
+    {
+     "w": "your",
+     "s": 157.065,
+     "e": 157.19
+    },
+    {
+     "w": "back",
+     "s": 157.202,
+     "e": 157.465
+    },
+    {
+     "w": "hurt?",
+     "s": 157.477,
+     "e": 157.892
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "section": 4,
+   "speaker": "MUM",
+   "style": null,
+   "text": "It's tired,",
+   "start": 158.222,
+   "end": 159.002,
+   "words": [
+    {
+     "w": "It's",
+     "s": 158.222,
+     "e": 158.415
+    },
+    {
+     "w": "tired,",
+     "s": 158.427,
+     "e": 158.977
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "section": 4,
+   "speaker": "MUM",
+   "style": null,
+   "text": "And if I take all the weight off it at once, the thick end will rise.",
+   "start": 159.222,
+   "end": 162.661,
+   "words": [
+    {
+     "w": "And",
+     "s": 159.222,
+     "e": 159.36
+    },
+    {
+     "w": "if",
+     "s": 159.372,
+     "e": 159.472
+    },
+    {
+     "w": "I",
+     "s": 159.485,
+     "e": 159.572
+    },
+    {
+     "w": "take",
+     "s": 159.585,
+     "e": 159.86
+    },
+    {
+     "w": "all",
+     "s": 159.872,
+     "e": 160.01
+    },
+    {
+     "w": "the",
+     "s": 160.022,
+     "e": 160.122
+    },
+    {
+     "w": "weight",
+     "s": 160.135,
+     "e": 160.36
+    },
+    {
+     "w": "off",
+     "s": 160.372,
+     "e": 160.535
+    },
+    {
+     "w": "it",
+     "s": 160.547,
+     "e": 160.635
+    },
+    {
+     "w": "at",
+     "s": 160.647,
+     "e": 160.76
+    },
+    {
+     "w": "once,",
+     "s": 160.772,
+     "e": 161.222
+    },
+    {
+     "w": "the",
+     "s": 161.347,
+     "e": 161.447
+    },
+    {
+     "w": "thick",
+     "s": 161.46,
+     "e": 161.722
+    },
+    {
+     "w": "end",
+     "s": 161.735,
+     "e": 161.91
+    },
+    {
+     "w": "will",
+     "s": 161.922,
+     "e": 162.06
+    },
+    {
+     "w": "rise.",
+     "s": 162.072,
+     "e": 162.647
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "She showed him by lifting her trunk a whisker.",
+   "start": 162.981,
+   "end": 165.034,
+   "words": [
+    {
+     "w": "She",
+     "s": 163.011,
+     "e": 163.211
+    },
+    {
+     "w": "showed",
+     "s": 163.211,
+     "e": 163.531
+    },
+    {
+     "w": "him",
+     "s": 163.531,
+     "e": 163.651
+    },
+    {
+     "w": "by",
+     "s": 163.651,
+     "e": 163.731
+    },
+    {
+     "w": "lifting",
+     "s": 163.731,
+     "e": 164.091
+    },
+    {
+     "w": "her",
+     "s": 164.091,
+     "e": 164.211
+    },
+    {
+     "w": "trunk",
+     "s": 164.211,
+     "e": 164.531
+    },
+    {
+     "w": "a",
+     "s": 164.531,
+     "e": 164.571
+    },
+    {
+     "w": "whisker.",
+     "s": 164.571,
+     "e": 165.024
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "At the other end the ducklings rose a whisker too.",
+   "start": 165.254,
+   "end": 167.973,
+   "words": [
+    {
+     "w": "At",
+     "s": 165.324,
+     "e": 165.404
+    },
+    {
+     "w": "the",
+     "s": 165.404,
+     "e": 165.564
+    },
+    {
+     "w": "other",
+     "s": 165.564,
+     "e": 165.804
+    },
+    {
+     "w": "end",
+     "s": 165.804,
+     "e": 166.084
+    },
+    {
+     "w": "the",
+     "s": 166.204,
+     "e": 166.404
+    },
+    {
+     "w": "ducklings",
+     "s": 166.404,
+     "e": 166.884
+    },
+    {
+     "w": "rose",
+     "s": 166.884,
+     "e": 167.124
+    },
+    {
+     "w": "a",
+     "s": 167.124,
+     "e": 167.204
+    },
+    {
+     "w": "whisker",
+     "s": 167.204,
+     "e": 167.603
+    },
+    {
+     "w": "too.",
+     "s": 167.603,
+     "e": 167.963
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Pip thought of the time he'd sat on one end of a log and sent Tortoise sailing into soft grass.",
+   "start": 168.193,
+   "end": 173.31,
+   "words": [
+    {
+     "w": "Pip",
+     "s": 168.223,
+     "e": 168.463
+    },
+    {
+     "w": "thought",
+     "s": 168.463,
+     "e": 169.063
+    },
+    {
+     "w": "of",
+     "s": 169.063,
+     "e": 169.143
+    },
+    {
+     "w": "the",
+     "s": 169.143,
+     "e": 169.383
+    },
+    {
+     "w": "time",
+     "s": 169.383,
+     "e": 169.503
+    },
+    {
+     "w": "he'd",
+     "s": 169.503,
+     "e": 169.703
+    },
+    {
+     "w": "sat",
+     "s": 169.703,
+     "e": 169.783
+    },
+    {
+     "w": "on",
+     "s": 169.783,
+     "e": 169.863
+    },
+    {
+     "w": "one",
+     "s": 169.863,
+     "e": 170.023
+    },
+    {
+     "w": "end",
+     "s": 170.023,
+     "e": 170.183
+    },
+    {
+     "w": "of",
+     "s": 170.183,
+     "e": 170.303
+    },
+    {
+     "w": "a",
+     "s": 170.303,
+     "e": 170.343
+    },
+    {
+     "w": "log",
+     "s": 170.343,
+     "e": 170.863
+    },
+    {
+     "w": "and",
+     "s": 170.863,
+     "e": 171.062
+    },
+    {
+     "w": "sent",
+     "s": 171.062,
+     "e": 171.263
+    },
+    {
+     "w": "Tortoise",
+     "s": 171.263,
+     "e": 171.703
+    },
+    {
+     "w": "sailing",
+     "s": 171.703,
+     "e": 172.142
+    },
+    {
+     "w": "into",
+     "s": 172.142,
+     "e": 172.303
+    },
+    {
+     "w": "soft",
+     "s": 172.303,
+     "e": 172.703
+    },
+    {
+     "w": "grass.",
+     "s": 172.703,
+     "e": 173.3
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "On that day Tortoise had enjoyed the ride.",
+   "start": 173.53,
+   "end": 175.663,
+   "words": [
+    {
+     "w": "On",
+     "s": 173.56,
+     "e": 173.76
+    },
+    {
+     "w": "that",
+     "s": 173.76,
+     "e": 173.92
+    },
+    {
+     "w": "day",
+     "s": 173.92,
+     "e": 174.28
+    },
+    {
+     "w": "Tortoise",
+     "s": 174.28,
+     "e": 174.68
+    },
+    {
+     "w": "had",
+     "s": 174.68,
+     "e": 174.8
+    },
+    {
+     "w": "enjoyed",
+     "s": 174.8,
+     "e": 175.16
+    },
+    {
+     "w": "the",
+     "s": 175.16,
+     "e": 175.28
+    },
+    {
+     "w": "ride.",
+     "s": 175.28,
+     "e": 175.653
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "These passengers had short wings, soft feet and absolutely no tickets.",
+   "start": 175.883,
+   "end": 180.359,
+   "words": [
+    {
+     "w": "These",
+     "s": 175.913,
+     "e": 176.113
+    },
+    {
+     "w": "passengers",
+     "s": 176.113,
+     "e": 176.593
+    },
+    {
+     "w": "had",
+     "s": 176.593,
+     "e": 176.753
+    },
+    {
+     "w": "short",
+     "s": 176.753,
+     "e": 177.033
+    },
+    {
+     "w": "wings,",
+     "s": 177.033,
+     "e": 177.633
+    },
+    {
+     "w": "soft",
+     "s": 177.673,
+     "e": 178.073
+    },
+    {
+     "w": "feet",
+     "s": 178.073,
+     "e": 178.393
+    },
+    {
+     "w": "and",
+     "s": 178.393,
+     "e": 178.593
+    },
+    {
+     "w": "absolutely",
+     "s": 178.712,
+     "e": 179.633
+    },
+    {
+     "w": "no",
+     "s": 179.633,
+     "e": 179.832
+    },
+    {
+     "w": "tickets.",
+     "s": 179.832,
+     "e": 180.349
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Pip set the fork beside Mum, with both of its arms under the thick part of the branch.",
+   "start": 180.579,
+   "end": 184.913,
+   "words": [
+    {
+     "w": "Pip",
+     "s": 180.649,
+     "e": 180.809
+    },
+    {
+     "w": "set",
+     "s": 180.809,
+     "e": 181.009
+    },
+    {
+     "w": "the",
+     "s": 181.009,
+     "e": 181.169
+    },
+    {
+     "w": "fork",
+     "s": 181.169,
+     "e": 181.409
+    },
+    {
+     "w": "beside",
+     "s": 181.409,
+     "e": 181.849
+    },
+    {
+     "w": "Mum,",
+     "s": 181.849,
+     "e": 182.329
+    },
+    {
+     "w": "with",
+     "s": 182.409,
+     "e": 182.649
+    },
+    {
+     "w": "both",
+     "s": 182.649,
+     "e": 182.888
+    },
+    {
+     "w": "of",
+     "s": 182.888,
+     "e": 182.968
+    },
+    {
+     "w": "its",
+     "s": 182.968,
+     "e": 183.129
+    },
+    {
+     "w": "arms",
+     "s": 183.129,
+     "e": 183.408
+    },
+    {
+     "w": "under",
+     "s": 183.408,
+     "e": 183.609
+    },
+    {
+     "w": "the",
+     "s": 183.609,
+     "e": 183.809
+    },
+    {
+     "w": "thick",
+     "s": 183.809,
+     "e": 184.048
+    },
+    {
+     "w": "part",
+     "s": 184.048,
+     "e": 184.249
+    },
+    {
+     "w": "of",
+     "s": 184.249,
+     "e": 184.329
+    },
+    {
+     "w": "the",
+     "s": 184.329,
+     "e": 184.408
+    },
+    {
+     "w": "branch.",
+     "s": 184.408,
+     "e": 184.903
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Pip slid the fork beneath the branch.",
+   "start": 186.013,
+   "end": 187.919,
+   "words": [
+    {
+     "w": "Pip",
+     "s": 186.043,
+     "e": 186.283
+    },
+    {
+     "w": "slid",
+     "s": 186.283,
+     "e": 186.563
+    },
+    {
+     "w": "the",
+     "s": 186.563,
+     "e": 186.683
+    },
+    {
+     "w": "fork",
+     "s": 186.683,
+     "e": 187.003
+    },
+    {
+     "w": "beneath",
+     "s": 187.003,
+     "e": 187.323
+    },
+    {
+     "w": "the",
+     "s": 187.323,
+     "e": 187.443
+    },
+    {
+     "w": "branch.",
+     "s": 187.443,
+     "e": 187.909
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Mum eased one shoulder down.",
+   "start": 188.139,
+   "end": 189.724,
+   "words": [
+    {
+     "w": "Mum",
+     "s": 188.169,
+     "e": 188.289
+    },
+    {
+     "w": "eased",
+     "s": 188.289,
+     "e": 188.809
+    },
+    {
+     "w": "one",
+     "s": 188.809,
+     "e": 189.009
+    },
+    {
+     "w": "shoulder",
+     "s": 189.009,
+     "e": 189.329
+    },
+    {
+     "w": "down.",
+     "s": 189.329,
+     "e": 189.714
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The nest wobbled.",
+   "start": 189.944,
+   "end": 190.949,
+   "words": [
+    {
+     "w": "The",
+     "s": 189.974,
+     "e": 190.134
+    },
+    {
+     "w": "nest",
+     "s": 190.134,
+     "e": 190.414
+    },
+    {
+     "w": "wobbled.",
+     "s": 190.414,
+     "e": 190.934
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "section": 5,
+   "speaker": "PIP",
+   "style": null,
+   "text": "Wait!",
+   "start": 191.269,
+   "end": 191.748,
+   "words": [
+    {
+     "w": "Wait!",
+     "s": 191.269,
+     "e": 191.731
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "One duckling was still halfway across.",
+   "start": 192.068,
+   "end": 194.332,
+   "words": [
+    {
+     "w": "One",
+     "s": 192.098,
+     "e": 192.378
+    },
+    {
+     "w": "duckling",
+     "s": 192.378,
+     "e": 192.818
+    },
+    {
+     "w": "was",
+     "s": 192.818,
+     "e": 192.898
+    },
+    {
+     "w": "still",
+     "s": 192.898,
+     "e": 193.258
+    },
+    {
+     "w": "halfway",
+     "s": 193.258,
+     "e": 193.698
+    },
+    {
+     "w": "across.",
+     "s": 193.698,
+     "e": 194.322
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Pip spread his ears like two little curtains to keep the spray away.",
+   "start": 194.552,
+   "end": 197.831,
+   "words": [
+    {
+     "w": "Pip",
+     "s": 194.622,
+     "e": 194.822
+    },
+    {
+     "w": "spread",
+     "s": 194.822,
+     "e": 195.582
+    },
+    {
+     "w": "his",
+     "s": 195.582,
+     "e": 195.742
+    },
+    {
+     "w": "ears",
+     "s": 195.742,
+     "e": 195.982
+    },
+    {
+     "w": "like",
+     "s": 195.982,
+     "e": 196.302
+    },
+    {
+     "w": "two",
+     "s": 196.302,
+     "e": 196.422
+    },
+    {
+     "w": "little",
+     "s": 196.422,
+     "e": 196.622
+    },
+    {
+     "w": "curtains",
+     "s": 196.622,
+     "e": 197.021
+    },
+    {
+     "w": "to",
+     "s": 197.021,
+     "e": 197.142
+    },
+    {
+     "w": "keep",
+     "s": 197.142,
+     "e": 197.302
+    },
+    {
+     "w": "the",
+     "s": 197.302,
+     "e": 197.421
+    },
+    {
+     "w": "spray",
+     "s": 197.421,
+     "e": 197.781
+    },
+    {
+     "w": "away.",
+     "s": 197.781,
+     "e": 197.826
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "One yellow head, two yellow heads… where was number three?",
+   "start": 198.051,
+   "end": 201.65,
+   "words": [
+    {
+     "w": "One",
+     "s": 198.081,
+     "e": 198.321
+    },
+    {
+     "w": "yellow",
+     "s": 198.321,
+     "e": 198.561
+    },
+    {
+     "w": "head,",
+     "s": 198.561,
+     "e": 199.001
+    },
+    {
+     "w": "two",
+     "s": 199.201,
+     "e": 199.481
+    },
+    {
+     "w": "yellow",
+     "s": 199.481,
+     "e": 199.761
+    },
+    {
+     "w": "heads…",
+     "s": 199.761,
+     "e": 200.281
+    },
+    {
+     "w": "where",
+     "s": 200.681,
+     "e": 200.92
+    },
+    {
+     "w": "was",
+     "s": 200.92,
+     "e": 201.04
+    },
+    {
+     "w": "number",
+     "s": 201.04,
+     "e": 201.281
+    },
+    {
+     "w": "three?",
+     "s": 201.281,
+     "e": 201.64
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "A tiny bill poked out from under Mum's ear.",
+   "start": 201.87,
+   "end": 204.127,
+   "words": [
+    {
+     "w": "A",
+     "s": 201.9,
+     "e": 201.98
+    },
+    {
+     "w": "tiny",
+     "s": 201.98,
+     "e": 202.38
+    },
+    {
+     "w": "bill",
+     "s": 202.38,
+     "e": 202.66
+    },
+    {
+     "w": "poked",
+     "s": 202.66,
+     "e": 202.94
+    },
+    {
+     "w": "out",
+     "s": 202.94,
+     "e": 203.1
+    },
+    {
+     "w": "from",
+     "s": 203.1,
+     "e": 203.3
+    },
+    {
+     "w": "under",
+     "s": 203.3,
+     "e": 203.54
+    },
+    {
+     "w": "Mum's",
+     "s": 203.54,
+     "e": 203.82
+    },
+    {
+     "w": "ear.",
+     "s": 203.86,
+     "e": 204.117
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "She lowered her trunk like a slide.",
+   "start": 204.347,
+   "end": 206.105,
+   "words": [
+    {
+     "w": "She",
+     "s": 204.377,
+     "e": 204.617
+    },
+    {
+     "w": "lowered",
+     "s": 204.617,
+     "e": 204.937
+    },
+    {
+     "w": "her",
+     "s": 204.937,
+     "e": 205.057
+    },
+    {
+     "w": "trunk",
+     "s": 205.057,
+     "e": 205.297
+    },
+    {
+     "w": "like",
+     "s": 205.297,
+     "e": 205.457
+    },
+    {
+     "w": "a",
+     "s": 205.457,
+     "e": 205.497
+    },
+    {
+     "w": "slide.",
+     "s": 205.497,
+     "e": 206.095
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Whee!",
+   "start": 206.325,
+   "end": 206.756,
+   "words": [
+    {
+     "w": "Whee!",
+     "s": 206.355,
+     "e": 206.746
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Three ducklings stood safely on the bank.",
+   "start": 206.976,
+   "end": 208.976,
+   "words": [
+    {
+     "w": "Three",
+     "s": 207.006,
+     "e": 207.246
+    },
+    {
+     "w": "ducklings",
+     "s": 207.246,
+     "e": 207.686
+    },
+    {
+     "w": "stood",
+     "s": 207.686,
+     "e": 207.966
+    },
+    {
+     "w": "safely",
+     "s": 207.966,
+     "e": 208.406
+    },
+    {
+     "w": "on",
+     "s": 208.406,
+     "e": 208.526
+    },
+    {
+     "w": "the",
+     "s": 208.526,
+     "e": 208.646
+    },
+    {
+     "w": "bank.",
+     "s": 208.646,
+     "e": 208.966
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "section": 6,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "On the way home, Pip walked in front.",
+   "start": 210.076,
+   "end": 212.071,
+   "words": [
+    {
+     "w": "On",
+     "s": 210.106,
+     "e": 210.226
+    },
+    {
+     "w": "the",
+     "s": 210.226,
+     "e": 210.346
+    },
+    {
+     "w": "way",
+     "s": 210.346,
+     "e": 210.506
+    },
+    {
+     "w": "home,",
+     "s": 210.506,
+     "e": 211.026
+    },
+    {
+     "w": "Pip",
+     "s": 211.066,
+     "e": 211.306
+    },
+    {
+     "w": "walked",
+     "s": 211.306,
+     "e": 211.586
+    },
+    {
+     "w": "in",
+     "s": 211.586,
+     "e": 211.706
+    },
+    {
+     "w": "front.",
+     "s": 211.706,
+     "e": 212.061
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "section": 6,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Mum put just one toe inside each little print.",
+   "start": 212.291,
+   "end": 215.422,
+   "words": [
+    {
+     "w": "Mum",
+     "s": 212.321,
+     "e": 212.561
+    },
+    {
+     "w": "put",
+     "s": 212.601,
+     "e": 212.801
+    },
+    {
+     "w": "just",
+     "s": 212.801,
+     "e": 213.081
+    },
+    {
+     "w": "one",
+     "s": 213.081,
+     "e": 213.481
+    },
+    {
+     "w": "toe",
+     "s": 213.481,
+     "e": 213.761
+    },
+    {
+     "w": "inside",
+     "s": 213.761,
+     "e": 214.441
+    },
+    {
+     "w": "each",
+     "s": 214.481,
+     "e": 214.801
+    },
+    {
+     "w": "little",
+     "s": 214.801,
+     "e": 215.041
+    },
+    {
+     "w": "print.",
+     "s": 215.041,
+     "e": 215.412
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "section": 6,
+   "speaker": "MUM",
+   "style": null,
+   "text": "Goodness,",
+   "start": 215.742,
+   "end": 216.346,
+   "words": [
+    {
+     "w": "Goodness,",
+     "s": 215.742,
+     "e": 216.328
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "section": 6,
+   "speaker": "MUM",
+   "style": null,
+   "text": "Whoever made these tracks must have very small feet and very good eyes.",
+   "start": 216.566,
+   "end": 220.33,
+   "words": [
+    {
+     "w": "Whoever",
+     "s": 216.566,
+     "e": 216.948
+    },
+    {
+     "w": "made",
+     "s": 216.961,
+     "e": 217.173
+    },
+    {
+     "w": "these",
+     "s": 217.186,
+     "e": 217.398
+    },
+    {
+     "w": "tracks",
+     "s": 217.411,
+     "e": 217.848
+    },
+    {
+     "w": "must",
+     "s": 217.861,
+     "e": 218.086
+    },
+    {
+     "w": "have",
+     "s": 218.098,
+     "e": 218.211
+    },
+    {
+     "w": "very",
+     "s": 218.223,
+     "e": 218.498
+    },
+    {
+     "w": "small",
+     "s": 218.511,
+     "e": 218.823
+    },
+    {
+     "w": "feet",
+     "s": 218.836,
+     "e": 219.248
+    },
+    {
+     "w": "and",
+     "s": 219.261,
+     "e": 219.373
+    },
+    {
+     "w": "very",
+     "s": 219.386,
+     "e": 219.648
+    },
+    {
+     "w": "good",
+     "s": 219.661,
+     "e": 219.836
+    },
+    {
+     "w": "eyes.",
+     "s": 219.848,
+     "e": 220.32
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "section": 6,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "At the fork they found Tortoise asleep inside the first enormous footprint.",
+   "start": 220.65,
+   "end": 225.331,
+   "words": [
+    {
+     "w": "At",
+     "s": 220.68,
+     "e": 220.76
+    },
+    {
+     "w": "the",
+     "s": 220.76,
+     "e": 220.96
+    },
+    {
+     "w": "fork",
+     "s": 220.96,
+     "e": 221.48
+    },
+    {
+     "w": "they",
+     "s": 221.48,
+     "e": 221.72
+    },
+    {
+     "w": "found",
+     "s": 221.72,
+     "e": 221.96
+    },
+    {
+     "w": "Tortoise",
+     "s": 221.96,
+     "e": 222.4
+    },
+    {
+     "w": "asleep",
+     "s": 222.4,
+     "e": 222.959
+    },
+    {
+     "w": "inside",
+     "s": 222.959,
+     "e": 223.519
+    },
+    {
+     "w": "the",
+     "s": 223.519,
+     "e": 223.639
+    },
+    {
+     "w": "first",
+     "s": 223.639,
+     "e": 224.119
+    },
+    {
+     "w": "enormous",
+     "s": 224.16,
+     "e": 224.8
+    },
+    {
+     "w": "footprint.",
+     "s": 224.8,
+     "e": 225.321
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "section": 6,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Pip stepped around him.",
+   "start": 225.551,
+   "end": 226.567,
+   "words": [
+    {
+     "w": "Pip",
+     "s": 225.621,
+     "e": 225.781
+    },
+    {
+     "w": "stepped",
+     "s": 225.781,
+     "e": 226.101
+    },
+    {
+     "w": "around",
+     "s": 226.101,
+     "e": 226.381
+    },
+    {
+     "w": "him.",
+     "s": 226.381,
+     "e": 226.557
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "section": 6,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Tomorrow somebody might wonder why two sets of elephant tracks went in a circle.",
+   "start": 226.787,
+   "end": 231.279,
+   "words": [
+    {
+     "w": "Tomorrow",
+     "s": 226.817,
+     "e": 227.297
+    },
+    {
+     "w": "somebody",
+     "s": 227.297,
+     "e": 227.697
+    },
+    {
+     "w": "might",
+     "s": 227.697,
+     "e": 227.897
+    },
+    {
+     "w": "wonder",
+     "s": 227.897,
+     "e": 228.257
+    },
+    {
+     "w": "why",
+     "s": 228.257,
+     "e": 228.617
+    },
+    {
+     "w": "two",
+     "s": 228.617,
+     "e": 228.937
+    },
+    {
+     "w": "sets",
+     "s": 228.937,
+     "e": 229.337
+    },
+    {
+     "w": "of",
+     "s": 229.337,
+     "e": 229.497
+    },
+    {
+     "w": "elephant",
+     "s": 229.497,
+     "e": 229.897
+    },
+    {
+     "w": "tracks",
+     "s": 229.897,
+     "e": 230.337
+    },
+    {
+     "w": "went",
+     "s": 230.337,
+     "e": 230.537
+    },
+    {
+     "w": "in",
+     "s": 230.537,
+     "e": 230.656
+    },
+    {
+     "w": "a",
+     "s": 230.656,
+     "e": 230.736
+    },
+    {
+     "w": "circle.",
+     "s": 230.736,
+     "e": 231.269
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "section": 6,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "You and I will know.",
+   "start": 231.499,
+   "end": 232.399,
+   "words": [
+    {
+     "w": "You",
+     "s": 231.529,
+     "e": 231.729
+    },
+    {
+     "w": "and",
+     "s": 231.729,
+     "e": 231.849
+    },
+    {
+     "w": "I",
+     "s": 231.849,
+     "e": 231.929
+    },
+    {
+     "w": "will",
+     "s": 231.929,
+     "e": 232.129
+    },
+    {
+     "w": "know.",
+     "s": 232.129,
+     "e": 232.389
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "section": 6,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Goodnight, Tortoise. If you enjoyed finding clues with Pip, ask a grown-up to subscribe to Cucu Adventures.",
+   "start": 232.619,
+   "end": 238.664,
+   "words": [
+    {
+     "w": "Goodnight,",
+     "s": 232.649,
+     "e": 233.009
+    },
+    {
+     "w": "Tortoise.",
+     "s": 233.009,
+     "e": 233.609
+    },
+    {
+     "w": "If",
+     "s": 234.009,
+     "e": 234.209
+    },
+    {
+     "w": "you",
+     "s": 234.209,
+     "e": 234.369
+    },
+    {
+     "w": "enjoyed",
+     "s": 234.369,
+     "e": 234.729
+    },
+    {
+     "w": "finding",
+     "s": 234.729,
+     "e": 235.088
+    },
+    {
+     "w": "clues",
+     "s": 235.088,
+     "e": 235.329
+    },
+    {
+     "w": "with",
+     "s": 235.329,
+     "e": 235.528
+    },
+    {
+     "w": "Pip,",
+     "s": 235.528,
+     "e": 236.048
+    },
+    {
+     "w": "ask",
+     "s": 236.169,
+     "e": 236.488
+    },
+    {
+     "w": "a",
+     "s": 236.488,
+     "e": 236.568
+    },
+    {
+     "w": "grown-up",
+     "s": 236.568,
+     "e": 236.929
+    },
+    {
+     "w": "to",
+     "s": 236.929,
+     "e": 237.049
+    },
+    {
+     "w": "subscribe",
+     "s": 237.049,
+     "e": 237.529
+    },
+    {
+     "w": "to",
+     "s": 237.529,
+     "e": 237.649
+    },
+    {
+     "w": "Cucu Adventures.",
+     "s": 237.649,
+     "e": 238.654
+    }
+   ]
+  }
+ ]
+}

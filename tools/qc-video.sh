@@ -1,0 +1,43 @@
+#!/usr/bin/env bash
+# QC one rendered video (a 4K part or the joined film) — the QuillAndKingdom QC (qc_part.sh + part_loop.sh gates +
+# mixcheck.py), shared by every project. Prints a report, writes a contact sheet, ends with ONE line: "QC <label>: PASS|FAIL — …".
+#
+#   bash tools/qc-video.sh <video.mp4> <film-voice.wav> <start s in the film> <expected frames> <report.txt> <sheet.jpg> \
+#        [--label part2] [--lufs -14] [--end-ok 7] [--every 3] [--under 18]
+#
+#   --lufs     target integrated loudness (Cucu/Bazinga −14; Quill films use −16.6), window ±1.5 LU
+#   --end-ok   black/frozen picture is allowed only in the last N seconds (closing card + fade); 0 for a middle part
+#   --every    contact-sheet step in seconds (6 columns; a frame every 3 s is the house dense check)
+#   --under    music+SFX must sit at least this many dB under the voice (median of speech windows, mixcheck.py)
+# Gates: 3840x2160 · frame count == expected · an audio stream · loudness in window · true peak < −1 dBTP ·
+#        no black ≥ 0.5 s / frozen ≥ 4 s outside the allowed end · music+SFX ≥ --under dB under the voice.
+# Exit code 0 = PASS, 2 = FAIL. Look at the contact sheet yourself as well — the numbers can't see a cropped leaf.
+set -uo pipefail
+in="$1"; voice="$2"; start="$3"; want="$4"; out="$5"; sheet="$6"; shift 6
+label=$(basename "${in%.*}"); lufs_t=-14; endok=0; every=3; minunder=18
+while [ $# -gt 0 ]; do case "$1" in --label) label="$2";; --lufs) lufs_t="$2";; --end-ok) endok="$2";; --every) every="$2";; --under) minunder="$2";; esac; shift 2; done
+HERE="$(cd "$(dirname "$0")" && pwd)"
+mkdir -p "$(dirname "$out")" "$(dirname "$sheet")"
+{
+echo "== $in"
+echo "== ffprobe"
+ffprobe -v error -show_entries stream=codec_type,codec_name,width,height,r_frame_rate,nb_frames,sample_rate,channels -show_entries format=duration,size -of compact=p=0:nk=0 "$in"
+echo "== loudness (target $lufs_t LUFS, true peak < -1 dBTP)"
+ffmpeg -hide_banner -nostats -i "$in" -map 0:a -af ebur128=peak=true -f null - 2>&1 | grep -E "^\s+(I:|Peak:|LRA:)" | tr -s ' '
+echo "== black (>= 0.5 s) / frozen (>= 4 s), on a 480p copy"
+ffmpeg -hide_banner -nostats -i "$in" -map 0:v -vf "scale=480:-2,blackdetect=d=0.5:pix_th=0.06,freezedetect=n=0.001:d=4" -f null - 2>&1 | grep -oE "(black_start|black_end|freeze_start|freeze_duration):[0-9.]+" | paste -sd' ' - || true
+echo "== mixcheck (music + SFX against the voice, measured in the rendered file)"
+python -X utf8 "$HERE/mixcheck.py" "$in" "$voice" "$start"
+} > "$out" 2>&1
+ffmpeg -v error -y -i "$in" -vf "fps=1/$every,scale=384:-2,tile=6x6:padding=4" -frames:v 1 "$sheet"
+g() { grep -oE "$1" "$out" | head -1 | sed -E "s/$2//"; }
+w=$(g 'width=[0-9]+' 'width='); h=$(g 'height=[0-9]+' 'height='); fr=$(g 'nb_frames=[0-9]+' 'nb_frames=')
+aud=$(grep -c 'codec_type=audio' "$out"); lufs=$(g 'I: -?[0-9.]+' 'I: '); peak=$(g 'Peak: -?[0-9.]+' 'Peak: ')
+dur=$(g 'duration=[0-9.]+' 'duration='); under=$(grep -oE 'under voice \(median\) -?[0-9.]+' "$out" | grep -oE '\-?[0-9.]+$')
+endt=$(awk -v d="$dur" -v e="$endok" 'BEGIN{print d-e}')
+bad=$(grep -oE "(black_start|freeze_start):[0-9.]+" "$out" | awk -F: -v e="$endt" -v ok="$endok" '{ if (!(ok > 0 && $2 >= e)) c++ } END{print c+0}')
+ok=$(awk -v w="$w" -v h="$h" -v f="$fr" -v want="$want" -v a="$aud" -v l="$lufs" -v t="$lufs_t" -v p="$peak" -v b="$bad" -v u="$under" -v mu="$minunder" \
+  'BEGIN{print (w==3840 && h==2160 && f==want && a>=1 && l>=t-1.5 && l<=t+1.5 && p<-1.0 && b==0 && u>=mu) ? "PASS" : "FAIL"}')
+line="$(date +%H:%M) QC $label: $ok — ${w}x${h}, ${fr}/${want} frames, ${dur}s, ${lufs} LUFS, peak ${peak} dBTP, black/freeze outside the end: ${bad}, music+SFX ${under} dB under voice"
+echo "$line" >> "$out"; echo "$line"
+[ "$ok" = PASS ] || exit 2

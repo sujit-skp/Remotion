@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../fonts/fonts.css">
+<style>html,body{margin:0;background:#fbf3df;overflow:hidden}canvas{display:block}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+import * as A from '../elephant/art.js';
+const sel = new URLSearchParams(location.search).get('sheet') || 'cast';
+await document.fonts.load('40px "Lilita One"'); await document.fonts.load('600 40px Fredoka');
+const C = document.getElementById('c'), x = C.getContext('2d');
+const card = (fn, W, H, p) => { const c = document.createElement('canvas'); c.width = W; c.height = H; fn(c.getContext('2d'), p); return c; };
+function put(img, cx, by, h, label, flip) { const w = h * img.width / img.height; x.save(); x.translate(cx, 0); if (flip) x.scale(-1, 1); x.drawImage(img, -w / 2, by - h, w, h); x.restore(); if (label) { x.font = '600 34px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center'; x.fillText(label, cx, by + 46); } }
+window.render = t => {
+  x.fillStyle = '#fbf3df'; x.fillRect(0, 0, 1920, 1080); x.font = '64px "Lilita One"'; x.fillStyle = '#2f6b55'; x.textAlign = 'left';
+  if (sel === 'cast') {
+    x.fillText('Pip and Mum’s Footprints — the cast', 60, 90);
+    put(card(A.drawMum, A.MUM.W, A.MUM.H, { mouth: 'smile' }), 420, 560, 430, 'Mum');
+    put(card(A.drawPip, A.PIP.W, A.PIP.H, {}), 980, 560, 300, 'Pip');
+    put(card(A.drawTortoise, A.TORT.W, A.TORT.H, {}), 1420, 560, 170, 'Tortoise');
+    put(card(A.drawHippo, A.HIPPO.W, A.HIPPO.H, {}), 1760, 560, 380, 'The cook');
+    put(card(A.drawDuck, A.DUCK.W, A.DUCK.H, {}), 330, 990, 260, 'Mother Duck', true);
+    [0, 1, 2].forEach(v => put(card(A.drawDuckling, A.DUCKLING.W, A.DUCKLING.H, { v }), 700 + v * 230, 990, [150, 140, 120][v], ['Duckling 1', 'Duckling 2', 'Duckling 3'][v]));
+  } else {
+    x.fillText('Pip — poses and expressions', 60, 90);
+    const P = [[{}, 'rest'], [{ trunk: A.TRUNK.up, mouth: 'grin', eyes: 'happy' }, 'trumpet'], [{ trunk: A.TRUNK.hold, holdLeaf: 1, mouth: 'smile' }, 'holds the rubbing'], [{ ears: 1, trunk: A.TRUNK.curl, brow: 'worried', mouth: 'worried' }, 'ears = curtains'],
+      [{ trunk: A.TRUNK.sniff, eyes: 'closed', mouth: 'o' }, 'sniff'], [{ walk: 1, stride: 1, trunk: A.TRUNK.push, brow: 'angry', mouth: 'flat' }, 'push'], [{ talk: 1, brow: 'up' }, 'talk'], [{ eyes: 'wide', mouth: 'o', brow: 'up' }, 'surprised']];
+    P.forEach(([p, l], i) => put(card(A.drawPip, A.PIP.W, A.PIP.H, p), 240 + (i % 4) * 470, 520 + Math.floor(i / 4) * 470, 330, l));
+  }
+};
+window.render(0); window.READY = true;
+</script></body></html>
