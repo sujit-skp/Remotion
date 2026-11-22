@@ -1,0 +1,62 @@
+{
+  "lang": "en-US",
+  "gaps": {
+    "line": 0.32,
+    "sameSpeaker": 0.22,
+    "section": 1.1,
+    "lead": 0.3,
+    "tail": 2.4
+  },
+  "voices": {
+    "NARRATOR": {
+      "voice": "en-US-Andrew:DragonHDLatestNeural",
+      "pitch": 0,
+      "rate": 0
+    },
+    "NELLA": {
+      "voice": "en-US-AnaNeural",
+      "pitch": 0,
+      "rate": 0
+    },
+    "GOAT": {
+      "voice": "en-US-TonyNeural",
+      "pitch": 6,
+      "rate": 0,
+      "styleMap": {
+        "sad": "friendly"
+      },
+      "styles": true,
+      "styledegree": 1.1
+    },
+    "DUCK": {
+      "voice": "en-US-GuyNeural",
+      "pitch": 8,
+      "rate": 0,
+      "styleMap": {
+        "sad": "friendly"
+      },
+      "styles": true,
+      "styledegree": 1.1
+    },
+    "ANT": {
+      "voice": "en-US-SaraNeural",
+      "pitch": 10,
+      "rate": 0,
+      "styleMap": {
+        "sad": "friendly"
+      },
+      "styles": true,
+      "styledegree": 1.1
+    },
+    "LOOKOUT": {
+      "voice": "en-US-JaneNeural",
+      "pitch": 6,
+      "rate": 0,
+      "styleMap": {
+        "sad": "friendly"
+      },
+      "styles": true,
+      "styledegree": 1.1
+    }
+  }
+}

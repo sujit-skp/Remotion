@@ -1,0 +1,44 @@
+{
+  "lang": "en-US",
+  "gaps": {
+    "line": 0.36,
+    "sameSpeaker": 0.28,
+    "section": 1,
+    "lead": 0.6,
+    "tail": 2.4
+  },
+  "voices": {
+    "NARRATOR": {
+      "voice": "en-US-Andrew:DragonHDLatestNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "LEO": {
+      "voice": "en-US-DavisNeural",
+      "styles": true,
+      "style": "friendly",
+      "rate": 0,
+      "pitch": -6,
+      "styleMap": {
+        "sad": "friendly",
+        "gentle": "friendly",
+        "surprised": "excited",
+        "angry": "unfriendly"
+      }
+    },
+    "MILO": {
+      "voice": "en-US-JasonNeural",
+      "styles": true,
+      "style": "cheerful",
+      "rate": 0,
+      "pitch": 10,
+      "styleMap": {
+        "sad": "friendly",
+        "surprised": "excited",
+        "serious": "friendly",
+        "determined": "excited",
+        "hopeful": "hopeful"
+      }
+    }
+  }
+}

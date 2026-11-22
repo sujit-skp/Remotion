@@ -1,0 +1,4715 @@
+{
+ "duration": 253.039,
+ "sections": [
+  {
+   "n": 1,
+   "title": "The bridge is shut",
+   "start": 0,
+   "end": 30.997
+  },
+  {
+   "n": 2,
+   "title": "One bump missing",
+   "start": 30.997,
+   "end": 54.891
+  },
+  {
+   "n": 3,
+   "title": "Tap, tap, clunk",
+   "start": 54.891,
+   "end": 86.517
+  },
+  {
+   "n": 4,
+   "title": "The shiny thing",
+   "start": 86.517,
+   "end": 111.228
+  },
+  {
+   "n": 5,
+   "title": "Just one heel",
+   "start": 111.228,
+   "end": 141.294
+  },
+  {
+   "n": 6,
+   "title": "Everybody off",
+   "start": 141.294,
+   "end": 162.466
+  },
+  {
+   "n": 7,
+   "title": "The hidden boat",
+   "start": 162.466,
+   "end": 184.723
+  },
+  {
+   "n": 8,
+   "title": "The party",
+   "start": 184.723,
+   "end": 208.917
+  },
+  {
+   "n": 9,
+   "title": "The echo",
+   "start": 208.917,
+   "end": 253.039
+  }
+ ],
+ "lines": [
+  {
+   "id": 0,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "You hear one creak on the bridge before a birthday party. Would you stop six ants, a goat and a duck? Nella would not budge. Why?",
+   "start": 0.3,
+   "end": 7.971,
+   "words": [
+    {
+     "w": "You",
+     "s": 0.33,
+     "e": 0.49
+    },
+    {
+     "w": "hear",
+     "s": 0.49,
+     "e": 0.65
+    },
+    {
+     "w": "one",
+     "s": 0.65,
+     "e": 0.93
+    },
+    {
+     "w": "creak",
+     "s": 0.93,
+     "e": 1.25
+    },
+    {
+     "w": "on",
+     "s": 1.25,
+     "e": 1.37
+    },
+    {
+     "w": "the",
+     "s": 1.37,
+     "e": 1.49
+    },
+    {
+     "w": "bridge",
+     "s": 1.49,
+     "e": 1.77
+    },
+    {
+     "w": "before",
+     "s": 1.77,
+     "e": 2.09
+    },
+    {
+     "w": "a",
+     "s": 2.09,
+     "e": 2.17
+    },
+    {
+     "w": "birthday",
+     "s": 2.17,
+     "e": 2.53
+    },
+    {
+     "w": "party.",
+     "s": 2.53,
+     "e": 3.169
+    },
+    {
+     "w": "Would",
+     "s": 3.169,
+     "e": 3.37
+    },
+    {
+     "w": "you",
+     "s": 3.37,
+     "e": 3.49
+    },
+    {
+     "w": "stop",
+     "s": 3.49,
+     "e": 3.729
+    },
+    {
+     "w": "six",
+     "s": 3.729,
+     "e": 4.089
+    },
+    {
+     "w": "ants,",
+     "s": 4.089,
+     "e": 4.61
+    },
+    {
+     "w": "a",
+     "s": 4.73,
+     "e": 4.85
+    },
+    {
+     "w": "goat",
+     "s": 4.85,
+     "e": 5.09
+    },
+    {
+     "w": "and",
+     "s": 5.09,
+     "e": 5.25
+    },
+    {
+     "w": "a",
+     "s": 5.25,
+     "e": 5.29
+    },
+    {
+     "w": "duck?",
+     "s": 5.29,
+     "e": 5.97
+    },
+    {
+     "w": "Nella",
+     "s": 6.21,
+     "e": 6.53
+    },
+    {
+     "w": "would",
+     "s": 6.53,
+     "e": 6.69
+    },
+    {
+     "w": "not",
+     "s": 6.69,
+     "e": 6.89
+    },
+    {
+     "w": "budge.",
+     "s": 6.89,
+     "e": 7.49
+    },
+    {
+     "w": "Why?",
+     "s": 7.61,
+     "e": 7.961
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "section": 1,
+   "speaker": "NELLA",
+   "style": null,
+   "text": "This bridge is shut.",
+   "start": 8.291,
+   "end": 9.578,
+   "words": [
+    {
+     "w": "This",
+     "s": 8.291,
+     "e": 8.557
+    },
+    {
+     "w": "bridge",
+     "s": 8.57,
+     "e": 8.97
+    },
+    {
+     "w": "is",
+     "s": 8.982,
+     "e": 9.132
+    },
+    {
+     "w": "shut.",
+     "s": 9.145,
+     "e": 9.568
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Nella planted four elephant feet straight across it.",
+   "start": 9.898,
+   "end": 12.891,
+   "words": [
+    {
+     "w": "Nella",
+     "s": 9.928,
+     "e": 10.248
+    },
+    {
+     "w": "planted",
+     "s": 10.248,
+     "e": 10.728
+    },
+    {
+     "w": "four",
+     "s": 10.728,
+     "e": 11.088
+    },
+    {
+     "w": "elephant",
+     "s": 11.088,
+     "e": 11.608
+    },
+    {
+     "w": "feet",
+     "s": 11.608,
+     "e": 11.848
+    },
+    {
+     "w": "straight",
+     "s": 11.848,
+     "e": 12.327
+    },
+    {
+     "w": "across",
+     "s": 12.327,
+     "e": 12.727
+    },
+    {
+     "w": "it.",
+     "s": 12.727,
+     "e": 12.881
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Behind her waited a goat with a birthday cake, a duck with a dripping umbrella and six ants carrying one pea.",
+   "start": 13.111,
+   "end": 19.83,
+   "words": [
+    {
+     "w": "Behind",
+     "s": 13.141,
+     "e": 13.501
+    },
+    {
+     "w": "her",
+     "s": 13.501,
+     "e": 13.661
+    },
+    {
+     "w": "waited",
+     "s": 13.661,
+     "e": 13.941
+    },
+    {
+     "w": "a",
+     "s": 13.941,
+     "e": 14.021
+    },
+    {
+     "w": "goat",
+     "s": 14.021,
+     "e": 14.341
+    },
+    {
+     "w": "with",
+     "s": 14.341,
+     "e": 14.501
+    },
+    {
+     "w": "a",
+     "s": 14.501,
+     "e": 14.581
+    },
+    {
+     "w": "birthday",
+     "s": 14.581,
+     "e": 14.941
+    },
+    {
+     "w": "cake,",
+     "s": 14.941,
+     "e": 15.54
+    },
+    {
+     "w": "a",
+     "s": 15.701,
+     "e": 15.861
+    },
+    {
+     "w": "duck",
+     "s": 15.861,
+     "e": 16.341
+    },
+    {
+     "w": "with",
+     "s": 16.381,
+     "e": 16.58
+    },
+    {
+     "w": "a",
+     "s": 16.58,
+     "e": 16.661
+    },
+    {
+     "w": "dripping",
+     "s": 16.661,
+     "e": 17.02
+    },
+    {
+     "w": "umbrella",
+     "s": 17.02,
+     "e": 17.661
+    },
+    {
+     "w": "and",
+     "s": 17.741,
+     "e": 17.941
+    },
+    {
+     "w": "six",
+     "s": 17.941,
+     "e": 18.301
+    },
+    {
+     "w": "ants",
+     "s": 18.301,
+     "e": 18.701
+    },
+    {
+     "w": "carrying",
+     "s": 18.701,
+     "e": 19.181
+    },
+    {
+     "w": "one",
+     "s": 19.181,
+     "e": 19.461
+    },
+    {
+     "w": "pea.",
+     "s": 19.461,
+     "e": 19.82
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "section": 1,
+   "speaker": "GOAT",
+   "style": null,
+   "text": "Who shut it?",
+   "start": 20.15,
+   "end": 20.76,
+   "words": [
+    {
+     "w": "Who",
+     "s": 20.15,
+     "e": 20.236
+    },
+    {
+     "w": "shut",
+     "s": 20.249,
+     "e": 20.511
+    },
+    {
+     "w": "it?",
+     "s": 20.524,
+     "e": 20.724
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "section": 1,
+   "speaker": "NELLA",
+   "style": null,
+   "text": "Me.",
+   "start": 21.08,
+   "end": 21.49,
+   "words": [
+    {
+     "w": "Me.",
+     "s": 21.08,
+     "e": 21.478
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "section": 1,
+   "speaker": "NELLA",
+   "style": null,
+   "text": "Did you hear that noise?",
+   "start": 21.71,
+   "end": 23.12,
+   "words": [
+    {
+     "w": "Did",
+     "s": 21.71,
+     "e": 21.886
+    },
+    {
+     "w": "you",
+     "s": 21.899,
+     "e": 22.036
+    },
+    {
+     "w": "hear",
+     "s": 22.049,
+     "e": 22.311
+    },
+    {
+     "w": "that",
+     "s": 22.324,
+     "e": 22.536
+    },
+    {
+     "w": "noise?",
+     "s": 22.549,
+     "e": 23.036
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Everyone listened.",
+   "start": 23.44,
+   "end": 24.355,
+   "words": [
+    {
+     "w": "Everyone",
+     "s": 23.47,
+     "e": 23.91
+    },
+    {
+     "w": "listened.",
+     "s": 23.91,
+     "e": 24.345
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Plip. Plop. Creak.",
+   "start": 24.575,
+   "end": 27.137,
+   "words": [
+    {
+     "w": "Plip.",
+     "s": 24.605,
+     "e": 25.085
+    },
+    {
+     "w": "Plop.",
+     "s": 25.525,
+     "e": 26.245
+    },
+    {
+     "w": "Creak.",
+     "s": 26.604,
+     "e": 27.127
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "section": 1,
+   "speaker": "GOAT",
+   "style": "cheerful",
+   "text": "Bridges creak. Birthdays don't wait.",
+   "start": 27.457,
+   "end": 30.447,
+   "words": [
+    {
+     "w": "Bridges",
+     "s": 27.457,
+     "e": 27.878
+    },
+    {
+     "w": "creak.",
+     "s": 27.891,
+     "e": 28.378
+    },
+    {
+     "w": "Birthdays",
+     "s": 29.241,
+     "e": 29.803
+    },
+    {
+     "w": "don't",
+     "s": 29.816,
+     "e": 30.016
+    },
+    {
+     "w": "wait.",
+     "s": 30.028,
+     "e": 30.416
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Yesterday Nella had crossed this bridge without stopping.",
+   "start": 31.547,
+   "end": 34.373,
+   "words": [
+    {
+     "w": "Yesterday",
+     "s": 31.577,
+     "e": 32.017
+    },
+    {
+     "w": "Nella",
+     "s": 32.017,
+     "e": 32.297
+    },
+    {
+     "w": "had",
+     "s": 32.297,
+     "e": 32.497
+    },
+    {
+     "w": "crossed",
+     "s": 32.497,
+     "e": 32.897
+    },
+    {
+     "w": "this",
+     "s": 32.897,
+     "e": 33.137
+    },
+    {
+     "w": "bridge",
+     "s": 33.137,
+     "e": 33.457
+    },
+    {
+     "w": "without",
+     "s": 33.457,
+     "e": 33.817
+    },
+    {
+     "w": "stopping.",
+     "s": 33.817,
+     "e": 34.363
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Yesterday it had sung bump, bump, bump beneath her feet.",
+   "start": 34.593,
+   "end": 37.598,
+   "words": [
+    {
+     "w": "Yesterday",
+     "s": 34.623,
+     "e": 35.183
+    },
+    {
+     "w": "it",
+     "s": 35.183,
+     "e": 35.263
+    },
+    {
+     "w": "had",
+     "s": 35.263,
+     "e": 35.383
+    },
+    {
+     "w": "sung",
+     "s": 35.383,
+     "e": 35.863
+    },
+    {
+     "w": "bump,",
+     "s": 35.863,
+     "e": 36.103
+    },
+    {
+     "w": "bump,",
+     "s": 36.223,
+     "e": 36.423
+    },
+    {
+     "w": "bump",
+     "s": 36.583,
+     "e": 36.783
+    },
+    {
+     "w": "beneath",
+     "s": 36.783,
+     "e": 37.103
+    },
+    {
+     "w": "her",
+     "s": 37.103,
+     "e": 37.223
+    },
+    {
+     "w": "feet.",
+     "s": 37.223,
+     "e": 37.588
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Today one bump was missing.",
+   "start": 37.818,
+   "end": 39.495,
+   "words": [
+    {
+     "w": "Today",
+     "s": 37.848,
+     "e": 38.368
+    },
+    {
+     "w": "one",
+     "s": 38.368,
+     "e": 38.648
+    },
+    {
+     "w": "bump",
+     "s": 38.648,
+     "e": 38.928
+    },
+    {
+     "w": "was",
+     "s": 38.928,
+     "e": 39.048
+    },
+    {
+     "w": "missing.",
+     "s": 39.048,
+     "e": 39.485
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "She tried to explain, but Goat was busy keeping the frosting level.",
+   "start": 39.715,
+   "end": 43.562,
+   "words": [
+    {
+     "w": "She",
+     "s": 39.745,
+     "e": 39.945
+    },
+    {
+     "w": "tried",
+     "s": 39.945,
+     "e": 40.225
+    },
+    {
+     "w": "to",
+     "s": 40.225,
+     "e": 40.345
+    },
+    {
+     "w": "explain,",
+     "s": 40.345,
+     "e": 41.105
+    },
+    {
+     "w": "but",
+     "s": 41.225,
+     "e": 41.465
+    },
+    {
+     "w": "Goat",
+     "s": 41.465,
+     "e": 41.744
+    },
+    {
+     "w": "was",
+     "s": 41.744,
+     "e": 41.945
+    },
+    {
+     "w": "busy",
+     "s": 41.945,
+     "e": 42.265
+    },
+    {
+     "w": "keeping",
+     "s": 42.265,
+     "e": 42.624
+    },
+    {
+     "w": "the",
+     "s": 42.624,
+     "e": 42.745
+    },
+    {
+     "w": "frosting",
+     "s": 42.745,
+     "e": 43.184
+    },
+    {
+     "w": "level.",
+     "s": 43.184,
+     "e": 43.552
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "section": 2,
+   "speaker": "DUCK",
+   "style": "whispering",
+   "text": "She always wants her way.",
+   "start": 43.882,
+   "end": 45.318,
+   "words": [
+    {
+     "w": "She",
+     "s": 43.882,
+     "e": 44.109
+    },
+    {
+     "w": "always",
+     "s": 44.122,
+     "e": 44.472
+    },
+    {
+     "w": "wants",
+     "s": 44.484,
+     "e": 44.722
+    },
+    {
+     "w": "her",
+     "s": 44.734,
+     "e": 44.847
+    },
+    {
+     "w": "way.",
+     "s": 44.859,
+     "e": 45.297
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Nella's ears burned.",
+   "start": 45.638,
+   "end": 47.041,
+   "words": [
+    {
+     "w": "Nella's",
+     "s": 45.668,
+     "e": 46.108
+    },
+    {
+     "w": "ears",
+     "s": 46.108,
+     "e": 46.508
+    },
+    {
+     "w": "burned.",
+     "s": 46.508,
+     "e": 47.031
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Now she didn't want to explain anything.",
+   "start": 47.261,
+   "end": 49.099,
+   "words": [
+    {
+     "w": "Now",
+     "s": 47.291,
+     "e": 47.531
+    },
+    {
+     "w": "she",
+     "s": 47.531,
+     "e": 47.651
+    },
+    {
+     "w": "didn't",
+     "s": 47.651,
+     "e": 48.051
+    },
+    {
+     "w": "want",
+     "s": 48.051,
+     "e": 48.171
+    },
+    {
+     "w": "to",
+     "s": 48.171,
+     "e": 48.251
+    },
+    {
+     "w": "explain",
+     "s": 48.251,
+     "e": 48.611
+    },
+    {
+     "w": "anything.",
+     "s": 48.611,
+     "e": 49.089
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "She sat down.",
+   "start": 49.319,
+   "end": 50.201,
+   "words": [
+    {
+     "w": "She",
+     "s": 49.349,
+     "e": 49.549
+    },
+    {
+     "w": "sat",
+     "s": 49.549,
+     "e": 49.789
+    },
+    {
+     "w": "down.",
+     "s": 49.789,
+     "e": 50.191
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The bridge went creak again.",
+   "start": 50.421,
+   "end": 52.154,
+   "words": [
+    {
+     "w": "The",
+     "s": 50.451,
+     "e": 50.651
+    },
+    {
+     "w": "bridge",
+     "s": 50.651,
+     "e": 51.051
+    },
+    {
+     "w": "went",
+     "s": 51.051,
+     "e": 51.291
+    },
+    {
+     "w": "creak",
+     "s": 51.291,
+     "e": 51.651
+    },
+    {
+     "w": "again.",
+     "s": 51.651,
+     "e": 52.144
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "This time the ants put down their pea.",
+   "start": 52.374,
+   "end": 54.341,
+   "words": [
+    {
+     "w": "This",
+     "s": 52.404,
+     "e": 52.644
+    },
+    {
+     "w": "time",
+     "s": 52.644,
+     "e": 52.924
+    },
+    {
+     "w": "the",
+     "s": 52.924,
+     "e": 53.084
+    },
+    {
+     "w": "ants",
+     "s": 53.084,
+     "e": 53.324
+    },
+    {
+     "w": "put",
+     "s": 53.324,
+     "e": 53.524
+    },
+    {
+     "w": "down",
+     "s": 53.524,
+     "e": 53.764
+    },
+    {
+     "w": "their",
+     "s": 53.764,
+     "e": 53.964
+    },
+    {
+     "w": "pea.",
+     "s": 53.964,
+     "e": 54.331
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "She asked Goat to tap the first three rails with the end of his wooden spoon.",
+   "start": 55.441,
+   "end": 59.261,
+   "words": [
+    {
+     "w": "She",
+     "s": 55.471,
+     "e": 55.751
+    },
+    {
+     "w": "asked",
+     "s": 55.751,
+     "e": 56.031
+    },
+    {
+     "w": "Goat",
+     "s": 56.031,
+     "e": 56.311
+    },
+    {
+     "w": "to",
+     "s": 56.311,
+     "e": 56.431
+    },
+    {
+     "w": "tap",
+     "s": 56.431,
+     "e": 56.711
+    },
+    {
+     "w": "the",
+     "s": 56.711,
+     "e": 56.831
+    },
+    {
+     "w": "first",
+     "s": 56.831,
+     "e": 57.191
+    },
+    {
+     "w": "three",
+     "s": 57.191,
+     "e": 57.431
+    },
+    {
+     "w": "rails",
+     "s": 57.431,
+     "e": 57.79
+    },
+    {
+     "w": "with",
+     "s": 57.79,
+     "e": 57.951
+    },
+    {
+     "w": "the",
+     "s": 57.951,
+     "e": 58.071
+    },
+    {
+     "w": "end",
+     "s": 58.071,
+     "e": 58.35
+    },
+    {
+     "w": "of",
+     "s": 58.35,
+     "e": 58.43
+    },
+    {
+     "w": "his",
+     "s": 58.43,
+     "e": 58.591
+    },
+    {
+     "w": "wooden",
+     "s": 58.591,
+     "e": 58.83
+    },
+    {
+     "w": "spoon.",
+     "s": 58.83,
+     "e": 59.251
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Tap, tap, tap.",
+   "start": 59.481,
+   "end": 60.204,
+   "words": [
+    {
+     "w": "Tap,",
+     "s": 59.511,
+     "e": 59.751
+    },
+    {
+     "w": "tap,",
+     "s": 59.751,
+     "e": 59.951
+    },
+    {
+     "w": "tap.",
+     "s": 59.951,
+     "e": 60.194
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Then she asked him to try the boards from the bank, without stepping on them.",
+   "start": 60.424,
+   "end": 63.726,
+   "words": [
+    {
+     "w": "Then",
+     "s": 60.454,
+     "e": 60.654
+    },
+    {
+     "w": "she",
+     "s": 60.654,
+     "e": 60.814
+    },
+    {
+     "w": "asked",
+     "s": 60.814,
+     "e": 61.014
+    },
+    {
+     "w": "him",
+     "s": 61.014,
+     "e": 61.134
+    },
+    {
+     "w": "to",
+     "s": 61.134,
+     "e": 61.214
+    },
+    {
+     "w": "try",
+     "s": 61.214,
+     "e": 61.454
+    },
+    {
+     "w": "the",
+     "s": 61.454,
+     "e": 61.574
+    },
+    {
+     "w": "boards",
+     "s": 61.574,
+     "e": 61.854
+    },
+    {
+     "w": "from",
+     "s": 61.854,
+     "e": 61.974
+    },
+    {
+     "w": "the",
+     "s": 61.974,
+     "e": 62.094
+    },
+    {
+     "w": "bank,",
+     "s": 62.094,
+     "e": 62.574
+    },
+    {
+     "w": "without",
+     "s": 62.614,
+     "e": 62.974
+    },
+    {
+     "w": "stepping",
+     "s": 62.974,
+     "e": 63.373
+    },
+    {
+     "w": "on",
+     "s": 63.373,
+     "e": 63.494
+    },
+    {
+     "w": "them.",
+     "s": 63.494,
+     "e": 63.716
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Tap, tap, clunk.",
+   "start": 63.946,
+   "end": 65.803,
+   "words": [
+    {
+     "w": "Tap,",
+     "s": 63.976,
+     "e": 64.256
+    },
+    {
+     "w": "tap,",
+     "s": 64.776,
+     "e": 64.896
+    },
+    {
+     "w": "clunk.",
+     "s": 65.416,
+     "e": 65.793
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The third board sounded lower.",
+   "start": 66.023,
+   "end": 67.725,
+   "words": [
+    {
+     "w": "The",
+     "s": 66.053,
+     "e": 66.253
+    },
+    {
+     "w": "third",
+     "s": 66.253,
+     "e": 66.533
+    },
+    {
+     "w": "board",
+     "s": 66.533,
+     "e": 66.853
+    },
+    {
+     "w": "sounded",
+     "s": 66.853,
+     "e": 67.253
+    },
+    {
+     "w": "lower.",
+     "s": 67.253,
+     "e": 67.715
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Goat stopped looking at his watch.",
+   "start": 67.945,
+   "end": 69.586,
+   "words": [
+    {
+     "w": "Goat",
+     "s": 67.975,
+     "e": 68.215
+    },
+    {
+     "w": "stopped",
+     "s": 68.215,
+     "e": 68.575
+    },
+    {
+     "w": "looking",
+     "s": 68.575,
+     "e": 68.895
+    },
+    {
+     "w": "at",
+     "s": 68.895,
+     "e": 68.975
+    },
+    {
+     "w": "his",
+     "s": 68.975,
+     "e": 69.095
+    },
+    {
+     "w": "watch.",
+     "s": 69.095,
+     "e": 69.576
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The strawberry crept sideways again, and this time Duck caught it under the brim of his hat.",
+   "start": 69.806,
+   "end": 74.695,
+   "words": [
+    {
+     "w": "The",
+     "s": 69.836,
+     "e": 69.956
+    },
+    {
+     "w": "strawberry",
+     "s": 69.956,
+     "e": 70.436
+    },
+    {
+     "w": "crept",
+     "s": 70.436,
+     "e": 70.756
+    },
+    {
+     "w": "sideways",
+     "s": 70.756,
+     "e": 71.276
+    },
+    {
+     "w": "again,",
+     "s": 71.276,
+     "e": 71.756
+    },
+    {
+     "w": "and",
+     "s": 71.916,
+     "e": 72.115
+    },
+    {
+     "w": "this",
+     "s": 72.115,
+     "e": 72.316
+    },
+    {
+     "w": "time",
+     "s": 72.316,
+     "e": 72.795
+    },
+    {
+     "w": "Duck",
+     "s": 72.836,
+     "e": 73.076
+    },
+    {
+     "w": "caught",
+     "s": 73.076,
+     "e": 73.396
+    },
+    {
+     "w": "it",
+     "s": 73.396,
+     "e": 73.476
+    },
+    {
+     "w": "under",
+     "s": 73.476,
+     "e": 73.675
+    },
+    {
+     "w": "the",
+     "s": 73.675,
+     "e": 73.795
+    },
+    {
+     "w": "brim",
+     "s": 73.795,
+     "e": 74.076
+    },
+    {
+     "w": "of",
+     "s": 74.076,
+     "e": 74.156
+    },
+    {
+     "w": "his",
+     "s": 74.156,
+     "e": 74.316
+    },
+    {
+     "w": "hat.",
+     "s": 74.316,
+     "e": 74.685
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Six ants stood very still beside the pea.",
+   "start": 74.915,
+   "end": 77.614,
+   "words": [
+    {
+     "w": "Six",
+     "s": 74.945,
+     "e": 75.345
+    },
+    {
+     "w": "ants",
+     "s": 75.345,
+     "e": 75.745
+    },
+    {
+     "w": "stood",
+     "s": 75.745,
+     "e": 76.025
+    },
+    {
+     "w": "very",
+     "s": 76.025,
+     "e": 76.425
+    },
+    {
+     "w": "still",
+     "s": 76.425,
+     "e": 76.785
+    },
+    {
+     "w": "beside",
+     "s": 76.785,
+     "e": 77.145
+    },
+    {
+     "w": "the",
+     "s": 77.145,
+     "e": 77.264
+    },
+    {
+     "w": "pea.",
+     "s": 77.264,
+     "e": 77.545
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Even somebody in a dreadful hurry could hear that third sound.",
+   "start": 77.834,
+   "end": 81.114,
+   "words": [
+    {
+     "w": "Even",
+     "s": 77.864,
+     "e": 78.144
+    },
+    {
+     "w": "somebody",
+     "s": 78.144,
+     "e": 78.664
+    },
+    {
+     "w": "in",
+     "s": 78.664,
+     "e": 78.744
+    },
+    {
+     "w": "a",
+     "s": 78.744,
+     "e": 78.864
+    },
+    {
+     "w": "dreadful",
+     "s": 78.864,
+     "e": 79.424
+    },
+    {
+     "w": "hurry",
+     "s": 79.424,
+     "e": 79.744
+    },
+    {
+     "w": "could",
+     "s": 79.744,
+     "e": 79.944
+    },
+    {
+     "w": "hear",
+     "s": 79.944,
+     "e": 80.183
+    },
+    {
+     "w": "that",
+     "s": 80.183,
+     "e": 80.344
+    },
+    {
+     "w": "third",
+     "s": 80.344,
+     "e": 80.663
+    },
+    {
+     "w": "sound.",
+     "s": 80.663,
+     "e": 81.104
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The smallest ant put up a foot.",
+   "start": 81.334,
+   "end": 83.02,
+   "words": [
+    {
+     "w": "The",
+     "s": 81.364,
+     "e": 81.524
+    },
+    {
+     "w": "smallest",
+     "s": 81.524,
+     "e": 81.964
+    },
+    {
+     "w": "ant",
+     "s": 81.964,
+     "e": 82.204
+    },
+    {
+     "w": "put",
+     "s": 82.204,
+     "e": 82.404
+    },
+    {
+     "w": "up",
+     "s": 82.404,
+     "e": 82.524
+    },
+    {
+     "w": "a",
+     "s": 82.524,
+     "e": 82.564
+    },
+    {
+     "w": "foot.",
+     "s": 82.564,
+     "e": 83.01
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "section": 3,
+   "speaker": "ANT",
+   "style": null,
+   "text": "If I go underneath, will somebody help me up again?",
+   "start": 83.34,
+   "end": 85.967,
+   "words": [
+    {
+     "w": "If",
+     "s": 83.34,
+     "e": 83.508
+    },
+    {
+     "w": "I",
+     "s": 83.52,
+     "e": 83.645
+    },
+    {
+     "w": "go",
+     "s": 83.658,
+     "e": 83.795
+    },
+    {
+     "w": "underneath,",
+     "s": 83.808,
+     "e": 84.37
+    },
+    {
+     "w": "will",
+     "s": 84.545,
+     "e": 84.683
+    },
+    {
+     "w": "somebody",
+     "s": 84.695,
+     "e": 85.083
+    },
+    {
+     "w": "help",
+     "s": 85.095,
+     "e": 85.258
+    },
+    {
+     "w": "me",
+     "s": 85.27,
+     "e": 85.383
+    },
+    {
+     "w": "up",
+     "s": 85.395,
+     "e": 85.52
+    },
+    {
+     "w": "again?",
+     "s": 85.533,
+     "e": 85.908
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "One ant crawled under the rail.",
+   "start": 87.067,
+   "end": 88.805,
+   "words": [
+    {
+     "w": "One",
+     "s": 87.097,
+     "e": 87.377
+    },
+    {
+     "w": "ant",
+     "s": 87.377,
+     "e": 87.577
+    },
+    {
+     "w": "crawled",
+     "s": 87.577,
+     "e": 88.057
+    },
+    {
+     "w": "under",
+     "s": 88.057,
+     "e": 88.257
+    },
+    {
+     "w": "the",
+     "s": 88.257,
+     "e": 88.417
+    },
+    {
+     "w": "rail.",
+     "s": 88.417,
+     "e": 88.795
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "section": 4,
+   "speaker": "ANT",
+   "style": "excited",
+   "text": "There's a shiny thing! Is shiny good?",
+   "start": 89.125,
+   "end": 92.576,
+   "words": [
+    {
+     "w": "There's",
+     "s": 89.125,
+     "e": 89.4
+    },
+    {
+     "w": "a",
+     "s": 89.413,
+     "e": 89.5
+    },
+    {
+     "w": "shiny",
+     "s": 89.513,
+     "e": 90
+    },
+    {
+     "w": "thing!",
+     "s": 90.013,
+     "e": 90.55
+    },
+    {
+     "w": "Is",
+     "s": 91.413,
+     "e": 91.6
+    },
+    {
+     "w": "shiny",
+     "s": 91.613,
+     "e": 92.038
+    },
+    {
+     "w": "good?",
+     "s": 92.05,
+     "e": 92.475
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Nella lowered her trunk with the umbrella hooked over its tip.",
+   "start": 92.896,
+   "end": 95.608,
+   "words": [
+    {
+     "w": "Nella",
+     "s": 92.926,
+     "e": 93.206
+    },
+    {
+     "w": "lowered",
+     "s": 93.206,
+     "e": 93.526
+    },
+    {
+     "w": "her",
+     "s": 93.526,
+     "e": 93.646
+    },
+    {
+     "w": "trunk",
+     "s": 93.646,
+     "e": 93.966
+    },
+    {
+     "w": "with",
+     "s": 93.966,
+     "e": 94.126
+    },
+    {
+     "w": "the",
+     "s": 94.126,
+     "e": 94.246
+    },
+    {
+     "w": "umbrella",
+     "s": 94.246,
+     "e": 94.686
+    },
+    {
+     "w": "hooked",
+     "s": 94.686,
+     "e": 94.925
+    },
+    {
+     "w": "over",
+     "s": 94.925,
+     "e": 95.166
+    },
+    {
+     "w": "its",
+     "s": 95.166,
+     "e": 95.325
+    },
+    {
+     "w": "tip.",
+     "s": 95.325,
+     "e": 95.598
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The ant climbed aboard.",
+   "start": 95.828,
+   "end": 97.059,
+   "words": [
+    {
+     "w": "The",
+     "s": 95.858,
+     "e": 96.058
+    },
+    {
+     "w": "ant",
+     "s": 96.058,
+     "e": 96.258
+    },
+    {
+     "w": "climbed",
+     "s": 96.258,
+     "e": 96.578
+    },
+    {
+     "w": "aboard.",
+     "s": 96.578,
+     "e": 97.049
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Up came a rusty nail shaped like a question mark.",
+   "start": 97.279,
+   "end": 99.979,
+   "words": [
+    {
+     "w": "Up",
+     "s": 97.349,
+     "e": 97.509
+    },
+    {
+     "w": "came",
+     "s": 97.509,
+     "e": 97.749
+    },
+    {
+     "w": "a",
+     "s": 97.749,
+     "e": 97.829
+    },
+    {
+     "w": "rusty",
+     "s": 97.829,
+     "e": 98.309
+    },
+    {
+     "w": "nail",
+     "s": 98.309,
+     "e": 98.629
+    },
+    {
+     "w": "shaped",
+     "s": 98.629,
+     "e": 98.989
+    },
+    {
+     "w": "like",
+     "s": 98.989,
+     "e": 99.149
+    },
+    {
+     "w": "a",
+     "s": 99.149,
+     "e": 99.189
+    },
+    {
+     "w": "question",
+     "s": 99.189,
+     "e": 99.628
+    },
+    {
+     "w": "mark.",
+     "s": 99.628,
+     "e": 99.969
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "A plank had come loose.",
+   "start": 100.199,
+   "end": 101.435,
+   "words": [
+    {
+     "w": "A",
+     "s": 100.229,
+     "e": 100.349
+    },
+    {
+     "w": "plank",
+     "s": 100.349,
+     "e": 100.629
+    },
+    {
+     "w": "had",
+     "s": 100.629,
+     "e": 100.789
+    },
+    {
+     "w": "come",
+     "s": 100.789,
+     "e": 100.989
+    },
+    {
+     "w": "loose.",
+     "s": 100.989,
+     "e": 101.425
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "section": 4,
+   "speaker": "GOAT",
+   "style": "friendly",
+   "text": "You were right to stop.",
+   "start": 101.755,
+   "end": 102.878,
+   "words": [
+    {
+     "w": "You",
+     "s": 101.755,
+     "e": 101.883
+    },
+    {
+     "w": "were",
+     "s": 101.895,
+     "e": 102.02
+    },
+    {
+     "w": "right",
+     "s": 102.033,
+     "e": 102.258
+    },
+    {
+     "w": "to",
+     "s": 102.27,
+     "e": 102.358
+    },
+    {
+     "w": "stop.",
+     "s": 102.37,
+     "e": 102.82
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Nella frowned.",
+   "start": 103.198,
+   "end": 104.079,
+   "words": [
+    {
+     "w": "Nella",
+     "s": 103.228,
+     "e": 103.548
+    },
+    {
+     "w": "frowned.",
+     "s": 103.548,
+     "e": 104.069
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "section": 4,
+   "speaker": "NELLA",
+   "style": null,
+   "text": "I was wrong to sit on it. Look where my bottom is.",
+   "start": 104.399,
+   "end": 108.394,
+   "words": [
+    {
+     "w": "I",
+     "s": 104.402,
+     "e": 104.552
+    },
+    {
+     "w": "was",
+     "s": 104.565,
+     "e": 104.777
+    },
+    {
+     "w": "wrong",
+     "s": 104.79,
+     "e": 105.165
+    },
+    {
+     "w": "to",
+     "s": 105.177,
+     "e": 105.29
+    },
+    {
+     "w": "sit",
+     "s": 105.302,
+     "e": 105.577
+    },
+    {
+     "w": "on",
+     "s": 105.59,
+     "e": 105.777
+    },
+    {
+     "w": "it.",
+     "s": 105.79,
+     "e": 106.015
+    },
+    {
+     "w": "Look",
+     "s": 106.877,
+     "e": 107.152
+    },
+    {
+     "w": "where",
+     "s": 107.165,
+     "e": 107.352
+    },
+    {
+     "w": "my",
+     "s": 107.365,
+     "e": 107.527
+    },
+    {
+     "w": "bottom",
+     "s": 107.54,
+     "e": 107.94
+    },
+    {
+     "w": "is.",
+     "s": 107.952,
+     "e": 108.352
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Directly over the wobbly plank!",
+   "start": 108.714,
+   "end": 110.678,
+   "words": [
+    {
+     "w": "Directly",
+     "s": 108.744,
+     "e": 109.344
+    },
+    {
+     "w": "over",
+     "s": 109.344,
+     "e": 109.624
+    },
+    {
+     "w": "the",
+     "s": 109.624,
+     "e": 109.784
+    },
+    {
+     "w": "wobbly",
+     "s": 109.784,
+     "e": 110.224
+    },
+    {
+     "w": "plank!",
+     "s": 110.224,
+     "e": 110.668
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Nella had wished everybody would look at the bridge.",
+   "start": 111.778,
+   "end": 114.316,
+   "words": [
+    {
+     "w": "Nella",
+     "s": 111.808,
+     "e": 112.168
+    },
+    {
+     "w": "had",
+     "s": 112.168,
+     "e": 112.328
+    },
+    {
+     "w": "wished",
+     "s": 112.328,
+     "e": 112.688
+    },
+    {
+     "w": "everybody",
+     "s": 112.728,
+     "e": 113.328
+    },
+    {
+     "w": "would",
+     "s": 113.328,
+     "e": 113.488
+    },
+    {
+     "w": "look",
+     "s": 113.488,
+     "e": 113.648
+    },
+    {
+     "w": "at",
+     "s": 113.648,
+     "e": 113.728
+    },
+    {
+     "w": "the",
+     "s": 113.728,
+     "e": 113.848
+    },
+    {
+     "w": "bridge.",
+     "s": 113.848,
+     "e": 114.306
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Now everybody was looking at her.",
+   "start": 114.536,
+   "end": 116.025,
+   "words": [
+    {
+     "w": "Now",
+     "s": 114.566,
+     "e": 114.846
+    },
+    {
+     "w": "everybody",
+     "s": 114.846,
+     "e": 115.246
+    },
+    {
+     "w": "was",
+     "s": 115.246,
+     "e": 115.406
+    },
+    {
+     "w": "looking",
+     "s": 115.406,
+     "e": 115.726
+    },
+    {
+     "w": "at",
+     "s": 115.726,
+     "e": 115.806
+    },
+    {
+     "w": "her.",
+     "s": 115.806,
+     "e": 116.015
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "She wanted to get up in one great rush and pretend she hadn't made the problem worse.",
+   "start": 116.245,
+   "end": 120.13,
+   "words": [
+    {
+     "w": "She",
+     "s": 116.275,
+     "e": 116.435
+    },
+    {
+     "w": "wanted",
+     "s": 116.435,
+     "e": 116.635
+    },
+    {
+     "w": "to",
+     "s": 116.635,
+     "e": 116.715
+    },
+    {
+     "w": "get",
+     "s": 116.715,
+     "e": 116.875
+    },
+    {
+     "w": "up",
+     "s": 116.875,
+     "e": 117.035
+    },
+    {
+     "w": "in",
+     "s": 117.035,
+     "e": 117.195
+    },
+    {
+     "w": "one",
+     "s": 117.195,
+     "e": 117.515
+    },
+    {
+     "w": "great",
+     "s": 117.515,
+     "e": 117.835
+    },
+    {
+     "w": "rush",
+     "s": 117.835,
+     "e": 118.274
+    },
+    {
+     "w": "and",
+     "s": 118.274,
+     "e": 118.395
+    },
+    {
+     "w": "pretend",
+     "s": 118.395,
+     "e": 118.714
+    },
+    {
+     "w": "she",
+     "s": 118.714,
+     "e": 118.875
+    },
+    {
+     "w": "hadn't",
+     "s": 118.875,
+     "e": 119.114
+    },
+    {
+     "w": "made",
+     "s": 119.114,
+     "e": 119.234
+    },
+    {
+     "w": "the",
+     "s": 119.234,
+     "e": 119.355
+    },
+    {
+     "w": "problem",
+     "s": 119.355,
+     "e": 119.714
+    },
+    {
+     "w": "worse.",
+     "s": 119.714,
+     "e": 120.12
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Instead she made herself listen.",
+   "start": 120.35,
+   "end": 122.245,
+   "words": [
+    {
+     "w": "Instead",
+     "s": 120.38,
+     "e": 121.02
+    },
+    {
+     "w": "she",
+     "s": 121.06,
+     "e": 121.3
+    },
+    {
+     "w": "made",
+     "s": 121.3,
+     "e": 121.46
+    },
+    {
+     "w": "herself",
+     "s": 121.46,
+     "e": 121.86
+    },
+    {
+     "w": "listen.",
+     "s": 121.86,
+     "e": 122.235
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The ant beneath the rail could see where the wood still rested on the beam.",
+   "start": 122.465,
+   "end": 126.117,
+   "words": [
+    {
+     "w": "The",
+     "s": 122.495,
+     "e": 122.735
+    },
+    {
+     "w": "ant",
+     "s": 122.735,
+     "e": 122.895
+    },
+    {
+     "w": "beneath",
+     "s": 122.895,
+     "e": 123.215
+    },
+    {
+     "w": "the",
+     "s": 123.215,
+     "e": 123.375
+    },
+    {
+     "w": "rail",
+     "s": 123.375,
+     "e": 123.655
+    },
+    {
+     "w": "could",
+     "s": 123.655,
+     "e": 123.815
+    },
+    {
+     "w": "see",
+     "s": 123.815,
+     "e": 124.335
+    },
+    {
+     "w": "where",
+     "s": 124.335,
+     "e": 124.655
+    },
+    {
+     "w": "the",
+     "s": 124.735,
+     "e": 124.894
+    },
+    {
+     "w": "wood",
+     "s": 124.975,
+     "e": 125.215
+    },
+    {
+     "w": "still",
+     "s": 125.215,
+     "e": 125.535
+    },
+    {
+     "w": "rested",
+     "s": 125.535,
+     "e": 125.814
+    },
+    {
+     "w": "on",
+     "s": 125.814,
+     "e": 125.894
+    },
+    {
+     "w": "the",
+     "s": 125.894,
+     "e": 126.067
+    },
+    {
+     "w": "beam.",
+     "s": 126.067,
+     "e": 126.112
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "section": 5,
+   "speaker": "LOOKOUT",
+   "style": null,
+   "text": "Your two front feet are fine. The loose end is under your left back foot.",
+   "start": 126.437,
+   "end": 132.008,
+   "words": [
+    {
+     "w": "Your",
+     "s": 126.437,
+     "e": 126.654
+    },
+    {
+     "w": "two",
+     "s": 126.666,
+     "e": 126.991
+    },
+    {
+     "w": "front",
+     "s": 127.004,
+     "e": 127.316
+    },
+    {
+     "w": "feet",
+     "s": 127.329,
+     "e": 127.629
+    },
+    {
+     "w": "are",
+     "s": 127.641,
+     "e": 127.754
+    },
+    {
+     "w": "fine.",
+     "s": 127.766,
+     "e": 128.341
+    },
+    {
+     "w": "The",
+     "s": 129.216,
+     "e": 129.379
+    },
+    {
+     "w": "loose",
+     "s": 129.391,
+     "e": 129.754
+    },
+    {
+     "w": "end",
+     "s": 129.766,
+     "e": 130.079
+    },
+    {
+     "w": "is",
+     "s": 130.091,
+     "e": 130.291
+    },
+    {
+     "w": "under",
+     "s": 130.304,
+     "e": 130.604
+    },
+    {
+     "w": "your",
+     "s": 130.616,
+     "e": 130.779
+    },
+    {
+     "w": "left",
+     "s": 130.791,
+     "e": 131.154
+    },
+    {
+     "w": "back",
+     "s": 131.166,
+     "e": 131.441
+    },
+    {
+     "w": "foot.",
+     "s": 131.454,
+     "e": 131.941
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Can you lift your left heel while keeping your toes down?",
+   "start": 132.328,
+   "end": 134.56,
+   "words": [
+    {
+     "w": "Can",
+     "s": 132.358,
+     "e": 132.518
+    },
+    {
+     "w": "you",
+     "s": 132.518,
+     "e": 132.598
+    },
+    {
+     "w": "lift",
+     "s": 132.598,
+     "e": 132.798
+    },
+    {
+     "w": "your",
+     "s": 132.798,
+     "e": 132.958
+    },
+    {
+     "w": "left",
+     "s": 132.958,
+     "e": 133.158
+    },
+    {
+     "w": "heel",
+     "s": 133.158,
+     "e": 133.438
+    },
+    {
+     "w": "while",
+     "s": 133.438,
+     "e": 133.598
+    },
+    {
+     "w": "keeping",
+     "s": 133.598,
+     "e": 133.878
+    },
+    {
+     "w": "your",
+     "s": 133.878,
+     "e": 134.038
+    },
+    {
+     "w": "toes",
+     "s": 134.038,
+     "e": 134.278
+    },
+    {
+     "w": "down?",
+     "s": 134.278,
+     "e": 134.55
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Nella lifted just that heel.",
+   "start": 134.78,
+   "end": 136.605,
+   "words": [
+    {
+     "w": "Nella",
+     "s": 134.81,
+     "e": 135.13
+    },
+    {
+     "w": "lifted",
+     "s": 135.13,
+     "e": 135.57
+    },
+    {
+     "w": "just",
+     "s": 135.57,
+     "e": 135.89
+    },
+    {
+     "w": "that",
+     "s": 135.89,
+     "e": 136.13
+    },
+    {
+     "w": "heel.",
+     "s": 136.13,
+     "e": 136.595
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The end of the plank went up the width of a straw.",
+   "start": 136.825,
+   "end": 139.413,
+   "words": [
+    {
+     "w": "The",
+     "s": 136.855,
+     "e": 136.975
+    },
+    {
+     "w": "end",
+     "s": 136.975,
+     "e": 137.255
+    },
+    {
+     "w": "of",
+     "s": 137.255,
+     "e": 137.375
+    },
+    {
+     "w": "the",
+     "s": 137.375,
+     "e": 137.495
+    },
+    {
+     "w": "plank",
+     "s": 137.495,
+     "e": 137.855
+    },
+    {
+     "w": "went",
+     "s": 137.855,
+     "e": 138.055
+    },
+    {
+     "w": "up",
+     "s": 138.095,
+     "e": 138.295
+    },
+    {
+     "w": "the",
+     "s": 138.295,
+     "e": 138.415
+    },
+    {
+     "w": "width",
+     "s": 138.415,
+     "e": 138.695
+    },
+    {
+     "w": "of",
+     "s": 138.695,
+     "e": 138.775
+    },
+    {
+     "w": "a",
+     "s": 138.775,
+     "e": 138.815
+    },
+    {
+     "w": "straw.",
+     "s": 138.815,
+     "e": 139.403
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "She set it down again.",
+   "start": 139.633,
+   "end": 140.744,
+   "words": [
+    {
+     "w": "She",
+     "s": 139.663,
+     "e": 139.863
+    },
+    {
+     "w": "set",
+     "s": 139.863,
+     "e": 140.023
+    },
+    {
+     "w": "it",
+     "s": 140.023,
+     "e": 140.103
+    },
+    {
+     "w": "down",
+     "s": 140.103,
+     "e": 140.343
+    },
+    {
+     "w": "again.",
+     "s": 140.343,
+     "e": 140.734
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "section": 6,
+   "speaker": "DUCK",
+   "style": null,
+   "text": "Everybody off, one at a time.",
+   "start": 141.844,
+   "end": 143.81,
+   "words": [
+    {
+     "w": "Everybody",
+     "s": 141.844,
+     "e": 142.402
+    },
+    {
+     "w": "off,",
+     "s": 142.427,
+     "e": 142.702
+    },
+    {
+     "w": "one",
+     "s": 142.927,
+     "e": 143.102
+    },
+    {
+     "w": "at",
+     "s": 143.127,
+     "e": 143.227
+    },
+    {
+     "w": "a",
+     "s": 143.252,
+     "e": 143.315
+    },
+    {
+     "w": "time.",
+     "s": 143.34,
+     "e": 143.752
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "section": 6,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "One elephant couldn't exactly leave one foot behind.",
+   "start": 144.13,
+   "end": 147.11,
+   "words": [
+    {
+     "w": "One",
+     "s": 144.16,
+     "e": 144.36
+    },
+    {
+     "w": "elephant",
+     "s": 144.36,
+     "e": 144.84
+    },
+    {
+     "w": "couldn't",
+     "s": 144.84,
+     "e": 145.12
+    },
+    {
+     "w": "exactly",
+     "s": 145.12,
+     "e": 145.8
+    },
+    {
+     "w": "leave",
+     "s": 145.8,
+     "e": 146.08
+    },
+    {
+     "w": "one",
+     "s": 146.08,
+     "e": 146.36
+    },
+    {
+     "w": "foot",
+     "s": 146.36,
+     "e": 146.599
+    },
+    {
+     "w": "behind.",
+     "s": 146.599,
+     "e": 147.1
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "section": 6,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Nella reached back, held the rail and shuffled her four feet toward the bank.",
+   "start": 147.33,
+   "end": 151.256,
+   "words": [
+    {
+     "w": "Nella",
+     "s": 147.36,
+     "e": 147.64
+    },
+    {
+     "w": "reached",
+     "s": 147.64,
+     "e": 147.96
+    },
+    {
+     "w": "back,",
+     "s": 147.96,
+     "e": 148.48
+    },
+    {
+     "w": "held",
+     "s": 148.48,
+     "e": 148.8
+    },
+    {
+     "w": "the",
+     "s": 148.8,
+     "e": 148.92
+    },
+    {
+     "w": "rail",
+     "s": 148.92,
+     "e": 149.28
+    },
+    {
+     "w": "and",
+     "s": 149.28,
+     "e": 149.48
+    },
+    {
+     "w": "shuffled",
+     "s": 149.48,
+     "e": 149.84
+    },
+    {
+     "w": "her",
+     "s": 149.84,
+     "e": 150
+    },
+    {
+     "w": "four",
+     "s": 150,
+     "e": 150.279
+    },
+    {
+     "w": "feet",
+     "s": 150.279,
+     "e": 150.52
+    },
+    {
+     "w": "toward",
+     "s": 150.52,
+     "e": 150.759
+    },
+    {
+     "w": "the",
+     "s": 150.759,
+     "e": 150.88
+    },
+    {
+     "w": "bank.",
+     "s": 150.88,
+     "e": 151.246
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "section": 6,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Goat stepped backwards with his cake.",
+   "start": 151.476,
+   "end": 153.176,
+   "words": [
+    {
+     "w": "Goat",
+     "s": 151.506,
+     "e": 151.746
+    },
+    {
+     "w": "stepped",
+     "s": 151.746,
+     "e": 152.066
+    },
+    {
+     "w": "backwards",
+     "s": 152.066,
+     "e": 152.506
+    },
+    {
+     "w": "with",
+     "s": 152.506,
+     "e": 152.666
+    },
+    {
+     "w": "his",
+     "s": 152.666,
+     "e": 152.826
+    },
+    {
+     "w": "cake.",
+     "s": 152.826,
+     "e": 153.166
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "section": 6,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The ants marched backwards with their pea.",
+   "start": 153.396,
+   "end": 155.464,
+   "words": [
+    {
+     "w": "The",
+     "s": 153.426,
+     "e": 153.666
+    },
+    {
+     "w": "ants",
+     "s": 153.666,
+     "e": 153.866
+    },
+    {
+     "w": "marched",
+     "s": 153.866,
+     "e": 154.226
+    },
+    {
+     "w": "backwards",
+     "s": 154.226,
+     "e": 154.706
+    },
+    {
+     "w": "with",
+     "s": 154.706,
+     "e": 154.866
+    },
+    {
+     "w": "their",
+     "s": 154.866,
+     "e": 155.066
+    },
+    {
+     "w": "pea.",
+     "s": 155.066,
+     "e": 155.454
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "section": 6,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Just as the last foot touched grass, the plank tipped up.",
+   "start": 155.684,
+   "end": 159.09,
+   "words": [
+    {
+     "w": "Just",
+     "s": 155.714,
+     "e": 156.114
+    },
+    {
+     "w": "as",
+     "s": 156.114,
+     "e": 156.194
+    },
+    {
+     "w": "the",
+     "s": 156.194,
+     "e": 156.354
+    },
+    {
+     "w": "last",
+     "s": 156.354,
+     "e": 156.714
+    },
+    {
+     "w": "foot",
+     "s": 156.714,
+     "e": 156.914
+    },
+    {
+     "w": "touched",
+     "s": 156.914,
+     "e": 157.314
+    },
+    {
+     "w": "grass,",
+     "s": 157.314,
+     "e": 157.993
+    },
+    {
+     "w": "the",
+     "s": 158.073,
+     "e": 158.274
+    },
+    {
+     "w": "plank",
+     "s": 158.274,
+     "e": 158.593
+    },
+    {
+     "w": "tipped",
+     "s": 158.593,
+     "e": 158.914
+    },
+    {
+     "w": "up.",
+     "s": 158.914,
+     "e": 159.08
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "section": 6,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Through the gap they saw the river winking back at them.",
+   "start": 159.31,
+   "end": 161.916,
+   "words": [
+    {
+     "w": "Through",
+     "s": 159.34,
+     "e": 159.94
+    },
+    {
+     "w": "the",
+     "s": 159.94,
+     "e": 160.22
+    },
+    {
+     "w": "gap",
+     "s": 160.22,
+     "e": 160.38
+    },
+    {
+     "w": "they",
+     "s": 160.38,
+     "e": 160.78
+    },
+    {
+     "w": "saw",
+     "s": 160.78,
+     "e": 160.98
+    },
+    {
+     "w": "the",
+     "s": 160.98,
+     "e": 161.1
+    },
+    {
+     "w": "river",
+     "s": 161.1,
+     "e": 161.26
+    },
+    {
+     "w": "winking",
+     "s": 161.26,
+     "e": 161.54
+    },
+    {
+     "w": "back",
+     "s": 161.54,
+     "e": 161.699
+    },
+    {
+     "w": "at",
+     "s": 161.699,
+     "e": 161.779
+    },
+    {
+     "w": "them.",
+     "s": 161.779,
+     "e": 161.906
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "section": 7,
+   "speaker": "GOAT",
+   "style": null,
+   "text": "We'll miss the party.",
+   "start": 163.016,
+   "end": 164.029,
+   "words": [
+    {
+     "w": "We'll",
+     "s": 163.016,
+     "e": 163.188
+    },
+    {
+     "w": "miss",
+     "s": 163.2,
+     "e": 163.388
+    },
+    {
+     "w": "the",
+     "s": 163.4,
+     "e": 163.513
+    },
+    {
+     "w": "party.",
+     "s": 163.525,
+     "e": 164
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "section": 7,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Nella studied the banks.",
+   "start": 164.349,
+   "end": 165.694,
+   "words": [
+    {
+     "w": "Nella",
+     "s": 164.379,
+     "e": 164.659
+    },
+    {
+     "w": "studied",
+     "s": 164.659,
+     "e": 165.059
+    },
+    {
+     "w": "the",
+     "s": 165.059,
+     "e": 165.179
+    },
+    {
+     "w": "banks.",
+     "s": 165.179,
+     "e": 165.684
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "section": 7,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Yesterday she'd seen a little boat.",
+   "start": 165.914,
+   "end": 167.574,
+   "words": [
+    {
+     "w": "Yesterday",
+     "s": 165.944,
+     "e": 166.504
+    },
+    {
+     "w": "she'd",
+     "s": 166.504,
+     "e": 166.744
+    },
+    {
+     "w": "seen",
+     "s": 166.744,
+     "e": 166.904
+    },
+    {
+     "w": "a",
+     "s": 166.904,
+     "e": 166.984
+    },
+    {
+     "w": "little",
+     "s": 166.984,
+     "e": 167.224
+    },
+    {
+     "w": "boat.",
+     "s": 167.224,
+     "e": 167.564
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "section": 7,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Today all she saw was a great green umbrella.",
+   "start": 167.794,
+   "end": 170.653,
+   "words": [
+    {
+     "w": "Today",
+     "s": 167.824,
+     "e": 168.224
+    },
+    {
+     "w": "all",
+     "s": 168.224,
+     "e": 168.504
+    },
+    {
+     "w": "she",
+     "s": 168.504,
+     "e": 168.704
+    },
+    {
+     "w": "saw",
+     "s": 168.704,
+     "e": 168.944
+    },
+    {
+     "w": "was",
+     "s": 168.944,
+     "e": 169.224
+    },
+    {
+     "w": "a",
+     "s": 169.224,
+     "e": 169.304
+    },
+    {
+     "w": "great",
+     "s": 169.304,
+     "e": 169.704
+    },
+    {
+     "w": "green",
+     "s": 169.704,
+     "e": 170.064
+    },
+    {
+     "w": "umbrella.",
+     "s": 170.064,
+     "e": 170.643
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "section": 7,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The boat was underneath it!",
+   "start": 170.873,
+   "end": 172.214,
+   "words": [
+    {
+     "w": "The",
+     "s": 170.903,
+     "e": 171.063
+    },
+    {
+     "w": "boat",
+     "s": 171.063,
+     "e": 171.303
+    },
+    {
+     "w": "was",
+     "s": 171.303,
+     "e": 171.463
+    },
+    {
+     "w": "underneath",
+     "s": 171.463,
+     "e": 172.023
+    },
+    {
+     "w": "it!",
+     "s": 172.023,
+     "e": 172.204
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "section": 7,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Duck had covered it to keep out rain.",
+   "start": 172.434,
+   "end": 174.367,
+   "words": [
+    {
+     "w": "Duck",
+     "s": 172.464,
+     "e": 172.824
+    },
+    {
+     "w": "had",
+     "s": 172.824,
+     "e": 172.944
+    },
+    {
+     "w": "covered",
+     "s": 172.944,
+     "e": 173.344
+    },
+    {
+     "w": "it",
+     "s": 173.344,
+     "e": 173.424
+    },
+    {
+     "w": "to",
+     "s": 173.424,
+     "e": 173.584
+    },
+    {
+     "w": "keep",
+     "s": 173.584,
+     "e": 173.824
+    },
+    {
+     "w": "out",
+     "s": 173.824,
+     "e": 174.024
+    },
+    {
+     "w": "rain.",
+     "s": 174.024,
+     "e": 174.357
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "section": 7,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "They loaded the passengers and rowed across, leaving a bright ribbon across the bridge entrance for the carpenter.",
+   "start": 174.587,
+   "end": 179.835,
+   "words": [
+    {
+     "w": "They",
+     "s": 174.617,
+     "e": 174.777
+    },
+    {
+     "w": "loaded",
+     "s": 174.777,
+     "e": 175.017
+    },
+    {
+     "w": "the",
+     "s": 175.017,
+     "e": 175.177
+    },
+    {
+     "w": "passengers",
+     "s": 175.177,
+     "e": 175.697
+    },
+    {
+     "w": "and",
+     "s": 175.697,
+     "e": 175.857
+    },
+    {
+     "w": "rowed",
+     "s": 175.857,
+     "e": 176.097
+    },
+    {
+     "w": "across,",
+     "s": 176.097,
+     "e": 176.737
+    },
+    {
+     "w": "leaving",
+     "s": 176.817,
+     "e": 177.177
+    },
+    {
+     "w": "a",
+     "s": 177.177,
+     "e": 177.257
+    },
+    {
+     "w": "bright",
+     "s": 177.257,
+     "e": 177.576
+    },
+    {
+     "w": "ribbon",
+     "s": 177.576,
+     "e": 177.857
+    },
+    {
+     "w": "across",
+     "s": 177.857,
+     "e": 178.297
+    },
+    {
+     "w": "the",
+     "s": 178.297,
+     "e": 178.416
+    },
+    {
+     "w": "bridge",
+     "s": 178.416,
+     "e": 178.697
+    },
+    {
+     "w": "entrance",
+     "s": 178.697,
+     "e": 179.057
+    },
+    {
+     "w": "for",
+     "s": 179.057,
+     "e": 179.177
+    },
+    {
+     "w": "the",
+     "s": 179.177,
+     "e": 179.297
+    },
+    {
+     "w": "carpenter.",
+     "s": 179.297,
+     "e": 179.825
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "section": 7,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Goat sat in the middle holding the cake like a captain holding his precious wheel.",
+   "start": 180.055,
+   "end": 184.173,
+   "words": [
+    {
+     "w": "Goat",
+     "s": 180.085,
+     "e": 180.405
+    },
+    {
+     "w": "sat",
+     "s": 180.405,
+     "e": 180.685
+    },
+    {
+     "w": "in",
+     "s": 180.685,
+     "e": 180.765
+    },
+    {
+     "w": "the",
+     "s": 180.765,
+     "e": 180.885
+    },
+    {
+     "w": "middle",
+     "s": 180.885,
+     "e": 181.245
+    },
+    {
+     "w": "holding",
+     "s": 181.245,
+     "e": 181.605
+    },
+    {
+     "w": "the",
+     "s": 181.605,
+     "e": 181.725
+    },
+    {
+     "w": "cake",
+     "s": 181.725,
+     "e": 182.045
+    },
+    {
+     "w": "like",
+     "s": 182.045,
+     "e": 182.205
+    },
+    {
+     "w": "a",
+     "s": 182.205,
+     "e": 182.245
+    },
+    {
+     "w": "captain",
+     "s": 182.245,
+     "e": 182.805
+    },
+    {
+     "w": "holding",
+     "s": 182.805,
+     "e": 183.165
+    },
+    {
+     "w": "his",
+     "s": 183.165,
+     "e": 183.364
+    },
+    {
+     "w": "precious",
+     "s": 183.364,
+     "e": 183.805
+    },
+    {
+     "w": "wheel.",
+     "s": 183.805,
+     "e": 184.163
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "section": 8,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "At the party Nella got the first slice.",
+   "start": 185.273,
+   "end": 187.454,
+   "words": [
+    {
+     "w": "At",
+     "s": 185.303,
+     "e": 185.423
+    },
+    {
+     "w": "the",
+     "s": 185.423,
+     "e": 185.543
+    },
+    {
+     "w": "party",
+     "s": 185.543,
+     "e": 185.903
+    },
+    {
+     "w": "Nella",
+     "s": 185.903,
+     "e": 186.263
+    },
+    {
+     "w": "got",
+     "s": 186.263,
+     "e": 186.423
+    },
+    {
+     "w": "the",
+     "s": 186.423,
+     "e": 186.583
+    },
+    {
+     "w": "first",
+     "s": 186.583,
+     "e": 186.903
+    },
+    {
+     "w": "slice.",
+     "s": 186.903,
+     "e": 187.444
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "section": 8,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "She gave half to the ant who'd looked underneath.",
+   "start": 187.674,
+   "end": 189.873,
+   "words": [
+    {
+     "w": "She",
+     "s": 187.704,
+     "e": 187.864
+    },
+    {
+     "w": "gave",
+     "s": 187.864,
+     "e": 188.104
+    },
+    {
+     "w": "half",
+     "s": 188.104,
+     "e": 188.384
+    },
+    {
+     "w": "to",
+     "s": 188.384,
+     "e": 188.504
+    },
+    {
+     "w": "the",
+     "s": 188.504,
+     "e": 188.744
+    },
+    {
+     "w": "ant",
+     "s": 188.744,
+     "e": 188.904
+    },
+    {
+     "w": "who'd",
+     "s": 188.904,
+     "e": 189.224
+    },
+    {
+     "w": "looked",
+     "s": 189.224,
+     "e": 189.823
+    },
+    {
+     "w": "underneath.",
+     "s": 189.823,
+     "e": 189.868
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "section": 8,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "When the carpenter finished, they crossed together.",
+   "start": 190.093,
+   "end": 192.443,
+   "words": [
+    {
+     "w": "When",
+     "s": 190.123,
+     "e": 190.283
+    },
+    {
+     "w": "the",
+     "s": 190.283,
+     "e": 190.403
+    },
+    {
+     "w": "carpenter",
+     "s": 190.403,
+     "e": 190.803
+    },
+    {
+     "w": "finished,",
+     "s": 190.803,
+     "e": 191.323
+    },
+    {
+     "w": "they",
+     "s": 191.443,
+     "e": 191.643
+    },
+    {
+     "w": "crossed",
+     "s": 191.643,
+     "e": 191.963
+    },
+    {
+     "w": "together.",
+     "s": 191.963,
+     "e": 192.433
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "section": 8,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Bump, bump, bump.",
+   "start": 192.663,
+   "end": 193.432,
+   "words": [
+    {
+     "w": "Bump,",
+     "s": 192.663,
+     "e": 192.876
+    },
+    {
+     "w": "bump,",
+     "s": 192.9,
+     "e": 193.112
+    },
+    {
+     "w": "bump.",
+     "s": 193.136,
+     "e": 193.349
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "section": 8,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Halfway home, Nella stopped again.",
+   "start": 193.652,
+   "end": 195.834,
+   "words": [
+    {
+     "w": "Halfway",
+     "s": 193.682,
+     "e": 194.122
+    },
+    {
+     "w": "home,",
+     "s": 194.122,
+     "e": 194.642
+    },
+    {
+     "w": "Nella",
+     "s": 194.682,
+     "e": 195.042
+    },
+    {
+     "w": "stopped",
+     "s": 195.042,
+     "e": 195.442
+    },
+    {
+     "w": "again.",
+     "s": 195.442,
+     "e": 195.824
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "section": 8,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Goat nearly dropped the empty plate.",
+   "start": 196.054,
+   "end": 197.812,
+   "words": [
+    {
+     "w": "Goat",
+     "s": 196.084,
+     "e": 196.364
+    },
+    {
+     "w": "nearly",
+     "s": 196.364,
+     "e": 196.684
+    },
+    {
+     "w": "dropped",
+     "s": 196.684,
+     "e": 197.044
+    },
+    {
+     "w": "the",
+     "s": 197.044,
+     "e": 197.164
+    },
+    {
+     "w": "empty",
+     "s": 197.164,
+     "e": 197.444
+    },
+    {
+     "w": "plate.",
+     "s": 197.444,
+     "e": 197.802
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "section": 8,
+   "speaker": "GOAT",
+   "style": null,
+   "text": "Another loose board?",
+   "start": 198.132,
+   "end": 199.155,
+   "words": [
+    {
+     "w": "Another",
+     "s": 198.132,
+     "e": 198.459
+    },
+    {
+     "w": "loose",
+     "s": 198.471,
+     "e": 198.696
+    },
+    {
+     "w": "board?",
+     "s": 198.709,
+     "e": 199.121
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "section": 8,
+   "speaker": "NELLA",
+   "style": null,
+   "text": "No. A lovely echo. Want a turn?",
+   "start": 199.475,
+   "end": 203.759,
+   "words": [
+    {
+     "w": "No.",
+     "s": 199.475,
+     "e": 199.921
+    },
+    {
+     "w": "A",
+     "s": 200.771,
+     "e": 200.896
+    },
+    {
+     "w": "lovely",
+     "s": 200.909,
+     "e": 201.471
+    },
+    {
+     "w": "echo.",
+     "s": 201.484,
+     "e": 201.996
+    },
+    {
+     "w": "Want",
+     "s": 202.859,
+     "e": 203.159
+    },
+    {
+     "w": "a",
+     "s": 203.171,
+     "e": 203.234
+    },
+    {
+     "w": "turn?",
+     "s": 203.246,
+     "e": 203.709
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "section": 8,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Six ants dropped a pea.",
+   "start": 204.079,
+   "end": 205.898,
+   "words": [
+    {
+     "w": "Six",
+     "s": 204.149,
+     "e": 204.589
+    },
+    {
+     "w": "ants",
+     "s": 204.589,
+     "e": 205.029
+    },
+    {
+     "w": "dropped",
+     "s": 205.029,
+     "e": 205.429
+    },
+    {
+     "w": "a",
+     "s": 205.429,
+     "e": 205.469
+    },
+    {
+     "w": "pea.",
+     "s": 205.469,
+     "e": 205.888
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "section": 8,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "From the river came a very small plip.",
+   "start": 206.118,
+   "end": 208.367,
+   "words": [
+    {
+     "w": "From",
+     "s": 206.148,
+     "e": 206.308
+    },
+    {
+     "w": "the",
+     "s": 206.308,
+     "e": 206.428
+    },
+    {
+     "w": "river",
+     "s": 206.428,
+     "e": 206.748
+    },
+    {
+     "w": "came",
+     "s": 206.748,
+     "e": 206.988
+    },
+    {
+     "w": "a",
+     "s": 206.988,
+     "e": 207.068
+    },
+    {
+     "w": "very",
+     "s": 207.068,
+     "e": 207.508
+    },
+    {
+     "w": "small",
+     "s": 207.508,
+     "e": 207.988
+    },
+    {
+     "w": "plip.",
+     "s": 207.988,
+     "e": 208.357
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "section": 9,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "One by one the party guests tried making the echo.",
+   "start": 209.467,
+   "end": 212.381,
+   "words": [
+    {
+     "w": "One",
+     "s": 209.497,
+     "e": 209.737
+    },
+    {
+     "w": "by",
+     "s": 209.737,
+     "e": 209.937
+    },
+    {
+     "w": "one",
+     "s": 209.937,
+     "e": 210.257
+    },
+    {
+     "w": "the",
+     "s": 210.257,
+     "e": 210.417
+    },
+    {
+     "w": "party",
+     "s": 210.417,
+     "e": 210.737
+    },
+    {
+     "w": "guests",
+     "s": 210.737,
+     "e": 211.057
+    },
+    {
+     "w": "tried",
+     "s": 211.057,
+     "e": 211.417
+    },
+    {
+     "w": "making",
+     "s": 211.417,
+     "e": 211.776
+    },
+    {
+     "w": "the",
+     "s": 211.776,
+     "e": 211.896
+    },
+    {
+     "w": "echo.",
+     "s": 211.896,
+     "e": 212.371
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "section": 9,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The birthday girl stamped once.",
+   "start": 212.601,
+   "end": 214.368,
+   "words": [
+    {
+     "w": "The",
+     "s": 212.631,
+     "e": 212.791
+    },
+    {
+     "w": "birthday",
+     "s": 212.791,
+     "e": 213.111
+    },
+    {
+     "w": "girl",
+     "s": 213.111,
+     "e": 213.351
+    },
+    {
+     "w": "stamped",
+     "s": 213.351,
+     "e": 213.831
+    },
+    {
+     "w": "once.",
+     "s": 213.831,
+     "e": 214.358
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "section": 9,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The bridge stamped back.",
+   "start": 214.588,
+   "end": 216.01,
+   "words": [
+    {
+     "w": "The",
+     "s": 214.618,
+     "e": 214.818
+    },
+    {
+     "w": "bridge",
+     "s": 214.818,
+     "e": 215.138
+    },
+    {
+     "w": "stamped",
+     "s": 215.138,
+     "e": 215.498
+    },
+    {
+     "w": "back.",
+     "s": 215.498,
+     "e": 216
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "section": 9,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Duck tapped with the umbrella.",
+   "start": 216.23,
+   "end": 217.703,
+   "words": [
+    {
+     "w": "Duck",
+     "s": 216.26,
+     "e": 216.58
+    },
+    {
+     "w": "tapped",
+     "s": 216.58,
+     "e": 216.9
+    },
+    {
+     "w": "with",
+     "s": 216.9,
+     "e": 217.06
+    },
+    {
+     "w": "the",
+     "s": 217.06,
+     "e": 217.18
+    },
+    {
+     "w": "umbrella.",
+     "s": 217.18,
+     "e": 217.693
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "section": 9,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Back came a sound like a little duckling knocking to be let out.",
+   "start": 217.923,
+   "end": 221.129,
+   "words": [
+    {
+     "w": "Back",
+     "s": 217.993,
+     "e": 218.233
+    },
+    {
+     "w": "came",
+     "s": 218.233,
+     "e": 218.433
+    },
+    {
+     "w": "a",
+     "s": 218.433,
+     "e": 218.473
+    },
+    {
+     "w": "sound",
+     "s": 218.473,
+     "e": 218.993
+    },
+    {
+     "w": "like",
+     "s": 218.993,
+     "e": 219.153
+    },
+    {
+     "w": "a",
+     "s": 219.153,
+     "e": 219.193
+    },
+    {
+     "w": "little",
+     "s": 219.193,
+     "e": 219.473
+    },
+    {
+     "w": "duckling",
+     "s": 219.473,
+     "e": 219.952
+    },
+    {
+     "w": "knocking",
+     "s": 219.952,
+     "e": 220.352
+    },
+    {
+     "w": "to",
+     "s": 220.352,
+     "e": 220.473
+    },
+    {
+     "w": "be",
+     "s": 220.473,
+     "e": 220.593
+    },
+    {
+     "w": "let",
+     "s": 220.593,
+     "e": 220.792
+    },
+    {
+     "w": "out.",
+     "s": 220.792,
+     "e": 221.119
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "section": 9,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Then it was Nella's turn.",
+   "start": 221.349,
+   "end": 222.384,
+   "words": [
+    {
+     "w": "Then",
+     "s": 221.379,
+     "e": 221.539
+    },
+    {
+     "w": "it",
+     "s": 221.539,
+     "e": 221.619
+    },
+    {
+     "w": "was",
+     "s": 221.619,
+     "e": 221.739
+    },
+    {
+     "w": "Nella's",
+     "s": 221.739,
+     "e": 222.059
+    },
+    {
+     "w": "turn.",
+     "s": 222.059,
+     "e": 222.374
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "section": 9,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "She put her ear to the rail and listened before making a sound.",
+   "start": 222.604,
+   "end": 226.081,
+   "words": [
+    {
+     "w": "She",
+     "s": 222.634,
+     "e": 222.834
+    },
+    {
+     "w": "put",
+     "s": 222.834,
+     "e": 222.994
+    },
+    {
+     "w": "her",
+     "s": 222.994,
+     "e": 223.154
+    },
+    {
+     "w": "ear",
+     "s": 223.154,
+     "e": 223.354
+    },
+    {
+     "w": "to",
+     "s": 223.354,
+     "e": 223.434
+    },
+    {
+     "w": "the",
+     "s": 223.434,
+     "e": 223.554
+    },
+    {
+     "w": "rail",
+     "s": 223.554,
+     "e": 224.034
+    },
+    {
+     "w": "and",
+     "s": 224.074,
+     "e": 224.274
+    },
+    {
+     "w": "listened",
+     "s": 224.274,
+     "e": 224.794
+    },
+    {
+     "w": "before",
+     "s": 224.874,
+     "e": 225.274
+    },
+    {
+     "w": "making",
+     "s": 225.274,
+     "e": 225.553
+    },
+    {
+     "w": "a",
+     "s": 225.553,
+     "e": 225.593
+    },
+    {
+     "w": "sound.",
+     "s": 225.593,
+     "e": 226.071
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "section": 9,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Underneath were river noises and leaf noises and six ants discussing the easiest way to get a pea into bed.",
+   "start": 226.301,
+   "end": 232.431,
+   "words": [
+    {
+     "w": "Underneath",
+     "s": 226.331,
+     "e": 226.851
+    },
+    {
+     "w": "were",
+     "s": 226.851,
+     "e": 227.051
+    },
+    {
+     "w": "river",
+     "s": 227.051,
+     "e": 227.291
+    },
+    {
+     "w": "noises",
+     "s": 227.291,
+     "e": 227.851
+    },
+    {
+     "w": "and",
+     "s": 227.851,
+     "e": 228.051
+    },
+    {
+     "w": "leaf",
+     "s": 228.051,
+     "e": 228.33
+    },
+    {
+     "w": "noises",
+     "s": 228.33,
+     "e": 228.891
+    },
+    {
+     "w": "and",
+     "s": 228.891,
+     "e": 229.051
+    },
+    {
+     "w": "six",
+     "s": 229.051,
+     "e": 229.491
+    },
+    {
+     "w": "ants",
+     "s": 229.491,
+     "e": 229.931
+    },
+    {
+     "w": "discussing",
+     "s": 229.931,
+     "e": 230.451
+    },
+    {
+     "w": "the",
+     "s": 230.451,
+     "e": 230.531
+    },
+    {
+     "w": "easiest",
+     "s": 230.531,
+     "e": 231.171
+    },
+    {
+     "w": "way",
+     "s": 231.171,
+     "e": 231.371
+    },
+    {
+     "w": "to",
+     "s": 231.371,
+     "e": 231.451
+    },
+    {
+     "w": "get",
+     "s": 231.451,
+     "e": 231.611
+    },
+    {
+     "w": "a",
+     "s": 231.611,
+     "e": 231.691
+    },
+    {
+     "w": "pea",
+     "s": 231.691,
+     "e": 231.931
+    },
+    {
+     "w": "into",
+     "s": 231.931,
+     "e": 232.091
+    },
+    {
+     "w": "bed.",
+     "s": 232.091,
+     "e": 232.411
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "section": 9,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "All was well.",
+   "start": 232.651,
+   "end": 233.284,
+   "words": [
+    {
+     "w": "All",
+     "s": 232.681,
+     "e": 232.841
+    },
+    {
+     "w": "was",
+     "s": 232.841,
+     "e": 233.001
+    },
+    {
+     "w": "well.",
+     "s": 233.001,
+     "e": 233.274
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "section": 9,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Nella played the birthday tune.",
+   "start": 233.504,
+   "end": 235.014,
+   "words": [
+    {
+     "w": "Nella",
+     "s": 233.534,
+     "e": 233.854
+    },
+    {
+     "w": "played",
+     "s": 233.854,
+     "e": 234.134
+    },
+    {
+     "w": "the",
+     "s": 234.134,
+     "e": 234.254
+    },
+    {
+     "w": "birthday",
+     "s": 234.254,
+     "e": 234.654
+    },
+    {
+     "w": "tune.",
+     "s": 234.654,
+     "e": 235.004
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "section": 9,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "From the opposite bank came the echo of a whole second elephant, playing every note just a little late.",
+   "start": 235.234,
+   "end": 240.929,
+   "words": [
+    {
+     "w": "From",
+     "s": 235.264,
+     "e": 235.424
+    },
+    {
+     "w": "the",
+     "s": 235.424,
+     "e": 235.544
+    },
+    {
+     "w": "opposite",
+     "s": 235.544,
+     "e": 235.984
+    },
+    {
+     "w": "bank",
+     "s": 235.984,
+     "e": 236.344
+    },
+    {
+     "w": "came",
+     "s": 236.344,
+     "e": 236.504
+    },
+    {
+     "w": "the",
+     "s": 236.504,
+     "e": 236.624
+    },
+    {
+     "w": "echo",
+     "s": 236.624,
+     "e": 236.944
+    },
+    {
+     "w": "of",
+     "s": 236.944,
+     "e": 237.224
+    },
+    {
+     "w": "a",
+     "s": 237.224,
+     "e": 237.344
+    },
+    {
+     "w": "whole",
+     "s": 237.344,
+     "e": 237.784
+    },
+    {
+     "w": "second",
+     "s": 237.784,
+     "e": 238.143
+    },
+    {
+     "w": "elephant,",
+     "s": 238.143,
+     "e": 238.784
+    },
+    {
+     "w": "playing",
+     "s": 238.864,
+     "e": 239.223
+    },
+    {
+     "w": "every",
+     "s": 239.223,
+     "e": 239.584
+    },
+    {
+     "w": "note",
+     "s": 239.584,
+     "e": 239.904
+    },
+    {
+     "w": "just",
+     "s": 240.024,
+     "e": 240.264
+    },
+    {
+     "w": "a",
+     "s": 240.264,
+     "e": 240.304
+    },
+    {
+     "w": "little",
+     "s": 240.304,
+     "e": 240.584
+    },
+    {
+     "w": "late.",
+     "s": 240.584,
+     "e": 240.919
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "section": 9,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Stopping to listen kept everyone safe, and it found a lovely echo too.",
+   "start": 241.149,
+   "end": 245.252,
+   "words": [
+    {
+     "w": "Stopping",
+     "s": 241.179,
+     "e": 241.619
+    },
+    {
+     "w": "to",
+     "s": 241.619,
+     "e": 241.699
+    },
+    {
+     "w": "listen",
+     "s": 241.699,
+     "e": 242.099
+    },
+    {
+     "w": "kept",
+     "s": 242.099,
+     "e": 242.379
+    },
+    {
+     "w": "everyone",
+     "s": 242.379,
+     "e": 242.859
+    },
+    {
+     "w": "safe,",
+     "s": 242.859,
+     "e": 243.538
+    },
+    {
+     "w": "and",
+     "s": 243.618,
+     "e": 243.739
+    },
+    {
+     "w": "it",
+     "s": 243.739,
+     "e": 243.819
+    },
+    {
+     "w": "found",
+     "s": 243.819,
+     "e": 244.058
+    },
+    {
+     "w": "a",
+     "s": 244.058,
+     "e": 244.098
+    },
+    {
+     "w": "lovely",
+     "s": 244.098,
+     "e": 244.538
+    },
+    {
+     "w": "echo",
+     "s": 244.538,
+     "e": 244.859
+    },
+    {
+     "w": "too.",
+     "s": 244.859,
+     "e": 245.242
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "section": 9,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Goodnight, Nella. If you enjoyed listening with Nella, ask a grown-up to subscribe to Cucu Adventures.",
+   "start": 245.472,
+   "end": 250.639,
+   "words": [
+    {
+     "w": "Goodnight,",
+     "s": 245.502,
+     "e": 245.902
+    },
+    {
+     "w": "Nella.",
+     "s": 245.902,
+     "e": 246.382
+    },
+    {
+     "w": "If",
+     "s": 246.502,
+     "e": 246.702
+    },
+    {
+     "w": "you",
+     "s": 246.702,
+     "e": 246.862
+    },
+    {
+     "w": "enjoyed",
+     "s": 246.862,
+     "e": 247.222
+    },
+    {
+     "w": "listening",
+     "s": 247.222,
+     "e": 247.582
+    },
+    {
+     "w": "with",
+     "s": 247.582,
+     "e": 247.742
+    },
+    {
+     "w": "Nella,",
+     "s": 247.742,
+     "e": 247.941
+    },
+    {
+     "w": "ask",
+     "s": 247.941,
+     "e": 248.461
+    },
+    {
+     "w": "a",
+     "s": 248.461,
+     "e": 248.542
+    },
+    {
+     "w": "grown-up",
+     "s": 248.542,
+     "e": 248.941
+    },
+    {
+     "w": "to",
+     "s": 248.941,
+     "e": 249.062
+    },
+    {
+     "w": "subscribe",
+     "s": 249.062,
+     "e": 249.582
+    },
+    {
+     "w": "to",
+     "s": 249.582,
+     "e": 249.662
+    },
+    {
+     "w": "Cucu Adventures.",
+     "s": 249.662,
+     "e": 250.629
+    }
+   ]
+  }
+ ]
+}

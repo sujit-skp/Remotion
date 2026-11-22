@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../fonts/fonts.css">
+<style>html,body{margin:0;background:#fbf3df;overflow:hidden}canvas{display:block}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+import * as A from '../budge/art.js';
+const sel = new URLSearchParams(location.search).get('sheet') || 'cast';
+await document.fonts.load('40px "Lilita One"'); await document.fonts.load('600 40px Fredoka'); await document.fonts.load('700 40px Fredoka');
+const C = document.getElementById('c'), x = C.getContext('2d');
+const card = (fn, W, H, p) => { const c = document.createElement('canvas'); c.width = W; c.height = H; fn(c.getContext('2d'), p); return c; };
+// h = on-sheet height of the drawing's own box (bh base px); the padded card is scaled the same
+function put(img, cx, by, h, bh, g, label, flip) { const s = h / bh, w = img.width * s, H = img.height * s; x.save(); x.translate(cx, 0); if (flip) x.scale(-1, 1); x.drawImage(img, -w / 2, by - g * s, w, H); x.restore(); if (label) { x.font = '600 32px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center'; x.fillText(label, cx, by + 44); } }
+window.render = t => {
+  x.fillStyle = '#fbf3df'; x.fillRect(0, 0, 1920, 1080); x.font = '60px "Lilita One"'; x.fillStyle = '#2f6b55'; x.textAlign = 'left';
+  if (sel === 'cast') {
+    x.fillText('The Elephant Who Wouldn’t Budge — the cast', 60, 84);
+    put(card(A.drawNella, A.NELLA.W, A.NELLA.H, {}), 330, 540, 330, A.NELLA.BH, A.NELLA.G, 'Nella');
+    put(card(A.drawGoat, A.GOAT.W, A.GOAT.H, { straw: 0 }), 820, 540, 360, A.GOAT.BH, A.GOAT.G, 'Goat');
+    put(card(A.drawDuck, A.DUCK.W, A.DUCK.H, { umb: 'open' }), 1220, 540, 260, A.DUCK.BH, A.DUCK.G, 'Duck');
+    put(card(A.drawGoat, A.GOAT.W, A.GOAT.H, { girl: true, arm: 'down' }), 1660, 540, 330, A.GOAT.BH, A.GOAT.G, 'The birthday girl');
+    put(card(A.drawAnts, A.ANTS.W, A.ANTS.H, { pea: 'carry' }), 380, 960, 150, A.ANTS.H, A.ANTS.G, 'Six ants and one pea');
+    put(card(A.drawAnt, A.ANT.W, A.ANT.H, { v: 'small' }), 790, 960, 130, A.ANT.H, A.ANT.G, 'The smallest ant');
+    put(card(A.drawAnt, A.ANT.W, A.ANT.H, { v: 'lookout' }), 1060, 960, 130, A.ANT.H, A.ANT.G, 'The lookout');
+    put(card(A.drawBeaver, A.BEAVER.W, A.BEAVER.H, { hammer: 1 }), 1380, 960, 330, A.BEAVER.BH, A.BEAVER.G, 'The carpenter');
+    put(card(A.drawTortoise, A.TORT.W, A.TORT.H, {}), 1730, 960, 150, A.TORT.H, A.TORT.G, 'Tortoise (Story 11)');
+  } else {
+    x.fillText('Nella — poses and expressions', 60, 84);
+    const T = A.TRUNK;
+    const P = [[{}, 'rest'], [{ trunk: T.up, mouth: 'open', talk: 1, brow: 'angry' }, 'This bridge is shut!'], [{ sit: 1, mouth: 'pout', eyes: 'closed', burn: 1, brow: 'sad' }, 'sits, ears burning'], [{ sit: 1, trunk: T.hook, mouth: 'smile' }, 'trunk hooks the umbrella'],
+      [{ sit: 1, heel: 1, ears: .6, eyes: 'closed', mouth: 'flat' }, 'listens, lifts one heel'], [{ earDown: 1, trunk: T.rail, eyes: 'closed', mouth: 'smile' }, 'ear to the rail'], [{ trunk: T.toot, eyes: 'happy', mouth: 'grin', ears: .4 }, 'plays the birthday tune'], [{ walk: 1, stride: 1, trunk: T.curl, slice: 1, eyes: 'happy', mouth: 'grin' }, 'walks, a slice of cake']];
+    P.forEach(([p, l], i) => put(card(A.drawNella, A.NELLA.W, A.NELLA.H, p), 240 + (i % 4) * 470, 520 + Math.floor(i / 4) * 470, 300, A.NELLA.BH, A.NELLA.G, l));
+  }
+};
+window.render(0); window.READY = true;
+</script></body></html>
