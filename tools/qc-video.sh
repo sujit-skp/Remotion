@@ -3,19 +3,21 @@
 # mixcheck.py), shared by every project. Prints a report, writes a contact sheet, ends with ONE line: "QC <label>: PASS|FAIL — …".
 #
 #   bash tools/qc-video.sh <video.mp4> <film-voice.wav> <start s in the film> <expected frames> <report.txt> <sheet.jpg> \
-#        [--label part2] [--lufs -14] [--end-ok 7] [--every 3] [--under 18]
+#        [--label part2] [--lufs -14] [--end-ok 7] [--every 3] [--under 18] [--size 960x540]
+#
+#   --size     expected WxH (default 3840x2160); low-res review copies before a 4K render use e.g. 960x540
 #
 #   --lufs     target integrated loudness (Cucu/Bazinga −14; Quill films use −16.6), window ±1.5 LU
 #   --end-ok   black/frozen picture is allowed only in the last N seconds (closing card + fade); 0 for a middle part
 #   --every    contact-sheet step in seconds (6 columns; a frame every 3 s is the house dense check)
 #   --under    music+SFX must sit at least this many dB under the voice (median of speech windows, mixcheck.py)
-# Gates: 3840x2160 · frame count == expected · an audio stream · loudness in window · true peak < −1 dBTP ·
+# Gates: --size (3840x2160) · frame count == expected · an audio stream · loudness in window · true peak < −1 dBTP ·
 #        no black ≥ 0.5 s / frozen ≥ 4 s outside the allowed end · music+SFX ≥ --under dB under the voice.
 # Exit code 0 = PASS, 2 = FAIL. Look at the contact sheet yourself as well — the numbers can't see a cropped leaf.
 set -uo pipefail
 in="$1"; voice="$2"; start="$3"; want="$4"; out="$5"; sheet="$6"; shift 6
-label=$(basename "${in%.*}"); lufs_t=-14; endok=0; every=3; minunder=18
-while [ $# -gt 0 ]; do case "$1" in --label) label="$2";; --lufs) lufs_t="$2";; --end-ok) endok="$2";; --every) every="$2";; --under) minunder="$2";; esac; shift 2; done
+label=$(basename "${in%.*}"); lufs_t=-14; endok=0; every=3; minunder=18; size=3840x2160
+while [ $# -gt 0 ]; do case "$1" in --label) label="$2";; --lufs) lufs_t="$2";; --end-ok) endok="$2";; --every) every="$2";; --under) minunder="$2";; --size) size="$2";; esac; shift 2; done
 HERE="$(cd "$(dirname "$0")" && pwd)"
 mkdir -p "$(dirname "$out")" "$(dirname "$sheet")"
 {
@@ -36,8 +38,8 @@ aud=$(grep -c 'codec_type=audio' "$out"); lufs=$(g 'I: -?[0-9.]+' 'I: '); peak=$
 dur=$(g 'duration=[0-9.]+' 'duration='); under=$(grep -oE 'under voice \(median\) -?[0-9.]+' "$out" | grep -oE '\-?[0-9.]+$')
 endt=$(awk -v d="$dur" -v e="$endok" 'BEGIN{print d-e}')
 bad=$(grep -oE "(black_start|freeze_start):[0-9.]+" "$out" | awk -F: -v e="$endt" -v ok="$endok" '{ if (!(ok > 0 && $2 >= e)) c++ } END{print c+0}')
-ok=$(awk -v w="$w" -v h="$h" -v f="$fr" -v want="$want" -v a="$aud" -v l="$lufs" -v t="$lufs_t" -v p="$peak" -v b="$bad" -v u="$under" -v mu="$minunder" \
-  'BEGIN{print (w==3840 && h==2160 && f==want && a>=1 && l>=t-1.5 && l<=t+1.5 && p<-1.0 && b==0 && u>=mu) ? "PASS" : "FAIL"}')
+ok=$(awk -v w="$w" -v h="$h" -v f="$fr" -v want="$want" -v a="$aud" -v l="$lufs" -v t="$lufs_t" -v p="$peak" -v b="$bad" -v u="$under" -v mu="$minunder" -v sz="$size" \
+  'BEGIN{print (w "x" h == sz && f==want && a>=1 && l>=t-1.5 && l<=t+1.5 && p<-1.0 && b==0 && u>=mu) ? "PASS" : "FAIL"}')
 line="$(date +%H:%M) QC $label: $ok — ${w}x${h}, ${fr}/${want} frames, ${dur}s, ${lufs} LUFS, peak ${peak} dBTP, black/freeze outside the end: ${bad}, music+SFX ${under} dB under voice"
 echo "$line" >> "$out"; echo "$line"
 [ "$ok" = PASS ] || exit 2

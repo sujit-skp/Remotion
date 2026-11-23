@@ -508,9 +508,10 @@ export function memoryBridge(w, h) {   // yesterday: Nella trotting over the bri
   x.fillStyle = '#7fd3f0'; x.beginPath(); x.ellipse(w * .5, h * .9, w * .45, h * .1, 0, 0, TAU); x.fill();
   rr(x, w * .05, h * .74, w * .9, h * .07, 6); sh(x, PAL.wood, 5); x.strokeStyle = PAL.woodS; x.lineWidth = 3; for (let i = 1; i < 14; i++) { x.beginPath(); x.moveTo(w * (.05 + i * .064), h * .745); x.lineTo(w * (.05 + i * .064), h * .805); x.stroke(); }
   const n = cv(NELLA.W * RES, NELLA.H * RES); drawNella(n.getContext('2d'), { eyes: 'happy', mouth: 'grin', walk: 1.2, stride: 1, trunk: TRUNK.up });
-  const s = h * .62 / NELLA.BH; x.drawImage(n, w * .2, h * .76 - NELLA.G * s, NELLA.W * s, NELLA.H * s);
-  x.font = `${h * .13}px "Lilita One"`; x.textAlign = 'center'; x.lineJoin = 'round';
-  [[.62, .28], [.75, .2], [.88, .28]].forEach(([u, v]) => { x.lineWidth = 9; x.strokeStyle = INK; x.strokeText('bump', w * u, h * v); x.fillStyle = '#ffd23f'; x.fillText('bump', w * u, h * v); });
+  const s = h * .5 / NELLA.BH; x.drawImage(n, w * .47 - NELLA.W * s / 2, h * .76 - NELLA.G * s, NELLA.W * s, NELLA.H * s);
+  // three words in one spaced row along the top, clear of each other and of Nella's head (2026-11-23: they overlapped and sat on her head)
+  x.font = `${h * .12}px "Lilita One"`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.lineJoin = 'round';
+  [[.2, .12], [.5, .12], [.8, .12]].forEach(([u, v]) => { x.lineWidth = 9; x.strokeStyle = INK; x.strokeText('bump', w * u, h * v); x.fillStyle = '#ffd23f'; x.fillText('bump', w * u, h * v); });
   return c;
 }
 export function memoryBoat(w, h) {   // yesterday: the little red boat by the bank

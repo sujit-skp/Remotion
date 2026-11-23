@@ -8,6 +8,8 @@ export const RECTS = [];
 const SPK = { NELLA: ['Nella', '#8a86a8', '#2c2850'], GOAT: ['Goat', '#c99a3e', '#4a3410'], DUCK: ['Duck', '#37917b', '#123d33'], ANT: ['Smallest ant', '#c9573c', '#4a1a10'], LOOKOUT: ['Lookout ant', '#6aa82a', '#1f3a10'] };
 let CHARS = [], SHOT = 0;
 const cover = r => CHARS.reduce((s, c) => s + Math.max(0, Math.min(r[2], c.r[2]) - Math.max(r[0], c.r[0])) * Math.max(0, Math.min(r[3], c.r[3]) - Math.max(r[1], c.r[1])), 0);   // text rectangles drawn this frame (screen px), for the QA pass
+// boxes of the signs drawn this frame, also while they slide in or out — bubbles avoid them (2026-11-23: Goat's bubble popped over the leaving Chapter 7 card)
+let SIGNR = []; const onSigns = r => SIGNR.reduce((s, c) => s + Math.max(0, Math.min(r[2], c[2]) - Math.max(r[0], c[0])) * Math.max(0, Math.min(r[3], c[3]) - Math.max(r[1], c[1])), 0);
 const logo = new Image(); logo.src = '/CucuAdventures/public/brand/cucu-logo.png';   // hard link to Stories/cucu-logo-watermark.png
 await new Promise(r => { logo.onload = r; logo.onerror = r; });
 
@@ -40,9 +42,10 @@ function subs(x, t, TL) {
 // an[speaker] = {c: [x,y] face centre, r: face radius (px)}. The bubble goes above the head when there is room,
 // otherwise beside it; the tail always leaves the bubble on the side facing the speaker (never back into it).
 const BUB = new Map();
-function bubbles(x, t, TL, an, shotId) {
+function bubbles(x, t, TL, an, shotId, shotT) {
   for (const l of TL.lines) {
     if (l.speaker === 'NARRATOR' || t < l.start - .1 || t > l.end + .6) continue;
+    if (shotT !== undefined && shotT > l.start && shotT > l.end - .15) continue;   // the line was over before this shot began: no new bubble after the cut (2026-11-23, 248.6 s)
     const A = an[l.speaker]; if (!A) continue;
     const nxt = TL.lines.find(m => m.start > l.start + .01), endT = Math.min(l.end + .6, nxt ? nxt.start - .05 : 1e9);
     const kin = back(seg(t, l.start - .1, l.start + .15), 2.2), kout = 1 - ss(seg(t, endT - .25, endT)), k = kin * kout; if (k <= 0) continue;
@@ -54,17 +57,22 @@ function bubbles(x, t, TL, an, shotId) {
     const [cx, cy] = A.c, r = A.r, M = 60;
     // candidate places: above the head, or beside it (away from the other character first); never over another character
     const others = Object.entries(an).filter(([k, v]) => k !== l.speaker && v).map(([, v]) => v);
-    const hit = (bx, by) => cover([bx - 10, by - 24, bx + bw + 10, by + bh + 10]);
+    const hit = (bx, by) => cover([bx - 10, by - 24, bx + bw + 10, by + bh + 10]) + onSigns([bx - 10, by - 24, bx + bw + 10, by + bh + 10]);
     const away = others.length && others[0].c[0] < cx ? ['left', 'right'] : ['right', 'left'];
     const cand = [];
     { const y0 = cy - r - 70 - bh; if (y0 >= 110) cand.push(['down', clamp(cx - bw * .3, M, 1920 - M - bw), y0]); }
     for (const sd of away) { const y0 = clamp(cy - r * .9 - bh / 2, 110, 860 - bh); if (sd === 'left' && cx + r + 80 + bw <= 1920 - M) cand.push(['left', cx + r + 80, y0]); if (sd === 'right' && cx - r - 80 - bw >= M) cand.push(['right', cx - r - 80 - bw, y0]); }
     if (!cand.length) cand.push(['right', Math.max(M, cx - r - 80 - bw), clamp(cy - r * .9 - bh / 2, 110, 860 - bh)]);
     for (const sd of ['left', 'right']) for (const y0 of [110, 860 - bh]) cand.push(sd === 'left' ? ['corner-l', 70, y0] : ['corner-r', 1850 - bw, y0]);
-    let best = cand[0], bestHit = 1e12; for (const c of cand) { const h = hit(c[1], c[2]) + (c[0].startsWith('corner') ? 4000 : 0); if (h < bestHit - 1) { best = c; bestHit = h; } }
+    // keep the bubble and its name tag (drawn ~24 px above it) clear of the watermark (22..~200 x 22..90): top-left bubbles start at y 140 (2026-11-23)
+    // two ways out of the logo's corner: lower (y 140) or further right (x 230); the overlap test below picks the clearer one
+    // the two moved copies take the original's place in the order, so the placer's preference order (and its tie-breaks) stays as before
+    { const out = []; for (const c of cand) { if (c[1] < 230 && c[2] < 140) out.push([c[0], 230, c[2]], [c[0], c[1], 140]); else out.push(c); } cand.length = 0; cand.push(...out); }
+    // + a small pull toward the speaker (≤ ~100), so equal spots (e.g. two free corners) go to the speaker's side and the tail points at them (2026-11-23: Goat's bubble went to the far corner over Nella)
+    let best = cand[0], bestHit = 1e12; for (const c of cand) { const h = hit(c[1], c[2]) + (c[0].startsWith('corner') ? 4000 : 0) + Math.abs(c[1] + bw / 2 - cx) * .05; if (h < bestHit - 1) { best = c; bestHit = h; } }
     let [side, bx, by] = kept ? kept.place : best;
     let b0, b1, tip;
-    if (side === 'down') { const tx = clamp(cx, bx + 60, bx + bw - 60); b0 = [tx - 24, by + bh]; b1 = [tx + 22, by + bh]; tip = [lerp(tx, cx, .5), by + bh + 52]; }
+    if (side === 'down') { const tx = clamp(cx, bx + 60, bx + bw - 60); b0 = [tx - 24, by + bh]; b1 = [tx + 22, by + bh]; tip = [lerp(tx, cx, .5), by + bh + 34]; /* 34 (was 52): the tip stops ~36 px above the head, clear of tufts and bows (2026-11-23) */ }
     else if (side === 'left') { const ty = clamp(cy - r * .4, by + 40, by + bh - 40); b0 = [bx, ty - 20]; b1 = [bx, ty + 20]; tip = [bx - 58, ty + 14]; }
     else if (side === 'right') { const ty = clamp(cy - r * .4, by + 40, by + bh - 40); b0 = [bx + bw, ty - 20]; b1 = [bx + bw, ty + 20]; tip = [bx + bw + 58, ty + 14]; }
     else { const below = cy > by + bh, tx = clamp(cx, bx + 60, bx + bw - 60); if (below) { b0 = [tx - 24, by + bh]; b1 = [tx + 22, by + bh]; tip = [tx, by + bh + 52]; side = 'down'; } else if (cx > bx + bw) { const ty = by + bh / 2; b0 = [bx + bw, ty - 20]; b1 = [bx + bw, ty + 20]; tip = [bx + bw + 58, ty + 14]; side = 'right'; } else { const ty = by + bh / 2; b0 = [bx, ty - 20]; b1 = [bx, ty + 20]; tip = [bx - 58, ty + 14]; side = 'left'; } }
@@ -103,11 +111,11 @@ function sign(x, t, s) {
   const big = s.big ?? 80, cy = s.y ?? 150;
   if (s._shot !== SHOT) { s._shot = SHOT; s._x = undefined; }
   if (s._x === undefined) { const rows0 = s.lines ? s.lines : [[s.title]], fs0 = s.lines ? (s.lineSize ?? 54) : big; x.save(); x.font = `${fs0}px "Lilita One"`; const w0 = Math.min(1700, Math.max(s.minW ?? 520, ...rows0.map(r => x.measureText(r[0]).width + 140))), h0 = rows0.length * (fs0 + 16) + 92; x.restore();
-    let best = 1e12; for (const c of [s.x ?? 960, 960, w0 / 2 + 60, 1860 - w0 / 2]) { const v = cover([c - w0 / 2, cy - 72, c + w0 / 2, cy + h0]) + (c === (s.x ?? 960) ? 0 : 500); if (v < best) { best = v; s._x = c; } } }
+    let best = 1e12; for (const c of [s.x ?? 960, 960, w0 / 2 + 230, 1860 - w0 / 2]) { const v = cover([c - w0 / 2, cy - 72, c + w0 / 2, cy + h0]) + (c === (s.x ?? 960) ? 0 : 500); if (v < best) { best = v; s._x = c; } } }   // left spot starts at x 230, clear of the watermark (2026-11-23; was 60)
   const cx = s._x;
   x.save(); x.translate(cx, cy + drop); x.rotate(sw);
   const _rows = s.lines ? s.lines : [[s.title]], _fs = s.lines ? (s.lineSize ?? 54) : big; x.font = `${_fs}px "Lilita One"`;
-  { const w0 = Math.min(1700, Math.max(s.minW ?? 520, ..._rows.map(r => x.measureText(r[0]).width + 140))), h0 = _rows.length * (_fs + 16) + 92; if (kin > .95 && kout < .05) RECTS.push({ k: 'sign', id: s.title || s.rib, r: [cx - w0 / 2 - 10, cy + drop - 72, cx + w0 / 2 + 10, cy + drop + h0 - 16] }); }
+  { const w0 = Math.min(1700, Math.max(s.minW ?? 520, ..._rows.map(r => x.measureText(r[0]).width + 140))), h0 = _rows.length * (_fs + 16) + 92; if (kin > .95 && kout < .05) RECTS.push({ k: 'sign', id: s.title || s.rib, r: [cx - w0 / 2 - 10, cy + drop - 72, cx + w0 / 2 + 10, cy + drop + h0 - 16] }); SIGNR.push([cx - w0 / 2 - 10, cy + drop - 72, cx + w0 / 2 + 10, cy + drop + h0 - 16]); }
   const rows = s.lines ? s.lines : [[s.title]], fs = s.lines ? (s.lineSize ?? 54) : big;
   x.font = `${fs}px "Lilita One"`; const w = Math.min(1700, Math.max(s.minW ?? 520, ...rows.map(r => x.measureText(r[0]).width + 140))), h = rows.length * (fs + 16) + 92;
   x.strokeStyle = '#6b5a4a'; x.lineWidth = 3; x.beginPath(); x.moveTo(-w * .38, -40); x.lineTo(-w * .38, -460); x.moveTo(w * .38, -40); x.lineTo(w * .38, -460); x.stroke();
@@ -131,9 +139,11 @@ function sign(x, t, s) {
   x.restore();
 }
 const ACT = new Map();
-function action(x, t, a, shotId) {
+function action(x, t, a, shotId, shotT) {
   const { t0, text, col = ['#fff35a', '#ff9a2e'], d = 1.3, size = 130, rays = true } = a;
-  if (t < t0 || t > t0 + d) return; const key = t0 + text + ':' + shotId;
+  if (t < t0 || t > t0 + d) return;
+  if (shotT !== undefined && shotT - t0 > .4) return;   // a word that began well before this shot ends at the cut (2026-11-23: a fading CREAK! sat under a new bubble at 35.0 s)
+  const key = t0 + text + ':' + shotId;
   let p = ACT.get(key);
   if (!p) { const p0 = typeof a.p === 'function' ? a.p() : a.p; if (!p0) return; x.save(); x.font = `italic ${size}px "Lilita One"`; const tw0 = x.measureText(text).width; x.restore();
     let best = 1e12; for (const q of a.fixed ? [p0] : [p0, [440 + tw0 / 2, 260], [1480 - tw0 / 2, 260], [960, 230], [300 + tw0 / 2, 560], [1620 - tw0 / 2, 560]]) { const v = cover([q[0] - tw0 / 2, q[1] - size * .6, q[0] + tw0 / 2, q[1] + size * .6]) + (q === p0 ? 0 : 800); if (v < best) { best = v; p = q; } } ACT.set(key, p); }
@@ -173,11 +183,11 @@ function subscribe(x, t, s) {
   x.restore();
 }
 export function draw(x, t, c) {
-  RECTS.length = 0; CHARS = c.chars || []; SHOT = c.shot;
+  RECTS.length = 0; SIGNR = []; CHARS = c.chars || []; SHOT = c.shot;
   for (const s of c.signs) sign(x, t, s);
-  for (const a of c.actions) action(x, t, a, c.shot);
+  for (const a of c.actions) action(x, t, a, c.shot, c.shotT);
   for (const m of [].concat(c.memory || [])) cloud(x, t, m); rings(x, t, c.rings);
-  bubbles(x, t, c.TL, c.an, c.shot);
+  bubbles(x, t, c.TL, c.an, c.shot, c.shotT);
   subscribe(x, t, c.sub);
   subs(x, t, c.TL);
   if (logo.naturalWidth) { const hh = 68, ww = hh * logo.naturalWidth / logo.naturalHeight; x.save(); x.globalAlpha = .9; x.drawImage(logo, 22, 22, ww, hh); x.restore(); }

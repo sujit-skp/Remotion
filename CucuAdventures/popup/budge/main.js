@@ -17,17 +17,20 @@ import * as A from './art.js';
 import * as HUD from './hud.js';
 
 const Q = new URLSearchParams(location.search), RQ = +(Q.get('res') || 1);
+// R3 = resolution of the 3D scene only (2026-11-23 speed-up): the paper scene can be drawn smaller than the overlay (subtitles,
+// bubbles, signs, watermark stay at RQ) and is scaled up when the two are combined. Default R3 = RQ: nothing changes.
+const R3 = +(Q.get('r3d') || RQ);
 setRes(RQ);
 const W = 1920, H = 1080;
 const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
-renderer.setPixelRatio(1); renderer.setSize(W * RQ, H * RQ, false); renderer.domElement.style.width = W + 'px'; renderer.domElement.style.height = H + 'px';
+renderer.setPixelRatio(1); renderer.setSize(Math.round(W * R3), Math.round(H * R3), false); renderer.domElement.style.width = W + 'px'; renderer.domElement.style.height = H + 'px';
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
 renderer.toneMapping = THREE.NeutralToneMapping; renderer.outputColorSpace = THREE.SRGBColorSpace;
 document.getElementById('stage').appendChild(renderer.domElement);
 const ovC = document.getElementById('ov'); ovC.width = W * RQ; ovC.height = H * RQ; ovC.style.width = W + 'px'; ovC.style.height = H + 'px';
 const OX = ovC.getContext('2d');
 const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(30, W / H, .003, 30);
-const post = makePost(renderer, scene, cam, W * RQ, H * RQ);
+const post = makePost(renderer, scene, cam, Math.round(W * R3), Math.round(H * R3));
 
 // ================= timing =================
 await Promise.all(['500 40px Fredoka', '600 40px Fredoka', '700 40px Fredoka', '40px "Lilita One"'].map(f => document.fonts.load(f, 'Aa')));
@@ -617,7 +620,8 @@ const WIDE2 = fit(-.03, -.008, .11, .2, { aper: 2.1 });
 shot(TA.b + .3, fit(-.165, -.014, .085, .2, { aper: 2.3 }), .97, 1.5);
 shot(LN(59).start - .05, fit(-.16, -.012, .08, .18, { aper: 2.3 }), .97);
 shot(LN(60).start - .05, fit(-.13, -.008, .12, .18, { aper: 2.2 }), .975);
-shot(LN(61).start - .05, fit(-.105, -.004, .05, .222, { aper: 2.5 }), .95);
+// 2026-11-23: was fit(-.105, -.004, .05, .222) — the low camera put the umbrella's arch across Nella's face and cut the lifted umbrella's top
+shot(LN(61).start - .05, fit(-.12, -.006, .1, .2, { e: .4, aper: 2.4 }), .95);
 shot(LN(63).start - .05, fit(-.11, 0, .09, .21, { aper: 2.3 }), .97);
 shot(LN(64).start - .05, fit(-.1, -.004, .11, .205, { aper: 2.2 }), .98);
 shot(T.row0 + .4, WIDE2, .98);
@@ -634,11 +638,13 @@ shot(LN(68).start - .05, fit(-.13, 0, .066, .205, { aper: 2.4 }), .96);
 shot(LN(69).start - .05, WIDE3, .98);
 shot(LN(70).start - .05, fit(.0, 0, .075, .18, { aper: 2.3 }), .97);
 shot(LN(71).start - .05, fit(.0, 0, .075, .18, { aper: 2.3 }), .97);
-shot(LN(73).start - .05, fit(.0, 0, .075, .18, { aper: 2.3 }), .97);
+// 2026-11-23: was fit(.0, 0, .075, .18) — no room above Nella's head, so her bubble went over Goat (pointing at him); more headroom
+shot(LN(73).start - .05, fit(.0, 0, .095, .18, { aper: 2.3 }), .97);
 shot(LN(74).start - .05, fit(.01, -.004, .078, .19, { e: .4, aper: 2.4 }), .975);
 shot(LN(76).start - .05, WIDE3, .97);
-shot(LN(77).start - .05, fit(.16, 0, .057, .19, { aper: 2.4 }), .97);
-shot(LN(79).start - .05, fit(.16, 0, .057, .19, { aper: 2.4 }), .97);
+// 2026-11-23: was yt .057 — Duck's tail and Tortoise's tail sat ~15 px from the left/right edges; ~12% wider keeps both well inside
+shot(LN(77).start - .05, fit(.16, 0, .064, .19, { aper: 2.4 }), .97);
+shot(LN(79).start - .05, fit(.16, 0, .064, .19, { aper: 2.4 }), .97);
 shot(LN(81).start - .05, fit(.0, 0, .075, .18, { e: .2, aper: 2.3 }), .97);
 shot(LN(84).start - .05, WIDE3, .97);
 shot(LN(85).start - .05, fit(.07, 0, .12, .17, { aper: 2.2 }), .985);
@@ -747,7 +753,8 @@ ev(END0, 'fold', { d: 1.3 }); ev(SHUT2 - .4, 'fold', { d: .3 }); ev(SHUT2a, 'cre
 EV.sort((a, b) => a.t - b.t);
 window.EV = EV; window.DUR = DUR;
 CONF.push([T.slice, .13, .03, .16], [T.moral, .05, .03, .19]);
-PUFFS.push([SHUT, 0, .03, .15, 2.4], [OPEN1 - .1, 0, 0, .14, 1.8], [T.sit + .35, -.04, .006, .175, .7], [T.tip, BX0 + PLW * 2.5, .006, BZ, .6], [T.umbUp, -.105, .01, .222, .8], [SHUT2, 0, .03, .15, 2.4], [T.stamp, .158, .0, .17, .5]);
+// SHUT2's puff (book closing at the end) moved from the cover centre to its front edge, smaller: it covered the title (2026-11-23)
+PUFFS.push([SHUT, 0, .03, .15, 2.4], [OPEN1 - .1, 0, 0, .14, 1.8], [T.sit + .35, -.04, .006, .175, .7], [T.tip, BX0 + PLW * 2.5, .006, BZ, .6], [T.umbUp, -.105, .01, .222, .8], [SHUT2, 0, .004, .29, 1.6], [T.stamp, .158, .0, .17, .5]);
 SPARK.push([T.upNail + .4, .02, .03, .2, 1.2], [T.gap + .3, BX0 + PLW * 2.5, .0, BZ + .01, 1.4], [T.umbUp + .3, -.105, .01, .222, 1.4], [T.ribbon + .1, -.06, .01, .032, 1], [T.slice, .13, .03, .17, 1], [T.half + .4, .1, .006, .24, 1], [LN(86).end, .19, .03, .07, 1.4]);
 SPLASH.push([T.plop, .035, .0, .245, 1], [T.plipR, .024, .0, .212, .7], [T.tip, BX0 + PLW * 2.5, .0, BZ + .02, .6]);
 for (let t = T.row0 + .3; t < T.row1 - .2; t += 1.2) { const tt = t; SPLASH.push([t, () => boatX(tt) - .02, 0, .226, .7]); }
@@ -761,7 +768,7 @@ window.render = function (t) {
   if (tr) { const lf = book.leafFront.material, lb = book.leafBack.material; lf.map = lf.emissiveMap = GROUND[tr.from]; lb.map = lb.emissiveMap = SKY[tr.to]; lf.needsUpdate = lb.needsUpdate = true; book.setLeaf(eio(seg(t, tr.a + .45, tr.b - .3))); }
   else book.setLeaf(0);
   const si = shotIndex(t), hid = fgHidden(si), hidPrev = si > 0 ? fgHidden(si - 1) : new Set(), st0 = SHOTS[si].t;
-  for (const r of POPS) { let k = popK(r, t); if (r.fg) { const a = hid.has(r), b = hidPrev.has(r); if (a && !b) k *= 1 - ss(seg(t, st0, st0 + .35)); else if (a) k = 0; else if (b) k *= ss(seg(t, st0, st0 + .35)); } r.g.visible = k > .002; if (!r.g.visible) continue; r.g.rotation.x = r.dir * (Math.PI / 2) * (1 - k); if (r.sway) r.m.rotation.z = Math.sin(t * 1.6 + r.ph) * r.sway * k; }
+  for (const r of POPS) { let k = popK(r, t); if (r.fg) { const a = hid.has(r), b = hidPrev.has(r); if (a) k = 0; /* hidden at the cut itself (2026-11-23; it used to shrink away visibly during the new shot's first 0.35 s) */ else if (b) k *= ss(seg(t, st0, st0 + .35)); } r.g.visible = k > .002; if (!r.g.visible) continue; r.g.rotation.x = r.dir * (Math.PI / 2) * (1 - k); if (r.sway) r.m.rotation.z = Math.sin(t * 1.6 + r.ph) * r.sway * k; }
   // the bridge and the bunting (spreads 1 and 3), the party bunting (spread 2)
   const kb = sp !== 2 ? S1(t, .17) : 0; bridge.visible = kb > .01; bridge.scale.set(1, Math.max(.01, kb), 1);
   const kbu = sp !== 2 ? S1(t, .06) : 0; bunting.visible = kbu > .01; bunting.scale.set(1, Math.max(.01, kbu), 1);
@@ -794,7 +801,12 @@ window.render = function (t) {
   if (umbHook.visible) {
     const tip = nTip(), fly = seg(t, T.toss, T.toss + .55), back2 = seg(t, T.umbBack, T.umbBack + .5);
     const from = new THREE.Vector3(-.165, .05, .21), to = new THREE.Vector3(tip.x, tip.y, BZ + BDp / 2 + .007), home = new THREE.Vector3(-.175, .03, .212);
-    const pnt = fly < 1 ? from.clone().lerp(to, eio(fly)).add(new THREE.Vector3(0, Math.sin(fly * Math.PI) * .03, 0)) : back2 > 0 ? to.clone().lerp(home, eio(back2)).add(new THREE.Vector3(0, Math.sin(back2 * Math.PI) * .03, 0)) : to;
+    // 2026-11-23: the flights (Duck → trunk tip, trunk tip → Duck) went in FRONT of Nella and crossed her face; now the umbrella
+    // steps back to z ≈ .155 (behind her card at NZ .175, in front of the bridge's back rail) for most of the flight and only comes
+    // forward at the trunk tip and at Duck, so she hides it instead of it covering her eyes
+    const behind = (u, a, b) => -.055 * Math.min(1, u / a) * Math.min(1, (1 - u) / b);
+    const pnt = fly < 1 ? from.clone().lerp(to, eio(fly)).add(new THREE.Vector3(0, Math.sin(fly * Math.PI) * .03, behind(fly, .25, .12)))
+      : back2 > 0 ? to.clone().lerp(home, eio(back2)).add(new THREE.Vector3(0, Math.sin(back2 * Math.PI) * .03, behind(back2, .12, .25))) : to;
     umbHook.position.copy(pnt); umbHook.rotation.set(0, 0, fly < 1 ? fly * TAU : back2 > 0 ? -back2 * TAU : 0);
     UMB_TIP = new THREE.Vector3(pnt.x + .0025, pnt.y - .022, pnt.z);
   }
@@ -852,7 +864,7 @@ window.render = function (t) {
   // camera
   const C = camAt(t); cam.position.copy(C.pos); cam.fov = C.fov;
   cam.lookAt(C.tgt); cam.updateProjectionMatrix(); cam.updateMatrixWorld(); camQ.copy(cam.quaternion);
-  post.dof.focus = C.pos.distanceTo(C.tgt); post.dof.aper = C.aper; post.dof.maxCoc = 14 * RQ;
+  post.dof.focus = C.pos.distanceTo(C.tgt); post.dof.aper = C.aper * R3 / RQ; post.dof.maxCoc = 14 * R3;   // blur keeps the same size on screen when R3 < RQ
   post.vig.uniforms.warm.value = sp === 3 ? .18 : .1; post.vig.uniforms.amt.value = .3; post.bloom.strength = .1;
   for (const p of PS) p.userData.update(t);
   scene.updateMatrixWorld(true); post.composer.render();
@@ -866,9 +878,9 @@ window.render = function (t) {
   if (look.root.visible) an.LOOKOUT = face(look, A.ANT_PTS.face, A.ANT_PTS.r);
   OX.setTransform(RQ, 0, 0, RQ, 0, 0); OX.clearRect(0, 0, W, H);
   const echoAt = () => toScreen(S.localToWorld(new THREE.Vector3(.19, .03, .07)));
-  HUD.draw(OX, t, { TL, an, DUR, signs: SIGNS, actions: ACTIONS, shot: shotIndex(t), chars: charRects(),
+  HUD.draw(OX, t, { TL, an, DUR, signs: SIGNS, actions: ACTIONS, shot: shotIndex(t), shotT: SHOTS[shotIndex(t)].t, chars: charRects(),
     memory: [{ t0: SEC(2) + 2.95, t1: LN(12).end + .2, at: [an.NELLA ? clamp(an.NELLA.c[0] - 560, 420, 1500) : 600, 250], img: memBridge, puffs: [[300, 200, 16], [250, 150, 24]] },
-      { t0: LN(60).start + .1, t1: LN(60).end + .3, at: [an.NELLA ? clamp(an.NELLA.c[0] + 560, 420, 1500) : 1300, 250], img: memBoat, puffs: [[-300, 200, 16], [-250, 150, 24]] }],
+      { t0: LN(60).start + .1, t1: LN(60).end + .05, at: [an.NELLA ? clamp(an.NELLA.c[0] + 560, 420, 1500) : 1300, 250], img: memBoat, puffs: [[-300, 200, 16], [-250, 150, 24]] }]   /* t1 = end + .05 (was + .3): its fade used to run 0.2 s into the next shot (2026-11-23) */,
     rings: t > T.stampBack - .1 && t < T.stampBack + 1.4 ? { t0: T.stampBack - .1, t1: T.stampBack + 1.4, at: echoAt } : t > T.knock && t < T.knock + 1.4 ? { t0: T.knock, t1: T.knock + 1.4, at: echoAt } : t > T.tune0 + ECHO_D && t < T.tune0 + 3.4 ? { t0: T.tune0 + ECHO_D, t1: T.tune0 + 3.4, at: echoAt } : null,
     sub: { t0: WD(88, 'subscribe') - .1, y: 870 } });
 };

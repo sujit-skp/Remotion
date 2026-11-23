@@ -17,5 +17,4 @@ python -X utf8 $E/mix.py ../../popup/budge/events.json media/audio/film-voice.wa
 head -2 mix-report.txt
 rm -f media/audio/film-mix.m4a
 echo "$(date +%H:%M) rendering"
-sh render-all.sh && sh finish.sh && bash qc-part.sh film
-echo "$(date +%H:%M) GO-DONE"
+if sh render-all.sh && sh finish.sh && bash qc-part.sh film; then echo "$(date +%H:%M) GO-DONE"; else echo "$(date +%H:%M) GO-FAILED"; fi

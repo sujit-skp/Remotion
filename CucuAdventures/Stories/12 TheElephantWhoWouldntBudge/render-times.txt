@@ -1,0 +1,40 @@
+# Story 12 4K render times (2026-11-23)
+part1  start 16:56:26  (first frame 16:56:49)
+part1  render done 17:20:14 (1405 s = 23:25)  sound 17:20:33  QC PASS 17:21:43
+part2  start 17:21:52
+part1  needs re-render: memory-cloud words overlap Nella's head (43-49 s) - fixed in art.js memoryBridge
+part2  end (render+sound+QC) 17:47:11  done 1430s
+part2  QC PASS 17:47 (render 1430 s = 23:50)
+part3  start 17:47:40
+--- new method (wcvideo), 2026-11-23 evening ---
+720p part1  start 18:52:13
+720p part1  render done 18:54:14  (121 s)
+18:54 QC 720p part1: FAIL — 1280x720, 3120/3120 frames, 104.000000s, -14.5 LUFS, peak -1.7 dBTP, black/freeze outside the end: 0, music+SFX 18.4 dB under voice
+18:55 QC 720p part1: PASS — 1280x720, 3120/3120 frames, 104.000000s, -14.5 LUFS, peak -1.7 dBTP, black/freeze outside the end: 0, music+SFX 18.4 dB under voice
+720p part1  start 18:57:56
+720p part1  render done 19:00:05  (129 s)
+19:00 QC 720p part1: PASS — 1280x720, 3120/3120 frames, 104.000000s, -14.5 LUFS, peak -1.7 dBTP, black/freeze outside the end: 0, music+SFX 18.4 dB under voice
+720p part2  start 19:00:46
+720p part2  render done 19:03:01  (135 s)
+19:03 QC 720p part2: PASS — 1280x720, 3120/3120 frames, 104.000000s, -14.2 LUFS, peak -1.6 dBTP, black/freeze outside the end: 0, music+SFX 20.9 dB under voice
+720p part3  start 19:04:54
+720p part3  render done 19:07:17  (143 s)
+19:07 QC 720p part3: FAIL — 1280x720, 3124/3124 frames, 104.139000s, -15.7 LUFS, peak -1.7 dBTP, black/freeze outside the end: 0, music+SFX 19.7 dB under voice
+720p part2  start 19:10:13
+720p part2  render done 19:12:28  (135 s)
+19:12 QC 720p part2: PASS — 1280x720, 3120/3120 frames, 104.000000s, -14.2 LUFS, peak -1.6 dBTP, black/freeze outside the end: 0, music+SFX 20.9 dB under voice
+720p part3  start 19:12:50
+720p part3  render done 19:15:11  (141 s)
+19:15 QC 720p part3: FAIL — 1280x720, 3124/3124 frames, 104.139000s, -15.7 LUFS, peak -1.7 dBTP, black/freeze outside the end: 0, music+SFX 19.7 dB under voice
+--- 4K final, 2026-11-23 ---
+4K part1  start 19:17:48
+4K part1  render done 19:34:49  (1021 s)
+19:35 QC 1: PASS — 3840x2160, 3120/3120 frames, 104.000000s, -14.5 LUFS, peak -1.7 dBTP, black/freeze outside the end: 0, music+SFX 18.4 dB under voice
+4K part2  start 19:35:43
+4K part2  render done 19:53:03  (1040 s)
+19:53 QC 2: PASS — 3840x2160, 3120/3120 frames, 104.000000s, -14.2 LUFS, peak -1.6 dBTP, black/freeze outside the end: 0, music+SFX 20.9 dB under voice
+4K part3  start 19:53:56
+4K part3  render done 20:15:37  (1301 s)
+20:16 QC 3: FAIL — 3840x2160, 3124/3124 frames, 104.139000s, -15.7 LUFS, peak -1.7 dBTP, black/freeze outside the end: 0, music+SFX 19.7 dB under voice
+20:18 QC film: PASS — 3840x2160, 9364/9364 frames, 312.200000s, -14.7 LUFS, peak -1.6 dBTP, black/freeze outside the end: 0, music+SFX 20.1 dB under voice
+film QC 105 s, done 20:18:41
