@@ -1,0 +1,37 @@
+Start the next Cucu Adventures story as a paper pop-up film, made the Story 12 way.
+
+STORY: Stories/13 MiloAndTheBeanstalkThatGrewThroughHisRoof/
+  (script: MiloAndTheBeanstalkThatGrewThroughHisRoof.txt · character refs: Character/V2/ · set ref: Scenes/01-Opening.png · thumbnail art: thumbnail/)
+  For a later story, change only this STORY line.
+
+READ FIRST: CucuAdventures/CLAUDE.md, especially "STRICT working rules" and Workflow step 5. Then use
+Stories/12 TheElephantWhoWouldntBudge/ (plan.md, preview.sh, render-all.sh, run-final.sh, qc-part.sh, finish.sh, parts-audio.sh)
+and popup/budge/ (main.js, art.js, hud.js) as the template.
+
+PIPELINE (no approval stops except the two marked WAIT):
+1. story-review skill → review.md → edited "Story Script.txt" (hook 80–90). Show the full VO script, WAIT for my OK.
+2. Voiceover with tools/cast.mjs (narrator Andrew HD, rate 0 everywhere, no sad style), timeline.py, own music bed (kidsmusic.py), mix.py.
+3. Build popup/<film>/ by copying the popup/budge structure. Draw the cast in code (art.js), using the Character/V2 PNGs only as
+   reference. Build the sets from the Scenes refs. Cast sheet + set stills → WAIT for my OK on the look.
+4. Before any render:
+   - After EVERY code edit, load the page once (one still) and confirm there is no [pageerror].
+   - In-page QA (render.mjs <film> qa 0 <dur>) must report 0 issues.
+   - Stills every 1.5 s over the whole film, all of them looked at. Check: faces covered, text in the logo corner, bubble tails,
+     text over text, edges < 60 px, anything lingering after a cut.
+5. 720p check per part: sh preview.sh <n> (WebCodecs wcvideo, about 2–2.5 min per part). Then QC with --size 1280x720, one frame
+   per second looked at, and 0.1 s strips across every cut. Fix, re-render that 720p part, repeat until clean.
+6. 4K ONCE: sh run-final.sh (render-all.sh on wcvideo --res 2, parts back to back with no GPU rest, sound + QC per part, join,
+   film QC, keeps the PC awake). Expect about 17–22 min per 104 s part. Every part's start, end and seconds go into render-times.txt.
+7. Look at every 4K contact sheet and the final stills. Then Package.md (long-form only, no Shorts or pins) and the thumbnails.
+   Delete the 720p copies and the temp files. Report the QC numbers and the render times.
+
+WHEN COPYING THE STORY 12 SCRIPTS, CHANGE:
+- the film name "budge" in preview.sh and render-all.sh
+- the part times FROM/TO in preview.sh, render-all.sh and parts-audio.sh (cut the film into parts of about 100 s each)
+- the frame counts FR in preview.sh and qc-part.sh, and the expected film frame count in qc-part.sh
+- the output file name in finish.sh and qc-part.sh
+Then run `sh -n` on each script.
+
+HARD RULES: one render at a time (never two in parallel). List the running render.mjs/ffmpeg processes before any GPU work.
+No "//" comment in the middle of a line. Run every changed script once on a known file before trusting it. Never fix by
+re-rendering 4K: fix at 720p. Don't commit until I ask.
