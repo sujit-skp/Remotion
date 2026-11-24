@@ -1,5 +1,16 @@
 # Story 12: What Overthinking Does to Your Brain (plan + status)
 
+## ✅ DELIVERED 2026-11-25 00:40 — film final, QC PASS (nothing left to render)
+- Film: `media/videos/What Overthinking Does to Your Brain - FULL-4K.mp4` — 3840×2160, 30 fps, 35375/35375 frames,
+  19:39.17, −23.8 LUFS, peak −4.8 dBTP, no black/freeze outside the 2.5 s end, music+SFX 21.2 dB under the voice,
+  A/V both start at 0, last frame black (Y 16), all 7 joins checked (join 7|8 frame-exact by per-frame MD5). QC report
+  `renders/qc-film.txt` + `.jpg`.
+- Package (from 2026-11-20, unchanged): Package.md (file name matches; 7 chapter stamps all fall on scene changes ≤ 19:39),
+  5 thumbnails `media/images/thumbnails/thumb1–5-8K.png` (7680×4320), 4 community cards (2160²). No Shorts (paused).
+- Cleaned (rule: parts go once the film is final): parts/, review/ (720p tests), full-audio.wav, per-part logs + QC.
+  To fix anything later: re-render the affected OT-PartN, re-render the audio (`renders/full-audio.sh`), re-join
+  (`renders/join-full.sh`, TS method). Not committed (commit only when the user asks).
+
 No user draft: the user asked (2026-11-20) to "follow the same path" as Quill & Kingdom — real research, write the script,
 score it, create the preview and prepare ALL parts, **but don't render**. Code: `src/Overthink/` (comps `OT-`).
 Process: research.md → script-beats.md (master) → story-review (review.md, hooks.txt) → voiceover → look sheet
@@ -12,7 +23,7 @@ Read BazingaReality/CLAUDE.md, then Stories/12 WhatOverthinkingDoesToYourBrain/p
 Status: Part 1 is rendered in 4K (with the neon props I approved, voice + SFX + music bed). Parts 2–8 are coded
 and have the same neon, but are not rendered yet.
 Do: stills check of Parts 2–8 with the neon (the lap moments + crops), the motion QA on a low-res proxy, then the
-4K part loop OT-Part2 → OT-Part8 (QC each part, 5-min GPU rest between parts), then join all 8 parts with the
+4K part loop OT-Part2 → OT-Part8 (QC each part, 2.5-min GPU rest between parts), then join all 8 parts with the
 full-audio.wav and a 2 s fade → "What Overthinking Does to Your Brain - FULL-4K.mp4", final QC.
 Long-form only (Shorts are paused). Commit only when I ask.
 ```
@@ -51,6 +62,64 @@ same files. Run every command from `BazingaReality/`.)
 - Stills: `npx remotion bundle src/Overthink/entry.tsx --out-dir=<tmp>` →
   `SCALE=0.5 OFFSET=0 node scripts/stills.cjs <tmp> OT-Full <dir> t1 t2 …` →
   `python -X utf8 "Stories/12 WhatOverthinkingDoesToYourBrain/scripts/tile.py" <dir>`.
+
+## ▶ SESSION 4 — 2026-11-24 (stills → motion QA → 4K Parts 2–8 → join)
+- 22:00 start. Machine idle (no render/ffmpeg processes), 147 GB free. full-audio.wav (11-21 21:55) still valid: the only
+  later change in the audio path is `ExtremeWealth/lib/sfx.tsx` ede8a36 = new SfxName types for Cucu (no level/rotation change).
+- `renders/join-full.sh` written (concat part01…08 `-c:v copy` + full-audio.wav, 2 s audio fade).
+- 22:01–22:08 stills: 343 (every 3 s, 151.5–1178.5, 0.5 scale) + 31 lap middles (960 px). Findings → fixes (picture only):
+  · 208–215 / 1171–1178 Trump's upright star touched the neon bedroom window → host points (staff out) in both scenes.
+  · 592–614 Wilson & Schooler pill ON the bay-0 shade (lap 590.8) → x BAY(0)−520; 625–635 "3 WEEKS LATER" touching the
+    bay-1 shade → y 185; 670–690 Iyengar pill over the bay-3 shade (lap 666.6) → x BAY(3)+420.
+  · 574–582 3:10 AM banner over the kitchen pendant (lap 574.8) → ClockBanner `side="right"` (new optional prop).
+  · Tool cards were all at (960,120): 1/2 covered the pendant (lap 890.3), 4 the bay shade (lap 992.7), 6 the screen top
+    (lap 1037.3) → per-card spots (1–2 top-right, 4 top-left, 6 inside the blank screen; 3 and 5 unchanged).
+  · 307–326 "?" on the UNFINISHED neon plate → x cabinet+235; Wells pill across the desk lamp → x desk−200, y 500.
+  · 748–760 Susan's name tag on the gilt frame's purple neon → x +60.
+  · ~741–745 Loop's feet below the frame in the WHY push-in (zoom 1.3) → zoom 1.15, focus y 520 (not neon; missed 11-20).
+  · Checked OK: every other lap fully on screen, no neon over faces; banners only looked cut in the sheets (tile label).
+  tsc (old WealthBuilder/TrickBrain3 errors only) + eslint clean. Shot timings unchanged → neon-shots.json still valid.
+- 22:09–22:27 proxy (640×360, 35375 frames) → motion-qa.py: 16 flags. FLASH ×9 = the designed iris/MatchFill wipes
+  (206.3, 466.7, 552.2, 573.6, 729.3, 744.0, 886.0, 1080.3); JITTER 192–202 = skit speaker bounce on a still camera; 854.3
+  = EyeOut dive; **1111.6 = real snap** (worry-log board swapped to the 91.4 % count in one frame) → 0.3 s crossfade.
+  Host point↔upright pose switches snap film-wide (same as approved Part 1) — left as is.
+- Round-2 fixes after the re-check stills: the moved Wells pill sat on the books → above WORKING ON IT (desk+120, y 150);
+  kitchen tree: "it's bad" was on Noah's hair (old) → (4200, 370), "it's late" → (4140, 250), first THEN I SAY y 185
+  (connector clear of the pendant), 3:10 banner leaves at everyA−0.6 (no overlap with the THEN I SAY pills); tool card 6
+  was wider than the screen → w 700 on the empty wall lower right (1480, 680). All re-checked in stills: clean.
+- Part 1 untouched by every fix (all changes are at t > 150.4 s; kit defaults unchanged).
+- 22:36 qc-video.sh tested on part01-4K: PASS (−23.5 LUFS, peak −4.9 dBTP, music+SFX 25.9 dB under the voice).
+- 22:37 **4K loop started**: `renders/part-loop.sh 2 8` (render → qc-video.sh → 2.5-min rest; user 22:52: "2.5 minute rest not 5"); status in
+  `renders/part-loop.status`, QC reports/sheets `renders/qc-partNN.{txt,jpg}`. Frames: P2 4697 · P3 4797 · P4 4473 ·
+  P5 4525 · P6 4946 · P7 4458 · P8 2967 (sum with P1 4512 = 35375). If interrupted: re-run with the first missing part.
+  · Part 2: rendered 22:37–22:47 (10 min) · QC PASS 4697/4697, −24.2 LUFS, peak −5.9 dBTP, music+SFX 27.4 dB under · join 1|2 identical frames · sheet OK.
+  · 22:52 loop stopped during the Part 2 rest and restarted at Part 3 with the 2.5-min rest (`part-loop.sh 3 8`).
+    ⚠ TaskStop killed only the wrapper shell: the old `part-loop.sh 2 8` kept going (its sleep was killed → it started Part 3 too)
+    = two Part 3 renders for ~1 min. Both trees killed (`taskkill /PID <loop bash> /T /F`), scratch empty, clean restart 22:53:41.
+    To stop the loop: taskkill /T on the `part-loop.sh` bash PID, then check no render-parts/node is left.
+  · Part 3: rendered 22:54–23:04 (10 min) · QC PASS 4797/4797, −23.7 LUFS, peak −4.8 dBTP; music+SFX 19.6 dB under (part
+    audio only, voice lag −0.31 ms / corr 0.993 inflates the residual; the join uses full-audio.wav) · join 2|3 identical · sheet OK.
+  · Part 4: rendered 23:08–23:19 (11 min) · QC PASS 4473/4473, −23.5 LUFS, peak −6.4 dBTP, 19.3 dB (same −0.31 ms lag) ·
+    join 3|4 sits inside the iris wipe (circle shrinks r175→r128 = wipe speed); Noah blinks on 14005 — same frame in the
+    continuous proxy, so not a join error · sheet OK.
+  · qc-video.sh sheets show only the first 108 s (6×6 at 3 s) → extra tail sheets `renders/qc-partNN-tail.jpg` (−ss 108):
+    Parts 2–4 tails checked, clean (banner right, tree off Noah's head, Wilson pill clear).
+  · Part 5: rendered 23:23–23:34 (10 min) · QC PASS 4525/4525, −23.5 LUFS, peak −6.2 dBTP, 19.7 dB (−0.31 ms lag) · join 4|5
+    identical · sheet + tail OK (WHY push-in keeps Loop in frame, Susan's tag clear of the frame neon).
+  · Part 6: rendered 23:38–23:51 (12 min) · QC PASS 4946/4946, −24.2 LUFS, peak −4.9 dBTP, 26.4 dB · join 5|6 identical
+    (Trump's lip-sync only) · sheet + tail OK (tool card 1 top-right, clear of the pendant).
+  · Part 7: rendered 23:55–00:04 (9 min) · QC PASS 4458/4458, −23.8 LUFS, peak −5.8 dBTP, 19.7 dB (−0.31 ms lag) · join 6|7
+    identical (lip-sync only) · sheet + tail OK (cards 2 top-right, 4 top-left, 6 lower-right wall; none on neon).
+  · Part 8: rendered 00:08–00:15 (6 min) · QC PASS 2967/2967, −23.8 LUFS, peak −6.1 dBTP, 18.9 dB (part audio) · join 7|8
+    identical · sheet (whole part) OK, picture fades at the end. **Loop done 00:15:44 — all 8 parts PASS.**
+  · 00:16 join started (`renders/join-full.sh` → join-full.log).
+  · 00:25 film QC **FAIL: 35371/35375 frames** — the mp4 concat demuxer (`-f concat … -c copy`) dropped 4 frames at part
+    edges and re-packed the timeline (video 1179.033 s vs audio 1179.157 s → picture up to 4 frames ahead of the sound by
+    the end). Fix: join through MPEG-TS (`-bsf:v h264_mp4toannexb -f mpegts` per part, `concat:` protocol, `-c copy`) →
+    35375 frames, regular 1/30 s steps. `join-full.sh` rewritten to the TS method.
+  · 00:34 film QC **PASS** (numbers in DELIVERED above). Chunk seams 466.867 / 931.667 s: max sample step 0.0010 / 0.0014
+    vs 0.05–0.07 in speech nearby → no click; the mixcheck "loudest residual at 930 s" is the voice-alignment shift at that
+    chunk edge (−0.69..0 ms), not a sound. 00:40 cleanup done.
 
 ## ▶ RESUME HERE — STATUS 2026-11-21 (session 3)
 - ✅ tsc (only the old TrickBrain3 error) + eslint src/Overthink clean after the FadeOut edit.
@@ -91,7 +160,7 @@ same files. Run every command from `BazingaReality/`.)
    `node ../tools/render-parts.mjs OT-PartN "Stories/12 WhatOverthinkingDoesToYourBrain/media/videos/parts/partNN-4K.mp4" --4k --max 200 --force`
    (N = 2…8, NN = 02…08; `--max 200` keeps Parts 3/6 (> 150 s) as one piece). After each: ffprobe (3840×2160, 30 fps,
    audio, length = the PARTS table), ebur128 (≈ −23.5 LUFS), contact sheet every 10 s + both sides of the join with the
-   previous part, log here → 5 min GPU rest → next part.
+   previous part, log here → 2.5-min GPU rest → next part.
 4. Join: write `renders/join-full.sh` from `Stories/10 WhatHappensToYourBrainWithoutSleep/renders/join-full.sh`
    (concat part01…08-4K `-c:v copy` + `media/audio/full-audio.wav` (still valid: the neon is picture only) as AAC 320k,
    2 s audio fade at the end; the picture already fades in OT-Part8) → `media/videos/What Overthinking Does to Your Brain

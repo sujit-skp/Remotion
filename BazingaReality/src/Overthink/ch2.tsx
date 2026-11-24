@@ -145,7 +145,7 @@ const Page: React.FC<{ readonly now: number }> = ({ now }) => {
 };
 
 const BedA: React.FC<{ readonly now: number }> = ({ now }) => (
-  <Bedroom now={now} keys={BED_KEYS} clock="11:30" host={{ x: HOST_BED, mood: now > T2.worst && now < T2.y1863 ? "worried" : "happy", o: win(now, T2.eleven + 0.4, T2.y1863 + 0.4) }}>
+  <Bedroom now={now} keys={BED_KEYS} clock="11:30" host={{ x: HOST_BED, point: true, mood: now > T2.worst && now < T2.y1863 ? "worried" : "happy", o: win(now, T2.eleven + 0.4, T2.y1863 + 0.4) }}>
     <Page now={now} />
     {now > ST3.start - 1.0 && (
       <Inset x={PAGE.x} y={PAGE.y} w={PAGE.w} h={PAGE.h} o={ease(now, ST3.start - 1.0, ST3.start - 0.3)}>
@@ -307,7 +307,7 @@ const HeadC: React.FC<{ readonly now: number }> = ({ now }) => {
         <Src x={HEAD.cabinet} y={905 - 760} t="Masicampo & Baumeister · 2011" p={pop(now, T2.masi) * (1 - ease(now, T2.rememb, T2.rememb + 0.4))} size={28} />
         <Sticky x={HEAD.cabinet + 10} y={905 - 600 + 148 + 66} lines={["WED 9 AM:", "call the bank"]} p={sticky} rot={-3} w={260} size={28} />
         {q > 0.01 && (
-          <g transform={`translate(${HEAD.cabinet + 130} ${905 - 690}) scale(${Math.min(1.1, q)})`}>
+          <g transform={`translate(${HEAD.cabinet + 235} ${905 - 690}) scale(${Math.min(1.1, q)})`}>
             <Txt x={0} y={0} t="?" size={120} color={PAL.coral} />
           </g>
         )}
@@ -334,7 +334,7 @@ const HeadC: React.FC<{ readonly now: number }> = ({ now }) => {
             </g>
             <Sticky x={HEAD.desk - 180} y={380} lines={["Worrying helps", "me cope."]} p={pop(now, T2.cope)} rot={-4} w={300} size={30} />
             <Sticky x={HEAD.desk + 200} y={400} lines={["If I worry,", "I'll be ready."]} p={pop(now, T2.prepared)} rot={3} w={300} size={30} c="#cfe3ff" />
-            <Src x={HEAD.desk} y={520} t="Wells · Metacognitions Questionnaire" p={pop(now, T2.wells)} size={26} />
+            <Src x={HEAD.desk + 120} y={150} t="Wells · Metacognitions Questionnaire" p={pop(now, T2.wells)} size={26} />
           </g>
         )}
       </Headroom>

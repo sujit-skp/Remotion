@@ -22,7 +22,7 @@ export const CHALK_Y = "#ffd75e";
 // ------------------------------------------------------------------ the night clock (chapter banners)
 export const NIGHT = ["10:47 PM", "11:30 PM", "12:40 AM", "1:55 AM", "3:10 AM", "4:20 AM", "5:30 AM", "9:00 AM"] as const;
 /** Chapter banner, screen space, top-left: a round clock + the time + the chapter title; slides in at `at`, out at `out`. */
-export const ClockBanner: React.FC<{ readonly now: number; readonly at: number; readonly out: number; readonly time: string; readonly title: string; readonly h?: number; readonly m?: number }> = ({
+export const ClockBanner: React.FC<{ readonly now: number; readonly at: number; readonly out: number; readonly time: string; readonly title: string; readonly h?: number; readonly m?: number; readonly side?: "left" | "right" }> = ({
   now,
   at,
   out,
@@ -30,11 +30,13 @@ export const ClockBanner: React.FC<{ readonly now: number; readonly at: number; 
   title,
   h = 11,
   m = 30,
+  side = "left",
 }) => {
   const k = ease(now, at, at + 0.5) * (1 - ease(now, out, out + 0.5));
   if (k <= 0.01) return null;
   const w = Math.max(time.length * 26, title.length * 20) + 190;
-  const x = 50 - (1 - k) * (w + 100);
+  // top-right when a set's neon hangs top-left of centre (Story 12, 3:10 AM kitchen pendant)
+  const x = side === "left" ? 50 - (1 - k) * (w + 100) : 1870 - w + (1 - k) * (w + 100);
   const ha = ((h % 12) / 12 + m / 720) * 2 * Math.PI;
   const ma = (m / 60) * 2 * Math.PI;
   return (

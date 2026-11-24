@@ -109,6 +109,10 @@ Reference build: `src/Brainwash/` + `Stories/07 HowBrainwashingActuallyWorks/` (
   says "don't stop", go part after part; otherwise show each part and wait.
   **Join rule (Story 11):** anything that starts animating before a cut (a slide crossfade at `at − fade`, a wipe) must exist in
   BOTH parts' scenes, or start after the cut — otherwise the next part's first frame jumps. Check a still either side of every join.
+  **Join through MPEG-TS, not the mp4 concat demuxer** (Story 12, 2026-11-25: `ffmpeg -f concat … -c copy` silently dropped
+  4 of 35375 frames at part edges → picture drifted ahead of the sound). Per part `-c copy -bsf:v h264_mp4toannexb -f mpegts`,
+  then `-i "concat:p01.ts|p02.ts|…" -c copy`; check `ffprobe -count_packets` = the sum of the parts' frames
+  (pattern: `Stories/12 …/renders/join-full.sh`).
   Join with `renders/join-full.sh` (2 s fade on the last
   part, one continuous audio track), then a whole-film stills check on the FINAL file (a frame every 3 s + both sides of each join).
 - **Voiceover**: Azure sometimes drops words (a zero-length word + digital silence) — `build-vo.py` checks every take and re-records;
@@ -260,10 +264,9 @@ YouTube refuses descriptions over 5,000 characters (count emoji as 2): trim else
 - 05 Why Some People Go Quiet (`src/GoQuiet/`, sequel to 04, reuses Ethan/Maya with its own Toon copy: hands with fingers, real seated pose): **done 2026-10-17** — film `Stories/05 WhySomePeopleGoQuite/media/videos/Why Some People Go Quiet - FULL-4K.mp4` (13:02), package, 4 thumbnails, community cards. Rule learned: `Cam04` must wrap the set too (`<Cam04><Set>…</Set></Cam04>`), or zooms slide characters off their furniture.
 - 06 Why Your Brain Freezes When Someone Compliments You (`src/BrainFreeze/`, comps `BF-`): **done 2026-10-17** — film `Stories/06 WhyBrainFreezes/media/videos/Why Your Brain Freezes - FULL-4K.mp4` (11:46), package, 4 thumbnails, 4 community cards; Shorts not made yet. Status in `Stories/06 WhyBrainFreezes/plan.md`. Lesson: anchor phrases to the part start (`at("…", PARTn_START)`), lines repeat. First story on the shared `src/core/` (Toon, MindBrain, palette).
 - 09 What Total Isolation Actually Does to Your Brain (`src/Isolation/`, comps `TI-`; Shorts `src/IsolationShorts/`): **done 2026-10-30** — 15 parts, film `Stories/09 WhatTotalIsolationActuallyDoes/media/videos/What Total Isolation Actually Does to Your Brain - FULL-4K.mp4` (40:43, music bed ducked under the voice), 4 thumbnails + 4 community cards (`src/Isolation/thumbs.tsx`, `community.tsx`), package, 3 Shorts in 4K. **The Shorts there are the reference for every new Short** (user, 2026-10-30: "script good, video not good for Shorts — use creativity, highly engaging"): bright cheerful look (a cave may be darker), frame 0 already a striking picture + an on-screen hook tag with different words from the voice, a new visual every 2–3 s (camera reveals/dives, split screens, pop-ups, visual metaphors), crossfades or camera moves between scenes (no busy whips), the host bigger on a flying hover-plate with his wand (`FlyingHost`, waves with the free hand), the Short ends on the subscribe CTA (no thank-you card).
-- 12 What Overthinking Does to Your Brain (`src/Overthink/`, comps `OT-`): **Part 1 of 8 rendered in 4K (2026-11-21)**; Parts 2–8
-  coded, not rendered. 19:37 film, night-hour-by-hour spine, Flow "place" inserts (`inserts.tsx`, ai-content yes), music bed
-  (`music.tsx`), SFX loudness PASS. **Neon props on the bright sets** (user, 2026-11-21, Story 11 v2 style without darkening):
-  `lib/neon.tsx` — one neon tube per room prop, one slow lap per scene, never the same prop twice in a row; laps planned by
-  `Stories/12 …/scripts/neon-scan.sh` → `lib/neon-shots.json` (re-run after any scene-timing change).
-  Resume from `Stories/12 WhatOverthinkingDoesToYourBrain/plan.md` "RESUME HERE" (stills + motion QA, 4K Parts 2–8, join).
+- 12 What Overthinking Does to Your Brain (`src/Overthink/`, comps `OT-`): **done 2026-11-25** — film
+  `Stories/12 WhatOverthinkingDoesToYourBrain/media/videos/What Overthinking Does to Your Brain - FULL-4K.mp4` (19:39, 8 parts,
+  QC PASS), package + 5 thumbnails + 4 community cards (2026-11-20). Night-hour-by-hour spine, Flow "place" inserts
+  (ai-content yes), music bed, **neon props on the bright sets** (`lib/neon.tsx`, one slow lap per scene, laps planned by
+  `Stories/12 …/scripts/neon-scan.sh` → `lib/neon-shots.json`). Status log in its `plan.md`.
 - 07 How Brainwashing Actually Works (`src/Brainwash/`, comps `BW-`): **done 2026-10-22** — hybrid documentary, 13 parts, film `Stories/07 HowBrainwashingActuallyWorks/media/videos/How Brainwashing Actually Works - FULL-4K.mp4` (37:01), package (5 title+thumbnail pairs, `ai-content: yes`), 5 long-form + 3 Shorts thumbnails, 4 community cards, 3 Shorts. **The reference for every new story** (see "Story 07 lessons" above).

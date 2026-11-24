@@ -86,7 +86,8 @@ const SK6 = skitWin(6);
 const HA_KEYS: readonly CamKey[] = [
   [0, 1.0, 1150, 540],
   [T6.notice - 0.2, 1.0, 1150, 540],
-  [T6.notice + 0.8, 1.3, SCREEN.x + SCREEN.w / 2, SCREEN.y + SCREEN.h / 2 + 60],
+  // 1.15 (was 1.3): keeps Loop's feet ~100 px inside the frame bottom while WHY swells (crop found 2026-11-24)
+  [T6.notice + 0.8, 1.15, SCREEN.x + SCREEN.w / 2, SCREEN.y + SCREEN.h / 2 + 160],
 ];
 const HeadA: React.FC<{ readonly now: number }> = ({ now }) => {
   const lines = now < T6.relax ? (now < T6.whyAlways ? "" : "Why do I always mess things up?") : "What's wrong with me?";
@@ -288,7 +289,7 @@ const LabB: React.FC<{ readonly now: number }> = ({ now }) => {
         <FrameContent now={now} />
         <BoardB now={now} />
         <SusanNH x={FRAME.x + FRAME.w + 230} y={905} scale={1.4} facing={-1} expression="happy" leftArm={14 + 50 * win(now, T6.described, T6.y1989)} rightArm={14} opacity={1 - ease(now, T6.after, T6.after + 0.6)} />
-        {pop(now, T6.susan) > 0.01 && now < T6.y1989 && <NameTag x={FRAME.x + FRAME.w + 230} y={300} name="SUSAN NOLEN-HOEKSEMA" sub="psychologist · 1959–2013" />}
+        {pop(now, T6.susan) > 0.01 && now < T6.y1989 && <NameTag x={FRAME.x + FRAME.w + 290} y={300} name="SUSAN NOLEN-HOEKSEMA" sub="psychologist · 1959–2013" />}
         <HostLive now={now} x={now < T6.after + 0.6 ? FRAME.x - 160 : LAB.hostL} y={905} scale={0.7} pose={point > 0.5 ? "free" : "rest"} leftArm={20} rightArm={point > 0.5 ? 115 : 20} pointer={point > 0.5 ? "point" : "up"} mood={now > T6.notAll ? "happy" : "thinking"} look={0.5} />
       </MindLab>
     </SafeShot>

@@ -141,7 +141,8 @@ const Board: React.FC<{ readonly now: number }> = ({ now }) => {
         <g opacity={s1}>
           <BoardTitle x={cx} y={BOARD.y + 82} t="DID THE WORRIES COME TRUE?" p={pop(now, T8.isnt)} size={46} />
           {now < T8.ninety && (
-            <g opacity={ease(now, T8.twentyNine - 0.2, T8.twentyNine + 0.3)}>
+            // fades out over 0.3 s as the 91.4 % counts in (was a one-frame swap, motion QA 2026-11-24)
+            <g opacity={ease(now, T8.twentyNine - 0.2, T8.twentyNine + 0.3) * (1 - ease(now, T8.ninety - 0.3, T8.ninety))}>
               <rect x={cx - 420} y={220} width={380} height={380} rx={10} fill={PAL.paper} {...O} />
               <Txt x={cx - 230} y={270} t="WORRY LOG · 10 DAYS" size={26} color={PAL.navy} />
               {Array.from({ length: 7 }, (_, r) => (
@@ -270,7 +271,7 @@ const BedF: React.FC<{ readonly now: number }> = ({ now }) => {
   const dark = ease(now, T8.bed + 0.6, T8.bed + 1.4);
   return (
     <g>
-      <Bedroom now={now} keys={BF_KEYS} clock="11:02" tired={0.2} expression="neutral" host={{ x: 3400, mood: "happy", point: now > T8.subscribe && now < T8.bed }}>
+      <Bedroom now={now} keys={BF_KEYS} clock="11:02" tired={0.2} expression="neutral" host={{ x: 3400, mood: "happy", point: true }}>
         {null}
       </Bedroom>
       {dark > 0.01 && <rect x={0} y={0} width={1920} height={1080} fill="#1d2433" opacity={0.55 * dark} stroke="none" />}

@@ -86,19 +86,23 @@ export const T7 = {
   once: at("thinking it over one more time", A0),
 };
 const SK7 = skitWin(7);
+// Screen-space spots clear of each room's neon: kitchen pendant (x ≈ 790–940) → cards 1–2 top-right; bay shade (centre)
+// → card 4 top-left; Head Room screen (x ≈ 690–1430, y ≈ 130–580) → card 6 on the empty wall lower right (w 700).
+const right = (t: string) => 1870 - (t.length * 30 + 190) / 2;
+const left = (t: string) => 50 + (t.length * 30 + 190) / 2;
 const TOOLS = [
-  { n: 1, t: "WHY → HOW", at: T7.tool1 },
-  { n: 2, t: "WORRY TIME · 30 MIN", at: T7.tool2 },
-  { n: 3, t: "WRITE IT DOWN", at: T7.tool3 },
-  { n: 4, t: "SWITCH, ON PURPOSE", at: T7.tool4 },
-  { n: 5, t: "GO OUTSIDE", at: T7.tool5 },
-  { n: 6, t: "NOTICE, DON'T FOLLOW", at: T7.tool6 },
+  { n: 1, t: "WHY → HOW", at: T7.tool1, x: right("WHY → HOW"), y: 120 },
+  { n: 2, t: "WORRY TIME · 30 MIN", at: T7.tool2, x: right("WORRY TIME · 30 MIN"), y: 120 },
+  { n: 3, t: "WRITE IT DOWN", at: T7.tool3, x: 960, y: 120 },
+  { n: 4, t: "SWITCH, ON PURPOSE", at: T7.tool4, x: left("SWITCH, ON PURPOSE"), y: 120 },
+  { n: 5, t: "GO OUTSIDE", at: T7.tool5, x: 960, y: 120 },
+  { n: 6, t: "NOTICE, DON'T FOLLOW", at: T7.tool6, x: 1480, y: 680, w: 700 },
 ];
 const ToolOverlay: React.FC<{ readonly now: number }> = ({ now }) => (
   <g>
     {TOOLS.map((tl) => {
       const p = pop(now, tl.at) * (1 - ease(now, tl.at + 3.0, tl.at + 3.5));
-      return <ToolCard key={tl.n} x={960} y={120} n={tl.n} t={tl.t} p={p} />;
+      return <ToolCard key={tl.n} x={tl.x} y={tl.y} n={tl.n} t={tl.t} p={p} w={"w" in tl ? tl.w : undefined} />;
     })}
   </g>
 );

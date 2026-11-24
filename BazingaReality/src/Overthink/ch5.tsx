@@ -85,9 +85,9 @@ const KIT_KEYS: readonly CamKey[] = [[0, 1.0, 4400, 540]];
 type Node = { readonly x: number; readonly y: number; readonly t: string; readonly from?: number; readonly at: number };
 const NODES: readonly Node[] = [
   { x: 3820, y: 330, t: "IF SHE SAYS…", at: T5.plan },
-  { x: 4180, y: 220, t: "it's late", from: 0, at: T5.everyV },
-  { x: 4180, y: 440, t: "it's bad", from: 0, at: T5.everyV + 0.4 },
-  { x: 4540, y: 170, t: "THEN I SAY…", from: 1, at: T5.everyA },
+  { x: 4140, y: 250, t: "it's late", from: 0, at: T5.everyV },
+  { x: 4200, y: 370, t: "it's bad", from: 0, at: T5.everyV + 0.4 },
+  { x: 4540, y: 185, t: "THEN I SAY…", from: 1, at: T5.everyA },
   { x: 4540, y: 270, t: "THEN I SAY…", from: 1, at: T5.everyA + 0.3 },
   { x: 4540, y: 390, t: "THEN I SAY…", from: 2, at: T5.everyA + 0.6 },
   { x: 4540, y: 490, t: "THEN I SAY…", from: 2, at: T5.everyA + 0.9 },
@@ -220,7 +220,7 @@ const Jam: React.FC<{ readonly now: number }> = ({ now }) => {
           {tangle > 0.9 && <Mark x={BAY(0) + 300} y={140} kind="cross" r={22} />}
         </g>
       )}
-      <Src x={BAY(0)} y={80} t="Wilson & Schooler · 1991" p={pop(now, T5.y1991 + 0.4)} size={26} />
+      <Src x={BAY(0) - 520} y={80} t="Wilson & Schooler · 1991" p={pop(now, T5.y1991 + 0.4)} size={26} />
     </g>
   );
 };
@@ -245,7 +245,7 @@ const Posters: React.FC<{ readonly now: number }> = ({ now }) => {
       </g>
       <Person n={2} x={BAY(1) - 80} y={905} scale={1.45} facing={1} expression={weeks > 0.5 && now > T5.lessHappy ? "sad" : "neutral"} leftArm={20} rightArm={60} />
       {weeks > 0.01 && (
-        <g transform={`translate(${BAY(1)} 120) scale(${Math.min(1.1, weeks)})`}>
+        <g transform={`translate(${BAY(1)} 185) scale(${Math.min(1.1, weeks)})`}>
           <rect x={-150} y={-34} width={300} height={60} rx={14} fill={PAL.navy} {...O} />
           <Txt x={0} y={8} t="3 WEEKS LATER" size={30} color={PAL.paper} />
         </g>
@@ -348,7 +348,7 @@ const Jobs: React.FC<{ readonly now: number }> = ({ now }) => {
           <Txt x={0} y={8} t="…and less satisfied" size={32} color="#b8621b" />
         </g>
       )}
-      <Src x={BAY(3) + 320} y={110} t="Iyengar, Wells & Schwartz · 2006" p={pop(now, T5.iyengar)} size={26} />
+      <Src x={BAY(3) + 420} y={110} t="Iyengar, Wells & Schwartz · 2006" p={pop(now, T5.iyengar)} size={26} />
     </g>
   );
 };
@@ -406,7 +406,7 @@ const Ch5Body: React.FC<{ readonly now: number }> = ({ now }) => {
   const kitA = (
     <g>
       <Kitchen now={now} />
-      <ClockBanner now={now} at={T5.three10 - 0.1} out={T5.everyA + 0.6} time="3:10 AM" title="THINKING HARDER, CHOOSING WORSE" h={3} m={10} />
+      <ClockBanner now={now} at={T5.three10 - 0.1} out={T5.everyA - 0.6} time="3:10 AM" title="THINKING HARDER, CHOOSING WORSE" h={3} m={10} side="right" />
     </g>
   );
   if (now < CH4_END + 0.45) return <MatchFill now={now} start={CH4_END} dur={0.45} x={960} y={480} color={PAL.navy} mode="reveal" to={kitA} />;
