@@ -68,7 +68,7 @@ Story 14 took ~4 h; ~2 h of it was QA rounds caused by staging the cast where th
 - **Reuse proven framings**: once a framing passes QA (e.g. Story 14's `HALL`, `CUSH_SH`, `TRAIN_SH`), use it for the next lines instead of inventing a new close-up per line. Held shots with a push `1` (static) unless the push is needed; slow push-ins crop edge characters.
 - **Never let keepOnPage's fallback through**: QA must include `SPEAKER OFF SCREEN` and `EMPTY FRAME` (in `popup/dot/main.js`) — Story 14 framed Grandfather's lines on a bare wall and the older QA found nothing to check.
 - **Cheap redraws**: a character card is redrawn whenever its pose changes; continuous values (tail sway, idle bobs) must be stepped (`Math.floor(t * 5) / 5`) or the whole cast redraws every frame (Story 14: 264 s → 79 s per 720p part).
-- **Iterate QA on the changed stretch only** (`render.mjs <film> qa <from> <to>`); one full run at the end.
+- **Iterate QA on the changed stretch only** (`render.mjs <film> qa <from> <to>`); one full run at the end. The QA runs in a fast mode (`QAFAST` in `popup/dot/main.js`: no particles, no shadow/depth-of-field/bloom draw — the checks only read positions, card pixels and text boxes); copy it with the template.
 - Mix: films with many effects start at `SFX_UNDER=6 MUSIC_GAIN=.06` (Story 14: 17.1 dB → 18.5 dB music+SFX under the voice in the busiest part).
 
 ## Continuous scenes (every story from Story 7, user 2026-10-26)

@@ -668,8 +668,10 @@ window.render = function (t) {
   cam.lookAt(C.tgt); cam.updateProjectionMatrix(); cam.updateMatrixWorld(); camQ.copy(cam.quaternion);
   post.dof.focus = C.pos.distanceTo(C.tgt); post.dof.aper = C.aper * R3 / RQ; post.dof.maxCoc = 14 * R3;
   post.vig.uniforms.warm.value = morning ? .16 : .1 + ev1 * .08; post.vig.uniforms.amt.value = .3 + ng * .12; post.bloom.strength = .1;
-  for (const p of PS) p.userData.update(t);
-  scene.updateMatrixWorld(true); post.composer.render();
+  /* QA speed-up (Story 14): the QA only reads positions, card pixels and text boxes, so it skips particles and the full
+     picture draw (shadows, depth of field, bloom); renders and stills always draw everything */
+  if (!QAFAST) for (const p of PS) p.userData.update(t);
+  scene.updateMatrixWorld(true); if (!QAFAST) post.composer.render();
   // overlay anchors (screen space, 1920x1080)
   const an = {}, face = (card, c, r) => { const a = toScreen(card.at(...c)), b = toScreen(card.at(c[0] + r, c[1])); return a && b ? { c: a, r: Math.abs(b[0] - a[0]) } : null; };
   if (dot.root.visible) an.DOT = face(dot, A.mouseFace(st.dot.pose), A.MOUSE_PTS.r);
@@ -708,8 +710,9 @@ function screenBox(o) {
   for (let k = 0; k < 8; k++) { _v.set(k & 1 ? _bx.max.x : _bx.min.x, k & 2 ? _bx.max.y : _bx.min.y, k & 4 ? _bx.max.z : _bx.min.z).project(cam); if (_v.z > 1) return null; const sx = (_v.x * .5 + .5) * W, sy = (-_v.y * .5 + .5) * H; a = [Math.min(a[0], sx), Math.min(a[1], sy), Math.max(a[2], sx), Math.max(a[3], sy)]; }
   return a;
 }
+let QAFAST = false;
 window.QA = (t0, t1, dt = .2) => {
-  const issues = [], last = {};
+  const issues = [], last = {}; QAFAST = true;
   for (let t = t0; t <= t1; t += dt) {
     window.render(t); const cr = charRects(), tr = HUD.RECTS.slice(), gliding = GLIDEW.some(([a, b]) => t >= a - .05 && t <= b + .05), bookT = ROOMOK.some(([a, b]) => t >= a - .05 && t < b + .05);
     for (const c of cr) for (const x of tr) { if ((gliding || bookT) && x.k === 'subtitle') continue; const o = inter(c.r, x.r); if (o > Math.max(.03 * area(c.r), 2500)) issues.push([+t.toFixed(2), `${c.who} under ${x.k}${x.id ? ' ' + x.id : ''}`]); }
@@ -736,6 +739,7 @@ window.QA = (t0, t1, dt = .2) => {
     }
   }
   const runs = []; for (const [t, m] of issues) { const r = runs.find(q => q.m === m && t - q.t1 <= dt * 1.5); if (r) r.t1 = t; else runs.push({ m, t0: t, t1: t }); }
+  QAFAST = false;
   return runs.sort((a, b) => a.t0 - b.t0).map(r => `${r.t0.toFixed(1)}-${r.t1.toFixed(1)}  ${r.m}`);
 };
 window.PROPQA = () => {
