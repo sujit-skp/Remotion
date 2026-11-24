@@ -255,9 +255,9 @@ const MILO_KEYS = [
   [0, ...BED], [T.climb0, ...BED], [T.climb0 + 1.2, SX + .02, .07], [T.climb0 + 3.4, SX + .03, .13], [T.climb1, ...TOP],
   [T.sitIn - .2, ...TOP], [T.sitIn + .8, CRADLE_HANG[0], CRADLE_HANG[1] - .042], [T.slip, CRADLE_HANG[0], CRADLE_HANG[1] - .042], [T.slip + .6, CRADLE_HANG[0] + .04, CRADLE_HANG[1] - .035],
   [T.wind, CRADLE_HANG[0] + .04, CRADLE_HANG[1] - .035], [T.wind + .8, ...TOP], [T.slide0, ...TOP], [T.slide1, CHAIR[0], CHAIR[1] + .03], [T.slide1 + .35, ...CHAIR],
-  [T.walkOut + .3, ...CHAIR], [T.walkOut + 2.2, .045, 0], [T.stitch - .2, .045, 0], [T.stitch + 1.6, SX + .02, .0], [T.night + 3, SX + .02, .0],
+  [T.walkOut + .3, ...CHAIR], [T.walkOut + 2.2, .03, 0], [T.stitch - .2, .03, 0], [T.stitch + 1.6, SX + .02, .0], [T.night + 3, SX + .02, .0],
 ];
-const MILO_Z = t => (t > T.walkOut + 1 && t < T.stitch + .8) ? .214 : MZ;   /* .214: in front of Leo (.205); the same depth z-fought where their cards overlap */
+const MILO_Z = t => (t > T.walkOut + 1 && t < T.stitch + .8) ? .194 : MZ;   /* .194: in front of Leo (.185); the same depth z-fought where their cards overlap */
 function miloState(t) {
   const k = S1(t, .2), a = along(t, MILO_KEYS), z = MILO_Z(t);
   const p = { eyes: 'open', blink: blinkAt(t), mouth: 'smile', talk: miloTalk(t), brow: 'none', look: [0, 0], armL: [.25, .2], armR: [.25, .2], legL: 0, legR: 0, kneeL: 0, kneeR: 0, head: 0, earL: 0, earR: 0, tailT: t * 2, sit: 0, lean: 0, cord: t < T.tied };
@@ -314,8 +314,8 @@ function cradlePos(t) {
   const sl = t > T.slip - .1 && t < T.wind + .6 ? Math.sin(clamp(seg(t, T.slip - .1, T.slip + .3)) * Math.PI / 2) * (1 - ss(seg(t, T.wind + .2, T.wind + .6))) * .3 : 0;
   if (t > T.stitch) return null;
   const lw = eio(seg(t, T.lower0, T.lower1)), dest = LEO_HOLD_POS(), dn = eio(seg(t, T.wince, T.wince + .8));
-  const x = lerp(lerp(CR0[0], dest[0], lw), LEOX + .05, dn), y = lerp(lerp(CR0[1], dest[1], lw), .044, dn);
-  return { x, y, rot: -sl, z: lw > .5 ? .212 : .118 };
+  const x = lerp(lerp(CR0[0], dest[0], lw), LEOX + .04, dn), y = lerp(lerp(CR0[1], dest[1], lw), .044, dn);
+  return { x, y, rot: -sl, z: lw > .5 ? .192 : .118 };
 }
 let LEO_HOLD_CACHE = null;
 function LEO_HOLD_POS() { if (!LEO_HOLD_CACHE) { const s = LH / A.LEO.H; LEO_HOLD_CACHE = [LEOX + (A.LEO_HOLD[0] - .5 * A.LEO.W) * s, (A.LEO.G - A.LEO_HOLD[1]) * s + .028]; } return LEO_HOLD_CACHE; }
@@ -330,18 +330,23 @@ function birdState(i, t) {
   if (i === 0 && t > T.oldFly && t < T.back) { const k1 = eio(seg(t, T.oldFly, T.oldFly + 1.2)), kb = eio(seg(t, T.back - 1.0, T.back - .1)), cp = cupTop(t); x = lerp(lerp(g[0], cp[0], k1), g[0], kb); y = lerp(lerp(g[1], cp[1], k1), g[1], kb) + Math.sin(k1 * Math.PI) * .012; p.wing = (k1 > 0 && k1 < 1) || (kb > 0 && kb < 1) ? .5 + .5 * Math.sin(t * 40) : 0; }
   if (i === 2 && t > T.tiptoe && t < T.sitDown + .3) { p.tiptoe = ss(seg(t, T.tiptoe, T.tiptoe + .4)); p.wing = .6 + .4 * Math.sin(t * 22); }
   if (i === 2 && t > T.patch && t < LN(26).end) p.wing = .5;
-  if (t > T.peck && t < LN(44).end) { const c = cradlePos(t); if (c) { x = c.x + SEAT[i] * 1.2; y = c.y - .004; z = .121; p.head = .4 + .3 * Math.sin(t * 14 + i); dir = 1; } }
+  /* the knot test: each sparrow flutters down to the cradle, pecks, and flutters back up to the gutter (they used to jump there and back) */
+  if (t > T.peck - .6 && t < LN(44).end + .9) { const c = cradlePos(t); if (c) {
+    const kin = eio(seg(t, T.peck - .6 + i * .1, T.peck + .2 + i * .1)), kout = eio(seg(t, LN(44).end - .1 + i * .1, LN(44).end + .6 + i * .1)), kk = kin * (1 - kout);
+    x = lerp(x, c.x + SEAT[i] * 1.2, kk); y = lerp(y, c.y - .004, kk) + Math.sin(kk * Math.PI) * .008; z = lerp(z, .121, kk); dir = 1;
+    if ((kin > 0 && kin < 1) || (kout > 0 && kout < 1)) p.wing = .5 + .5 * Math.sin(t * 40); else if (kk > .99) p.head = .4 + .3 * Math.sin(t * 14 + i);
+  } }
   if (t > T.settle - .6) {
     const c = cradlePos(t); if (c) { const k2 = eio(seg(t, T.settle - .6, T.settle + .6 + i * .3)); x = lerp(x, c.x + SEAT[i], k2); y = lerp(y, c.y - .036, k2); z = lerp(z, c.z + .003, k2); p.wing = k2 > 0 && k2 < 1 ? .5 + .5 * Math.sin(t * 40) : 0; dir = 1; }
   }
   if (t > LN(61).start - .2 && i < 2) {
     const ground = [[LEOX - .06, 0], [LEOX - .036, 0], [LEOX - .084, 0]][i];
-    const kg = eio(seg(t, LN(61).start - .2 + i * .4, LN(61).start + .6 + i * .4)); x = lerp(x, ground[0], kg); y = lerp(y, ground[1], kg); z = lerp(z, .225, kg); dir = 1;
+    const kg = eio(seg(t, LN(61).start - .2 + i * .4, LN(61).start + .6 + i * .4)); x = lerp(x, ground[0], kg); y = lerp(y, ground[1], kg); z = lerp(z, .205, kg); dir = 1;
   }
   if (i === 2) {
-    const nz = LEO_NOSE(), sh = [.045 + .006, .036];   /* Milo's shoulder (he stands at z .214) */
-    if (t > T.nose - .5) { const kn = eio(seg(t, T.nose - .5, T.nose + .4)), ko = eio(seg(t, T.hopOff, T.hopOff + .6)); x = lerp(lerp(x, nz[0], kn), sh[0], ko); y = lerp(lerp(y, nz[1], kn), sh[1], ko) + (Math.sin(kn * Math.PI) + Math.sin(ko * Math.PI)) * .008; z = lerp(.23, .219, ko); dir = ko > .5 ? 1 : -1; }
-    if (t > T.feed + .5) { const kf = eio(seg(t, T.feed + .5, T.feed + 1.3)); x = lerp(x, LEOX - .07, kf); y = lerp(y, 0, kf); z = lerp(z, .225, kf); }
+    const nz = LEO_NOSE(), sh = [.03 + .006, .036];   /* Milo's shoulder (he stands at z .194) */
+    if (t > T.nose - .5) { const kn = eio(seg(t, T.nose - .5, T.nose + .4)), ko = eio(seg(t, T.hopOff, T.hopOff + .6)); x = lerp(lerp(x, nz[0], kn), sh[0], ko); y = lerp(lerp(y, nz[1], kn), sh[1], ko) + (Math.sin(kn * Math.PI) + Math.sin(ko * Math.PI)) * .008; z = lerp(.21, .199, ko); dir = ko > .5 ? 1 : -1; }
+    if (t > T.feed + .5) { const kf = eio(seg(t, T.feed + .5, T.feed + 1.3)); x = lerp(x, LEOX - .07, kf); y = lerp(y, 0, kf); z = lerp(z, .205, kf); }
   }
   if (t > T.feed && i === 0) { p.head = .5 * pulse(t, T.feed + .4, T.feed + 1.4) + .5 * pulse(t, T.feed + 2.2, T.feed + 3); dir = 1; }
   if (t > T.stitch + 2) {
@@ -360,7 +365,8 @@ function birdState(i, t) {
 }
 
 // --- Leo: sits on the meadow right of the cottage; pops up when his golden face appears between the lowest leaves
-const LEOX = .1, LEOZ = .205;
+/* the ground group sits .02 left of and .02 further back than at first, so full-page frames (no desk/room) can hold Leo and the cradle */
+const LEOX = .08, LEOZ = .185;
 const LEO_IN = t => ss(seg(t, T.face, T.face + .6));
 /* where the littlest sparrow stands: on the tip of Leo's nose, a little to one side, low enough that his eyes stay clear (it sat on his forehead before) */
 function LEO_NOSE() { const s = LH / A.LEO.H; return [LEOX - .001, (A.LEO.G - 470 - 50) * s - .006]; }
@@ -390,10 +396,11 @@ function cupTop(t) { const a = cupSwing(t), L = .026 * .9; return [CUPX + Math.s
 function fit(x, yb, yt, z, o = {}) { const h = (yt - yb) / .73, d = h / (2 * Math.tan(15 * Math.PI / 180)), e = o.e ?? .13, ty = yb - .2 * h + h / 2 + PG; return [x + (o.sx || 0) * d, ty + d * Math.sin(e), z + d * Math.cos(e), x, ty, z, 30, o.aper ?? 2.3]; }
 const push = (k, f) => { const [px, py, pz, tx, ty, tz, fov, ap] = k; return [tx + (px - tx) * f, ty + (py - ty) * f, tz + (pz - tz) * f, tx, ty, tz, fov, ap]; };
 const SHOTS = [];
-const shot = (t, k, f = .95, glide = 0) => SHOTS.push({ t, glide, plain: !glide, keys: [[t, k], [null, push(k, f)]] });
+const shot = (t, k, f = .95, glide = 0) => SHOTS.push({ t, glide, plain: !glide, src: k, keys: [[t, k], [null, push(k, f)]] });
 const shotK = (t, keys, glide = 0) => SHOTS.push({ t, glide, keys, book: true });   /* book opening / closing moves: the desk may show */
 /* a deliberate camera move up or down the stalk (the whole stalk can't be shown on the page at once); keys [[t, key], …], null = shot end */
 const shotM = (t, keys) => SHOTS.push({ t, glide: 0, keys, move: true });
+const PREV = ['prev'];   /* in a shotM key: hold the framing the previous shot ended on */
 const OVER = [.0, .27, .74, .0, .08, .12, 31, 2.4];
 const WIDE = fit(-.01, -.005, .3, .14, { aper: 2.0 });
 const BEDSH = fit(BED[0] + .01, -.002, .075, MZ, { aper: 2.4 });
@@ -403,12 +410,12 @@ const TOPSH = fit(SX + .01, .148, .293, .12, { aper: 2.2 });
 const MILO_TOP = fit(TOP[0] - .022, .165, .262, .13, { aper: 2.3 });
 const LINESH = fit(SX + .0, .118, .252, .13, { aper: 2.2 });
 const LEOSH = fit(LEOX - .01, -.004, .128, LEOZ, { aper: 2.3 });
-const GROUNDSH = fit(.062, -.004, .105, .21, { aper: 2.2 });
+const GROUNDSH = fit(.042, -.004, .105, .19, { aper: 2.2 });
 const ROOMSH = fit(SX + .005, -.004, .16, .14, { aper: 2.1 });
 /* the stalk is taller than a full-screen frame on the page (user, 2026-11-24: no desk or room in any held shot), so the old WIDE
    became two halves joined by a move up or down the stem */
 const STALK_LO = fit(SX + .02, -.008, .16, .14, { aper: 2.1 });
-const LEO_LO = fit(.03, -.006, .15, .17, { aper: 2.1 });
+const LEO_LO = fit(.01, -.006, .15, .155, { aper: 2.1 });
 // 1 — the cold open: the cottage, then up the stem to the roof as the narrator says it ("lifted your roof into the sky")
 shotM(0, [[0, STALK_LO], [WD(0, 'lifted') - .3, STALK_LO], [WD(0, 'could') - .15, TOPSH], [null, TOPSH]]);
 shot(WD(0, 'could') - .1, TOPSH, .96);
@@ -437,7 +444,8 @@ shot(LN(24).start - .05, TOPSH, .97);
 shot(LN(25).start - .05, fit(SX - .004, .2, .255, .115, { e: .2, aper: 2.6 }), .96);
 shot(LN(27).start - .05, MILO_TOP, .96);
 shot(LN(28).start - .05, TOPSH, .98);
-shot(LN(29).start - .05, fit(SX - .03, .075, .25, .12, { aper: 2.1 }), .98);
+/* "The oldest landed in the teacup and made it swing": the camera follows her down from the gutter to the cup */
+shotM(LN(29).start - .05, [[LN(29).start - .05, fit(SX - .015, .15, .252, .12, { aper: 2.1 })], [T.oldFly + .1, fit(SX - .015, .15, .252, .12, { aper: 2.1 })], [T.oldFly + 1.3, fit(CUPX + .025, .07, .175, .115, { aper: 2.1 })], [null, fit(CUPX + .025, .07, .175, .115, { aper: 2.1 })]]);
 shot(LN(30).start - .05, fit(SX + .01, .2, .255, .115, { e: .2, aper: 2.6 }), .96);
 shot(LN(31).start - .05, TOPSH, .97);
 /* "Milo looked down at the ground. Going down alone would be easy.": the camera follows his look down the stalk */
@@ -458,8 +466,8 @@ shotM(LN(52).start - .05, [[LN(52).start - .05, LINESH], [T.face - .8, LINESH], 
 shot(LN(53).start - .05, fit(LEOX - .012, -.004, .112, LEOZ, { aper: 2.3 }), .96);   /* Leo alone: the cradle above him is too high to share a full-page frame */
 shot(LN(55).start - .05, LINESH, .97);
 /* "Slowly, they lowered the birds": the camera goes down with the cradle to Leo's paws; then up to Milo, who slides down the stalk to his chair */
-shotM(LN(56).start - .05, [[LN(56).start - .05, fit(.035, .075, .205, .16, { aper: 2.1 })], [T.lower0 + .3, fit(.035, .075, .205, .16, { aper: 2.1 })], [T.lower1, fit(.07, -.006, .125, .19, { aper: 2.1 })], [null, fit(.07, -.006, .125, .19, { aper: 2.1 })]]);
-shotM(LN(57).start - .05, [[LN(57).start - .05, MILO_TOP], [T.slide0 - .1, MILO_TOP], [T.slide1 + .2, COTSH], [null, COTSH]]);
+shotM(LN(56).start - .05, [[LN(56).start - .05, fit(.03, .07, .238, .15, { aper: 2.1 })], [T.lower0 - .25, fit(.03, .07, .238, .15, { aper: 2.1 })], [T.lower1 - .25, fit(.05, -.006, .125, .17, { aper: 2.1 })], [null, fit(.05, -.006, .125, .17, { aper: 2.1 })]]);
+shotM(LN(57).start - .05, [[LN(57).start - .05, PREV], [LN(57).start + .1, PREV], [LN(57).start + 1.3, MILO_TOP], [T.slide0 - .1, MILO_TOP], [T.slide1 + .2, COTSH], [null, COTSH]]);
 shot(LN(58).start - .05, COTSH, .97);
 shot(LN(59).start - .05, ROOMSH, .98);
 // 8 — the lion's nose
@@ -510,18 +518,18 @@ const GREEN = { ribbon: '#2f8f4e' };
 const chap = (n, title, o = {}) => ({ t0: SEC(n) - .9, t1: SEC(n) + 2.4, rib: `Chapter ${n}`, title, big: 74, ...o });
 const join = (after, n, title, rib = 'Join in!') => ({ t0: LN(after).end + .1, t1: SEC(n) - 1.2, rib, title, big: 64, col: '#ffb347', ...GREEN });
 const SIGNS = [
-  { t0: LN(0).start + .2, t1: WD(0, 'could') - .5, rib: 'Look up!', title: 'Where did the roof go?', big: 70, col: '#ffd84f', ...GREEN },
+  { t0: LN(0).start + .2, t1: WD(0, 'could') - .5, rib: 'Look up!', title: 'Where did the roof go?', big: 70, col: '#ffd84f', ...GREEN, x: 1480 },   /* right: the roof and sparrows rise in on the left */
   { ...chap(1, 'The Roof Like a Hat'), t0: OPEN0 + .2, t1: LN(1).start - .6 },
   join(8, 2, 'Who took a bite?', 'Guess!'),
   { ...chap(2, 'One Bean in a Teacup'), t1: SEC(2) + 2.2 },
   { ...join(17, 3, 'Climb with your fingers!'), y: 600, x: 560 },
   { ...chap(3, 'Three Sparrows'), t0: SEC(3) - .05 },
-  { ...chap(4, 'Can You Fly?'), t0: SEC(4) - .6, t1: SEC(4) + 2.0 },
+  { ...chap(4, 'Can You Fly?'), t0: SEC(4) - .6, t1: SEC(4) + 1.4 },
   join(34, 5, 'Find all 3 sparrows!', 'Look!'),
   { ...chap(5, 'A Sheet Makes a Cradle'), t0: SEC(5) - .05 },
-  { ...chap(6, 'Test It First!'), t0: SEC(6) - .6, t1: SEC(6) + 2.0 },
+  { ...chap(6, 'Test It First!'), t0: SEC(6) + .9, t1: SEC(6) + 3.3, x: 1500 },   /* drops in once Milo has climbed down into the sheet (he stood under the right spot before) */
   join(52, 7, 'Tug-test each knot!', 'Try it!'),
-  chap(7, 'Rain With Feathers'),
+  { ...chap(7, 'Rain With Feathers'), x: 680 },   /* left, over the cottage: Leo fills the right of his shot */
   join(59, 8, 'Lower it hand over hand!', 'Try it!'),
   { ...chap(8, 'The Lion’s Nose'), t0: SEC(8) - .05 },
   { ...chap(9, 'The Upstairs Neighbors'), t0: SEC(9) - .05 },
@@ -530,7 +538,7 @@ const SIGNS = [
 const ACTIONS = [
   { t0: T.scrape, text: 'scrape', p: [380, 300], col: ['#fff35a', '#ffb02e'], d: .9, size: 80, rays: false, fixed: true },
   { t0: T.scrape2, text: 'scrape', p: [620, 230], col: ['#fff35a', '#ffb02e'], d: .9, size: 80, rays: false, fixed: true },
-  { t0: T.peep, text: 'peep!', p: [860, 300], col: ['#a8f0ff', '#3fa1ff'], d: 1.0, size: 90, rays: false, fixed: true },
+  { t0: T.peep, text: 'peep!', p: [1450, 330], col: ['#a8f0ff', '#3fa1ff'], d: 1.0, size: 90, rays: false, fixed: true },
   { t0: T.slip, text: 'Whoops!', p: [1300, 260], col: ['#ffe2a8', '#ff7a2e'], d: 1.1, size: 100 },
   { t0: T.held, text: 'It holds!', p: [1350, 260], col: ['#fff35a', '#ff9a2e'], d: 1.2, size: 90 },
   { t0: T.achoo, text: 'ACHOO!', p: [320, 300], col: ['#fff35a', '#ff9a2e'], d: 1.3, size: 130 },
@@ -607,7 +615,7 @@ window.render = function (t) {
   if (leo.root.visible) { leo.root.updateMatrixWorld(true); const f = A.leoFace(ls.pose); POLLEN0 = (() => { const v = toStage(leo.at(f[0] - 40, f[1] + 60)); return [v.x, v.y, v.z + .004]; })(); }
   // the sparrows
   const bs = birds.map((c, i) => birdState(i, t));
-  birds.forEach((c, i) => { const b = bs[i]; c.root.visible = b.k > .002 && b.vis; if (!c.root.visible) return; c.pose(b.pose); c.root.position.set(b.x, b.y, b.z); c.body.scale.x = b.dir; c.root.rotation.x = -(Math.PI / 2) * (1 - b.k); c.root.rotation.z = (t < T.roofDown0 && b.z < .12 && !(t > T.peck && t < LN(44).end) && !(t > T.settle - .6)) ? rf.rot : 0; });
+  birds.forEach((c, i) => { const b = bs[i]; c.root.visible = b.k > .002 && b.vis; if (!c.root.visible) return; c.pose(b.pose); c.root.position.set(b.x, b.y, b.z); c.body.scale.x = b.dir; c.root.rotation.x = -(Math.PI / 2) * (1 - b.k); c.root.rotation.z = (t < T.roofDown0 && b.z < .12 && !(t > T.peck - .6 && t < LN(44).end + .9) && !(t > T.settle - .6)) ? rf.rot : 0; });
   // lights
   const open = t < OPEN0 ? 1 - seg(t, SHUT - 1.1, SHUT) : t < SHUT2a ? seg(t, OPEN0, OPEN1) : 1 - seg(t, SHUT2a, SHUT2);
   const grey = cp && t < T.roofDown0 ? ss(seg(t, T.cloud0, T.cloud0 + 2)) * .25 : 0;
@@ -677,7 +685,7 @@ window.QA = (t0, t1, dt = .2) => {
       if (!gliding && c.depth < 1.3 && !moving && vis > .3 && vis < .97) issues.push([+t.toFixed(2), `${c.who} cropped (${Math.round(vis * 100)}% in frame)`]);
     }
     for (const x of tr) if (x.r[0] < 8 || x.r[1] < 8 || x.r[2] > W - 8 || x.r[3] > H - 4) issues.push([+t.toFixed(2), `${x.k} off-screen`]);
-    if (!ROOMOK.some(([a, b]) => t >= a && t < b)) { const C = camAt(t), off = offPage([C.pos.x, C.pos.y, C.pos.z, C.tgt.x, C.tgt.y, C.tgt.z, C.fov], .002); if (off > 0) issues.push([+t.toFixed(2), `ROOM VISIBLE (${(off * 1000).toFixed(1)} mm past the page, shot ${shotIndex(t)})`]); }
+    if (!ROOMOK.some(([a, b]) => t >= a && t < b)) { const C = camAt(t), off = offPage([C.pos.x, C.pos.y, C.pos.z, C.tgt.x, C.tgt.y, C.tgt.z, C.fov], .003); if (off > 0) issues.push([+t.toFixed(2), `ROOM VISIBLE (${(off * 1000).toFixed(1)} mm past the page, shot ${shotIndex(t)})`]); }
     { const zs = ZQA.filter(([, o]) => o.visible && (!o.parent || o.parent.visible !== false)).map(([nm, o]) => ({ nm, z: o.position.z, r: screenBox(o) })).filter(q => q.r);
       for (let i = 0; i < zs.length; i++) for (let j = i + 1; j < zs.length; j++) if (Math.abs(zs[i].z - zs[j].z) < .0004 && inter(zs[i].r, zs[j].r) > 0) issues.push([+t.toFixed(2), `Z-FIGHT ${zs[i].nm} / ${zs[j].nm} (z ${zs[i].z.toFixed(4)})`]); }
     for (const k of CARDS) {
@@ -704,7 +712,7 @@ window.PROPQA = () => {
   }
   return out;
 };
-window.DBG = { TEX, POPS, post, T, SEG, DUR, pos: () => ({ SX, TOP, CHAIR, CRADLE_HANG, LEO_HOLD: LEO_HOLD_POS(), LEOX, LEOZ, LRX, LRY, LLX, LLY, COTW: A.COTTAGE_W, CZ, MZ, BW, BD, PG }), shots: () => SHOTS.map((s, i) => ({ i, t: +s.t.toFixed(2), move: !!s.move, keys: s.keys.map(([t, k]) => [+t.toFixed(2), ...k.map(v => +v.toFixed(3))]) })), chars: () => charRects().map(c => ({ who: c.who, r: c.r.map(Math.round), depth: +c.depth.toFixed(2) })) };
+window.DBG = { TEX, POPS, post, T, SEG, DUR, pos: () => ({ SX, CUPX, CUPY, TOP, CHAIR, CRADLE_HANG, LEO_HOLD: LEO_HOLD_POS(), LEOX, LEOZ, LRX, LRY, LLX, LLY, COTW: A.COTTAGE_W, CZ, MZ, BW, BD, PG }), shots: () => SHOTS.map((s, i) => ({ i, t: +s.t.toFixed(2), move: !!s.move, keys: s.keys.map(([t, k]) => [+t.toFixed(2), ...k.map(v => +v.toFixed(3))]) })), chars: () => charRects().map(c => ({ who: c.who, r: c.r.map(Math.round), depth: +c.depth.toFixed(2) })) };
 // ================= auto-framing (same as Story 12) =================
 function autoFrame() {
   book.setOpen(Math.PI / 2); S.updateMatrixWorld(true);
@@ -718,6 +726,26 @@ function autoFrame() {
       for (const [px, py] of [[x0, y0], [x1, y0], [x0, y1], [x1, y1]]) pts.push(S.localToWorld(new THREE.Vector3(st.x + (px - card.ax * card.cw) * sc * dir, (st.y || 0) + (card.ay * card.ch - py) * sc, st.z)));
       out.push(pts);
     }
+    return out;
+  };
+  /* for keepOnPage: each character's body box (must be fully in) and its whole card (must be fully out, otherwise part of the drawing
+     shows at the frame edge — the sparrows' heads along the top in the first full-page pass), plus the story props that must not be cut */
+  const W3 = (x, y, z) => S.localToWorld(new THREE.Vector3(x, y, z));
+  const lbox = g => { const ge = g.children[0].geometry; ge.computeBoundingBox(); return ge.boundingBox; };
+  const PROPB = { toast: lbox(toastM), cup: lbox(cupM), cradle: lbox(cradleM), basket: lbox(basketM) };
+  const propPts = (b, x, y, z) => [W3(x + b.min.x, y + b.min.y, z), W3(x + b.max.x, y + b.min.y, z), W3(x + b.min.x, y + b.max.y, z), W3(x + b.max.x, y + b.max.y, z)];
+  const items = t => {
+    const out = [];
+    for (const [card, fn] of who) {
+      const st = fn(t); if (!st || (st.k ?? 1) < .95 || st.vis === false) continue;
+      const [x0, y0, x1, y1] = PARTS.get(card)[0], sc = card.hm / card.ch, dir = st.dir ?? 1;
+      const at = (px, py) => W3(st.x + (px - card.ax * card.cw) * sc * dir, (st.y || 0) + (card.ay * card.ch - py) * sc, st.z);
+      out.push({ pts: [at(x0, y0), at(x1, y0), at(x0, y1), at(x1, y1)], card: [at(0, 0), at(card.cw, 0), at(0, card.ch), at(card.cw, card.ch)] });
+    }
+    if (t < LN(18).start) { const g = gutterAt(t, 0), p = propPts(PROPB.toast, g[0], g[1] + .046, RZ + .002); out.push({ pts: p, card: p, prop: 1 }); }
+    { const p = propPts(PROPB.cup, CUPX, CUPY, .106); out.push({ pts: p, card: p, prop: 1 }); }
+    { const c = cradlePos(t); if (c && t > T.tied) { const p = propPts(PROPB.cradle, c.x, c.y, c.z); out.push({ pts: p, card: p, prop: 1 }); } }
+    if (t > T.basket0 - .1) { const k = eio(seg(t, T.basket0, T.basket1)), p = propPts(PROPB.basket, SX + .052, lerp(ROOF_ROOM[1] + .005, .05, k), MZ + .006); out.push({ pts: p, card: p, prop: 1 }); }
     return out;
   };
   const visOf = (k, pts) => {
@@ -742,7 +770,7 @@ function autoFrame() {
     if (best) { sh.keys[0][1] = best[0]; sh.keys[sh.keys.length - 1][1] = best[1]; sh.f = track(sh.keys); fixed++; }
   }
   FGH.clear(); window.AUTOFIXED = fixed;
-  FRAMEQA = { bad, visOf, boxes };
+  FRAMEQA = { bad, visOf, boxes, items };
 }
 let FRAMEQA = null;
 autoFrame();
@@ -752,7 +780,7 @@ autoFrame();
 // keepOnPage moves each held shot in (scale toward its target), tilts it down a little and/or slides it until all 8 points land on
 // the page, choosing the smallest change that keeps everyone who was fully in the shot fully in and crops nobody.
 // Exempt: the book opening/closing moves (shotK), the page-turn overhead shot (OVER) and the glides out of them.
-const LENS = 22, PAGE_M = .004, PAGE_PTS = [[-1, -1], [1, -1], [-1, 1], [1, 1], [0, 1], [0, -1], [-1, 0], [1, 0]];
+const LENS = 22, PAGE_M = .006, PAGE_PTS = [[-1, -1], [1, -1], [-1, 1], [1, 1], [0, 1], [0, -1], [-1, 0], [1, 0]];
 function offPage(k, m = PAGE_M) {
   let fx = k[3] - k[0], fy = k[4] - k[1], fz = k[5] - k[2]; const fl = Math.hypot(fx, fy, fz); fx /= fl; fy /= fl; fz /= fl;
   let rx = -fz, rz = fx; const rl = Math.hypot(rx, rz); rx /= rl; rz /= rl;
@@ -775,21 +803,29 @@ function moveKey(k, f, dx, dy, de, fov = k[6]) {
   const nx = ox / hl * len * Math.cos(el) * g, ny = len * Math.sin(el) * g, nz = oz / hl * len * Math.cos(el) * g, tx = k[3] + dx, ty = k[4] + dy;
   return [tx + nx, ty + ny, k[5] + nz, tx, ty, k[5], fov, k[7]];
 }
-const PAGEFIX = [];
+const PAGEFIX = [], GLIDEW = [];   /* GLIDEW: camera-travel windows (glides + move shots); QA skips crop/subtitle checks there */
 function pageExempt(i) { const s = SHOTS[i]; return s.book || s.keys.some(([, k]) => k === OVER); }
 function keepOnPage() {
-  const { visOf, boxes } = FRAMEQA;
-  const full = (k, ts) => { const n = []; for (const t of ts) boxes(t).forEach((pts, j) => { const r = visOf(k, pts); n.push(r && r.depth < 1.3 ? (r.vis >= .985 ? 2 : r.vis > .02 ? 1 : 0) : 0); }); return n; };
+  const { visOf, items } = FRAMEQA;
+  /* per character and sample time: 2 fully in and clear of the subtitle band (y 976+), 3 fully in but over the subtitles, 1 cropped, 0 out */
+  /* per item and sample time: 2 fully in (characters: clear of the subtitle band, y 976+), 3 fully in but over the subtitles,
+     1 cut by the frame edge (body box not fully in, but some of the card in frame), 0 out (the whole card outside the frame) */
+  const full = (k, ts) => { const n = []; for (const t of ts) items(t).forEach(it => {
+    const r = visOf(k, it.pts), rc = it.card === it.pts ? r : visOf(k, it.card);
+    if (!r || r.depth >= 1.3) { n.push(0); return; }
+    n.push(r.vis >= .985 ? (it.prop || r.a[3] <= 966 ? 2 : 3) : rc && rc.vis > .002 ? 1 : 0);
+  }); return n; };
+  const checkFor = (keys, ts) => { const want = full(keys[0], ts); return c => { let miss = 0; for (const k of keys) { const got = full(moveKey(k, c[1], c[2], c[3], c[4], c[5]), ts); want.forEach((w, j) => { if (w >= 2 && got[j] !== 2) miss++; if (got[j] === 1) miss += 10; }); } return miss; }; };
   /* one lens for every held shot (22°: the cast stands near the front of the page, so a 30° lens saw past the back page's sides);
      candidates ranked by how much they change the shot: zoom, slide, tilt, and the 18° lens only as a last resort */
   const solve = (keys, check) => {
     const cands = [];
-    for (let f = 1.09; f >= .5; f -= .03) for (const fov of [LENS, 18]) for (const de of [0, .06, .12, .18, -.06]) for (let dy = -.08; dy <= .0801; dy += .008) for (let dx = -.056; dx <= .0561; dx += .008) {
+    for (let f = 1.09; f >= .5; f -= .03) for (const fov of [LENS, 18]) for (const de of [0, .06, .12, .18, .24, .3, -.06]) for (let dy = -.08; dy <= .0801; dy += .008) for (let dx = -.056; dx <= .0561; dx += .008) {
       if (keys.every(k => offPage(moveKey(k, f, dx, dy, de, fov)) === 0)) cands.push([Math.abs(1 - f) + (Math.abs(dx) + Math.abs(dy)) * 10 + Math.abs(de) * 1.5 + (fov < LENS ? .3 : 0), f, dx, dy, de, fov]);
     }
     cands.sort((a, b) => a[0] - b[0]);
     let fb = null;
-    for (const c of cands.slice(0, 400)) { const miss = check ? check(c) : 0; if (miss === 0) return [...c.slice(1), 0]; if (!fb || miss < fb[5]) fb = [...c.slice(1), miss]; }
+    for (const c of cands.slice(0, 4000)) { const miss = check ? check(c) : 0; if (miss === 0) return [...c.slice(1), 0]; if (!fb || miss < fb[5]) fb = [...c.slice(1), miss]; }
     return fb;
   };
   const note = (i, s, u) => PAGEFIX.push(u ? { i, t: +s.t.toFixed(2), f: +u[0].toFixed(2), dx: +u[1].toFixed(3), dy: +u[2].toFixed(3), de: u[3], fov: u[4], miss: u[5] } : { i, t: +s.t.toFixed(2), fail: true });
@@ -797,15 +833,19 @@ function keepOnPage() {
     const s = SHOTS[i]; if (pageExempt(i)) continue;
     if (s.pre) s.keys[0][1] = SHOTS[i - 1].f(s.keys[0][0]);
     const own = s.keys.slice(s.pre ? 1 : 0);
+    const t1 = i + 1 < SHOTS.length ? SHOTS[i + 1].t : DUR;
     if (s.move) {
-      /* a deliberate camera move (the stalk tilts): each key fitted on its own; the stills check who is in frame */
-      for (const kk of own) { const u = solve([kk[1]], null); if (u) kk[1] = moveKey(kk[1], u[0], u[1], u[2], u[3], u[4]); note(i, s, u); }
+      /* a move that starts from the framing of the shot before it continues from exactly where that shot ended (no jump, one lens) */
+      const pv = SHOTS[i - 1]; for (const kk of own) if (kk[1] === PREV) { kk[1] = pv.keys[pv.keys.length - 1][1].slice(); kk.held = true; }
+      const same = pv && pv.src && own.filter(([, k]) => k === pv.src);
+      if (same && same.length) { const end = pv.keys[pv.keys.length - 1][1]; for (const kk of same) kk[1] = end.slice(); }
+      /* a deliberate camera move (up or down the stalk): each key fitted on its own, checked against who is in it at that key's time */
+      for (const kk of own) { if (kk.held || (offPage(kk[1]) === 0 && pv && pv.src && same.some(q => q === kk))) continue; const ts = [clamp(kk[0], s.t + .05, t1 - .05)], u = solve([kk[1]], checkFor([kk[1]], ts)); if (u) kk[1] = moveKey(kk[1], u[0], u[1], u[2], u[3], u[4]); note(i, s, u); }
+      for (let j = 1; j < own.length; j++) if (own[j][1].some((v, q) => Math.abs(v - own[j - 1][1][q]) > 1e-6)) GLIDEW.push([own[j - 1][0], own[j][0]]);
       s.f = track(s.keys); continue;
     }
-    const t1 = i + 1 < SHOTS.length ? SHOTS[i + 1].t : DUR, ts = [s.t + .12, (s.t + t1) / 2, t1 - .12].filter(t => t > s.t && t < t1);
-    const want = full(own[0][1], ts);
-    const check = c => { const got = full(moveKey(own[0][1], c[1], c[2], c[3], c[4], c[5]), ts), got2 = full(moveKey(own[own.length - 1][1], c[1], c[2], c[3], c[4], c[5]), ts); let miss = 0; want.forEach((w, j) => { if (w === 2 && got[j] !== 2) miss++; if (got[j] === 1 || got2[j] === 1) miss += 10; }); return miss; };
-    const u = solve(own.map(([, k]) => k), check);
+    const ts = [s.t + .12, (s.t + t1) / 2, t1 - .12].filter(t => t > s.t && t < t1);
+    const u = solve(own.map(([, k]) => k), checkFor(own.map(([, k]) => k), ts));
     if (u) for (const kk of own) kk[1] = moveKey(kk[1], u[0], u[1], u[2], u[3], u[4]);
     note(i, s, u); s.f = track(s.keys);
   }
@@ -815,7 +855,6 @@ keepOnPage();
 // Story 10 v2 smoothness (user, 2026-11-24): a shot that looks at another part of the set (its target moves more than ~40% of the
 // frame height, or the framing zooms by more than 1.8x) starts with a ~1.1 s camera glide from the previous framing instead of a
 // hard cut. Cuts between shots of the same spot (speaker cuts) stay cuts. Runs after autoFrame, so the framed keys are kept.
-const GLIDEW = [];
 function applyGlides() {
   let n = 0;
   for (let i = 1; i < SHOTS.length; i++) {
@@ -837,7 +876,7 @@ applyGlides();
 const ROOMOK = [];
 for (let i = 0; i < SHOTS.length; i++) {
   const s = SHOTS[i], t1 = i + 1 < SHOTS.length ? SHOTS[i + 1].t : DUR;
-  if (pageExempt(i)) ROOMOK.push([s.t, t1]);
+  if (pageExempt(i)) ROOMOK.push([s.t, i + 1 < SHOTS.length ? t1 : DUR + 1]);
   else if (i > 0 && pageExempt(i - 1) && (s.pre || s.glided)) ROOMOK.push([s.t, s.keys[1][0]]);
 }
 window.ROOMOK = ROOMOK;

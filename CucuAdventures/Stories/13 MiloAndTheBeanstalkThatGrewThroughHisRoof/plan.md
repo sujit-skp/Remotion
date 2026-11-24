@@ -2,7 +2,10 @@
 
 Made the Story 12 way (`CucuAdventures/START-NEXT-STORY.txt`). Template: `Stories/12 TheElephantWhoWouldntBudge/` + `popup/budge/`.
 
-## RESUME HERE — NEXT SESSION (2026-11-24 fix round; NOT rendered — the user renders tomorrow)
+## STATUS (2026-11-24 13:00): DELIVERED AGAIN — `media/videos/MiloBeanstalk-4K.mp4` (5:13, 313.04 s) rendered with all fixes below + the full-page fix; film QC PASS. Not committed (user asked to wait).
+Known small thing left as is: at ~145 s and ~175 s the left end of the subtitle touches the teacup in the bottom-left corner (a prop, not a character).
+
+## (history) RESUME HERE — 2026-11-24 fix round (rendered in session 2, see its log below)
 The delivered 4K (`media/videos/MiloBeanstalk-4K.mp4`, 2026-11-23) is now OUTDATED. User review found glitches; fixed in code, not rendered:
 - **Z-fighting** (flickering streaks): the two socks shared z .111 → blue sock .1125; the three sparrows shared one z everywhere → each bird its own layer (+.0025 × i), ground spots spaced; Milo/Leo shared .205 → Milo .214; crumb vs bed front; a tuft/flower and a bellflower/flower pair at equal z; a sparrow flying through the cottage's depth. **New QA check:** `window.QA` now flags `Z-FIGHT a / b` for every moving card + prop + pop-up pair at the same depth that overlap on screen (Story 10 v2 only checked static pop-ups).
 - **Smooth transitions like Story 10 v2:** `applyGlides()` (after `autoFrame`) turns a cut into a ~1.1 s camera glide when the next shot looks at another part of the set or zooms > 1.8× (never while a character is speaking; QA skips crop/subtitle checks only during glides). 23 glides + the opening and morning ones. The morning is now a **page turn** (`TM`, holds.json `"72": 3.6`) instead of a sky swap on a cut.
@@ -50,6 +53,29 @@ The delivered 4K (`media/videos/MiloBeanstalk-4K.mp4`, 2026-11-23) is now OUTDAT
 | 4K sheets + final stills looked at, 720p copies deleted | 22:51 → 22:53 | 2 |
 | **Total from start (~20:55)** | | **~118 (≈ 1 h 58 min)** |
 | of which after the script OK (21:14) | | ~99 |
+
+## 2026-11-24 session 2 — full-screen page fix (no desk/room) + render (time log, from real clock times)
+| Step | From → to | Minutes |
+|---|---|---|
+| Read rules + plan + camera code; Story 10 v2 vs Story 13 contact sheets (S13 showed room/desk in most tall shots) | 11:31 → 11:36 | 5 |
+| `keepOnPage()` + `offPage()` + ROOM VISIBLE QA; first probe (most shots off the page) | 11:36 → 11:39 | 3 |
+| Lens search → one 22° lens for held shots; full-stalk WIDE → move shots up/down the stem; ground group −.02 x / −.02 z; teacup / cradle / slide follow moves; subtitle-aware framing | 11:39 → 11:46 | 7 |
+| QA run 1 (9 issues: 3 signs + 1 word over characters, 1 mm glide overshoot) | 11:46 → 11:50 | 4 |
+| Sign spots pinned, margin 6 mm; sparrow jump at 156.1/158.1 s (gutter↔cradle) → flutter; moves chained to the previous shot's framing; chapter-6 sign after Milo climbs down; render scripts → 313.039 s (3090+3090+3211 = 9391 frames) | 11:50 → 11:57 | 7 |
+| Full QA → 0 issues | 11:57 → 12:00 | 3 |
+| Events + mix (MUSIC_GAIN=.08) + 720p parts 1–3 (43/60/85 s render, QC PASS each) + joined 720p | 12:00 → 12:05 | 5 |
+| 720p 1 frame/s check → found: toast cut (TOPSH), teacup half out (48–53 s), sparrows cut along the top (143–188 s), cradle cut right (236–267 s), camera lagging the lowered cradle | 12:05 → 12:08 | 3 |
+| keepOnPage check fixed: "out" = whole card out, key props (toast/cup/cradle/basket) kept fully in; full candidate search; cradle set down at LEOX+.04; cradle move leads by .25 s and holds before the glide up to Milo; chapter-4 sign .6 s shorter; QA 0 | 12:08 → 12:16 | 8 |
+| 720p round 2 (all parts, 46/~60/~85 s, QC PASS each) | 12:16 → 12:23 | 7 |
+| User OK ("looks good, render it in 4k"); 4K run-final.sh: part 1 371 s, part 2 540 s, part 3 877 s, QC PASS each; round-2 720p 1 frame/s checked during the 4K (clean); Package.md 5:09 → 5:13 (chapter times unchanged) | 12:23 → 12:56 | 33 |
+| Join + film QC PASS (3840x2160, 9391/9391 frames, -14.6 LUFS, -1.7 dBTP, music+SFX 19.5 dB under voice); film QC sheet + final4k stills looked at; 720p copies + preview QC files deleted | 12:56 → 13:00 | 4 |
+| **Total this session** | 11:31 → 13:00 | **~89** |
+
+What changed (all in `popup/milo/main.js`):
+- `keepOnPage()` (after `autoFrame`, before `applyGlides`): every held shot's 4 corners + 4 edge midpoints must land on the back page (z 0) or the ground page (y PG); picks the smallest zoom/slide/tilt (lens 22°, 18° only as a fallback) that keeps everyone who was fully in the shot fully in and above the subtitles. Exempt: book open/close (`shotK`), page-turn `OVER`, and glides out of them (`ROOMOK`).
+- `shotM()` move shots replace the old full-stalk WIDE: cold open (cottage → roof), line 4 (up the stem), line 29 (follow the oldest sparrow to the teacup), line 32 (down the stalk), line 52 (cradle → Leo's face), line 56 (cradle lowered to Leo), line 57 (Milo slides to his chair). Move windows count as camera travel (`GLIDEW`) in the QA.
+- Ground group moved (Leo x .1→.08, z .205→.185; Milo outside .045→.03, z .194; cradle .192; ground sparrows .205) so full-page frames hold Leo + cradle.
+- QA: `ROOM VISIBLE (n mm past the page)`. Debug helpers: `popup/engine/pagefix-report.mjs` (prints each shot's reframing), `popup/engine/page-eval.mjs`.
 
 ## Next-session steps (2026-11-24, after the fix round)
 1. If not yet done: `node popup/engine/render.mjs milo events` then `MUSIC_GAIN=.08 python -X utf8 popup/engine/mix.py popup/milo/events.json "<story>/media/audio/film-voice.wav" "<story>/media/audio/music.mp3" "<story>/media/audio/film-mix.wav" --report > "<story>/mix-report.txt"` (from CucuAdventures/), and check the render scripts' part times match `popup/milo/timeline.json` duration (see the scripts' FROM/TO/FR lines).

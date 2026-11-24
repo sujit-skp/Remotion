@@ -1,7 +1,7 @@
 # 🐭 PACKAGE — MILO AND THE BEANSTALK THAT GREW THROUGH HIS ROOF
 channel: cucu-adventures
 
-> 🎬 **Kids' animated story** (a funny, gentle rescue told as a paper pop-up book) · ⏱️ 5:09 · 👧👦 ages 3–8 · 💛 lesson: going alone is easy, but a good friend finds a way to bring everyone along
+> 🎬 **Kids' animated story** (a funny, gentle rescue told as a paper pop-up book) · ⏱️ 5:13 · 👧👦 ages 3–8 · 💛 lesson: going alone is easy, but a good friend finds a way to bring everyone along
 > Main video: `media/videos/MiloBeanstalk-4K.mp4` · Thumbnails: `media/images/thumbnails/` · Long-form only: no Shorts and no Pinterest pins (user, 2026-11-21)
 
 > [!IMPORTANT]

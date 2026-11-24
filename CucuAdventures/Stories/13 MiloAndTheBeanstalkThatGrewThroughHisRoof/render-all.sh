@@ -6,7 +6,7 @@
 # Render a part in 4K only after its 720p copy (preview.sh <n>) passed the check.
 set -e
 E=../../popup/engine; O=media/videos/parts; mkdir -p $O
-FROM="0 103 206"; TO="103 206 309.439"
+FROM="0 103 206"; TO="103 206 313.039"
 pick() { echo $1 | cut -d' ' -f$2; }
 node $E/render.mjs milo events
 for n in ${1:-1 2 3}; do

@@ -5,7 +5,7 @@
 #   sh preview.sh 2   → media/videos/preview/part2-720p.mp4 + media/videos/qc/prev2.txt / prev2-sheet.jpg
 set -e
 E=../../popup/engine; O=media/videos/preview; mkdir -p $O media/videos/qc; A=media/audio/film-mix.m4a
-FROM="0 103 206"; TO="103 206 309.439"; FR="3090 3090 3103"
+FROM="0 103 206"; TO="103 206 313.039"; FR="3090 3090 3211"
 pick() { echo $1 | cut -d' ' -f$2; }
 n=$1; a=$(pick "$FROM" $n); b=$(pick "$TO" $n)
 node $E/render.mjs milo events
