@@ -1,0 +1,4605 @@
+{
+ "duration": 252.216,
+ "sections": [
+  {
+   "n": 1,
+   "title": "The key that went ting",
+   "start": 0,
+   "end": 32.749
+  },
+  {
+   "n": 2,
+   "title": "One slipper, three sounds",
+   "start": 32.749,
+   "end": 54.637
+  },
+  {
+   "n": 3,
+   "title": "The scratched spoon",
+   "start": 54.637,
+   "end": 86.924
+  },
+  {
+   "n": 4,
+   "title": "Down at floor height",
+   "start": 86.924,
+   "end": 122.455
+  },
+  {
+   "n": 5,
+   "title": "A jingle on the train",
+   "start": 122.455,
+   "end": 147.753
+  },
+  {
+   "n": 6,
+   "title": "The hill with teeth",
+   "start": 147.753,
+   "end": 172.702
+  },
+  {
+   "n": 7,
+   "title": "One long sleepy note",
+   "start": 172.702,
+   "end": 201.703
+  },
+  {
+   "n": 8,
+   "title": "A red ribbon",
+   "start": 201.703,
+   "end": 223.649
+  },
+  {
+   "n": 9,
+   "title": "The smallest listener",
+   "start": 223.649,
+   "end": 252.216
+  }
+ ],
+ "lines": [
+  {
+   "id": 0,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Could you find one key too small to see, before the lullaby spins too fast to stop? Nobody saw it fall, but Princess Dot heard it. How?",
+   "start": 0.3,
+   "end": 9.573,
+   "words": [
+    {
+     "w": "Could",
+     "s": 0.33,
+     "e": 0.61
+    },
+    {
+     "w": "you",
+     "s": 0.61,
+     "e": 0.73
+    },
+    {
+     "w": "find",
+     "s": 0.73,
+     "e": 0.89
+    },
+    {
+     "w": "one",
+     "s": 0.89,
+     "e": 1.09
+    },
+    {
+     "w": "key",
+     "s": 1.09,
+     "e": 1.37
+    },
+    {
+     "w": "too",
+     "s": 1.37,
+     "e": 1.61
+    },
+    {
+     "w": "small",
+     "s": 1.61,
+     "e": 1.89
+    },
+    {
+     "w": "to",
+     "s": 1.89,
+     "e": 2.01
+    },
+    {
+     "w": "see,",
+     "s": 2.01,
+     "e": 2.45
+    },
+    {
+     "w": "before",
+     "s": 2.689,
+     "e": 3.01
+    },
+    {
+     "w": "the",
+     "s": 3.01,
+     "e": 3.129
+    },
+    {
+     "w": "lullaby",
+     "s": 3.129,
+     "e": 3.609
+    },
+    {
+     "w": "spins",
+     "s": 3.609,
+     "e": 3.97
+    },
+    {
+     "w": "too",
+     "s": 3.97,
+     "e": 4.169
+    },
+    {
+     "w": "fast",
+     "s": 4.169,
+     "e": 4.61
+    },
+    {
+     "w": "to",
+     "s": 4.61,
+     "e": 4.69
+    },
+    {
+     "w": "stop?",
+     "s": 4.69,
+     "e": 5.41
+    },
+    {
+     "w": "Nobody",
+     "s": 5.93,
+     "e": 6.29
+    },
+    {
+     "w": "saw",
+     "s": 6.29,
+     "e": 6.53
+    },
+    {
+     "w": "it",
+     "s": 6.53,
+     "e": 6.61
+    },
+    {
+     "w": "fall,",
+     "s": 6.61,
+     "e": 7.17
+    },
+    {
+     "w": "but",
+     "s": 7.33,
+     "e": 7.53
+    },
+    {
+     "w": "Princess",
+     "s": 7.53,
+     "e": 7.89
+    },
+    {
+     "w": "Dot",
+     "s": 7.89,
+     "e": 8.13
+    },
+    {
+     "w": "heard",
+     "s": 8.13,
+     "e": 8.689
+    },
+    {
+     "w": "it.",
+     "s": 8.689,
+     "e": 8.769
+    },
+    {
+     "w": "How?",
+     "s": 9.05,
+     "e": 9.563
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The royal locksmith dropped the smallest key in the kingdom.",
+   "start": 9.793,
+   "end": 12.87,
+   "words": [
+    {
+     "w": "The",
+     "s": 9.823,
+     "e": 9.983
+    },
+    {
+     "w": "royal",
+     "s": 9.983,
+     "e": 10.223
+    },
+    {
+     "w": "locksmith",
+     "s": 10.223,
+     "e": 10.823
+    },
+    {
+     "w": "dropped",
+     "s": 10.823,
+     "e": 11.183
+    },
+    {
+     "w": "the",
+     "s": 11.183,
+     "e": 11.303
+    },
+    {
+     "w": "smallest",
+     "s": 11.303,
+     "e": 11.943
+    },
+    {
+     "w": "key",
+     "s": 11.943,
+     "e": 12.182
+    },
+    {
+     "w": "in",
+     "s": 12.182,
+     "e": 12.303
+    },
+    {
+     "w": "the",
+     "s": 12.303,
+     "e": 12.423
+    },
+    {
+     "w": "kingdom.",
+     "s": 12.423,
+     "e": 12.86
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Ting!",
+   "start": 13.09,
+   "end": 13.542,
+   "words": [
+    {
+     "w": "Ting!",
+     "s": 13.12,
+     "e": 13.532
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Nobody saw where it landed.",
+   "start": 13.762,
+   "end": 15.304,
+   "words": [
+    {
+     "w": "Nobody",
+     "s": 13.792,
+     "e": 14.232
+    },
+    {
+     "w": "saw",
+     "s": 14.232,
+     "e": 14.512
+    },
+    {
+     "w": "where",
+     "s": 14.512,
+     "e": 14.752
+    },
+    {
+     "w": "it",
+     "s": 14.752,
+     "e": 14.832
+    },
+    {
+     "w": "landed.",
+     "s": 14.832,
+     "e": 15.294
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Behind the locked nursery door, the clockwork moon kept turning, winding the lullaby faster and faster.",
+   "start": 15.524,
+   "end": 22.058,
+   "words": [
+    {
+     "w": "Behind",
+     "s": 15.554,
+     "e": 15.834
+    },
+    {
+     "w": "the",
+     "s": 15.834,
+     "e": 15.954
+    },
+    {
+     "w": "locked",
+     "s": 15.954,
+     "e": 16.234
+    },
+    {
+     "w": "nursery",
+     "s": 16.234,
+     "e": 16.674
+    },
+    {
+     "w": "door,",
+     "s": 16.674,
+     "e": 17.154
+    },
+    {
+     "w": "the",
+     "s": 17.194,
+     "e": 17.394
+    },
+    {
+     "w": "clockwork",
+     "s": 17.394,
+     "e": 17.913
+    },
+    {
+     "w": "moon",
+     "s": 17.913,
+     "e": 18.274
+    },
+    {
+     "w": "kept",
+     "s": 18.274,
+     "e": 18.554
+    },
+    {
+     "w": "turning,",
+     "s": 18.554,
+     "e": 19.234
+    },
+    {
+     "w": "winding",
+     "s": 19.353,
+     "e": 19.794
+    },
+    {
+     "w": "the",
+     "s": 19.794,
+     "e": 19.954
+    },
+    {
+     "w": "lullaby",
+     "s": 19.954,
+     "e": 20.394
+    },
+    {
+     "w": "faster",
+     "s": 20.394,
+     "e": 21.234
+    },
+    {
+     "w": "and",
+     "s": 21.274,
+     "e": 21.474
+    },
+    {
+     "w": "faster.",
+     "s": 21.474,
+     "e": 22.048
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Even the rocking horse looked seasick.",
+   "start": 22.278,
+   "end": 24.309,
+   "words": [
+    {
+     "w": "Even",
+     "s": 22.308,
+     "e": 22.548
+    },
+    {
+     "w": "the",
+     "s": 22.548,
+     "e": 22.708
+    },
+    {
+     "w": "rocking",
+     "s": 22.708,
+     "e": 23.108
+    },
+    {
+     "w": "horse",
+     "s": 23.108,
+     "e": 23.428
+    },
+    {
+     "w": "looked",
+     "s": 23.428,
+     "e": 23.668
+    },
+    {
+     "w": "seasick.",
+     "s": 23.668,
+     "e": 24.3
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "section": 1,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Princess Dot put an ear to the floor.",
+   "start": 24.529,
+   "end": 26.437,
+   "words": [
+    {
+     "w": "Princess",
+     "s": 24.559,
+     "e": 24.919
+    },
+    {
+     "w": "Dot",
+     "s": 24.919,
+     "e": 25.239
+    },
+    {
+     "w": "put",
+     "s": 25.239,
+     "e": 25.399
+    },
+    {
+     "w": "an",
+     "s": 25.399,
+     "e": 25.519
+    },
+    {
+     "w": "ear",
+     "s": 25.519,
+     "e": 25.759
+    },
+    {
+     "w": "to",
+     "s": 25.759,
+     "e": 25.839
+    },
+    {
+     "w": "the",
+     "s": 25.839,
+     "e": 25.999
+    },
+    {
+     "w": "floor.",
+     "s": 25.999,
+     "e": 26.427
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "section": 1,
+   "speaker": "DOT",
+   "style": "cheerful",
+   "text": "Ting sounds different from plop. Where would a metal key sing when it lands?",
+   "start": 26.757,
+   "end": 32.199,
+   "words": [
+    {
+     "w": "Ting",
+     "s": 26.757,
+     "e": 27.083
+    },
+    {
+     "w": "sounds",
+     "s": 27.095,
+     "e": 27.558
+    },
+    {
+     "w": "different",
+     "s": 27.57,
+     "e": 28.033
+    },
+    {
+     "w": "from",
+     "s": 28.045,
+     "e": 28.283
+    },
+    {
+     "w": "plop.",
+     "s": 28.295,
+     "e": 28.745
+    },
+    {
+     "w": "Where",
+     "s": 29.608,
+     "e": 29.908
+    },
+    {
+     "w": "would",
+     "s": 29.92,
+     "e": 30.07
+    },
+    {
+     "w": "a",
+     "s": 30.083,
+     "e": 30.133
+    },
+    {
+     "w": "metal",
+     "s": 30.145,
+     "e": 30.533
+    },
+    {
+     "w": "key",
+     "s": 30.545,
+     "e": 30.82
+    },
+    {
+     "w": "sing",
+     "s": 30.833,
+     "e": 31.22
+    },
+    {
+     "w": "when",
+     "s": 31.233,
+     "e": 31.42
+    },
+    {
+     "w": "it",
+     "s": 31.433,
+     "e": 31.558
+    },
+    {
+     "w": "lands?",
+     "s": 31.57,
+     "e": 32.145
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Dot pulled off one satin slipper and tapped its heel on each surface.",
+   "start": 33.299,
+   "end": 37.104,
+   "words": [
+    {
+     "w": "Dot",
+     "s": 33.328,
+     "e": 33.648
+    },
+    {
+     "w": "pulled",
+     "s": 33.648,
+     "e": 33.888
+    },
+    {
+     "w": "off",
+     "s": 33.888,
+     "e": 34.128
+    },
+    {
+     "w": "one",
+     "s": 34.128,
+     "e": 34.408
+    },
+    {
+     "w": "satin",
+     "s": 34.408,
+     "e": 34.688
+    },
+    {
+     "w": "slipper",
+     "s": 34.688,
+     "e": 35.288
+    },
+    {
+     "w": "and",
+     "s": 35.288,
+     "e": 35.448
+    },
+    {
+     "w": "tapped",
+     "s": 35.448,
+     "e": 35.808
+    },
+    {
+     "w": "its",
+     "s": 35.808,
+     "e": 35.928
+    },
+    {
+     "w": "heel",
+     "s": 35.928,
+     "e": 36.207
+    },
+    {
+     "w": "on",
+     "s": 36.207,
+     "e": 36.328
+    },
+    {
+     "w": "each",
+     "s": 36.328,
+     "e": 36.488
+    },
+    {
+     "w": "surface.",
+     "s": 36.488,
+     "e": 37.094
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The king and his court followed behind, looking rather puzzled by a princess hopping through the palace on one foot.",
+   "start": 37.324,
+   "end": 43.246,
+   "words": [
+    {
+     "w": "The",
+     "s": 37.354,
+     "e": 37.594
+    },
+    {
+     "w": "king",
+     "s": 37.594,
+     "e": 37.754
+    },
+    {
+     "w": "and",
+     "s": 37.754,
+     "e": 37.874
+    },
+    {
+     "w": "his",
+     "s": 37.874,
+     "e": 37.994
+    },
+    {
+     "w": "court",
+     "s": 37.994,
+     "e": 38.314
+    },
+    {
+     "w": "followed",
+     "s": 38.314,
+     "e": 38.674
+    },
+    {
+     "w": "behind,",
+     "s": 38.674,
+     "e": 39.274
+    },
+    {
+     "w": "looking",
+     "s": 39.353,
+     "e": 39.713
+    },
+    {
+     "w": "rather",
+     "s": 39.713,
+     "e": 40.034
+    },
+    {
+     "w": "puzzled",
+     "s": 40.034,
+     "e": 40.474
+    },
+    {
+     "w": "by",
+     "s": 40.474,
+     "e": 40.633
+    },
+    {
+     "w": "a",
+     "s": 40.633,
+     "e": 40.753
+    },
+    {
+     "w": "princess",
+     "s": 40.753,
+     "e": 41.273
+    },
+    {
+     "w": "hopping",
+     "s": 41.273,
+     "e": 41.674
+    },
+    {
+     "w": "through",
+     "s": 41.674,
+     "e": 41.914
+    },
+    {
+     "w": "the",
+     "s": 41.914,
+     "e": 42.034
+    },
+    {
+     "w": "palace",
+     "s": 42.034,
+     "e": 42.394
+    },
+    {
+     "w": "on",
+     "s": 42.394,
+     "e": 42.554
+    },
+    {
+     "w": "one",
+     "s": 42.554,
+     "e": 42.834
+    },
+    {
+     "w": "foot.",
+     "s": 42.834,
+     "e": 43.236
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The carpet was soft.",
+   "start": 43.466,
+   "end": 44.666,
+   "words": [
+    {
+     "w": "The",
+     "s": 43.496,
+     "e": 43.696
+    },
+    {
+     "w": "carpet",
+     "s": 43.696,
+     "e": 43.976
+    },
+    {
+     "w": "was",
+     "s": 43.976,
+     "e": 44.056
+    },
+    {
+     "w": "soft.",
+     "s": 44.056,
+     "e": 44.656
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The wooden step was dull.",
+   "start": 44.886,
+   "end": 46.189,
+   "words": [
+    {
+     "w": "The",
+     "s": 44.916,
+     "e": 45.076
+    },
+    {
+     "w": "wooden",
+     "s": 45.076,
+     "e": 45.276
+    },
+    {
+     "w": "step",
+     "s": 45.276,
+     "e": 45.596
+    },
+    {
+     "w": "was",
+     "s": 45.596,
+     "e": 45.796
+    },
+    {
+     "w": "dull.",
+     "s": 45.796,
+     "e": 46.179
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The silver tea tray rang just right.",
+   "start": 46.409,
+   "end": 48.453,
+   "words": [
+    {
+     "w": "The",
+     "s": 46.439,
+     "e": 46.599
+    },
+    {
+     "w": "silver",
+     "s": 46.599,
+     "e": 46.959
+    },
+    {
+     "w": "tea",
+     "s": 46.959,
+     "e": 47.159
+    },
+    {
+     "w": "tray",
+     "s": 47.159,
+     "e": 47.479
+    },
+    {
+     "w": "rang",
+     "s": 47.479,
+     "e": 47.799
+    },
+    {
+     "w": "just",
+     "s": 47.799,
+     "e": 48.119
+    },
+    {
+     "w": "right.",
+     "s": 48.119,
+     "e": 48.443
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "section": 2,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Almost exactly the sound she'd heard, but something else had made a much softer sound a moment later.",
+   "start": 48.673,
+   "end": 54.087,
+   "words": [
+    {
+     "w": "Almost",
+     "s": 48.743,
+     "e": 49.063
+    },
+    {
+     "w": "exactly",
+     "s": 49.063,
+     "e": 49.663
+    },
+    {
+     "w": "the",
+     "s": 49.663,
+     "e": 49.783
+    },
+    {
+     "w": "sound",
+     "s": 49.783,
+     "e": 50.103
+    },
+    {
+     "w": "she'd",
+     "s": 50.103,
+     "e": 50.343
+    },
+    {
+     "w": "heard,",
+     "s": 50.343,
+     "e": 50.903
+    },
+    {
+     "w": "but",
+     "s": 50.943,
+     "e": 51.183
+    },
+    {
+     "w": "something",
+     "s": 51.183,
+     "e": 51.622
+    },
+    {
+     "w": "else",
+     "s": 51.622,
+     "e": 51.823
+    },
+    {
+     "w": "had",
+     "s": 51.823,
+     "e": 51.943
+    },
+    {
+     "w": "made",
+     "s": 51.943,
+     "e": 52.142
+    },
+    {
+     "w": "a",
+     "s": 52.142,
+     "e": 52.183
+    },
+    {
+     "w": "much",
+     "s": 52.183,
+     "e": 52.542
+    },
+    {
+     "w": "softer",
+     "s": 52.542,
+     "e": 52.983
+    },
+    {
+     "w": "sound",
+     "s": 52.983,
+     "e": 53.303
+    },
+    {
+     "w": "a",
+     "s": 53.303,
+     "e": 53.383
+    },
+    {
+     "w": "moment",
+     "s": 53.383,
+     "e": 53.703
+    },
+    {
+     "w": "later.",
+     "s": 53.703,
+     "e": 54.077
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The tray held only cups, so Dot lifted each one.",
+   "start": 55.187,
+   "end": 58.328,
+   "words": [
+    {
+     "w": "The",
+     "s": 55.217,
+     "e": 55.377
+    },
+    {
+     "w": "tray",
+     "s": 55.377,
+     "e": 55.617
+    },
+    {
+     "w": "held",
+     "s": 55.617,
+     "e": 55.897
+    },
+    {
+     "w": "only",
+     "s": 55.897,
+     "e": 56.217
+    },
+    {
+     "w": "cups,",
+     "s": 56.217,
+     "e": 56.817
+    },
+    {
+     "w": "so",
+     "s": 56.897,
+     "e": 57.177
+    },
+    {
+     "w": "Dot",
+     "s": 57.177,
+     "e": 57.457
+    },
+    {
+     "w": "lifted",
+     "s": 57.457,
+     "e": 57.817
+    },
+    {
+     "w": "each",
+     "s": 57.817,
+     "e": 58.016
+    },
+    {
+     "w": "one.",
+     "s": 58.016,
+     "e": 58.318
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Under the last cup was a spoon with a fresh scratch.",
+   "start": 58.548,
+   "end": 61.256,
+   "words": [
+    {
+     "w": "Under",
+     "s": 58.618,
+     "e": 58.818
+    },
+    {
+     "w": "the",
+     "s": 58.818,
+     "e": 58.938
+    },
+    {
+     "w": "last",
+     "s": 58.938,
+     "e": 59.258
+    },
+    {
+     "w": "cup",
+     "s": 59.258,
+     "e": 59.538
+    },
+    {
+     "w": "was",
+     "s": 59.538,
+     "e": 59.698
+    },
+    {
+     "w": "a",
+     "s": 59.698,
+     "e": 59.738
+    },
+    {
+     "w": "spoon",
+     "s": 59.738,
+     "e": 60.178
+    },
+    {
+     "w": "with",
+     "s": 60.178,
+     "e": 60.378
+    },
+    {
+     "w": "a",
+     "s": 60.378,
+     "e": 60.418
+    },
+    {
+     "w": "fresh",
+     "s": 60.418,
+     "e": 60.738
+    },
+    {
+     "w": "scratch.",
+     "s": 60.738,
+     "e": 61.246
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "From that scratch, a trail of spilled milk led to the tray's rim.",
+   "start": 61.476,
+   "end": 65.536,
+   "words": [
+    {
+     "w": "From",
+     "s": 61.506,
+     "e": 61.706
+    },
+    {
+     "w": "that",
+     "s": 61.706,
+     "e": 61.946
+    },
+    {
+     "w": "scratch,",
+     "s": 61.946,
+     "e": 62.666
+    },
+    {
+     "w": "a",
+     "s": 62.706,
+     "e": 62.786
+    },
+    {
+     "w": "trail",
+     "s": 62.786,
+     "e": 63.266
+    },
+    {
+     "w": "of",
+     "s": 63.266,
+     "e": 63.386
+    },
+    {
+     "w": "spilled",
+     "s": 63.386,
+     "e": 63.825
+    },
+    {
+     "w": "milk",
+     "s": 63.825,
+     "e": 64.265
+    },
+    {
+     "w": "led",
+     "s": 64.265,
+     "e": 64.506
+    },
+    {
+     "w": "to",
+     "s": 64.506,
+     "e": 64.626
+    },
+    {
+     "w": "the",
+     "s": 64.626,
+     "e": 64.746
+    },
+    {
+     "w": "tray's",
+     "s": 64.746,
+     "e": 65.146
+    },
+    {
+     "w": "rim.",
+     "s": 65.146,
+     "e": 65.526
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "section": 3,
+   "speaker": "DOT",
+   "style": "excited",
+   "text": "It bounced!",
+   "start": 65.856,
+   "end": 66.788,
+   "words": [
+    {
+     "w": "It",
+     "s": 65.856,
+     "e": 66.054
+    },
+    {
+     "w": "bounced!",
+     "s": 66.067,
+     "e": 66.717
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Her whiskers trembled.",
+   "start": 67.108,
+   "end": 68.22,
+   "words": [
+    {
+     "w": "Her",
+     "s": 67.128,
+     "e": 67.328
+    },
+    {
+     "w": "whiskers",
+     "s": 67.328,
+     "e": 67.728
+    },
+    {
+     "w": "trembled.",
+     "s": 67.728,
+     "e": 68.21
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "She liked puzzles, but she hated that the baby couldn't sleep.",
+   "start": 68.44,
+   "end": 71.545,
+   "words": [
+    {
+     "w": "She",
+     "s": 68.47,
+     "e": 68.67
+    },
+    {
+     "w": "liked",
+     "s": 68.67,
+     "e": 68.91
+    },
+    {
+     "w": "puzzles,",
+     "s": 68.91,
+     "e": 69.55
+    },
+    {
+     "w": "but",
+     "s": 69.71,
+     "e": 69.91
+    },
+    {
+     "w": "she",
+     "s": 69.91,
+     "e": 70.07
+    },
+    {
+     "w": "hated",
+     "s": 70.07,
+     "e": 70.35
+    },
+    {
+     "w": "that",
+     "s": 70.35,
+     "e": 70.51
+    },
+    {
+     "w": "the",
+     "s": 70.51,
+     "e": 70.63
+    },
+    {
+     "w": "baby",
+     "s": 70.63,
+     "e": 70.95
+    },
+    {
+     "w": "couldn't",
+     "s": 70.95,
+     "e": 71.309
+    },
+    {
+     "w": "sleep.",
+     "s": 71.309,
+     "e": 71.535
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Grandfather had once told her that chasing a rolling key was like chasing a thought.",
+   "start": 71.765,
+   "end": 75.619,
+   "words": [
+    {
+     "w": "Grandfather",
+     "s": 71.795,
+     "e": 72.355
+    },
+    {
+     "w": "had",
+     "s": 72.355,
+     "e": 72.475
+    },
+    {
+     "w": "once",
+     "s": 72.475,
+     "e": 72.675
+    },
+    {
+     "w": "told",
+     "s": 72.675,
+     "e": 72.915
+    },
+    {
+     "w": "her",
+     "s": 72.915,
+     "e": 73.035
+    },
+    {
+     "w": "that",
+     "s": 73.035,
+     "e": 73.195
+    },
+    {
+     "w": "chasing",
+     "s": 73.195,
+     "e": 73.595
+    },
+    {
+     "w": "a",
+     "s": 73.595,
+     "e": 73.675
+    },
+    {
+     "w": "rolling",
+     "s": 73.675,
+     "e": 74.035
+    },
+    {
+     "w": "key",
+     "s": 74.035,
+     "e": 74.355
+    },
+    {
+     "w": "was",
+     "s": 74.355,
+     "e": 74.475
+    },
+    {
+     "w": "like",
+     "s": 74.475,
+     "e": 74.674
+    },
+    {
+     "w": "chasing",
+     "s": 74.674,
+     "e": 75.074
+    },
+    {
+     "w": "a",
+     "s": 75.074,
+     "e": 75.194
+    },
+    {
+     "w": "thought.",
+     "s": 75.194,
+     "e": 75.609
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "If you ran too fast, you went straight past it.",
+   "start": 75.839,
+   "end": 78.402,
+   "words": [
+    {
+     "w": "If",
+     "s": 75.869,
+     "e": 76.029
+    },
+    {
+     "w": "you",
+     "s": 76.029,
+     "e": 76.149
+    },
+    {
+     "w": "ran",
+     "s": 76.149,
+     "e": 76.389
+    },
+    {
+     "w": "too",
+     "s": 76.389,
+     "e": 76.589
+    },
+    {
+     "w": "fast,",
+     "s": 76.589,
+     "e": 77.189
+    },
+    {
+     "w": "you",
+     "s": 77.229,
+     "e": 77.429
+    },
+    {
+     "w": "went",
+     "s": 77.429,
+     "e": 77.589
+    },
+    {
+     "w": "straight",
+     "s": 77.589,
+     "e": 77.909
+    },
+    {
+     "w": "past",
+     "s": 77.909,
+     "e": 78.188
+    },
+    {
+     "w": "it.",
+     "s": 78.188,
+     "e": 78.392
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "So Dot sat quietly and looked at everything level with the tray.",
+   "start": 78.622,
+   "end": 82.248,
+   "words": [
+    {
+     "w": "So",
+     "s": 78.652,
+     "e": 78.852
+    },
+    {
+     "w": "Dot",
+     "s": 78.852,
+     "e": 79.132
+    },
+    {
+     "w": "sat",
+     "s": 79.132,
+     "e": 79.412
+    },
+    {
+     "w": "quietly",
+     "s": 79.412,
+     "e": 80.212
+    },
+    {
+     "w": "and",
+     "s": 80.412,
+     "e": 80.572
+    },
+    {
+     "w": "looked",
+     "s": 80.572,
+     "e": 80.892
+    },
+    {
+     "w": "at",
+     "s": 80.892,
+     "e": 80.931
+    },
+    {
+     "w": "everything",
+     "s": 80.931,
+     "e": 81.332
+    },
+    {
+     "w": "level",
+     "s": 81.332,
+     "e": 81.571
+    },
+    {
+     "w": "with",
+     "s": 81.571,
+     "e": 81.732
+    },
+    {
+     "w": "the",
+     "s": 81.732,
+     "e": 81.852
+    },
+    {
+     "w": "tray.",
+     "s": 81.852,
+     "e": 82.238
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "section": 3,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Across from it, the little railway line curved out of sight beneath the breakfast table.",
+   "start": 82.468,
+   "end": 86.374,
+   "words": [
+    {
+     "w": "Across",
+     "s": 82.498,
+     "e": 82.898
+    },
+    {
+     "w": "from",
+     "s": 82.898,
+     "e": 83.098
+    },
+    {
+     "w": "it,",
+     "s": 83.098,
+     "e": 83.178
+    },
+    {
+     "w": "the",
+     "s": 83.178,
+     "e": 83.378
+    },
+    {
+     "w": "little",
+     "s": 83.378,
+     "e": 83.618
+    },
+    {
+     "w": "railway",
+     "s": 83.618,
+     "e": 83.978
+    },
+    {
+     "w": "line",
+     "s": 83.978,
+     "e": 84.298
+    },
+    {
+     "w": "curved",
+     "s": 84.298,
+     "e": 84.658
+    },
+    {
+     "w": "out",
+     "s": 84.658,
+     "e": 84.777
+    },
+    {
+     "w": "of",
+     "s": 84.777,
+     "e": 84.897
+    },
+    {
+     "w": "sight",
+     "s": 84.897,
+     "e": 85.218
+    },
+    {
+     "w": "beneath",
+     "s": 85.218,
+     "e": 85.498
+    },
+    {
+     "w": "the",
+     "s": 85.498,
+     "e": 85.618
+    },
+    {
+     "w": "breakfast",
+     "s": 85.618,
+     "e": 85.978
+    },
+    {
+     "w": "table.",
+     "s": 85.978,
+     "e": 86.364
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The tallest guard knelt with a magnifying glass.",
+   "start": 87.474,
+   "end": 90.21,
+   "words": [
+    {
+     "w": "The",
+     "s": 87.504,
+     "e": 87.664
+    },
+    {
+     "w": "tallest",
+     "s": 87.664,
+     "e": 88.064
+    },
+    {
+     "w": "guard",
+     "s": 88.064,
+     "e": 88.464
+    },
+    {
+     "w": "knelt",
+     "s": 88.464,
+     "e": 88.744
+    },
+    {
+     "w": "with",
+     "s": 88.744,
+     "e": 88.944
+    },
+    {
+     "w": "a",
+     "s": 88.944,
+     "e": 88.984
+    },
+    {
+     "w": "magnifying",
+     "s": 88.984,
+     "e": 89.664
+    },
+    {
+     "w": "glass.",
+     "s": 89.664,
+     "e": 90.2
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "All he found was a crumb as big as a loaf, which turned small again when he moved the glass.",
+   "start": 90.43,
+   "end": 95.519,
+   "words": [
+    {
+     "w": "All",
+     "s": 90.46,
+     "e": 90.66
+    },
+    {
+     "w": "he",
+     "s": 90.66,
+     "e": 90.74
+    },
+    {
+     "w": "found",
+     "s": 90.74,
+     "e": 91.1
+    },
+    {
+     "w": "was",
+     "s": 91.1,
+     "e": 91.22
+    },
+    {
+     "w": "a",
+     "s": 91.22,
+     "e": 91.3
+    },
+    {
+     "w": "crumb",
+     "s": 91.3,
+     "e": 91.78
+    },
+    {
+     "w": "as",
+     "s": 91.78,
+     "e": 92.02
+    },
+    {
+     "w": "big",
+     "s": 92.02,
+     "e": 92.3
+    },
+    {
+     "w": "as",
+     "s": 92.3,
+     "e": 92.38
+    },
+    {
+     "w": "a",
+     "s": 92.38,
+     "e": 92.459
+    },
+    {
+     "w": "loaf,",
+     "s": 92.459,
+     "e": 93.1
+    },
+    {
+     "w": "which",
+     "s": 93.259,
+     "e": 93.5
+    },
+    {
+     "w": "turned",
+     "s": 93.5,
+     "e": 93.819
+    },
+    {
+     "w": "small",
+     "s": 93.819,
+     "e": 94.14
+    },
+    {
+     "w": "again",
+     "s": 94.14,
+     "e": 94.419
+    },
+    {
+     "w": "when",
+     "s": 94.419,
+     "e": 94.58
+    },
+    {
+     "w": "he",
+     "s": 94.58,
+     "e": 94.66
+    },
+    {
+     "w": "moved",
+     "s": 94.66,
+     "e": 94.9
+    },
+    {
+     "w": "the",
+     "s": 94.9,
+     "e": 95.02
+    },
+    {
+     "w": "glass.",
+     "s": 95.02,
+     "e": 95.509
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Dot lay flat.",
+   "start": 95.739,
+   "end": 96.689,
+   "words": [
+    {
+     "w": "Dot",
+     "s": 95.769,
+     "e": 96.049
+    },
+    {
+     "w": "lay",
+     "s": 96.049,
+     "e": 96.249
+    },
+    {
+     "w": "flat.",
+     "s": 96.249,
+     "e": 96.679
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "From floor height, she could see beneath the rug.",
+   "start": 96.909,
+   "end": 99.45,
+   "words": [
+    {
+     "w": "From",
+     "s": 96.939,
+     "e": 97.179
+    },
+    {
+     "w": "floor",
+     "s": 97.179,
+     "e": 97.499
+    },
+    {
+     "w": "height,",
+     "s": 97.499,
+     "e": 97.899
+    },
+    {
+     "w": "she",
+     "s": 97.939,
+     "e": 98.139
+    },
+    {
+     "w": "could",
+     "s": 98.139,
+     "e": 98.339
+    },
+    {
+     "w": "see",
+     "s": 98.339,
+     "e": 98.579
+    },
+    {
+     "w": "beneath",
+     "s": 98.579,
+     "e": 98.899
+    },
+    {
+     "w": "the",
+     "s": 98.899,
+     "e": 99.059
+    },
+    {
+     "w": "rug.",
+     "s": 99.059,
+     "e": 99.419
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "A bright point!",
+   "start": 99.67,
+   "end": 100.492,
+   "words": [
+    {
+     "w": "A",
+     "s": 99.7,
+     "e": 99.82
+    },
+    {
+     "w": "bright",
+     "s": 99.82,
+     "e": 100.06
+    },
+    {
+     "w": "point!",
+     "s": 100.06,
+     "e": 100.482
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "She pulled, and out came one of Grandfather's magnificent silver whiskers.",
+   "start": 100.712,
+   "end": 105.034,
+   "words": [
+    {
+     "w": "She",
+     "s": 100.742,
+     "e": 100.942
+    },
+    {
+     "w": "pulled,",
+     "s": 100.942,
+     "e": 101.502
+    },
+    {
+     "w": "and",
+     "s": 101.662,
+     "e": 101.862
+    },
+    {
+     "w": "out",
+     "s": 101.862,
+     "e": 102.102
+    },
+    {
+     "w": "came",
+     "s": 102.102,
+     "e": 102.382
+    },
+    {
+     "w": "one",
+     "s": 102.382,
+     "e": 102.502
+    },
+    {
+     "w": "of",
+     "s": 102.502,
+     "e": 102.662
+    },
+    {
+     "w": "Grandfather's",
+     "s": 102.662,
+     "e": 103.302
+    },
+    {
+     "w": "magnificent",
+     "s": 103.302,
+     "e": 104.061
+    },
+    {
+     "w": "silver",
+     "s": 104.061,
+     "e": 104.422
+    },
+    {
+     "w": "whiskers.",
+     "s": 104.422,
+     "e": 105.024
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "section": 4,
+   "speaker": "GRANDFATHER",
+   "style": "cheerful",
+   "text": "I've been looking for that!",
+   "start": 105.354,
+   "end": 106.547,
+   "words": [
+    {
+     "w": "I've",
+     "s": 105.354,
+     "e": 105.501
+    },
+    {
+     "w": "been",
+     "s": 105.513,
+     "e": 105.638
+    },
+    {
+     "w": "looking",
+     "s": 105.651,
+     "e": 105.963
+    },
+    {
+     "w": "for",
+     "s": 105.976,
+     "e": 106.101
+    },
+    {
+     "w": "that!",
+     "s": 106.113,
+     "e": 106.476
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Nobody believed him.",
+   "start": 106.867,
+   "end": 107.792,
+   "words": [
+    {
+     "w": "Nobody",
+     "s": 106.897,
+     "e": 107.217
+    },
+    {
+     "w": "believed",
+     "s": 107.217,
+     "e": 107.577
+    },
+    {
+     "w": "him.",
+     "s": 107.577,
+     "e": 107.782
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "section": 4,
+   "speaker": "GRANDFATHER",
+   "style": "friendly",
+   "text": "Keep the whisker. You never know when a small silver something may be useful.",
+   "start": 108.112,
+   "end": 112.325,
+   "words": [
+    {
+     "w": "Keep",
+     "s": 108.112,
+     "e": 108.311
+    },
+    {
+     "w": "the",
+     "s": 108.324,
+     "e": 108.411
+    },
+    {
+     "w": "whisker.",
+     "s": 108.424,
+     "e": 108.874
+    },
+    {
+     "w": "You",
+     "s": 109.736,
+     "e": 109.861
+    },
+    {
+     "w": "never",
+     "s": 109.874,
+     "e": 110.086
+    },
+    {
+     "w": "know",
+     "s": 110.099,
+     "e": 110.311
+    },
+    {
+     "w": "when",
+     "s": 110.324,
+     "e": 110.461
+    },
+    {
+     "w": "a",
+     "s": 110.474,
+     "e": 110.524
+    },
+    {
+     "w": "small",
+     "s": 110.536,
+     "e": 110.849
+    },
+    {
+     "w": "silver",
+     "s": 110.861,
+     "e": 111.161
+    },
+    {
+     "w": "something",
+     "s": 111.174,
+     "e": 111.511
+    },
+    {
+     "w": "may",
+     "s": 111.524,
+     "e": 111.661
+    },
+    {
+     "w": "be",
+     "s": 111.674,
+     "e": 111.774
+    },
+    {
+     "w": "useful.",
+     "s": 111.786,
+     "e": 112.286
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Dot slid it into her sleeve.",
+   "start": 112.645,
+   "end": 114.087,
+   "words": [
+    {
+     "w": "Dot",
+     "s": 112.675,
+     "e": 112.915
+    },
+    {
+     "w": "slid",
+     "s": 112.915,
+     "e": 113.275
+    },
+    {
+     "w": "it",
+     "s": 113.275,
+     "e": 113.395
+    },
+    {
+     "w": "into",
+     "s": 113.395,
+     "e": 113.515
+    },
+    {
+     "w": "her",
+     "s": 113.515,
+     "e": 113.635
+    },
+    {
+     "w": "sleeve.",
+     "s": 113.635,
+     "e": 114.077
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The guard almost swept the milk away with his boot.",
+   "start": 114.307,
+   "end": 117.038,
+   "words": [
+    {
+     "w": "The",
+     "s": 114.337,
+     "e": 114.497
+    },
+    {
+     "w": "guard",
+     "s": 114.497,
+     "e": 114.817
+    },
+    {
+     "w": "almost",
+     "s": 114.817,
+     "e": 115.217
+    },
+    {
+     "w": "swept",
+     "s": 115.217,
+     "e": 115.657
+    },
+    {
+     "w": "the",
+     "s": 115.657,
+     "e": 115.817
+    },
+    {
+     "w": "milk",
+     "s": 115.817,
+     "e": 116.057
+    },
+    {
+     "w": "away",
+     "s": 116.057,
+     "e": 116.377
+    },
+    {
+     "w": "with",
+     "s": 116.377,
+     "e": 116.537
+    },
+    {
+     "w": "his",
+     "s": 116.537,
+     "e": 116.656
+    },
+    {
+     "w": "boot.",
+     "s": 116.656,
+     "e": 117.028
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Dot laid a napkin over the wet patch instead.",
+   "start": 117.258,
+   "end": 119.685,
+   "words": [
+    {
+     "w": "Dot",
+     "s": 117.288,
+     "e": 117.608
+    },
+    {
+     "w": "laid",
+     "s": 117.608,
+     "e": 117.768
+    },
+    {
+     "w": "a",
+     "s": 117.768,
+     "e": 117.808
+    },
+    {
+     "w": "napkin",
+     "s": 117.808,
+     "e": 118.328
+    },
+    {
+     "w": "over",
+     "s": 118.328,
+     "e": 118.488
+    },
+    {
+     "w": "the",
+     "s": 118.488,
+     "e": 118.608
+    },
+    {
+     "w": "wet",
+     "s": 118.608,
+     "e": 118.808
+    },
+    {
+     "w": "patch",
+     "s": 118.808,
+     "e": 119.128
+    },
+    {
+     "w": "instead.",
+     "s": 119.128,
+     "e": 119.675
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "section": 4,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "There might be another clue hiding right beside it.",
+   "start": 119.905,
+   "end": 121.905,
+   "words": [
+    {
+     "w": "There",
+     "s": 119.935,
+     "e": 120.135
+    },
+    {
+     "w": "might",
+     "s": 120.135,
+     "e": 120.295
+    },
+    {
+     "w": "be",
+     "s": 120.295,
+     "e": 120.375
+    },
+    {
+     "w": "another",
+     "s": 120.375,
+     "e": 120.655
+    },
+    {
+     "w": "clue",
+     "s": 120.655,
+     "e": 120.895
+    },
+    {
+     "w": "hiding",
+     "s": 120.895,
+     "e": 121.175
+    },
+    {
+     "w": "right",
+     "s": 121.175,
+     "e": 121.415
+    },
+    {
+     "w": "beside",
+     "s": 121.415,
+     "e": 121.735
+    },
+    {
+     "w": "it.",
+     "s": 121.735,
+     "e": 121.895
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Upstairs, the lullaby raced on.",
+   "start": 123.005,
+   "end": 125.145,
+   "words": [
+    {
+     "w": "Upstairs,",
+     "s": 123.075,
+     "e": 123.835
+    },
+    {
+     "w": "the",
+     "s": 123.875,
+     "e": 124.035
+    },
+    {
+     "w": "lullaby",
+     "s": 124.035,
+     "e": 124.515
+    },
+    {
+     "w": "raced",
+     "s": 124.515,
+     "e": 124.875
+    },
+    {
+     "w": "on.",
+     "s": 124.875,
+     "e": 125.135
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Dot hummed along, then stopped.",
+   "start": 125.365,
+   "end": 127.357,
+   "words": [
+    {
+     "w": "Dot",
+     "s": 125.395,
+     "e": 125.635
+    },
+    {
+     "w": "hummed",
+     "s": 125.635,
+     "e": 125.875
+    },
+    {
+     "w": "along,",
+     "s": 125.875,
+     "e": 126.635
+    },
+    {
+     "w": "then",
+     "s": 126.635,
+     "e": 126.835
+    },
+    {
+     "w": "stopped.",
+     "s": 126.835,
+     "e": 127.347
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Between two notes came a little jingling from the toy train.",
+   "start": 127.577,
+   "end": 130.474,
+   "words": [
+    {
+     "w": "Between",
+     "s": 127.607,
+     "e": 128.007
+    },
+    {
+     "w": "two",
+     "s": 128.007,
+     "e": 128.207
+    },
+    {
+     "w": "notes",
+     "s": 128.207,
+     "e": 128.567
+    },
+    {
+     "w": "came",
+     "s": 128.567,
+     "e": 128.767
+    },
+    {
+     "w": "a",
+     "s": 128.767,
+     "e": 128.807
+    },
+    {
+     "w": "little",
+     "s": 128.807,
+     "e": 129.047
+    },
+    {
+     "w": "jingling",
+     "s": 129.047,
+     "e": 129.606
+    },
+    {
+     "w": "from",
+     "s": 129.606,
+     "e": 129.767
+    },
+    {
+     "w": "the",
+     "s": 129.767,
+     "e": 129.886
+    },
+    {
+     "w": "toy",
+     "s": 129.886,
+     "e": 130.087
+    },
+    {
+     "w": "train.",
+     "s": 130.087,
+     "e": 130.464
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "section": 5,
+   "speaker": "DOT",
+   "style": "excited",
+   "text": "The train passed right beside the tray!",
+   "start": 130.794,
+   "end": 133.145,
+   "words": [
+    {
+     "w": "The",
+     "s": 130.794,
+     "e": 130.922
+    },
+    {
+     "w": "train",
+     "s": 130.934,
+     "e": 131.372
+    },
+    {
+     "w": "passed",
+     "s": 131.384,
+     "e": 131.784
+    },
+    {
+     "w": "right",
+     "s": 131.797,
+     "e": 132.097
+    },
+    {
+     "w": "beside",
+     "s": 132.109,
+     "e": 132.572
+    },
+    {
+     "w": "the",
+     "s": 132.584,
+     "e": 132.659
+    },
+    {
+     "w": "tray!",
+     "s": 132.672,
+     "e": 133.097
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Its flour wagon was full of white powder.",
+   "start": 133.465,
+   "end": 135.654,
+   "words": [
+    {
+     "w": "Its",
+     "s": 133.495,
+     "e": 133.695
+    },
+    {
+     "w": "flour",
+     "s": 133.695,
+     "e": 134.055
+    },
+    {
+     "w": "wagon",
+     "s": 134.055,
+     "e": 134.375
+    },
+    {
+     "w": "was",
+     "s": 134.375,
+     "e": 134.575
+    },
+    {
+     "w": "full",
+     "s": 134.575,
+     "e": 134.815
+    },
+    {
+     "w": "of",
+     "s": 134.815,
+     "e": 134.935
+    },
+    {
+     "w": "white",
+     "s": 134.935,
+     "e": 135.175
+    },
+    {
+     "w": "powder.",
+     "s": 135.175,
+     "e": 135.644
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "No use looking for silver in white.",
+   "start": 135.874,
+   "end": 137.818,
+   "words": [
+    {
+     "w": "No",
+     "s": 135.904,
+     "e": 136.184
+    },
+    {
+     "w": "use",
+     "s": 136.184,
+     "e": 136.464
+    },
+    {
+     "w": "looking",
+     "s": 136.464,
+     "e": 136.744
+    },
+    {
+     "w": "for",
+     "s": 136.744,
+     "e": 136.904
+    },
+    {
+     "w": "silver",
+     "s": 136.904,
+     "e": 137.304
+    },
+    {
+     "w": "in",
+     "s": 137.304,
+     "e": 137.424
+    },
+    {
+     "w": "white.",
+     "s": 137.424,
+     "e": 137.808
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "So Dot rolled the wagon beside a dark velvet cushion, and tipped out one pinch at a time.",
+   "start": 138.038,
+   "end": 143.051,
+   "words": [
+    {
+     "w": "So",
+     "s": 138.068,
+     "e": 138.428
+    },
+    {
+     "w": "Dot",
+     "s": 138.428,
+     "e": 138.748
+    },
+    {
+     "w": "rolled",
+     "s": 138.748,
+     "e": 138.988
+    },
+    {
+     "w": "the",
+     "s": 138.988,
+     "e": 139.108
+    },
+    {
+     "w": "wagon",
+     "s": 139.108,
+     "e": 139.468
+    },
+    {
+     "w": "beside",
+     "s": 139.468,
+     "e": 139.868
+    },
+    {
+     "w": "a",
+     "s": 139.868,
+     "e": 139.908
+    },
+    {
+     "w": "dark",
+     "s": 139.908,
+     "e": 140.228
+    },
+    {
+     "w": "velvet",
+     "s": 140.228,
+     "e": 140.507
+    },
+    {
+     "w": "cushion,",
+     "s": 140.507,
+     "e": 141.108
+    },
+    {
+     "w": "and",
+     "s": 141.228,
+     "e": 141.387
+    },
+    {
+     "w": "tipped",
+     "s": 141.387,
+     "e": 141.708
+    },
+    {
+     "w": "out",
+     "s": 141.708,
+     "e": 141.867
+    },
+    {
+     "w": "one",
+     "s": 141.867,
+     "e": 142.188
+    },
+    {
+     "w": "pinch",
+     "s": 142.188,
+     "e": 142.508
+    },
+    {
+     "w": "at",
+     "s": 142.508,
+     "e": 142.628
+    },
+    {
+     "w": "a",
+     "s": 142.628,
+     "e": 142.708
+    },
+    {
+     "w": "time.",
+     "s": 142.708,
+     "e": 143.041
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Flour made soft white clouds.",
+   "start": 143.271,
+   "end": 145.339,
+   "words": [
+    {
+     "w": "Flour",
+     "s": 143.301,
+     "e": 143.661
+    },
+    {
+     "w": "made",
+     "s": 143.661,
+     "e": 143.901
+    },
+    {
+     "w": "soft",
+     "s": 143.901,
+     "e": 144.381
+    },
+    {
+     "w": "white",
+     "s": 144.381,
+     "e": 144.661
+    },
+    {
+     "w": "clouds.",
+     "s": 144.661,
+     "e": 145.329
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "section": 5,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Something else made a little hill.",
+   "start": 145.559,
+   "end": 147.203,
+   "words": [
+    {
+     "w": "Something",
+     "s": 145.589,
+     "e": 146.029
+    },
+    {
+     "w": "else",
+     "s": 146.029,
+     "e": 146.229
+    },
+    {
+     "w": "made",
+     "s": 146.229,
+     "e": 146.429
+    },
+    {
+     "w": "a",
+     "s": 146.429,
+     "e": 146.469
+    },
+    {
+     "w": "little",
+     "s": 146.469,
+     "e": 146.789
+    },
+    {
+     "w": "hill.",
+     "s": 146.789,
+     "e": 147.193
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "section": 6,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The flour looked perfectly smooth at first.",
+   "start": 148.303,
+   "end": 150.524,
+   "words": [
+    {
+     "w": "The",
+     "s": 148.333,
+     "e": 148.493
+    },
+    {
+     "w": "flour",
+     "s": 148.493,
+     "e": 148.853
+    },
+    {
+     "w": "looked",
+     "s": 148.853,
+     "e": 149.053
+    },
+    {
+     "w": "perfectly",
+     "s": 149.053,
+     "e": 149.573
+    },
+    {
+     "w": "smooth",
+     "s": 149.573,
+     "e": 149.933
+    },
+    {
+     "w": "at",
+     "s": 149.933,
+     "e": 150.053
+    },
+    {
+     "w": "first.",
+     "s": 150.053,
+     "e": 150.514
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "section": 6,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Then the wagon ran over a join in the track, and one corner trembled differently from the others.",
+   "start": 150.744,
+   "end": 155.914,
+   "words": [
+    {
+     "w": "Then",
+     "s": 150.774,
+     "e": 150.974
+    },
+    {
+     "w": "the",
+     "s": 150.974,
+     "e": 151.054
+    },
+    {
+     "w": "wagon",
+     "s": 151.054,
+     "e": 151.454
+    },
+    {
+     "w": "ran",
+     "s": 151.454,
+     "e": 151.654
+    },
+    {
+     "w": "over",
+     "s": 151.654,
+     "e": 151.934
+    },
+    {
+     "w": "a",
+     "s": 151.934,
+     "e": 152.014
+    },
+    {
+     "w": "join",
+     "s": 152.014,
+     "e": 152.334
+    },
+    {
+     "w": "in",
+     "s": 152.334,
+     "e": 152.414
+    },
+    {
+     "w": "the",
+     "s": 152.414,
+     "e": 152.574
+    },
+    {
+     "w": "track,",
+     "s": 152.574,
+     "e": 153.173
+    },
+    {
+     "w": "and",
+     "s": 153.213,
+     "e": 153.374
+    },
+    {
+     "w": "one",
+     "s": 153.374,
+     "e": 153.653
+    },
+    {
+     "w": "corner",
+     "s": 153.653,
+     "e": 154.093
+    },
+    {
+     "w": "trembled",
+     "s": 154.093,
+     "e": 154.613
+    },
+    {
+     "w": "differently",
+     "s": 154.613,
+     "e": 155.134
+    },
+    {
+     "w": "from",
+     "s": 155.134,
+     "e": 155.294
+    },
+    {
+     "w": "the",
+     "s": 155.294,
+     "e": 155.454
+    },
+    {
+     "w": "others.",
+     "s": 155.454,
+     "e": 155.904
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "section": 6,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Try tapping your knee with one finger.",
+   "start": 156.134,
+   "end": 157.97,
+   "words": [
+    {
+     "w": "Try",
+     "s": 156.164,
+     "e": 156.404
+    },
+    {
+     "w": "tapping",
+     "s": 156.404,
+     "e": 156.724
+    },
+    {
+     "w": "your",
+     "s": 156.724,
+     "e": 156.884
+    },
+    {
+     "w": "knee",
+     "s": 156.884,
+     "e": 157.084
+    },
+    {
+     "w": "with",
+     "s": 157.084,
+     "e": 157.284
+    },
+    {
+     "w": "one",
+     "s": 157.284,
+     "e": 157.524
+    },
+    {
+     "w": "finger.",
+     "s": 157.524,
+     "e": 157.96
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "section": 6,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Now cover that finger with your other hand, and tap again.",
+   "start": 158.19,
+   "end": 161.182,
+   "words": [
+    {
+     "w": "Now",
+     "s": 158.22,
+     "e": 158.46
+    },
+    {
+     "w": "cover",
+     "s": 158.46,
+     "e": 158.74
+    },
+    {
+     "w": "that",
+     "s": 158.74,
+     "e": 158.98
+    },
+    {
+     "w": "finger",
+     "s": 158.98,
+     "e": 159.26
+    },
+    {
+     "w": "with",
+     "s": 159.26,
+     "e": 159.42
+    },
+    {
+     "w": "your",
+     "s": 159.42,
+     "e": 159.58
+    },
+    {
+     "w": "other",
+     "s": 159.58,
+     "e": 159.82
+    },
+    {
+     "w": "hand,",
+     "s": 159.82,
+     "e": 160.219
+    },
+    {
+     "w": "and",
+     "s": 160.42,
+     "e": 160.579
+    },
+    {
+     "w": "tap",
+     "s": 160.579,
+     "e": 160.78
+    },
+    {
+     "w": "again.",
+     "s": 160.78,
+     "e": 161.172
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "section": 6,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Something underneath can change what happens on top.",
+   "start": 161.402,
+   "end": 163.955,
+   "words": [
+    {
+     "w": "Something",
+     "s": 161.432,
+     "e": 161.832
+    },
+    {
+     "w": "underneath",
+     "s": 161.832,
+     "e": 162.352
+    },
+    {
+     "w": "can",
+     "s": 162.352,
+     "e": 162.512
+    },
+    {
+     "w": "change",
+     "s": 162.512,
+     "e": 162.912
+    },
+    {
+     "w": "what",
+     "s": 162.912,
+     "e": 163.072
+    },
+    {
+     "w": "happens",
+     "s": 163.072,
+     "e": 163.431
+    },
+    {
+     "w": "on",
+     "s": 163.431,
+     "e": 163.632
+    },
+    {
+     "w": "top.",
+     "s": 163.632,
+     "e": 163.945
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "section": 6,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Dot blew gently.",
+   "start": 164.175,
+   "end": 165.323,
+   "words": [
+    {
+     "w": "Dot",
+     "s": 164.205,
+     "e": 164.485
+    },
+    {
+     "w": "blew",
+     "s": 164.485,
+     "e": 164.765
+    },
+    {
+     "w": "gently.",
+     "s": 164.765,
+     "e": 165.313
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "section": 6,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The hill had teeth!",
+   "start": 165.543,
+   "end": 166.831,
+   "words": [
+    {
+     "w": "The",
+     "s": 165.573,
+     "e": 165.773
+    },
+    {
+     "w": "hill",
+     "s": 165.773,
+     "e": 166.013
+    },
+    {
+     "w": "had",
+     "s": 166.013,
+     "e": 166.253
+    },
+    {
+     "w": "teeth!",
+     "s": 166.253,
+     "e": 166.821
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "section": 6,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Grandfather's whisker fitted through its round handle, so even the tallest guard could see where it was now.",
+   "start": 167.051,
+   "end": 172.152,
+   "words": [
+    {
+     "w": "Grandfather's",
+     "s": 167.081,
+     "e": 167.641
+    },
+    {
+     "w": "whisker",
+     "s": 167.641,
+     "e": 168.041
+    },
+    {
+     "w": "fitted",
+     "s": 168.041,
+     "e": 168.361
+    },
+    {
+     "w": "through",
+     "s": 168.361,
+     "e": 168.641
+    },
+    {
+     "w": "its",
+     "s": 168.641,
+     "e": 168.761
+    },
+    {
+     "w": "round",
+     "s": 168.761,
+     "e": 169.001
+    },
+    {
+     "w": "handle,",
+     "s": 169.001,
+     "e": 169.561
+    },
+    {
+     "w": "so",
+     "s": 169.601,
+     "e": 169.84
+    },
+    {
+     "w": "even",
+     "s": 169.84,
+     "e": 170.04
+    },
+    {
+     "w": "the",
+     "s": 170.04,
+     "e": 170.161
+    },
+    {
+     "w": "tallest",
+     "s": 170.161,
+     "e": 170.601
+    },
+    {
+     "w": "guard",
+     "s": 170.601,
+     "e": 170.96
+    },
+    {
+     "w": "could",
+     "s": 170.96,
+     "e": 171.161
+    },
+    {
+     "w": "see",
+     "s": 171.161,
+     "e": 171.321
+    },
+    {
+     "w": "where",
+     "s": 171.321,
+     "e": 171.481
+    },
+    {
+     "w": "it",
+     "s": 171.481,
+     "e": 171.561
+    },
+    {
+     "w": "was",
+     "s": 171.561,
+     "e": 171.721
+    },
+    {
+     "w": "now.",
+     "s": 171.721,
+     "e": 172.142
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "section": 7,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Together they carried the key upstairs.",
+   "start": 173.252,
+   "end": 175.326,
+   "words": [
+    {
+     "w": "Together",
+     "s": 173.282,
+     "e": 173.722
+    },
+    {
+     "w": "they",
+     "s": 173.722,
+     "e": 173.882
+    },
+    {
+     "w": "carried",
+     "s": 173.882,
+     "e": 174.202
+    },
+    {
+     "w": "the",
+     "s": 174.202,
+     "e": 174.322
+    },
+    {
+     "w": "key",
+     "s": 174.322,
+     "e": 174.642
+    },
+    {
+     "w": "upstairs.",
+     "s": 174.642,
+     "e": 175.316
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "section": 7,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Dot turned it while the guard steadied the door.",
+   "start": 175.546,
+   "end": 177.882,
+   "words": [
+    {
+     "w": "Dot",
+     "s": 175.576,
+     "e": 175.776
+    },
+    {
+     "w": "turned",
+     "s": 175.776,
+     "e": 176.176
+    },
+    {
+     "w": "it",
+     "s": 176.176,
+     "e": 176.336
+    },
+    {
+     "w": "while",
+     "s": 176.376,
+     "e": 176.536
+    },
+    {
+     "w": "the",
+     "s": 176.536,
+     "e": 176.656
+    },
+    {
+     "w": "guard",
+     "s": 176.656,
+     "e": 177.016
+    },
+    {
+     "w": "steadied",
+     "s": 177.016,
+     "e": 177.575
+    },
+    {
+     "w": "the",
+     "s": 177.575,
+     "e": 177.696
+    },
+    {
+     "w": "door.",
+     "s": 177.696,
+     "e": 177.872
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "section": 7,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The tune slowed from a gallop, to a trot, to one long sleepy note.",
+   "start": 178.102,
+   "end": 182.564,
+   "words": [
+    {
+     "w": "The",
+     "s": 178.132,
+     "e": 178.292
+    },
+    {
+     "w": "tune",
+     "s": 178.292,
+     "e": 178.492
+    },
+    {
+     "w": "slowed",
+     "s": 178.492,
+     "e": 178.932
+    },
+    {
+     "w": "from",
+     "s": 178.932,
+     "e": 179.092
+    },
+    {
+     "w": "a",
+     "s": 179.092,
+     "e": 179.172
+    },
+    {
+     "w": "gallop,",
+     "s": 179.172,
+     "e": 179.732
+    },
+    {
+     "w": "to",
+     "s": 179.812,
+     "e": 180.012
+    },
+    {
+     "w": "a",
+     "s": 180.012,
+     "e": 180.052
+    },
+    {
+     "w": "trot,",
+     "s": 180.052,
+     "e": 180.612
+    },
+    {
+     "w": "to",
+     "s": 180.971,
+     "e": 181.051
+    },
+    {
+     "w": "one",
+     "s": 181.051,
+     "e": 181.491
+    },
+    {
+     "w": "long",
+     "s": 181.491,
+     "e": 181.812
+    },
+    {
+     "w": "sleepy",
+     "s": 181.812,
+     "e": 182.292
+    },
+    {
+     "w": "note.",
+     "s": 182.292,
+     "e": 182.554
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "section": 7,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Inside, the baby was trying to rock the exhausted rocking horse to sleep.",
+   "start": 182.784,
+   "end": 186.596,
+   "words": [
+    {
+     "w": "Inside,",
+     "s": 182.814,
+     "e": 183.414
+    },
+    {
+     "w": "the",
+     "s": 183.414,
+     "e": 183.534
+    },
+    {
+     "w": "baby",
+     "s": 183.534,
+     "e": 183.814
+    },
+    {
+     "w": "was",
+     "s": 183.814,
+     "e": 183.934
+    },
+    {
+     "w": "trying",
+     "s": 183.934,
+     "e": 184.254
+    },
+    {
+     "w": "to",
+     "s": 184.254,
+     "e": 184.334
+    },
+    {
+     "w": "rock",
+     "s": 184.334,
+     "e": 184.654
+    },
+    {
+     "w": "the",
+     "s": 184.654,
+     "e": 184.774
+    },
+    {
+     "w": "exhausted",
+     "s": 184.774,
+     "e": 185.414
+    },
+    {
+     "w": "rocking",
+     "s": 185.414,
+     "e": 185.814
+    },
+    {
+     "w": "horse",
+     "s": 185.814,
+     "e": 186.054
+    },
+    {
+     "w": "to",
+     "s": 186.054,
+     "e": 186.173
+    },
+    {
+     "w": "sleep.",
+     "s": 186.173,
+     "e": 186.586
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "section": 7,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The horse needed a rest, the baby needed a blanket, and Dot rather needed her slipper back.",
+   "start": 186.816,
+   "end": 192.036,
+   "words": [
+    {
+     "w": "The",
+     "s": 186.846,
+     "e": 187.086
+    },
+    {
+     "w": "horse",
+     "s": 187.086,
+     "e": 187.286
+    },
+    {
+     "w": "needed",
+     "s": 187.286,
+     "e": 187.566
+    },
+    {
+     "w": "a",
+     "s": 187.566,
+     "e": 187.606
+    },
+    {
+     "w": "rest,",
+     "s": 187.606,
+     "e": 188.286
+    },
+    {
+     "w": "the",
+     "s": 188.406,
+     "e": 188.566
+    },
+    {
+     "w": "baby",
+     "s": 188.566,
+     "e": 188.926
+    },
+    {
+     "w": "needed",
+     "s": 188.926,
+     "e": 189.205
+    },
+    {
+     "w": "a",
+     "s": 189.205,
+     "e": 189.285
+    },
+    {
+     "w": "blanket,",
+     "s": 189.285,
+     "e": 189.926
+    },
+    {
+     "w": "and",
+     "s": 190.046,
+     "e": 190.245
+    },
+    {
+     "w": "Dot",
+     "s": 190.245,
+     "e": 190.486
+    },
+    {
+     "w": "rather",
+     "s": 190.486,
+     "e": 190.805
+    },
+    {
+     "w": "needed",
+     "s": 190.805,
+     "e": 191.126
+    },
+    {
+     "w": "her",
+     "s": 191.126,
+     "e": 191.246
+    },
+    {
+     "w": "slipper",
+     "s": 191.246,
+     "e": 191.646
+    },
+    {
+     "w": "back.",
+     "s": 191.646,
+     "e": 192.026
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "section": 7,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The guard fetched all three.",
+   "start": 192.256,
+   "end": 193.529,
+   "words": [
+    {
+     "w": "The",
+     "s": 192.286,
+     "e": 192.446
+    },
+    {
+     "w": "guard",
+     "s": 192.446,
+     "e": 192.686
+    },
+    {
+     "w": "fetched",
+     "s": 192.686,
+     "e": 193.006
+    },
+    {
+     "w": "all",
+     "s": 193.006,
+     "e": 193.166
+    },
+    {
+     "w": "three.",
+     "s": 193.166,
+     "e": 193.519
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "section": 7,
+   "speaker": "GUARD",
+   "style": "friendly",
+   "text": "Your Highness, may I keep the flour wagon by the nursery door?",
+   "start": 193.849,
+   "end": 196.905,
+   "words": [
+    {
+     "w": "Your",
+     "s": 193.849,
+     "e": 194.003
+    },
+    {
+     "w": "Highness,",
+     "s": 194.015,
+     "e": 194.49
+    },
+    {
+     "w": "may",
+     "s": 194.703,
+     "e": 194.828
+    },
+    {
+     "w": "I",
+     "s": 194.84,
+     "e": 194.89
+    },
+    {
+     "w": "keep",
+     "s": 194.903,
+     "e": 195.128
+    },
+    {
+     "w": "the",
+     "s": 195.14,
+     "e": 195.215
+    },
+    {
+     "w": "flour",
+     "s": 195.228,
+     "e": 195.628
+    },
+    {
+     "w": "wagon",
+     "s": 195.64,
+     "e": 195.915
+    },
+    {
+     "w": "by",
+     "s": 195.928,
+     "e": 196.015
+    },
+    {
+     "w": "the",
+     "s": 196.028,
+     "e": 196.103
+    },
+    {
+     "w": "nursery",
+     "s": 196.115,
+     "e": 196.453
+    },
+    {
+     "w": "door?",
+     "s": 196.465,
+     "e": 196.865
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "section": 7,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "It was the first train in the kingdom that had ever delivered a whole night's sleep.",
+   "start": 197.225,
+   "end": 201.153,
+   "words": [
+    {
+     "w": "It",
+     "s": 197.255,
+     "e": 197.375
+    },
+    {
+     "w": "was",
+     "s": 197.375,
+     "e": 197.495
+    },
+    {
+     "w": "the",
+     "s": 197.495,
+     "e": 197.655
+    },
+    {
+     "w": "first",
+     "s": 197.655,
+     "e": 197.975
+    },
+    {
+     "w": "train",
+     "s": 197.975,
+     "e": 198.295
+    },
+    {
+     "w": "in",
+     "s": 198.295,
+     "e": 198.375
+    },
+    {
+     "w": "the",
+     "s": 198.375,
+     "e": 198.535
+    },
+    {
+     "w": "kingdom",
+     "s": 198.535,
+     "e": 198.895
+    },
+    {
+     "w": "that",
+     "s": 198.895,
+     "e": 199.055
+    },
+    {
+     "w": "had",
+     "s": 199.055,
+     "e": 199.215
+    },
+    {
+     "w": "ever",
+     "s": 199.254,
+     "e": 199.534
+    },
+    {
+     "w": "delivered",
+     "s": 199.534,
+     "e": 200.014
+    },
+    {
+     "w": "a",
+     "s": 200.014,
+     "e": 200.054
+    },
+    {
+     "w": "whole",
+     "s": 200.094,
+     "e": 200.455
+    },
+    {
+     "w": "night's",
+     "s": 200.455,
+     "e": 200.735
+    },
+    {
+     "w": "sleep.",
+     "s": 200.735,
+     "e": 201.143
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "section": 8,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "That evening, the locksmith offered Dot the grandest gold medal in the palace.",
+   "start": 202.253,
+   "end": 206.739,
+   "words": [
+    {
+     "w": "That",
+     "s": 202.283,
+     "e": 202.563
+    },
+    {
+     "w": "evening,",
+     "s": 202.563,
+     "e": 203.123
+    },
+    {
+     "w": "the",
+     "s": 203.123,
+     "e": 203.283
+    },
+    {
+     "w": "locksmith",
+     "s": 203.283,
+     "e": 203.843
+    },
+    {
+     "w": "offered",
+     "s": 203.843,
+     "e": 204.243
+    },
+    {
+     "w": "Dot",
+     "s": 204.243,
+     "e": 204.682
+    },
+    {
+     "w": "the",
+     "s": 204.722,
+     "e": 204.883
+    },
+    {
+     "w": "grandest",
+     "s": 204.883,
+     "e": 205.443
+    },
+    {
+     "w": "gold",
+     "s": 205.443,
+     "e": 205.722
+    },
+    {
+     "w": "medal",
+     "s": 205.722,
+     "e": 206.003
+    },
+    {
+     "w": "in",
+     "s": 206.003,
+     "e": 206.082
+    },
+    {
+     "w": "the",
+     "s": 206.082,
+     "e": 206.202
+    },
+    {
+     "w": "palace.",
+     "s": 206.202,
+     "e": 206.729
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "section": 8,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Dot asked for one small favor instead.",
+   "start": 206.959,
+   "end": 209.194,
+   "words": [
+    {
+     "w": "Dot",
+     "s": 206.989,
+     "e": 207.189
+    },
+    {
+     "w": "asked",
+     "s": 207.189,
+     "e": 207.509
+    },
+    {
+     "w": "for",
+     "s": 207.509,
+     "e": 207.669
+    },
+    {
+     "w": "one",
+     "s": 207.669,
+     "e": 207.989
+    },
+    {
+     "w": "small",
+     "s": 207.989,
+     "e": 208.269
+    },
+    {
+     "w": "favor",
+     "s": 208.269,
+     "e": 208.629
+    },
+    {
+     "w": "instead.",
+     "s": 208.629,
+     "e": 209.184
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "section": 8,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "He tied a red ribbon through the key.",
+   "start": 209.414,
+   "end": 211.015,
+   "words": [
+    {
+     "w": "He",
+     "s": 209.444,
+     "e": 209.564
+    },
+    {
+     "w": "tied",
+     "s": 209.564,
+     "e": 209.804
+    },
+    {
+     "w": "a",
+     "s": 209.804,
+     "e": 209.844
+    },
+    {
+     "w": "red",
+     "s": 209.844,
+     "e": 210.044
+    },
+    {
+     "w": "ribbon",
+     "s": 210.044,
+     "e": 210.364
+    },
+    {
+     "w": "through",
+     "s": 210.364,
+     "e": 210.804
+    },
+    {
+     "w": "the",
+     "s": 210.804,
+     "e": 210.965
+    },
+    {
+     "w": "key.",
+     "s": 210.965,
+     "e": 211.01
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "section": 8,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "At bedtime, Dot watched the ribbon sway beside the nursery door.",
+   "start": 211.235,
+   "end": 214.971,
+   "words": [
+    {
+     "w": "At",
+     "s": 211.305,
+     "e": 211.465
+    },
+    {
+     "w": "bedtime,",
+     "s": 211.465,
+     "e": 212.185
+    },
+    {
+     "w": "Dot",
+     "s": 212.225,
+     "e": 212.505
+    },
+    {
+     "w": "watched",
+     "s": 212.505,
+     "e": 212.865
+    },
+    {
+     "w": "the",
+     "s": 212.865,
+     "e": 212.985
+    },
+    {
+     "w": "ribbon",
+     "s": 212.985,
+     "e": 213.305
+    },
+    {
+     "w": "sway",
+     "s": 213.305,
+     "e": 213.745
+    },
+    {
+     "w": "beside",
+     "s": 213.745,
+     "e": 214.064
+    },
+    {
+     "w": "the",
+     "s": 214.064,
+     "e": 214.184
+    },
+    {
+     "w": "nursery",
+     "s": 214.184,
+     "e": 214.584
+    },
+    {
+     "w": "door.",
+     "s": 214.584,
+     "e": 214.961
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "section": 8,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Tomorrow there would be other mysteries.",
+   "start": 215.191,
+   "end": 217.193,
+   "words": [
+    {
+     "w": "Tomorrow",
+     "s": 215.221,
+     "e": 215.781
+    },
+    {
+     "w": "there",
+     "s": 215.781,
+     "e": 215.941
+    },
+    {
+     "w": "would",
+     "s": 215.941,
+     "e": 216.101
+    },
+    {
+     "w": "be",
+     "s": 216.101,
+     "e": 216.261
+    },
+    {
+     "w": "other",
+     "s": 216.261,
+     "e": 216.501
+    },
+    {
+     "w": "mysteries.",
+     "s": 216.501,
+     "e": 217.183
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "section": 8,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Tonight, anyone who needed a lullaby could find the right key all by themselves, even from mouse height.",
+   "start": 217.413,
+   "end": 223.099,
+   "words": [
+    {
+     "w": "Tonight,",
+     "s": 217.443,
+     "e": 217.963
+    },
+    {
+     "w": "anyone",
+     "s": 218.163,
+     "e": 218.643
+    },
+    {
+     "w": "who",
+     "s": 218.643,
+     "e": 218.763
+    },
+    {
+     "w": "needed",
+     "s": 218.763,
+     "e": 219.043
+    },
+    {
+     "w": "a",
+     "s": 219.043,
+     "e": 219.123
+    },
+    {
+     "w": "lullaby",
+     "s": 219.123,
+     "e": 219.603
+    },
+    {
+     "w": "could",
+     "s": 219.603,
+     "e": 219.802
+    },
+    {
+     "w": "find",
+     "s": 219.802,
+     "e": 220.123
+    },
+    {
+     "w": "the",
+     "s": 220.123,
+     "e": 220.242
+    },
+    {
+     "w": "right",
+     "s": 220.242,
+     "e": 220.563
+    },
+    {
+     "w": "key",
+     "s": 220.563,
+     "e": 220.842
+    },
+    {
+     "w": "all",
+     "s": 220.842,
+     "e": 221.003
+    },
+    {
+     "w": "by",
+     "s": 221.003,
+     "e": 221.163
+    },
+    {
+     "w": "themselves,",
+     "s": 221.163,
+     "e": 221.883
+    },
+    {
+     "w": "even",
+     "s": 222.043,
+     "e": 222.363
+    },
+    {
+     "w": "from",
+     "s": 222.363,
+     "e": 222.483
+    },
+    {
+     "w": "mouse",
+     "s": 222.483,
+     "e": 223.049
+    },
+    {
+     "w": "height.",
+     "s": 223.049,
+     "e": 223.094
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "section": 9,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "At breakfast the next day, a spoon slipped off the tray.",
+   "start": 224.199,
+   "end": 226.998,
+   "words": [
+    {
+     "w": "At",
+     "s": 224.229,
+     "e": 224.389
+    },
+    {
+     "w": "breakfast",
+     "s": 224.389,
+     "e": 224.749
+    },
+    {
+     "w": "the",
+     "s": 224.749,
+     "e": 224.869
+    },
+    {
+     "w": "next",
+     "s": 224.869,
+     "e": 225.109
+    },
+    {
+     "w": "day,",
+     "s": 225.109,
+     "e": 225.469
+    },
+    {
+     "w": "a",
+     "s": 225.509,
+     "e": 225.629
+    },
+    {
+     "w": "spoon",
+     "s": 225.629,
+     "e": 226.029
+    },
+    {
+     "w": "slipped",
+     "s": 226.029,
+     "e": 226.349
+    },
+    {
+     "w": "off",
+     "s": 226.349,
+     "e": 226.469
+    },
+    {
+     "w": "the",
+     "s": 226.469,
+     "e": 226.588
+    },
+    {
+     "w": "tray.",
+     "s": 226.588,
+     "e": 226.988
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "section": 9,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Before a single grown-up could bend down, the baby pointed straight at the floor beneath the toy train.",
+   "start": 227.218,
+   "end": 232.231,
+   "words": [
+    {
+     "w": "Before",
+     "s": 227.288,
+     "e": 227.608
+    },
+    {
+     "w": "a",
+     "s": 227.608,
+     "e": 227.648
+    },
+    {
+     "w": "single",
+     "s": 227.648,
+     "e": 227.968
+    },
+    {
+     "w": "grown-up",
+     "s": 227.968,
+     "e": 228.408
+    },
+    {
+     "w": "could",
+     "s": 228.408,
+     "e": 228.648
+    },
+    {
+     "w": "bend",
+     "s": 228.648,
+     "e": 228.928
+    },
+    {
+     "w": "down,",
+     "s": 228.928,
+     "e": 229.448
+    },
+    {
+     "w": "the",
+     "s": 229.567,
+     "e": 229.728
+    },
+    {
+     "w": "baby",
+     "s": 229.728,
+     "e": 229.968
+    },
+    {
+     "w": "pointed",
+     "s": 229.968,
+     "e": 230.328
+    },
+    {
+     "w": "straight",
+     "s": 230.328,
+     "e": 230.728
+    },
+    {
+     "w": "at",
+     "s": 230.728,
+     "e": 230.808
+    },
+    {
+     "w": "the",
+     "s": 230.808,
+     "e": 230.928
+    },
+    {
+     "w": "floor",
+     "s": 230.928,
+     "e": 231.207
+    },
+    {
+     "w": "beneath",
+     "s": 231.207,
+     "e": 231.488
+    },
+    {
+     "w": "the",
+     "s": 231.488,
+     "e": 231.608
+    },
+    {
+     "w": "toy",
+     "s": 231.608,
+     "e": 231.808
+    },
+    {
+     "w": "train.",
+     "s": 231.808,
+     "e": 232.221
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "section": 9,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Dot peeked. There it was.",
+   "start": 232.451,
+   "end": 234.636,
+   "words": [
+    {
+     "w": "Dot",
+     "s": 232.481,
+     "e": 232.801
+    },
+    {
+     "w": "peeked.",
+     "s": 232.801,
+     "e": 233.241
+    },
+    {
+     "w": "There",
+     "s": 233.241,
+     "e": 233.401
+    },
+    {
+     "w": "it",
+     "s": 233.761,
+     "e": 233.921
+    },
+    {
+     "w": "was.",
+     "s": 234.081,
+     "e": 234.626
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "section": 9,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "The smallest member of the family had been listening too.",
+   "start": 234.856,
+   "end": 237.491,
+   "words": [
+    {
+     "w": "The",
+     "s": 234.886,
+     "e": 235.046
+    },
+    {
+     "w": "smallest",
+     "s": 235.046,
+     "e": 235.526
+    },
+    {
+     "w": "member",
+     "s": 235.526,
+     "e": 235.806
+    },
+    {
+     "w": "of",
+     "s": 235.806,
+     "e": 235.886
+    },
+    {
+     "w": "the",
+     "s": 235.886,
+     "e": 236.006
+    },
+    {
+     "w": "family",
+     "s": 236.006,
+     "e": 236.406
+    },
+    {
+     "w": "had",
+     "s": 236.406,
+     "e": 236.526
+    },
+    {
+     "w": "been",
+     "s": 236.526,
+     "e": 236.686
+    },
+    {
+     "w": "listening",
+     "s": 236.686,
+     "e": 237.086
+    },
+    {
+     "w": "too.",
+     "s": 237.086,
+     "e": 237.481
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "section": 9,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "When something is too small to see, slow down, listen, and look from down low.",
+   "start": 237.711,
+   "end": 243.151,
+   "words": [
+    {
+     "w": "When",
+     "s": 237.741,
+     "e": 237.901
+    },
+    {
+     "w": "something",
+     "s": 237.901,
+     "e": 238.261
+    },
+    {
+     "w": "is",
+     "s": 238.261,
+     "e": 238.301
+    },
+    {
+     "w": "too",
+     "s": 238.301,
+     "e": 238.581
+    },
+    {
+     "w": "small",
+     "s": 238.581,
+     "e": 238.821
+    },
+    {
+     "w": "to",
+     "s": 238.821,
+     "e": 238.901
+    },
+    {
+     "w": "see,",
+     "s": 238.901,
+     "e": 239.581
+    },
+    {
+     "w": "slow",
+     "s": 239.661,
+     "e": 240.06
+    },
+    {
+     "w": "down,",
+     "s": 240.06,
+     "e": 240.66
+    },
+    {
+     "w": "listen,",
+     "s": 240.941,
+     "e": 241.461
+    },
+    {
+     "w": "and",
+     "s": 241.861,
+     "e": 242.101
+    },
+    {
+     "w": "look",
+     "s": 242.101,
+     "e": 242.381
+    },
+    {
+     "w": "from",
+     "s": 242.381,
+     "e": 242.581
+    },
+    {
+     "w": "down",
+     "s": 242.581,
+     "e": 242.821
+    },
+    {
+     "w": "low.",
+     "s": 242.821,
+     "e": 243.141
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "section": 9,
+   "speaker": "NARRATOR",
+   "style": null,
+   "text": "Goodnight, Princess Dot. If you enjoyed solving this mystery with Dot, ask a grown-up to subscribe to Cucu Adventures.",
+   "start": 243.371,
+   "end": 249.816,
+   "words": [
+    {
+     "w": "Goodnight,",
+     "s": 243.401,
+     "e": 243.881
+    },
+    {
+     "w": "Princess",
+     "s": 243.881,
+     "e": 244.281
+    },
+    {
+     "w": "Dot.",
+     "s": 244.281,
+     "e": 244.721
+    },
+    {
+     "w": "If",
+     "s": 245.041,
+     "e": 245.241
+    },
+    {
+     "w": "you",
+     "s": 245.241,
+     "e": 245.361
+    },
+    {
+     "w": "enjoyed",
+     "s": 245.361,
+     "e": 245.76
+    },
+    {
+     "w": "solving",
+     "s": 245.76,
+     "e": 246.16
+    },
+    {
+     "w": "this",
+     "s": 246.16,
+     "e": 246.32
+    },
+    {
+     "w": "mystery",
+     "s": 246.32,
+     "e": 246.641
+    },
+    {
+     "w": "with",
+     "s": 246.641,
+     "e": 246.84
+    },
+    {
+     "w": "Dot,",
+     "s": 246.84,
+     "e": 247.28
+    },
+    {
+     "w": "ask",
+     "s": 247.32,
+     "e": 247.601
+    },
+    {
+     "w": "a",
+     "s": 247.601,
+     "e": 247.681
+    },
+    {
+     "w": "grown-up",
+     "s": 247.681,
+     "e": 248.081
+    },
+    {
+     "w": "to",
+     "s": 248.081,
+     "e": 248.201
+    },
+    {
+     "w": "subscribe",
+     "s": 248.201,
+     "e": 248.681
+    },
+    {
+     "w": "to",
+     "s": 248.681,
+     "e": 248.801
+    },
+    {
+     "w": "Cucu Adventures.",
+     "s": 248.801,
+     "e": 249.806
+    }
+   ]
+  }
+ ]
+}

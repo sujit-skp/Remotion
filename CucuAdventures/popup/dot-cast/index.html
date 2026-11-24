@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../fonts/fonts.css">
+<style>html,body{margin:0;background:#fbf3df;overflow:hidden}canvas{display:block}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+import * as A from '../dot/art.js';
+const sel = new URLSearchParams(location.search).get('sheet') || (location.search.includes('res=1.0001') ? 'poses' : location.search.includes('res=1.0002') ? 'props' : 'cast');
+await document.fonts.load('40px "Lilita One"'); await document.fonts.load('600 40px Fredoka'); await document.fonts.load('700 40px Fredoka');
+const C = document.getElementById('c'), x = C.getContext('2d');
+const card = (fn, W, H, p, c) => { const k = document.createElement('canvas'); k.width = W; k.height = H; fn(k.getContext('2d'), p, c); return k; };
+const mouse = (p, c) => card(A.drawMouse, A.MOUSE.W, A.MOUSE.H, p, c);
+function put(img, cx, by, h, bh, g, label) { const s = h / bh, w = img.width * s, H = img.height * s; x.drawImage(img, cx - w / 2, by - g * s, w, H); if (label) { x.font = '600 28px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center'; x.fillText(label, cx, by + 40); } }
+const item = (it, cx, by, h, label) => { const s = h / it.c.height; x.drawImage(it.c, cx - it.c.width * s / 2, by - it.c.height * s, it.c.width * s, it.c.height * s); if (label) { x.font = '600 24px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center'; x.fillText(label, cx, by + 32); } };
+window.render = t => {
+  x.fillStyle = '#fbf3df'; x.fillRect(0, 0, 1920, 1080); x.font = '56px "Lilita One"'; x.fillStyle = '#7a3a9a'; x.textAlign = 'left';
+  if (sel === 'cast') {
+    x.fillText('The Mouse Princess and the Key Too Small to See — the cast', 60, 80);
+    const order = ['DOT', 'KING', 'LOCKSMITH', 'GUARD', 'GRANDPA', 'BABY'];
+    order.forEach((k, i) => { const c = A.CAST[k]; put(mouse({}, c), 170 + i * 280, 640, 470 * c.hm / .067, A.MOUSE.H, A.MOUSE.G, c.name); });
+    put(card(A.drawHorse, A.HORSE.W, A.HORSE.H, {}), 1760, 640, 300, A.HORSE.H, A.HORSE.G, 'Rocking Horse');
+    x.font = '600 30px Fredoka'; x.fillStyle = '#3a2a24'; x.fillText('Drawn in code as rigged puppets from the Character/V2 refs (same round mice; outfits added).', 60, 760);
+    item(A.keyProp(.02), 200, 960, 120, 'the key'); item(A.keyProp(.02, true), 330, 960, 120, '+ red ribbon'); item(A.keyProp(.02, false, true), 500, 960, 120, '+ whisker');
+    item(A.flourWagon(.03), 700, 960, 110, 'flour wagon'); item(A.engineCar(.03), 880, 960, 120, 'toy train'); item(A.cushion(.05), 1080, 960, 100, 'velvet cushion');
+    item(A.teaCup(.012), 1240, 960, 70, 'cup'); item(A.spoonProp(.02), 1360, 960, 50, 'scratched spoon'); item(A.nurseryDoor(.026, .062), 1520, 960, 150, 'nursery door'); item(A.musicBox(.03), 1680, 960, 90, 'music box'); item(A.moonToy(.03), 1680, 860, 90, ''); item(A.crib(.06), 1830, 960, 110, 'crib');
+  } else if (sel === 'poses') {
+    x.fillText('Rigged poses', 60, 80);
+    const D = A.CAST.DOT;
+    const M = [[{}, 'rest'], [{ armR: [1.1, 1.2], hold: 'slipper', kneeL: .8, legL: .2, slipperOff: 'L', eyes: 'happy', mouth: 'grin' }, 'hops, slipper'], [{ sit: 1, look: [0, .3], brow: 'up' }, 'sits quietly'],
+      [{ armR: [2.4, .3], hold: 'whisker', eyes: 'wide', mouth: 'o' }, 'the whisker!'], [{ mouth: 'blow', cheeks: 1, armL: [.8, 1.2], armR: [.8, 1.2] }, 'blows gently'], [{ armR: [1.6, .6], hold: 'whiskerKey', eyes: 'happy', mouth: 'grin', talk: .9 }, 'key + whisker']];
+    M.forEach(([p, l], i) => put(mouse(p, D), 160 + i * 270, 470, 300, A.MOUSE.H, A.MOUSE.G, l));
+    put(mouse({ sit: 1, armR: [1.3, .8], hold: 'magnifier', lensCrumb: true, eyes: 'wide', look: [.6, .4] }, A.CAST.GUARD), 150, 1000, 330, A.MOUSE.H, A.MOUSE.G, 'guard kneels, glass');
+    put(mouse({ armR: [1.0, 1.4], hold: 'medal', eyes: 'happy', mouth: 'grin' }, A.CAST.LOCKSMITH), 450, 1000, 300, A.MOUSE.H, A.MOUSE.G, 'locksmith, medal');
+    put(mouse({ armL: [.3, .3], holdL: 'cane', mouth: 'open', talk: 1, brow: 'up' }, A.CAST.GRANDPA), 720, 1000, 290, A.MOUSE.H, A.MOUSE.G, 'grandfather talks');
+    put(mouse({ armR: [2.5, .2], eyes: 'wide', mouth: 'o' }, A.CAST.BABY), 950, 1000, 200, A.MOUSE.H, A.MOUSE.G, 'baby points');
+    put(mouse({ armL: [.5, .6], armR: [.5, .6], brow: 'up', eyes: 'open', mouth: 'flat' }, A.CAST.KING), 1170, 1000, 310, A.MOUSE.H, A.MOUSE.G, 'king, puzzled');
+    put(card(A.drawHorse, A.HORSE.W, A.HORSE.H, { eyes: 'swirl', mouth: 'wavy', sick: 1 }), 1450, 1000, 230, A.HORSE.H, A.HORSE.G, 'seasick');
+    put(card(A.drawHorse, A.HORSE.W, A.HORSE.H, { eyes: 'sleepy', mouth: 'flat', pillow: true, zz: true }), 1740, 1000, 230, A.HORSE.H, A.HORSE.G, 'exhausted, asleep');
+  } else {
+    x.fillText('The palace set', 60, 80);
+    item(A.palace(), 700, 1040, 900, 'palace (cut away)');
+    item(A.teaTable(.07), 1450, 400, 150, 'tea table + tray'); item(A.breakfastTable(.1), 1720, 400, 150, 'breakfast table');
+    item(A.stepBlock(.035), 1450, 640, 80, 'wooden step'); item(A.pottedPlant(.05, 3), 1650, 640, 150, 'plant'); item(A.lampStand(.06), 1800, 640, 160, 'lamp');
+    item(A.milkTrail(.03), 1450, 820, 40, 'milk trail'); item(A.puddle(.02), 1620, 820, 40, 'puddle'); item(A.napkinTent(.02), 1780, 820, 60, 'napkin'); item(A.flourHill(.02), 1450, 960, 60, 'flour hill'); item(A.keyHook(.02), 1650, 960, 50, 'key hook'); item(A.windKey(.01), 1800, 960, 50, 'wind key');
+  }
+};
+window.render(0); window.READY = true;
+</script></body></html>

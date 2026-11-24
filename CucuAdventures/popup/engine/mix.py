@@ -152,6 +152,15 @@ for e in ev['ev']:
         tq = tt(.5); x = np.sin(2 * np.pi * 70 * tq) * ex(tq, .002, .1) + lp(noise(len(tq)), 900) * ex(tq, .001, .04) * .6
         put(t, verb(st(x), .55 if e.get('echo') else .15), 19 if e.get('echo') else 13, 'stamp-echo' if e.get('echo') else 'stamp')
     elif ty == 'knock': put(t, verb(st(seq([(0, tap(1400)), (.16, tap(1400)), (.5, tap(1250) * .7), (.66, tap(1250) * .7)])), .5), 18, 'knock')
+    elif ty == 'jingle': put(t, verb(st(seq([(k * .07, bell([3520, 4186, 3951, 4699][k], .35, .7)) for k in range(4)])), .35), CHIME, 'jingle')
+    elif ty == 'musicbox':
+        # Story 14: the clockwork lullaby. Notes of a small original tune, tempo moving from bpm0 to bpm1 across d seconds
+        d = e['d']; b0, b1 = e.get('bpm0', 120), e.get('bpm1', 120); mel = [67, 71, 74, 71, 72, 69, 71, 67, 69, 71, 72, 74, 71, 69, 67, 62]
+        buf = np.zeros((int((d + 1.2) * SR), 2)); u, k = 0., 0
+        while u < d:
+            f = 440 * 2 ** ((mel[k % len(mel)] + 12 - 69) / 12); b = st(bell(f, .9, .8), .2 * np.sin(k)); i = int(u * SR); buf[i:i + len(b)] += b[:len(buf) - i]
+            u += 60 / (b0 + (b1 - b0) * min(1, u / max(d, .01))) / 2; k += 1
+        put(t, verb(buf, .3), 25, 'musicbox')
     elif ty == 'note':
         d = e['d']; tq = tt(d + .25); f = e['f']; vib = 1 + .008 * np.sin(2 * np.pi * 5.5 * tq) * np.minimum(1, tq / .2)
         ph = np.cumsum(f * vib) / SR; saw = sum(np.sin(2 * np.pi * k * ph) / k for k in range(1, 9))
