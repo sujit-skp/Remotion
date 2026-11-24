@@ -111,6 +111,7 @@ Not tied to a holiday; good for any bedtime playlist, "listening ears" lessons, 
 |---|---|---|---|
 | `media/images/thumbnails/ThumbnailA-4K.png` | Nella blocking the rope bridge, Goat hurrying with the birthday cake | I HEARD THAT! | titles 1, 2, 3 |
 | `media/images/thumbnails/ThumbnailB-4K.png` | Nella peering at a bent nail sticking out of a plank | CREAK, CREAK! | titles 2, 3, 4 |
+Branded 2026-11-23: Cucu Adventures logo badge top-left (`tools/brand-thumbs.py`); these 4K PNGs are the only copies (low-res sources and reference images removed).
 Both are the user’s own artwork with lettering, scaled to 4K (3840×2160 PNG, Lanczos) on 2026-11-22. Bottom-right corners checked: no watermark.
 
 ## 💬 EXTRAS · Conversation starters (for the channel's own posts on Instagram / Facebook / parent groups — 5)

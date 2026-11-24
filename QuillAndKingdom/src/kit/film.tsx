@@ -3,7 +3,7 @@
 // Hard cuts between shots, like the reference. Every shot type moves: maps drift, scenes pan, archival pushes in,
 // host cards pop their elements in while the host talks in sync with the narrator's words.
 import React, { createContext, useContext, useMemo } from "react";
-import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Easing, Img, getStaticFiles, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { loadFont as loadCormorant } from "@remotion/google-fonts/CormorantGaramond";
 import { P } from "../branding/art";
 import { Host, type HostMood } from "../branding/HostV4";
@@ -68,7 +68,11 @@ export type CardBody =
   | { chain: string[] }
   | { scene: SceneSpec; caption?: string }
   | { figs: { p: Partial<PersonProps>; label: string }[] }
-  | { shape: Rings; color?: string; caption: string; big?: string; note?: string };
+  | { shape: Rings; color?: string; caption: string; big?: string; note?: string }
+  // 05 America (Ziro-style stat cards): rows of person icons, `hi` of `n` in crimson; comparison bars; chapter scroll
+  | { dots: { n: number; hi: number; big?: string; caption: string; cols?: number } }
+  | { bars: { label: string; v: number; shown?: string; c?: string }[]; caption?: string }
+  | { scroll: { items: string[]; cur: number; caption?: string } };
 export interface CardShot extends Base {
   kind: "card";
   title?: string;
@@ -642,6 +646,115 @@ const CardContent: React.FC<{ body: CardBody; c: Ctx; x0: number; x1: number; ha
       </>
     );
   }
+  if ("dots" in body) {
+    const { n, hi, big, caption } = body.dots;
+    const cols = body.dots.cols ?? Math.min(10, n);
+    const rows = Math.ceil(n / cols);
+    const cell = Math.min(110, (W - 40) / cols, 400 / rows);
+    const gx = cx - (cols * cell) / 2 + cell / 2;
+    const gy = (big ? 470 : 400) + (rows > 3 ? 0 : 40);
+    return (
+      <>
+        {big && (
+          <div style={{ position: "absolute", left: cx, top: top + 10, transform: "translate(-50%, 0)", fontFamily: NUM, fontWeight: 700, fontSize: 120, color: P.crimson, whiteSpace: "nowrap", opacity: ramp(c.sec, 0.1, 0.4) }}>
+            {big}
+          </div>
+        )}
+        <svg viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0 }}>
+          {Array.from({ length: n }, (_, i) => {
+            const x = gx + (i % cols) * cell;
+            const y = gy + Math.floor(i / cols) * cell;
+            const s = pop(c.sec, 0.2 + (i / n) * Math.min(1.2, c.dur * 0.4));
+            const lit = i < hi && c.sec > 0.4 + Math.min(1.2, c.dur * 0.4) + (i / Math.max(1, hi)) * 0.6;
+            const col = lit ? P.crimson : "#6b5f52";
+            const k = cell / 110;
+            return (
+              <g key={i} transform={`translate(${x} ${y}) scale(${s * k})`} opacity={s > 0 ? 1 : 0}>
+                <circle cx={0} cy={-26} r={17} fill={col} />
+                <path d="M -30 34 Q -30 -2 0 -2 Q 30 -2 30 34 Z" fill={col} />
+              </g>
+            );
+          })}
+        </svg>
+        <div style={{ position: "absolute", left: cx, top: gy + rows * cell + 10, transform: "translate(-50%, 0)", width: W, textAlign: "center", fontFamily: HAND, fontSize: 50, color: P.ink, opacity: ramp(c.sec, 0.8) }}>
+          {caption}
+        </div>
+      </>
+    );
+  }
+  if ("bars" in body) {
+    const n = body.bars.length;
+    const max = Math.max(...body.bars.map((b) => b.v));
+    const bh = Math.min(90, 420 / n);
+    const y0 = top + 120;
+    const gap = Math.min(150, 520 / n);
+    const bw = W - 120;
+    return (
+      <>
+        {body.bars.map((b, i) => {
+          const f = ease(ramp(c.sec, 0.3 + i * 0.5, 0.9));
+          const y = y0 + i * gap;
+          return (
+            <React.Fragment key={i}>
+              <div style={{ position: "absolute", left: x0 + 60, top: y, fontFamily: HAND, fontSize: 44, color: P.ink, opacity: ramp(c.sec, 0.1 + i * 0.5, 0.3) }}>{b.label}</div>
+              <div style={{ position: "absolute", left: x0 + 60, top: y + 56, width: (bw * 0.64 * b.v * f) / max, height: bh * 0.6, background: b.c ?? (i === n - 1 ? P.crimson : "#6b5f52"), borderRadius: 8 }} />
+              <div style={{ position: "absolute", left: x0 + 60 + (bw * 0.64 * b.v * f) / max + 16, top: y + 44, fontFamily: NUM, fontWeight: 700, fontSize: 52, color: b.c ?? (i === n - 1 ? P.crimson : P.ink), opacity: ramp(c.sec, 0.9 + i * 0.5, 0.3), whiteSpace: "nowrap" }}>
+                {b.shown ?? b.v.toLocaleString("en-US")}
+              </div>
+            </React.Fragment>
+          );
+        })}
+        {body.caption && (
+          <div style={{ position: "absolute", left: cx, top: y0 + n * gap + 30, transform: "translate(-50%, 0)", width: W, textAlign: "center", fontFamily: HAND, fontSize: 48, color: P.crimson, opacity: ramp(c.sec, 0.6 + n * 0.5) }}>
+            {body.caption}
+          </div>
+        )}
+      </>
+    );
+  }
+  if ("scroll" in body) {
+    const { items, cur, caption } = body.scroll;
+    const per = Math.ceil(items.length / Math.ceil(items.length / 9));
+    const rows = Math.ceil(items.length / per);
+    const sx = x0 + 70;
+    const sw = W - 140;
+    const r = Math.min(58, (sw / per) * 0.42);
+    const sy = 230;
+    const sh = 110 + rows * 130;
+    const open = ease(ramp(c.sec, 0, 0.6));
+    return (
+      <svg viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0 }}>
+        <g transform={`translate(${sx + sw / 2} ${sy + sh / 2}) scale(${0.3 + 0.7 * open} 1) translate(${-(sx + sw / 2)} ${-(sy + sh / 2)})`}>
+          <rect x={sx} y={sy} width={sw} height={sh} rx={10} fill="#f1dcae" stroke={P.ink} strokeWidth={5} />
+          <rect x={sx - 26} y={sy - 16} width={30} height={sh + 32} rx={12} fill="#8a5a2b" stroke={P.ink} strokeWidth={4} />
+          <rect x={sx + sw - 4} y={sy - 16} width={30} height={sh + 32} rx={12} fill="#8a5a2b" stroke={P.ink} strokeWidth={4} />
+        </g>
+        {items.map((it, i) => {
+          const row = Math.floor(i / per);
+          const inRow = Math.min(per, items.length - row * per);
+          const x = sx + sw / 2 + (i % per - (inRow - 1) / 2) * (sw / per);
+          const y = sy + 120 + row * 130;
+          const s = pop(c.sec, 0.4 + i * 0.04);
+          const done = i < cur;
+          const now = i === cur;
+          const pulse = now ? 1 + 0.08 * Math.sin(c.sec * 5) : 1;
+          return (
+            <g key={i} transform={`translate(${x} ${y}) scale(${s * pulse})`} opacity={s > 0 ? 1 : 0}>
+              <circle r={r} fill={now ? P.crimson : done ? "#d9a35b" : "#f7e8c6"} stroke={now ? P.ink : "#8a6a3a"} strokeWidth={now ? 6 : 4} />
+              <text y={14} textAnchor="middle" fontFamily={NUM} fontWeight={700} fontSize={(it.length > 5 ? 24 : it.length > 4 ? 30 : 36) * (r / 50)} fill={now ? "#fff" : done ? P.ink : "#8a6a3a"}>
+                {it}
+              </text>
+            </g>
+          );
+        })}
+        {caption && (
+          <text x={sx + sw / 2} y={sy + sh + 90} textAnchor="middle" fontFamily={HAND} fontSize={52} fill={P.ink} opacity={ramp(c.sec, 0.8)}>
+            {caption}
+          </text>
+        )}
+      </svg>
+    );
+  }
   if ("figs" in body) {
     const n = body.figs.length;
     const cols = Math.min(n, 3);
@@ -785,8 +898,21 @@ const CloseView: React.FC<{ s: CloseShot; c: Ctx; bg: React.ReactNode }> = ({ s,
 };
 
 // ---------------------------------------------------------------- archival (never full screen)
+/** Is this file in public/? (an archive image that never downloaded must not crash a night render — 05 America) */
+const hasStatic = (() => {
+  let names: Set<string> | null = null;
+  return (p: string) => {
+    if (!names) names = new Set(getStaticFiles().map((f) => f.name.replace(/\\/g, "/")));
+    return names.has(p);
+  };
+})();
+
 const ArchiveView: React.FC<{ s: ArchiveShot; c: Ctx }> = ({ s, c }) => {
   const kit = useKit();
+  if (!hasStatic(`${kit.imgRoot}/${s.img}`)) {
+    // fallback: a host card with the caption, so the film still renders; re-render the part once the image exists
+    return <CardView s={{ kind: "card", b: s.b, note: s.note, title: s.cap, host: "r", mood: "happy", body: { quote: s.sub ?? s.cap } }} c={c} />;
+  }
   const src = staticFile(`${kit.imgRoot}/${s.img}`);
   const push = 1 + 0.08 * ease(c.t);
   const [fx, fy] = s.focus ?? [0.5, 0.5];

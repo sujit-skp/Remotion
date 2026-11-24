@@ -26,8 +26,14 @@ def get(url, timeout=120, waits=(0, 10, 30, 60, 120)):
 
 
 def api(params):
+    """Commons sometimes answers with an {"error": …} body (rate limit) instead of a 429: wait and retry."""
     params = {**params, "format": "json"}
-    return json.loads(get(API + "?" + urllib.parse.urlencode(params), 60))
+    for wait in (0, 30, 60, 120):
+        time.sleep(wait)
+        d = json.loads(get(API + "?" + urllib.parse.urlencode(params), 60))
+        if "error" not in d:
+            return d
+    raise RuntimeError(f"api error: {d.get('error', {}).get('info', '')[:80]}")
 
 
 def candidates(q):
@@ -75,9 +81,21 @@ def main():
         if not line.strip() or line.startswith("#"):
             continue
         key, q = line.rstrip("\n").split("\t", 1)
+        have = any(os.path.exists(os.path.join(out, key + e)) for e in (".jpg", ".png"))
+        if have and key in done_keys(out):
+            print(f"-- {key}: already there (kept)")  # resume: its credits row is already in credits.tsv
+            continue
         chosen, why = None, "no result"
-        for t in candidates(q):
-            i = info(t)
+        try:
+            cands = candidates(q)
+        except Exception as e:  # keep going; the item is listed for the user
+            rows.append((key, "-", "FAILED", str(e)[:80], q)); print(f"!! {key}: {e}"); continue
+        for t in cands:
+            try:
+                i = info(t)
+            except Exception as e:
+                why = f"info failed: {str(e)[:60]}"
+                continue
             if not i or not i["mime"].startswith("image/") or i["mime"] == "image/svg+xml":
                 continue
             if min(i["w"], i["h"]) < 500:
@@ -94,16 +112,28 @@ def main():
             continue
         ext = ".png" if "png" in chosen["mime"] else ".jpg"
         dest = os.path.join(out, key + ext)
-        if os.path.exists(dest):
-            print(f"-- {key}: already there"); rows.append((key, chosen["title"], chosen["licence"], chosen["artist"], chosen["page"])); continue
+        if have or os.path.exists(dest):
+            print(f"-- {key}: already there (credits row rebuilt)"); rows.append((key, chosen["title"], chosen["licence"], chosen["artist"], chosen["page"])); write_credits(out, rows); continue
         try:
             data = fetch_image(chosen["url"])
         except Exception as e:  # keep going; the item is listed for the user
             rows.append((key, chosen["title"], "FAILED", str(e)[:80], chosen["page"])); print(f"!! {key}: {e}"); continue
         open(dest, "wb").write(data)
         rows.append((key, chosen["title"], chosen["licence"], chosen["artist"], chosen["page"]))
-        print(f"ok {key}: {chosen['title']} [{chosen['licence']}]")
+        print(f"ok {key}: {chosen['title']} [{chosen['licence']}]", flush=True)
+        write_credits(out, rows)
         time.sleep(6)
+    write_credits(out, rows)
+
+
+def done_keys(out):
+    cred = os.path.join(out, "credits.tsv")
+    if not os.path.exists(cred):
+        return set()
+    return {l.split("	", 1)[0] for l in open(cred, encoding="utf-8").read().splitlines()[1:] if "	" in l and "	REJECTED	" not in l and "	FAILED	" not in l}
+
+
+def write_credits(out, rows):
     # merge with earlier runs: a key's newest row wins, keys not in this run are kept
     cred = os.path.join(out, "credits.tsv")
     merged = {}

@@ -60,14 +60,17 @@ win = int(.4 * SR); mono = voice.mean(1)
 r = np.array([np.sqrt(np.mean(mono[i:i + win] ** 2)) for i in range(0, N - win, win // 2)]); ref = np.median(r[r > np.max(r) * .1])
 def rms400(x): m = x.mean(1) if x.ndim == 2 else x; return max(np.sqrt(np.mean(m[i:i + win] ** 2)) for i in range(0, max(1, len(m) - win + 1), max(1, win // 4))) if len(m) >= win else np.sqrt(np.mean(m ** 2))
 sfx = np.zeros((N, 2), np.float32); REPORT = []
+import os; SFX_UNDER = float(os.environ.get('SFX_UNDER', '0'))
 def put(t, x, under=12, kind='', exact=False):
     x = np.asarray(x, np.float32); x = st(x) if x.ndim == 1 else x
+    under += SFX_UNDER
     lvl = rms400(x); target = ref * 10 ** (-under / 20)
     if lvl > target or exact: x = x * (target / max(lvl, 1e-9))
     i = int(t * SR); j = min(N, i + len(x))
     if j > i >= 0: sfx[i:j] += x[:j - i]
     REPORT.append((t, kind, 20 * np.log10(rms400(x) / ref + 1e-9)))
 
+# SFX_UNDER (env, dB, default 0): push every effect this much further under the voice (Story 13: a busy film, QC wants >= 18 dB)
 CHIME = 19; lastpop = -9; DIPS = []
 for e in ev['ev']:
     t, ty = e['t'], e['type']
@@ -171,7 +174,7 @@ duck = 1 - .6 * np.clip(env * 3, 0, 1)   # under speech the music drops a furthe
 for t0, d in DIPS:   # near-silences: the book shut, the quiet jungle
     i0, i1 = int(t0 * SR), int((t0 + d) * SR); r = int(.35 * SR)
     g = np.ones(N); g[i0:i1] = .08; g[max(0, i0 - r):i0] = np.linspace(1, .08, i0 - max(0, i0 - r)); g[i1:i1 + r] = np.linspace(.08, 1, len(g[i1:i1 + r])); duck *= g
-MUSIC_GAIN = .1   # user 2026-11-18: .55 far too loud, .2 still loud → .1: music ≈ 27 dB under the voice in speech, ≈ 20 dB between lines
+MUSIC_GAIN = float(os.environ.get('MUSIC_GAIN', '.1'))   # env override (Story 13: .08, many short pauses); user 2026-11-18: .55 far too loud, .2 still loud → .1: music ≈ 27 dB under the voice in speech, ≈ 20 dB between lines
 mix = voice * 1.0 + music * duck[:, None] * MUSIC_GAIN + sfx
 _sp = env > .3; _bed = music * duck[:, None] * MUSIC_GAIN
 _db = lambda a, m: 20 * np.log10(np.sqrt(np.mean(a[m] ** 2)) + 1e-9)

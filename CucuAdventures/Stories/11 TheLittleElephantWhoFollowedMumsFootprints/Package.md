@@ -107,6 +107,7 @@ Not tied to a holiday; good for any bedtime playlist, nature weeks and "look clo
 |---|---|---|---|
 | `media/images/thumbnails/ThumbnailA-4K.png` | Pip standing in a giant muddy footprint in the jungle | BIG FOOT! | titles 1, 2 (and 4) |
 | `media/images/thumbnails/ThumbnailB-4K.png` | Mum steadying the nest on the branch while Pip holds a forked stick | HOLD IT, MUM! | titles 3 and 4 |
+Branded 2026-11-23: Cucu Adventures logo badge top-left (`tools/brand-thumbs.py`); these 4K PNGs are the only copies (low-res sources and reference images removed).
 Both are the user’s own artwork with lettering, scaled to 4K (3840×2160 PNG, Lanczos) on 2026-11-22.
 
 ## 💬 EXTRAS · Conversation starters (for the channel's own posts on Instagram / Facebook / parent groups — 5)

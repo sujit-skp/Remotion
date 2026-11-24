@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../fonts/fonts.css">
+<style>html,body{margin:0;background:#fbf3df;overflow:hidden}canvas{display:block}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+import * as A from '../milo/art.js';
+const sel = new URLSearchParams(location.search).get('sheet') || (location.search.includes('res=1.0001') ? 'poses' : 'cast');
+await document.fonts.load('40px "Lilita One"'); await document.fonts.load('600 40px Fredoka'); await document.fonts.load('700 40px Fredoka');
+const C = document.getElementById('c'), x = C.getContext('2d');
+const card = (fn, W, H, p) => { const c = document.createElement('canvas'); c.width = W; c.height = H; fn(c.getContext('2d'), p); return c; };
+function put(img, cx, by, h, bh, g, label, flip) { const s = h / bh, w = img.width * s, H = img.height * s; x.save(); x.translate(cx, 0); if (flip) x.scale(-1, 1); x.drawImage(img, -w / 2, by - g * s, w, H); x.restore(); if (label) { x.font = '600 30px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center'; x.fillText(label, cx, by + 44); } }
+const item = (it, cx, by, h, label) => { const s = h / it.c.height; x.drawImage(it.c, cx - it.c.width * s / 2, by - it.c.height * s, it.c.width * s, it.c.height * s); if (label) { x.font = '600 26px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center'; x.fillText(label, cx, by + 36); } };
+window.render = t => {
+  x.fillStyle = '#fbf3df'; x.fillRect(0, 0, 1920, 1080); x.font = '56px "Lilita One"'; x.fillStyle = '#2f6b55'; x.textAlign = 'left';
+  if (sel === 'cast') {
+    x.fillText('Milo and the Beanstalk — the cast', 60, 80);
+    put(card(A.drawMilo, A.MILO.W, A.MILO.H, {}), 330, 560, 400, A.MILO.H, A.MILO.G, 'Milo');
+    put(card(A.drawLeo, A.LEO.W, A.LEO.H, {}), 900, 560, 440, A.LEO.H, A.LEO.G, 'Leo');
+    put(card(A.drawBird, A.BIRD.W, A.BIRD.H, { kind: 0 }), 1330, 560, 200, A.BIRD.H, A.BIRD.G, 'Oldest sparrow');
+    put(card(A.drawBird, A.BIRD.W, A.BIRD.H, { kind: 1 }), 1560, 560, 175, A.BIRD.H, A.BIRD.G, 'Middle sparrow');
+    put(card(A.drawBird, A.BIRD.W, A.BIRD.H, { kind: 2, ring: true }), 1770, 560, 150, A.BIRD.H, A.BIRD.G, 'Littlest (toast ring)');
+    item(A.cottage(A.COTTAGE_W), 300, 990, 300, 'cottage (cut away)'); item(A.beanstalk(), 640, 990, 380, 'beanstalk'); item(A.roof(.1), 930, 840, 140, 'roof + gutter');
+    item(A.teacup(.03), 1120, 840, 110, 'teacup'); item(A.hangDoor(.03), 1260, 860, 140, 'front door'); item(A.sheet(.06), 1450, 840, 110, 'sheet'); item(A.sock(.02, '#ff5a5a'), 1580, 840, 90, 'socks');
+    item(A.cradle(.05), 1730, 860, 140, 'cradle'); item(A.basket(.025), 1120, 1010, 120, 'basket'); item(A.rainCloud(.08), 1420, 1000, 110, 'rain cloud'); item(A.ropeLadder(.06), 1700, 1010, 130, 'rope ladder');
+  } else {
+    x.fillText('Rigged poses — Milo, Leo, the sparrows', 60, 80);
+    const M = [[{}, 'rest'], [{ armL: [.3, .1], armR: [2.5, .4], mouth: 'open', talk: 1, brow: 'up' }, 'Excuse me!'], [{ armL: [2.7, .3], armR: [1.2, 1.4], legL: .3, kneeL: .6, legR: .1, head: -.1 }, 'climbs'],
+      [{ sit: 1, armL: [.6, .9], armR: [.6, .9], eyes: 'happy', mouth: 'grin' }, 'sits (sheet, armchair)'], [{ armR: [1.0, 1.6], hold: 'toast', eyes: 'happy', mouth: 'smile', cord: false }, 'toast, cord given away'], [{ eyes: 'squeeze', mouth: 'worried', brow: 'worried', head: .15, earL: .3, earR: -.2 }, 'winces']];
+    M.forEach(([p, l], i) => put(card(A.drawMilo, A.MILO.W, A.MILO.H, p), 170 + i * 300, 470, 300, A.MILO.H, A.MILO.G, l));
+    const L = [[{ pawL: [1.6, -.4], pawR: [1.6, -.4], mouth: 'smile' }, 'holds the cradle'], [{ sneeze: .6, head: -.1 }, 'ah... ah...'], [{ sneeze: 1, turn: -1, head: .1 }, 'achoo! (head turned)']];
+    L.forEach(([p, l], i) => put(card(A.drawLeo, A.LEO.W, A.LEO.H, p), 200 + i * 330, 1000, 360, A.LEO.H, A.LEO.G, l));
+    const B = [[{ kind: 0, wing: .9, beak: 'open' }, 'flaps, peeps'], [{ kind: 1, wing: .4 }, 'flutters'], [{ kind: 2, tiptoe: 1, wing: 1, patch: true }, 'tiptoe, stumpy wings'], [{ kind: 2, patch: true, eyes: 'happy' }, 'bare patch']];
+    B.forEach(([p, l], i) => put(card(A.drawBird, A.BIRD.W, A.BIRD.H, p), 1180 + i * 200, 1000, 150, A.BIRD.H, A.BIRD.G, l));
+  }
+};
+window.render(0); window.READY = true;
+</script></body></html>

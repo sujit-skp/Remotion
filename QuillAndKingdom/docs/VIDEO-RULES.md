@@ -81,6 +81,8 @@ choices or come from the repo-wide rules (root `CLAUDE.md`).
 - Drawn on top: coloured region fills, invasion and migration arrows, dashed routes, small place labels, a **date pill top-left** ("800s BCE", "1187 CE").
 - The camera drifts slowly; fills and arrows animate in.
 - About a quarter of map time has the host pointing from the side.
+- **A dated map shows the borders of that date** (period regions such as 1783 borders, Louisiana 1803, the 1848 cession),
+  never today's country outlines with an old date on them (05 America: the 1823 and 1845–47 maps had to be re-rendered).
 
 ### Flat vector maps
 - Only for small areas where satellite detail adds nothing (city plans, a border strip, a tunnel route).
@@ -233,3 +235,4 @@ The report that first described this video (`Downloads/forensic_video_analysis_r
 - **2026-11-19**: §7 — every story has its own music beds (user).
 - **v2 — 2026-11-19**: §6 rewritten. The package now follows the Bazinga Reality layout (user: "create a package file like we do in Bazinga reality" → "write all these in Quill rule"): 5 title + thumbnail pairs linted together, hashtags first, What you'll learn / Questions bullets, the editing-service block, 20 comments + 20 replies, a 4-card community post with caption and poll. Chapters stay one every ~3 min.
 - **2026-11-21**: §6 — every package gets a `## FACEBOOK · Post` section (title, description ≤ 2,200 characters with hashtags, notes) (user). Added to 01–04.
+- **2026-11-24**: §4 — dated maps use period borders, not today's outlines (05 America fixes).

@@ -10,7 +10,8 @@ import type { Ctx } from "./film";
 
 export type SetName = "village" | "hall" | "plain" | "river" | "study" | "kremlin" | "paris" | "gaul" | "medieval" | "cathedral" | "palace"
   | "tel" | "jerusalem" | "temple" | "hills" | "desert" | "coast" | "babylon" | "dunes" | "camp" | "assembly" | "city"
-  | "khyber" | "indus" | "ghats" | "paddy" | "mughal" | "gopuram" | "raj" | "delhi" | "metro";
+  | "khyber" | "indus" | "ghats" | "paddy" | "mughal" | "gopuram" | "raj" | "delhi" | "metro"
+  | "colony" | "cotton" | "factory" | "suburb" | "icyriver";
 export type Tint = "day" | "dusk" | "night" | "winter" | "fire" | "grey";
 
 export interface Fig extends Partial<Omit<PersonProps, "x" | "y">> {
@@ -64,7 +65,14 @@ export type PropKind =
   | "elephant"
   | "charkha"
   | "ship"
-  | "pillar";
+  | "pillar"
+  // 05 America
+  | "bison"
+  | "wagon"
+  | "car"
+  | "flagUS"
+  | "durham"
+  | "post";
 export interface PropSpec {
   k: PropKind;
   x: number;
@@ -393,6 +401,91 @@ const Prop: React.FC<{ p: PropSpec; c: Ctx; tint: Tint }> = ({ p, c, tint }) => 
             </g>
           ))}
           <path d={`M 10 -420 l 0 -30 l ${40 + 6 * Math.sin(c.sec * 3)} 12 Z`} fill={P.crimson} strokeWidth={2} />
+        </g>,
+      );
+    case "bison": // American bison, side view, head low, slow graze
+      return T(
+        <g {...st} transform={`rotate(${Math.sin(c.sec * 0.8 + p.x) * 1.2})`}>
+          <path d="M -150 -40 Q -160 -150 -60 -170 Q 40 -190 90 -130 Q 130 -110 140 -60 L 130 -20 Q 60 -10 -20 -20 Q -120 -10 -150 -40 Z" fill="#5a3b22" />
+          <path d="M -60 -170 Q -20 -200 40 -180 Q 70 -170 90 -130" fill="#4a2f1a" />
+          <path d="M 120 -110 Q 190 -100 200 -40 Q 196 -10 170 -10 Q 150 -20 140 -60 Z" fill="#3e2716" />
+          <path d="M 178 -96 q 14 -14 4 -26" fill="none" strokeWidth={5} />
+          <circle cx={176} cy={-62} r={4} fill={INK} />
+          {[-120, -70, 60, 110].map((x) => (
+            <path key={x} d={`M ${x} -24 L ${x - 6} 40 L ${x + 14} 40 L ${x + 14} -24 Z`} fill="#3e2716" />
+          ))}
+          <path d="M -150 -60 q -26 10 -24 40" fill="none" strokeWidth={4} />
+        </g>,
+      );
+    case "wagon": // covered wagon (prairie schooner) with an ox; slow roll
+      return T(
+        <g {...st}>
+          <path d="M -200 -60 L 150 -60 L 170 -10 L -220 -10 Z" fill="#8a5a32" />
+          <path d="M -190 -60 Q -200 -230 -120 -230 L 100 -230 Q 170 -230 150 -60 Z" fill={p.c ?? "#f4efe2"} />
+          {[-110, -30, 50].map((x) => (
+            <path key={x} d={`M ${x} -60 Q ${x - 10} -150 ${x} -230`} fill="none" strokeWidth={3} />
+          ))}
+          {[-150, 110].map((x) => (
+            <g key={x} transform={`translate(${x} 10) rotate(${(c.sec * 40) % 360})`}>
+              <circle r={50} fill="none" strokeWidth={7} />
+              {[0, 45, 90, 135].map((a) => (
+                <line key={a} x1={-50 * Math.cos((a * Math.PI) / 180)} y1={-50 * Math.sin((a * Math.PI) / 180)} x2={50 * Math.cos((a * Math.PI) / 180)} y2={50 * Math.sin((a * Math.PI) / 180)} strokeWidth={4} />
+              ))}
+            </g>
+          ))}
+          <line x1={170} y1={-30} x2={260} y2={-50} strokeWidth={5} />
+          <path d="M 250 -110 Q 330 -130 400 -100 Q 420 -60 400 -40 L 260 -40 Z" fill="#a0784e" />
+          <path d="M 400 -110 Q 440 -100 450 -70 L 420 -60 Z" fill="#8a6440" />
+          {[270, 310, 370, 395].map((x) => (
+            <line key={x} x1={x} y1={-40} x2={x} y2={40} strokeWidth={8} />
+          ))}
+        </g>,
+      );
+    case "durham": // a long flat-bottomed Durham boat with oars and poles (the Delaware crossing), rocking slowly
+      return T(
+        <g {...st} transform={`rotate(${Math.sin(c.sec * 1.4 + p.x) * 1.5})`}>
+          <path d="M -300 -40 L 300 -40 L 260 20 L -260 20 Z" fill="#5a3b22" />
+          <path d="M -300 -40 L 300 -40" strokeWidth={6} />
+          {[-200, -60, 80, 220].map((x, i) => (
+            <line key={x} x1={x} y1={-30} x2={x - 60 + 20 * Math.sin(c.sec * 2 + i)} y2={60} strokeWidth={6} />
+          ))}
+        </g>,
+      );
+    case "post": // a tall wooden post (Cahokia's red cedar "woodhenge"); c = wood colour
+      return T(
+        <g {...st}>
+          <path d="M -16 0 L -13 -420 Q 0 -432 13 -420 L 16 0 Z" fill={p.c ?? "#a0522d"} />
+          <path d="M -6 -400 L -4 -40" stroke="rgba(0,0,0,0.25)" strokeWidth={4} />
+        </g>,
+      );
+    case "car": // a simple period car (black Model T style by default; c = body colour for later cars)
+      return T(
+        <g {...st}>
+          <path d="M -170 -30 L -170 -80 L -60 -80 L -40 -150 L 70 -150 L 90 -80 L 170 -70 L 175 -30 Z" fill={p.c ?? "#1f1f24"} />
+          <path d="M -30 -140 L 60 -140 L 76 -88 L -46 -88 Z" fill="#cfe6f5" strokeWidth={3} />
+          {[-110, 110].map((x) => (
+            <g key={x}>
+              <circle cx={x} cy={-20} r={40} fill="#2a2a2a" />
+              <circle cx={x} cy={-20} r={16} fill="#bdbdbd" />
+            </g>
+          ))}
+          <circle cx={168} cy={-60} r={10} fill="#fff3b0" />
+        </g>,
+      );
+    case "flagUS": // the Stars and Stripes on a pole (simplified: stripes + a canton of stars), waving
+      return T(
+        <g {...st}>
+          <line x1={0} y1={0} x2={0} y2={-420} strokeWidth={7} />
+          <g transform={`translate(4 -410) skewY(${Math.sin(c.sec * 2.2) * 3})`}>
+            {Array.from({ length: 13 }, (_, i) => (
+              <rect key={i} x={0} y={i * 14} width={260} height={14} fill={i % 2 ? "#ffffff" : "#c8282e"} stroke="none" />
+            ))}
+            <rect x={0} y={0} width={112} height={98} fill="#22356f" stroke="none" />
+            {Array.from({ length: 12 }, (_, i) => (
+              <circle key={i} cx={14 + (i % 4) * 28} cy={16 + Math.floor(i / 4) * 32} r={5} fill="#ffffff" stroke="none" />
+            ))}
+            <rect x={0} y={0} width={260} height={182} fill="none" strokeWidth={3} />
+          </g>
         </g>,
       );
     case "pillar": // a polished stone pillar of the Maurya kind: tall shaft, bell capital, a seated lion on top
@@ -1603,6 +1696,127 @@ const SetBack: React.FC<{ spec: SceneSpec; tint: Tint; c: Ctx }> = ({ spec, tint
           <Palm x={360} y={640} s={1.1} />
           <Palm x={1580} y={650} s={1.0} />
           <Palm x={1760} y={680} s={0.9} />
+        </>
+      );
+    case "colony": // a colonial New England town street: clapboard and brick houses, a white church steeple, a cobbled street
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <g {...st}>
+            <rect x={1380} y={250} width={130} height={330} fill="#fbfbf6" />
+            <path d="M 1370 250 L 1445 80 L 1520 250 Z" fill="#fbfbf6" />
+            <path d="M 1430 80 L 1445 20 L 1460 80 Z" fill="#d9d9d0" />
+            <rect x={1420} y={300} width={50} height={70} rx={25} fill="#7a8fa8" />
+            {[[-150, 330, 360, "#b8513f"], [230, 360, 330, "#e9dfc8"], [580, 320, 380, "#8a3f32"], [980, 350, 340, "#d7c9a8"], [1560, 340, 420, "#a8473a"]].map(([x, y, w, col], i) => (
+              <g key={i}>
+                <rect x={x as number} y={y as number} width={w as number} height={600 - (y as number)} fill={col as string} />
+                <path d={`M ${(x as number) - 14} ${y} L ${(x as number) + (w as number) / 2} ${(y as number) - 90} L ${(x as number) + (w as number) + 14} ${y} Z`} fill="#4a3a32" />
+                {[0, 1, 2].map((k) => (
+                  <rect key={k} x={(x as number) + 40 + k * (((w as number) - 110) / 2)} y={(y as number) + 50} width={34} height={50} fill="#cfe2f0" strokeWidth={2.5} />
+                ))}
+                <rect x={(x as number) + (w as number) / 2 - 24} y={520} width={48} height={80} fill="#2a1d12" />
+              </g>
+            ))}
+          </g>
+          <path d="M -200 600 L 2120 600 L 2120 1300 L -200 1300 Z" fill={tint === "winter" ? "#e8eef3" : "#b9ab90"} {...st} strokeWidth={4} />
+          {Array.from({ length: 30 }, (_, i) => (
+            <ellipse key={i} cx={(i * 211) % 1920} cy={680 + ((i * 89) % 360)} rx={26} ry={10} fill="none" stroke="rgba(0,0,0,0.12)" strokeWidth={3} />
+          ))}
+        </>
+      );
+    case "icyriver": // a wide winter river filling the lower frame, far bank of snowy pines, ice floes drifting (the Delaware, 1776)
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <ForestLine tint="winter" y={470} />
+          <path d="M -200 470 Q 960 450 2120 470 L 2120 540 L -200 540 Z" fill="#e8eef3" {...st} strokeWidth={4} />
+          <path d="M -200 540 L 2120 540 L 2120 1300 L -200 1300 Z" fill={tint === "night" ? "#2f4a6e" : "#7fb3d9"} {...st} strokeWidth={4} />
+          {Array.from({ length: 14 }, (_, i) => {
+            const x = ((i * 263 + c.sec * (20 + (i % 3) * 8)) % 2400) - 240;
+            const y = 600 + ((i * 131) % 440);
+            return <path key={i} d={`M ${x} ${y} l 60 -14 l 70 8 l 20 18 l -90 10 Z`} fill="#e8f1f7" {...st} strokeWidth={2.5} opacity={0.9} />;
+          })}
+          {tint === "night" &&
+            Array.from({ length: 60 }, (_, i) => (
+              <line key={`s${i}`} x1={(i * 173 + c.sec * 60) % 1920} y1={(i * 97 + c.sec * 240) % 1080} x2={(i * 173 + c.sec * 60) % 1920 - 6} y2={((i * 97 + c.sec * 240) % 1080) + 18} stroke="#dfe8f0" strokeWidth={2} opacity={0.6} />
+            ))}
+        </>
+      );
+    case "cotton": // cotton fields in rows to the horizon, a planter's big house far behind
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <g {...st}>
+            <rect x={1300} y={330} width={420} height={200} fill="#f4efe2" />
+            <path d="M 1280 330 L 1510 250 L 1740 330 Z" fill="#6a5a4a" />
+            {Array.from({ length: 6 }, (_, i) => (
+              <rect key={i} x={1318 + i * 72} y={330} width={14} height={200} fill="#fbfbf6" />
+            ))}
+            {[1280, 1740].map((x) => (
+              <circle key={x} cx={x} cy={470} r={90} fill="#3f6b3a" />
+            ))}
+          </g>
+          <path d="M -200 530 L 2120 530 L 2120 1300 L -200 1300 Z" fill="#8a7a4e" {...st} strokeWidth={4} />
+          {Array.from({ length: 9 }, (_, r) => (
+            <g key={r}>
+              <path d={`M -200 ${560 + r * 60} L 2120 ${560 + r * 60}`} stroke="#5f7a3a" strokeWidth={10 + r * 3} />
+              {Array.from({ length: 22 }, (_, i) => (
+                <circle key={i} cx={-160 + i * 100 + (r % 2) * 50} cy={552 + r * 60} r={6 + r * 1.2} fill="#fbfbf6" stroke="none" />
+              ))}
+            </g>
+          ))}
+        </>
+      );
+    case "factory": // a Gilded Age mill town: brick factories with saw-tooth roofs and smoking chimneys
+      return (
+        <>
+          <rect x={-200} y={-200} width={2320} height={800} fill={tint === "night" ? "#2a2f45" : "#b9bcc0"} />
+          <Clouds sec={c.sec} tint={tint === "day" ? "grey" : tint} />
+          <g {...st}>
+            {[260, 700, 1250, 1650].map((x, i) => (
+              <g key={x}>
+                <rect x={x - 30} y={140 - i * 10} width={60} height={460} fill="#8a3f32" />
+                {[0, 1, 2].map((k) => (
+                  <circle key={k} cx={x + 10 + k * 30 + ((c.sec * 20 + k * 30) % 60)} cy={110 - i * 10 - k * 50 - ((c.sec * 25) % 50)} r={30 + k * 12} fill="#d8d4cc" stroke="none" opacity={0.8 - k * 0.2} />
+                ))}
+              </g>
+            ))}
+            {[[-150, 380, 700], [520, 400, 640], [1120, 370, 900]].map(([x, y, w], i) => (
+              <g key={i}>
+                <rect x={x} y={y} width={w} height={600 - y} fill={i === 1 ? "#a24a38" : "#94402f"} />
+                {Array.from({ length: Math.floor(w / 100) }, (_, k) => (
+                  <path key={k} d={`M ${x + k * 100} ${y} L ${x + k * 100 + 100} ${y - 70} L ${x + k * 100 + 100} ${y} Z`} fill="#6a6a70" />
+                ))}
+                {Array.from({ length: Math.floor(w / 80) }, (_, k) => (
+                  <rect key={`w${k}`} x={x + 24 + k * 80} y={y + 60} width={40} height={70} fill={tint === "night" ? "#f2d27a" : "#cfe2f0"} strokeWidth={2.5} />
+                ))}
+              </g>
+            ))}
+          </g>
+          <path d="M -200 600 L 2120 600 L 2120 1300 L -200 1300 Z" fill="#8f8a80" {...st} strokeWidth={4} />
+        </>
+      );
+    case "suburb": // a 1950s suburb: little houses with lawns and picket fences, a TV aerial, a tree
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <path d="M -200 560 L 2120 560 L 2120 1300 L -200 1300 Z" fill={GROUND[tint]} {...st} strokeWidth={4} />
+          <g {...st}>
+            {[[-120, "#f2c4a0"], [380, "#a8d0e6"], [880, "#f4e3a0"], [1380, "#c8e0b0"], [1880, "#f0b8b8"]].map(([x, col], i) => (
+              <g key={i}>
+                <rect x={x as number} y={360} width={360} height={220} fill={col as string} />
+                <path d={`M ${(x as number) - 30} 360 L ${(x as number) + 180} 250 L ${(x as number) + 390} 360 Z`} fill="#7a5a4a" />
+                <rect x={(x as number) + 40} y={420} width={90} height={70} fill="#cfe2f0" strokeWidth={2.5} />
+                <rect x={(x as number) + 230} y={470} width={70} height={110} fill="#5a3d2a" />
+                <path d={`M ${(x as number) + 250} 290 L ${(x as number) + 250} 220 M ${(x as number) + 220} 230 L ${(x as number) + 280} 230 M ${(x as number) + 230} 245 L ${(x as number) + 270} 245`} strokeWidth={4} fill="none" />
+              </g>
+            ))}
+          </g>
+          {Array.from({ length: 64 }, (_, i) => (
+            <rect key={i} x={-200 + i * 38} y={600} width={18} height={60} fill="#fbfbf6" {...st} strokeWidth={2} />
+          ))}
+          <line x1={-200} y1={620} x2={2120} y2={620} stroke={INK} strokeWidth={3} />
+          <path d="M -200 700 L 2120 700 L 2120 800 L -200 800 Z" fill="#9a9a96" {...st} strokeWidth={3} />
         </>
       );
     case "raj": // a Raj-era city: a Victorian Gothic building with arches and a clock tower, a railway embankment with a steam train

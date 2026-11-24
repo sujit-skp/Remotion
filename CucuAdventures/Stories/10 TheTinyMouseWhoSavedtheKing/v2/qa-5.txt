@@ -1,8 +1,0 @@
-118.6-119.4  Leo under action ACHOO!
-188.0-188.0  Leo cropped (58% in frame)
-188.4-192.0  Leo under bubble LEO
-241.8-242.0  Leo under sign Pat, pat, pat, pat!
-290.0-290.0  Leo under subtitle
-290.0-290.0  Milo under action SNAP! 4
-348.4-351.6  Leo under bubble LEO
-QA issues: 7

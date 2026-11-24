@@ -1,0 +1,58 @@
+// Chapter 21 — The sixties (51:02–53:22): Cuba, JFK, civil rights laws, King's murder, Vietnam, the Moon.
+import type { Shot } from "../../../kit/film";
+import { C, CA, EA, PL, zLat } from "../shotkit";
+
+export const ch21: Shot[] = [
+  { b: 575, kind: "card", note: "The 1960s: best and worst", title: "THE 1960s", host: "r", mood: "surprised", body: { vs: [{ h: "THE BEST", lines: ["civil rights laws", "the Moon"], c: "#2552c4" }, { h: "THE WORST", lines: ["assassinations", "Vietnam"], c: "#dc3b33" }] } },
+  {
+    b: 576,
+    kind: "map",
+    map: "ca",
+    note: "October 1962: Soviet missiles in Cuba, 90 miles from Florida",
+    c0: [-81.5, 23.8],
+    z0: zLat(CA, 9),
+    c1: [-81.8, 23.6],
+    z1: zLat(CA, 7.5),
+    date: "OCT 1962",
+    layers: [
+      { r: "cuba", fill: C.red, stroke: C.edge, at: 0.05 },
+      { pin: PL.sanCristobal, title: "SOVIET MISSILES", at: 0.25 },
+      { line: [[-81.8, 23.15], [-81.4, 24.55]], color: "#ffffff", w: 6, at: 0.4, dur: 0.3, label: [-80.3, 23.9, "90 miles"] },
+      { city: PL.miami, label: "Florida", dy: -20, at: 0.4 },
+    ],
+  },
+  { b: 576, w: 12, kind: "archive", note: "Archival: U-2 reconnaissance photo of a missile site, Cuba 1962", img: "c21_cuba.jpg", cap: "CUBA, OCTOBER 1962", sub: "an American spy-plane photograph", focus: [0.5, 0.5] },
+  { b: 577, kind: "archive", note: "Real photo first: John F. Kennedy", img: "c21_jfk.jpg", cap: "PRESIDENT JOHN F. KENNEDY", sub: "13 days, face to face with…", focus: [0.5, 0.35] },
+  { b: 578, w: 5, kind: "archive", note: "Real photo first: Nikita Khrushchev", img: "c21_khrushchev.jpg", cap: "NIKITA KHRUSHCHEV (LEFT)", sub: "the Soviet leader, with Kennedy in Vienna, 1961", focus: [0.5, 0.35] },
+  { b: 578, w: 14, kind: "close", note: "Host close-up: the closest to nuclear war", heading: "THE CLOSEST TO NUCLEAR WAR", mood: "surprised", side: "as many historians", sideSub: "consider it" },
+  { b: 579, kind: "card", note: "Moscow takes the missiles out", title: "13 DAYS LATER", host: "l", mood: "happy", body: { chain: ["13 days", "Moscow agrees", "the missiles come out"] } },
+  { b: 580, kind: "text", note: "Text card (grave): Kennedy killed in Dallas", lines: ["November 22, 1963 — Dallas, Texas", "President Kennedy was shot and killed", "he was forty-six"] },
+  { b: 582, kind: "archive", note: "Archival photo: LBJ signs the Civil Rights Act, 1964", img: "c21_lbj.jpg", cap: "THE CIVIL RIGHTS ACT, 1964", sub: "Lyndon B. Johnson — then the Voting Rights Act, 1965", focus: [0.5, 0.45] },
+  { b: 583, kind: "card", note: "A century after the Civil War: Reconstruction's promises become law", title: "A CENTURY LATER", host: "r", mood: "happy", body: { timeline: [["1865–77", "promised"], ["1964–65", "finally law"]] } },
+  { b: 584, kind: "text", note: "Text card (grave): King assassinated", lines: ["April 1968 — Memphis", "Martin Luther King Jr. was shot dead. He was thirty-nine", "riots broke out in more than a hundred cities"] },
+  {
+    b: 586,
+    kind: "map",
+    map: "ea",
+    note: "Vietnam",
+    c0: [106.0, 16.0],
+    z0: zLat(EA, 18),
+    c1: [106.0, 16.0],
+    z1: zLat(EA, 15),
+    date: "1960s",
+    layers: [
+      { r: "vietnam", fill: C.red, stroke: C.edge, at: 0.05, label: [108.5, 14.0, "VIETNAM"] },
+      { city: PL.hanoi, label: "Hanoi", dy: -20, at: 0.2 },
+      { city: PL.saigon, label: "Saigon", dy: 34, at: 0.25 },
+    ],
+  },
+  { b: 587, kind: "card", note: "A few advisers → 500,000+ troops by 1968", title: "ESCALATION", host: "l", mood: "grumpy", body: { bars: [{ label: "at first", v: 5, shown: "a few advisers" }, { label: "1968", v: 500, shown: "500,000+ troops" }] } },
+  { b: 589, kind: "archive", note: "Archival photo: U.S. soldiers in Vietnam", img: "c21_vietnam.jpg", cap: "VIETNAM", sub: "the first war Americans watched on TV every night", focus: [0.5, 0.5] },
+  { b: 590, kind: "card", note: "58,000 Americans; over a million Vietnamese (most estimates)", title: "THE DEAD", host: "r", mood: "grumpy", body: { bars: [{ label: "Americans", v: 58, shown: "~58,000", c: "#2552c4" }, { label: "Vietnamese (most estimates)", v: 1200, shown: "well over a million" }] } },
+  { b: 592, kind: "text", note: "Text card: the fall of Saigon", lines: ["April 1975 — Saigon", "the last helicopters lift people off the rooftops"] },
+  { b: 593, kind: "close", note: "Host close-up: and yet — the Moon", heading: "AND IN THE MIDDLE OF IT ALL…", mood: "surprised" },
+  { b: 594, kind: "archive", note: "Archival: Apollo 11 launch", img: "c21_launch.jpg", cap: "APOLLO 11, JULY 1969", sub: "watched by an estimated 600 million people", focus: [0.5, 0.45] },
+  { b: 594, w: 12, kind: "card", note: "~600 million watched: one in six people on Earth", title: "JULY 20, 1969", host: "r", mood: "happy", body: { dots: { n: 6, hi: 1, cols: 6, big: "1 in 6", caption: "people on Earth watched (an estimated 600 million)" } } },
+  { b: 595, kind: "archive", note: "Archival: Aldrin's bootprint on the Moon", img: "c21_earthrise.jpg", cap: "\"ONE SMALL STEP…\"", sub: "a bootprint on the Moon — NASA", focus: [0.5, 0.5] },
+  { b: 596, kind: "card", note: "Kennedy's 1961 challenge; six landings; stopped after 1972", title: "THE MOON", host: "l", mood: "happy", body: { timeline: [["1961", "the challenge"], ["1969", "landed"], ["1972", "the last of six"]] } },
+];

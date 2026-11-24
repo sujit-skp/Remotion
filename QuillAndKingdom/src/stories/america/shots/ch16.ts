@@ -1,0 +1,92 @@
+// Chapter 16 — Steel and rails (36:23–39:38): industrial rise, the railroad, the Plains, immigration, the Gilded Age, inventions.
+import type { Shot } from "../../../kit/film";
+import { PL, US, YEARS, wt, zLat } from "../shotkit";
+
+const UP: [number, number][] = [[-95.9, 41.26], [-100.8, 41.1], [-104.8, 41.1], [-108.2, 41.6], [-112.55, 41.62]];
+const CP: [number, number][] = [[-121.5, 38.58], [-120.2, 39.3], [-117.7, 40.9], [-114.6, 41.0], [-112.55, 41.62]];
+
+export const ch16: Shot[] = [
+  { b: 418, kind: "card", note: "Chapter scroll: the machine age", title: "CHAPTER 16", host: "r", mood: "happy", body: { scroll: { items: YEARS, cur: 16, caption: "steel and rails" } } },
+  { b: 419, kind: "card", note: "1865 vs ~1900", title: "HOW FAST?", host: "l", mood: "surprised", body: { timeline: [["1865", "farms, scarred by war"], ["~1900", "the biggest industrial power on Earth"]] } },
+  { b: 421, kind: "close", note: "Host close-up: few transformations so fast", heading: "FEW CHANGES WERE EVER THIS FAST", mood: "surprised" },
+  {
+    b: 422,
+    kind: "map",
+    map: "us",
+    note: "1869: the two lines meet at Promontory Summit, Utah",
+    c0: [-108.0, 41.0],
+    z0: zLat(US, 14),
+    c1: [-110.0, 41.0],
+    z1: zLat(US, 11),
+    date: "MAY 10, 1869",
+    layers: [
+      { route: UP, color: "#ffe08a", t: wt(423, 0), dur: 0.5 },
+      { text: [-101.0, 39.5], label: "built westward — Irish + other immigrants", size: 38, color: "#ffffff", t: wt(423, 0) },
+      { route: CP, color: "#ff9f6b", t: wt(424, 0), dur: 0.5 },
+      { text: [-117.5, 43.0], label: "built eastward — 10,000+ Chinese workers", size: 38, color: "#ffffff", t: wt(424, 0) },
+      { pin: PL.promontory, title: "PROMONTORY SUMMIT", sub: "the golden spike", at: 0.03 },
+    ],
+  },
+  { b: 425, kind: "archive", note: "Archival: the golden spike, Promontory Summit, 1869 (A. J. Russell)", img: "c16_spike.jpg", cap: "PROMONTORY SUMMIT, 1869", sub: "the first transcontinental railroad — A. J. Russell photograph", focus: [0.5, 0.5] },
+  { b: 426, kind: "card", note: "Months by wagon → about a week", title: "COAST TO COAST", host: "r", mood: "happy", body: { vs: [{ h: "BY WAGON", lines: ["months"], c: "#6b5f52" }, { h: "BY RAIL", lines: ["about a week"], c: "#dc3b33" }] } },
+  { b: 427, kind: "close", note: "Host close-up: more track than any other country", heading: "MORE TRACK THAN ANYONE", mood: "smug" },
+  {
+    b: 428,
+    kind: "scene",
+    note: "Bison on the Great Plains",
+    set: "plain",
+    tint: "dusk",
+    tape: "THE GREAT PLAINS",
+    sub: "the animals Plains life depended on",
+    props: [
+      { k: "bison", x: 360, y: 900, s: 0.8 },
+      { k: "bison", x: 820, y: 960, s: 1.0 },
+      { k: "bison", x: 1350, y: 880, s: 0.7, f: -1 },
+      { k: "bison", x: 1650, y: 940, s: 0.9 },
+    ],
+  },
+  { b: 429, kind: "card", note: "Tens of millions of bison → almost extinct", title: "THE BISON", host: "l", mood: "grumpy", body: { dots: { n: 20, hi: 19, cols: 10, big: "tens of millions", caption: "slaughtered almost to extinction within a few decades" } } },
+  {
+    b: 430,
+    kind: "map",
+    map: "us",
+    note: "1876 Little Bighorn; 1890 Wounded Knee",
+    c0: [-104.5, 44.5],
+    z0: zLat(US, 7),
+    c1: [-104.5, 44.4],
+    z1: zLat(US, 6),
+    date: "1876 · 1890",
+    layers: [
+      { pin: PL.littleBighorn, title: "LITTLE BIGHORN, 1876", sub: "Custer + 200+ men killed", at: 0.05 },
+      { pin: PL.woundedKnee, title: "WOUNDED KNEE, 1890", sub: "", t: wt(432, 0) },
+    ],
+  },
+  { b: 432, kind: "text", note: "Text card (grave): Wounded Knee", lines: ["December 1890, Wounded Knee, South Dakota", "U.S. soldiers fired on a Lakota camp", "around 250 to 300 men, women and children were killed"] },
+  { b: 433, kind: "card", note: "1890 census: the last frontier line", title: "1890", host: "r", mood: "grumpy", body: { num: "1890", caption: "the last census with a frontier line" } },
+  { b: 434, kind: "close", note: "Host close-up: the West closes, the East opens", heading: "THE EAST OPENS UP", mood: "happy" },
+  { b: 435, kind: "card", note: "20 million+ immigrants 1880–1920", title: "1880–1920", host: "l", mood: "happy", body: { num: "20,000,000+", caption: "immigrants", note: "Irish, Italians, Germans, Poles, Jews from Eastern Europe…" } },
+  { b: 436, kind: "archive", note: "Archival photo: immigrants at Ellis Island", img: "c16_liberty.jpg", cap: "THE STATUE OF LIBERTY", sub: "a gift from France, 1886 — then Ellis Island", focus: [0.5, 0.5] },
+  {
+    b: 437,
+    kind: "scene",
+    note: "A Gilded Age factory town",
+    set: "factory",
+    tape: "THE GILDED AGE",
+    figs: [
+      { x: 560, y: 1010, hat: "tophat", coat: "#2a2a30", mood: "happy", s: 0.86 },
+      { x: 1250, y: 1010, hat: "worker", coat: "#4a4a5a", mood: "calm", s: 0.82, facing: -1 },
+      { x: 1450, y: 1010, hat: "worker", coat: "#5a4a3a", mood: "scared", s: 0.6, facing: -1 },
+    ],
+  },
+  { b: 438, kind: "archive", note: "Real photo first: Andrew Carnegie", img: "c16_carnegie.jpg", cap: "ANDREW CARNEGIE", sub: "arrived from Scotland at 12 — by 1900 his company made more steel than all of Britain", focus: [0.5, 0.35] },
+  { b: 439, kind: "archive", note: "Real photo first: John D. Rockefeller", img: "c16_rockefeller.jpg", cap: "JOHN D. ROCKEFELLER", sub: "Standard Oil: about 90% of America's oil refining", focus: [0.5, 0.35] },
+  { b: 440, kind: "card", note: "Captains of industry vs robber barons", title: "TWO NAMES", host: "r", mood: "smug", body: { vs: [{ h: "ADMIRERS", lines: ["captains of industry"], c: "#2552c4" }, { h: "CRITICS", lines: ["robber barons"], c: "#dc3b33" }] } },
+  { b: 442, kind: "archive", note: "Archival photo: child labor (Lewis Hine)", img: "c16_hine.jpg", cap: "THE COST", sub: "children in the mills — Lewis Hine photograph", focus: [0.5, 0.45] },
+  { b: 443, kind: "card", note: "Twelve-hour shifts, child labor, no safety net, strike-breaking", title: "THE COST", host: "l", mood: "grumpy", body: { list: ["twelve-hour shifts", "children in mills and mines", "no safety net", "private guards against strikes"] } },
+  { b: 445, kind: "close", note: "Host close-up: inventions that changed the world", heading: "OUT OF THE PRESSURE COOKER…", mood: "surprised" },
+  { b: 446, kind: "card", note: "1876: Bell's telephone", title: "1876", host: "r", mood: "happy", body: { num: "1876", caption: "Alexander Graham Bell's telephone" } },
+  { b: 447, kind: "archive", note: "Real photo first: Thomas Edison", img: "c16_edison.jpg", cap: "THOMAS EDISON", sub: "1879: his lab makes a practical light bulb", focus: [0.5, 0.35] },
+  { b: 448, kind: "archive", note: "Archival photo: the Wright brothers' first flight, 1903", img: "c16_wright.jpg", cap: "1903: KITTY HAWK", sub: "Wilbur and Orville Wright — twelve seconds", focus: [0.5, 0.5] },
+  { b: 449, kind: "archive", note: "Archival: the Ford Model T", img: "c16_modelt.jpg", cap: "1908: THE MODEL T", sub: "Henry Ford — a car ordinary workers could afford", focus: [0.5, 0.5] },
+  { b: 450, kind: "card", note: "Assembly line: 12+ hours → ~1.5 hours", title: "THE MOVING ASSEMBLY LINE", host: "r", mood: "surprised", body: { bars: [{ label: "before", v: 12.5, shown: "12+ hours" }, { label: "on the line", v: 1.5, shown: "~1.5 hours" }], caption: "to build one car" } },
+];

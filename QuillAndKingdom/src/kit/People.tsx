@@ -52,7 +52,16 @@ export type Hat =
   | "mughal"
   | "gandhicap"
   | "topi"
-  | "dastar";
+  | "dastar"
+  // 05 America
+  | "capotain"
+  | "tophat"
+  | "stetson"
+  | "fedora"
+  | "forage"
+  | "gi"
+  | "feather"
+  | "bonnet";
 
 export interface PersonProps {
   x: number;
@@ -76,6 +85,8 @@ export interface PersonProps {
   hatColor?: string;
   /** round wire glasses (Gandhi, Ambedkar, Nehru-era figures) */
   glasses?: boolean;
+  /** face colour (default the house skin tone) — 05 America: Black and Native figures */
+  skin?: string;
 }
 
 const INK = P.ink;
@@ -478,6 +489,69 @@ const HatShape: React.FC<{ hat: Hat; hc?: string }> = ({ hat, hc }) => {
           ))}
         </g>
       );
+    case "capotain": // Pilgrim / Puritan: tall black hat with a buckle
+      return (
+        <g {...s}>
+          <path d={`M -42 ${HY - 36} L -36 ${t - 74} Q 0 ${t - 82} 36 ${t - 74} L 42 ${HY - 36} Z`} fill="#1f1f24" />
+          <ellipse cx={0} cy={HY - 36} rx={84} ry={13} fill="#1f1f24" />
+          <rect x={-42} y={HY - 62} width={84} height={14} fill="#3a3a40" />
+          <rect x={-12} y={HY - 66} width={24} height={22} rx={3} fill="none" stroke={P.gold} strokeWidth={5} />
+        </g>
+      );
+    case "tophat": // 19th-century stovepipe
+      return (
+        <g {...s}>
+          <rect x={-40} y={t - 96} width={80} height={HY - 36 - (t - 96)} rx={4} fill="#1f1f24" />
+          <rect x={-40} y={HY - 58} width={80} height={12} fill={hc ?? "#3a3a40"} />
+          <ellipse cx={0} cy={HY - 36} rx={74} ry={12} fill="#1f1f24" />
+        </g>
+      );
+    case "stetson": // frontier wide-brim hat
+      return (
+        <g {...s}>
+          <path d={`M -46 ${HY - 34} Q -46 ${t - 52} -14 ${t - 50} Q 0 ${t - 40} 14 ${t - 50} Q 46 ${t - 52} 46 ${HY - 34} Z`} fill={hc ?? "#8a6236"} />
+          <path d={`M -104 ${HY - 40} Q -60 ${HY - 22} 0 ${HY - 24} Q 60 ${HY - 22} 104 ${HY - 40} Q 70 ${HY - 32} 0 ${HY - 38} Q -70 ${HY - 32} -104 ${HY - 40} Z`} fill={hc ?? "#8a6236"} />
+          <rect x={-46} y={HY - 50} width={92} height={10} fill="#4a3320" />
+        </g>
+      );
+    case "fedora": // 1920s–50s felt hat
+      return (
+        <g {...s}>
+          <path d={`M -48 ${HY - 36} Q -50 ${t - 40} -16 ${t - 40} Q 0 ${t - 30} 16 ${t - 40} Q 50 ${t - 40} 48 ${HY - 36} Z`} fill={hc ?? "#5a4c3e"} />
+          <rect x={-48} y={HY - 52} width={96} height={12} fill="#2a1d12" />
+          <path d={`M -86 ${HY - 34} Q 0 ${HY - 22} 86 ${HY - 34} L 80 ${HY - 40} Q 0 ${HY - 30} -80 ${HY - 40} Z`} fill={hc ?? "#5a4c3e"} />
+        </g>
+      );
+    case "forage": // Civil War kepi (blue Union / grey Confederate via hatColor)
+      return (
+        <g {...s}>
+          <path d={`M -48 ${HY - 32} L -40 ${t - 46} L 48 ${t - 30} L 50 ${HY - 32} Z`} fill={hc ?? "#2b3d74"} />
+          <path d={`M -50 ${HY - 32} Q 0 ${HY - 14} 62 ${HY - 26} L 50 ${HY - 34} Z`} fill="#1f1f24" />
+        </g>
+      );
+    case "gi": // US M1 helmet (WWII)
+      return (
+        <g {...s}>
+          <path d={`M -66 ${HY - 4} Q -64 ${t - 44} 0 ${t - 48} Q 64 ${t - 44} 66 ${HY - 4} Q 0 ${HY - 18} -66 ${HY - 4} Z`} fill="#5d6640" />
+          <path d={`M -70 ${HY - 4} Q 0 ${HY - 14} 70 ${HY - 4}`} fill="none" stroke={INK} strokeWidth={4} />
+        </g>
+      );
+    case "feather": // headband with two feathers (Native nations of the East and the Plains, simplified)
+      return (
+        <g {...s}>
+          <rect x={-60} y={HY - 42} width={120} height={14} rx={5} fill={hc ?? "#b5482e"} />
+          <path d={`M 26 ${HY - 40} Q 44 ${t - 60} 36 ${t - 96} Q 22 ${t - 60} 18 ${HY - 40} Z`} fill="#f4efe2" />
+          <path d={`M 36 ${t - 96} Q 34 ${t - 82} 31 ${t - 70}`} fill="none" stroke={INK} strokeWidth={4} />
+          <path d={`M 10 ${HY - 40} Q 16 ${t - 50} 6 ${t - 80} Q -4 ${t - 50} 2 ${HY - 40} Z`} fill="#c99a52" />
+        </g>
+      );
+    case "bonnet": // women's bonnet (colonial, pioneer)
+      return (
+        <g {...s}>
+          <path d={`M -66 ${HY + 14} Q -74 ${t - 36} 0 ${t - 40} Q 74 ${t - 36} 66 ${HY + 14} Q 56 ${HY - 22} 0 ${HY - 30} Q -56 ${HY - 22} -66 ${HY + 14} Z`} fill={hc ?? "#f4efe2"} />
+          <path d={`M -50 ${HY + 20} L -40 ${HY + 46} M 50 ${HY + 20} L 40 ${HY + 46}`} stroke={hc ?? "#f4efe2"} strokeWidth={6} />
+        </g>
+      );
     case "helmet": // medieval kettle helm, face open
       return (
         <g {...s}>
@@ -575,6 +649,19 @@ const outfitFor = (hat: Hat, dress: boolean): Role => {
       return "kurta";
     case "topi":
       return "khaki";
+    case "capotain":
+      return "frockcoat";
+    case "tophat":
+    case "fedora":
+      return "suit";
+    case "stetson":
+      return "shirt";
+    case "forage":
+      return "uniform";
+    case "gi":
+      return "fatigues";
+    case "feather":
+      return "fringed";
     default:
       return "tunic";
   }
@@ -994,6 +1081,7 @@ const Details: React.FC<{ role: Role; top: number; hem: number; flare: number; d
 };
 
 export const Person: React.FC<PersonProps> = ({
+  skin,
   x,
   y,
   scale = 1,
@@ -1066,7 +1154,7 @@ export const Person: React.FC<PersonProps> = ({
       <path d={garment} fill={coat} stroke={INK} strokeWidth={4} />
       <Details role={role} top={top} hem={hem} flare={flare} dark={dark} light={light} />
       {/* head */}
-      <circle cx={0} cy={HY} r={HR} fill={SKIN} stroke={INK} strokeWidth={4} />
+      <circle cx={0} cy={HY} r={HR} fill={skin ?? (hat === "feather" ? "#c98d5e" : SKIN)} stroke={INK} strokeWidth={4} />
       {/* Gauls: long hair to the shoulders; Louis XIV: a big wig of curls */}
       {(hat === "gaul" || hat === "wig" || hat === "periwig") && (
         <path

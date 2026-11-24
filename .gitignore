@@ -74,3 +74,20 @@ DevKathaHQ/extension/flow_target.json
 
 # Blender auto-backup copies
 *.blend1
+
+# Story scratch files: image download lists, hook drafts, VO/QC/mix byproducts, debug probes.
+# Regenerable or one-off; the results live in review.md / plan.md / Package.md and the code.
+**/Stories/**/archive-*.tsv
+**/Stories/**/pixabay-*.tsv
+**/Stories/**/hooks*.txt
+**/Stories/**/vo-zero-check.json
+**/Stories/**/vo-spot-*.json
+**/Stories/**/voiceover.raw.json
+**/Stories/**/mix-report.txt
+**/Stories/**/qa*.txt
+**/Stories/**/qc*.txt
+**/Stories/**/render-times.txt
+*probe.mjs
+
+# Traced character reference art (SVG/JSON next to the user's PNGs) — image media, not read by code
+**/Stories/**/Character/

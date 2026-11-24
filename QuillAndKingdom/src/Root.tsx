@@ -21,6 +21,10 @@ import { InPost1, InPost2, InPost3, InPost4 } from "./stories/india/community";
 import { InTh1, InTh2, InTh3, InTh4 } from "./stories/india/thumbs";
 import { IndiaCheck, IndiaFilm } from "./stories/india/film";
 import { FILM_SECONDS as IN_SECONDS } from "./stories/india/kit";
+import { AmericaCheck, AmericaFilm } from "./stories/america/film";
+import { FILM_SECONDS as US_SECONDS } from "./stories/america/kit";
+import { UsPost1, UsPost2, UsPost3, UsPost4 } from "./stories/america/community";
+import { UsTh1, UsTh2, UsTh3, UsTh4, UsTh5 } from "./stories/america/thumbs";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -79,6 +83,15 @@ export const RemotionRoot: React.FC = () => (
       <Composition key={`ilp${i}`} id={`IL-Post${i + 1}`} component={T} durationInFrames={30} fps={30} width={1080} height={1080} />
     ))}
     <Composition id="IL-Sets" component={IlPrev.IsraelSets} durationInFrames={IlPrev.SET_SHEET.length} fps={30} width={1920} height={1080} />
+    {/* 05 America — the film (render in parts with tools/render-parts.mjs) */}
+    <Composition id="US-Film" component={AmericaFilm} durationInFrames={Math.round(US_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="US-Check" component={AmericaCheck} durationInFrames={Math.round(US_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    {[UsTh1, UsTh2, UsTh3, UsTh4, UsTh5].map((T, i) => (
+      <Composition key={`usth${i}`} id={`US-Th${i + 1}`} component={T} durationInFrames={30} fps={30} width={1920} height={1080} />
+    ))}
+    {[UsPost1, UsPost2, UsPost3, UsPost4].map((T, i) => (
+      <Composition key={`usp${i}`} id={`US-Post${i + 1}`} component={T} durationInFrames={30} fps={30} width={1080} height={1080} />
+    ))}
     {/* 04 India — the film (render in parts with tools/render-parts.mjs) */}
     <Composition id="IN-Film" component={IndiaFilm} durationInFrames={Math.round(IN_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
     <Composition id="IN-Check" component={IndiaCheck} durationInFrames={Math.round(IN_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
