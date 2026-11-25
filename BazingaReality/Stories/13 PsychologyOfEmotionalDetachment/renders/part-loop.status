@@ -1,0 +1,58 @@
+12:16:36 START part 01 (frames 4587, film 0.0s)
+12:27:59 RENDERED part 01 in 11 min
+12:29:21 12:29 QC part01: PASS — 3840x2160, 4587/4587 frames, 152.900000s, -24.3 LUFS, peak -5.3 dBTP, black/freeze outside the end: 0, music+SFX 43.0 dB under voice
+12:29:21 REST 2.5 min
+12:31:52 START part 02 (frames 5716, film 152.9s)
+12:45:03 RENDERED part 02 in 13 min
+12:46:37 12:46 QC part02: PASS — 3840x2160, 5716/5716 frames, 190.533008s, -23.6 LUFS, peak -6.0 dBTP, black/freeze outside the end: 0, music+SFX 44.0 dB under voice
+12:46:37 REST 2.5 min
+12:49:07 START part 03 (frames 4926, film 343.433s)
+13:01:55 RENDERED part 03 in 12 min
+13:03:22 13:03 QC part03: PASS — 3840x2160, 4926/4926 frames, 164.200000s, -23.5 LUFS, peak -5.0 dBTP, black/freeze outside the end: 0, music+SFX 20.6 dB under voice
+13:03:22 REST 2.5 min
+13:05:02 STOPPED by user request after part 03 (resume: bash renders/part-loop.sh 4 13)
+14:11:36 RESUMED by user ("continue") — parts 04–13
+14:11:37 START part 04 (frames 4536, film 507.633s)
+14:21:08 RENDERED part 04 in 9 min
+14:22:19 14:22 QC part04: PASS — 3840x2160, 4536/4536 frames, 151.200000s, -23.7 LUFS, peak -6.9 dBTP, black/freeze outside the end: 0, music+SFX 20.8 dB under voice
+14:22:19 REST 2.5 min
+14:24:49 START part 05 (frames 5033, film 658.833s)
+14:35:46 RENDERED part 05 in 10 min
+14:37:01 14:37 QC part05: PASS — 3840x2160, 5033/5033 frames, 167.766667s, -23.9 LUFS, peak -5.6 dBTP, black/freeze outside the end: 0, music+SFX 21.1 dB under voice
+14:37:01 REST 2.5 min
+14:39:31 START part 06 (frames 4547, film 826.6s)
+14:50:10 RENDERED part 06 in 10 min
+14:51:20 14:51 QC part06: PASS — 3840x2160, 4547/4547 frames, 151.566667s, -23.7 LUFS, peak -5.9 dBTP, black/freeze outside the end: 0, music+SFX 44.4 dB under voice
+14:51:20 REST 2.5 min
+14:53:50 START part 07 (frames 5545, film 978.167s)
+15:05:48 RENDERED part 07 in 11 min
+15:07:07 15:07 QC part07: PASS — 3840x2160, 5545/5545 frames, 184.833008s, -23.5 LUFS, peak -5.0 dBTP, black/freeze outside the end: 0, music+SFX 20.3 dB under voice
+15:07:07 REST 2.5 min
+15:09:38 START part 08 (frames 4172, film 1163.0s)
+15:20:39 RENDERED part 08 in 11 min
+15:21:46 15:21 QC part08: PASS — 3840x2160, 4172/4172 frames, 139.066667s, -23.3 LUFS, peak -5.8 dBTP, black/freeze outside the end: 0, music+SFX 43.6 dB under voice
+15:21:46 REST 2.5 min
+15:24:16 START part 09 (frames 5287, film 1302.067s)
+15:37:35 RENDERED part 09 in 13 min
+15:38:58 15:38 QC part09: PASS — 3840x2160, 5287/5287 frames, 176.233008s, -22.9 LUFS, peak -4.7 dBTP, black/freeze outside the end: 0, music+SFX 20.9 dB under voice
+15:38:58 REST 2.5 min
+15:41:28 START part 10 (frames 4929, film 1478.3s)
+15:54:30 RENDERED part 10 in 13 min
+15:55:49 15:55 QC part10: PASS — 3840x2160, 4929/4929 frames, 164.300000s, -24.0 LUFS, peak -5.7 dBTP, black/freeze outside the end: 0, music+SFX 44.0 dB under voice
+15:55:49 REST 2.5 min
+15:58:20 START part 11 (frames 5387, film 1642.6s)
+16:12:27 STOPPED (power cut) during part 11 — partial file deleted. Resume: bash renders/part-loop.sh 11 13, then re-render 4 9
+16:41:22 RESUMED by user ("continue") — parts 11–13
+16:41:23 START part 11 (frames 5387, film 1642.6s)
+16:53:10 RENDERED part 11 in 11 min
+16:54:30 16:54 QC part11: PASS — 3840x2160, 5387/5387 frames, 179.566667s, -23.3 LUFS, peak -4.7 dBTP, black/freeze outside the end: 0, music+SFX 44.1 dB under voice
+16:54:30 REST 2.5 min
+16:57:03 START part 12 (frames 4265, film 1822.167s)
+17:09:48 RENDERED part 12 in 12 min
+17:11:05 17:11 QC part12: PASS — 3840x2160, 4265/4265 frames, 142.166667s, -24.0 LUFS, peak -7.1 dBTP, black/freeze outside the end: 0, music+SFX 21.0 dB under voice
+17:11:05 REST 2.5 min
+17:13:35 START part 13 (frames 4762, film 1964.333s)
+17:23:57 RENDERED part 13 in 10 min
+17:25:37 17:25 QC part13: PASS — 3840x2160, 4762/4762 frames, 158.733008s, -24.3 LUFS, peak -5.5 dBTP, black/freeze outside the end: 0, music+SFX 21.1 dB under voice
+17:25:37 LOOP DONE parts 11-13
+17:25:57 user accepted parts 04-12 as rendered (no re-render); full audio start

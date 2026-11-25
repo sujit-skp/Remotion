@@ -41,6 +41,16 @@ Run Claude Code from inside the project folder you're working on (e.g. `BazingaR
 - **GPU or CPU is picked per machine**: `tools/render-parts.mjs` checks whether NVENC works (it encodes `tools/nvenc-probe.jpg`). On the RTX 3050 laptop it uses the GPU path (Chrome `--gl=angle` + NVENC, ~2.5–3× faster, ~20–40% bigger files); on a laptop without an NVIDIA GPU it falls back to the CPU (x264) automatically. `--cpu` forces the CPU. Story render scripts (e.g. `render-all.sh`) do the same check.
 - **No duplicate media** (user, 2026-10-17): keep one copy of each file — hard links into `public/`, never copies; delete render leftovers, old versions and superseded renders once the new one is verified. **Parts go once the film is final** (user, 2026-11-24): keep the part MP4s only while the story is still being fixed (they make "re-render only what changed" cheap); once the final film passes QC and is delivered, delete `media/videos/parts/` and any per-part QC copies (e.g. `<Name>-PartN-4K.mp4`, parts with audio muxed in for QC), plus per-part render logs and QC sheets — keep the film and its whole-film QC (`qc-film.*`).
 - **Re-render only what changed** after feedback.
+- **Never re-render a finished part on your own** (user, 2026-11-25, Story 13): when you find a mistake in an
+  already-rendered part, fix the code if useful, then show the user a table (part file · exact m:ss in that part ·
+  what is wrong) plus a labelled picture of those frames, and WAIT. The user watches and decides which parts to
+  re-render. First renders of new parts go ahead as planned.
+- **Layout checks that Story 13 missed** (do them on full-size stills BEFORE rendering): every screen-space card or
+  caption — check what sits under its box at that moment (faces, hair, tags, labels, frame edges, hook lines) and
+  move it to empty space; in wide multi-station sets, props of a LATER station must not show (cut off, under the
+  current cards) — fade them in as the camera arrives; check zoomed camera keys for crops (heads at the top edge);
+  held props gripped where a hand would hold them. `tools/qc-video.sh` sheets now cover the whole file (they stopped
+  at 108 s before 2026-11-25) — look at the whole sheet plus a few full-size frames per part.
 - **Fresh look per video**: each new story gets its own lead-character design; don't reuse the same lead every time.
 - **Git**: commit and push directly on `main` (solo repo, no feature branches). Stage only code, docs and package files — never media or keys. Commit only when the user asks.
 - The user watches their usage limit and may say "stop" mid-job; leave a short status note (e.g. in the story's `plan.md`) so work can resume.

@@ -31,7 +31,10 @@ ffmpeg -hide_banner -nostats -i "$in" -map 0:v -vf "scale=480:-2,blackdetect=d=0
 echo "== mixcheck (music + SFX against the voice, measured in the rendered file)"
 python -X utf8 "$HERE/mixcheck.py" "$in" "$voice" "$start"
 } > "$out" 2>&1
-ffmpeg -v error -y -i "$in" -vf "fps=1/$every,scale=384:-2,tile=6x6:padding=4" -frames:v 1 "$sheet"
+# enough rows for the WHOLE file (a fixed 6x6 tile kept only the first 36 frames = 108 s; fixed 2026-11-25)
+dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$in")
+rows=$(awk -v d="$dur" -v e="$every" 'BEGIN { n = int(d / e) + 1; r = int((n + 5) / 6); print (r < 1 ? 1 : r) }')
+ffmpeg -v error -y -i "$in" -vf "fps=1/$every,scale=384:-2,tile=6x${rows}:padding=4" -frames:v 1 "$sheet"
 g() { grep -oE "$1" "$out" | head -1 | sed -E "s/$2//"; }
 w=$(g 'width=[0-9]+' 'width='); h=$(g 'height=[0-9]+' 'height='); fr=$(g 'nb_frames=[0-9]+' 'nb_frames=')
 aud=$(grep -c 'codec_type=audio' "$out"); lufs=$(g 'I: -?[0-9.]+' 'I: '); peak=$(g 'Peak: -?[0-9.]+' 'Peak: ')

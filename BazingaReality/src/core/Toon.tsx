@@ -27,7 +27,8 @@ export interface ToonProps {
   readonly y: number;
   readonly scale?: number;
   /** "dress" (fitted, knee length), "tunic" (Stone Age, zig-zag hem), "shirt" (collared shirt + trousers). */
-  readonly body?: "dress" | "tunic" | "shirt" | "hide";
+  /** "hoodie" (Story 13): the shirt shape with a ribbed round neckline, no collar or buttons. */
+  readonly body?: "dress" | "tunic" | "shirt" | "hide" | "hoodie";
   readonly color?: string;
   readonly trousers?: string;
   readonly shoes?: string;
@@ -381,6 +382,12 @@ export const Toon: React.FC<ToonProps> = ({
           <>
             {body === "hide" ? (
               <path d="M -26 -266 Q 0 -272 26 -266 L 40 -254 L 38 -170 L 26 -158 L 14 -170 L 0 -158 L -14 -170 L -26 -158 L -38 -170 L -40 -254 Z" fill={coat} />
+            ) : body === "hoodie" ? (
+              <>
+                <path d={shirtPath} fill={coat} />
+                <path d="M -17 -268 Q 0 -250 17 -268" strokeWidth={thin * 2.2} />
+                <path d="M -36 -176 Q 0 -170 36 -176" strokeWidth={thin} />
+              </>
             ) : (
               <>
                 <path d={shirtPath} fill={coat} />

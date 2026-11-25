@@ -67,4 +67,18 @@ level = np.median(dv[sp])
 print(f"lag {np.median(lags):.2f} ms (blocks {min(lags):.2f}..{max(lags):.2f}), corr {np.median(corrs):.3f} (min {min(corrs):.3f})")
 print(f"speech windows {sp.sum()}/{len(dv)}; music+SFX under voice (median) {np.median(diff):.1f} dB; 5th pct {np.percentile(diff, 5):.1f} dB")
 print(f"loudest residual window vs speech level: {level - dr.max():.1f} dB under (at {dr.argmax() * 0.4:.1f} s)")
+# EVERY window whose music+SFX is less than 10 dB under the speech level (2026-11-25: printing only the loudest one
+# made each fix round reveal the next spot), merged into spots, loudest first
+loud = np.where(level - dr < 10)[0]
+spots = []
+for i in loud:
+    if spots and i - spots[-1][1] <= 2:
+        spots[-1][1] = i
+        spots[-1][2] = max(spots[-1][2], dr[i])
+    else:
+        spots.append([i, i, dr[i]])
+print(f"spots under 10 dB: {len(spots)}" + ("" if spots else " (clean)"))
+for s0, s1, m in sorted(spots, key=lambda s: -s[2])[:40]:
+    t = s0 * 0.4
+    print(f"  {int(t // 60):02d}:{t % 60:04.1f} ({t:.1f} s) {level - m:.1f} dB under")
 print(f"in gaps: residual median {np.median(dr[~sp]):.1f} dBFS vs speech level {level:.1f} -> {level - np.median(dr[~sp]):.1f} dB under")
