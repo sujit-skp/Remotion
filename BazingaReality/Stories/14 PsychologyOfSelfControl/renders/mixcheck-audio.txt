@@ -1,0 +1,5 @@
+lag 0.00 ms (blocks 0.00..0.00), corr 0.999 (min 0.997)
+speech windows 4181/4922; music+SFX under voice (median) 72.8 dB; 5th pct 17.2 dB
+loudest residual window vs speech level: 10.4 dB under (at 673.2 s)
+spots under 10 dB: 0 (clean)
+in gaps: residual median -112.5 dBFS vs speech level -24.1 -> 88.4 dB under

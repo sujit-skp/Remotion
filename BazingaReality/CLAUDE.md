@@ -153,7 +153,8 @@ The user does not want approval stops: make these decisions yourself from the st
 
 ## Style rules (agreed with the user)
 - **Continuous sequences, not cuts.** One set per sequence (~8–25 s), about 6–8 hard cuts per minute at most. Move between beats with the `Shot` keyframe camera (zoom/pan), walk-ins, crossfades and zoom-throughs (e.g. into a lamp → white flash → tunnel). Frequent cuts "tire the eye" — the user rejected a 23-scene, 89-second part.
-- **Big characters**: leads at Figure scale ~1.5–1.9, never cut off at the frame edge.
+- **Big characters, small host** (user, 2026-11-27, Story 14: "show our host more smaller and characters bigger"): story
+  characters at scale ~1.85 (was ~1.5), the host Trump at ~0.5 (was 0.66–0.7); never cut off at the frame edge.
 - New visual beats land on the exact spoken words (labels pop, props enter, expressions change).
 - Colourful backgrounds that change mood per section (never plain white).
 - **No subtitles.** Short labels only: chapter banners, names, key terms. Speech bubbles for short quoted lines are fine.
@@ -164,6 +165,11 @@ The user does not want approval stops: make these decisions yourself from the st
 - Serious stories: calm, awed tone with gentle humour; no comedy stings.
 - Recurring cast (`ExtremeWealth/lib/Figure.tsx`): Everyman (blue cap), Billionaire, Yes-men, Scientist (lab coat), Brain mascot. `Figure` also supports `hair` (short/long/bun), `outfit` gown/scrubs, `hat="surgical"`, `mask`, `ghost` (soul tail), expressions `asleep`/`blissful`.
 - Real people appear as plain stick figures with a name tag — no likenesses. **But the first time a real person is named, show their real photo first** when a free one exists (user, 2026-10-22): Story 07's `PersonIntro` (scene dims, framed real photo + name + credit, ~3 s), photos from Wikimedia Commons (public domain / CC, credited).
+- **Neon on the bright sets — every story** (user, 2026-11-27, Story 14: "follow story 12 neon thing", for all future
+  stories): Story 12's `lib/neon.tsx` — each set gives 2–4 hero props a neon tube (`NeonGroup` of `rectProp`/`circleProp`/
+  `pathProp` inside the set), the film stays bright; the moving light is a brighter stretch of the tube (same width, no
+  dot), slow (~280 px/s), ONE lap per scene, a different prop each time. Laps are planned film-wide by the story's copy of
+  `Stories/12 …/scripts/neon-scan.sh` (→ `lib/neon-shots.json`); re-run it after any change to which shot plays when.
 - **Calm scenes, not noisy**: only the props a beat needs (2–4 per set) on simple walls/skies; no wallpaper patterns, rows of objects or decorative clutter (user, 2026-10-13).
 - **Adult characters (audience 25+)**: ~4 heads tall, small dot eyes + eyebrows, no kid blush/bows/pigtails; women in fitted dresses, men in collared shirts. Arms come out from UNDER the sleeve and both arms are always visible. **Hands have a palm, four separate fingers and a thumb** (`src/core/Toon.tsx` `Hand`; no mitten/glove blobs), and **the neck always shows**: long hair falls as side locks behind the neck, never a sheet around the face (it read as a hijab — user, 2026-10-16 and 2026-10-17). Check both in a close-up still (`BF-Close` pattern). New stories use `src/core/` (Toon, MindBrain, PAL). **Thin black outlines (~2 px on screen)** on characters and props. Reference: `src/WhyIgnoring/lib/Toon.tsx`.
 - **Varied, funny hair** (user, 2026-10-29, Story 09: "every character has similar hair … give some funny looking hair styles"): give each character a different `hair` from core Toon (swoop, messy, spiky, curly, bald; women bangs, curlybob, bob, bun, lowpony, long — sheet `Stories/09 …/media/images/preview/hair-options.png`; the first quiff/afro/fur-hood drafts were rejected as ugly), never the same short cut on everyone; hats/helmets must cover the whole head they sit on (the Brain's helmet spans its full blob).
@@ -184,7 +190,7 @@ The user does not want approval stops: make these decisions yourself from the st
   take the inspiration from the ref video")**: a pure stick figure like the reference host — one thin body line, thin limbs
   with line hands (4 fingers + thumb), a big round light-peach face (dot eyes, cheeks, small smile; a small round "o" when
   talking), the golden swoop as his signature, a slim red tie as the accent, a small navy hip piece, a tall star staff held
-  upright. Scale ~0.66–0.7 in 1080p scenes (~400 px tall). Put him on light/mid backgrounds (his black lines vanish on dark
+  upright. Scale ~0.66–0.7 in 1080p scenes (~400 px tall) — since 2026-11-27 ~0.5 (see "Big characters, small host"). Put him on light/mid backgrounds (his black lines vanish on dark
   navy). He stands at the side of maps and scenes; presents with the staff upright and the other arm open.
   **Bazi is in (nearly) every scene** (user, 2026-10-24: "without host sometimes it feels boring … place the host anywhere,
   not only at right side"): give him a spot per shot — left, middle, among the characters, inside a set — pointing at the

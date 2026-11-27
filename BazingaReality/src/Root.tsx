@@ -61,6 +61,7 @@ import { TI_COMPS } from "./Isolation/compositions";
 import { NS_COMPS } from "./NoSleep/compositions";
 import { OT_COMPS } from "./Overthink/compositions";
 import { ED_COMPS } from "./Detach/compositions";
+import { SC_COMPS as SF_COMPS } from "./SelfControl/compositions";
 import { SC_COMPS } from "./Scam/compositions";
 import { SCV2_COMPS } from "./ScamV2/compositions";
 import { GQ_PART1, GQ_PART2, GQ_PART3, GQ_PART4, GQ_PART5, GQ_PART6, GQ_PART7, GQ_FULL } from "./GoQuiet/compositions";
@@ -288,6 +289,10 @@ const ArchiveCompositions: React.FC = () => {
       <Composition id="EW2-Part4" component={ExtremeWealthV2Part4} durationInFrames={EW2_P4} fps={30} width={1920} height={1080} />
       <Composition id="EW2-Part5" component={ExtremeWealthV2Part5} durationInFrames={EW2_P5} fps={30} width={1920} height={1080} />
       <Composition id="EW2-Part6" component={ExtremeWealthV2Part6} durationInFrames={EW2_P6} fps={30} width={1920} height={1080} />
+      {/* Story 13 — Psychology of Emotional Detachment (delivered 2026-11-25) */}
+      {ED_COMPS.map(({ id, C, frames }) => (
+        <Composition key={id} id={id} component={C} durationInFrames={frames} fps={30} width={1920} height={1080} />
+      ))}
     </>
   );
 };
@@ -296,8 +301,8 @@ const ArchiveCompositions: React.FC = () => {
 export const RemotionRoot: React.FC = () => (
   <>
     {SHOW_ARCHIVE && <ArchiveCompositions />}
-    {/* Story 13 — Psychology of Emotional Detachment (built 2026-11-25) */}
-    {ED_COMPS.map(({ id, C, frames }) => (
+    {/* Story 14 — Psychology of Self-Control (built 2026-11-27) */}
+    {SF_COMPS.map(({ id, C, frames }) => (
       <Composition key={id} id={id} component={C} durationInFrames={frames} fps={30} width={1920} height={1080} />
     ))}
     {/* Story 12 — What Overthinking Does to Your Brain (prepared 2026-11-20, not rendered yet) */}
