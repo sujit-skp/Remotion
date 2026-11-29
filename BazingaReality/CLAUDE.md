@@ -52,8 +52,9 @@ saying "done". A failed check is fixed, then the check is re-run. Log each part'
   (~-24 to -23 LUFS); look at frames either side of every piece join; then report — with those numbers.
 
 ## The story pipeline (standard since Story 04, 2026-10-15)
-Every Bazinga Reality story follows these steps, in order. Claude builds everything in the main session
-(Antigravity is no longer used; no parallel builder agents). Reference story: `Stories/04 WhyIgnoringWorks/`
+Every Bazinga Reality story follows these steps, in order. Since 2026-11-29 Gemini writes the scene/character
+code through the bridge and Claude directs, reviews, renders and QCs (root `CLAUDE.md` → "Gemini builds, Claude
+directs"; `gemini` skill); one Gemini task at a time, no parallel builder agents. Reference story: `Stories/04 WhyIgnoringWorks/`
 (`plan.md` there logs every step and decision), code `src/WhyIgnoring/`.
 1. **Story review** (`tools/yt-skills/story-review` + `yt-script`): score → rewrite in the channel voice → re-score →
    `review.md`. Target **hook STRONG (aim 90+, never keyword-stuffed: it must sound natural)** and story ≥ 85.
@@ -240,10 +241,9 @@ The user does not want approval stops: make these decisions yourself from the st
 - Parts are independent, so several parts can be built in parallel (e.g. one sub-agent per 2 parts, each in its own `partN/` folder, not touching `Root.tsx`); then review, register and render them.
 - Queue 4K renders one after another in a background script; join at the end.
 
-## 4K render command (top quality)
-```
-npx remotion render <CompId> out/<Story>/renders/<Name>-4K.mp4 --scale=2 --image-format=png --crf=12 --x264-preset=slow --color-space=bt709 --audio-bitrate=320k
-```
+## 4K render command
+**GPU only (user, 2026-11-28: never render on the CPU, in any project).** Use `node ../tools/render-parts.mjs <CompId> <out> --4k`
+(Chrome `--gl=angle` frames → NVENC). The old CPU command (`npx remotion render … --crf=12 --x264-preset=slow`) is retired.
 The MP4 only appears when the render finishes. System ffmpeg (WinGet) has the full filter set; Remotion's bundled ffmpeg does not. ffmpeg `drawtext` needs `fontfile='C\:/Windows/Fonts/arial.ttf'` on this machine.
 
 ## Channel: Bazinga Reality

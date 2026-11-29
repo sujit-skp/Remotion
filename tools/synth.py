@@ -783,6 +783,22 @@ def s_quack(L):
     return reverb(pan(np.concatenate(out), 0), 0.4, 0.06)
 
 
+def s_croak(L, small=False):
+    """Frog 'rib-bit': two buzzy pulse-train syllables (low then higher, shorter). small=True: a froglet's high chirpy one."""
+    out = []
+    base = rng.uniform(95, 125) * (2.3 if small else 1.0)
+    for i, (dur, up) in enumerate([(rng.uniform(0.13, 0.17), 1.0), (rng.uniform(0.09, 0.12), rng.uniform(1.18, 1.3))]):
+        tt = t(dur * (0.75 if small else 1.0))
+        u = tt / tt[-1]
+        f0 = base * up * (1 + 0.12 * u)
+        F1 = np.interp(u, [0, 0.4, 1], [450, 750, 600]) * (1.7 if small else 1.0)
+        F2 = np.interp(u, [0, 0.4, 1], [1100, 1500, 1250]) * (1.5 if small else 1.0)
+        s = voice(tt, f0, [F1, F2, np.full(len(tt), 2600.0)], bw=(140, 200, 400), noise_amt=0.04, rough=1.0)
+        s *= 0.75 + 0.25 * np.sign(np.sin(2 * np.pi * (28 if not small else 40) * tt))
+        out += [s * np.minimum(1, u / 0.08) * np.minimum(1, (1 - u) / 0.3), np.zeros(int(rng.uniform(0.04, 0.07) * SR))]
+    return reverb(pan(np.concatenate(out), 0), 0.35, 0.05)
+
+
 def s_peep(L):
     """Ducklings: three or four tiny high 'peep's that glide up."""
     out = []
@@ -1569,6 +1585,37 @@ def s_fiddle(L):
     return reverb(pan(s, 0), 0.8, 0.2)
 
 
+
+def s_gallop(L):
+    """Horse galloping on steppe dirt: three-beat hoof pattern (ba-da-dum ... ba-da-dum), length = how long."""
+    L = L or 4.0
+    out = np.zeros((int(L * SR) + SR, 2))
+    stride = rng.uniform(0.36, 0.42)
+    k = 0.0
+    while k < L:
+        for off, amp in ((0.0, 0.8), (0.075, 0.65), (0.15, 1.0)):
+            tt = t(0.16)
+            thump = np.sin(2 * np.pi * np.cumsum(70 + 90 * np.exp(-tt / 0.012)) / SR) * np.exp(-tt / 0.045)
+            dirt = norm(filt(noise(len(tt)), 300, 2600)) * np.exp(-tt / 0.018) * 0.55
+            hit = (thump + dirt) * amp * rng.uniform(0.8, 1.05)
+            place(out, pan(hit, rng.uniform(-0.15, 0.15)), int((k + off + rng.uniform(-0.006, 0.006)) * SR))
+        k += stride
+    n = int(L * SR)
+    out = out[:n]
+    fade = np.minimum(1, np.minimum(np.arange(n), n - np.arange(n)) / (0.25 * SR))[:, None]
+    return reverb(out * fade, 0.6, 0.12)
+
+
+def s_sword_swish(L):
+    """Sword drawn and swung: a fast high whoosh with a thin metallic ring."""
+    L = L or 0.7
+    x = norm(moving_band(shaped_noise(L, 0.4), np.interp(np.linspace(0, 1, 48), [0, 0.35, 0.6, 1], [1200, 5200, 3000, 1500]), 0.8))
+    tt = np.linspace(0, 1, len(x))
+    e = np.exp(-((tt - 0.4) / 0.14) ** 2)
+    ta = t(L)
+    ring = sum(np.sin(2 * np.pi * f * ta) * np.exp(-ta / 0.25) for f in (2950, 4420, 6110)) * 0.05 * np.minimum(1, ta / 0.002)
+    return reverb(pan(x * e + ring, rng.choice([-0.4, 0.4])), 0.7, 0.16)
+
 SOUNDS = {
     "pop": (lambda L: s_pop(L), "01-ui-motion", -30.5, "bubbly pop for pop-ins"),
     "pop-small": (lambda L: s_pop(L, small=True), "01-ui-motion", -30.0, "small, higher pop"),
@@ -1625,6 +1672,8 @@ SOUNDS = {
     "trumpet-low": (lambda L: s_trumpet(L, low=True), "08-nature-animals", -30.0, "soft low elephant hoot (a mum's call)"),
     "quack": (s_quack, "08-nature-animals", -30.0, "duck: quack, quack"),
     "peep": (s_peep, "08-nature-animals", -34.0, "ducklings peeping"),
+    "croak": (s_croak, "08-nature-animals", -30.0, "frog: rib-bit (each variant its own pitch)"),
+    "croak-small": (lambda L: s_croak(L, small=True), "08-nature-animals", -32.0, "little froglet: high chirpy rib-bit"),
     "clink": (s_clink, "06-everyday-objects", -32.0, "bright metallic tap on gold"),
     "tractor": (s_tractor, "06-everyday-objects", -32.0, "little tractor putt-putt engine (length)"),
     "creak": (s_creak, "06-everyday-objects", -32.0, "wooden door creak (length)"),
@@ -1660,6 +1709,8 @@ SOUNDS = {
     "boil": (s_boil, "08-nature-animals", -33.0, "thick toxic boiling + sizzle (length)"),
     "gong": (s_gong, "09-spiritual", -26.0, "large temple gong, long shimmering decay (length)"),
     "ghungroo": (s_ghungroo, "09-spiritual", -32.0, "ankle bells jingling on dance steps (length)"),
+    "gallop": (s_gallop, "08-nature-animals", -24.0, "horse galloping on dirt, three-beat hooves (length)"),
+    "sword-swish": (s_sword_swish, "03-impacts-tension", -22.0, "sword swung: fast high whoosh + thin metal ring"),
     "crowd-war": (s_crowd_war, "03-impacts-tension", -32.0, "distant army battle roar, no words (length)"),
     "chains": (s_chains, "06-everyday-objects", -30.0, "heavy chains rattled, then dropped"),
     "poison-smoke": (s_poison_smoke, "03-impacts-tension", -30.0, "dark whoosh + spreading gassy hiss (length)"),

@@ -1,7 +1,7 @@
 # Quill & Kingdom History (YouTube @QuillAndKingdom)
 
 Fourth channel (started 2026-11-18): long illustrated history documentaries in the "The Entire History of X in N Minutes"
-format (40–60 min), like HistorySuitcase / Ziro History. English. The user's old empty @HeavenWorshipSongs channel was
+format (**40–45 min max**, user 2026-11-27: check the script is ≤ ~6,700 words before voicing; trim, never voice a longer one), like HistorySuitcase / Ziro History. English. The user's old empty @HeavenWorshipSongs channel was
 renamed to this.
 
 - **Every video follows `docs/VIDEO-RULES.md`** (format, screen-time mix, pacing, shot types, script, description).

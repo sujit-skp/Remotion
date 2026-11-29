@@ -13,7 +13,7 @@ choices or come from the repo-wide rules (root `CLAUDE.md`).
 
 | Rule | Value |
 |---|---|
-| Length | **40–60 min** (reference 49:34; every HistorySuitcase upload is 47–60 min, Ziro History 35–70) |
+| Length | **40–45 min, never more** (user, 2026-11-27, after 06 Mongol ran 65 min). Check the script's word count BEFORE the voiceover: at our ~150 wpm that is **6,000–6,700 spoken words**; a longer script gets cut first, never voiced as is. (Reference 49:34; HistorySuitcase 47–60 min, Ziro History 35–70.) |
 | Resolution | 1920×1080 or above, 30 fps (reference: 1080p30) |
 | Chapters | **one every ~3 min** (reference: 16 chapters in 49:34 (measured)); the first chapter is the hook, about 1 min |
 | Title shape | **"The Entire History of X in N Minutes"** (12 of 19 standout videos in this niche); second choice: **"Why X Got Rich While Y Stayed Poor"** (Ziro's 301K and 223K) |
@@ -102,7 +102,7 @@ choices or come from the repo-wide rules (root `CLAUDE.md`).
 | Rule | Value |
 |---|---|
 | Narration speed | **our rule:** andrew-hd at 1× (no rate changes), aim 140–160 words/min. The reference runs ~168 wpm; we get its energy from short sentences, not speed. |
-| Length | about **6,500–7,500 words** for a 45-min film at our speed |
+| Length | **6,000–6,700 words max** (40–45 min at ~150 wpm). Count the words before voicing; trim or ask if over. |
 | Hook (first ~60 s) | (1) **open on the place** with one plain question ("Who does this land belong to?"); (2) **2–3 short human voices** with opposite answers; (3) **one striking number card** ("captured and recaptured 44 times, by one count"); (4) the **object or turning point** that starts the story; (5) the promise of what the film covers. Hook score 80–90 on `hookscore.py`. |
 | Structure | **Chain of cause and effect**: every chapter ends with the reason the next one happens. No "In year X… then in year Y…" lists. |
 | Fairness | On contested history, give **each side's experience side by side** (e.g. 1948 = War of Independence *and* Nakba). Attribute every disputed number to who reported it ("according to…", "by one count", "likely exaggerated"). |
@@ -236,3 +236,4 @@ The report that first described this video (`Downloads/forensic_video_analysis_r
 - **v2 — 2026-11-19**: §6 rewritten. The package now follows the Bazinga Reality layout (user: "create a package file like we do in Bazinga reality" → "write all these in Quill rule"): 5 title + thumbnail pairs linted together, hashtags first, What you'll learn / Questions bullets, the editing-service block, 20 comments + 20 replies, a 4-card community post with caption and poll. Chapters stay one every ~3 min.
 - **2026-11-21**: §6 — every package gets a `## FACEBOOK · Post` section (title, description ≤ 2,200 characters with hashtags, notes) (user). Added to 01–04.
 - **2026-11-24**: §4 — dated maps use period borders, not today's outlines (05 America fixes).
+- **2026-11-27**: §1/§5 — films are **40–45 min max** (user, after 06 Mongol came out at 65 min from a ~10,200-word script). Word-count gate before the voiceover.

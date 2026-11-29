@@ -129,6 +129,8 @@ for e in ev['ev']:
     elif ty == 'splash': put(t, libn(rot(['splash', 'splash1'])), 15, 'splash')
     elif ty == 'peep': put(t, libn(rot(['peep-synth', 'peep-synth1', 'peep-synth2'])), 15, 'peep')
     elif ty == 'quack': put(t, libn(rot(['quack-synth', 'quack-synth1', 'quack-synth2'])), 13, 'quack')
+    elif ty == 'croak': put(t, libn(rot(['croak-synth', 'croak-synth1', 'croak-synth2'])), 13, 'croak')
+    elif ty == 'croak-small': put(t, libn(rot(['croak-small-synth', 'croak-small-synth1', 'croak-small-synth2'])), 15, 'croak-small')
     elif ty == 'strain': d = .6; tq = tt(d); rate = 30 + 40 * (tq / d); clk = (np.sin(2 * np.pi * np.cumsum(rate) / SR) > .97).astype(float); put(t, st(bp(clk + noise(len(tq)) * .05, 250, 900, 3) * np.sin(np.pi * tq / d) ** .6), 17, 'strain')
     elif ty == 'roll': d = e.get('d', 1.5); tq = tt(d); x = bp(noise(len(tq)), 150, 700) * (.5 + .5 * np.abs(np.sin(2 * np.pi * 4 * tq))) * np.minimum(1, (d - tq) / .2); put(t, st(x), 16, 'roll')
     elif ty == 'plonk': put(t, libn(rot(['bonk', 'thud-synth'])), 12, 'plonk')

@@ -11,10 +11,9 @@
 //   --only 2,5             re-render just these parts (after a fix), then re-join
 //   --force                re-render every part even if it exists
 //   --no-join              (with --only) never join, even when this was the last missing part (join later, audio in chunks)
-//   (default)              picks the render path for this machine: GPU when NVENC works (NVIDIA GPU), else CPU (x264)
-//   --gpu                  prefer the GPU path: frames drawn in Chrome on the GPU (--gl=angle, JPEG frames), encoded with
-//                          NVENC through Remotion's bundled ffmpeg; falls back to the CPU if this machine has no NVENC
-//   --cpu                  force the CPU path (x264)
+//   (always)               GPU path: frames drawn in Chrome on the GPU (--gl=angle, JPEG frames), encoded with NVENC through
+//                          Remotion's bundled ffmpeg. NEVER the CPU (user, 2026-11-28: "never render anything on CPU in any
+//                          project"): without NVENC the tool stops with an error; --cpu is refused. --gpu is accepted (no-op).
 //   --cq <n>               (GPU path) NVENC quality, default 18; lower = sharper/bigger (13 for crisp thin neon lines)
 //   --grade "<vf>"         (with --gpu) a colour filter applied by the system ffmpeg on the way to the encoder, e.g. "eq=saturation=1.28"
 //   --list                 show the parts and exit
@@ -137,7 +136,15 @@ const nvencWorks = () => {
     return false;
   }
 };
-const useGpu = !flag("cpu") && nvencWorks();
+if (flag("cpu")) {
+  console.error("render-parts: --cpu is refused — renders run on the GPU only (user, 2026-11-28).");
+  process.exit(1);
+}
+if (!nvencWorks()) {
+  console.error("render-parts: NVENC is not available on this machine — refusing to fall back to the CPU (user, 2026-11-28: GPU only). Check the NVIDIA driver / GPU.");
+  process.exit(1);
+}
+const useGpu = true;
 console.log(useGpu ? "render path: GPU (Chrome on the GPU + NVENC)" : `render path: CPU (x264)${flag("gpu") ? " — NVENC not available on this machine, falling back" : ""}`);
 if (!useGpu && opt("grade")) console.log("note: --grade only applies on the GPU path; on the CPU path render with the composition's own colour grade instead");
 
