@@ -24,6 +24,9 @@ import { FILM_SECONDS as IN_SECONDS } from "./stories/india/kit";
 import { AmericaCheck, AmericaFilm } from "./stories/america/film";
 import { FILM_SECONDS as US_SECONDS } from "./stories/america/kit";
 import { UsPost1, UsPost2, UsPost3, UsPost4 } from "./stories/america/community";
+import { RoverCast, RoverTest, RT_FPS, RT_SECONDS } from "./stories/rovertest/film";
+import { MongolFilm, MN_FPS, MN_SECONDS } from "./stories/mongol/film";
+import { MongolCast } from "./stories/mongol/preview";
 import { UsTh1, UsTh2, UsTh3, UsTh4, UsTh5 } from "./stories/america/thumbs";
 
 export const RemotionRoot: React.FC = () => (
@@ -108,5 +111,11 @@ export const RemotionRoot: React.FC = () => (
       <Composition key={`inp${i}`} id={`IN-Post${i + 1}`} component={T} durationInFrames={30} fps={30} width={1080} height={1080} />
     ))}
     <Composition id="RU-Sheet" component={RuPrev.PrevSheet} durationInFrames={1} fps={30} width={1920} height={2160} />
+    {/* Style test 2026-11-27: Rover-type 2.5D (three.js set + 2D puppets), 28 s of the France VO */}
+    <Composition id="RT-Test" component={RoverTest} durationInFrames={Math.round(RT_SECONDS * RT_FPS)} fps={RT_FPS} width={1920} height={1080} />
+    <Composition id="RT-Cast" component={RoverCast} durationInFrames={1} fps={30} width={1920} height={1080} />
+    {/* 06 Mongol Empire — 2.5D film (kit3d sets + puppets) */}
+    <Composition id="MN-Film" component={MongolFilm} durationInFrames={Math.round(MN_SECONDS * MN_FPS)} fps={MN_FPS} width={1920} height={1080} />
+    <Composition id="MN-Cast" component={MongolCast} durationInFrames={1} fps={30} width={1920} height={1080} />
   </>
 );

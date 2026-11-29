@@ -1,0 +1,142 @@
+{
+  "lang": "en-US",
+  "gaps": {
+    "line": 0.32,
+    "sameSpeaker": 0.24,
+    "section": 1.0,
+    "lead": 0.4,
+    "tail": 2.0
+  },
+  "voices": {
+    "NARRATOR": {
+      "voice": "en-US-Andrew:DragonHDLatestNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "TEMUJIN": {
+      "voice": "en-US-Brian:DragonHDLatestNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "GENGHIS": {
+      "voice": "en-US-Davis:DragonHDLatestNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "SORQAN": {
+      "voice": "en-US-Steffan:DragonHDLatestNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "GUARD": {
+      "voice": "en-US-Adam:DragonHDLatestNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "TRAITOR": {
+      "voice": "en-US-Alloy:DragonHDLatestNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "GENERAL": {
+      "voice": "en-US-EricNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "COMMANDER": {
+      "voice": "en-US-RogerNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "ENGINEER": {
+      "voice": "en-US-ChristopherNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "ADVISOR": {
+      "voice": "en-US-JasonNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "SHAH": {
+      "voice": "en-GB-Ollie:DragonHDLatestNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "OGEDEI": {
+      "voice": "en-US-Alloy:DragonHDLatestNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "ATTENDANT": {
+      "voice": "en-US-TonyNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "CHAGATAI": {
+      "voice": "en-US-GuyNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "LORD ONE": {
+      "voice": "en-GB-RyanNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "LORD TWO": {
+      "voice": "en-GB-ElliotNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "MESSENGER": {
+      "voice": "en-GB-AlfieNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "FRIAR": {
+      "voice": "en-GB-EthanNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "GUYUK": {
+      "voice": "en-US-RogerNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "KUBLAI": {
+      "voice": "en-US-Steffan:DragonHDLatestNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "MARCO": {
+      "voice": "en-GB-Ollie:DragonHDLatestNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "RUSTICHELLO": {
+      "voice": "en-GB-RyanNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "TIMUR": {
+      "voice": "en-US-Davis:DragonHDLatestNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "PUPPET": {
+      "voice": "en-US-TonyNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "COLUMBUS": {
+      "voice": "en-US-Adam:DragonHDLatestNeural",
+      "rate": 0,
+      "pitch": 0
+    },
+    "SAILOR": {
+      "voice": "en-US-GuyNeural",
+      "rate": 0,
+      "pitch": 0
+    }
+  }
+}
