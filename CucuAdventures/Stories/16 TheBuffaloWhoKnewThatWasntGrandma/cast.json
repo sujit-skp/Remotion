@@ -1,0 +1,45 @@
+{
+  "lang": "en-US",
+  "gaps": {
+    "line": 0.32,
+    "sameSpeaker": 0.22,
+    "section": 1.1,
+    "lead": 0.3,
+    "tail": 2.4
+  },
+  "voices": {
+    "NARRATOR": {
+      "voice": "en-US-Andrew:DragonHDLatestNeural",
+      "pitch": 0,
+      "rate": 0
+    },
+    "BUTTERCUP": {
+      "voice": "en-US-JasonNeural",
+      "styles": true,
+      "style": "cheerful",
+      "rate": 0,
+      "pitch": 8,
+      "styleMap": { "sad": "friendly" }
+    },
+    "GRANDMA": {
+      "voice": "en-US-AriaNeural",
+      "styles": true,
+      "style": "friendly",
+      "rate": 0,
+      "pitch": -7,
+      "styleMap": { "sad": "friendly" }
+    },
+    "WILLOW": {
+      "voice": "en-US-AnaNeural",
+      "rate": 0,
+      "pitch": 4,
+      "styleMap": { "sad": "friendly" }
+    },
+    "WILLOW GRANNY": {
+      "voice": "en-US-AnaNeural",
+      "rate": 0,
+      "pitch": -10,
+      "styleMap": { "sad": "friendly" }
+    }
+  }
+}

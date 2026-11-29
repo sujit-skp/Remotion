@@ -1,0 +1,247 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Story 16 — Look Sheets</title><link rel="stylesheet" href="../fonts/fonts.css">
+<style>html,body{margin:0;background:#fbf3df;overflow:hidden}canvas{display:block}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+import * as A from '../buffalo/art.js';
+const sel = new URLSearchParams(location.search).get('sheet')
+  || (location.search.includes('res=1.0001') ? 'buttercup'
+    : location.search.includes('res=1.0002') ? 'willow'
+    : location.search.includes('res=1.0003') ? 'setA'
+    : location.search.includes('res=1.0004') ? 'setB'
+    : 'cast');
+
+await Promise.all([
+  document.fonts.load('40px "Lilita One"'),
+  document.fonts.load('600 40px Fredoka'),
+  document.fonts.load('700 40px Fredoka'),
+]);
+
+const C = document.getElementById('c'), x = C.getContext('2d');
+const card = (fn, box, p) => { const k = document.createElement('canvas'); k.width = box.W; k.height = box.H; fn(k.getContext('2d'), p); return k; };
+const charImg = (fn, box, p) => card(fn, box, p);
+
+function put(img, cx, by, h, box, label, sub) {
+  const s = h / box.H, w = img.width * s, H = img.height * s;
+  x.drawImage(img, cx - w / 2, by - box.G * s, w, H);
+  if (label) {
+    x.font = '700 26px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center'; x.fillText(label, cx, by + 34);
+  }
+  if (sub) {
+    x.font = '500 20px Fredoka'; x.fillStyle = '#7a5a48'; x.textAlign = 'center'; x.fillText(sub, cx, by + 60);
+  }
+}
+
+function item(it, cx, by, h, label) {
+  const s = h / it.c.height;
+  x.drawImage(it.c, cx - it.c.width * s * it.ax, by - it.c.height * s * it.ay, it.c.width * s, it.c.height * s);
+  if (label) {
+    x.font = '600 20px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center'; x.fillText(label, cx, by + 26);
+  }
+}
+
+function frameCard(rx, ry, rw, rh) {
+  x.save();
+  x.fillStyle = 'rgba(70,45,30,.1)'; x.beginPath(); x.roundRect(rx + 6, ry + 8, rw, rh, 22); x.fill();
+  x.fillStyle = '#fffaf0'; x.beginPath(); x.roundRect(rx, ry, rw, rh, 22); x.fill();
+  x.lineWidth = 4; x.strokeStyle = '#d9c2a2'; x.stroke();
+  x.restore();
+}
+
+function drawSkyMeadow(isOrchard) {
+  const g = x.createLinearGradient(0, 0, 0, 740);
+  g.addColorStop(0, '#62c4ff'); g.addColorStop(.7, '#b5e8ff'); g.addColorStop(1, '#eaf8e2');
+  x.fillStyle = g; x.fillRect(0, 0, 1920, 740);
+  // soft clouds
+  x.fillStyle = 'rgba(255,252,242,.92)';
+  for (const [cx, cy, sc] of [[240, 145, 1], [820, 120, .85], [1480, 165, 1.1]]) {
+    for (let k = -2; k <= 2; k++) { x.beginPath(); x.ellipse(cx + k * 42 * sc, cy - (2 - Math.abs(k)) * 14 * sc, 54 * sc, 34 * sc, 0, 0, Math.PI * 2); x.fill(); }
+  }
+  // ground grass
+  x.fillStyle = isOrchard ? '#7cd856' : '#80da5c'; x.fillRect(0, 700, 1920, 380);
+  x.fillStyle = '#68c244'; x.fillRect(0, 700, 1920, 14);
+}
+
+window.render = () => {
+  x.fillStyle = '#fbf3df'; x.fillRect(0, 0, 1920, 1080);
+
+  if (sel === 'cast') {
+    x.font = '48px "Lilita One"'; x.fillStyle = '#b8402e'; x.textAlign = 'left';
+    x.fillText("The Buffalo Who Knew That Wasn't Grandma — Cast & Props", 52, 66);
+
+    const cards = [
+      [A.drawButtercup, A.CHAR, {}, 'Buttercup', 'Buffalo calf · scarf', 360],
+      [A.drawGrandma, A.CHAR, { bonnet: true }, 'Grandma', 'Pale tan · jam bonnet', 430],
+      [A.drawWillow, A.CHAR, { bonnet: true }, 'Willow Wolf', 'Grey wolf · white tail tip', 425],
+      [A.drawPostman, A.CHAR, {}, 'Postman', 'Brown rabbit · satchel', 425],
+      [A.drawRobin, A.ROBIN, {}, 'Robin', 'Orange breast · nest', 260],
+    ];
+    cards.forEach(([fn, box, p, nm, sub, h], i) => {
+      const rx = 50 + i * 370, rw = 344, ry = 95, rh = 490;
+      frameCard(rx, ry, rw, rh);
+      put(charImg(fn, box, p), rx + rw / 2, ry + 410, h, box, nm, sub);
+    });
+    // small inset on Grandma card showing bonnet off = white hair tuft
+    const gOff = charImg(A.drawGrandma, A.CHAR, { bonnet: false, eyes: 'happy', brow: 'up' });
+    x.drawImage(gOff, 50 + 370 + 236, 98, 102, 114);
+    x.font = '600 15px Fredoka'; x.fillStyle = '#7a5a48'; x.textAlign = 'center';
+    x.fillText('bonnet off', 50 + 370 + 287, 224);
+
+    // Props showcase (two clean rows)
+    x.font = '700 24px Fredoka'; x.fillStyle = '#8a4a2a'; x.textAlign = 'left';
+    x.fillText('Story Props (cut-out paper pieces):', 52, 626);
+    const row1 = [
+      [A.basketRolls(.042), 110, 790, 105, 'basket (6 rolls)'],
+      [A.teaCup(.018), 265, 790, 82, 'teacup'],
+      [A.teaPot(.034), 405, 790, 105, 'teapot'],
+      [A.woolBall(.024, true), 565, 790, 92, 'red wool + strand'],
+      [A.knittingNeedles(.034), 730, 790, 95, 'needles'],
+      [A.scarfStrip(.052), 925, 792, 92, 'scarf strip'],
+      [A.kite(.055), 1120, 800, 150, 'kite'],
+      [A.ladder(.14), 1295, 805, 165, 'ladder'],
+      [A.rainBarrel(.065), 1465, 800, 130, 'rain barrel'],
+      [A.daisies(.042), 1640, 795, 95, 'daisies'],
+      [A.robinsNest(.036), 1815, 795, 86, "robin's nest"],
+    ];
+    const row2 = [
+      [A.kitchenChair(.048, false), 145, 1010, 145, 'kitchen chair'],
+      [A.kitchenChair(.048, true), 330, 1010, 145, 'chair + scarf'],
+      [A.cupboard(.082), 525, 1010, 142, 'cupboard + handle'],
+      [A.fireplace(.105), 740, 1010, 160, 'fireplace + slippers'],
+      [A.coatPeg(.065), 945, 1010, 145, 'coat on peg'],
+      [A.bootPrints(.042, 'close'), 1150, 995, 72, 'prints (close)'],
+      [A.bootPrints(.042, 'medium'), 1365, 995, 72, 'prints (medium)'],
+      [A.bootPrints(.042, 'far'), 1600, 995, 72, 'prints (far)'],
+      [A.kitchenTable(.072), 1810, 1005, 95, 'kitchen table'],
+    ];
+    for (const r of [...row1, ...row2]) item(...r);
+  }
+  else if (sel === 'buttercup') {
+    x.font = '48px "Lilita One"'; x.fillStyle = '#b8402e'; x.textAlign = 'left';
+    x.fillText('Buttercup — Rigged Poses', 52, 66);
+    const P = [
+      [{}, 'Rest & Smile'],
+      [{ armR: [2.2, .3], talk: .8, eyes: 'happy', head: .08, bob: -8 }, 'Wave & Talk'],
+      [{ legL: .38, legR: -.38, armL: [-.3, .2], armR: [.3, .2], bob: -10, tailT: .9 }, 'Walk Cycle'],
+      [{ startle: 1, eyes: 'wide', brow: 'up', mouth: 'o', armL: [1.5, .4], armR: [1.5, .4], legL: .28, kneeR: .35, head: -.08 }, 'Startled Step Back'],
+      [{ crouch: 1, head: .22, turn: -.55, look: [-.7, .2], eyes: 'wide', armL: [.7, .85], armR: [.7, .85] }, 'Crouch & Peek'],
+      [{ hold: 'basket', armL: [.35, .25], armR: [.35, .25], eyes: 'happy', mouth: 'grin' }, 'Basket of 6 Rolls'],
+      [{ mouth: 'whistle', cheeks: 1, eyes: 'closed', head: -.1, brow: 'up' }, 'Whistle'],
+      [{ hold: 'scarf', runHoof: true, armL: [.45, .3], armR: [.45, .3], look: [0, .4], eyes: 'happy' }, 'Hoof Along Scarf'],
+    ];
+    P.forEach(([p, lbl], i) => {
+      const col = i % 4, row = (i / 4) | 0;
+      const rx = 50 + col * 462, ry = 95 + row * 475, rw = 434, rh = 448;
+      frameCard(rx, ry, rw, rh);
+      put(charImg(A.drawButtercup, A.CHAR, p), rx + rw / 2, ry + 390, 395, A.CHAR, lbl);
+    });
+  }
+  else if (sel === 'willow') {
+    x.font = '48px "Lilita One"'; x.fillStyle = '#5c6684'; x.textAlign = 'left';
+    x.fillText('Willow Wolf — Rigged Poses', 52, 66);
+    const P = [
+      [{ bonnet: true }, 'Bonnet On (Jam Stain)'],
+      [{ bonnet: false, eyes: 'happy', mouth: 'grin' }, 'Bonnet Off'],
+      [{ bonnet: true, turn: -.65, head: .16, armL: [1.3, .5], look: [-.7, .1], brow: 'up' }, 'Peek Round Door'],
+      [{ bonnet: true, hold: 'knit', armL: [.9, 1.0], armR: [.9, 1.0], look: [0, .5] }, 'Knit (Two Needles)'],
+      [{ bonnet: true, hold: 'tangled', armL: [1.3, .6], armR: [1.3, .6], eyes: 'wide', brow: 'worried', mouth: 'worried' }, 'Paws Tangled in Wool'],
+      [{ bonnet: true, sneeze: true, eyes: 'squeeze', mouth: 'open', cheeks: .85, head: -.16, brow: 'up', armL: [1.1, .8], armR: [1.1, .8] }, 'Sneeze!'],
+      [{ bonnet: false, hold: 'scarf', armL: [1.4, .6], armR: [1.4, .6], eyes: 'happy', mouth: 'grin' }, 'Hold Up Scarf Strip'],
+      [{ bonnet: false, legL: .38, legR: -.38, talk: .8, tailT: 1.0, armR: [.8, .6] }, 'Walk & Talk'],
+    ];
+    P.forEach(([p, lbl], i) => {
+      const col = i % 4, row = (i / 4) | 0;
+      const rx = 50 + col * 462, ry = 95 + row * 475, rw = 434, rh = 448;
+      frameCard(rx, ry, rw, rh);
+      put(charImg(A.drawWillow, A.CHAR, p), rx + rw / 2, ry + 390, 405, A.CHAR, lbl);
+    });
+  }
+  else if (sel === 'setA') {
+    const PX = 5300;
+    const itemW = (it, cx, by) => item(it, cx, by, it.h * PX);
+    const charW = (fn, box, C, cx, by, p) => put(charImg(fn, box, p), cx, by, C.hm * PX, box);
+
+    drawSkyMeadow(false);
+    // kitchen floorboards & muddy path to the right
+    x.fillStyle = '#eab87c'; x.fillRect(60, 915, 865, 165);
+    x.strokeStyle = '#c88e4e'; x.lineWidth = 4;
+    for (let y = 950; y < 1075; y += 38) { x.beginPath(); x.moveTo(60, y); x.lineTo(925, y); x.stroke(); }
+    x.beginPath(); x.moveTo(980, 920); x.bezierCurveTo(1260, 932, 1540, 955, 1920, 960);
+    x.lineTo(1920, 1070); x.bezierCurveTo(1480, 1065, 1180, 1025, 930, 1015); x.closePath();
+    x.fillStyle = '#c99464'; x.fill();
+
+    // cottage back card (true 1:1 world scale)
+    const cot = A.cottage();
+    itemW(cot, 795, 945);
+    // kitchen interior props (sized around the bigger cast)
+    itemW(A.fireplace(), 205, 935);
+    itemW(A.coatPeg(), 335, 675);
+    itemW(A.kitchenTable(), 390, 940);
+    itemW(A.teaPot(), 365, 795);
+    itemW(A.teaCup(), 445, 795);
+    itemW(A.kitchenChair(undefined, true), 530, 948);
+    itemW(A.cupboard(), 785, 938);
+    itemW(A.woolBall(), 735, 1008);
+    // Robin inside near chair + nest
+    itemW(A.robinsNest(), 395, 985);
+    charW(A.drawRobin, A.ROBIN, A.CAST.ROBIN, 395, 980, { sit: 1, mouth: 'sing', head: -.08 });
+    // Willow inside cottage tangled in wool (~34% of frame height)
+    charW(A.drawWillow, A.CHAR, A.CAST.WILLOW, 655, 975, { bonnet: true, hold: 'tangled', eyes: 'wide', brow: 'worried', mouth: 'worried', armL: [1.1, .5], armR: [1.1, .5] });
+
+    // arched front door (~1.25x Buttercup) aligned inside doorway, rain barrel beside tiny low window + daisies
+    itemW(A.cottageDoor(), 914, 934);
+    itemW(A.daisies(), 1255, 952);
+    itemW(A.rainBarrel(), 1408, 948);
+
+    // Buttercup outside bending low to peer through the small low daisy window (~31% frame height upright)
+    itemW(A.basketRolls(), 1765, 1002);
+    charW(A.drawButtercup, A.CHAR, A.CAST.BUTTERCUP, 1565, 1005, { crouch: 1, head: .22, turn: -.55, look: [-.8, .2], eyes: 'wide', armL: [.7, .85], armR: [.7, .85] });
+
+    // muddy boot prints leading off to the right
+    itemW(A.bootPrints(undefined, 'close'), 1125, 1015);
+    itemW(A.bootPrints(undefined, 'medium'), 1355, 1032);
+    itemW(A.bootPrints(undefined, 'far'), 1745, 1050);
+
+    // header pill so title never clashes with roof
+    x.fillStyle = 'rgba(255,250,240,.88)'; x.beginPath(); x.roundRect(28, 16, 1015, 58, 16); x.fill();
+    x.font = '42px "Lilita One"'; x.fillStyle = '#3a2a24'; x.textAlign = 'left';
+    x.fillText("Set A — Grandma's Cottage (1:1 World Proportions)", 46, 58);
+  }
+  else if (sel === 'setB') {
+    const PX = 5300;
+    const itemW = (it, cx, by) => item(it, cx, by, it.h * PX);
+    const charW = (fn, box, C, cx, by, p) => put(charImg(fn, box, p), cx, by, C.hm * PX, box);
+
+    drawSkyMeadow(true);
+    // muddy path arriving from the left → tapering smoothly into the orchard grass
+    x.beginPath(); x.moveTo(0, 885);
+    x.bezierCurveTo(360, 900, 720, 915, 1060, 935);
+    x.quadraticCurveTo(1160, 975, 1060, 1035);
+    x.bezierCurveTo(680, 1035, 300, 1005, 0, 990);
+    x.closePath();
+    x.fillStyle = '#c99464'; x.fill();
+
+    // orchard backdrop hills + fence
+    itemW(A.orchard(), 960, 890);
+    // 3 lush apple trees (~2.2x character height)
+    itemW(A.appleTree(undefined, 1), 320, 920);
+    itemW(A.appleTree(undefined, 3), 860, 895);
+    itemW(A.appleTree(undefined, 5), 1465, 935);
+
+    // Boot prints arriving from left + Buttercup walking in (~30.6% frame height)
+    itemW(A.bootPrints(undefined, 'close'), 165, 980);
+    itemW(A.bootPrints(undefined, 'medium'), 375, 992);
+    itemW(A.bootPrints(undefined, 'far'), 585, 1005);
+    charW(A.drawButtercup, A.CHAR, A.CAST.BUTTERCUP, 780, 1005, { legL: .35, legR: -.3, armR: [2.1, .3], eyes: 'happy', mouth: 'grin', turn: .35 });
+
+    // Kite caught in right tree branches + ladder (~1.6x Postman) + Postman reaching + Grandma steadying (~35% frame height)
+    itemW(A.kite(), 1500, 445);
+    itemW(A.ladder(), 1385, 950);
+    charW(A.drawPostman, A.CHAR, A.CAST.POSTMAN, 1390, 745, { armR: [2.5, .1], armL: [1.4, .5], look: [0, -.7], legL: .3, kneeR: .4, hold: 'kiteString' });
+    charW(A.drawGrandma, A.CHAR, A.CAST.GRANDMA, 1155, 990, { bonnet: false, armL: [2.2, .2], armR: [2.2, .2], brow: 'up', look: [0, -.5], head: -.08 });
+
+    x.font = '44px "Lilita One"'; x.fillStyle = '#3a2a24'; x.textAlign = 'left';
+    x.fillText('Set B — The Orchard (1:1 World Proportions)', 42, 54);
+  }
+};
+window.render(0);
+window.READY = true;
+</script></body></html>

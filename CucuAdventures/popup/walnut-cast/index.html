@@ -1,0 +1,269 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Story 17 — Look Sheets</title><link rel="stylesheet" href="../fonts/fonts.css">
+<style>html,body{margin:0;background:#fbf3df;overflow:hidden}canvas{display:block}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+import * as A from '../walnut/art.js';
+const sel = new URLSearchParams(location.search).get('sheet')
+  || (location.search.includes('res=1.0001') ? 'nell'
+    : location.search.includes('res=1.0002') ? 'millieFrogs'
+    : location.search.includes('res=1.0003') ? 'setA'
+    : location.search.includes('res=1.0004') ? 'setB'
+    : 'cast');
+
+await Promise.all([
+  document.fonts.load('40px "Lilita One"'),
+  document.fonts.load('600 40px Fredoka'),
+  document.fonts.load('700 40px Fredoka'),
+]);
+
+const C = document.getElementById('c'), x = C.getContext('2d');
+const charImg = (fn, p) => { const k = document.createElement('canvas'); k.width = A.CHAR.W; k.height = A.CHAR.H; fn(k.getContext('2d'), p); return k; };
+
+function put(img, cx, by, h, box, label, sub) {
+  const s = h / box.H, w = img.width * s, H = img.height * s;
+  x.drawImage(img, cx - w / 2, by - box.G * s, w, H);
+  if (label) {
+    x.font = '700 21px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center'; x.fillText(label, cx, by + 29);
+  }
+  if (sub) {
+    x.font = '500 15px Fredoka'; x.fillStyle = '#7a5a48'; x.textAlign = 'center'; x.fillText(sub, cx, by + 51);
+  }
+}
+
+function item(it, cx, by, h, label) {
+  const s = h / it.c.height;
+  x.drawImage(it.c, cx - it.c.width * s * it.ax, by - it.c.height * s * it.ay, it.c.width * s, it.c.height * s);
+  if (label) {
+    x.font = '600 18px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center'; x.fillText(label, cx, by + 24);
+  }
+}
+
+function drawBoatWithRiders(cx, by, boatW, boatO, nellP, millieP) {
+  const sc = boatW / .116;
+  const back = A.walnutBoatBack(boatW, boatO);
+  const front = A.walnutBoatFront(boatW, boatO);
+  const bs = (boatW * 5300) / back.c.width;
+  const bh = back.c.height * bs;
+  const hullBottomY = by;
+  // Back shell + mast + red sail
+  x.drawImage(back.c, cx - back.c.width * bs * back.ax, hullBottomY - bh * back.ay, back.c.width * bs, bh);
+  // Nell sitting inside hull (waist up shows above front rim)
+  if (nellP) {
+    const ns = (A.CAST.NELL.hm * sc * 5300) / A.CHAR.H;
+    const nw = A.CHAR.W * ns, nh = A.CHAR.H * ns;
+    const nellImg = charImg(A.drawNell, { pose: 'sit', ...nellP });
+    x.save();
+    x.translate(cx + 42 * sc, hullBottomY + 2 * sc);
+    x.rotate(boatO?.tilt || 0);
+    x.drawImage(nellImg, -nw / 2, -A.CHAR.G * ns, nw, nh);
+    x.restore();
+  }
+  // Millie on mast top or left hull rim
+  if (millieP) {
+    const ms = (A.CAST.MILLIE.hm * sc * 5300) / A.CHAR.H;
+    const mw = A.CHAR.W * ms, mh = A.CHAR.H * ms;
+    const millieImg = charImg(A.drawMillie, millieP);
+    const onMast = millieP._onMast;
+    const ox = millieP._xOff ?? (onMast ? -92 : -118);
+    const oy = millieP._yOff ?? (onMast ? -492 : -16);
+    x.save();
+    x.translate(cx + ox * sc, hullBottomY + oy * sc);
+    x.rotate(boatO?.tilt || 0);
+    x.drawImage(millieImg, -mw / 2, -A.CHAR.G * ms, mw, mh);
+    x.restore();
+  }
+  // Front shell rim covering riders' lower halves
+  x.drawImage(front.c, cx - front.c.width * bs * front.ax, hullBottomY - bh * front.ay, front.c.width * bs, bh);
+}
+
+function frameCard(rx, ry, rw, rh) {
+  x.save();
+  x.fillStyle = 'rgba(70,45,30,.1)'; x.beginPath(); x.roundRect(rx + 6, ry + 8, rw, rh, 20); x.fill();
+  x.fillStyle = '#fffaf0'; x.beginPath(); x.roundRect(rx, ry, rw, rh, 20); x.fill();
+  x.lineWidth = 4; x.strokeStyle = '#d9c2a2'; x.stroke();
+  x.restore();
+}
+
+window.render = () => {
+  x.fillStyle = '#fbf3df'; x.fillRect(0, 0, 1920, 1080);
+
+  if (sel === 'cast') {
+    x.font = '46px "Lilita One"'; x.fillStyle = '#c83e2b'; x.textAlign = 'left';
+    x.fillText('The Girl Who Sailed in a Walnut Shell — Cast & Props', 48, 62);
+
+    const cards = [
+      [A.drawNell, {}, 'Nell', 'Lead · red apron string', 400],
+      [A.drawMillie, { slippers: 4 }, 'Millie', '0.65× Nell · 4 yellow slippers', 400 * .65],
+      [A.drawFatherFrog, { sit: 0 }, 'Father Frog', '1.05× Nell · teal vest', 400 * 1.05],
+      [A.drawFrogletOne, {}, 'Froglet One', '0.55× Nell · leaf crest', 400 * .55],
+      [A.drawFrogletTwo, {}, 'Froglet Two', '0.55× Nell · freckles', 400 * .55],
+    ];
+    cards.forEach(([fn, p, nm, sub, h], i) => {
+      const rx = 44 + i * 298, rw = 282, ry = 88, rh = 465;
+      frameCard(rx, ry, rw, rh);
+      put(charImg(fn, p), rx + rw / 2, ry + 392, h, A.CHAR, nm, sub);
+    });
+    // 6th card: Nell sitting waist-up inside the two-layer Walnut Boat
+    {
+      const rx = 44 + 5 * 298, rw = 340, ry = 88, rh = 465;
+      frameCard(rx, ry, rw, rh);
+      drawBoatWithRiders(rx + rw / 2, ry + 372, .052, { sail: 'full' }, { eyes: 'happy', mouth: 'grin', armR: [1.5, .4] }, null);
+      x.font = '700 21px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center';
+      x.fillText('Nell in Walnut Boat', rx + rw / 2, ry + 420);
+      x.font = '500 15px Fredoka'; x.fillStyle = '#7a5a48';
+      x.fillText('2-layer hull · waist-up rider', rx + rw / 2, ry + 443);
+    }
+
+    // Props showcase (two clean rows)
+    x.font = '700 22px Fredoka'; x.fillStyle = '#8a4a2a'; x.textAlign = 'left';
+    x.fillText('Story Props (cut-out paper pieces):', 48, 592);
+    const row1 = [
+      [A.walnutBoat(.116, { sail: 'full' }), 130, 792, 185, 'walnut boat (full)'],
+      [A.walnutBoat(.116, { sail: 'slack', tilt: .16 }), 325, 792, 185, 'boat (slack + tilt)'],
+      [A.silverSpoon(.054), 500, 775, 74, 'silver spoon'],
+      [A.tablecloth(.034, 'flat'), 645, 780, 102, 'cloth (flat)'],
+      [A.tablecloth(.034, 'wave'), 790, 785, 108, 'cloth (waved)'],
+      [A.tablecloth(.034, 'folded'), 935, 780, 88, 'cloth (folded)'],
+      [A.nellShoe(.024), 1080, 780, 86, "Nell's shoe"],
+      [A.yellowSlippers(.032), 1235, 780, 90, 'yellow slippers'],
+      [A.greenStone(.024), 1390, 780, 84, 'green stone'],
+      [A.dandelion(.120), 1550, 795, 175, 'dandelion'],
+      [A.flowerpotWaterfall(.082, .25), 1750, 795, 165, 'pot + waterfall'],
+    ];
+    const row2 = [
+      [A.tallGrass(.170, .115, 1), 165, 1020, 140, 'tall wet grass'],
+      [A.waterRoot(.074), 400, 1018, 115, 'root in water'],
+      [A.waterSurface(.38, .09, .2), 700, 1015, 92, 'water surface'],
+      [A.waveCrest(.18, 1), 1040, 1020, 130, 'wave crest'],
+      [A.rippleRings(.085, .25), 1275, 1012, 76, 'ripple rings'],
+      [A.daisies(.034), 1460, 1018, 95, 'daisies'],
+      [A.gardenGate(.115), 1690, 1022, 145, 'garden gate'],
+    ];
+    for (const r of [...row1, ...row2]) item(...r);
+  }
+  else if (sel === 'nell') {
+    x.font = '46px "Lilita One"'; x.fillStyle = '#c83e2b'; x.textAlign = 'left';
+    x.fillText('Nell — Rigged Poses (V2 Match + Red Apron String)', 48, 62);
+    const P = [
+      [{ pose: 'stand', shoes: 'both' }, 'Stand (Both Shoes)', 'red string straight'],
+      [{ pose: 'stand', shoes: 'noLeft' }, 'Left Shoe Missing', 'one sock foot'],
+      ['BOAT', 'Sit in Boat', 'waist up inside hull'],
+      [{ pose: 'paddleL', shoes: 'noLeft' }, 'Paddle Left', 'one hand in water'],
+      [{ pose: 'paddleR', shoes: 'noLeft' }, 'Paddle Right', 'alternate stroke'],
+      [{ pose: 'haul', shoes: 'noLeft' }, 'Haul on Sail', 'both hands pull'],
+      [{ pose: 'waveWobbly', shoes: 'noLeft' }, 'Stand Up Waving', 'wobbly balance'],
+      [{ pose: 'lookBack', shoes: 'noLeft' }, 'Look Over Shoulder', 'head turn back'],
+      [{ pose: 'leanLeft', shoes: 'noLeft' }, 'Lean Left', 'boat balance'],
+      [{ pose: 'pushDown', shoes: 'noLeft' }, 'Push Down', 'both hands low'],
+      [{ pose: 'point', shoes: 'noLeft' }, 'Point', 'arm extended'],
+      [{ pose: 'surprised', shoes: 'both' }, 'Surprised (React)', 'wide eyes + brow up'],
+    ];
+    P.forEach(([p, lbl, sub], i) => {
+      const col = i % 6, row = (i / 6) | 0;
+      const rx = 44 + col * 308, ry = 88 + row * 480, rw = 290, rh = 456;
+      frameCard(rx, ry, rw, rh);
+      if (p === 'BOAT') {
+        drawBoatWithRiders(rx + rw / 2, ry + 362, .048, { sail: 'full' }, { eyes: 'happy', mouth: 'smile' }, null);
+        x.font = '700 21px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center'; x.fillText(lbl, rx + rw / 2, ry + 392);
+        x.font = '500 15px Fredoka'; x.fillStyle = '#7a5a48'; x.fillText(sub, rx + rw / 2, ry + 415);
+      } else {
+        put(charImg(A.drawNell, p), rx + rw / 2, ry + 372, 375, A.CHAR, lbl, sub);
+      }
+    });
+  }
+  else if (sel === 'millieFrogs') {
+    x.font = '46px "Lilita One"'; x.fillStyle = '#3d7c3e'; x.textAlign = 'left';
+    x.fillText('Millie & Frogs — Rigged Poses', 48, 62);
+    const M = [
+      [{ pose: 'stand', slippers: 4 }, 'Stand (4 Slippers)', '6 thin limbs'],
+      [{ pose: 'waveCloth', slippers: 4 }, 'Wave Tablecloth', 'overhead cloth'],
+      [{ pose: 'point', slippers: 2 }, 'Point (2 Slippers)', 'to apron string'],
+      [{ pose: 'step', slippers: 2 }, 'Step', 'walking into boat'],
+      [{ pose: 'foldCloth', slippers: 2 }, 'Fold Tablecloth', 'neatly folded'],
+      [{ pose: 'climbMast', slippers: 0 }, 'Climb Mast Top', '0 slippers · gripping'],
+      [{ pose: 'leanRight', slippers: 2 }, 'Lean Right / Sit', 'balance pose'],
+    ];
+    M.forEach(([p, lbl, sub], i) => {
+      const rx = 44 + i * 263, ry = 88, rw = 247, rh = 455;
+      frameCard(rx, ry, rw, rh);
+      put(charImg(A.drawMillie, p), rx + rw / 2, ry + 375, 345, A.CHAR, lbl, sub);
+    });
+    const F = [
+      [A.drawFatherFrog, { pose: 'sit', hold: 'spoon' }, 'Sit + Spoon', 'across knees', 355],
+      [A.drawFatherFrog, { pose: 'listenLeft' }, 'Turn Head', 'listening L/R', 355],
+      [A.drawFatherFrog, { pose: 'hopCrouch' }, 'Hop: Crouch', 'frame 1 of 3', 355],
+      [A.drawFatherFrog, { pose: 'hopAir' }, 'Hop: Mid-Air', 'frame 2 of 3', 355],
+      [A.drawFatherFrog, { pose: 'hopLand' }, 'Hop: Land', 'frame 3 of 3', 355],
+      [A.drawFrogletOne, { pose: 'call' }, 'Froglet 1: Call', 'leaf · yellow eyes', 270],
+      [A.drawFrogletOne, { pose: 'holdShoe' }, 'Froglet 1: Shoe', "holds Nell's shoe", 270],
+      [A.drawFrogletTwo, { pose: 'blink' }, 'Froglet 2: Blink', 'freckles · blink', 270],
+      [A.drawFrogletTwo, { pose: 'holdSlippers' }, 'Froglet 2: Slippers', 'yellow slippers', 270],
+    ];
+    F.forEach(([fn, p, lbl, sub, h], i) => {
+      const rx = 44 + i * 204, ry = 568, rw = 192, rh = 465;
+      frameCard(rx, ry, rw, rh);
+      put(charImg(fn, p), rx + rw / 2, ry + 382, h, A.CHAR, lbl, sub);
+    });
+  }
+  else if (sel === 'setA') {
+    const PX = 5300;
+    const itemW = (it, cx, by) => item(it, cx, by, it.h * PX);
+
+    A.walnutSky(x, 1920, 740, false);
+    x.save(); x.translate(0, 700);
+    A.pondDollhouseGround(x, 1920, 380, xm => (xm / .44 + .5) * 1920, zm => zm / .30 * 380);
+    x.restore();
+
+    // Dollhouse (cut-away 2 floors, crooked roof, doorstep) cleanly inside left side + flowerpot catching doorstep waterfall
+    itemW(A.dollhouse(), 465, 910);
+    itemW(A.flowerpotWaterfall(.060, .25), 885, 952);
+    itemW(A.daisies(.032), 185, 972);
+    itemW(A.daisies(.032), 1465, 900);
+    // Garden gate cleanly inside right edge
+    itemW(A.gardenGate(.105), 1715, 895);
+
+    // Floating silver spoon + walnut boat on the water sheet in the middle third (Nell + Millie ~30-35% height)
+    itemW(A.silverSpoon(.048), 1475, 982);
+    itemW(A.rippleRings(.085, .25), 1175, 1005);
+    drawBoatWithRiders(1175, 986, .118, { sail: 'full', tilt: -.04 }, { pose: 'paddleR', shoes: 'noLeft', eyes: 'happy' }, { pose: 'waveCloth', slippers: 2, _xOff: -135, _yOff: -24, armR: [2.75, -.2], armL: [1.6, .2] });
+
+    x.fillStyle = 'rgba(255,250,240,.9)'; x.beginPath(); x.roundRect(28, 16, 1020, 58, 16); x.fill();
+    x.font = '40px "Lilita One"'; x.fillStyle = '#3a2a24'; x.textAlign = 'left';
+    x.fillText('Set A — Garden Pond + Cut-Away Dollhouse (1:1 World)', 46, 58);
+  }
+  else if (sel === 'setB') {
+    const PX = 5300;
+    const itemW = (it, cx, by) => item(it, cx, by, it.h * PX);
+    const charW = (fn, cx, by, hm, p) => put(charImg(fn, p), cx, by, hm * PX, A.CHAR);
+
+    A.walnutSky(x, 1920, 720, true);
+    x.save(); x.translate(0, 680);
+    A.tallGrassGround(x, 1920, 400, xm => (xm / .44 + .5) * 1920, zm => zm / .30 * 400);
+    x.restore();
+
+    // Stone garden wall across the back + Father Frog sitting ON TOP of the wall listening
+    itemW(A.gardenWall(.35, .086), 960, 815);
+    charW(A.drawFatherFrog, 355, 392, A.CAST.FATHER_FROG.hm, { pose: 'listenRight', talk: .3 });
+
+    // Dandelion + Froglets on right side behind/beside the tall grass screen (separated from Father Frog!)
+    itemW(A.dandelion(.118), 1560, 880);
+    charW(A.drawFrogletOne, 1485, 865, A.CAST.FROGLET_ONE.hm, { pose: 'call', blink: 0 });
+    charW(A.drawFrogletTwo, 1645, 875, A.CAST.FROGLET_TWO.hm, { pose: 'cling', blink: 0 });
+
+    // Screen of tall wet grass stems in middle layer separating Father Frog (left) and Froglets (right)
+    itemW(A.tallGrass(.165, .108, 2), 905, 895);
+    itemW(A.tallGrass(.140, .098, 5), 1165, 905);
+    itemW(A.daisies(.032), 215, 868);
+
+    // Flood water at the front with root + walnut boat with Nell + Millie climbing mast top (~30-35% height)
+    itemW(A.waterRoot(.072), 360, 1020);
+    itemW(A.rippleRings(.085, .5), 760, 1012);
+    drawBoatWithRiders(760, 995, .118, { sail: 'full', tilt: .05 }, { pose: 'sit', eyes: 'wide', brow: 'up', armR: [2.2, .3] }, { pose: 'climbMast', slippers: 0, _onMast: true });
+
+    x.fillStyle = 'rgba(255,250,240,.9)'; x.beginPath(); x.roundRect(28, 16, 1020, 58, 16); x.fill();
+    x.font = '40px "Lilita One"'; x.fillStyle = '#3a2a24'; x.textAlign = 'left';
+    x.fillText('Set B — Tall Grass + Garden Wall (1:1 World)', 46, 58);
+  }
+};
+window.render(0);
+window.READY = true;
+</script></body></html>
