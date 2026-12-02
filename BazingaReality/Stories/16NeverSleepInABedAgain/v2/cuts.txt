@@ -1,0 +1,12 @@
+# New script (2026-12-02): 5,151 words, no length cuts. Fact fixes only (minimal wording), listed for the user.
+F1:only kings slept three feet off the ground on mounds of cushioning|only the wealthy slept on mounds of soft cushioning   # "only kings" unsourced; script itself says Egyptians/Romans had raised frames
+F5:a 50-million-year-old survival protocol|an ancient survival protocol            # no source for 50 million years
+F32:the exact window where ninety percent of people quit|the exact window where many people quit   # invented statistic
+F44:wove grass sleeping pallets over ash|laid grass bedding over ash              # Wadley 2020: grass layers, not woven
+F58:driving poorer sleep quality|alongside poorer sleep quality                   # Cary 2021 = association only
+F61:Yet wild primates and ground-sleeping humans suffer|Yet, Tetley reported, wild primates and ground-sleeping humans suffer   # Tetley's observation, not a trial
+F71:it seals sixty to seventy percent of your skin in an airless hug|it seals your back, hips, and legs in an airless hug   # 60-70 % unsourced
+F80:led by Gandhi Yetish, Jerome Siegel, and David Samson|led by Gandhi Yetish and Jerome Siegel   # Samson not on Yetish 2015
+F81:the Hadza and San didn't even have|the San and Tsimane didn't even have      # Yetish 2015
+F111:nearly two hundred floor-to-standing transfers|about ninety floor-to-standing transfers   # one rise per morning x ~90 days
+F128:sheds half a pint to a full pint of warm vapor|sheds up to about a pint of warm vapor   # hedge
