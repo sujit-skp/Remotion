@@ -155,6 +155,11 @@ for e in ev['ev']:
         put(t, verb(st(x), .55 if e.get('echo') else .15), 19 if e.get('echo') else 13, 'stamp-echo' if e.get('echo') else 'stamp')
     elif ty == 'knock': put(t, verb(st(seq([(0, tap(1400)), (.16, tap(1400)), (.5, tap(1250) * .7), (.66, tap(1250) * .7)])), .5), 18, 'knock')
     elif ty == 'jingle': put(t, verb(st(seq([(k * .07, bell([3520, 4186, 3951, 4699][k], .35, .7)) for k in range(4)])), .35), CHIME, 'jingle')
+    elif ty == 'drum':
+        # Story 18: parade drum (two soft tom beats); far=True = distant (darker, quieter, more room)
+        tq = tt(.6); x = np.sin(2 * np.pi * np.cumsum(110 * np.exp(-tq * 3) + 70) / SR) * ex(tq, .002, .16) + lp(noise(len(tq)), 900) * ex(tq, .001, .03) * .5
+        x = seq([(0, x), (.32, x * .8)]); put(t, verb(st(lp(x, 500) if e.get('far') else x), .5 if e.get('far') else .2), 22 if e.get('far') else 15, 'drum-far' if e.get('far') else 'drum')
+    elif ty == 'ding': put(t, libn(rot(['ding-synth', 'ding-synth1', 'ding-synth2'])), CHIME, 'ding')
     elif ty == 'musicbox':
         # Story 14: the clockwork lullaby. Notes of a small original tune, tempo moving from bpm0 to bpm1 across d seconds
         d = e['d']; b0, b1 = e.get('bpm0', 120), e.get('bpm1', 120); mel = [67, 71, 74, 71, 72, 69, 71, 67, 69, 71, 72, 74, 71, 69, 67, 62]

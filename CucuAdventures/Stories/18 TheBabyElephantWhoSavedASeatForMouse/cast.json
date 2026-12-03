@@ -1,0 +1,54 @@
+{
+  "lang": "en-US",
+  "gaps": {
+    "line": 0.32,
+    "sameSpeaker": 0.22,
+    "section": 1.1,
+    "lead": 0.3,
+    "tail": 2.4
+  },
+  "voices": {
+    "NARRATOR": {
+      "voice": "en-US-Andrew:DragonHDLatestNeural",
+      "pitch": 0,
+      "rate": 0,
+      "styleMap": {
+        "sad": "friendly"
+      }
+    },
+    "ADA": {
+      "voice": "en-US-AnaNeural",
+      "pitch": 2,
+      "rate": 0,
+      "styleMap": {
+        "sad": "friendly"
+      }
+    },
+    "MOUSE": {
+      "voice": "en-GB-Sonia:DragonHDLatestNeural",
+      "pitch": 4,
+      "rate": 0,
+      "styleMap": {
+        "sad": "friendly"
+      }
+    },
+    "GIRAFFE": {
+      "voice": "en-US-Brian:DragonHDLatestNeural",
+      "pitch": -10,
+      "rate": 0,
+      "styleMap": {
+        "sad": "friendly"
+      }
+    },
+    "HEDGEHOG": {
+      "voice": "en-US-JasonNeural",
+      "styles": true,
+      "style": "friendly",
+      "pitch": 10,
+      "rate": 0,
+      "styleMap": {
+        "sad": "friendly"
+      }
+    }
+  }
+}

@@ -1,0 +1,403 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Story 18 — Look Sheets</title><link rel="stylesheet" href="../fonts/fonts.css">
+<style>html,body{margin:0;background:#fbf3df;overflow:hidden}canvas{display:block}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+import * as A from '../seat/art.js';
+const sel = new URLSearchParams(location.search).get('sheet')
+  || (location.search.includes('res=1.0001') ? 'ada'
+    : location.search.includes('res=1.0002') ? 'others'
+    : location.search.includes('res=1.0003') ? 'lanterns'
+    : location.search.includes('res=1.0004') ? 'setA'
+    : location.search.includes('res=1.0005') ? 'setB'
+    : 'cast');
+
+await Promise.all([
+  document.fonts.load('40px "Lilita One"'),
+  document.fonts.load('600 40px Fredoka'),
+  document.fonts.load('700 40px Fredoka'),
+]);
+
+const C = document.getElementById('c'), x = C.getContext('2d');
+const charImg = (fn, p) => { const k = document.createElement('canvas'); k.width = A.CHAR.W; k.height = A.CHAR.H; fn(k.getContext('2d'), p); return k; };
+
+function put(img, cx, by, h, box, label, sub) {
+  const s = h / box.H, w = img.width * s, H = img.height * s;
+  x.drawImage(img, cx - w / 2, by - box.G * s, w, H);
+  if (label) {
+    x.font = '700 20px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center'; x.fillText(label, cx, by + 28);
+  }
+  if (sub) {
+    x.font = '500 14px Fredoka'; x.fillStyle = '#7a5a48'; x.textAlign = 'center'; x.fillText(sub, cx, by + 48);
+  }
+}
+
+function item(it, cx, by, h, label) {
+  const s = h / it.c.height;
+  x.drawImage(it.c, cx - it.c.width * s * it.ax, by - it.c.height * s * it.ay, it.c.width * s, it.c.height * s);
+  if (label) {
+    x.font = '600 16px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center'; x.fillText(label, cx, by + 22);
+  }
+}
+
+function frameCard(rx, ry, rw, rh) {
+  x.save();
+  x.fillStyle = 'rgba(70,45,30,.10)'; x.beginPath(); x.roundRect(rx + 6, ry + 8, rw, rh, 18); x.fill();
+  x.fillStyle = '#fffaf0'; x.beginPath(); x.roundRect(rx, ry, rw, rh, 18); x.fill();
+  x.lineWidth = 4; x.strokeStyle = '#d9c2a2'; x.stroke();
+  x.restore();
+}
+
+function drawAdaInChair(cx, by, chairH, adaP) {
+  const ch = A.adaChair(.092);
+  item(ch, cx, by, chairH);
+  const adaH = chairH * .94;
+  put(charImg(A.drawAda, { pose: 'sit', ...adaP }), cx, by - chairH * .18, adaH, A.CHAR);
+}
+
+function drawMouseOnStool(cx, by, stoolH, mouseP, stoolO) {
+  const st = A.tinyStool(.034, stoolO);
+  item(st, cx, by, stoolH);
+  const mh = stoolH * (A.CAST.MOUSE.hm / st.h);
+  put(charImg(A.drawMouse, mouseP), cx, by - stoolH * .60, mh, A.CHAR);
+}
+
+function drawLanternGlow(cx, cy, r, col = '#ffbe38') {
+  const halo = A.lanternHalo(.16, col);
+  const hs = (r * 2) / halo.c.height;
+  x.drawImage(halo.c, cx - halo.c.width * hs * .5, cy - halo.c.height * hs * .5, halo.c.width * hs, halo.c.height * hs);
+}
+
+function drawLightPool(cx, by, w, col = '#ffd248') {
+  const pool = A.lanternLightPool(.16, col);
+  const ps = w / pool.c.width;
+  x.drawImage(pool.c, cx - w * .5, by - pool.c.height * ps * .5, w, pool.c.height * ps);
+}
+
+window.render = () => {
+  x.fillStyle = '#fbf3df'; x.fillRect(0, 0, 1920, 1080);
+
+  if (sel === 'cast') {
+    x.font = '44px "Lilita One"'; x.fillStyle = '#c83e2b'; x.textAlign = 'left';
+    x.fillText('The Baby Elephant Who Saved a Seat for Mouse — Cast & Props (True Height Ratios)', 42, 58);
+
+    // Base card height for Ada (1.0x) = 295 px so Giraffe (1.60x) fits cleanly on same scale!
+    const B = 295, sc = r => B * (r / A.CAST.ADA.hm);
+    const cards = [
+      [A.drawAda,            {}, 'Ada (1.00×)',          'Baby elephant · red bow',      sc(A.CAST.ADA.hm), 300],
+      [A.drawGiraffe,        {}, 'Giraffe (1.60×)',      'Long neck · chunky bottom',    sc(A.CAST.GIRAFFE.hm), 210],
+      [A.drawToad,           {}, 'Toad (0.55×)',         'Teal coat · brown button',     sc(A.CAST.TOAD.hm), 180],
+      [A.drawOwl,            {}, 'Owl (0.55×)',          'Feathered · cushion',          sc(A.CAST.OWL.hm), 175],
+      [A.drawMouse,          {}, 'Mouse (0.38×)',        'Apron + red-trimmed pocket',   sc(A.CAST.MOUSE.hm), 200],
+      [A.drawHedgehog,       {}, 'Hedgehog (0.36×)',     'Young boy · spiky quills',     sc(A.CAST.HEDGEHOG.hm), 175],
+      ['DUCKS',              {}, 'Ducklings ×2 (0.30×)', 'Plain + tiny blue cap',        sc(A.CAST.DUCKLING.hm), 190],
+      [A.drawFrog,           {}, 'Frog (0.18×)',         'Teacup-sized · bright green',  sc(A.CAST.FROG.hm), 175],
+      [A.drawLanternBearer,  { variant: 0 }, 'Bearer (0.30×)', 'Brown mouse · red scarf', sc(A.CAST.LANTERN_BEARER.hm), 170],
+    ];
+    let curX = 26;
+    cards.forEach(([fn, p, nm, sub, h, rw]) => {
+      const rx = curX, ry = 82, rh = 445, by = ry + 372;
+      curX += rw + 10;
+      frameCard(rx, ry, rw, rh);
+      // subtle 1.0x Ada eye-level / height reference line across all cards
+      x.save(); x.strokeStyle = 'rgba(190,150,110,.25)'; x.setLineDash([6, 6]); x.lineWidth = 2;
+      x.beginPath(); x.moveTo(rx + 12, by - B * (650 / 1080)); x.lineTo(rx + rw - 12, by - B * (650 / 1080)); x.stroke();
+      x.restore();
+      if (fn === 'DUCKS') {
+        put(charImg(A.drawDuckling, { variant: 0 }), rx + rw * .32, by, h, A.CHAR);
+        put(charImg(A.drawDuckling, { variant: 1 }), rx + rw * .70, by, h, A.CHAR);
+        x.font = '700 19px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center'; x.fillText(nm, rx + rw / 2, by + 28);
+        x.font = '500 13px Fredoka'; x.fillStyle = '#7a5a48'; x.fillText(sub, rx + rw / 2, by + 48);
+      } else {
+        put(charImg(fn, p), rx + rw / 2, by, h, A.CHAR, nm, sub);
+      }
+    });
+
+    // Story Props Showcase (2 crisp rows)
+    x.font = '700 22px Fredoka'; x.fillStyle = '#8a4a2a'; x.textAlign = 'left';
+    x.fillText('Story Props (cut-out paper pieces):', 42, 566);
+
+    const row1 = [
+      [A.adaChair(.092), 145, 765, 175, "Ada's armchair"],
+      [A.tinyStool(.034, { ribbon: false, daisy: false }), 335, 760, 86, 'tiny stool (plain)'],
+      [A.tinyStool(.034, { ribbon: true, daisy: true }), 505, 760, 96, 'stool + ribbon + daisy'],
+      [A.yellowRibbonLine(.22, .045, { sag: .45 }), 740, 725, 72, 'long yellow ribbon'],
+      [A.foldingSeat(.052), 960, 760, 92, 'folding seat'],
+      [A.picnicBasket(.044), 1140, 760, 96, 'picnic basket'],
+      [A.roundCushion(.046), 1330, 755, 88, 'round cushion'],
+      [A.paperBag(.038, { steam: .4, open: false }), 1515, 764, 128, 'cinnamon paper bag'],
+      [A.paperBag(.038, { steam: .7, open: true }), 1715, 764, 128, 'open bag + stars'],
+    ];
+    const row2 = [
+      [A.cinnamonStars(.034), 190, 1005, 88, 'cinnamon stars'],
+      [A.raisinBun(.030), 425, 1005, 86, 'raisin bun (button-like)'],
+      [A.adaTeacup(.044), 680, 1005, 104, "Ada's teacup"],
+      [A.smallBell(.024, { ring: true }), 915, 1002, 86, 'small bell'],
+      [A.lanternPetal(.022), 1150, 1002, 68, 'yellow lantern petal'],
+      [A.festivalDrum(.052), 1400, 1005, 118, 'festival drum'],
+      [A.flowerTub(.044), 1665, 1008, 120, 'flower tub'],
+    ];
+    for (const r of [...row1, ...row2]) item(...r);
+  }
+  else if (sel === 'ada') {
+    x.font = '46px "Lilita One"'; x.fillStyle = '#c83e2b'; x.textAlign = 'left';
+    x.fillText('Ada (Baby Elephant) — Rigged Poses (Height = 1.0 Reference)', 44, 62);
+    const P = [
+      [{ pose: 'stand' }, 'Stand (Rest)', 'trunk curled · red bow'],
+      ['CHAIR', 'Sit in Enormous Chair', 'upright in plush armchair'],
+      [{ pose: 'bendDown' }, 'Bend Down Low', "head down at Mouse's level"],
+      [{ pose: 'lieDown' }, 'Lie Down Flat', 'chin resting on ground'],
+      [{ pose: 'flapEars' }, 'Flap Ears + Wave', 'earsFlap: 1 · happy'],
+      [{ pose: 'liftStool', ribbon: true, daisy: true }, 'Trunk Lifts Stool', "trunk: 'reach' · hold: 'stool'"],
+      [{ pose: 'surprised' }, 'Surprised (React)', 'wide eyes · brow up · mouth o'],
+      [{ pose: 'wave', talk: .7 }, 'Wave Trunk + Talk', "trunk: 'wave' · lip-sync"],
+    ];
+    P.forEach(([p, lbl, sub], i) => {
+      const col = i % 4, row = (i / 4) | 0;
+      const rx = 44 + col * 464, ry = 88 + row * 484, rw = 440, rh = 464;
+      frameCard(rx, ry, rw, rh);
+      if (p === 'CHAIR') {
+        drawAdaInChair(rx + rw / 2, ry + 382, 375, { mouth: 'smile' });
+        x.font = '700 20px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center'; x.fillText(lbl, rx + rw / 2, ry + 410);
+        x.font = '500 14px Fredoka'; x.fillStyle = '#7a5a48'; x.fillText(sub, rx + rw / 2, ry + 432);
+      } else {
+        put(charImg(A.drawAda, p), rx + rw / 2, ry + 372, 375, A.CHAR, lbl, sub);
+      }
+    });
+  }
+  else if (sel === 'others') {
+    x.font = '42px "Lilita One"'; x.fillStyle = '#3d7c3e'; x.textAlign = 'left';
+    x.fillText('Mouse, Toad, Owl, Hedgehog, Ducklings, Frog & Lantern-Bearers — Poses', 42, 56);
+
+    const r1 = [
+      [A.drawMouse, { pose: 'walkBag' }, 'Mouse: Walk + Bag', 'carries cinnamon bag', 245],
+      [A.drawMouse, { pose: 'tiptoe' }, 'Mouse: Tiptoe', 'stretching up high', 245],
+      ['STOOL', { pose: 'sit' }, 'Mouse: Sit on Stool', 'with yellow ribbon', 245],
+      [A.drawMouse, { pose: 'call' }, 'Mouse: Call Out', 'hands cupped at mouth', 245],
+      [A.drawMouse, { pose: 'offerDaisy' }, 'Mouse: Offer Daisy', 'holds daisy out', 245],
+      [A.drawMouse, { pose: 'openBag' }, 'Mouse: Open Bag', 'cinnamon stars inside', 245],
+      [A.drawHedgehog, { pose: 'shuffle' }, 'Hedgehog: Shuffle', 'young boy · lookUp/talk', 245],
+    ];
+    r1.forEach(([fn, p, lbl, sub, h], i) => {
+      const rx = 40 + i * 264, ry = 76, rw = 250, rh = 316, by = ry + 252;
+      frameCard(rx, ry, rw, rh);
+      if (fn === 'STOOL') {
+        drawMouseOnStool(rx + rw / 2, by, 145, p, { ribbon: true, daisy: true });
+        x.font = '700 18px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center'; x.fillText(lbl, rx + rw / 2, by + 26);
+        x.font = '500 13px Fredoka'; x.fillStyle = '#7a5a48'; x.fillText(sub, rx + rw / 2, by + 45);
+      } else {
+        put(charImg(fn, p), rx + rw / 2, by, h, A.CHAR, lbl, sub);
+      }
+    });
+
+    const r2 = [
+      [A.drawToad, { pose: 'sitBasket' }, 'Toad: Sit + Basket', 'teal coat · brown button', 250],
+      [A.drawToad, { pose: 'moveBasket' }, 'Toad: Move Basket', 'clears seat space', 250],
+      [A.drawToad, { pose: 'catchBag' }, 'Toad: Catch Bag', 'arms stretched wide', 250],
+      [A.drawOwl, { pose: 'cushionHead' }, 'Owl: Cushion Head', 'balanced on top', 240],
+      [A.drawOwl, { pose: 'cushionBack' }, 'Owl: Cushion Back', 'slid behind back', 240],
+      [A.drawDuckling, { pose: 'march', variant: 0 }, 'Duckling 1: March', 'plain yellow', 240],
+      [A.drawDuckling, { pose: 'march', variant: 1 }, 'Duckling 2: March', 'tiny blue cap', 240],
+    ];
+    r2.forEach(([fn, p, lbl, sub, h], i) => {
+      const rx = 40 + i * 264, ry = 406, rw = 250, rh = 316, by = ry + 252;
+      frameCard(rx, ry, rw, rh);
+      put(charImg(fn, p), rx + rw / 2, by, h, A.CHAR, lbl, sub);
+    });
+
+    const r3 = [
+      [A.drawFrog, { pose: 'sit' }, 'Frog: Sit', 'tiny bright green', 235],
+      [A.drawFrog, { pose: 'bounceCrouch' }, 'Bounce: Crouch', '1 of 3', 235],
+      [A.drawFrog, { pose: 'bounceAir' }, 'Bounce: Mid-Air', '2 of 3', 235],
+      [A.drawFrog, { pose: 'bounceLand' }, 'Bounce: Land', '3 of 3', 235],
+      [A.drawFrog, { pose: 'holdDaisy' }, 'Frog: Hold Daisy', 'happy grin', 235],
+    ];
+    r3.forEach(([fn, p, lbl, sub, h], i) => {
+      const rx = 40 + i * 224, ry = 736, rw = 210, rh = 316, by = ry + 252;
+      frameCard(rx, ry, rw, rh);
+      put(charImg(fn, p), rx + rw / 2, by, h, A.CHAR, lbl, sub);
+    });
+
+    // Wide card for row of Lantern-Bearer Mice
+    {
+      const rx = 1160, ry = 736, rw = 720, rh = 316, by = ry + 252;
+      frameCard(rx, ry, rw, rh);
+      const specs = [
+        { variant: 0, walk: 0.1, holdPole: true },
+        { variant: 1, walk: 0.4, holdPole: true },
+        { variant: 2, walk: 0.7, scratchNose: true },
+        { variant: 3, walk: 0.0, stretchUp: true },
+      ];
+      specs.forEach((sp, j) => {
+        put(charImg(A.drawLanternBearer, sp), rx + 100 + j * 172, by, 235, A.CHAR);
+      });
+      x.font = '700 18px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center';
+      x.fillText('Lantern-Bearer Mice (Variants 0–3: Hold Pole · Walk · Scratch Nose · Stretch Up)', rx + rw / 2, by + 26);
+      x.font = '500 13px Fredoka'; x.fillStyle = '#7a5a48';
+      x.fillText('Single reusable function drawLanternBearer(x, { walk, holdPole, variant, scratchNose, stretchUp })', rx + rw / 2, by + 45);
+    }
+  }
+  else if (sel === 'lanterns') {
+    x.font = '44px "Lilita One"'; x.fillStyle = '#b43e22'; x.textAlign = 'left';
+    x.fillText('Glowing Paper Lanterns, 12 Bearers & 5 Circular Peek Views', 42, 58);
+
+    // Top-left card: Fish Lantern (glowing with halo + pool)
+    {
+      const rx = 42, ry = 82, rw = 360, rh = 475;
+      frameCard(rx, ry, rw, rh);
+      x.fillStyle = '#362b58'; x.beginPath(); x.roundRect(rx + 14, ry + 14, rw - 28, rh - 82, 12); x.fill();
+      drawLightPool(rx + rw / 2, ry + 375, 250, '#ffae38');
+      drawLanternGlow(rx + rw / 2, ry + 210, 175, '#ffbe38');
+      item(A.fishLantern(.105), rx + rw / 2, ry + 382, 260);
+      x.font = '700 20px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center';
+      x.fillText('Fish Lantern', rx + rw / 2, ry + 422);
+      x.font = '500 14px Fredoka'; x.fillStyle = '#7a5a48';
+      x.fillText('Red tail · visible scales · strong glow', rx + rw / 2, ry + 444);
+    }
+
+    // Top-middle card: Yellow Stripe / Green Spot / Red Wheel Lanterns
+    {
+      const rx = 422, ry = 82, rw = 440, rh = 475;
+      frameCard(rx, ry, rw, rh);
+      x.fillStyle = '#362b58'; x.beginPath(); x.roundRect(rx + 14, ry + 14, rw - 28, rh - 82, 12); x.fill();
+      drawLightPool(rx + rw / 2, ry + 375, 310, '#ff7248');
+      drawLanternGlow(rx + 115, ry + 225, 105, '#ffe048');
+      drawLanternGlow(rx + 220, ry + 205, 105, '#58e868');
+      drawLanternGlow(rx + 325, ry + 225, 110, '#ff5040');
+      item(A.paradeLantern(.092, { kind: 'stripe' }), rx + 115, ry + 375, 205);
+      item(A.paradeLantern(.092, { kind: 'spot' }), rx + 220, ry + 375, 205);
+      item(A.paradeLantern(.092, { kind: 'combo' }), rx + 325, ry + 375, 215);
+      x.font = '700 20px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center';
+      x.fillText('Stripe · Spot · Red Wheel Lanterns', rx + rw / 2, ry + 422);
+      x.font = '500 14px Fredoka'; x.fillStyle = '#7a5a48';
+      x.fillText('Yellow stripe · green spot · red paper wheel', rx + rw / 2, ry + 444);
+    }
+
+    // Top-right card: Enormous Blue Elephant Lantern (ears open like fans + chin bell + 12 bearer mice!)
+    {
+      const rx = 882, ry = 82, rw = 996, rh = 475;
+      frameCard(rx, ry, rw, rh);
+      x.fillStyle = '#2d2852'; x.beginPath(); x.roundRect(rx + 14, ry + 14, rw - 28, rh - 82, 12); x.fill();
+      drawLightPool(rx + rw * .56, ry + 392, 620, '#62caff');
+      drawLanternGlow(rx + rw * .56, ry + 185, 220, '#68ccff');
+      // 12 bearer mice walking in a row underneath holding the 12 thin poles
+      for (let i = 0; i < 12; i++) {
+        const mx = rx + 372 + i * 33;
+        const p = { variant: i % 4, walk: (i * .25) % 1, holdPole: true, scratchNose: i === 5, stretchUp: i === 11 };
+        put(charImg(A.drawLanternBearer, p), mx, ry + 394, 126, A.CHAR);
+      }
+      // Enormous blue paper elephant lantern floating above them (ears open like fans!)
+      item(A.elephantLantern(.24, { earsOpen: 1, poles: true }), rx + rw * .56, ry + 335, 315);
+      // Small inset on top-left showing ears closed (earsOpen: 0)
+      item(A.elephantLantern(.24, { earsOpen: 0, poles: false }), rx + 115, ry + 165, 118);
+      x.font = '600 13px Fredoka'; x.fillStyle = '#fff5d6'; x.textAlign = 'center';
+      x.fillText('earsOpen: 0', rx + 115, ry + 195);
+      x.font = '700 20px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center';
+      x.fillText('Blue-Paper Elephant Lantern (Fan Ears + Chin Bell) + 12 Bearer Mice', rx + rw / 2, ry + 422);
+      x.font = '500 14px Fredoka'; x.fillStyle = '#7a5a48';
+      x.fillText('Separate lantern + bearer pieces so the 12 mice walk beneath it · earsOpen 0–1 · mouse #12 stretches to ring bell', rx + rw / 2, ry + 444);
+    }
+
+    // Bottom Row: 5 Round Peek Views
+    x.font = '700 22px Fredoka'; x.fillStyle = '#8a4a2a'; x.textAlign = 'left';
+    x.fillText('Mouse\'s Peek Views ("what Mouse sees" round inserts):', 42, 594);
+
+    const peeks = [
+      ['button',  {}, "1. Toad's Coat Button", 'big round brown button'],
+      ['cushion', {}, "2. Owl's Cushion", 'cushion corner blocking view'],
+      ['bottom',  {}, "3. Giraffe's Bottom", 'enormous spotted bottom'],
+      ['gap',     { which: 'all' }, '4. Gap Between Toad & Owl', 'yellow stripe · green spot · red wheel'],
+      ['feet',    {}, '5. 48 Pink Mouse Feet', 'busy feet + mouse scratching nose'],
+    ];
+    peeks.forEach(([kind, o, lbl, sub], i) => {
+      const rx = 42 + i * 372, ry = 612, rw = 352, rh = 440;
+      frameCard(rx, ry, rw, rh);
+      A.drawPeekView(x, rx + rw / 2, ry + 182, 146, kind, o);
+      x.font = '700 20px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center';
+      x.fillText(lbl, rx + rw / 2, ry + 372);
+      x.font = '500 14px Fredoka'; x.fillStyle = '#7a5a48';
+      x.fillText(sub, rx + rw / 2, ry + 396);
+    });
+  }
+  else if (sel === 'setA') {
+    const PX = 5300;
+    const itemW = (it, cx, by) => item(it, cx, by, it.h * PX);
+    const charW = (fn, cx, by, hm, p) => put(charImg(fn, p), cx, by, hm * PX, A.CHAR);
+
+    A.paradeStreetSky(x, 1920, 720);
+    x.save(); x.translate(0, 700);
+    A.paradeStreetGround(x, 1920, 380, xm => (xm / .44 + .5) * 1920, zm => zm / .30 * 380);
+    x.restore();
+
+    // Back: straight-walled shops (including Mouse's Bakery), lamp post, flower tubs
+    itemW(A.shopRow(.42, .088), 960, 775);
+    itemW(A.lampPost(.115), 240, 845);
+    itemW(A.flowerTub(.042), 160, 882);
+    itemW(A.flowerTub(.042), 1745, 882);
+
+    // Middle: Parade road with glowing Fish Lantern + bearer mouse (clearly visible on left road!)
+    drawLightPool(395, 868, 300, '#ffae38');
+    drawLanternGlow(395, 705, 175, '#ffbe38');
+    itemW(A.fishLantern(.085), 395, 855);
+    charW(A.drawLanternBearer, 382, 868, A.CAST.LANTERN_BEARER.hm, { variant: 0, walk: .25, holdPole: true });
+
+    // Front Row at kerb (Toad + folding seat + basket, Owl + cushion, Giraffe)
+    itemW(A.foldingSeat(.052), 1140, 922);
+    charW(A.drawToad, 1140, 916, A.CAST.TOAD.hm, { pose: 'sitBasket' });
+    charW(A.drawOwl, 1320, 918, A.CAST.OWL.hm, { pose: 'cushionHead' });
+    charW(A.drawGiraffe, 1545, 922, A.CAST.GIRAFFE.hm, { pose: 'lookDown' });
+
+    // Second Row behind kerb (Ada's enormous armchair + Ada sitting, tiny stool + Mouse directly behind Toad's line!)
+    drawAdaInChair(705, 1022, A.CAST.ADA.hm * 1.18 * PX, { pose: 'sit', trunk: 'wave', eyes: 'happy' });
+    drawMouseOnStool(995, 1028, A.tinyStool(.034).h * PX, { pose: 'tiptoe', look: [0, -.2] }, { ribbon: true, daisy: true });
+
+    x.fillStyle = 'rgba(255,250,240,.92)'; x.beginPath(); x.roundRect(28, 16, 1040, 56, 16); x.fill();
+    x.font = '38px "Lilita One"'; x.fillStyle = '#3a2a24'; x.textAlign = 'left';
+    x.fillText('Set A — Parade Street, Late Afternoon (1:1 World)', 46, 56);
+  }
+  else if (sel === 'setB') {
+    const PX = 5300;
+    const itemW = (it, cx, by) => item(it, cx, by, it.h * PX);
+    const charW = (fn, cx, by, hm, p) => put(charImg(fn, p), cx, by, hm * PX, A.CHAR);
+
+    A.cornerDuskSky(x, 1920, 720);
+    x.save(); x.translate(0, 700);
+    A.cornerDuskGround(x, 1920, 380, xm => (xm / .44 + .5) * 1920, zm => zm / .30 * 380);
+    x.restore();
+
+    // Back-left corner building + lamp post + flower tub
+    itemW(A.cornerBuilding(.14, .095), 240, 765);
+    itemW(A.lampPost(.120), 1725, 845);
+    itemW(A.flowerTub(.042), 175, 855);
+
+    // Parade road: Enormous blue-paper Elephant Lantern + 12 bearer mice rounding the corner (clearly visible!)
+    drawLightPool(1015, 820, 560, '#62caff');
+    drawLanternGlow(1015, 420, 210, '#68ccff');
+    for (let i = 0; i < 12; i++) {
+      const mx = 770 + i * 44;
+      charW(A.drawLanternBearer, mx, 818, A.CAST.LANTERN_BEARER.hm, { variant: i % 4, walk: (i * .25) % 1, holdPole: true, scratchNose: i === 5, stretchUp: i === 11 });
+    }
+    itemW(A.elephantLantern(.115, { earsOpen: 1, poles: true }), 1015, 735);
+
+    // Tall audience BEHIND the yellow ribbon line (Giraffe holding left end, Ada, Owl, Toad holding right end)
+    charW(A.drawGiraffe, 470, 960, A.CAST.GIRAFFE.hm, { pose: 'holdRibbon', head: .12 });
+    charW(A.drawAda, 860, 965, A.CAST.ADA.hm, { pose: 'stand', trunk: 'wave', earsFlap: .4, eyes: 'happy' });
+    charW(A.drawOwl, 1245, 955, A.CAST.OWL.hm, { pose: 'cushionBack', eyes: 'happy' });
+    charW(A.drawToad, 1465, 960, A.CAST.TOAD.hm, { pose: 'holdRibbon', eyes: 'happy' });
+
+    // Stretched yellow ribbon line across the front between Giraffe and Toad!
+    itemW(A.yellowRibbonLine(.215, .045, { sag: .38 }), 970, 918);
+
+    // Small animals IN FRONT of the ribbon line (Mouse + stool + daisy, Hedgehog, 2 Ducklings, tiny Frog bouncing!)
+    drawMouseOnStool(650, 1024, A.tinyStool(.034).h * PX, { pose: 'offerDaisy' }, { ribbon: false, daisy: false });
+    charW(A.drawHedgehog, 845, 1025, A.CAST.HEDGEHOG.hm, { pose: 'stand', eyes: 'happy' });
+    charW(A.drawDuckling, 1060, 1025, A.CAST.DUCKLING.hm, { pose: 'march', variant: 0 });
+    charW(A.drawDuckling, 1190, 1025, A.CAST.DUCKLING.hm, { pose: 'march', variant: 1 });
+    charW(A.drawFrog, 1345, 1022, A.CAST.FROG.hm, { pose: 'bounceAir' });
+
+    x.fillStyle = 'rgba(255,250,240,.92)'; x.beginPath(); x.roundRect(28, 16, 1040, 56, 16); x.fill();
+    x.font = '38px "Lilita One"'; x.fillStyle = '#3a2a24'; x.textAlign = 'left';
+    x.fillText('Set B — The Corner at Dusk (1:1 World)', 46, 56);
+  }
+};
+window.render(0);
+window.READY = true;
+</script></body></html>
