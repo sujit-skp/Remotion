@@ -12,6 +12,12 @@ renamed to this.
   sources, credits, subscribe line), tags, pinned comment, 20 comments + 20 replies, a community post (4 square
   cards + caption + poll), and a `## FACEBOOK · Post` section (title + description with hashtags, **≤ 2,200
   characters**, emoji counted as 2; user, 2026-11-21). Full rules: `docs/VIDEO-RULES.md` §6; reference `Stories/01_Russia/Package.md`.
+- **Package text is researched and unique per film** (user, 2026-12-08): search the topic first (competitor titles, real
+  search phrasing), write titles/description/tags from this film's own facts, and never reuse earlier packages' sentences
+  beyond the fixed blocks (editing-service, subscribe line) — YouTube may otherwise flag the channel as repetitious content.
+  **Titles too**: never lead with the "The Entire History of X in N Minutes" template (01–07 all did) — each film gets
+  its own title from its own hook, checked against competitors and our earlier films (user, 2026-12-08: "we need unique
+  title, to avoid inauthentic and repetitive content").
 - Remotion workspace like the others (root `npm install` only). `npx remotion studio` from this folder.
 - Channel art lives in `Quill & Kingdom History/` (logo, banner, host, watermark), drawn in `src/branding/`
   (`art.tsx` palette + quill, `HostV4.tsx` the host, `Channel.tsx` the stills). Re-render with

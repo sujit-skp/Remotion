@@ -16,6 +16,7 @@
 //                          project"): without NVENC the tool stops with an error; --cpu is refused. --gpu is accepted (no-op).
 //   --cq <n>               (GPU path) NVENC quality, default 18; lower = sharper/bigger (13 for crisp thin neon lines)
 //   --grade "<vf>"         (with --gpu) a colour filter applied by the system ffmpeg on the way to the encoder, e.g. "eq=saturation=1.28"
+//   --bundle <dir>         render from a pre-built bundle (code edits during the render can't affect it)
 //   --list                 show the parts and exit
 //   --keep-parts           keep the pieces, audio and list in parts/ (default: removed after the join; multi-piece
 //                          renders keep their pieces so --only can re-render one)
@@ -36,7 +37,10 @@ const opt = (k, d) => {
   return i >= 0 ? args[i + 1] : d;
 };
 const flag = (k) => args.includes(`--${k}`);
-const [comp, outArg] = args.filter((a, i) => !a.startsWith("--") && !args[i - 1]?.match(/^--(vo|max|only|grade|cq)$/));
+// --bundle <dir>: render from a pre-built bundle (npx remotion bundle … --out-dir <dir>) instead of re-bundling src/ for
+// every step, so code edits made while a part renders (e.g. Gemini building the next act) cannot break this render.
+const SERVE = opt("bundle") ? [opt("bundle")] : [];
+const [comp, outArg] = args.filter((a, i) => !a.startsWith("--") && !args[i - 1]?.match(/^--(vo|max|only|grade|cq|bundle)$/));
 if (!comp || !outArg) {
   console.log(fs.readFileSync(new URL(import.meta.url), "utf8").split("\n").filter((l) => l.startsWith("//")).map((l) => l.slice(3)).join("\n"));
   process.exit(1);
@@ -56,7 +60,7 @@ const run = (cmdArgs) => {
 };
 
 // ---------- composition length
-const listing = execFileSync(npx, ["remotion", "compositions"], { encoding: "utf8", shell: process.platform === "win32" });
+const listing = execFileSync(npx, ["remotion", "compositions", ...SERVE], { encoding: "utf8", shell: process.platform === "win32" });
 const row = listing.split(/\r?\n/).find((l) => l.trim().split(/\s+/)[0] === comp);
 if (!row) throw new Error(`composition ${comp} not found:\n${listing}`);
 const [, fpsStr, , framesStr] = row.trim().split(/\s+/);
@@ -99,7 +103,7 @@ const gpuPart = async (i, s, e) => {
   const frames = path.join(partsDir, `${name}-frames-${String(i + 1).padStart(2, "0")}`);
   fs.rmSync(frames, { recursive: true, force: true });
   const scale = quality.find((x) => x.startsWith("--scale")) ?? "--scale=1";
-  run(["remotion", "render", comp, frames, `--frames=${s}-${e}`, "--sequence", "--image-format=jpeg", "--jpeg-quality=95", "--gl=angle", scale, ...extra]);
+  run(["remotion", "render", ...SERVE, comp, frames, `--frames=${s}-${e}`, "--sequence", "--image-format=jpeg", "--jpeg-quality=95", "--gl=angle", scale, ...extra]);
   const first = fs.readdirSync(frames).filter((f) => f.endsWith(".jpeg")).sort((a, b) => {
     const na = parseInt(a.replace(/\D/g, "") || 0, 10);
     const nb = parseInt(b.replace(/\D/g, "") || 0, 10);
@@ -154,7 +158,7 @@ for (const [i, [s, e]] of parts.entries()) {
   if (!want) continue;
   console.log(`\n=== part ${i + 1}/${parts.length}  (${fmt(s)}–${fmt(e + 1)}) ===`);
   if (useGpu) await gpuPart(i, s, e);
-  else run(["remotion", "render", comp, file(i), `--frames=${s}-${e}`, "--muted", ...quality, ...extra]);
+  else run(["remotion", "render", ...SERVE, comp, file(i), `--frames=${s}-${e}`, "--muted", ...quality, ...extra]);
 }
 const missing = parts.map((_, i) => i).filter((i) => !fs.existsSync(file(i)));
 // --no-join (with --only): stop after the part previews even when every part exists — for long films whose full audio
@@ -168,7 +172,7 @@ if (missing.length || (only && flag("no-join"))) {
         const partAudio = path.join(partsDir, `${name}-${String(i + 1).padStart(2, "0")}-audio.wav`);
         const partPreview = path.join(path.dirname(out), `${name.replace("-4K", "")}-Part${i + 1}-4K.mp4`);
         console.log(`\nMuxing audio for Part ${i + 1} (${fmt(s)}–${fmt(e + 1)}) → ${path.relative(process.cwd(), partPreview)}...`);
-        run(["remotion", "render", comp, partAudio, `--frames=${s}-${e}`, "--codec=wav", ...extra]);
+        run(["remotion", "render", ...SERVE, comp, partAudio, `--frames=${s}-${e}`, "--codec=wav", ...extra]);
         execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", file(i), "-i", partAudio, "-c:v", "copy", "-c:a", "aac", "-b:a", "320k", "-movflags", "+faststart", "-shortest", partPreview], { stdio: "inherit" });
         fs.rmSync(partAudio, { force: true });
         console.log(`Part ${i + 1} complete with audio: ${partPreview}`);
@@ -182,7 +186,7 @@ if (missing.length || (only && flag("no-join"))) {
 
 // ---------- audio once, for the whole film (fast: no frames are screenshotted)
 const audio = path.join(partsDir, `${name}-audio.wav`);
-run(["remotion", "render", comp, audio, "--codec=wav", ...extra]);
+run(["remotion", "render", ...SERVE, comp, audio, "--codec=wav", ...extra]);
 
 // ---------- join
 const list = path.join(partsDir, `${name}-list.txt`);

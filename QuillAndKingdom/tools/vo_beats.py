@@ -35,15 +35,17 @@ def main(folder):
             par += 1
             continue
         text = re.sub(r"^\[[^\]]*\]\s*", "", line)
-        n = len(text.split())
+        # Azure times "contract—signed" as two words ("contract—", "signed"): split script tokens after an em dash too
+        toks = [t for t in re.split(r"\s+|(?<=—)", text) if t]
+        n = len(toks)
         ws = words[wi : wi + n]
         if len(ws) != n:
             sys.exit(f"ran out of words at beat {len(beats)}: {text!r}")
         # sanity: first word should match (ignore punctuation/case)
         norm = lambda s: re.sub(r"[^\w]", "", s.lower())
-        if norm(ws[0]["word"]) != norm(text.split()[0]):
-            print(f"warn: beat {len(beats)} starts with {ws[0]['word']!r}, script has {text.split()[0]!r}")
-        for w, tok in zip(ws, text.split()):
+        if norm(ws[0]["word"]) != norm(toks[0]):
+            print(f"warn: beat {len(beats)} starts with {ws[0]['word']!r}, script has {toks[0]!r}")
+        for w, tok in zip(ws, toks):
             w["text"] = tok  # the script's spelling of the word (for lip-sync)
         wi += n
         start, end = ws[0]["start"], ws[-1]["end"]

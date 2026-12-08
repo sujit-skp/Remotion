@@ -1,0 +1,12 @@
+{
+ "width": 3072,
+ "height": 2726,
+ "lonW": 104.0,
+ "lonE": 122.0,
+ "latS": 29.0,
+ "latN": 42.0,
+ "parallel": 35.5,
+ "min": -959.2757114122394,
+ "max": 5169.7860305463955,
+ "source": "AWS Terrain Tiles (Mapzen terrarium; ETOPO1/GEBCO, SRTM, EU-DEM, GMTED), registry.opendata.aws/terrain-tiles"
+}

@@ -45,6 +45,13 @@ Run Claude Code from inside the project folder you're working on (e.g. `BazingaR
   `QuillAndKingdom/Stories/06_MongolEmpire/render-part-gpu.sh`). Why: Mongol Part 7 ran ~0.9 fps on x264 (≈75 min/part,
   laptop unusable) vs 13 min on the GPU path. Run long renders at below-normal priority with 3 Chrome workers. Audio-only
   (`--codec=wav`) and stills are fine.
+  **QC runs on the GPU too, in every project** (user, 2026-12-03): `tools/qc-video.sh` decodes the video with NVDEC
+  (`-hwaccel cuda`, `scale_cuda`) for the black/freeze scan and the contact sheet; only the audio checks (loudness,
+  `mixcheck.py`) stay on the CPU, because audio has no GPU path. Any new QC or frame-grab script must do the same.
+  **Move everything else that can go to the GPU too** (user, same day: "whatever work we can move to GPU please move"):
+  every Remotion stills/sheet render and audio-only (`--codec=wav`) render passes `--gl=angle` (QuillAndKingdom
+  `tools/stills_sheet.sh`, story `join.sh` audio chunks); ffmpeg decodes with `-hwaccel cuda` and encodes with NVENC.
+  Measured 2026-12-03 on 1:46 of 4K: black/freeze scan 37.7 s on CPU → 16.8 s on GPU, identical results.
 - **No duplicate media** (user, 2026-10-17): keep one copy of each file — hard links into `public/`, never copies; delete render leftovers, old versions and superseded renders once the new one is verified. **Parts go once the film is final** (user, 2026-11-24): keep the part MP4s only while the story is still being fixed (they make "re-render only what changed" cheap); once the final film passes QC and is delivered, delete `media/videos/parts/` and any per-part QC copies (e.g. `<Name>-PartN-4K.mp4`, parts with audio muxed in for QC), plus per-part render logs and QC sheets — keep the film and its whole-film QC (`qc-film.*`).
 - **Part loop, every project** (user, 2026-11-29): prepare part 1 → start its render → prepare part 2 while it renders → QC part 1 → start part 2 → prepare part 3 … to the last part. Never QA the whole film before the first render (Story 16 left the GPU idle ~50 min). While a part renders, prepare with code edits only; run the next part's QA/stills in the gap after the QC.
 - **Re-render only what changed** after feedback.

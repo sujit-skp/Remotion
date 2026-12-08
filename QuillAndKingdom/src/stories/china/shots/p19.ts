@@ -1,0 +1,96 @@
+// Part 19 (45:00–end): the civilization pretending to be a nation-state — the script, the fear of fracture, the
+// Mandate as a performance contract; Rome and Egypt vs China; the river that keeps flowing.
+import type { Shot } from "../../../kit/film";
+import type { Fig } from "../../../kit/sets";
+import { YELLOW_RIVER } from "../kit";
+
+export const p19: Shot[] = [
+  { b: 381, kind: "close", note: "Host: not an ordinary nation-state", heading: "NOT AN ORDINARY NATION-STATE", mood: "smug" },
+  { b: 382, kind: "card", note: "A civilization pretending to be a nation-state", title: "AS POLITICAL SCIENTISTS PUT IT", host: "r", mood: "smug", body: { quote: "A four-thousand-year-old civilization pretending to be a nation-state.", who: "after political scientist Lucian Pye" } },
+  { b: 383, kind: "close", note: "Host: you now hold the secret code", heading: "THE SECRET CODE", mood: "happy" },
+  { b: 384, kind: "archive", note: "Pudong, Shanghai, at night", img: "c08_shanghai.jpg", cap: "BENEATH THE SKYSCRAPERS", sub: "Pudong, Shanghai — the old operating system still runs" },
+  {
+    b: 385,
+    kind: "scene",
+    note: "The Script: characters on smartphones descend from Shang oracle bones",
+    set: "shanghall",
+    tint: "night",
+    bare: true,
+    tape: "1 · THE SCRIPT",
+    pan: 0,
+    props: [{ k: "glyphs", x: 960, y: 520, s: 0.9, c: "morph" }],
+  },
+  { b: 385, w: 14, kind: "archive", note: "A Shang turtle-shell oracle bone (callback)", img: "c02_oracle_turtle.jpg", cap: "3,000 YEARS AGO", sub: "the same script, burned into a turtle shell" },
+  {
+    b: 386,
+    kind: "scene",
+    note: "The Fear of Fracture: the cycle cracks",
+    set: "scroll",
+    tape: "2 · THE FEAR OF FRACTURE",
+    pan: 0,
+    props: [{ k: "cycle", x: 960, y: 560, s: 1.0, a: 3, b: 3, c: "crack" }],
+  },
+  { b: 387, w: 18, kind: "card", note: "Whenever China splits apart, tens of millions die", title: "WHENEVER CHINA SPLITS", host: "l", mood: "grumpy", body: { chain: ["Three Kingdoms", "An Lushan", "Taiping", "warlords"] } },
+  {
+    b: 388,
+    kind: "scene",
+    note: "The Unwritten Contract: the ghost of the Mandate of Heaven on the Yellow River",
+    set: "loess",
+    tint: "dusk",
+    tape: "3 · THE UNWRITTEN CONTRACT",
+    props: [{ k: "heavenlight", x: 960, y: 1060 }],
+    figs: [{ x: 960, y: 1060, hat: "none", hair: "#1f1a16", coat: "#2a3a5a", legs: "#1a1a2a", outfit: "jacket", label: "WHOEVER RULES", mood: "calm", s: 1.08 }],
+  },
+  { b: 389, kind: "card", note: "Power never a permanent birthright", title: "NEVER A BIRTHRIGHT", host: "r", mood: "smug", body: { list: ["bronze-age kings", "imperial dynasties", "modern parties"] } },
+  { b: 390, kind: "card", note: "A performance contract", title: "A PERFORMANCE CONTRACT", host: "l", mood: "happy", body: { list: ["Keep the river from flooding", "Keep the country unified", "Keep the granaries full — prosperity rising"] } },
+  { b: 393, kind: "close", note: "Host: fail the tests and no crown lasts forever", heading: "NO CROWN LASTS FOREVER", mood: "grumpy" },
+  { b: 394, kind: "archive", note: "Roman Forum ruins (callback)", img: "c01_rome_forum.jpg", cap: "ROME", sub: "fell once — and became a memory" },
+  { b: 395, kind: "archive", note: "Pyramids of Giza (callback)", img: "c01_giza.jpg", cap: "EGYPT", sub: "stone ruins in the sand" },
+  {
+    b: 396,
+    kind: "scene",
+    note: "China shattered a dozen times and rebuilt every time: the cycle spins",
+    set: "scroll",
+    tape: "SHATTERED A DOZEN TIMES — REBUILT EVERY TIME",
+    pan: 0,
+    props: [{ k: "cycle", x: 960, y: 560, s: 1.0, a: 0, b: 24 }],
+  },
+  {
+    b: 397,
+    kind: "scene",
+    note: "Dynasties change names; palaces burn to ash",
+    set: "changan",
+    tint: "fire",
+    tape: "DYNASTIES CHANGE · PALACES BURN",
+    props: [{ k: "fire", x: 960, y: 520, s: 2.0 }, { k: "smoke", x: 960, y: 300, s: 1.8 }],
+  },
+  {
+    b: 398,
+    kind: "terrain",
+    note: "3D: like the Yellow River that gave it birth",
+    map: "cn-asia",
+    ex: 18,
+    cam: [
+      { at: 0, lon: 111.5, lat: 37.5, dist: 2700, pitch: 82 },
+      { at: 1, lon: 112, lat: 36.0, dist: 2300, pitch: 66, yaw: -5 },
+    ],
+    layers: [
+      { river: YELLOW_RIVER, at: 0.02, dur: 3.5, w: 9 },
+      { label: [114.5, 33.9], text: "THE YELLOW RIVER", size: 64, color: "#f7bd2f", at: 0.3 },
+    ],
+  },
+  {
+    b: 399,
+    kind: "scene",
+    note: "It bends, floods, carves a brand-new channel — and keeps flowing into the future",
+    set: "loess",
+    bare: true,
+    tint: "dusk",
+    tape: "IT CARVES A NEW CHANNEL — AND KEEPS FLOWING",
+    props: [{ k: "trench", x: 960, y: 860, s: 1.35, a: 0.05, b: 0.75 }],
+    figs: [
+      { x: 330, y: 1060, hat: "worker", coat: "#3b4a6b", legs: "#2b2f38", mood: "happy", s: 0.92 },
+      { x: 1600, y: 1060, hat: "headscarf", hatColor: "#c9643a", dress: true, coat: "#b59a6a", mood: "happy", s: 0.86, facing: -1 },
+    ] as Fig[],
+  },
+];

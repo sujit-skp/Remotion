@@ -1,0 +1,4131 @@
+1
+00:00:00,030 --> 00:00:03,190
+It is a freezing November night in 1978.
+
+2
+00:00:03,999 --> 00:00:06,559
+Inside a crumbling mud hut in central China,
+
+3
+00:00:06,718 --> 00:00:09,919
+eighteen starving farmers huddle around a single kerosene
+
+4
+00:00:09,919 --> 00:00:10,279
+lamp.
+
+5
+00:00:11,195 --> 00:00:13,115
+On the table lies a scrap of paper.
+
+6
+00:00:13,459 --> 00:00:15,458
+What they are about to sign is high
+
+7
+00:00:15,458 --> 00:00:16,059
+treason.
+
+8
+00:00:17,045 --> 00:00:19,204
+Under the laws of the state, every grain
+
+9
+00:00:19,204 --> 00:00:21,365
+of rice they grow belongs to the government
+
+10
+00:00:21,365 --> 00:00:22,005
+commune.
+
+11
+00:00:22,689 --> 00:00:24,329
+Private farming is a crime.
+
+12
+00:00:24,966 --> 00:00:27,219
+If they are caught, they will be executed
+
+13
+00:00:27,220 --> 00:00:29,135
+or vanish into prison camps.
+
+14
+00:00:29,581 --> 00:00:31,326
+So they write a grim final clause at
+
+15
+00:00:31,326 --> 00:00:33,411
+the bottom of the page: If any of
+
+16
+00:00:33,411 --> 00:00:35,836
+us are arrested or killed, the rest promise
+
+17
+00:00:35,837 --> 00:00:38,176
+to raise our children until they turn eighteen.
+
+18
+00:00:39,137 --> 00:00:41,176
+One by one, they press their thumbs into
+
+19
+00:00:41,176 --> 00:00:41,736
+red ink.
+
+20
+00:00:42,391 --> 00:00:44,550
+They hide the paper inside a hollow bamboo
+
+21
+00:00:44,550 --> 00:00:45,631
+pole in the roof.
+
+22
+00:00:46,347 --> 00:00:49,066
+That secret contract— signed in the dark by
+
+23
+00:00:49,066 --> 00:00:53,187
+illiterate peasants— would accidentally detonate the fastest economic
+
+24
+00:00:53,187 --> 00:00:54,867
+explosion in human history.
+
+25
+00:00:55,151 --> 00:00:57,590
+Within forty years, it would lift eight hundred
+
+26
+00:00:57,590 --> 00:01:00,071
+million people out of extreme poverty and turn
+
+27
+00:01:00,071 --> 00:01:02,951
+a bankrupt nation into a global superpower.
+
+28
+00:01:03,787 --> 00:01:05,387
+And here is the strangest part of that
+
+29
+00:01:05,387 --> 00:01:05,906
+story.
+
+30
+00:01:06,837 --> 00:01:08,357
+It wasn't even the first time China had
+
+31
+00:01:08,357 --> 00:01:09,077
+done this.
+
+32
+00:01:09,947 --> 00:01:12,146
+Think about the great empires of antiquity.
+
+33
+00:01:12,401 --> 00:01:15,961
+Rome collapsed once— and shattered permanently into dozens
+
+34
+00:01:15,961 --> 00:01:17,761
+of countries that never reunited.
+
+35
+00:01:18,431 --> 00:01:21,831
+Ancient Egypt lasted three thousand years, then vanished
+
+36
+00:01:21,831 --> 00:01:24,711
+under the desert sands, its gods forgotten and
+
+37
+00:01:24,711 --> 00:01:26,951
+its language unreadable for millennia.
+
+38
+00:01:27,491 --> 00:01:31,651
+Babylon, Assyria, the Maya, the Aztecs— all of
+
+39
+00:01:31,651 --> 00:01:32,651
+them are ghosts.
+
+40
+00:01:33,331 --> 00:01:34,171
+Museums.
+
+41
+00:01:34,371 --> 00:01:35,450
+Tourist sites.
+
+42
+00:01:36,157 --> 00:01:37,077
+China is different.
+
+43
+00:01:37,921 --> 00:01:40,175
+China has died more times than any other
+
+44
+00:01:40,175 --> 00:01:41,410
+civilization on Earth.
+
+45
+00:01:42,081 --> 00:01:43,528
+It has been burned to the ground by
+
+46
+00:01:43,528 --> 00:01:47,995
+foreign horsemen, starved by biblical famines, humiliated by
+
+47
+00:01:47,996 --> 00:01:51,060
+gunboats, and torn apart by the bloodiest civil
+
+48
+00:01:51,060 --> 00:01:53,230
+wars humanity has ever recorded.
+
+49
+00:01:53,798 --> 00:01:56,198
+By every law of history, China should be
+
+50
+00:01:56,198 --> 00:01:59,878
+fifteen different nations speaking fifteen different languages today.
+
+51
+00:02:00,324 --> 00:02:02,484
+Yet every single time the world wrote its
+
+52
+00:02:02,484 --> 00:02:05,964
+obituary, China somehow stitched its broken pieces back
+
+53
+00:02:05,964 --> 00:02:08,843
+together— and stood back up as a giant.
+
+54
+00:02:09,694 --> 00:02:10,393
+How?
+
+55
+00:02:10,627 --> 00:02:13,616
+What hidden operating system allowed one civilization to
+
+56
+00:02:13,617 --> 00:02:16,257
+survive four thousand years of apocalypse?
+
+57
+00:02:16,807 --> 00:02:19,287
+To crack that code— and to understand what
+
+58
+00:02:19,287 --> 00:02:23,745
+those eighteen starving farmers in 1978 really unlocked— we
+
+59
+00:02:23,745 --> 00:02:25,065
+have to go back to the edge of
+
+60
+00:02:25,065 --> 00:02:27,945
+a killer river, where China shouldn't have survived
+
+61
+00:02:27,945 --> 00:02:28,385
+at all.
+
+62
+00:02:29,119 --> 00:02:31,359
+Four thousand years ago, there was no China.
+
+63
+00:02:31,963 --> 00:02:32,883
+No emperors.
+
+64
+00:02:33,043 --> 00:02:34,203
+No Great Wall.
+
+65
+00:02:34,433 --> 00:02:37,272
+Just scattered clusters of mud-brick villages clinging to
+
+66
+00:02:37,272 --> 00:02:40,673
+the banks of a wild, unpredictable monster: the
+
+67
+00:02:40,673 --> 00:02:41,433
+Yellow River.
+
+68
+00:02:42,369 --> 00:02:45,408
+Its waters are thick with yellow silt— millions
+
+69
+00:02:45,408 --> 00:02:47,609
+of tons of fertile dust washed down from
+
+70
+00:02:47,609 --> 00:02:48,849
+the western plateaus.
+
+71
+00:02:49,582 --> 00:02:52,347
+That silt was a blessing and a death
+
+72
+00:02:52,347 --> 00:02:53,114
+sentence.
+
+73
+00:02:53,748 --> 00:02:57,028
+It made the soil miraculously rich, capable of
+
+74
+00:02:57,028 --> 00:02:58,828
+feeding dense populations.
+
+75
+00:02:59,268 --> 00:03:01,707
+But it also choked the riverbed, pushing the
+
+76
+00:03:01,707 --> 00:03:04,108
+water level higher than the surrounding plains.
+
+77
+00:03:04,964 --> 00:03:07,204
+When the summer rains came, the river didn't
+
+78
+00:03:07,204 --> 00:03:08,523
+just overflow.
+
+79
+00:03:08,998 --> 00:03:12,278
+It changed course entirely— sometimes jumping hundreds of
+
+80
+00:03:12,278 --> 00:03:15,478
+miles in a single night, swallowing entire valleys
+
+81
+00:03:15,478 --> 00:03:16,558
+while people slept.
+
+82
+00:03:17,148 --> 00:03:20,187
+Later generations gave it a chilling nickname: China’s
+
+83
+00:03:20,187 --> 00:03:20,787
+Sorrow.
+
+84
+00:03:21,514 --> 00:03:24,954
+In Egypt, the Nile flooded gently, like clockwork.
+
+85
+00:03:25,598 --> 00:03:28,038
+In China, the Yellow River was chaos.
+
+86
+00:03:28,578 --> 00:03:32,098
+And chaos forced a choice: organize at massive
+
+87
+00:03:32,098 --> 00:03:33,778
+scale, or drown.
+
+88
+00:03:34,654 --> 00:03:37,494
+Out of that struggle emerged China’s founding legend:
+
+89
+00:03:37,813 --> 00:03:39,694
+a man named Yu the Great.
+
+90
+00:03:40,374 --> 00:03:43,854
+According to ancient chronicles, a catastrophic flood submerged
+
+91
+00:03:43,854 --> 00:03:45,374
+the heartland for decades.
+
+92
+00:03:46,058 --> 00:03:47,978
+Yu’s own father had tried to stop it
+
+93
+00:03:47,978 --> 00:03:50,618
+by building giant dams— only for the river
+
+94
+00:03:50,618 --> 00:03:52,618
+to smash through them and drown even more
+
+95
+00:03:52,618 --> 00:03:53,298
+villages.
+
+96
+00:03:53,925 --> 00:03:56,349
+His father was executed for failing.
+
+97
+00:03:57,067 --> 00:03:58,747
+Yu took the opposite approach.
+
+98
+00:03:59,121 --> 00:04:01,721
+Instead of fighting the water, he redirected it.
+
+99
+00:04:02,351 --> 00:04:05,030
+For thirteen grueling years, he led tens of
+
+100
+00:04:05,030 --> 00:04:08,151
+thousands of workers from rival tribes, carving deep
+
+101
+00:04:08,151 --> 00:04:10,590
+channels through rock and silt to drain the
+
+102
+00:04:10,590 --> 00:04:12,270
+floodwaters into the eastern sea.
+
+103
+00:04:13,051 --> 00:04:15,451
+Legend says he worked so relentlessly that the
+
+104
+00:04:15,451 --> 00:04:17,811
+calluses on his hands grew thick as horn,
+
+105
+00:04:18,011 --> 00:04:20,571
+and the hair wore completely off his shins.
+
+106
+00:04:21,261 --> 00:04:23,340
+Three times his work carried him past the
+
+107
+00:04:23,340 --> 00:04:24,820
+front door of his own home.
+
+108
+00:04:25,171 --> 00:04:27,691
+He heard his newborn son crying inside.
+
+109
+00:04:28,251 --> 00:04:31,451
+Three times, he kept walking without stepping through
+
+110
+00:04:31,491 --> 00:04:35,091
+the threshold— terrified that a single day’s delay
+
+111
+00:04:35,371 --> 00:04:35,371
+meant another drowned village.
+
+112
+00:04:35,921 --> 00:04:38,481
+When the waters finally receded, the tribes didn't
+
+113
+00:04:38,481 --> 00:04:39,401
+just thank him.
+
+114
+00:04:39,970 --> 00:04:41,290
+They crowned him.
+
+115
+00:04:41,410 --> 00:04:44,770
+Yu founded the Xia Dynasty around 2070 BC—
+
+116
+00:04:44,970 --> 00:04:47,729
+the very first hereditary ruling house in Chinese
+
+117
+00:04:47,729 --> 00:04:48,290
+memory.
+
+118
+00:04:49,126 --> 00:04:50,286
+Notice what just happened.
+
+119
+00:04:50,686 --> 00:04:53,486
+China’s very first hero wasn't a mythical warrior
+
+120
+00:04:53,486 --> 00:04:55,726
+slaying a dragon, like in Greek or Norse
+
+121
+00:04:55,726 --> 00:04:56,286
+epics.
+
+122
+00:04:56,630 --> 00:04:57,870
+He was a civil engineer.
+
+123
+00:04:58,402 --> 00:05:01,379
+From day one, Chinese civilization learned its first
+
+124
+00:05:01,379 --> 00:05:05,763
+foundational rule: survival requires collective order, and a
+
+125
+00:05:05,763 --> 00:05:08,486
+ruler’s only real job is to keep disaster
+
+126
+00:05:08,487 --> 00:05:09,081
+at bay.
+
+127
+00:05:09,942 --> 00:05:12,982
+For centuries, modern historians dismissed the Xia as
+
+128
+00:05:12,982 --> 00:05:16,382
+pure mythology— until archaeologists began digging into the
+
+129
+00:05:16,382 --> 00:05:20,702
+soil of Henan province and uncovered bronze-age palaces,
+
+130
+00:05:20,742 --> 00:05:23,662
+drainage pipes, and the undeniable footprint of the
+
+131
+00:05:23,662 --> 00:05:26,022
+dynasty that toppled them: the Shang.
+
+132
+00:05:26,922 --> 00:05:30,401
+The Shang Dynasty, ruling from roughly 1600 BC,
+
+133
+00:05:30,481 --> 00:05:33,802
+were bronze-age warlords who built walled cities, rode
+
+134
+00:05:33,802 --> 00:05:37,482
+horse-drawn chariots, and practiced brutal human sacrifice.
+
+135
+00:05:37,886 --> 00:05:40,725
+Yet beneath their military power, Shang kings were
+
+136
+00:05:40,725 --> 00:05:43,926
+obsessed with a terrifying problem: uncertainty.
+
+137
+00:05:44,724 --> 00:05:46,626
+Should we raid the western tribes this month?
+
+138
+00:05:47,290 --> 00:05:48,844
+Will the millet harvest fail?
+
+139
+00:05:49,348 --> 00:05:50,979
+Will the queen survive childbirth?
+
+140
+00:05:51,358 --> 00:05:53,494
+Why does the king’s tooth ache so badly?
+
+141
+00:05:54,263 --> 00:05:56,944
+To find answers, the Shang built a hotline
+
+142
+00:05:56,944 --> 00:05:57,708
+to the dead.
+
+143
+00:05:58,600 --> 00:06:01,159
+Royal diviners took the shoulder blades of oxen
+
+144
+00:06:01,199 --> 00:06:03,880
+or the flat undersides of turtle shells— polished
+
+145
+00:06:03,880 --> 00:06:06,359
+smooth— and carved a question directly into the
+
+146
+00:06:06,359 --> 00:06:07,120
+surface.
+
+147
+00:06:07,614 --> 00:06:09,934
+Then they pressed a white-hot bronze rod into
+
+148
+00:06:09,934 --> 00:06:11,534
+hollows drilled on the back.
+
+149
+00:06:11,764 --> 00:06:14,244
+With a sharp crack, heat fractured the bone.
+
+150
+00:06:14,954 --> 00:06:16,954
+The king himself studied the pattern of the
+
+151
+00:06:16,954 --> 00:06:20,034
+cracks, reading the verdict of his royal ancestors—
+
+152
+00:06:20,194 --> 00:06:22,474
+and then scribes carved the outcome right next
+
+153
+00:06:22,474 --> 00:06:23,274
+to the question.
+
+154
+00:06:24,120 --> 00:06:26,400
+We call these artifacts oracle bones.
+
+155
+00:06:26,924 --> 00:06:29,203
+And hidden in those scorched cracks is one
+
+156
+00:06:29,203 --> 00:06:32,044
+of the greatest survival secrets in human history.
+
+157
+00:06:32,570 --> 00:06:35,570
+Those tiny scratches are the oldest known Chinese
+
+158
+00:06:35,570 --> 00:06:36,009
+writing.
+
+159
+00:06:36,763 --> 00:06:41,274
+Unlike Egyptian hieroglyphs or Mesopotamian cuneiform— which died
+
+160
+00:06:41,274 --> 00:06:43,188
+out and had to be decoded like alien
+
+161
+00:06:43,189 --> 00:06:45,997
+math— Chinese script never broke.
+
+162
+00:06:46,743 --> 00:06:49,338
+Over three thousand years later, a billion and
+
+163
+00:06:49,339 --> 00:06:52,317
+a half people still read texts descended directly
+
+164
+00:06:52,318 --> 00:06:55,039
+from the questions Shang kings burned into turtle
+
+165
+00:06:55,040 --> 00:06:55,551
+shells.
+
+166
+00:06:56,101 --> 00:06:58,900
+Even when spoken dialects across China split so
+
+167
+00:06:58,900 --> 00:07:01,621
+widely that someone from Beijing couldn't understand a
+
+168
+00:07:01,621 --> 00:07:04,620
+single word spoken by someone from Guangzhou, they
+
+169
+00:07:04,620 --> 00:07:07,140
+could still read the exact same written page.
+
+170
+00:07:07,700 --> 00:07:10,180
+Writing became the cultural glue that held China
+
+171
+00:07:10,180 --> 00:07:13,060
+together even when the empire shattered into pieces.
+
+172
+00:07:13,996 --> 00:07:16,595
+Still, glue alone wasn't enough to save the
+
+173
+00:07:16,595 --> 00:07:17,035
+Shang.
+
+174
+00:07:17,510 --> 00:07:21,769
+By 1046 BC, their last king— Di Xin— had
+
+175
+00:07:21,769 --> 00:07:25,610
+become infamous for sadism, drunken feasts, and bleeding
+
+176
+00:07:25,610 --> 00:07:26,890
+his subjects dry.
+
+177
+00:07:27,510 --> 00:07:30,109
+Seeing weakness, a frontier state to the west
+
+178
+00:07:30,109 --> 00:07:33,030
+called the Zhou marched east, crushed the Shang
+
+179
+00:07:33,030 --> 00:07:35,909
+army in a single bloody day, and seized
+
+180
+00:07:35,909 --> 00:07:36,509
+the throne.
+
+181
+00:07:37,466 --> 00:07:40,426
+And immediately, the Zhou faced a deadly public-relations
+
+182
+00:07:40,426 --> 00:07:41,226
+nightmare.
+
+183
+00:07:42,016 --> 00:07:44,575
+Everyone believed the Shang kings had been chosen
+
+184
+00:07:44,575 --> 00:07:45,456
+by the gods.
+
+185
+00:07:45,830 --> 00:07:47,390
+If the Zhou simply took power by the
+
+186
+00:07:47,390 --> 00:07:50,510
+sword, then they were nothing more than violent
+
+187
+00:07:50,510 --> 00:07:52,750
+usurpers— and anyone else could murder them tomorrow.
+
+188
+00:07:53,516 --> 00:07:55,796
+So the Zhou invented the most brilliant— and
+
+189
+00:07:55,836 --> 00:07:59,396
+dangerous— political concept in human history: the Mandate
+
+190
+00:07:59,396 --> 00:08:01,076
+of Heaven( Tianming).
+
+191
+00:08:01,866 --> 00:08:05,226
+Unlike European kings who claimed unconditional" Divine Right"—
+
+192
+00:08:05,266 --> 00:08:08,426
+meaning God picked their bloodline forever— the Zhou
+
+193
+00:08:08,426 --> 00:08:10,906
+declared that Heaven was not a tribal god
+
+194
+00:08:10,906 --> 00:08:12,105
+loyal to one family.
+
+195
+00:08:12,760 --> 00:08:15,000
+Heaven was a cosmic moral judge.
+
+196
+00:08:15,380 --> 00:08:17,540
+Heaven grants the right to rule only to
+
+197
+00:08:17,540 --> 00:08:20,540
+a leader who governs with virtue, justice, and
+
+198
+00:08:20,540 --> 00:08:21,300
+competence.
+
+199
+00:08:22,216 --> 00:08:25,255
+Keep the canals clear, keep granaries full, keep
+
+200
+00:08:25,255 --> 00:08:27,816
+peace— and Heaven’s Mandate stays with you.
+
+201
+00:08:28,716 --> 00:08:32,476
+Turn corrupt, cruel, or lazy— and Heaven revokes
+
+202
+00:08:32,476 --> 00:08:33,356
+your license.
+
+203
+00:08:33,920 --> 00:08:37,680
+It sends warning signs first: earthquakes, locust swarms,
+
+204
+00:08:37,800 --> 00:08:39,440
+droughts, yellow floods.
+
+205
+00:08:39,830 --> 00:08:42,269
+Ignore the warnings, and Heaven hands the sword
+
+206
+00:08:42,269 --> 00:08:44,910
+to someone more worthy to overthrow you.
+
+207
+00:08:45,716 --> 00:08:48,355
+Pause and appreciate the sheer genius of that
+
+208
+00:08:48,355 --> 00:08:48,916
+idea.
+
+209
+00:08:49,828 --> 00:08:53,870
+First, it retroactively justified the Zhou coup: We
+
+210
+00:08:53,870 --> 00:08:56,828
+didn't murder a legitimate king; we fired an
+
+211
+00:08:56,828 --> 00:08:59,328
+employee Heaven had already terminated.
+
+212
+00:09:00,207 --> 00:09:03,567
+Second, it created a self-cleaning reboot mechanism for
+
+213
+00:09:03,567 --> 00:09:04,927
+Chinese civilization.
+
+214
+00:09:05,221 --> 00:09:08,180
+When a dynasty rotted from within, China didn't
+
+215
+00:09:08,180 --> 00:09:10,701
+lose faith in the system of unified empire.
+
+216
+00:09:11,351 --> 00:09:13,990
+People simply believed the current management had lost
+
+217
+00:09:13,990 --> 00:09:16,351
+the Mandate— and waited for a new dynasty
+
+218
+00:09:16,351 --> 00:09:18,391
+to claim it and reset the clock.
+
+219
+00:09:19,157 --> 00:09:21,517
+For the next three thousand years, China would
+
+220
+00:09:21,517 --> 00:09:23,317
+dance to that exact rhythm.
+
+221
+00:09:23,911 --> 00:09:25,910
+Yet the Mandate of Heaven carried a ticking
+
+222
+00:09:25,911 --> 00:09:27,570
+time bomb inside its code.
+
+223
+00:09:28,096 --> 00:09:30,076
+Because if Heaven can fire a king whenever
+
+224
+00:09:30,076 --> 00:09:30,619
+it wants...
+
+225
+00:09:30,970 --> 00:09:33,144
+how do you prove who Heaven chose next?
+
+226
+00:09:33,876 --> 00:09:36,716
+The brutal answer was simple: whoever wins the
+
+227
+00:09:36,716 --> 00:09:37,355
+war.
+
+228
+00:09:37,846 --> 00:09:40,725
+By the fifth century BC, Zhou royal authority
+
+229
+00:09:40,725 --> 00:09:42,606
+had decayed into a hollow shell.
+
+230
+00:09:43,270 --> 00:09:46,429
+Regional dukes stopped obeying the capital, built private
+
+231
+00:09:46,429 --> 00:09:49,110
+armies, and declared themselves kings.
+
+232
+00:09:49,770 --> 00:09:52,929
+China fractured into seven ruthless superpowers locked in
+
+233
+00:09:52,929 --> 00:09:54,490
+an all-out battle royale.
+
+234
+00:09:55,426 --> 00:09:57,985
+Historians call it the Warring States Period.
+
+235
+00:09:58,290 --> 00:10:00,050
+And for two hundred and fifty years, it
+
+236
+00:10:00,050 --> 00:10:03,490
+turned China into an industrial slaughterhouse— forcing a
+
+237
+00:10:03,490 --> 00:10:06,449
+desperate choice between two philosophies that would fight
+
+238
+00:10:06,449 --> 00:10:08,729
+for the soul of the nation forever.
+
+239
+00:10:09,526 --> 00:10:12,766
+Forget polite duels between aristocratic charioteers.
+
+240
+00:10:13,420 --> 00:10:16,180
+The Warring States Period invented total war centuries
+
+241
+00:10:16,180 --> 00:10:16,899
+before Europe.
+
+242
+00:10:17,895 --> 00:10:21,427
+New iron weapons and mass-produced bronze crossbows meant
+
+243
+00:10:21,427 --> 00:10:23,342
+a peasant with two weeks of training could
+
+244
+00:10:23,342 --> 00:10:25,640
+kill a seasoned nobleman from two hundred yards
+
+245
+00:10:25,640 --> 00:10:26,192
+away.
+
+246
+00:10:26,504 --> 00:10:29,263
+Armies swelled from tens of thousands to half
+
+247
+00:10:29,263 --> 00:10:30,064
+a million men.
+
+248
+00:10:30,784 --> 00:10:34,064
+Entire captured battalions were marched into trenches and
+
+249
+00:10:34,064 --> 00:10:36,064
+buried alive to save on food.
+
+250
+00:10:36,890 --> 00:10:38,650
+In the middle of this carnage wandered a
+
+251
+00:10:38,650 --> 00:10:42,090
+gentle, unemployed scholar from a tiny state called
+
+252
+00:10:42,090 --> 00:10:42,530
+Lu.
+
+253
+00:10:43,234 --> 00:10:44,754
+His name was Confucius.
+
+254
+00:10:45,360 --> 00:10:48,279
+For fourteen years, Confucius traveled from court to
+
+255
+00:10:48,279 --> 00:10:51,120
+court, begging warlords to stop the bloodshed.
+
+256
+00:10:51,704 --> 00:10:54,903
+His cure was radical in its simplicity: society
+
+257
+00:10:54,903 --> 00:10:56,824
+breaks when relationships break.
+
+258
+00:10:57,334 --> 00:10:59,254
+A ruler must care for his people like
+
+259
+00:10:59,254 --> 00:11:02,174
+a father cares for a child; a subject
+
+260
+00:11:02,174 --> 00:11:05,133
+must show loyalty and respect; power should be
+
+261
+00:11:05,133 --> 00:11:08,173
+earned through moral character and education, not brute
+
+262
+00:11:08,173 --> 00:11:08,854
+force.
+
+263
+00:11:09,702 --> 00:11:13,077
+The warlords listened politely, served him tea, and
+
+264
+00:11:13,077 --> 00:11:15,035
+ignored every single word.
+
+265
+00:11:15,264 --> 00:11:18,023
+Morality doesn't stop an incoming cavalry charge.
+
+266
+00:11:18,823 --> 00:11:21,717
+Confucius died believing he was a total failure.
+
+267
+00:11:22,655 --> 00:11:25,134
+Far to the rugged western frontier, a state
+
+268
+00:11:25,134 --> 00:11:28,095
+called Qin chose the exact opposite prescription.
+
+269
+00:11:28,915 --> 00:11:32,155
+The Qin adopted a chilling ideology called Legalism.
+
+270
+00:11:32,469 --> 00:11:35,348
+Its premise was brutally blunt: human beings are
+
+271
+00:11:35,348 --> 00:11:38,469
+naturally selfish, greedy, and cowardly.
+
+272
+00:11:38,949 --> 00:11:39,589
+Forget virtue.
+
+273
+00:11:39,589 --> 00:11:42,588
+The only things that make people obey are
+
+274
+00:11:42,588 --> 00:11:45,709
+terrifying punishments and irresistible rewards.
+
+275
+00:11:46,259 --> 00:11:49,819
+Under Legalist reformers, Qin transformed itself into an
+
+276
+00:11:49,819 --> 00:11:51,939
+ancient totalitarian machine.
+
+277
+00:11:52,598 --> 00:11:54,998
+Every family was grouped into units of five
+
+278
+00:11:54,998 --> 00:11:57,398
+and ten— if one neighbor broke a law
+
+279
+00:11:57,398 --> 00:11:59,758
+and you didn't report them, your entire family
+
+280
+00:11:59,758 --> 00:12:01,437
+was cut in half at the waist.
+
+281
+00:12:02,088 --> 00:12:04,087
+Aristocratic titles were abolished.
+
+282
+00:12:04,288 --> 00:12:06,208
+A peasant could rise in rank only one
+
+283
+00:12:06,208 --> 00:12:08,688
+way: by returning from battle with the severed
+
+284
+00:12:08,688 --> 00:12:11,088
+heads of enemy soldiers tied to his belt.
+
+285
+00:12:11,724 --> 00:12:12,924
+It was monstrous.
+
+286
+00:12:13,284 --> 00:12:14,083
+And it worked.
+
+287
+00:12:14,974 --> 00:12:18,653
+State by state, Qin’s iron-disciplined armies crushed their
+
+288
+00:12:18,653 --> 00:12:19,334
+rivals.
+
+289
+00:12:19,998 --> 00:12:22,718
+In 221 BC, the King of Qin stood
+
+290
+00:12:22,718 --> 00:12:25,318
+atop a mountain of corpses and achieved what
+
+291
+00:12:25,318 --> 00:12:28,237
+no human had ever done: he fused the
+
+292
+00:12:28,237 --> 00:12:30,757
+warring kingdoms into a single empire.
+
+293
+00:12:31,654 --> 00:12:34,333
+He refused to be called a mere wang—
+
+294
+00:12:34,414 --> 00:12:35,173
+a king.
+
+295
+00:12:35,518 --> 00:12:38,638
+He invented a brand-new title, stitching together the
+
+296
+00:12:38,638 --> 00:12:42,491
+ancient names for mythical gods and sage-emperors: Qin
+
+297
+00:12:42,491 --> 00:12:45,078
+Shi Huang— the First August Emperor.
+
+298
+00:12:46,004 --> 00:12:48,163
+If the Mandate of Heaven was China’s operating
+
+299
+00:12:48,163 --> 00:12:51,124
+system, Qin Shi Huang installed the hardware.
+
+300
+00:12:51,914 --> 00:12:54,433
+Before him, each region had its own money,
+
+301
+00:12:54,553 --> 00:12:57,474
+its own weights, its own script, even its
+
+302
+00:12:57,474 --> 00:12:58,394
+own road widths.
+
+303
+00:12:59,008 --> 00:13:01,127
+A merchant traveling from east to west had
+
+304
+00:13:01,127 --> 00:13:03,168
+to unload his cargo onto new carts at
+
+305
+00:13:03,168 --> 00:13:05,528
+every border because his wheels wouldn't fit the
+
+306
+00:13:05,528 --> 00:13:07,328
+ruts in the next kingdom's roads.
+
+307
+00:13:08,024 --> 00:13:10,104
+Qin Shi Huang smashed all of it in
+
+308
+00:13:10,104 --> 00:13:11,303
+a single decade.
+
+309
+00:13:11,898 --> 00:13:13,498
+One unified script.
+
+310
+00:13:13,698 --> 00:13:14,778
+One currency.
+
+311
+00:13:15,298 --> 00:13:17,377
+One system of weights and measures.
+
+312
+00:13:17,948 --> 00:13:20,788
+Even chariot axles were standardized by law so
+
+313
+00:13:20,788 --> 00:13:23,228
+every wheel in the empire carved the exact
+
+314
+00:13:23,228 --> 00:13:24,668
+same tracks through the mud.
+
+315
+00:13:25,068 --> 00:13:27,648
+He stripped feudal lords of their lands, forced
+
+316
+00:13:27,648 --> 00:13:31,788
+120,000 aristocratic families to relocate to his capital
+
+317
+00:13:31,788 --> 00:13:33,988
+where he could watch them, and divided China
+
+318
+00:13:33,988 --> 00:13:37,787
+into centrally appointed provinces— an administrative skeleton China
+
+319
+00:13:37,787 --> 00:13:39,028
+still uses today.
+
+320
+00:13:39,784 --> 00:13:42,423
+To keep northern steppe nomads out, he conscripted
+
+321
+00:13:42,423 --> 00:13:44,904
+hundreds of thousands of peasants and convicts to
+
+322
+00:13:44,904 --> 00:13:48,384
+link scattered frontier walls into one massive stone-and-earth
+
+323
+00:13:48,384 --> 00:13:51,344
+barrier— the earliest ancestor of the Great Wall.
+
+324
+00:13:51,752 --> 00:13:54,858
+Countless workers died of exhaustion and were allegedly
+
+325
+00:13:54,859 --> 00:13:57,496
+packed straight into the earth beneath the ramparts.
+
+326
+00:13:58,046 --> 00:14:01,005
+When Confucian scholars dared to criticize his brutality,
+
+327
+00:14:01,086 --> 00:14:02,806
+Qin Shi Huang didn't debate them.
+
+328
+00:14:03,454 --> 00:14:07,071
+He ordered non-essential historical and philosophical texts thrown
+
+329
+00:14:07,071 --> 00:14:10,943
+into bonfires— and according to ancient chronicles, executed
+
+330
+00:14:10,944 --> 00:14:13,368
+hundreds of dissenting scholars in cold blood.
+
+331
+00:14:14,239 --> 00:14:17,838
+He conquered every kingdom, silenced every critic, and
+
+332
+00:14:17,838 --> 00:14:19,759
+standardized an entire continent.
+
+333
+00:14:20,084 --> 00:14:22,126
+Yet the most powerful man on Earth was
+
+334
+00:14:22,127 --> 00:14:25,105
+paralyzed by terror of the one enemy his
+
+335
+00:14:25,106 --> 00:14:27,530
+armies couldn't stab: death.
+
+336
+00:14:28,320 --> 00:14:31,839
+Obsessed with immortality, Qin Shi Huang dispatched fleets
+
+337
+00:14:31,839 --> 00:14:33,480
+of young men and women into the eastern
+
+338
+00:14:33,480 --> 00:14:36,559
+sea to find mythical islands of eternal youth.
+
+339
+00:14:37,044 --> 00:14:37,924
+None returned.
+
+340
+00:14:38,614 --> 00:14:41,253
+Closer to home, court alchemists promised him an
+
+341
+00:14:41,253 --> 00:14:44,294
+elixir of life distilled from cinnabar and mercury—
+
+342
+00:14:44,374 --> 00:14:46,693
+a liquid metal that looked like captured moonlight
+
+343
+00:14:46,734 --> 00:14:48,533
+and seemed magically alive.
+
+344
+00:14:49,040 --> 00:14:51,359
+Believing he was transforming his body into an
+
+345
+00:14:51,359 --> 00:14:54,840
+immortal god, the First Emperor swallowed mercury pills
+
+346
+00:14:54,840 --> 00:14:55,600
+every day.
+
+347
+00:14:56,420 --> 00:14:58,939
+Instead of eternal life, the poison ate his
+
+348
+00:14:58,939 --> 00:14:59,539
+mind.
+
+349
+00:15:00,064 --> 00:15:02,904
+He grew wildly paranoid, sleeping in a different
+
+350
+00:15:02,904 --> 00:15:05,744
+one of his 270 connected palaces every night
+
+351
+00:15:05,824 --> 00:15:07,384
+so assassins couldn't track him.
+
+352
+00:15:08,114 --> 00:15:11,233
+In 210 BC, while touring his eastern provinces,
+
+353
+00:15:11,314 --> 00:15:12,594
+his organs failed.
+
+354
+00:15:12,835 --> 00:15:15,260
+He died in agony at just forty-nine years
+
+355
+00:15:15,260 --> 00:15:15,855
+old.
+
+356
+00:15:16,665 --> 00:15:19,387
+Because he couldn't rule the living forever, he
+
+357
+00:15:19,388 --> 00:15:21,261
+built an empire for the dead.
+
+358
+00:15:22,246 --> 00:15:25,966
+For thirty-eight years, seven hundred thousand conscripted laborers
+
+359
+00:15:25,966 --> 00:15:28,886
+carved a subterranean palace beneath a man-made mountain
+
+360
+00:15:28,886 --> 00:15:30,165
+near modern Xi'an.
+
+361
+00:15:30,840 --> 00:15:33,399
+Guarding the approaches stood more than eight thousand
+
+362
+00:15:33,399 --> 00:15:37,440
+life-sized clay soldiers, horses, and bronze chariots— the
+
+363
+00:15:37,440 --> 00:15:38,520
+Terracotta Army.
+
+364
+00:15:38,910 --> 00:15:41,510
+Every single warrior was sculpted with a unique
+
+365
+00:15:41,510 --> 00:15:46,030
+face, ear shape, hairstyle, and expression, originally painted
+
+366
+00:15:46,030 --> 00:15:48,550
+in vivid purples, reds, and greens.
+
+367
+00:15:49,496 --> 00:15:52,015
+And in the central burial chamber— still unopened
+
+368
+00:15:52,015 --> 00:15:55,216
+to this day— ancient historian Sima Qian wrote
+
+369
+00:15:55,216 --> 00:15:58,096
+that rivers and seas of liquid mercury were
+
+370
+00:15:58,096 --> 00:16:01,696
+engineered to flow mechanically beneath a ceiling inlaid
+
+371
+00:16:01,696 --> 00:16:04,016
+with pearls mimicking the constellations.
+
+372
+00:16:04,560 --> 00:16:07,080
+Modern soil tests around the mound have detected
+
+373
+00:16:07,080 --> 00:16:09,600
+mercury levels up to a hundred times higher
+
+374
+00:16:09,600 --> 00:16:10,400
+than normal.
+
+375
+00:16:10,940 --> 00:16:14,260
+Archaeologists refuse to break the seal— both to
+
+376
+00:16:14,260 --> 00:16:17,260
+protect the artifacts from instant decay and because
+
+377
+00:16:17,260 --> 00:16:19,660
+the tomb itself is a toxic vault.
+
+378
+00:16:20,366 --> 00:16:22,805
+Qin Shi Huang boasted his dynasty would rule
+
+379
+00:16:22,805 --> 00:16:24,526
+for ten thousand generations.
+
+380
+00:16:25,076 --> 00:16:27,156
+It collapsed in fourteen years.
+
+381
+00:16:28,040 --> 00:16:30,166
+The moment word of his death leaked out,
+
+382
+00:16:30,252 --> 00:16:32,976
+the empire he held together by pure terror
+
+383
+00:16:32,976 --> 00:16:33,827
+exploded.
+
+384
+00:16:34,482 --> 00:16:36,042
+And the man who picked up the shattered
+
+385
+00:16:36,042 --> 00:16:38,962
+crown wasn't a noble general or a royal
+
+386
+00:16:38,962 --> 00:16:39,522
+prince.
+
+387
+00:16:39,953 --> 00:16:43,358
+He was a low-ranking, loud-mouthed village patrol officer
+
+388
+00:16:43,358 --> 00:16:45,442
+who was supposed to be executed that very
+
+389
+00:16:45,443 --> 00:16:46,038
+week.
+
+390
+00:16:46,904 --> 00:16:49,744
+In 209 BC, a minor Qin official named
+
+391
+00:16:49,744 --> 00:16:52,344
+Liu Bang was escorting a column of convicts
+
+392
+00:16:52,344 --> 00:16:54,184
+to build the First Emperor’s tomb.
+
+393
+00:16:54,828 --> 00:16:56,987
+Torrential rains flooded the roads.
+
+394
+00:16:57,488 --> 00:16:59,008
+Several prisoners escaped.
+
+395
+00:16:59,725 --> 00:17:04,023
+Under Qin’s ruthless Legalist law, arriving late— no
+
+396
+00:17:04,023 --> 00:17:07,512
+matter the reason— carried one penalty: death.
+
+397
+00:17:08,265 --> 00:17:09,865
+Liu Bang did the math.
+
+398
+00:17:10,378 --> 00:17:12,421
+If he marched forward, he died.
+
+399
+00:17:13,109 --> 00:17:15,628
+If he rebelled, he might die— or he
+
+400
+00:17:15,628 --> 00:17:16,949
+might win the empire.
+
+401
+00:17:17,179 --> 00:17:19,739
+That night, he got drunk, cut the chains
+
+402
+00:17:19,739 --> 00:17:22,019
+off his remaining prisoners, and told them to
+
+403
+00:17:22,019 --> 00:17:22,339
+run.
+
+404
+00:17:23,009 --> 00:17:25,809
+Dozens refused to leave and swore loyalty to
+
+405
+00:17:25,809 --> 00:17:26,528
+him instead.
+
+406
+00:17:27,465 --> 00:17:30,104
+Seven years of brutal civil war later, that
+
+407
+00:17:30,104 --> 00:17:32,345
+former peasant sheriff walked into the burning Qin
+
+408
+00:17:32,345 --> 00:17:35,585
+capital and founded the Han Dynasty— the true
+
+409
+00:17:35,585 --> 00:17:38,185
+golden template of Chinese civilization.
+
+410
+00:17:39,034 --> 00:17:41,713
+Liu Bang and his successors understood why Qin
+
+411
+00:17:41,713 --> 00:17:44,566
+died so fast: You can conquer an empire
+
+412
+00:17:44,566 --> 00:17:47,288
+on horseback, an advisor warned him, but you
+
+413
+00:17:47,289 --> 00:17:49,246
+cannot rule it from horseback.
+
+414
+00:17:49,802 --> 00:17:52,121
+So the Han pulled off a brilliant political
+
+415
+00:17:52,121 --> 00:17:52,762
+fusion.
+
+416
+00:17:53,386 --> 00:17:56,786
+They kept Qin’s centralized provinces, unified laws, and
+
+417
+00:17:56,786 --> 00:18:00,306
+tax bureaucracy— the iron skeleton— but threw out
+
+418
+00:18:00,306 --> 00:18:01,625
+the sadistic punishments.
+
+419
+00:18:02,286 --> 00:18:05,566
+In their place, they resurrected the quiet," failed"
+
+420
+00:18:05,566 --> 00:18:08,926
+philosopher from three centuries earlier: Confucius.
+
+421
+00:18:09,842 --> 00:18:14,002
+Suddenly, Confucianism became the official state ideology.
+
+422
+00:18:14,356 --> 00:18:16,276
+To get a government job, you no longer
+
+423
+00:18:16,276 --> 00:18:18,676
+just needed noble blood— you had to study
+
+424
+00:18:18,676 --> 00:18:22,076
+history, ethics, and literature, laying the foundation for
+
+425
+00:18:22,076 --> 00:18:24,276
+China’s famous civil service exams.
+
+426
+00:18:24,986 --> 00:18:27,465
+Power and scholarship fused into one class of
+
+427
+00:18:27,465 --> 00:18:28,266
+scholar-officials.
+
+428
+00:18:29,352 --> 00:18:32,232
+For four hundred years, the Han Dynasty expanded
+
+429
+00:18:32,232 --> 00:18:35,592
+China’s borders, crushed northern steppe raiders, and built
+
+430
+00:18:35,592 --> 00:18:38,952
+an empire rivaling Rome in population, wealth, and
+
+431
+00:18:38,952 --> 00:18:39,952
+military reach.
+
+432
+00:18:40,546 --> 00:18:42,826
+The pride of this era ran so deep
+
+433
+00:18:42,826 --> 00:18:45,586
+that two thousand years later, over ninety percent
+
+434
+00:18:45,586 --> 00:18:48,745
+of China’s population doesn't call itself" Qin"— they
+
+435
+00:18:48,745 --> 00:18:51,585
+call themselves the Han people, speaking the Han
+
+436
+00:18:51,585 --> 00:18:53,706
+language, writing Han characters.
+
+437
+00:18:54,256 --> 00:18:56,016
+And right at the heart of Han wealth
+
+438
+00:18:56,096 --> 00:18:58,976
+sat a secret guarded more fiercely than modern
+
+439
+00:18:58,976 --> 00:19:00,256
+nuclear launch codes.
+
+440
+00:19:01,121 --> 00:19:01,841
+Silk.
+
+441
+00:19:02,611 --> 00:19:05,451
+Light as air, warm in winter, cool in
+
+442
+00:19:05,451 --> 00:19:09,651
+summer, shimmering like liquid jewel— no one outside
+
+443
+00:19:09,651 --> 00:19:11,291
+China knew how it was made.
+
+444
+00:19:11,565 --> 00:19:14,484
+Smuggling silkworm eggs or mulberry seeds past the
+
+445
+00:19:14,484 --> 00:19:17,205
+western border gates meant instant execution.
+
+446
+00:19:18,051 --> 00:19:21,650
+In 138 BC, Emperor Wu dispatched an imperial
+
+447
+00:19:21,650 --> 00:19:24,731
+envoy named Zhang Qian into the uncharted deserts
+
+448
+00:19:24,731 --> 00:19:27,491
+of Central Asia to forge military alliances.
+
+449
+00:19:28,145 --> 00:19:30,985
+Captured by nomads for ten years, Zhang Qian
+
+450
+00:19:30,985 --> 00:19:34,985
+escaped, pushed onward into modern Uzbekistan and Afghanistan,
+
+451
+00:19:35,185 --> 00:19:38,265
+and returned with intelligence of vast western kingdoms
+
+452
+00:19:38,265 --> 00:19:39,825
+hungry for Chinese goods.
+
+453
+00:19:40,621 --> 00:19:41,901
+The Silk Road was born.
+
+454
+00:19:42,621 --> 00:19:46,101
+Camel caravans braved blistering deserts and freezing mountain
+
+455
+00:19:46,101 --> 00:19:48,701
+passes to haul bolts of Chinese silk four
+
+456
+00:19:48,701 --> 00:19:49,941
+thousand miles west.
+
+457
+00:19:50,455 --> 00:19:53,654
+When that fabric reached imperial Rome, Roman patricians
+
+458
+00:19:53,654 --> 00:19:56,495
+went wild for it— draining so much Roman
+
+459
+00:19:56,495 --> 00:19:59,175
+gold and silver eastward that the Senate actually
+
+460
+00:19:59,175 --> 00:20:01,654
+tried to ban men from wearing silk to
+
+461
+00:20:01,654 --> 00:20:03,254
+stop the economic hemorrhage.
+
+462
+00:20:03,907 --> 00:20:07,156
+Hilariously, Romans had no clue where China even
+
+463
+00:20:07,156 --> 00:20:10,574
+was; Roman writers solemnly claimed silk was combed
+
+464
+00:20:10,574 --> 00:20:12,449
+off the leaves of magical trees in the
+
+465
+00:20:12,449 --> 00:20:13,197
+far east.
+
+466
+00:20:14,144 --> 00:20:17,944
+Meanwhile, back inside Han China around 105 AD,
+
+467
+00:20:18,144 --> 00:20:21,064
+a palace eunuch named Cai Lun mashed mulberry
+
+468
+00:20:21,064 --> 00:20:24,543
+bark, hemp waste, old rags, and fishnets into
+
+469
+00:20:24,543 --> 00:20:27,143
+a wet pulp, pressed it thin, and dried
+
+470
+00:20:27,143 --> 00:20:27,744
+it in the sun.
+
+471
+00:20:28,108 --> 00:20:29,348
+He perfected paper.
+
+472
+00:20:30,214 --> 00:20:31,254
+Think about what that meant.
+
+473
+00:20:31,898 --> 00:20:34,617
+While Europe was still scraping expensive calfskins to
+
+474
+00:20:34,617 --> 00:20:37,658
+make parchment, China could produce cheap books, tax
+
+475
+00:20:37,658 --> 00:20:40,097
+records, maps, and decrees at scale.
+
+476
+00:20:40,738 --> 00:20:42,138
+Knowledge became portable.
+
+477
+00:20:42,754 --> 00:20:45,153
+Yet even the golden Han couldn't outrun the
+
+478
+00:20:45,153 --> 00:20:46,073
+Mandate of Heaven.
+
+479
+00:20:46,994 --> 00:20:49,754
+By the late second century AD, child emperors
+
+480
+00:20:49,754 --> 00:20:52,034
+sat on the throne while corrupt eunuchs and
+
+481
+00:20:52,034 --> 00:20:54,674
+rival empresses’ clans looted the treasury.
+
+482
+00:20:55,338 --> 00:20:56,618
+Famines struck.
+
+483
+00:20:56,698 --> 00:21:00,418
+A millenarian peasant uprising— the Yellow Turban Rebellion—
+
+484
+00:21:00,498 --> 00:21:02,018
+ripped the countryside open.
+
+485
+00:21:02,788 --> 00:21:04,827
+To crush it, the court handed armies to
+
+486
+00:21:04,827 --> 00:21:06,188
+regional warlords.
+
+487
+00:21:06,764 --> 00:21:09,603
+The warlords crushed the rebels— and then turned
+
+488
+00:21:09,603 --> 00:21:10,884
+their swords on each other.
+
+489
+00:21:11,434 --> 00:21:14,994
+In 220 AD, the Han Dynasty flatlined, plunging
+
+490
+00:21:14,994 --> 00:21:18,514
+China into the legendary, bloody Three Kingdoms era,
+
+491
+00:21:18,634 --> 00:21:21,434
+followed by centuries of nomadic invasions from the
+
+492
+00:21:21,434 --> 00:21:21,953
+north.
+
+493
+00:21:22,523 --> 00:21:26,483
+Between war, plague, and mass displacement, census records
+
+494
+00:21:26,483 --> 00:21:30,682
+plummeted catastrophically— from over fifty million registered people
+
+495
+00:21:30,723 --> 00:21:32,682
+down to barely sixteen million.
+
+496
+00:21:33,679 --> 00:21:36,519
+For nearly four hundred years, China looked just
+
+497
+00:21:36,519 --> 00:21:41,239
+like post-Roman Europe: fractured, bloodied, ruled by competing
+
+498
+00:21:41,239 --> 00:21:42,799
+warlords and foreign tribes.
+
+499
+00:21:43,193 --> 00:21:45,273
+By all logic, the story of a unified
+
+500
+00:21:45,273 --> 00:21:46,992
+China should have ended right here.
+
+501
+00:21:47,929 --> 00:21:50,968
+Instead, it was just catching its breath— preparing
+
+502
+00:21:50,968 --> 00:21:53,489
+for a comeback so dazzling it would turn
+
+503
+00:21:53,489 --> 00:21:56,168
+China into the capital of the entire medieval
+
+504
+00:21:56,168 --> 00:21:56,809
+world.
+
+505
+00:21:57,629 --> 00:21:59,269
+If you could step into a time machine
+
+506
+00:21:59,269 --> 00:22:01,829
+in the year 700 AD, London was a
+
+507
+00:22:01,829 --> 00:22:03,789
+muddy cluster of thatched huts.
+
+508
+00:22:04,423 --> 00:22:06,343
+Paris was a sleepy river town.
+
+509
+00:22:06,949 --> 00:22:09,989
+And Chang’an, capital of China’s Tang Dynasty, was
+
+510
+00:22:09,989 --> 00:22:12,989
+a blazing metropolis of over one million people—
+
+511
+00:22:12,989 --> 00:22:16,749
+the largest, richest, most cosmopolitan city on planet
+
+512
+00:22:16,749 --> 00:22:17,109
+Earth.
+
+513
+00:22:18,029 --> 00:22:21,229
+Founded in 618 AD after the brief, brutal
+
+514
+00:22:21,229 --> 00:22:24,829
+Sui Dynasty forcefully stitched China back together and
+
+515
+00:22:24,829 --> 00:22:27,469
+dug the colossal Grand Canal linking north and
+
+516
+00:22:27,469 --> 00:22:30,309
+south, the Tang Dynasty was China at peak
+
+517
+00:22:30,309 --> 00:22:31,149
+confidence.
+
+518
+00:22:32,029 --> 00:22:34,389
+Walk down Chang’an’s West Market and you would
+
+519
+00:22:34,389 --> 00:22:37,509
+brush shoulders with Persian silver merchants, Arab spice
+
+520
+00:22:37,509 --> 00:22:41,829
+traders, Buddhist monks from India, Korean diplomats, Japanese
+
+521
+00:22:41,829 --> 00:22:45,149
+students copying city blueprints to build Kyoto, and
+
+522
+00:22:45,149 --> 00:22:47,709
+Turkic cavalrymen serving in the imperial guard.
+
+523
+00:22:48,373 --> 00:22:52,853
+Christian churches, Zoroastrian fire temples, mosques, and Buddhist
+
+524
+00:22:52,853 --> 00:22:56,053
+pagodas stood within walking distance of each other.
+
+525
+00:22:56,589 --> 00:22:59,029
+Poetry became a national obsession.
+
+526
+00:22:59,683 --> 00:23:02,722
+The eccentric genius Li Bai wandered the empire
+
+527
+00:23:02,722 --> 00:23:06,923
+drinking wine, writing verses about moonlight, exile, and
+
+528
+00:23:06,923 --> 00:23:11,003
+brotherhood that Chinese schoolchildren still memorize thirteen centuries
+
+529
+00:23:11,003 --> 00:23:11,562
+later.
+
+530
+00:23:12,349 --> 00:23:14,629
+And right at the summit of this hyper-patriarchal
+
+531
+00:23:14,629 --> 00:23:18,469
+empire sat the single most astonishing political survivor
+
+532
+00:23:18,469 --> 00:23:19,749
+in Chinese history.
+
+533
+00:23:20,579 --> 00:23:22,499
+Her name was Wu Zetian.
+
+534
+00:23:23,049 --> 00:23:25,569
+She entered the Tang palace at age fourteen
+
+535
+00:23:25,569 --> 00:23:29,009
+as a low-ranking fifth-tier concubine— one of hundreds
+
+536
+00:23:29,009 --> 00:23:31,689
+of women expected to live and die invisible
+
+537
+00:23:31,689 --> 00:23:32,889
+inside the inner court.
+
+538
+00:23:33,592 --> 00:23:36,741
+When the emperor died, custom dictated she shave
+
+539
+00:23:36,741 --> 00:23:38,443
+her head and spend the rest of her
+
+540
+00:23:38,443 --> 00:23:40,826
+life locked away in a Buddhist nunnery.
+
+541
+00:23:41,376 --> 00:23:43,815
+Wu Zetian had other plans.
+
+542
+00:23:44,790 --> 00:23:47,597
+Before the old emperor died, she had quietly
+
+543
+00:23:47,598 --> 00:23:50,322
+captivated his heir, Emperor Gaozong.
+
+544
+00:23:51,006 --> 00:23:54,155
+She engineered her own recall from the monastery,
+
+545
+00:23:54,198 --> 00:23:57,559
+outmaneuvered the reigning empress in a ruthless palace
+
+546
+00:23:57,559 --> 00:24:00,749
+intrigue that ended with her rivals dead, and
+
+547
+00:24:00,750 --> 00:24:03,261
+claimed the title of Empress herself.
+
+548
+00:24:03,495 --> 00:24:07,095
+When her husband suffered debilitating strokes, Wu Zetian
+
+549
+00:24:07,095 --> 00:24:09,495
+sat literally behind a silk curtain at court
+
+550
+00:24:09,495 --> 00:24:12,735
+audiences, running the entire empire in his name.
+
+551
+00:24:13,500 --> 00:24:17,074
+After he died, she installed— and swiftly deposed—
+
+552
+00:24:17,201 --> 00:24:18,265
+her own sons.
+
+553
+00:24:18,894 --> 00:24:22,453
+Then, in 690 AD, she shattered four thousand
+
+554
+00:24:22,453 --> 00:24:23,414
+years of precedent.
+
+555
+00:24:24,044 --> 00:24:25,324
+She didn't rule as regent.
+
+556
+00:24:25,704 --> 00:24:27,504
+She didn't hide behind a male puppet.
+
+557
+00:24:28,194 --> 00:24:30,194
+She placed the dragon crown on her own
+
+558
+00:24:30,194 --> 00:24:33,674
+head and declared herself Emperor— the only woman
+
+559
+00:24:33,674 --> 00:24:35,953
+in all of Chinese history to rule the
+
+560
+00:24:35,953 --> 00:24:37,674
+empire in her own right.
+
+561
+00:24:38,550 --> 00:24:41,910
+Confucian historians loathed her for her ruthless rise
+
+562
+00:24:41,910 --> 00:24:43,230
+and secret police.
+
+563
+00:24:43,794 --> 00:24:46,473
+Yet even her fiercest critics couldn't deny the
+
+564
+00:24:46,473 --> 00:24:49,634
+results: she expanded the civil service exams to
+
+565
+00:24:49,634 --> 00:24:54,354
+break aristocratic monopolies, slashed taxes on peasants, secured
+
+566
+00:24:54,354 --> 00:24:57,634
+the Silk Road, and promoted officials purely on talent
+
+567
+00:24:57,794 --> 00:24:59,194
+rather than family name.
+
+568
+00:24:59,404 --> 00:25:01,843
+Under her watch, the Tang engine roared.
+
+569
+00:25:02,560 --> 00:25:04,719
+Yet prosperity bred complacency.
+
+570
+00:25:05,590 --> 00:25:08,430
+To guard its sprawling borders, the Tang court began
+
+571
+00:25:08,430 --> 00:25:12,070
+handing massive standing armies to non-Chinese frontier generals.
+
+572
+00:25:12,734 --> 00:25:15,893
+In 755 AD, one of those favorites— a
+
+573
+00:25:15,893 --> 00:25:21,133
+charismatic, half-Sogdian, half-Turkic general named An Lushan— marched
+
+574
+00:25:21,133 --> 00:25:24,133
+two hundred thousand battle-hardened troops straight toward the
+
+575
+00:25:24,133 --> 00:25:24,573
+capital.
+
+576
+00:25:25,210 --> 00:25:28,210
+The An Lushan Rebellion tore the Tang Dynasty
+
+577
+00:25:28,210 --> 00:25:29,009
+in half.
+
+578
+00:25:29,584 --> 00:25:30,904
+Chang’an was sacked.
+
+579
+00:25:30,904 --> 00:25:34,744
+The emperor fled weeping into the mountains, forced
+
+580
+00:25:34,744 --> 00:25:37,383
+by his own mutinous guards to execute his
+
+581
+00:25:37,383 --> 00:25:40,624
+beloved concubine Yang Guifei just to keep his
+
+582
+00:25:40,624 --> 00:25:41,064
+throne.
+
+583
+00:25:41,803 --> 00:25:45,335
+Eight years of civil war, famine, and administrative
+
+584
+00:25:45,335 --> 00:25:48,228
+collapse wiped tens of millions from the tax
+
+585
+00:25:48,229 --> 00:25:48,739
+rolls.
+
+586
+00:25:49,385 --> 00:25:51,944
+The Tang limped on for another century, but
+
+587
+00:25:51,944 --> 00:25:53,985
+its golden age bled out in the mud.
+
+588
+00:25:54,651 --> 00:25:57,291
+When China rebooted yet again in 960 AD
+
+589
+00:25:57,291 --> 00:26:00,251
+under the Song Dynasty, its founders swore one
+
+590
+00:26:00,251 --> 00:26:03,371
+solemn vow: Never again will a swaggering general
+
+591
+00:26:03,371 --> 00:26:04,850
+destroy this empire.
+
+592
+00:26:05,400 --> 00:26:07,679
+The Song Emperor invited his top generals to
+
+593
+00:26:07,679 --> 00:26:10,840
+a lavish banquet, handed them generous pensions, and
+
+594
+00:26:10,840 --> 00:26:12,960
+politely stripped them of military command.
+
+595
+00:26:13,539 --> 00:26:16,979
+Governance was handed almost completely to scholar-officials chosen
+
+596
+00:26:16,979 --> 00:26:19,459
+through rigorous, anonymous written exams.
+
+597
+00:26:20,355 --> 00:26:22,035
+The trade-off was stark.
+
+598
+00:26:22,075 --> 00:26:24,955
+Militarily, the Song were never as dominant as
+
+599
+00:26:24,955 --> 00:26:25,675
+the Tang.
+
+600
+00:26:26,215 --> 00:26:28,455
+Intellectually and economically?
+
+601
+00:26:28,815 --> 00:26:31,375
+They came closer to an Industrial Revolution than
+
+602
+00:26:31,415 --> 00:26:33,895
+any society before eighteenth-century Britain.
+
+603
+00:26:34,895 --> 00:26:38,014
+Seven hundred years before the European Enlightenment, Song
+
+604
+00:26:38,014 --> 00:26:42,335
+engineers invented movable-type printing, flooding cities with affordable
+
+605
+00:26:42,335 --> 00:26:45,134
+books on medicine, agriculture, and poetry.
+
+606
+00:26:45,829 --> 00:26:48,749
+Song merchants became the first civilization in history
+
+607
+00:26:48,749 --> 00:26:51,469
+to run an economy on government-backed paper money.
+
+608
+00:26:51,989 --> 00:26:55,869
+Song navigators harnessed the magnetic compass, guiding ocean-going
+
+609
+00:26:55,869 --> 00:26:57,629
+junks across open seas.
+
+610
+00:26:58,059 --> 00:27:00,818
+Coal-fired blast furnaces in northern China were churning
+
+611
+00:27:00,818 --> 00:27:04,589
+out more iron per year in 1078 than all
+
+612
+00:27:04,589 --> 00:27:07,068
+of Europe would produce seven centuries later.
+
+613
+00:27:07,795 --> 00:27:12,155
+And then, inside quiet Daoist laboratories, Song alchemists
+
+614
+00:27:12,155 --> 00:27:15,275
+made a mistake that changed human warfare forever.
+
+615
+00:27:16,165 --> 00:27:18,605
+Just like Qin Shi Huang’s doctors a millennium
+
+616
+00:27:18,605 --> 00:27:21,885
+earlier, Song alchemists were hunting for an elixir
+
+617
+00:27:21,885 --> 00:27:22,885
+of eternal life.
+
+618
+00:27:23,509 --> 00:27:27,549
+Instead, they mixed sulfur, charcoal, and saltpeter— and
+
+619
+00:27:27,549 --> 00:27:29,589
+accidentally invented gunpowder.
+
+620
+00:27:30,085 --> 00:27:32,285
+At first, the Song used it for dazzling
+
+621
+00:27:32,285 --> 00:27:36,565
+fireworks, flaming arrows, fire lances, and primitive iron
+
+622
+00:27:36,565 --> 00:27:38,325
+bombs hurled from catapults.
+
+623
+00:27:39,009 --> 00:27:41,889
+They didn't realize they had just unlocked the
+
+624
+00:27:41,889 --> 00:27:45,329
+ultimate weapon of mass destruction— right under the
+
+625
+00:27:45,329 --> 00:27:47,969
+noses of the deadliest cavalry empire the planet
+
+626
+00:27:47,969 --> 00:27:47,969
+had ever seen.
+
+627
+00:27:48,765 --> 00:27:51,364
+North of the border, on the windswept Mongolian
+
+628
+00:27:51,364 --> 00:27:54,525
+steppe, a ruthless conqueror named Genghis Khan had
+
+629
+00:27:54,525 --> 00:27:56,165
+united the nomadic tribes.
+
+630
+00:27:56,819 --> 00:28:00,059
+And his grandson, Kublai Khan, was staring south
+
+631
+00:28:00,059 --> 00:28:02,699
+at the richest prize on Earth— watching those
+
+632
+00:28:02,699 --> 00:28:06,778
+Song fire-bombs explode, taking notes, and hiring defected
+
+633
+00:28:06,778 --> 00:28:08,858
+engineers to build even bigger ones.
+
+634
+00:28:09,535 --> 00:28:11,974
+The smartest civilization on Earth was about to
+
+635
+00:28:11,974 --> 00:28:14,615
+collide with an unstoppable storm.
+
+636
+00:28:15,315 --> 00:28:17,155
+The Song didn't fall easily.
+
+637
+00:28:17,659 --> 00:28:20,059
+They fought the Mongol war machine longer and
+
+638
+00:28:20,059 --> 00:28:23,059
+harder than anyone in Eurasia— holding out for
+
+639
+00:28:23,059 --> 00:28:26,058
+more than forty grueling years, far longer than
+
+640
+00:28:26,058 --> 00:28:28,058
+Baghdad, Russia, or Eastern Europe.
+
+641
+00:28:28,608 --> 00:28:29,928
+But Kublai Khan adapted.
+
+642
+00:28:30,208 --> 00:28:32,648
+He recruited Middle Eastern siege engineers to build
+
+643
+00:28:32,648 --> 00:28:35,888
+massive counterweight trebuchets, built his own river navy,
+
+644
+00:28:36,088 --> 00:28:39,088
+and weaponized China’s own gunpowder against Song walls.
+
+645
+00:28:39,467 --> 00:28:43,367
+In 1279, after a desperate naval battle off the
+
+646
+00:28:43,367 --> 00:28:46,007
+southern coast, a loyal Song minister lifted the
+
+647
+00:28:46,007 --> 00:28:49,007
+eight-year-old boy emperor onto his back and leaped
+
+648
+00:28:49,007 --> 00:28:51,127
+into the sea rather than surrender.
+
+649
+00:28:51,883 --> 00:28:54,203
+For the first time in four thousand years,
+
+650
+00:28:54,323 --> 00:28:56,923
+all of China belonged to foreign conquerors.
+
+651
+00:28:57,583 --> 00:28:59,623
+Kublai Khan didn't burn China down and turn
+
+652
+00:28:59,623 --> 00:29:02,463
+it into pastureland, as some Mongol hardliners wanted.
+
+653
+00:29:03,217 --> 00:29:06,417
+Instead, he made a stunning calculation: to rule
+
+654
+00:29:06,417 --> 00:29:09,297
+China, he had to become a Chinese emperor.
+
+655
+00:29:09,867 --> 00:29:12,227
+He adopted the Mandate of Heaven, named his
+
+656
+00:29:12,227 --> 00:29:14,867
+ruling house the Yuan Dynasty, and built a
+
+657
+00:29:14,867 --> 00:29:18,067
+gleaming new capital in the north— Dadu, the
+
+658
+00:29:18,067 --> 00:29:20,387
+direct foundation of modern Beijing.
+
+659
+00:29:21,123 --> 00:29:23,682
+When a young Venetian merchant named Marco Polo
+
+660
+00:29:23,682 --> 00:29:26,883
+arrived at Kublai’s court, Europeans back home thought
+
+661
+00:29:26,883 --> 00:29:28,243
+he was lying out of his mind.
+
+662
+00:29:28,588 --> 00:29:29,838
+Paper that bought gold?
+
+663
+00:29:30,463 --> 00:29:33,837
+Black rocks— coal— that burned like wood?
+
+664
+00:29:34,364 --> 00:29:36,926
+A postal relay network spanning thousands of miles?
+
+665
+00:29:37,637 --> 00:29:40,357
+Compared to Yuan China, medieval Europe looked like
+
+666
+00:29:40,357 --> 00:29:41,717
+a backwater village.
+
+667
+00:29:42,503 --> 00:29:44,783
+Yet beneath the splendor, the Mongols made a
+
+668
+00:29:44,783 --> 00:29:46,022
+fatal mistake.
+
+669
+00:29:46,307 --> 00:29:49,467
+They institutionalized a four-tier ethnic caste system.
+
+670
+00:29:50,017 --> 00:29:51,457
+Mongols at the top.
+
+671
+00:29:51,577 --> 00:29:53,457
+Central Asian foreigners second.
+
+672
+00:29:54,137 --> 00:29:55,697
+Northern Chinese third.
+
+673
+00:29:55,737 --> 00:29:58,297
+Southern Han Chinese— the vast majority of the
+
+674
+00:29:58,297 --> 00:30:01,377
+population— locked at the very bottom, barred from
+
+675
+00:30:01,377 --> 00:30:03,577
+owning weapons or holding top posts.
+
+676
+00:30:04,493 --> 00:30:06,413
+Then the classic warning signs hit.
+
+677
+00:30:06,857 --> 00:30:08,856
+The Yellow River burst its dikes.
+
+678
+00:30:09,556 --> 00:30:11,428
+Famine swept the plains.
+
+679
+00:30:11,725 --> 00:30:15,556
+Bubonic plague— the Black Death— erupted along the
+
+680
+00:30:15,556 --> 00:30:16,407
+trade routes.
+
+681
+00:30:17,074 --> 00:30:20,153
+Peasant secret societies began whispering that Heaven had
+
+682
+00:30:20,153 --> 00:30:21,834
+revoked the Mongols' Mandate.
+
+683
+00:30:22,730 --> 00:30:24,210
+And the man who rose to drive the
+
+684
+00:30:24,210 --> 00:30:27,290
+world’s greatest conquerors back onto the steppe started
+
+685
+00:30:27,290 --> 00:30:29,290
+lower than even Liu Bang had.
+
+686
+00:30:29,840 --> 00:30:32,040
+His name was Zhu Yuanzhang.
+
+687
+00:30:32,648 --> 00:30:35,839
+Born to impoverished tenant farmers, he watched a
+
+688
+00:30:35,839 --> 00:30:38,946
+catastrophic drought and plague kill his parents and
+
+689
+00:30:38,946 --> 00:30:41,201
+brothers in a matter of weeks.
+
+690
+00:30:41,862 --> 00:30:44,262
+Too poor to buy coffins, he buried them
+
+691
+00:30:44,262 --> 00:30:45,662
+wrapped in straw mats.
+
+692
+00:30:46,082 --> 00:30:48,762
+To avoid starving, he shaved his head, joined
+
+693
+00:30:48,762 --> 00:30:51,442
+a Buddhist monastery, and wandered the countryside for
+
+694
+00:30:51,442 --> 00:30:53,682
+three years begging for scraps with a wooden
+
+695
+00:30:53,682 --> 00:30:54,201
+bowl.
+
+696
+00:30:55,068 --> 00:30:57,627
+Nobody guessed that this starving beggar possessed one
+
+697
+00:30:57,627 --> 00:31:00,468
+of the sharpest strategic minds in military history.
+
+698
+00:31:00,962 --> 00:31:04,001
+Joining the Red Turban rebels, Zhu rose rapidly
+
+699
+00:31:04,001 --> 00:31:07,562
+through sheer discipline and ruthlessness— forbidding his troops
+
+700
+00:31:07,562 --> 00:31:10,842
+from looting peasants, winning the countryside’s loyalty, and
+
+701
+00:31:10,842 --> 00:31:14,522
+systematically crushing both rival rebels and Mongol armies.
+
+702
+00:31:15,188 --> 00:31:19,168
+In 1368, the beggar monk drove the last Mongol
+
+703
+00:31:19,168 --> 00:31:21,768
+emperor out of Beijing and proclaimed the Ming
+
+704
+00:31:21,768 --> 00:31:23,808
+Dynasty— meaning Brilliant.
+
+705
+00:31:24,458 --> 00:31:26,218
+The Ming were determined to prove to the
+
+706
+00:31:26,218 --> 00:31:29,458
+world— and to themselves— that China was back,
+
+707
+00:31:29,498 --> 00:31:31,258
+unbreakable, and supreme.
+
+708
+00:31:31,982 --> 00:31:34,302
+They rebuilt the Great Wall in the iconic
+
+709
+00:31:34,302 --> 00:31:36,822
+brick-and-stone majesty tourists walk today.
+
+710
+00:31:37,482 --> 00:31:40,161
+In the heart of Beijing, a million laborers
+
+711
+00:31:40,161 --> 00:31:45,082
+constructed the Forbidden City— 980 crimson-and-gold palaces surrounded
+
+712
+00:31:45,082 --> 00:31:48,401
+by moats, designed to project cosmic harmony and
+
+713
+00:31:48,401 --> 00:31:49,641
+untouchable power.
+
+714
+00:31:50,258 --> 00:31:53,798
+And then, in 1405, the Ming launched a maritime
+
+715
+00:31:53,798 --> 00:31:56,798
+project so staggering it defies belief.
+
+716
+00:31:57,478 --> 00:32:01,357
+Commanded by Zheng He— a towering, six-foot-plus Muslim
+
+717
+00:32:01,357 --> 00:32:03,918
+eunuch admiral— more than two hundred and fifty
+
+718
+00:32:03,918 --> 00:32:06,438
+wooden ships sailed out of Nanjing, crewed by
+
+719
+00:32:06,438 --> 00:32:10,517
+twenty-seven thousand sailors, soldiers, diplomats, and doctors.
+
+720
+00:32:11,408 --> 00:32:12,288
+Look at the scale.
+
+721
+00:32:12,648 --> 00:32:15,328
+Eighty years later, Christopher Columbus would cross the
+
+722
+00:32:15,328 --> 00:32:19,048
+Atlantic in three tiny ships, the largest barely
+
+723
+00:32:19,048 --> 00:32:20,327
+eighty-five feet long.
+
+724
+00:32:21,122 --> 00:32:23,561
+Zheng He’s flagship treasure ships were reported to
+
+725
+00:32:23,561 --> 00:32:26,362
+stretch up to four hundred feet, carrying nine
+
+726
+00:32:26,362 --> 00:32:30,001
+masts, watertight bulkheads, and fresh vegetable gardens on
+
+727
+00:32:30,001 --> 00:32:30,562
+deck.
+
+728
+00:32:31,112 --> 00:32:34,871
+Over seven epic voyages, Zheng He’s armada projected
+
+729
+00:32:34,871 --> 00:32:38,712
+Chinese power across Southeast Asia, India, Arabia, and
+
+730
+00:32:38,712 --> 00:32:40,311
+down the coast of East Africa.
+
+731
+00:32:40,951 --> 00:32:44,151
+Unlike European conquistadors who came later, he wasn't
+
+732
+00:32:44,151 --> 00:32:46,871
+hunting for colonies to enslave— he was collecting
+
+733
+00:32:46,871 --> 00:32:50,671
+tribute, trading silk and porcelain, securing sea lanes,
+
+734
+00:32:50,751 --> 00:32:53,030
+and reminding thirty kingdoms who sat at the
+
+735
+00:32:53,030 --> 00:32:54,071
+center of the world.
+
+736
+00:32:54,651 --> 00:32:58,051
+In 1414, his fleet even sailed back to Beijing
+
+737
+00:32:58,051 --> 00:33:01,411
+carrying a live African giraffe, which stunned courtiers
+
+738
+00:33:01,411 --> 00:33:03,931
+hailed as a mythical qilin— an omen of
+
+739
+00:33:03,931 --> 00:33:05,131
+heavenly perfection.
+
+740
+00:33:05,777 --> 00:33:07,337
+China owned the oceans.
+
+741
+00:33:07,577 --> 00:33:09,457
+Nobody on Earth could have stopped them from
+
+742
+00:33:09,457 --> 00:33:12,857
+rounding Africa, sailing into the Atlantic, and discovering
+
+743
+00:33:12,857 --> 00:33:13,737
+Europe first.
+
+744
+00:33:14,657 --> 00:33:16,776
+And then, at the exact zenith of its
+
+745
+00:33:16,776 --> 00:33:20,297
+maritime dominance, China made arguably the most fateful
+
+746
+00:33:20,297 --> 00:33:22,337
+strategic blunder in world history.
+
+747
+00:33:23,226 --> 00:33:27,864
+After the ambitious Yongle Emperor died, conservative Confucian court
+
+748
+00:33:27,865 --> 00:33:30,757
+officials looked at Zheng He’s voyages and saw
+
+749
+00:33:30,758 --> 00:33:33,651
+only one thing: a bottomless money pit.
+
+750
+00:33:34,153 --> 00:33:36,633
+The real threat, they argued, was still northern
+
+751
+00:33:36,633 --> 00:33:38,553
+nomads— not ocean trade.
+
+752
+00:33:38,813 --> 00:33:41,013
+China already had everything it needed within its
+
+753
+00:33:41,013 --> 00:33:41,772
+own borders.
+
+754
+00:33:42,579 --> 00:33:43,859
+So the court shut it down.
+
+755
+00:33:44,809 --> 00:33:47,249
+Ocean-going ships with more than two masts were
+
+756
+00:33:47,249 --> 00:33:48,368
+declared illegal.
+
+757
+00:33:48,912 --> 00:33:50,146
+Shipyards rotted.
+
+758
+00:33:50,614 --> 00:33:54,103
+Zheng He’s meticulously drawn navigation logs were reportedly
+
+759
+00:33:54,104 --> 00:33:57,040
+confiscated and burned to prevent future emperors from
+
+760
+00:33:57,040 --> 00:33:58,570
+getting expensive ideas.
+
+761
+00:33:59,262 --> 00:34:01,422
+Pause on the timing of that tragedy.
+
+762
+00:34:02,252 --> 00:34:04,972
+Just as Portugal, Spain, and soon Britain were
+
+763
+00:34:04,972 --> 00:34:07,892
+launching ships outward to map, trade, and conquer
+
+764
+00:34:07,892 --> 00:34:10,571
+the globe, China slammed its front door, bolted
+
+765
+00:34:10,571 --> 00:34:12,331
+the lock, and turned its back on the
+
+766
+00:34:12,331 --> 00:34:12,692
+sea.
+
+767
+00:34:13,702 --> 00:34:16,821
+Behind that locked door, the familiar rot returned.
+
+768
+00:34:17,446 --> 00:34:20,605
+Corrupt palace eunuchs bled the Ming treasury dry.
+
+769
+00:34:20,916 --> 00:34:23,156
+The Little Ice Age triggered bitter winters and
+
+770
+00:34:23,156 --> 00:34:24,195
+crop failures.
+
+771
+00:34:24,806 --> 00:34:30,136
+Starving peasants rebelled and stormed Beijing in 1644; the
+
+772
+00:34:30,136 --> 00:34:32,495
+last Ming emperor hanged himself from a tree
+
+773
+00:34:32,495 --> 00:34:33,936
+behind the Forbidden City.
+
+774
+00:34:34,782 --> 00:34:37,941
+Seeing the gates open, a disciplined northern horse-riding
+
+775
+00:34:37,941 --> 00:34:41,222
+people— the Manchus— poured through the Great Wall,
+
+776
+00:34:41,262 --> 00:34:44,782
+crushed the rebels, and founded China’s final imperial
+
+777
+00:34:44,782 --> 00:34:46,342
+dynasty: the Qing.
+
+778
+00:34:46,892 --> 00:34:49,691
+To enforce submission, the Manchus issued a chilling
+
+779
+00:34:49,691 --> 00:34:52,692
+decree to every Chinese man: shave the front
+
+780
+00:34:52,692 --> 00:34:54,852
+of your forehead and braid the back into
+
+781
+00:34:54,852 --> 00:34:56,452
+a long Manchu queue.
+
+782
+00:34:56,960 --> 00:35:00,501
+The slogan was terrifyingly simple: Keep your hair
+
+783
+00:35:00,585 --> 00:35:03,210
+and lose your head— or keep your head
+
+784
+00:35:03,252 --> 00:35:04,377
+and lose your hair.
+
+785
+00:35:05,242 --> 00:35:08,801
+Under brilliant early emperors like Kangxi and Qianlong,
+
+786
+00:35:08,801 --> 00:35:13,682
+the Qing doubled China’s landmass— absorbing Taiwan, Tibet,
+
+787
+00:35:13,802 --> 00:35:18,522
+Mongolia, and Xinjiang, creating a multi-ethnic colossus generating
+
+788
+00:35:18,522 --> 00:35:21,322
+nearly a third of the entire planet’s GDP.
+
+789
+00:35:21,962 --> 00:35:23,522
+China looked invincible.
+
+790
+00:35:23,362 --> 00:35:27,461
+In 1793, when Britain sent diplomats begging for open
+
+791
+00:35:27,461 --> 00:35:30,942
+trade, Emperor Qianlong famously wrote back to King
+
+792
+00:35:30,942 --> 00:35:34,182
+George III: We possess all things.
+
+793
+00:35:34,786 --> 00:35:37,465
+We have no need for your country’s manufactures.
+
+794
+00:35:38,412 --> 00:35:41,332
+It was the most expensive miscalculation China ever
+
+795
+00:35:41,332 --> 00:35:41,891
+made.
+
+796
+00:35:42,376 --> 00:35:44,975
+Because while the Qing admired their own reflection,
+
+797
+00:35:45,176 --> 00:35:47,376
+a tiny, rainy island on the other side
+
+798
+00:35:47,376 --> 00:35:49,976
+of the world was unlocking coal, steam, and
+
+799
+00:35:49,976 --> 00:35:52,816
+steel— and preparing to kick China’s locked door
+
+800
+00:35:52,816 --> 00:35:54,215
+straight off its hinges.
+
+801
+00:35:54,832 --> 00:35:57,832
+By the early 1800s, Britain was hopelessly addicted
+
+802
+00:35:57,832 --> 00:35:58,791
+to Chinese tea.
+
+803
+00:35:59,506 --> 00:36:02,306
+Millions of pounds of tea, silk, and porcelain
+
+804
+00:36:02,306 --> 00:36:04,586
+flowed out of southern China every year.
+
+805
+00:36:05,332 --> 00:36:06,332
+The problem?
+
+806
+00:36:06,452 --> 00:36:09,692
+China still wanted nothing Britain made— only pure
+
+807
+00:36:09,692 --> 00:36:10,492
+silver.
+
+808
+00:36:10,926 --> 00:36:13,206
+Britain’s treasury was bleeding dry.
+
+809
+00:36:13,732 --> 00:36:15,612
+So the British East India Company found the
+
+810
+00:36:15,612 --> 00:36:18,372
+one product China’s citizens couldn't say no to:
+
+811
+00:36:18,492 --> 00:36:18,932
+opium.
+
+812
+00:36:19,912 --> 00:36:23,431
+Grown industrially in British-controlled India and smuggled illegally
+
+813
+00:36:23,431 --> 00:36:26,432
+into southern China by fast clippers, opium was
+
+814
+00:36:26,432 --> 00:36:28,231
+pure chemical warfare for profit.
+
+815
+00:36:28,906 --> 00:36:32,505
+Within decades, millions of Chinese— from dockworkers to
+
+816
+00:36:32,505 --> 00:36:35,146
+Qing soldiers and government clerks— were hooked.
+
+817
+00:36:35,856 --> 00:36:37,575
+Families bankrupted themselves.
+
+818
+00:36:37,895 --> 00:36:40,976
+The silver flow reversed violently, draining out of
+
+819
+00:36:40,976 --> 00:36:42,496
+China to pay for poison.
+
+820
+00:36:43,132 --> 00:36:47,992
+In 1839, an incorruptible Qing commissioner named Lin Zexu
+
+821
+00:36:47,992 --> 00:36:48,711
+took a stand.
+
+822
+00:36:49,476 --> 00:36:53,035
+He blockaded foreign warehouses in Canton, confiscated over
+
+823
+00:36:53,035 --> 00:36:56,396
+twenty thousand chests of illegal British opium— nearly
+
+824
+00:36:56,396 --> 00:36:59,235
+three million pounds of drugs— mixed them with
+
+825
+00:36:59,235 --> 00:37:02,516
+lime and saltwater in giant trenches, and flushed
+
+826
+00:37:02,516 --> 00:37:03,235
+them into the sea.
+
+827
+00:37:03,686 --> 00:37:05,566
+He even sent an open letter to Queen
+
+828
+00:37:05,566 --> 00:37:08,526
+Victoria asking how a Christian nation could ban
+
+829
+00:37:08,526 --> 00:37:11,565
+opium at home while forcing it upon China.
+
+830
+00:37:12,432 --> 00:37:13,992
+Britain answered with warships.
+
+831
+00:37:14,542 --> 00:37:16,901
+The First Opium War wasn't a war.
+
+832
+00:37:17,391 --> 00:37:20,191
+It was a horrifying technological ambush.
+
+833
+00:37:20,987 --> 00:37:24,626
+China’s wooden sailing junks and centuries-old matchlock muskets
+
+834
+00:37:24,626 --> 00:37:28,947
+faced Britain’s brand-new iron-hulled, steam-powered gunboats like the
+
+835
+00:37:28,947 --> 00:37:31,547
+Nemesis— ships that didn't even need the wind
+
+836
+00:37:31,547 --> 00:37:34,746
+to maneuver and fired explosive shells from beyond
+
+837
+00:37:34,746 --> 00:37:36,146
+Chinese cannon range.
+
+838
+00:37:36,501 --> 00:37:38,541
+Coastal forts crumbled in hours.
+
+839
+00:37:39,247 --> 00:37:43,067
+In 1842, a stunned Qing court was forced to
+
+840
+00:37:43,067 --> 00:37:45,827
+sign the Treaty of Nanjing— the first of
+
+841
+00:37:45,827 --> 00:37:49,226
+the" Unequal Treaties." China had to pay massive
+
+842
+00:37:49,226 --> 00:37:52,827
+indemnities, open treaty ports to foreign control, grant
+
+843
+00:37:52,827 --> 00:37:55,747
+foreigners immunity from Chinese law, and hand over
+
+844
+00:37:55,747 --> 00:37:57,707
+an island rock called Hong Kong.
+
+845
+00:37:58,527 --> 00:38:01,367
+This single defeat shattered four thousand years of
+
+846
+00:38:01,367 --> 00:38:04,327
+Chinese confidence and opened a dark era still
+
+847
+00:38:04,327 --> 00:38:07,287
+etched into China’s national memory as the Century
+
+848
+00:38:07,287 --> 00:38:08,446
+of Humiliation.
+
+849
+00:38:09,207 --> 00:38:11,007
+And just when it seemed nothing could get
+
+850
+00:38:11,007 --> 00:38:14,247
+worse, China tore itself apart from the inside.
+
+851
+00:38:14,727 --> 00:38:17,787
+In southern China, a stressed-out scholar named Hong
+
+852
+00:38:17,787 --> 00:38:20,887
+Xiuquan failed the grueling civil service exam four
+
+853
+00:38:20,887 --> 00:38:21,807
+times in a row.
+
+854
+00:38:22,451 --> 00:38:25,651
+Shattered, he collapsed into a delirious fever dream—
+
+855
+00:38:25,731 --> 00:38:27,931
+and woke up utterly convinced he was the
+
+856
+00:38:27,931 --> 00:38:30,931
+younger brother of Jesus Christ, commanded by God
+
+857
+00:38:30,931 --> 00:38:33,891
+to exterminate the" Manchu demons" and establish a
+
+858
+00:38:33,891 --> 00:38:35,251
+Heavenly Kingdom on Earth.
+
+859
+00:38:36,107 --> 00:38:37,987
+In a stable empire, he would have been
+
+860
+00:38:37,987 --> 00:38:38,427
+ignored.
+
+861
+00:38:39,011 --> 00:38:42,411
+In a humiliated, starving Qing China, millions of
+
+862
+00:38:42,411 --> 00:38:44,491
+desperate peasants rallied to his banner.
+
+863
+00:38:45,127 --> 00:38:48,807
+The Taiping Rebellion exploded in 1850 and raged for
+
+864
+00:38:48,807 --> 00:38:50,767
+fourteen apocalyptic years.
+
+865
+00:38:51,401 --> 00:38:54,721
+Entire provinces were turned to ash; great cities
+
+866
+00:38:54,721 --> 00:38:57,601
+like Nanjing were besieged until residents ate bark
+
+867
+00:38:57,601 --> 00:38:58,281
+and leather.
+
+868
+00:38:58,870 --> 00:39:01,338
+By the time Qing forces finally crushed the
+
+869
+00:39:01,338 --> 00:39:04,657
+rebellion, an estimated twenty to thirty million people
+
+870
+00:39:04,658 --> 00:39:07,423
+were dead— making it the deadliest civil war
+
+871
+00:39:07,423 --> 00:39:10,104
+in all of human history, killing more people
+
+872
+00:39:10,104 --> 00:39:11,423
+than World War I.
+
+873
+00:39:12,170 --> 00:39:14,849
+The Qing Empire survived as a walking corpse.
+
+874
+00:39:15,284 --> 00:39:21,164
+Foreign powers— Britain, France, Russia, Germany, Japan— carved
+
+875
+00:39:21,164 --> 00:39:23,563
+China into economic spheres of influence like a
+
+876
+00:39:23,563 --> 00:39:24,084
+melon.
+
+877
+00:39:24,764 --> 00:39:28,884
+In 1912, after two thousand years of continuous imperial
+
+878
+00:39:28,884 --> 00:39:31,524
+rule, the Mandate of Heaven didn't pass to
+
+879
+00:39:31,524 --> 00:39:32,563
+a new dynasty.
+
+880
+00:39:33,183 --> 00:39:35,183
+The imperial system itself died.
+
+881
+00:39:35,860 --> 00:39:38,820
+The final emperor, a bewildered six-year-old boy named
+
+882
+00:39:38,820 --> 00:39:42,140
+Puyi, signed his abdication without even understanding what
+
+883
+00:39:42,140 --> 00:39:42,940
+the paper meant.
+
+884
+00:39:43,490 --> 00:39:46,329
+What followed was forty years of pure nightmare.
+
+885
+00:39:47,185 --> 00:39:50,664
+Regional warlords carved the country into private fiefdoms.
+
+886
+00:39:51,356 --> 00:39:55,781
+Then, in the 1930s, Imperial Japan invaded— launching
+
+887
+00:39:55,781 --> 00:39:58,887
+a brutal war of conquest marked by massacres
+
+888
+00:39:58,888 --> 00:40:03,695
+like Nanjing, biological warfare, and scorched-earth devastation that
+
+889
+00:40:03,696 --> 00:40:06,376
+killed up to twenty million Chinese citizens during
+
+890
+00:40:06,376 --> 00:40:07,398
+World War II.
+
+891
+00:40:07,930 --> 00:40:11,010
+Even as Japanese bombs fell, two rival Chinese
+
+892
+00:40:11,010 --> 00:40:13,370
+movements fought a ruthless civil war for the
+
+893
+00:40:13,370 --> 00:40:16,609
+country’s future: the Nationalists, led by Chiang Kai-shek,
+
+894
+00:40:16,609 --> 00:40:18,930
+backed by urban elites and Western allies; and
+
+895
+00:40:18,930 --> 00:40:22,529
+the Chinese Communist Party, led by a relentless,
+
+896
+00:40:22,570 --> 00:40:26,410
+iron-willed farmer’s son named Mao Zedong, who organized
+
+897
+00:40:26,410 --> 00:40:29,050
+millions of impoverished peasants in the countryside.
+
+898
+00:40:29,920 --> 00:40:34,680
+When Japan surrendered in 1945, the civil war erupted
+
+899
+00:40:34,680 --> 00:40:35,680
+at full throttle.
+
+900
+00:40:36,044 --> 00:40:41,317
+By 1949, the corrupt, hyperinflation-crippled Nationalist government collapsed and
+
+901
+00:40:41,317 --> 00:40:42,998
+retreated to the island of Taiwan.
+
+902
+00:40:43,724 --> 00:40:47,847
+On October 1, 1949, standing atop the Gate of Heavenly
+
+903
+00:40:47,847 --> 00:40:50,407
+Peace in Beijing— the very threshold of the
+
+904
+00:40:50,407 --> 00:40:53,567
+old Forbidden City— Mao Zedong looked out over
+
+905
+00:40:53,567 --> 00:40:55,687
+a sea of red flags and declared the
+
+906
+00:40:55,687 --> 00:40:58,397
+birth of the People’s Republic of China." The
+
+907
+00:40:58,397 --> 00:41:02,417
+Chinese people," he proclaimed," have stood up." Once
+
+908
+00:41:02,417 --> 00:41:05,977
+again, against impossible odds, the broken pieces had
+
+909
+00:41:05,977 --> 00:41:08,737
+been hammered back into a single unified state.
+
+910
+00:41:09,587 --> 00:41:11,907
+Yet unity did not bring peace.
+
+911
+00:41:12,361 --> 00:41:16,281
+Driven by radical revolutionary zeal, Mao launched two
+
+912
+00:41:16,281 --> 00:41:19,841
+self-inflicted catastrophes that nearly broke the country all
+
+913
+00:41:19,841 --> 00:41:20,600
+over again.
+
+914
+00:41:21,237 --> 00:41:25,856
+In 1958, desperate to overtake Britain’s steel output overnight,
+
+915
+00:41:26,016 --> 00:41:28,337
+Mao launched the Great Leap Forward.
+
+916
+00:41:28,881 --> 00:41:31,841
+Peasants were herded into massive communes and ordered
+
+917
+00:41:31,841 --> 00:41:34,161
+to melt down their own plows, woks, and
+
+918
+00:41:34,161 --> 00:41:37,761
+tools in crude backyard furnaces to make" steel"—
+
+919
+00:41:37,880 --> 00:41:40,640
+producing useless lumps of brittle scrap metal while
+
+920
+00:41:40,640 --> 00:41:42,960
+crops rotted unharvested in the fields.
+
+921
+00:41:43,591 --> 00:41:47,270
+Local officials, terrified of punishment, faked bumper harvest
+
+922
+00:41:47,270 --> 00:41:49,711
+numbers while the state exported grain anyway.
+
+923
+00:41:50,614 --> 00:41:53,209
+The result was the worst man-made famine in
+
+924
+00:41:53,209 --> 00:41:57,337
+human history— starving between twenty and forty-five million
+
+925
+00:41:57,337 --> 00:41:58,230
+people to death.
+
+926
+00:41:58,780 --> 00:42:01,340
+Less than a decade later, seeking to purge
+
+927
+00:42:01,340 --> 00:42:05,420
+political rivals and smash" old habits," Mao unleashed
+
+928
+00:42:05,420 --> 00:42:06,899
+the Cultural Revolution.
+
+929
+00:42:07,429 --> 00:42:10,389
+Millions of fanatical youth— the Red Guards— were
+
+930
+00:42:10,389 --> 00:42:15,069
+encouraged to attack teachers, humiliate officials, smash four-thousand-year-old
+
+931
+00:42:15,069 --> 00:42:17,349
+temples, and burn classical texts.
+
+932
+00:42:18,019 --> 00:42:21,578
+For ten agonizing years, neighbor turned against neighbor,
+
+933
+00:42:21,658 --> 00:42:24,939
+universities shut down, and an entire generation lost
+
+934
+00:42:24,939 --> 00:42:25,898
+its education.
+
+935
+00:42:26,446 --> 00:42:30,860
+When Mao died in September 1976, China was unified—
+
+936
+00:42:31,117 --> 00:42:35,159
+but utterly exhausted, traumatized, and poorer per person
+
+937
+00:42:35,159 --> 00:42:37,159
+than much of sub-Saharan Africa.
+
+938
+00:42:37,962 --> 00:42:40,041
+Which brings us right back to that freezing
+
+939
+00:42:40,041 --> 00:42:45,131
+November night in 1978— and eighteen starving farmers hiding
+
+940
+00:42:45,131 --> 00:42:47,172
+a bamboo tube in a mud roof.
+
+941
+00:42:47,972 --> 00:42:51,171
+When those eighteen farmers in Xiaogang Village secretly
+
+942
+00:42:51,171 --> 00:42:54,492
+divided their collective land into private family plots—
+
+943
+00:42:54,612 --> 00:42:56,851
+promising to meet the state’s grain quota and
+
+944
+00:42:56,851 --> 00:43:01,011
+keep whatever surplus they grew— something miraculous happened.
+
+945
+00:43:01,832 --> 00:43:05,031
+In a single harvest, Xiaogang produced more grain
+
+946
+00:43:05,031 --> 00:43:06,712
+than it had in the previous five years
+
+947
+00:43:06,712 --> 00:43:07,312
+combined.
+
+948
+00:43:08,033 --> 00:43:10,841
+Under the old regime, those farmers would have
+
+949
+00:43:10,927 --> 00:43:11,948
+been lined up and shot.
+
+950
+00:43:12,492 --> 00:43:15,892
+Instead, word of their secret pact reached Beijing—
+
+951
+00:43:15,971 --> 00:43:18,292
+and landed on the desk of a five-foot-tall,
+
+952
+00:43:18,492 --> 00:43:22,852
+chain-smoking, three-time-purged survivor who had just taken charge
+
+953
+00:43:22,852 --> 00:43:24,972
+of China: Deng Xiaoping.
+
+954
+00:43:25,898 --> 00:43:28,897
+Deng didn't care about rigid ideological dogma.
+
+955
+00:43:29,542 --> 00:43:30,782
+He cared about what worked.
+
+956
+00:43:31,354 --> 00:43:34,186
+His philosophy became famous in a single proverb:"
+
+957
+00:43:34,479 --> 00:43:36,187
+It doesn't matter whether a cat is black
+
+958
+00:43:36,188 --> 00:43:38,521
+or white— as long as it catches mice,
+
+959
+00:43:38,604 --> 00:43:41,389
+it’s a good cat." Instead of arresting the
+
+960
+00:43:41,389 --> 00:43:45,189
+Xiaogang farmers, Deng legalized their experiment nationwide.
+
+961
+00:43:45,949 --> 00:43:47,469
+Then he threw open the doors the Ming
+
+962
+00:43:47,469 --> 00:43:49,869
+had slammed shut five hundred years earlier.
+
+963
+00:43:50,353 --> 00:43:53,433
+He designated coastal fishing villages like Shenzhen as
+
+964
+00:43:53,433 --> 00:43:57,713
+Special Economic Zones— inviting foreign capital, global factories,
+
+965
+00:43:57,833 --> 00:44:00,392
+and private enterprise back onto Chinese soil.
+
+966
+00:44:01,049 --> 00:44:03,249
+What followed was not just a recovery.
+
+967
+00:44:03,923 --> 00:44:05,922
+It was a compression of two hundred years
+
+968
+00:44:05,922 --> 00:44:08,843
+of Western industrialization into four decades.
+
+969
+00:44:09,393 --> 00:44:12,232
+Hundreds of millions of rural workers poured into
+
+970
+00:44:12,232 --> 00:44:15,273
+newly built coastal factories, turning China into the
+
+971
+00:44:15,273 --> 00:44:18,353
+workshop of the entire planet— making everything from
+
+972
+00:44:18,353 --> 00:44:21,313
+sneakers and microchips to solar panels and electric
+
+973
+00:44:21,313 --> 00:44:21,953
+vehicles.
+
+974
+00:44:22,582 --> 00:44:25,502
+Dirt roads vanished beneath more than forty-five thousand
+
+975
+00:44:25,502 --> 00:44:28,262
+kilometers of bullet-train tracks— more than the rest
+
+976
+00:44:28,262 --> 00:44:29,302
+of the world combined.
+
+977
+00:44:29,932 --> 00:44:32,692
+In forty years, China lifted over eight hundred
+
+978
+00:44:32,692 --> 00:44:35,572
+million human beings out of extreme poverty— the
+
+979
+00:44:35,572 --> 00:44:38,851
+largest single reduction in human misery ever recorded.
+
+980
+00:44:39,302 --> 00:44:43,382
+Today, it builds supercomputers, leads in renewable energy,
+
+981
+00:44:43,502 --> 00:44:45,302
+and lands rovers on the far side of
+
+982
+00:44:45,302 --> 00:44:46,822
+the Moon and on Mars.
+
+983
+00:44:47,748 --> 00:44:49,787
+So zoom all the way out now, and
+
+984
+00:44:49,787 --> 00:44:51,628
+look at the map of China today.
+
+985
+00:44:52,448 --> 00:44:54,607
+You are not looking at an ordinary modern
+
+986
+00:44:54,607 --> 00:44:57,568
+nation-state like France, Brazil, or Canada.
+
+987
+00:44:58,192 --> 00:45:01,311
+As political scientists have famously observed, you are
+
+988
+00:45:01,311 --> 00:45:04,632
+looking at a four-thousand-year-old civilization pretending to be
+
+989
+00:45:04,632 --> 00:45:05,472
+a nation-state.
+
+990
+00:45:06,108 --> 00:45:08,228
+And now, you hold the secret code that
+
+991
+00:45:08,228 --> 00:45:11,508
+explains everything about how it survived— and why
+
+992
+00:45:11,508 --> 00:45:13,388
+it behaves the way it does today.
+
+993
+00:45:14,138 --> 00:45:16,737
+Every piece of the ancient operating system is
+
+994
+00:45:16,737 --> 00:45:20,923
+still running beneath the glass skyscrapers: The Script:
+
+995
+00:45:21,221 --> 00:45:24,199
+The characters glowing on smartphones in Shanghai are
+
+996
+00:45:24,200 --> 00:45:27,519
+the direct descendants of questions burned into Shang
+
+997
+00:45:27,519 --> 00:45:31,093
+turtle shells three thousand years ago— an unbroken
+
+998
+00:45:31,093 --> 00:45:34,455
+cultural memory no foreign invader could erase.
+
+999
+00:45:35,326 --> 00:45:38,965
+The Fear of Fracture: Modern Beijing’s fierce obsession
+
+1000
+00:45:38,965 --> 00:45:41,446
+with unity and stability isn't random.
+
+1001
+00:45:41,681 --> 00:45:43,979
+It is scar tissue burned into the national
+
+1002
+00:45:43,979 --> 00:45:47,085
+psyche by four millennia of history proving one
+
+1003
+00:45:47,086 --> 00:45:50,744
+brutal lesson: whenever China splits apart, tens of
+
+1004
+00:45:50,744 --> 00:45:51,766
+millions die.
+
+1005
+00:45:52,734 --> 00:45:55,733
+The Unwritten Contract: Most of all, look past
+
+1006
+00:45:55,733 --> 00:45:58,174
+the modern political labels and you will still
+
+1007
+00:45:58,174 --> 00:46:00,533
+recognize the ghost of the Mandate of Heaven
+
+1008
+00:46:00,533 --> 00:46:02,334
+born on the banks of the Yellow River.
+
+1009
+00:46:02,898 --> 00:46:06,617
+Whether ruled by bronze-age kings, imperial dynasties, or
+
+1010
+00:46:06,617 --> 00:46:09,538
+modern parties, power in China has never been
+
+1011
+00:46:09,538 --> 00:46:11,258
+treated as a permanent birthright.
+
+1012
+00:46:11,798 --> 00:46:13,158
+It is a performance contract.
+
+1013
+00:46:13,538 --> 00:46:14,898
+Keep the river from flooding.
+
+1014
+00:46:15,478 --> 00:46:16,918
+Keep the country unified.
+
+1015
+00:46:17,078 --> 00:46:20,358
+Keep the granaries full and prosperity rising— and
+
+1016
+00:46:20,358 --> 00:46:21,518
+the Mandate holds.
+
+1017
+00:46:22,228 --> 00:46:24,948
+Fail those three tests, and history shows that
+
+1018
+00:46:24,948 --> 00:46:27,948
+no wall, no army, and no crown lasts
+
+1019
+00:46:27,948 --> 00:46:28,628
+forever.
+
+1020
+00:46:29,180 --> 00:46:32,006
+Rome fell once and became a memory.
+
+1021
+00:46:32,619 --> 00:46:35,401
+Egypt became stone ruins in the sand.
+
+1022
+00:46:36,328 --> 00:46:39,980
+China shattered a dozen times— and every time,
+
+1023
+00:46:39,981 --> 00:46:42,415
+it picked up the pieces, learned from the
+
+1024
+00:46:42,415 --> 00:46:45,284
+disaster, and rebuilt its engine from the mud
+
+1025
+00:46:45,284 --> 00:46:45,719
+up.
+
+1026
+00:46:46,302 --> 00:46:48,128
+Dynasties change names.
+
+1027
+00:46:48,475 --> 00:46:50,431
+Palaces burn to ash.
+
+1028
+00:46:50,920 --> 00:46:53,486
+Ideologies rise and fade.
+
+1029
+00:46:54,051 --> 00:46:56,137
+Yet like the Yellow River that gave it
+
+1030
+00:46:56,138 --> 00:47:00,485
+birth, Chinese civilization doesn't stop when the landscape
+
+1031
+00:47:00,486 --> 00:47:01,701
+blocks its path.
+
+1032
+00:47:02,194 --> 00:47:05,584
+It bends, it floods, it carves a brand-new
+
+1033
+00:47:05,585 --> 00:47:09,150
+channel— and keeps flowing straight into the future.

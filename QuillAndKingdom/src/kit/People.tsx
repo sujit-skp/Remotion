@@ -61,7 +61,18 @@ export type Hat =
   | "forage"
   | "gi"
   | "feather"
-  | "bonnet";
+  | "bonnet"
+  // 07 Japan
+  | "chonmage"
+  | "kasa"
+  | "jingasa"
+  | "kabuto"
+  | "eboshi"
+  // 08 China
+  | "mian"
+  | "guan"
+  | "bronzehelm"
+  | "qing";
 
 export interface PersonProps {
   x: number;
@@ -552,6 +563,99 @@ const HatShape: React.FC<{ hat: Hat; hc?: string }> = ({ hat, hc }) => {
           <path d={`M -50 ${HY + 20} L -40 ${HY + 46} M 50 ${HY + 20} L 40 ${HY + 46}`} stroke={hc ?? "#f4efe2"} strokeWidth={6} />
         </g>
       );
+    case "chonmage": { // samurai hair: shaved crown, hair at the temples, the oiled topknot folded forward on top
+      const h = hc ?? "#1f1a16";
+      return (
+        <g {...s}>
+          <path d={`M -58 ${HY + 8} Q -64 ${HY - 34} -42 ${HY - 44} L -38 ${HY - 22} Q -44 ${HY - 4} -44 ${HY + 14} Z`} fill={h} />
+          <path d={`M 58 ${HY + 8} Q 64 ${HY - 34} 42 ${HY - 44} L 38 ${HY - 22} Q 44 ${HY - 4} 44 ${HY + 14} Z`} fill={h} />
+          <path d={`M -9 ${t + 8} L -10 ${t - 20} Q 0 ${t - 30} 10 ${t - 20} L 9 ${t + 8} Z`} fill={h} />
+          <line x1={-10} y1={t - 2} x2={10} y2={t - 2} stroke="#f7f3ea" strokeWidth={3} />
+        </g>
+      );
+    }
+    case "kasa": // farmer / fisherman: a wide conical straw hat
+      return (
+        <g {...s}>
+          <path d={`M -112 ${HY - 26} L 0 ${t - 48} L 112 ${HY - 26} Q 0 ${HY - 12} -112 ${HY - 26} Z`} fill={hc ?? "#d9b76a"} />
+          {[-70, -35, 0, 35, 70].map((x) => (
+            <line key={x} x1={0} y1={t - 44} x2={x} y2={HY - 20} stroke="#a8843e" strokeWidth={2} />
+          ))}
+        </g>
+      );
+    case "jingasa": // foot soldier / official: a shallow black lacquered cone with a gold crest
+      return (
+        <g {...s}>
+          <path d={`M -88 ${HY - 26} L 0 ${t - 24} L 88 ${HY - 26} Q 0 ${HY - 14} -88 ${HY - 26} Z`} fill={hc ?? "#1f1a16"} />
+          <circle cx={0} cy={t - 2} r={10} fill={P.gold} strokeWidth={2.5} />
+        </g>
+      );
+    case "kabuto": // samurai helmet: dark bowl, flared neck guard with red lacing, gold crescent horns (kuwagata)
+      return (
+        <g {...s}>
+          <path d={`M -10 ${t - 4} Q -46 ${t - 60} -70 ${t - 92} Q -36 ${t - 66} 0 ${t - 22} Q 36 ${t - 66} 70 ${t - 92} Q 46 ${t - 60} 10 ${t - 4} Z`} fill={P.gold} />
+          <path d={`M -62 ${HY - 16} L -96 ${HY + 34} L -58 ${HY + 26} Z`} fill={hc ?? "#2b2b33"} />
+          <path d={`M 62 ${HY - 16} L 96 ${HY + 34} L 58 ${HY + 26} Z`} fill={hc ?? "#2b2b33"} />
+          <path d={`M -64 ${HY - 8} Q -64 ${t - 26} 0 ${t - 30} Q 64 ${t - 26} 64 ${HY - 8} Q 0 ${HY - 26} -64 ${HY - 8} Z`} fill={hc ?? "#2b2b33"} />
+          <path d={`M -88 ${HY + 18} L -60 ${HY + 14} M 88 ${HY + 18} L 60 ${HY + 14}`} stroke={P.crimson} strokeWidth={4} />
+          <circle cx={0} cy={t - 18} r={7} fill={P.gold} strokeWidth={2} />
+        </g>
+      );
+    case "eboshi": // court noble / early shogun: a tall black lacquered cap
+      return (
+        <g {...s}>
+          <path d={`M -42 ${HY - 34} Q -48 ${t - 84} 8 ${t - 112} Q 46 ${t - 74} 42 ${HY - 34} Q 0 ${HY - 44} -42 ${HY - 34} Z`} fill="#1a1a1a" />
+          <path d={`M -12 ${t - 70} Q 10 ${t - 60} 26 ${t - 80}`} fill="none" stroke="#555" strokeWidth={3} />
+        </g>
+      );
+    case "mian": { // 08 China: the ceremonial crown of Chinese kings/emperors — a black cap under a flat board, strings of
+      // beads hanging at the front and back (hc = bead colour)
+      const bc = hc ?? P.gold;
+      return (
+        <g {...s}>
+          <path d={`M -40 ${HY - 34} Q -44 ${t - 18} 0 ${t - 22} Q 44 ${t - 18} 40 ${HY - 34} Q 0 ${HY - 44} -40 ${HY - 34} Z`} fill="#1a1a1a" />
+          <rect x={-30} y={t - 34} width={8} height={14} fill={P.gold} strokeWidth={2} />
+          <path d={`M -78 ${t - 30} L 78 ${t - 40} L 80 ${t - 30} L -76 ${t - 20} Z`} fill="#1a1a1a" />
+          {[-70, -50, 50, 70].map((x) => (
+            <g key={x}>
+              <line x1={x} y1={t - 26 - x * 0.06} x2={x} y2={t + 30 - x * 0.06} stroke={INK} strokeWidth={2} />
+              {[0, 1, 2, 3].map((k) => (
+                <circle key={k} cx={x} cy={t - 16 + k * 13 - x * 0.06} r={4.5} fill={bc} strokeWidth={1.5} />
+              ))}
+            </g>
+          ))}
+        </g>
+      );
+    }
+    case "bronzehelm": // 08 China: Shang–Zhou–Warring States soldier: a rounded bronze helmet with cheek guards and a
+      // short tube on top for a plume (hc = plume colour)
+      return (
+        <g {...s}>
+          <path d={`M -62 ${HY - 4} Q -64 ${t - 30} 0 ${t - 34} Q 64 ${t - 30} 62 ${HY - 4} L 50 ${HY + 18} L 44 ${HY - 16} Q 0 ${HY - 34} -44 ${HY - 16} L -50 ${HY + 18} Z`} fill="#b8862e" />
+          <path d={`M -44 ${HY - 16} Q 0 ${HY - 34} 44 ${HY - 16}`} fill="none" stroke="#7a5a1e" strokeWidth={4} />
+          <rect x={-8} y={t - 58} width={16} height={26} fill="#b8862e" />
+          <path d={`M 0 ${t - 58} Q -30 ${t - 90} -44 ${t - 70}`} fill="none" stroke={hc ?? P.crimson} strokeWidth={10} />
+        </g>
+      );
+    case "qing": // 08 China, Qing dynasty: the official's summer hat — a cone of red silk fringe with a coloured finial
+      // knob on top (hc = finial colour), the shaved forehead under it
+      return (
+        <g {...s}>
+          <path d={`M -66 ${HY - 22} Q 0 ${t - 60} 66 ${HY - 22} Q 0 ${HY - 34} -66 ${HY - 22} Z`} fill="#c0392b" />
+          {[-44, -22, 0, 22, 44].map((x) => (
+            <line key={x} x1={x * 0.3} y1={t - 44} x2={x} y2={HY - 26} stroke="#8a1f1a" strokeWidth={2.5} />
+          ))}
+          <circle cx={0} cy={t - 52} r={11} fill={hc ?? "#2552c4"} />
+        </g>
+      );
+    case "guan": // 08 China: scholar / official / diviner — hair in a topknot under a small black cap with a pin
+      return (
+        <g {...s}>
+          <path d={`M -48 ${HY - 30} Q -50 ${t - 6} 0 ${t - 8} Q 50 ${t - 6} 48 ${HY - 30} Q 0 ${HY - 40} -48 ${HY - 30} Z`} fill="#1f1a16" />
+          <path d={`M -18 ${t - 6} Q -20 ${t - 42} 0 ${t - 44} Q 20 ${t - 42} 18 ${t - 6} Z`} fill="#1a1a1a" />
+          <line x1={-34} y1={t - 24} x2={34} y2={t - 30} stroke={P.gold} strokeWidth={4} />
+        </g>
+      );
     case "helmet": // medieval kettle helm, face open
       return (
         <g {...s}>
@@ -567,7 +671,11 @@ const HatShape: React.FC<{ hat: Hat; hc?: string }> = ({ hat, hc }) => {
 export type Role = "tunic" | "deel" | "kaftan" | "cherkeska" | "frockcoat" | "uniform" | "overalls" | "greatcoat" | "robe" | "gown" | "sarafan" | "shirt" | "jacket" | "cassock"
   | "gaulish" | "toga" | "legion" | "officer" | "armour" | "smock"
   | "kilt" | "mantle" | "fringed" | "tallit" | "aba" | "thobe" | "tatreez" | "khaki" | "fatigues" | "suit"
-  | "dhoti" | "sari" | "jama" | "kurta" | "sherwani";
+  | "dhoti" | "sari" | "jama" | "kurta" | "sherwani"
+  // 07 Japan
+  | "kamishimo" | "kimono" | "noragi" | "yoroi" | "kariginu"
+  // 08 China
+  | "hanfu" | "armourcn";
 
 /** Which garment a figure wears, from its headwear (one look per kind of person). */
 const outfitFor = (hat: Hat, dress: boolean): Role => {
@@ -662,6 +770,21 @@ const outfitFor = (hat: Hat, dress: boolean): Role => {
       return "fatigues";
     case "feather":
       return "fringed";
+    case "chonmage":
+      return "kamishimo";
+    case "kasa":
+    case "jingasa":
+      return "noragi";
+    case "kabuto":
+      return "yoroi";
+    case "eboshi":
+      return "kariginu";
+    case "mian":
+    case "guan":
+    case "qing":
+      return "hanfu";
+    case "bronzehelm":
+      return "armourcn";
     default:
       return "tunic";
   }
@@ -1075,6 +1198,88 @@ const Details: React.FC<{ role: Role; top: number; hem: number; flare: number; d
           {hemBand(P.crimson)}
         </g>
       );
+    case "kamishimo": // samurai: stiff winged shoulders (kataginu), white under-collar, dark sash, two swords, long hakama
+      return (
+        <g>
+          <path d={`M -16 ${top + 2} L -70 ${top - 6} L -64 ${top + 14} L -26 ${top + 40} Z`} fill={light} {...s} />
+          <path d={`M 16 ${top + 2} L 70 ${top - 6} L 64 ${top + 14} L 26 ${top + 40} Z`} fill={light} {...s} />
+          <path d={`M -12 ${top + 2} L 0 ${top + 30} L 12 ${top + 2}`} fill="none" stroke="#f7f3ea" strokeWidth={6} />
+          <path d={`M -12 ${top + 2} L 0 ${top + 30} L 12 ${top + 2}`} fill="none" {...s} />
+          <path d="M -27 -214 L 27 -214 L 26.5 -200 L -26.5 -200 Z" fill={dark} {...s} />
+          {[-24, -8, 8, 24].map((x) => (
+            <line key={x} x1={x * 0.9} y1={-196} x2={x * 1.6} y2={hem - 8} stroke={dark} strokeWidth={2.5} opacity={0.7} />
+          ))}
+          <path d="M 18 -214 L -62 -168" stroke="#1f1a16" strokeWidth={7} />
+          <path d="M 22 -204 L -48 -164" stroke="#3a2a1a" strokeWidth={6} />
+          <path d="M 18 -214 L 34 -223" stroke="#f7f3ea" strokeWidth={6} />
+          <path d="M 22 -204 L 36 -211" stroke="#f7f3ea" strokeWidth={5} />
+        </g>
+      );
+    case "kimono": // kimono: wrapped collar (left over right), white under-collar, a wide obi
+      return (
+        <g>
+          <path d={`M -14 ${top + 2} L 2 ${top + 26}`} fill="none" stroke="#f7f3ea" strokeWidth={6} />
+          <path d={`M 16 ${top + 2} Q 4 ${top + 30} -24 -212`} fill="none" stroke={light} strokeWidth={7} />
+          <path d={`M 16 ${top + 2} Q 4 ${top + 30} -24 -212`} fill="none" {...s} />
+          <path d="M -28 -224 L 28 -224 L 27 -194 L -27 -194 Z" fill={P.gold} {...s} />
+          <line x1={-26} y1={-209} x2={26} y2={-209} stroke={P.crimson} strokeWidth={3} />
+          <line x1={-20} y1={-190} x2={-24} y2={hem - 6} stroke={dark} strokeWidth={3} opacity={0.6} />
+        </g>
+      );
+    case "noragi": // farmer / fisherman: short wrapped jacket with a rope belt
+      return (
+        <g>
+          <path d={`M 14 ${top + 2} Q 2 ${top + 26} -22 -210`} fill="none" {...s} />
+          <path d="M -27 -214 L 27 -214" stroke="#c9a86a" strokeWidth={7} />
+          {hemBand(dark, 5)}
+        </g>
+      );
+    case "yoroi": // samurai armour: rows of laced lames, shoulder plates, a skirt of plates
+      return (
+        <g>
+          {[-246, -232, -218].map((y) => (
+            <line key={y} x1={-30} y1={y} x2={30} y2={y} stroke={P.crimson} strokeWidth={3} />
+          ))}
+          {[-196, -178, -160, -142, -124, -106].map((y) => (
+            <line key={y} x1={-26 - (y + 196) * 0.12} y1={y} x2={26 + (y + 196) * 0.12} y2={y} stroke={P.crimson} strokeWidth={3} />
+          ))}
+          <path d="M -27 -210 L 27 -210 L 26.5 -198 L -26.5 -198 Z" fill={P.gold} {...s} />
+          <path d={`M -34 ${top + 4} L -62 ${top + 10} L -58 ${top + 56} L -32 ${top + 48} Z`} fill={dark} {...s} />
+          <path d={`M 34 ${top + 4} L 62 ${top + 10} L 58 ${top + 56} L 32 ${top + 48} Z`} fill={dark} {...s} />
+          <line x1={0} y1={-198} x2={0} y2={hem - 4} {...s} />
+        </g>
+      );
+    case "armourcn": // 08 China: lamellar armour — rows of small plates over the coat, a leather belt
+      return (
+        <g>
+          {[-246, -232, -218, -190, -176, -162, -148, -134, -120, -106].map((yy, r) => (
+            <path key={yy} d={`M ${-30 - (r > 3 ? (r - 3) * 2 : 0)} ${yy} ${Array.from({ length: 6 }, (_, k) => `L ${-30 + (k + 1) * 10 + (r > 3 ? (k + 1 - 3) * 0.7 : 0)} ${yy}`).join(" ")}`} fill="none" stroke={dark} strokeWidth={2.5} />
+          ))}
+          <path d="M -27 -214 L 27 -214 L 26.5 -202 L -26.5 -202 Z" fill="#5a3b22" {...s} />
+          {hemBand(dark)}
+        </g>
+      );
+    case "hanfu": // 08 China: long robe, crossed collar (left panel over right, edged in the light shade), a wide sash
+      // with hanging ends, a deep hem band
+      return (
+        <g>
+          <path d={`M -18 ${top} L 14 ${top + 60} M 18 ${top} L 4 ${top + 26}`} fill="none" stroke={light} strokeWidth={9} />
+          <path d={`M -18 ${top} L 14 ${top + 60} M 18 ${top} L 4 ${top + 26}`} fill="none" {...s} />
+          <path d="M -28 -218 L 28 -218 L 27 -200 L -27 -200 Z" fill={light} {...s} />
+          <path d="M 6 -200 L 2 -150 M 14 -200 L 16 -152" fill="none" stroke={light} strokeWidth={7} />
+          <path d="M 6 -200 L 2 -150 M 14 -200 L 16 -152" fill="none" stroke={INK} strokeWidth={2} />
+          {hemBand(dark, 12)}
+        </g>
+      );
+    case "kariginu": // court robe: round collar, a belt, long and loose
+      return (
+        <g>
+          <path d={`M -16 ${top} Q 0 ${top + 18} 16 ${top}`} fill="none" stroke="#f7f3ea" strokeWidth={6} />
+          <path d={`M -16 ${top} Q 0 ${top + 18} 16 ${top}`} fill="none" {...s} />
+          <path d="M -27 -214 L 27 -214 L 26.5 -204 L -26.5 -204 Z" fill={dark} {...s} />
+          {hemBand(light, 6)}
+        </g>
+      );
     default:
       return null;
   }
@@ -1113,9 +1318,9 @@ export const Person: React.FC<PersonProps> = ({
     <line x1={-8} y1={-305} x2={8} y2={-305} stroke={INK} strokeWidth={3.5} strokeLinecap="round" />;
   // garment shape: shoulders, fitted waist, flared hem (never a plain box — user, 2026-11-18)
   const role = outfit ?? outfitFor(hat, dress);
-  const long = role === "gown" || role === "sarafan" || role === "cassock" || role === "fringed" || role === "aba" || role === "thobe" || role === "tatreez" || role === "sari" || role === "jama";
+  const long = role === "gown" || role === "sarafan" || role === "cassock" || role === "fringed" || role === "aba" || role === "thobe" || role === "tatreez" || role === "sari" || role === "jama" || role === "kamishimo" || role === "kimono" || role === "kariginu" || role === "hanfu";
   const hip = role === "jacket" || role === "suit" || role === "khaki" || role === "fatigues";
-  const knee = role === "kaftan" || role === "robe" || role === "greatcoat" || role === "officer" || role === "mantle" || role === "tallit" || role === "dhoti" || role === "sherwani";
+  const knee = role === "kaftan" || role === "robe" || role === "greatcoat" || role === "officer" || role === "mantle" || role === "tallit" || role === "dhoti" || role === "sherwani" || role === "noragi" || role === "yoroi" || role === "armourcn";
   const hem = long ? -40 : knee ? -88 : hip ? -150 : -138;
   const flare = role === "gown" ? 60 : role === "sarafan" || role === "tatreez" || role === "sari" || role === "jama" ? 50 : role === "cassock" || role === "fringed" || role === "aba" || role === "thobe" ? 44 : hip ? 30 : knee ? 40 : 33;
   const top = NECK - 4;

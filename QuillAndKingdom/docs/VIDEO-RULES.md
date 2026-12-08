@@ -16,8 +16,8 @@ choices or come from the repo-wide rules (root `CLAUDE.md`).
 | Length | **40–45 min, never more** (user, 2026-11-27, after 06 Mongol ran 65 min). Check the script's word count BEFORE the voiceover: at our ~150 wpm that is **6,000–6,700 spoken words**; a longer script gets cut first, never voiced as is. (Reference 49:34; HistorySuitcase 47–60 min, Ziro History 35–70.) |
 | Resolution | 1920×1080 or above, 30 fps (reference: 1080p30) |
 | Chapters | **one every ~3 min** (reference: 16 chapters in 49:34 (measured)); the first chapter is the hook, about 1 min |
-| Title shape | **"The Entire History of X in N Minutes"** (12 of 19 standout videos in this niche); second choice: **"Why X Got Rich While Y Stayed Poor"** (Ziro's 301K and 223K) |
-| N in the title | the real runtime, rounded down |
+| Title shape | **Unique per film, from the film's own hook** (user, 2026-12-08). Do NOT lead with the niche template "The Entire History of X in N Minutes" — films 01–07 all did, and the same template on every upload risks YouTube's repetitive / inauthentic-content flag. Keep the searched phrases ("history of X", "N years of X history") in the description and tags instead. |
+| N in the title | only if a title uses a runtime; then the real runtime, rounded down |
 
 ### Topic choice
 1. **A country, empire, war or revolution with a ready-made audience** (people from there and its diaspora search for their own history). Countries are the backbone.
@@ -126,7 +126,8 @@ AI-looking image is used, in the film or the chosen thumbnail), `captions: voice
 **`## YOUTUBE · Titles`**: write 10, keep the best 5, **each paired with a thumbnail**. Lint every pair with
 `python -I -X utf8 tools/yt-skills/yt-package/title.py --title "…" --thumb "<thumbnail text>"` and list them in a
 `| # | Title | Thumbnail | Thumbnail text | Score |` table, ⭐ on the recommended one. Then a "Not kept" line with
-each dropped title's score and why. Title 1 keeps the "The Entire History of X in N Minutes" shape (§1). The
+each dropped title's score and why. Every title is new and built from this film's own facts — never the "The Entire History of X in N Minutes" template,
+never a shape copied from our earlier films or from a competitor (search the candidates first) (§1). The
 thumbnail style repeats the country's name, so the linter's "duplicate" note is expected; say so.
 
 **`## YOUTUBE · Description`** (≤ 5,000 characters with emoji counted as 2, no `<` or `>`; measure it), in this order:
@@ -237,3 +238,4 @@ The report that first described this video (`Downloads/forensic_video_analysis_r
 - **2026-11-21**: §6 — every package gets a `## FACEBOOK · Post` section (title, description ≤ 2,200 characters with hashtags, notes) (user). Added to 01–04.
 - **2026-11-24**: §4 — dated maps use period borders, not today's outlines (05 America fixes).
 - **2026-11-27**: §1/§5 — films are **40–45 min max** (user, after 06 Mongol came out at 65 min from a ~10,200-word script). Word-count gate before the voiceover.
+- **2026-12-08**: §1/§6 — titles must be unique per film (user: "we need unique title, to avoid inauthentic and repetitive content"). The "Entire History of X in N Minutes" template is dropped as title 1; 08 China leads with "The 4,000-Year Loop That Explains China".

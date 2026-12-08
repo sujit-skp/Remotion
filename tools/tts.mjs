@@ -56,6 +56,40 @@ const TAGS = {
 };
 const num = (v) => Number(String(v).replace("%", ""));
 const pct = (n) => `${n >= 0 ? "+" : ""}${n}%`;
+// --say <file.json> { "Word or phrase": "how to say it" }: spoken through an SSML alias, while the word timings,
+// SRT and subtitles keep the real spelling (same idea as cast.mjs). Longest phrase wins; one pass, so no nesting.
+const SAY = opt("say") ? JSON.parse(fs.readFileSync(path.resolve(opt("say")), "utf8")) : {};
+const sayKeys = Object.keys(SAY).sort((a, b) => b.length - a.length);
+const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const sayRe = sayKeys.length ? new RegExp(`(?<![\\p{L}\\p{M}\\p{N}])(${sayKeys.map(reEsc).join("|")})(?![\\p{L}\\p{M}\\p{N}])`, "gu") : null;
+const sayAs = (s) => (sayRe ? s.replace(sayRe, (w) => `<sub alias="${SAY[w]}">${w}</sub>`) : s);
+// Azure reports an alias as its spoken words, then a stray token 'aliasTail">Real Words more' (the tail may be empty,
+// and the token may swallow the next real words, whose timing it then carries). Rebuild real-spelling timings.
+const unAlias = (got) => {
+  const out = [];
+  const spread = (texts, a, b) => texts.forEach((w, k) => out.push({ word: w, start: a + ((b - a) * k) / texts.length, end: a + ((b - a) * (k + 1)) / texts.length }));
+  for (const w of got) {
+    const at = w.word.indexOf('">');
+    if (at < 0) { out.push(w); continue; }
+    const tail = w.word.slice(0, at);
+    const real = w.word.slice(at + 2);
+    const key = sayKeys.find((k) => real.startsWith(k));
+    if (!key) { out.push({ ...w, word: real }); continue; }
+    const rest = real.slice(key.length);
+    const punct = rest.match(/^[^\s]*/)[0];
+    const more = rest.slice(punct.length).trim().split(/\s+/).filter(Boolean);
+    const popped = out.splice(out.length - (SAY[key].split(/\s+/).length - (tail ? 1 : 0)));
+    const a = popped.length ? popped[0].start : w.start;
+    let b = tail ? w.end : popped.length ? popped.at(-1).end : w.start;
+    let c = w.end; // the trailing real words own [b, c]
+    if (tail && more.length) { b = w.start + (w.end - w.start) / (1 + more.length); }
+    const kw = key.split(/\s+/);
+    kw[kw.length - 1] += punct;
+    spread(kw, a, b);
+    if (more.length) spread(more, b, c);
+  }
+  return out;
+};
 const taggedSsml = (text) =>
   text
     .split(/\r?\n/)
@@ -65,7 +99,7 @@ const taggedSsml = (text) =>
       const m = l.match(/^\[([^\]]+)\]\s*(.*)$/);
       const t = TAGS[m?.[1].toLowerCase().trim()] ?? {};
       const line = m ? m[2] : l;
-      return `<prosody rate="${pct(num(opt("rate", 0)) + (t.rate ?? 0))}" pitch="${pct(num(opt("pitch", 0)) + (t.pitch ?? 0))}" volume="${pct(t.volume ?? 0)}">${esc(line)}</prosody>`;
+      return `<prosody rate="${pct(num(opt("rate", 0)) + (t.rate ?? 0))}" pitch="${pct(num(opt("pitch", 0)) + (t.pitch ?? 0))}" volume="${pct(t.volume ?? 0)}">${sayAs(esc(line))}</prosody>`;
     })
     .join(`<break time="${opt("gap", 350)}ms"/>`);
 
@@ -147,7 +181,7 @@ const azure = async (text) => {
         const audio = Buffer.from(result.audioData);
         const pcm = args.includes("--wav") ? pcmOf(audio) : audio;
         parts.push(pcm);
-        words.push(...got);
+        words.push(...(sayKeys.length ? unAlias(got) : got));
         clock += args.includes("--wav") ? pcm.length / 2 / 48000 : result.audioDuration / 1e7;
         // Between requests: append silence AFTER the request's own audio (never cutting into it) up to
         // --para-gap, since the trailing <break> is dropped (WAV only; ~0.08 s is the next request's lead-in).

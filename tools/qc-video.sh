@@ -19,6 +19,13 @@ in="$1"; voice="$2"; start="$3"; want="$4"; out="$5"; sheet="$6"; shift 6
 label=$(basename "${in%.*}"); lufs_t=-14; endok=0; every=3; minunder=18; size=3840x2160
 while [ $# -gt 0 ]; do case "$1" in --label) label="$2";; --lufs) lufs_t="$2";; --end-ok) endok="$2";; --every) every="$2";; --under) minunder="$2";; --size) size="$2";; esac; shift 2; done
 HERE="$(cd "$(dirname "$0")" && pwd)"
+# Video decoding runs on the GPU (NVDEC + scale_cuda; user, 2026-12-03: "QC on GPU in all the projects"); only small,
+# already-scaled frames are copied back for the CPU filters. Audio checks have no GPU path. Falls back to CPU without CUDA.
+if ffmpeg -hide_banner -hwaccels 2>/dev/null | grep -qx cuda; then
+  DEC=(-hwaccel cuda -hwaccel_output_format cuda); SCALE() { echo "scale_cuda=$1:-2,hwdownload,format=nv12"; }
+else
+  DEC=(); SCALE() { echo "scale=$1:-2"; }
+fi
 mkdir -p "$(dirname "$out")" "$(dirname "$sheet")"
 {
 echo "== $in"
@@ -27,14 +34,14 @@ ffprobe -v error -show_entries stream=codec_type,codec_name,width,height,r_frame
 echo "== loudness (target $lufs_t LUFS, true peak < -1 dBTP)"
 ffmpeg -hide_banner -nostats -i "$in" -map 0:a -af ebur128=peak=true -f null - 2>&1 | grep -E "^\s+(I:|Peak:|LRA:)" | tr -s ' '
 echo "== black (>= 0.5 s) / frozen (>= 4 s), on a 480p copy"
-ffmpeg -hide_banner -nostats -i "$in" -map 0:v -vf "scale=480:-2,blackdetect=d=0.5:pix_th=0.06,freezedetect=n=0.001:d=4" -f null - 2>&1 | grep -oE "(black_start|black_end|freeze_start|freeze_duration):[0-9.]+" | paste -sd' ' - || true
+ffmpeg -hide_banner -nostats "${DEC[@]}" -i "$in" -map 0:v -vf "$(SCALE 480),blackdetect=d=0.5:pix_th=0.06,freezedetect=n=0.001:d=4" -f null - 2>&1 | grep -oE "(black_start|black_end|freeze_start|freeze_duration):[0-9.]+" | paste -sd' ' - || true
 echo "== mixcheck (music + SFX against the voice, measured in the rendered file)"
 python -X utf8 "$HERE/mixcheck.py" "$in" "$voice" "$start"
 } > "$out" 2>&1
 # enough rows for the WHOLE file (a fixed 6x6 tile kept only the first 36 frames = 108 s; fixed 2026-11-25)
 dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$in")
 rows=$(awk -v d="$dur" -v e="$every" 'BEGIN { n = int(d / e) + 1; r = int((n + 5) / 6); print (r < 1 ? 1 : r) }')
-ffmpeg -v error -y -i "$in" -vf "fps=1/$every,scale=384:-2,tile=6x${rows}:padding=4" -frames:v 1 "$sheet"
+ffmpeg -v error -y "${DEC[@]}" -i "$in" -vf "fps=1/$every,$(SCALE 384),tile=6x${rows}:padding=4" -frames:v 1 "$sheet"
 g() { grep -oE "$1" "$out" | head -1 | sed -E "s/$2//"; }
 w=$(g 'width=[0-9]+' 'width='); h=$(g 'height=[0-9]+' 'height='); fr=$(g 'nb_frames=[0-9]+' 'nb_frames=')
 aud=$(grep -c 'codec_type=audio' "$out"); lufs=$(g 'I: -?[0-9.]+' 'I: '); peak=$(g 'Peak: -?[0-9.]+' 'Peak: ')

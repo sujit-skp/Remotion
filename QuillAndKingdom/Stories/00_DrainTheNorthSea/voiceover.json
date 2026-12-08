@@ -1,0 +1,636 @@
+{
+ "engine": "azure",
+ "text": "[confident] Drain the North Sea, and you find a lost country.\n[confident] Twenty thousand years ago, so much water was locked in ice that the sea sat about 120 metres lower.\n[calm wonder] And this is what was underneath.\n[confident] Britain wasn't an island. You could walk from England to the Netherlands.\n[calm wonder] Archaeologists call it Doggerland. The Thames and the Rhine ran together here, out through a great river where the Channel is now.\n[confident] People lived here. In 1931, a fishing boat dragged up a block of peat, with a deer-antler harpoon inside.\n[tense curiosity] Then the ice melted, and the water came back.\n[confident] Hills became islands. Islands became sandbanks.\n[confident] By around eight thousand years ago, Britain was cut off.\n[wry humor] So next time you take the ferry, remember: you're sailing over somebody's back garden.",
+ "words": [
+  {
+   "word": "Drain",
+   "start": 0.03,
+   "end": 0.31000000000000005
+  },
+  {
+   "word": "the",
+   "start": 0.31,
+   "end": 0.43
+  },
+  {
+   "word": "North",
+   "start": 0.43,
+   "end": 0.63
+  },
+  {
+   "word": "Sea,",
+   "start": 0.63,
+   "end": 1.1099999999999999
+  },
+  {
+   "word": "and",
+   "start": 1.27,
+   "end": 1.3900000000000001
+  },
+  {
+   "word": "you",
+   "start": 1.39,
+   "end": 1.5099999999999998
+  },
+  {
+   "word": "find",
+   "start": 1.51,
+   "end": 1.79
+  },
+  {
+   "word": "a",
+   "start": 1.79,
+   "end": 1.87
+  },
+  {
+   "word": "lost",
+   "start": 1.87,
+   "end": 2.19
+  },
+  {
+   "word": "country.",
+   "start": 2.19,
+   "end": 2.8689999999999998
+  },
+  {
+   "word": "Twenty",
+   "start": 3.419,
+   "end": 3.699
+  },
+  {
+   "word": "thousand",
+   "start": 3.699,
+   "end": 4.059
+  },
+  {
+   "word": "years",
+   "start": 4.059,
+   "end": 4.299
+  },
+  {
+   "word": "ago,",
+   "start": 4.299,
+   "end": 4.779
+  },
+  {
+   "word": "so",
+   "start": 4.819,
+   "end": 5.099
+  },
+  {
+   "word": "much",
+   "start": 5.099,
+   "end": 5.339
+  },
+  {
+   "word": "water",
+   "start": 5.339,
+   "end": 5.659000000000001
+  },
+  {
+   "word": "was",
+   "start": 5.659,
+   "end": 5.859
+  },
+  {
+   "word": "locked",
+   "start": 5.859,
+   "end": 6.179
+  },
+  {
+   "word": "in",
+   "start": 6.179,
+   "end": 6.299
+  },
+  {
+   "word": "ice",
+   "start": 6.299,
+   "end": 6.819000000000001
+  },
+  {
+   "word": "that",
+   "start": 6.819,
+   "end": 6.978
+  },
+  {
+   "word": "the",
+   "start": 6.978,
+   "end": 7.098
+  },
+  {
+   "word": "sea",
+   "start": 7.098,
+   "end": 7.419
+  },
+  {
+   "word": "sat",
+   "start": 7.419,
+   "end": 7.699
+  },
+  {
+   "word": "about",
+   "start": 7.699,
+   "end": 7.979
+  },
+  {
+   "word": "120",
+   "start": 7.979,
+   "end": 8.739
+  },
+  {
+   "word": "metres",
+   "start": 8.739,
+   "end": 9.059000000000001
+  },
+  {
+   "word": "lower.",
+   "start": 9.059,
+   "end": 9.619
+  },
+  {
+   "word": "And",
+   "start": 10.253,
+   "end": 10.386
+  },
+  {
+   "word": "this",
+   "start": 10.386,
+   "end": 10.607999999999999
+  },
+  {
+   "word": "is",
+   "start": 10.609,
+   "end": 10.742
+  },
+  {
+   "word": "what",
+   "start": 10.742,
+   "end": 10.875
+  },
+  {
+   "word": "was",
+   "start": 10.875,
+   "end": 11.052
+  },
+  {
+   "word": "underneath.",
+   "start": 11.053,
+   "end": 11.675
+  },
+  {
+   "word": "Britain",
+   "start": 12.076,
+   "end": 12.476
+  },
+  {
+   "word": "wasn't",
+   "start": 12.476,
+   "end": 12.756
+  },
+  {
+   "word": "an",
+   "start": 12.756,
+   "end": 12.876
+  },
+  {
+   "word": "island.",
+   "start": 12.876,
+   "end": 13.356
+  },
+  {
+   "word": "You",
+   "start": 13.756,
+   "end": 13.956
+  },
+  {
+   "word": "could",
+   "start": 13.956,
+   "end": 14.155999999999999
+  },
+  {
+   "word": "walk",
+   "start": 14.156,
+   "end": 14.395000000000001
+  },
+  {
+   "word": "from",
+   "start": 14.395,
+   "end": 14.596
+  },
+  {
+   "word": "England",
+   "start": 14.596,
+   "end": 15.116
+  },
+  {
+   "word": "to",
+   "start": 15.156,
+   "end": 15.276
+  },
+  {
+   "word": "the",
+   "start": 15.276,
+   "end": 15.395
+  },
+  {
+   "word": "Netherlands.",
+   "start": 15.395,
+   "end": 16.116
+  },
+  {
+   "word": "Archaeologists",
+   "start": 16.84,
+   "end": 17.64
+  },
+  {
+   "word": "call",
+   "start": 17.64,
+   "end": 17.906
+  },
+  {
+   "word": "it",
+   "start": 17.907,
+   "end": 18.04
+  },
+  {
+   "word": "Doggerland.",
+   "start": 18.04,
+   "end": 18.928
+  },
+  {
+   "word": "The",
+   "start": 19.061,
+   "end": 19.238
+  },
+  {
+   "word": "Thames",
+   "start": 19.239,
+   "end": 19.862000000000002
+  },
+  {
+   "word": "and",
+   "start": 19.862,
+   "end": 19.994999999999997
+  },
+  {
+   "word": "the",
+   "start": 19.996,
+   "end": 20.128999999999998
+  },
+  {
+   "word": "Rhine",
+   "start": 20.129,
+   "end": 20.529
+  },
+  {
+   "word": "ran",
+   "start": 20.529,
+   "end": 20.839
+  },
+  {
+   "word": "together",
+   "start": 20.839,
+   "end": 21.328999999999997
+  },
+  {
+   "word": "here,",
+   "start": 21.329,
+   "end": 21.773
+  },
+  {
+   "word": "out",
+   "start": 21.818,
+   "end": 22.040000000000003
+  },
+  {
+   "word": "through",
+   "start": 22.04,
+   "end": 22.351
+  },
+  {
+   "word": "a",
+   "start": 22.351,
+   "end": 22.395
+  },
+  {
+   "word": "great",
+   "start": 22.396,
+   "end": 22.707
+  },
+  {
+   "word": "river",
+   "start": 22.707,
+   "end": 23.151
+  },
+  {
+   "word": "where",
+   "start": 23.151,
+   "end": 23.328
+  },
+  {
+   "word": "the",
+   "start": 23.329,
+   "end": 23.462
+  },
+  {
+   "word": "Channel",
+   "start": 23.462,
+   "end": 23.817
+  },
+  {
+   "word": "is",
+   "start": 23.818,
+   "end": 23.995
+  },
+  {
+   "word": "now.",
+   "start": 23.996,
+   "end": 24.662
+  },
+  {
+   "word": "People",
+   "start": 25.101,
+   "end": 25.421
+  },
+  {
+   "word": "lived",
+   "start": 25.421,
+   "end": 25.701
+  },
+  {
+   "word": "here.",
+   "start": 25.701,
+   "end": 26.061
+  },
+  {
+   "word": "In 1931,",
+   "start": 26.121,
+   "end": 27.561
+  },
+  {
+   "word": "a",
+   "start": 28.221,
+   "end": 28.301
+  },
+  {
+   "word": "fishing",
+   "start": 28.301,
+   "end": 28.700999999999997
+  },
+  {
+   "word": "boat",
+   "start": 28.701,
+   "end": 28.941
+  },
+  {
+   "word": "dragged",
+   "start": 28.941,
+   "end": 29.381
+  },
+  {
+   "word": "up",
+   "start": 29.381,
+   "end": 29.501
+  },
+  {
+   "word": "a",
+   "start": 29.501,
+   "end": 29.581
+  },
+  {
+   "word": "block",
+   "start": 29.581,
+   "end": 29.861
+  },
+  {
+   "word": "of",
+   "start": 29.861,
+   "end": 29.981
+  },
+  {
+   "word": "peat,",
+   "start": 29.981,
+   "end": 30.421000000000003
+  },
+  {
+   "word": "with",
+   "start": 30.461,
+   "end": 30.7
+  },
+  {
+   "word": "a",
+   "start": 30.7,
+   "end": 30.779999999999998
+  },
+  {
+   "word": "deer-antler",
+   "start": 30.78,
+   "end": 31.380000000000003
+  },
+  {
+   "word": "harpoon",
+   "start": 31.38,
+   "end": 31.82
+  },
+  {
+   "word": "inside.",
+   "start": 31.82,
+   "end": 32.381
+  },
+  {
+   "word": "Then",
+   "start": 33.061,
+   "end": 33.255
+  },
+  {
+   "word": "the",
+   "start": 33.256,
+   "end": 33.411
+  },
+  {
+   "word": "ice",
+   "start": 33.411,
+   "end": 33.721000000000004
+  },
+  {
+   "word": "melted,",
+   "start": 33.722,
+   "end": 34.304
+  },
+  {
+   "word": "and",
+   "start": 34.382,
+   "end": 34.537
+  },
+  {
+   "word": "the",
+   "start": 34.537,
+   "end": 34.653
+  },
+  {
+   "word": "water",
+   "start": 34.654,
+   "end": 34.925000000000004
+  },
+  {
+   "word": "came",
+   "start": 34.926,
+   "end": 35.158
+  },
+  {
+   "word": "back.",
+   "start": 35.158,
+   "end": 35.546
+  },
+  {
+   "word": "Hills",
+   "start": 35.952,
+   "end": 36.312
+  },
+  {
+   "word": "became",
+   "start": 36.312,
+   "end": 36.711999999999996
+  },
+  {
+   "word": "islands.",
+   "start": 36.712,
+   "end": 37.392
+  },
+  {
+   "word": "Islands",
+   "start": 37.752,
+   "end": 38.192
+  },
+  {
+   "word": "became",
+   "start": 38.192,
+   "end": 38.592
+  },
+  {
+   "word": "sandbanks.",
+   "start": 38.592,
+   "end": 39.472
+  },
+  {
+   "word": "By",
+   "start": 40.182,
+   "end": 40.342
+  },
+  {
+   "word": "around",
+   "start": 40.342,
+   "end": 40.662
+  },
+  {
+   "word": "eight",
+   "start": 40.702,
+   "end": 40.942
+  },
+  {
+   "word": "thousand",
+   "start": 40.942,
+   "end": 41.302
+  },
+  {
+   "word": "years",
+   "start": 41.302,
+   "end": 41.542
+  },
+  {
+   "word": "ago,",
+   "start": 41.542,
+   "end": 42.062000000000005
+  },
+  {
+   "word": "Britain",
+   "start": 42.102,
+   "end": 42.422
+  },
+  {
+   "word": "was",
+   "start": 42.422,
+   "end": 42.581999999999994
+  },
+  {
+   "word": "cut",
+   "start": 42.582,
+   "end": 42.821
+  },
+  {
+   "word": "off.",
+   "start": 42.821,
+   "end": 43.382
+  },
+  {
+   "word": "So",
+   "start": 43.844,
+   "end": 44.052
+  },
+  {
+   "word": "next",
+   "start": 44.053,
+   "end": 44.303
+  },
+  {
+   "word": "time",
+   "start": 44.303,
+   "end": 44.510999999999996
+  },
+  {
+   "word": "you",
+   "start": 44.511,
+   "end": 44.636
+  },
+  {
+   "word": "take",
+   "start": 44.636,
+   "end": 44.844
+  },
+  {
+   "word": "the",
+   "start": 44.844,
+   "end": 44.969
+  },
+  {
+   "word": "ferry,",
+   "start": 44.969,
+   "end": 45.51
+  },
+  {
+   "word": "remember:",
+   "start": 45.553,
+   "end": 46.425999999999995
+  },
+  {
+   "word": "you're",
+   "start": 46.51,
+   "end": 46.760999999999996
+  },
+  {
+   "word": "sailing",
+   "start": 46.761,
+   "end": 47.134
+  },
+  {
+   "word": "over",
+   "start": 47.135,
+   "end": 47.385999999999996
+  },
+  {
+   "word": "somebody's",
+   "start": 47.386,
+   "end": 47.802
+  },
+  {
+   "word": "back",
+   "start": 47.803,
+   "end": 48.135999999999996
+  },
+  {
+   "word": "garden.",
+   "start": 48.136,
+   "end": 48.552
+  }
+ ]
+}

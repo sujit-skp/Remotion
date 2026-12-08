@@ -23,11 +23,19 @@ import { IndiaCheck, IndiaFilm } from "./stories/india/film";
 import { FILM_SECONDS as IN_SECONDS } from "./stories/india/kit";
 import { AmericaCheck, AmericaFilm } from "./stories/america/film";
 import { FILM_SECONDS as US_SECONDS } from "./stories/america/kit";
+import { JapanCheck, JapanFilm } from "./stories/japan/film";
+import { ChinaCheck, ChinaFilm } from "./stories/china/film";
+import { FILM_SECONDS as CN_SECONDS } from "./stories/china/kit";
+import { FILM_SECONDS as JP_SECONDS } from "./stories/japan/kit";
+import { JpTh1, JpTh2, JpTh3, JpTh4 } from "./stories/japan/thumbs";
+import { JpPost1, JpPost2, JpPost3, JpPost4 } from "./stories/japan/community";
+import { CnPost1, CnPost2, CnPost3, CnPost4 } from "./stories/china/community";
 import { UsPost1, UsPost2, UsPost3, UsPost4 } from "./stories/america/community";
 import { RoverCast, RoverTest, RT_FPS, RT_SECONDS } from "./stories/rovertest/film";
 import { MongolFilm, MN_FPS, MN_SECONDS } from "./stories/mongol/film";
 import { MongolCast } from "./stories/mongol/preview";
 import { UsTh1, UsTh2, UsTh3, UsTh4, UsTh5 } from "./stories/america/thumbs";
+import { DrainSea, DS_FPS, DS_SECONDS } from "./stories/drainsea/DrainSea";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -89,6 +97,20 @@ export const RemotionRoot: React.FC = () => (
     {/* 05 America — the film (render in parts with tools/render-parts.mjs) */}
     <Composition id="US-Film" component={AmericaFilm} durationInFrames={Math.round(US_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
     <Composition id="US-Check" component={AmericaCheck} durationInFrames={Math.round(US_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    {/* 07 Japan — the film (render in parts with tools/render-parts.mjs) */}
+    <Composition id="JP-Film" component={JapanFilm} durationInFrames={Math.round(JP_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="CN-Film" component={ChinaFilm} durationInFrames={Math.round(CN_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="CN-Check" component={ChinaCheck} durationInFrames={Math.round(CN_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="JP-Check" component={JapanCheck} durationInFrames={Math.round(JP_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    {[JpTh1, JpTh2, JpTh3, JpTh4].map((T, i) => (
+      <Composition key={`jpth${i}`} id={`JP-Th${i + 1}`} component={T} durationInFrames={30} fps={30} width={1920} height={1080} />
+    ))}
+    {[JpPost1, JpPost2, JpPost3, JpPost4].map((T, i) => (
+      <Composition key={`jpp${i}`} id={`JP-Post${i + 1}`} component={T} durationInFrames={30} fps={30} width={1080} height={1080} />
+    ))}
+    {[CnPost1, CnPost2, CnPost3, CnPost4].map((T, i) => (
+      <Composition key={`cnp${i}`} id={`CN-Post${i + 1}`} component={T} durationInFrames={30} fps={30} width={1080} height={1080} />
+    ))}
     {[UsTh1, UsTh2, UsTh3, UsTh4, UsTh5].map((T, i) => (
       <Composition key={`usth${i}`} id={`US-Th${i + 1}`} component={T} durationInFrames={30} fps={30} width={1920} height={1080} />
     ))}
@@ -116,6 +138,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="RT-Cast" component={RoverCast} durationInFrames={1} fps={30} width={1920} height={1080} />
     {/* 06 Mongol Empire — 2.5D film (kit3d sets + puppets) */}
     <Composition id="MN-Film" component={MongolFilm} durationInFrames={Math.round(MN_SECONDS * MN_FPS)} fps={MN_FPS} width={1920} height={1080} />
+    {/* Sample 2026-12-07: "drain the sea" effect (satellite + seabed terrain), 00_DrainTheNorthSea */}
+    <Composition id="DS-Sample" component={DrainSea} durationInFrames={DS_SECONDS * DS_FPS} fps={DS_FPS} width={1920} height={1080} />
     <Composition id="MN-Cast" component={MongolCast} durationInFrames={1} fps={30} width={1920} height={1080} />
   </>
 );

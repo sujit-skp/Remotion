@@ -7,7 +7,7 @@ comp="${COMP:-RU-Check}"  # COMP=FR-Check for 02 France
 from="$1"; to="$2"; out="$3"; step="${4:-2}"; n="${5:-105}"
 rm -rf "$out"; mkdir -p "$out"
 npx remotion render src/index.ts "$comp" "$out/f" --sequence --props="{\"from\":$from,\"to\":$to,\"step\":$step}" \
-  --frames=0-$((n - 1)) --scale=0.5 --image-format=jpeg 2>&1 | grep -iE "error|Rendered $n/$n" || true
+  --frames=0-$((n - 1)) --scale=0.5 --image-format=jpeg --gl=angle 2>&1 | grep -iE "error|Rendered $n/$n" || true
 cd "$out/f"
 cnt=$(ls | wc -l)
 first=$(ls | sort | head -1)

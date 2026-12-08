@@ -15,6 +15,7 @@ import { mouthAt, talkAt, type MouthShape, type Planned, type Words } from "./ti
 
 export * from "./timing";
 import { Person, type PersonProps } from "./People";
+import { TerrainView, type TerrainSpec } from "../kit3d/TerrainView";
 
 export const SERIF = loadCormorant("italic", { weights: ["500", "600"], subsets: ["latin"] }).fontFamily;
 
@@ -103,7 +104,11 @@ export interface TextShot extends Base {
 export interface SceneShot extends Base, SceneSpec {
   kind: "scene";
 }
-export type Shot = MapShot | CardShot | CloseShot | ArchiveShot | TextShot | SceneShot;
+/** 08 China+: a 3D terrain map (kit3d/TerrainView — the look of the 00 Drain the North Sea sample). */
+export interface TerrainShot extends Base, TerrainSpec {
+  kind: "terrain";
+}
+export type Shot = MapShot | CardShot | CloseShot | ArchiveShot | TextShot | SceneShot | TerrainShot;
 
 export interface StoryKit {
   maps: Record<string, { name: string; meta: MapMeta }>;
@@ -111,6 +116,14 @@ export interface StoryKit {
   land: Rings;
   imgRoot: string;
   words: Words;
+  /** 07 Japan+: a smaller host (user, 2026-12-03: "like Bazinga Reality's latest stories"). Scales for maps, cards and
+   *  close-ups; when set, cards also widen their content into the space he frees. Unset = the 01–06 sizes. */
+  host?: { map: number; card: number; close: number };
+  /** 08 China+: cards sit on the blurred previous scene/map/archive (a parchment panel holds the text) instead of a
+   *  flat parchment page (user, 2026-12-08: "flat painted background looks boring"). Unset = flat parchment. */
+  cardBg?: "blur";
+  /** 08 China+: seconds of dissolve from each shot into the next (0/unset = hard cuts, as in 01–07). */
+  xfade?: number;
 }
 const KitCtx = createContext<StoryKit | null>(null);
 export const useKit = () => useContext(KitCtx)!;
@@ -413,9 +426,9 @@ const MapView: React.FC<{ s: MapShot; c: Ctx }> = ({ s, c }) => {
       {s.host && (
         <svg viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0, filter: "drop-shadow(0 0 10px rgba(0,0,0,0.55))" }}>
           <Host
-            x={s.host === "l" ? 210 : 1710}
+            x={s.host === "l" ? (kit.host ? 170 : 210) : kit.host ? 1750 : 1710}
             y={1068}
-            scale={0.95}
+            scale={kit.host?.map ?? 0.95}
             facing={s.host === "l" ? 1 : -1}
             point={92 + 6 * Math.sin(c.sec * 1.3)}
             mood={s.mood ?? "happy"}
@@ -430,12 +443,14 @@ const MapView: React.FC<{ s: MapShot; c: Ctx }> = ({ s, c }) => {
 };
 
 // ---------------------------------------------------------------- host cards
-const HostOnCard: React.FC<{ side: "l" | "r"; mood: HostMood; c: Ctx }> = ({ side, mood, c }) => (
+const HostOnCard: React.FC<{ side: "l" | "r"; mood: HostMood; c: Ctx }> = ({ side, mood, c }) => {
+  const kit = useKit();
+  return (
   <svg viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0 }}>
     <Host
-      x={side === "l" ? 290 : 1630}
+      x={side === "l" ? (kit.host ? 240 : 290) : kit.host ? 1680 : 1630}
       y={1020}
-      scale={1.02}
+      scale={kit.host?.card ?? 1.02}
       facing={side === "l" ? 1 : -1}
       point={88 + 7 * Math.sin(c.sec * 1.1)}
       mood={mood}
@@ -444,7 +459,8 @@ const HostOnCard: React.FC<{ side: "l" | "r"; mood: HostMood; c: Ctx }> = ({ sid
       blink={c.blink}
     />
   </svg>
-);
+  );
+};
 
 const CardContent: React.FC<{ body: CardBody; c: Ctx; x0: number; x1: number; hasTitle: boolean }> = ({ body, c, x0, x1, hasTitle }) => {
   const kit = useKit();
@@ -829,10 +845,43 @@ const CardContent: React.FC<{ body: CardBody; c: Ctx; x0: number; x1: number; ha
   return null;
 };
 
-const CardView: React.FC<{ s: CardShot; c: Ctx }> = ({ s, c }) => {
+const CardView: React.FC<{ s: CardShot; c: Ctx; bg?: React.ReactNode }> = ({ s, c, bg }) => {
   const side = s.host ?? "l";
-  const x0 = side === "l" ? 640 : 90;
-  const x1 = side === "l" ? 1830 : 1280;
+  const kit = useKit();
+  const x0 = side === "l" ? (kit.host ? 500 : 640) : 90;
+  const x1 = side === "l" ? 1830 : kit.host ? 1420 : 1280;
+  if (kit.cardBg === "blur" && bg) {
+    const o = ramp(c.sec, 0, 0.3);
+    return (
+      <AbsoluteFill>
+        <AbsoluteFill style={{ filter: "blur(14px) brightness(0.62) saturate(0.95)", transform: "scale(1.06)" }}>{bg}</AbsoluteFill>
+        <div
+          style={{
+            position: "absolute",
+            left: x0 - 40,
+            width: x1 - x0 + 80,
+            top: 26,
+            height: 690,
+            borderRadius: 26,
+            background: "rgba(248,236,206,0.88)",
+            boxShadow: "0 18px 50px rgba(0,0,0,0.45)",
+            border: `3px solid ${P.goldDeep}`,
+            opacity: o,
+            transform: `scale(${0.97 + 0.03 * o})`,
+          }}
+        />
+        {s.title && (
+          <div style={{ position: "absolute", left: x0, width: x1 - x0, top: 0, opacity: ramp(c.sec, 0, 0.3) }}>
+            <CardTitle text={s.title} y={70} />
+          </div>
+        )}
+        <CardContent body={s.body} c={c} x0={x0} x1={x1} hasTitle={!!s.title} />
+        <div style={{ position: "absolute", inset: 0, filter: "drop-shadow(0 0 10px rgba(0,0,0,0.55))" }}>
+          <HostOnCard side={side} mood={s.mood ?? "happy"} c={c} />
+        </div>
+      </AbsoluteFill>
+    );
+  }
   return (
     <Parchment>
       {s.title && (
@@ -849,6 +898,7 @@ const CardView: React.FC<{ s: CardShot; c: Ctx }> = ({ s, c }) => {
 // ---------------------------------------------------------------- close-up over the blurred previous shot
 const CloseView: React.FC<{ s: CloseShot; c: Ctx; bg: React.ReactNode }> = ({ s, c, bg }) => {
   const mood = s.mood ?? "surprised";
+  const kit = useKit();
   const sIn = 0.92 + 0.08 * ease(ramp(c.sec, 0, 0.35));
   const hasSide = !!s.side;
   return (
@@ -877,7 +927,7 @@ const CloseView: React.FC<{ s: CloseShot; c: Ctx; bg: React.ReactNode }> = ({ s,
           <Host
             x={hasSide ? 640 : 900}
             y={1072}
-            scale={1.12}
+            scale={kit.host?.close ?? 1.12}
             mood={mood}
             armsUp={mood === "surprised"}
             point={mood === "smug" || hasSide ? 70 + 5 * Math.sin(c.sec * 1.2) : undefined}
@@ -976,6 +1026,12 @@ const TextView: React.FC<{ s: TextShot; c: Ctx }> = ({ s, c }) => {
   );
 };
 
+// ---------------------------------------------------------------- 3D terrain maps (08 China+)
+const TerrainShotView: React.FC<{ s: TerrainShot; c: Ctx }> = ({ s, c }) => {
+  const kit = useKit();
+  return <TerrainView s={s} c={c} regions={kit.regions} hostScale={kit.host?.map ?? 0.95} />;
+};
+
 // ---------------------------------------------------------------- the track
 const renderShot = (pl: Planned, c: Ctx, prev?: { pl: Planned; c: Ctx }): React.ReactNode => {
   const s = pl.shot;
@@ -983,7 +1039,7 @@ const renderShot = (pl: Planned, c: Ctx, prev?: { pl: Planned; c: Ctx }): React.
     case "map":
       return <MapView s={s} c={c} />;
     case "card":
-      return <CardView s={s} c={c} />;
+      return <CardView s={s} c={c} bg={prev ? renderShot(prev.pl, prev.c) : undefined} />;
     case "close":
       return <CloseView s={s} c={c} bg={prev ? renderShot(prev.pl, prev.c) : <Parchment />} />;
     case "archive":
@@ -992,6 +1048,8 @@ const renderShot = (pl: Planned, c: Ctx, prev?: { pl: Planned; c: Ctx }): React.
       return <TextView s={s} c={c} />;
     case "scene":
       return <SceneView spec={s} c={c} />;
+    case "terrain":
+      return <TerrainShotView s={s} c={c} />;
   }
 };
 
@@ -1024,22 +1082,38 @@ export const ShotTrack: React.FC<{ plan: Planned[]; kit: StoryKit; chapters: str
     return { t: Math.min(1, Math.max(0, sec / dur)), from: p.from, sec, dur, abs: at, frame, talk: talkAt(kit.words, at), mouth: mouthAt(kit.words, at), blink: frame % 113 < 4 };
   };
   const c = mk(pl, abs);
-  let j = lo - 1;
   // close-up background: the last shot without the host in it (no cards, close-ups or host-on-map shots), and not a
   // text-only card (its blurred words would show behind the host)
   const hasHost = (p: Planned) =>
-    p.shot.kind === "card" || p.shot.kind === "close" || p.shot.kind === "text" || (p.shot.kind === "map" && !!p.shot.host);
-  while (j >= 0 && hasHost(plan[j])) j--;
-  const prev = j >= 0 ? { pl: plan[j], c: mk(plan[j], plan[j].to - 0.01) } : undefined;
-  if (prev) {
-    prev.c.talk = 0;
-    prev.c.mouth = null;
-  }
-  const node = useMemo(() => renderShot(pl, c, prev), [pl, frame]); // eslint-disable-line react-hooks/exhaustive-deps
+    p.shot.kind === "card" || p.shot.kind === "close" || p.shot.kind === "text" || ((p.shot.kind === "map" || p.shot.kind === "terrain") && !!p.shot.host);
+  const bgFor = (idx: number) => {
+    let j = idx - 1;
+    while (j >= 0 && hasHost(plan[j])) j--;
+    const prev = j >= 0 ? { pl: plan[j], c: mk(plan[j], plan[j].to - 0.01) } : undefined;
+    if (prev) {
+      prev.c.talk = 0;
+      prev.c.mouth = null;
+    }
+    return prev;
+  };
+  // 08 China+: dissolve from the previous shot over kit.xfade seconds (user, 2026-12-08: cuts "not smooth")
+  const xf = kit.xfade ?? 0;
+  const inX = xf > 0 && lo > 0 && c.sec < xf;
+  const node = useMemo(() => renderShot(pl, c, bgFor(lo)), [pl, frame]); // eslint-disable-line react-hooks/exhaustive-deps
+  const outNode = useMemo(() => {
+    if (!inX) return null;
+    const op = plan[lo - 1];
+    const oc = mk(op, abs);
+    oc.talk = 0;
+    oc.mouth = null;
+    return renderShot(op, oc, bgFor(lo - 1));
+  }, [inX, lo, frame]); // eslint-disable-line react-hooks/exhaustive-deps
+  const k = inX ? interpolate(c.sec, [0, xf], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: ease }) : 1;
   return (
     <KitCtx.Provider value={kit}>
       <AbsoluteFill style={{ background: "#000" }}>
-        {node}
+        {outNode}
+        {inX ? <AbsoluteFill style={{ opacity: k }}>{node}</AbsoluteFill> : node}
         {pl.firstOfChapter && pl.ch > 0 && <ChapterTag n={pl.ch} title={chapters[pl.ch]} sec={c.sec} />}
       </AbsoluteFill>
     </KitCtx.Provider>

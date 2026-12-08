@@ -1,5 +1,7 @@
 # 06 — The Entire History of the Mongol Empire (Quill & Kingdom)
 
+**2026-12-02 (user): film accepted as is — fix list CLOSED (no Part 2 re-render, no re-voice, captions stay). media/videos/parts/ (28 parts, 11 GB) and the per-part qa files deleted; kept MongolEmpire-4K.mp4 + qa/qc-film.txt.**
+
 **Style (user, 2026-11-27): the new 2.5D way** — low-poly three.js sets rendered inside Remotion + flat 2D cut-out
 puppets projected into them (Rover-Explains-type look; style test: `Stories/00_RoverStyleTest`). No Blender, no AI video.
 Code: `src/kit3d/` (shared: prims, stage, toon, horse, animals, shots) + `src/stories/mongol/` (cast, sets, film, preview).
