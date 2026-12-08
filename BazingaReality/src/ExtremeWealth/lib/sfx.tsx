@@ -19,7 +19,7 @@ export type SfxName =
   // Story 12 desk-bell family (tools/synth.py ding --name deskbell, matched to ding)
   | "deskbell" | "deskbell1" | "deskbell2"
   | "bell-synth" | "bowl-synth" | "sparkle-synth" | "thud-synth" | "rumble-synth"
-  | "fire-synth" | "snore-synth" | "sneeze-synth" | "sneeze-synth1" | "sneeze-synth2" | "roar-synth" | "roar-synth1" | "siren-synth" | "flies-synth"
+  | "fire-synth" | "snore-synth" | "sneeze-synth" | "sneeze-synth1" | "sneeze-synth2" | "giggle-synth" | "giggle-synth1" | "giggle-synth2" | "flies-buzz" | "flies-buzz1" | "flies-buzz2" | "splash-synth" | "splash-synth1" | "splash-synth2" | "roar-synth" | "roar-synth1" | "siren-synth" | "flies-synth"
   // farm / animal sounds (tools/synth.py, shared with CucuAdventures)
   | "honk" | "honk1" | "honk2" | "honk-sad" | "honk-sad1" | "honk-sad2" | "honk-ask" | "honk-ask1" | "honk-ask2" | "honk-scared" | "honk-scared1" | "honk-scared2"
   | "rooster" | "rooster1" | "cluck" | "cluck1" | "bleat" | "bleat1" | "clink" | "clink1" | "creak" | "creak1" | "tractor" | "rain"

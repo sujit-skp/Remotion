@@ -1,0 +1,961 @@
+// Story 15 · ACT 7 "The cave of rotten teeth" (ACT6_END → "…leave the worst of it behind.").
+//  A  MUSEUM OF EVIDENCE (skulls + food explainer):
+//     - Jebel Irhoud & Cro-Magnon ARCHIVE skulls (worn flat, few cavities) + "IMMUNE? NO." Stamp.
+//     - Food explainer: S. mutans (ARCHIVE micrograph + Mutans prop) starved of sugar; coarse roots/meat/nuts scrub
+//       film off tooth; chewing pumps saliva to wash & repair enamel.
+//  B  TAFORALT CAVE (Morocco, 15,000–13,700 yrs ago):
+//     - ARCHIVE taforaltCave framed; Humphrey et al. 2014 PNAS Src chip; hunter-gatherers grinding wild acorns & pine
+//       nuts (ARCHIVE acornsQuercus & pineNuts); BigNum "51.2%" cavities; balance tips from balance into acid factory.
+//  C  MUSEUM OF EVIDENCE (History of fighting back + Hopkins returns + 3 mistakes teaser):
+//     - ARCHIVE miswakChewStick, sixToothbrushes, calvertCarbolicToothPowderTin, boneToothbrushAddisBreda (~1780 Addis
+//       label), napoleonBrush, postMedievalBoneToothbrushHandle, dentalKey, archimedeanDentalDrillWellcome,
+//       rowlandsonTransplantingOfTeeth1787, dentalInstrumentsSeerigWellcome, rowlandsonFrenchDentist1811,
+//       adjustableDentistChairWellcome.
+//     - Cheap sugar & white flour → Claude Hopkins returns beside Pepsodent ARCHIVE ads ("PATCH · TWO-MINUTE TREATY")
+//       → acid-making film teaser → "3 SMALL MISTAKES" card.
+import React from "react";
+import { SfxCue } from "../ExtremeWealth/lib/sfx";
+import { ARCHIVE } from "./archive";
+import { Chain, Panel } from "./lib/beats";
+import { Chip, NameTagPop, win } from "./lib/bits";
+import { ActCard, Stamp, cue, mid } from "./lib/cards";
+import { CAST_S, HOST_S, Hopkins, HunterGatherer, O, PAL } from "./lib/cast";
+import { HostLive } from "./lib/host";
+import { BigNum, Src, VsPanels, clamp01, ease, lerp, pop } from "./lib/kit";
+import { Mutans } from "./lib/microbes";
+import { Acorn, PineNut, Skull, Toothbrush } from "./lib/props";
+import { L, layered } from "./lib/qa";
+import { mkScene } from "./lib/scene";
+import {
+  CAVE,
+  CAVE_FRAME,
+  CAVE_W,
+  FEET,
+  MUSEUM,
+  MUSEUM_EASEL,
+  MUSEUM_FRAMES,
+  MUSEUM_TV,
+  MUSEUM_W,
+  Museum,
+  TaforaltCave,
+} from "./lib/sets";
+import { MatchFill } from "./lib/transitions";
+import { ArchivePhoto, EraBadge, HandCaption, Txt } from "./lib/ui";
+import { CamKey, SafeShot, screenPos, walk } from "./lib/view";
+import { at } from "./lib/words";
+import { ACT6_END } from "./act6";
+
+export const ACT7_START = ACT6_END;
+const A0 = ACT7_START;
+
+const T = {
+  skulls: at("Look closely at the skulls", A0),
+  wornFlat: at("worn flat", A0),
+  usedTools: at("used as tools", A0),
+  freeCavities: at("free of cavities", A0),
+  neverBrushed: at("They never brushed", A0),
+  neverFlossed: at("never flossed", A0),
+  hygienist: at("met a hygienist", A0),
+  immune: at("Were they immune", A0),
+  notGenes: at("not their genes", A0),
+  wasFood: at("was their food", A0),
+  mutans: at("Streptococcus mutans", A0),
+  sugarsSoft: at("sugars and soft", A0),
+  wildRoots: at("Wild roots", A0),
+  scrubbed: at("scrubbed the film", A0),
+  pumpedSaliva: at("pumped out saliva", A0),
+  repairing: at("repairing the enamel", A0),
+
+  placeBreak: at("And archaeologists found", A0),
+  y2014: at("In 2014", A0),
+  humphrey: at("Louise Humphrey", A0),
+  grotte: at("Grot day Pee-zhon", A0),
+  taforalt: at("Taforalt in Morocco", A0),
+  fifteenK: at("fifteen thousand", A0),
+  stillHG: at("still hunter-gatherers", A0),
+  pct512: at("fifty-one point two percent", A0),
+  modernPop: at("modern industrialized populations", A0),
+  acorns: at("wild acorns", A0),
+  pineNuts: at("pine nuts", A0),
+  softSticky: at("Soft, sticky, starchy", A0),
+  diffFuel: at("Different fuel", A0),
+  acidFactory: at("into an acid factory", A0),
+
+  fightBack: at("People tried to fight back", A0),
+  chewSticks: at("Chewing sticks", A0),
+  y1780: at("Around 1780", A0),
+  addis: at("William Addis", A0),
+  boneBristle: at("bone and bristle", A0),
+  prison: at("London prison", A0),
+  cheapSugar: at("cheap sugar", A0),
+  hopkins: at("Claude Hopkins", A0),
+  soldHabit: at("sold a habit", A0),
+  notVanity: at("Brushing is not vanity", A0),
+  aPatch: at("a patch", A0),
+  treaty: at("two-minute treaty", A0),
+  ancientSurvive: at("ancient teeth survive", A0),
+  acidFilm: at("acid-making film", A0),
+  turnStone: at("turn to stone", A0),
+  threeMistakes: at("three small mistakes", A0),
+  worstBehind: at("worst of it behind", A0),
+};
+
+const CUT_CAVE = mid("repairing the enamel.", "And archaeologists found", A0);
+const CUT_FIGHT = mid("into an acid factory.", "People tried to fight back", A0);
+export const ACT7_END = mid("leave the worst of it behind.", "If you made it this far", A0);
+const END_FILL_DUR = 0.65;
+
+/** Framed archive photo in set space with wood border, slow zoom, and small credit underneath. */
+const FramedArchive0: React.FC<{
+  readonly rect: { readonly x: number; readonly y: number; readonly w: number; readonly h: number };
+  readonly src: string;
+  readonly credit: string;
+  readonly p: number;
+  readonly creditColor?: string;
+}> = ({ rect, src, credit, p, creditColor = PAL.navy }) => (
+  <g>
+    <rect x={rect.x - 10} y={rect.y - 10} width={rect.w + 20} height={rect.h + 20} rx={10} fill={PAL.woodDark} {...O} />
+    <rect x={rect.x - 4} y={rect.y - 4} width={rect.w + 8} height={rect.h + 8} rx={6} fill={PAL.paper} {...O} />
+    <foreignObject x={rect.x} y={rect.y} width={rect.w} height={rect.h}>
+      <ArchivePhoto src={src} p={clamp01(p)} fit="cover" />
+    </foreignObject>
+    <rect x={rect.x} y={rect.y} width={rect.w} height={rect.h} fill="none" {...O} strokeWidth={2.4} />
+    <Txt x={rect.x + rect.w / 2} y={rect.y + rect.h + 28} t={credit} size={22} color={creditColor} />
+  </g>
+);
+const FramedArchive = layered("props", FramedArchive0);
+
+/** Coarse-food scrubbing & saliva washing diagram inside Museum frame 4 (x = 3140..3580). */
+const ScrubSalivaDiagram0: React.FC<{
+  readonly x: number;
+  readonly y: number;
+  readonly scrubP: number;
+  readonly salivaP: number;
+  readonly now: number;
+}> = ({ x, y, scrubP, salivaP, now }) => {
+  const filmLeft = 1 - clamp01(scrubP * 1.15);
+  const brushX = Math.sin(now * 8) * 32;
+  return (
+    <g transform={`translate(${x} ${y})`} {...O} strokeWidth={2.2}>
+      <rect x={-195} y={-145} width={390} height={290} rx={12} fill="#eef7f6" />
+      {/* cartoon molar */}
+      <path
+        d="M -68 75 L -78 -35 Q -76 -82 -34 -82 Q 0 -64 34 -82 Q 76 -82 78 -35 L 68 75 Q 38 112 18 75 Q 0 52 -18 75 Q -38 112 -68 75 Z"
+        fill="#ffffff"
+      />
+      {/* film layer scrubbed off */}
+      {filmLeft > 0.02 && (
+        <rect x={-72} y={18} width={144 * filmLeft} height={24} rx={8} fill="#e6cf6b" opacity={0.9} />
+      )}
+      {/* coarse fibrous root/nut block scrubbing */}
+      {scrubP > 0.01 && (
+        <g transform={`translate(${brushX} -14)`}>
+          <ellipse cx={0} cy={0} rx={44} ry={22} fill="#b87b44" />
+          <path d="M -26 -4 L 24 -4 M -18 8 L 22 8" stroke="#6b4423" strokeWidth={3} />
+          <Txt x={0} y={-34} t="COARSE FOOD SCRUBS" size={22} color={PAL.navy} />
+        </g>
+      )}
+      {/* saliva drops washing enamel */}
+      {salivaP > 0.01 && (
+        <g opacity={clamp01(salivaP * 1.4)}>
+          {[-86, -42, 42, 86].map((dx, i) => {
+            const drop = ((now - T.pumpedSaliva) * 95 + i * 26) % 130;
+            return (
+              <path
+                key={dx}
+                d={`M ${dx} ${-92 + drop} Q ${dx + 10} ${-76 + drop} ${dx} ${-66 + drop} Q ${dx - 10} ${-76 + drop} ${dx} ${-92 + drop} Z`}
+                fill="#7be0ff"
+              />
+            );
+          })}
+          <Txt x={0} y={124} t="SALIVA WASHES & REPAIRS" size={22} color={PAL.blue} />
+        </g>
+      )}
+    </g>
+  );
+};
+const ScrubSalivaDiagram = layered("props", ScrubSalivaDiagram0);
+
+// ================================================================= A · MUSEUM SKULLS & FOOD EXPLAINER (A0 → CUT_CAVE)
+const MUSEUM7A_KEYS: readonly CamKey[] = [
+  [A0, 1.0, 1260, 520],
+  [T.wornFlat, 1.0, 1260, 520],
+  [T.neverBrushed, 1.0, 1260, 520],
+  [T.notGenes, 1.0, 1960, 520],
+  [T.mutans, 1.0, 2660, 520],
+  [T.scrubbed, 1.0, 3360, 520],
+];
+
+const Museum7AView: React.FC<{ readonly now: number }> = ({ now }) => {
+  const hostWalk1 = walk(now, T.notGenes - 0.3, T.mutans + 0.4, 860, 2320);
+  const hostWalk2 = walk(now, T.scrubbed - 0.3, T.pumpedSaliva + 0.6, 2320, 2920);
+  const hostX =
+    now < T.notGenes - 0.3
+      ? 860
+      : now < T.scrubbed - 0.3
+        ? hostWalk1.x
+        : hostWalk2.x;
+
+  const pSkull0 = (now - A0) / Math.max(1, T.notGenes - A0);
+  const pSkull1 = (now - T.wornFlat) / Math.max(1, T.notGenes - T.wornFlat);
+  const pSkull2 = (now - T.freeCavities) / Math.max(1, T.mutans - T.freeCavities);
+  const pMutans = (now - T.mutans) / Math.max(1, CUT_CAVE - T.mutans);
+  const scrubP = ease(now, T.scrubbed, T.pumpedSaliva);
+  const salivaP = ease(now, T.pumpedSaliva, T.repairing + 0.4);
+  const showScrubBox = now >= T.wildRoots - 0.2;
+
+  return (
+    <SafeShot now={now} keys={MUSEUM7A_KEYS} worldW={MUSEUM_W}>
+      <Museum>
+        {/* Frames 0, 1, 2: Stone Age hunter-gatherer skulls */}
+        <FramedArchive
+          rect={MUSEUM_FRAMES[0]}
+          src={ARCHIVE.jebelIrhoudSkull.src}
+          credit={ARCHIVE.jebelIrhoudSkull.credit}
+          p={pSkull0}
+        />
+        <FramedArchive
+          rect={MUSEUM_FRAMES[1]}
+          src={ARCHIVE.jebelIrhoud1NmnhCast.src}
+          credit={ARCHIVE.jebelIrhoud1NmnhCast.credit}
+          p={pSkull1}
+        />
+        <FramedArchive
+          rect={MUSEUM_FRAMES[2]}
+          src={ARCHIVE.croMagnon1SkullMandible.src}
+          credit={ARCHIVE.croMagnon1SkullMandible.credit}
+          p={pSkull2}
+        />
+
+        {/* Cartoon worn-flat Skull prop on pedestal between Frame 1 and Frame 2 */}
+        <L kind="props">
+          <g transform={`translate(1600 ${FEET - 110})`} {...O}>
+            <rect x={-70} y={-20} width={140} height={130} rx={10} fill="#e8decb" strokeWidth={2.4} />
+            <Skull x={0} y={-82} s={1.25} />
+          </g>
+        </L>
+
+        {/* Frame 3: S. mutans micrograph + starving cartoon Mutans below */}
+        {now >= T.notGenes - 0.3 && (
+          <FramedArchive
+            rect={MUSEUM_FRAMES[3]}
+            src={ARCHIVE.mutansGram.src}
+            credit={ARCHIVE.mutansGram.credit}
+            p={pMutans}
+          />
+        )}
+        {now >= T.mutans - 0.2 && (
+          <g opacity={ease(now, T.mutans - 0.2, T.mutans + 0.3)}>
+            <Mutans x={2660} y={665} s={1.3} now={now} acid={0} />
+          </g>
+        )}
+
+        {/* Frame 4: Coarse food scrubs + Saliva repairs */}
+        {showScrubBox && (
+          <ScrubSalivaDiagram
+            x={MUSEUM.frames[4]}
+            y={MUSEUM_FRAMES[4].y + MUSEUM_FRAMES[4].h / 2}
+            scrubP={scrubP}
+            salivaP={salivaP}
+            now={now}
+          />
+        )}
+
+        {/* Claude: Trump steps out while the sugar-vs-hunter panels are up */}
+        <g opacity={1 - win(now, T.sugarsSoft - 0.4, T.scrubbed + 0.2, 0.3, 0.3)}>
+        <HostLive
+          now={now}
+          x={hostX}
+          y={FEET}
+          scale={HOST_S}
+          pose="free"
+          leftArm={24}
+          rightArm={115}
+          pointer="point"
+          facing={1}
+          mood={now >= T.immune && now < T.notGenes ? "surprised" : now >= T.notGenes ? "thinking" : "happy"}
+        />
+        </g>
+      </Museum>
+    </SafeShot>
+  );
+};
+
+const Museum7AOverlay: React.FC<{ readonly now: number }> = ({ now }) => {
+  const noHabitsWin = win(now, T.neverBrushed, T.immune - 0.15, 0.25, 0.25);
+  const foodVsWin = win(now, T.sugarsSoft, T.scrubbed - 0.2, 0.25, 0.25);
+  return (
+    <g>
+      <ActCard
+        now={now}
+        at={A0 + 0.15}
+        out={T.wornFlat - 0.2}
+        n="ACT 7"
+        title="THE CAVE OF ROTTEN TEETH"
+        color={PAL.orange}
+      />
+
+      <Chip
+        x={1460}
+        y={125}
+        t="WORN FLAT · GRITTY FOOD & TOOLS"
+        p={win(now, T.wornFlat, T.freeCavities - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#fff1c9"
+      />
+      <Chip
+        x={1460}
+        y={125}
+        t="REMARKABLY FREE OF CAVITIES"
+        p={win(now, T.freeCavities, T.neverBrushed - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#e5f7f3"
+        tick
+      />
+
+      {noHabitsWin > 0.01 && (
+        <g opacity={noHabitsWin}>
+          <Chip x={460} y={135} t="NO BRUSH" p={pop(now, T.neverBrushed)} size={34} fill="#fde2e4" />
+          <Chip x={460} y={225} t="NO FLOSS" p={pop(now, T.neverFlossed)} size={34} fill="#fde2e4" />
+          <Chip x={460} y={315} t="NO HYGIENIST" p={pop(now, T.hygienist)} size={34} fill="#fde2e4" />
+        </g>
+      )}
+
+      <Stamp
+        now={now}
+        at={T.immune + 0.9}
+        x={960}
+        y={610}
+        t="IMMUNE? NO."
+        c={PAL.coral}
+        out={T.notGenes + 1.8}
+        size={52}
+      />
+
+      <HandCaption
+        now={now}
+        text="not genes — it was their food"
+        start={T.notGenes}
+        end={T.wasFood + 0.8}
+        hide={T.mutans - 0.1}
+        x={960}
+        y={985}
+        size={50}
+      />
+
+      {foodVsWin > 0.01 && (
+        <VsPanels
+          x={1400}
+          y={640}
+          a={{ h: "NEEDS SUGAR", lines: ["refined starches", "→ makes lactic acid"], mark: "cross" }}
+          b={{ h: "HUNTER DIET", lines: ["roots, meat, nuts", "→ almost no acid"], mark: "tick" }}
+          pa={pop(now, T.sugarsSoft)}
+          pb={pop(now, T.wildRoots)}
+          w={410}
+          hgt={200}
+        />
+      )}
+
+      <Chip
+        x={1420}
+        y={125}
+        t="COARSE CHEWING SCRUBS FILM"
+        p={win(now, T.scrubbed, T.pumpedSaliva - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#e5f7f3"
+        tick
+      />
+      <Chip
+        x={1420}
+        y={125}
+        t="SALIVA WASHES & REPAIRS ENAMEL"
+        p={win(now, T.pumpedSaliva, CUT_CAVE - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#dff0f7"
+        tick
+      />
+    </g>
+  );
+};
+
+const viewMuseum7A = (now: number) => (
+  <g>
+    <Museum7AView now={now} />
+    <Museum7AOverlay now={now} />
+  </g>
+);
+
+// ================================================================= B · TAFORALT CAVE (CUT_CAVE → CUT_FIGHT)
+const CAVE_KEYS: readonly CamKey[] = [
+  [CUT_CAVE, 1.0, 2780, 520],
+  [T.grotte, 1.05, 2860, 505],
+  [T.fifteenK, 1.02, 2380, 520],
+  [T.pct512, 1.0, 2120, 520],
+  [T.acorns, 1.04, 1840, 520],
+  [T.softSticky, 1.0, 1780, 520],
+  [T.acidFactory, 1.05, 1840, 515],
+];
+
+/** Seesaw balance tipping from BALANCE to ACID FACTORY in Taforalt Cave. */
+const BalanceAcidBoard0: React.FC<{ readonly x: number; readonly y: number; readonly tip: number; readonly p: number }> = ({
+  x,
+  y,
+  tip,
+  p,
+}) => {
+  if (p <= 0.01) return null;
+  const ang = lerp(-10, 18, clamp01(tip));
+  return (
+    <g transform={`translate(${x} ${y}) scale(${0.8 + 0.2 * clamp01(p)})`} opacity={clamp01(p * 1.4)} {...O} strokeWidth={2.5}>
+      <rect x={-220} y={-120} width={440} height={240} rx={22} fill={PAL.paper} />
+      <Txt x={0} y={-78} t="MOUTH ECOSYSTEM" size={30} color={PAL.navy} />
+      {/* fulcrum */}
+      <polygon points="0,12 -24,62 24,62" fill={PAL.woodDark} />
+      <g transform={`translate(0 12) rotate(${ang})`}>
+        <rect x={-165} y={-10} width={330} height={16} rx={6} fill={PAL.navy} />
+        <rect x={-170} y={-48} width={120} height={36} rx={10} fill="#dff0f7" />
+        <Txt x={-110} y={-22} t="BALANCE" size={20} color={PAL.blue} />
+        <rect x={44} y={-52} width={132} height={40} rx={10} fill="#fde2e4" />
+        <Txt x={110} y={-24} t="ACID" size={22} color={PAL.coral} />
+      </g>
+      <Txt x={0} y={98} t={tip > 0.5 ? "TIPPED INTO AN ACID FACTORY" : "SAME HUMAN TEETH"} size={24} color={tip > 0.5 ? PAL.coral : PAL.blue} />
+    </g>
+  );
+};
+const BalanceAcidBoard = layered("props", BalanceAcidBoard0);
+
+const CaveView: React.FC<{ readonly now: number }> = ({ now }) => {
+  const pCave = (now - CUT_CAVE) / Math.max(1, T.pct512 - CUT_CAVE);
+  const pAcorn = (now - T.acorns) / Math.max(1, CUT_FIGHT - T.acorns);
+  const tipK = ease(now, T.diffFuel, T.acidFactory + 0.6);
+  const boardWin = win(now, T.softSticky, CUT_FIGHT + 0.5, 0.25, 0.25);
+
+  const hostWalk1 = walk(now, T.fifteenK - 0.3, T.pct512, 2420, 1460);
+  const hostX = now < T.fifteenK - 0.3 ? 2420 : hostWalk1.x;
+
+  return (
+    <SafeShot now={now} keys={CAVE_KEYS} worldW={CAVE_W}>
+      <TaforaltCave>
+        {/* Framed photo of Grotte des Pigeons, Taforalt */}
+        <FramedArchive
+          rect={CAVE_FRAME}
+          src={ARCHIVE.taforaltCave.src}
+          credit={ARCHIVE.taforaltCave.credit}
+          p={pCave}
+        />
+
+        {/* Skulls on the rock shelf */}
+        {[2500, 2650, 2800].map((sx, i) => (
+          <Skull key={sx} x={sx} y={482} s={0.9 + (i % 2) * 0.08} />
+        ))}
+
+        {/* Hunter-gatherers at the fire & grinding stone */}
+        <HunterGatherer
+          variant="man"
+          x={1860}
+          y={FEET}
+          scale={CAST_S}
+          facing={1}
+          expression={now >= T.pct512 ? "worried" : "neutral"}
+          rightArm={now >= T.acorns ? 65 : 28}
+        />
+        <HunterGatherer
+          variant="woman"
+          x={2240}
+          y={FEET}
+          scale={CAST_S}
+          facing={-1}
+          expression="neutral"
+          leftArm={now >= T.acorns ? 62 : 26}
+        />
+
+        {/* Acorn & PineNut props on the grinding stone */}
+        {now >= T.acorns - 0.3 && (
+          <g opacity={ease(now, T.acorns - 0.3, T.acorns + 0.2)}>
+            <Acorn x={CAVE.rock - 45} y={FEET - 82} s={0.95} />
+            <Acorn x={CAVE.rock + 10} y={FEET - 86} s={0.88} />
+            <PineNut x={CAVE.rock + 55} y={FEET - 82} s={0.95} />
+          </g>
+        )}
+
+        {/* Framed ARCHIVE photos of wild acorns & pine nuts on the cave wall */}
+        {now >= T.acorns - 0.2 && (
+          <g opacity={ease(now, T.acorns - 0.2, T.acorns + 0.3)}>
+            <FramedArchive
+              rect={{ x: 1020, y: 150, w: 360, h: 250 }}
+              src={ARCHIVE.acornsQuercus.src}
+              credit={ARCHIVE.acornsQuercus.credit}
+              p={pAcorn}
+            />
+            {now >= T.pineNuts - 0.2 && (
+              <FramedArchive
+                rect={{ x: 1450, y: 150, w: 360, h: 250 }}
+                src={ARCHIVE.pineNuts.src}
+                credit={ARCHIVE.pineNuts.credit}
+                p={pAcorn}
+              />
+            )}
+          </g>
+        )}
+
+        {/* Seesaw balance → acid factory */}
+        <BalanceAcidBoard x={2380} y={295} tip={tipK} p={boardWin} />
+
+        <HostLive
+          now={now}
+          x={hostX}
+          y={FEET}
+          scale={HOST_S}
+          pose="free"
+          leftArm={24}
+          rightArm={115}
+          pointer="point"
+          facing={1}
+          mood={now >= T.pct512 ? "surprised" : "happy"}
+        />
+      </TaforaltCave>
+    </SafeShot>
+  );
+};
+
+const CaveOverlay: React.FC<{ readonly now: number }> = ({ now }) => {
+  const big512Win = win(now, T.pct512, T.acorns - 0.15, 0.25, 0.25);
+  return (
+    <g>
+      <EraBadge
+        text="15,000–13,700 YRS AGO · TAFORALT"
+        pop={win(now, T.fifteenK, T.acorns - 0.2, 0.3, 0.3)}
+      />
+      <Src
+        x={440}
+        y={145}
+        t="Humphrey et al. 2014, PNAS"
+        p={win(now, T.y2014, T.pct512 - 0.15, 0.25, 0.25)}
+        size={34}
+      />
+      <Chip
+        x={440}
+        y={1003}
+        t="GROTTE DES PIGEONS · MOROCCO"
+        p={win(now, T.grotte, T.fifteenK - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#fff1c9"
+      />
+      <Chip
+        x={440}
+        y={1003}
+        t="STILL HUNTER-GATHERERS · NO FARMING"
+        p={win(now, T.stillHG, T.pct512 - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#dff0f7"
+      />
+
+      {big512Win > 0.01 && (
+        <L kind="overlay">
+          <g opacity={big512Win}>
+            <rect x={60} y={185} width={540} height={300} rx={26} fill="#244643" {...O} strokeWidth={3} />
+            <BigNum
+              x={330}
+              y={325}
+              now={now}
+              at={T.pct512}
+              count={51.2}
+              dp={1}
+              suffix="%"
+              cap="TEETH HAD CAVITIES"
+              src={now >= T.modernPop ? "≈ modern industrialized rate" : "Taforalt cave sample"}
+              size={110}
+            />
+          </g>
+        </L>
+      )}
+
+      <Chip
+        x={1450}
+        y={135}
+        t="SOFT, STICKY, STARCHY FUEL"
+        p={win(now, T.softSticky, T.acidFactory - 0.1, 0.25, 0.25)}
+        size={34}
+        fill="#fde2e4"
+      />
+    </g>
+  );
+};
+
+const viewCave = (now: number) => (
+  <g>
+    <CaveView now={now} />
+    <CaveOverlay now={now} />
+  </g>
+);
+
+// ================================================================= C · MUSEUM: FIGHTING BACK + HOPKINS RETURNS (CUT_FIGHT → ACT7_END)
+const MUSEUM7C_KEYS: readonly CamKey[] = [
+  [CUT_FIGHT, 1.0, 1260, 520],
+  [T.y1780, 1.0, 2660, 520],
+  [T.boneBristle, 1.0, 3360, 520],
+  [T.prison + 0.6, 1.0, 4760, 520],
+  [T.cheapSugar, 1.0, 5460, 520],
+  [T.hopkins, 1.0, 6560, 520],
+  [T.aPatch, 1.04, 6560, 510],
+  [T.acidFilm, 1.02, 6560, 515],
+];
+
+const Museum7CView: React.FC<{ readonly now: number }> = ({ now }) => {
+  const hostWalk1 = walk(now, T.y1780 - 0.3, T.prison, 1020, 2940);
+  const hostWalk2 = walk(now, T.cheapSugar - 0.3, T.hopkins + 0.6, 2940, 6580);
+  const hostX =
+    now < T.y1780 - 0.3
+      ? 1020
+      : now < T.cheapSugar - 0.3
+        ? hostWalk1.x
+        : hostWalk2.x;
+
+  const pF0 = (now - CUT_FIGHT) / Math.max(1, T.y1780 - CUT_FIGHT);
+  const pF3 = (now - T.y1780) / Math.max(1, T.prison - T.y1780);
+  const pF5 = (now - (T.boneBristle - 0.4)) / Math.max(1, T.cheapSugar - (T.boneBristle - 0.4));
+  const pF6 = (now - (T.prison - 0.3)) / Math.max(1, T.hopkins - (T.prison - 0.3));
+  const pF7 = (now - T.cheapSugar) / Math.max(1, T.hopkins - T.cheapSugar);
+  const pHop = (now - T.hopkins) / Math.max(1, ACT7_END - T.hopkins);
+
+  const hopkinsIn = ease(now, T.hopkins - 0.3, T.hopkins + 0.3);
+  const showTeaserTv = now >= T.acidFilm - 0.2;
+
+  return (
+    <SafeShot now={now} keys={MUSEUM7C_KEYS} worldW={MUSEUM_W}>
+      <Museum>
+        {/* Frames 0–2: Chewing sticks, six toothbrushes, tooth-powder tin */}
+        {now < T.cheapSugar && (
+          <g>
+            <FramedArchive
+              rect={MUSEUM_FRAMES[0]}
+              src={ARCHIVE.miswakChewStick.src}
+              credit={ARCHIVE.miswakChewStick.credit}
+              p={pF0}
+            />
+            <FramedArchive
+              rect={MUSEUM_FRAMES[1]}
+              src={ARCHIVE.sixToothbrushes.src}
+              credit={ARCHIVE.sixToothbrushes.credit}
+              p={pF0}
+            />
+            <FramedArchive
+              rect={MUSEUM_FRAMES[2]}
+              src={ARCHIVE.calvertCarbolicToothPowderTin.src}
+              credit={ARCHIVE.calvertCarbolicToothPowderTin.credit}
+              p={pF0}
+            />
+          </g>
+        )}
+
+        {/* Frames 3–5: Addis bone toothbrush, Napoleon's brush, post-medieval bone handle / Archimedean drill */}
+        {now >= T.y1780 - 0.8 && now < T.hopkins && (
+          <g>
+            <FramedArchive
+              rect={MUSEUM_FRAMES[3]}
+              src={ARCHIVE.boneToothbrushAddisBreda.src}
+              credit={ARCHIVE.boneToothbrushAddisBreda.credit}
+              p={pF3}
+            />
+            <FramedArchive
+              rect={MUSEUM_FRAMES[4]}
+              src={ARCHIVE.napoleonBrush.src}
+              credit={ARCHIVE.napoleonBrush.credit}
+              p={pF3}
+            />
+            <FramedArchive
+              rect={MUSEUM_FRAMES[5]}
+              src={
+                now < T.prison
+                  ? ARCHIVE.postMedievalBoneToothbrushHandle.src
+                  : ARCHIVE.archimedeanDentalDrillWellcome.src
+              }
+              credit={
+                now < T.prison
+                  ? ARCHIVE.postMedievalBoneToothbrushHandle.credit
+                  : ARCHIVE.archimedeanDentalDrillWellcome.credit
+              }
+              p={pF5}
+            />
+          </g>
+        )}
+
+        {/* Frames 6–7 & Easel (before Hopkins): Old dental tools & Rowlandson prints */}
+        {now >= T.boneBristle - 0.5 && now < T.hopkins && (
+          <g>
+            <FramedArchive
+              rect={MUSEUM_FRAMES[6]}
+              src={
+                now < T.cheapSugar
+                  ? ARCHIVE.dentalKey.src
+                  : ARCHIVE.dentalInstrumentsSeerigWellcome.src
+              }
+              credit={
+                now < T.cheapSugar
+                  ? ARCHIVE.dentalKey.credit
+                  : ARCHIVE.dentalInstrumentsSeerigWellcome.credit
+              }
+              p={pF6}
+            />
+            <FramedArchive
+              rect={MUSEUM_FRAMES[7]}
+              src={
+                now < T.cheapSugar
+                  ? ARCHIVE.rowlandsonTransplantingOfTeeth1787.src
+                  : ARCHIVE.rowlandsonFrenchDentist1811.src
+              }
+              credit={
+                now < T.cheapSugar
+                  ? ARCHIVE.rowlandsonTransplantingOfTeeth1787.credit
+                  : ARCHIVE.rowlandsonFrenchDentist1811.credit
+              }
+              p={pF7}
+            />
+            <FramedArchive
+              rect={MUSEUM_EASEL}
+              src={ARCHIVE.adjustableDentistChairWellcome.src}
+              credit={ARCHIVE.adjustableDentistChairWellcome.credit}
+              p={pF7}
+            />
+          </g>
+        )}
+
+        {/* Cheap sugar & white flour sacks on floor before Hopkins */}
+        {now >= T.cheapSugar - 0.3 && now < T.hopkins + 0.2 && (
+          <L kind="props">
+            <g opacity={win(now, T.cheapSugar - 0.3, T.hopkins - 0.1, 0.25, 0.25)} transform={`translate(5850 ${FEET - 65})`} {...O}>
+              <rect x={-120} y={-55} width={110} height={120} rx={16} fill="#ffffff" />
+              <Txt x={-65} y={14} t="SUGAR" size={24} color={PAL.coral} />
+              <rect x={10} y={-55} width={110} height={120} rx={16} fill="#f7eed7" />
+              <Txt x={65} y={14} t="FLOUR" size={24} color={PAL.navy} />
+            </g>
+          </L>
+        )}
+
+        {/* Hopkins returns + Pepsodent ARCHIVE ads on Easel & TV */}
+        {now >= T.hopkins - 0.2 && (
+          <g>
+            <FramedArchive
+              rect={MUSEUM_EASEL}
+              src={ARCHIVE.pepsodent1929_08.src}
+              credit={ARCHIVE.pepsodent1929_08.credit}
+              p={pHop}
+            />
+            {!showTeaserTv ? (
+              <FramedArchive
+                rect={MUSEUM_TV}
+                src={ARCHIVE.pepsodent1929_11.src}
+                credit={ARCHIVE.pepsodent1929_11.credit}
+                p={pHop}
+                creditColor={PAL.navy}
+              />
+            ) : (
+              <L kind="props">
+                <g>
+                  <rect x={MUSEUM_TV.x + 12} y={MUSEUM_TV.y + 12} width={MUSEUM_TV.w - 24} height={MUSEUM_TV.h - 24} rx={8} fill="#25324a" {...O} />
+                  <Txt x={MUSEUM.tv} y={MUSEUM_TV.y + 82} t="ACID FILM → STONE" size={32} color="#ffd75e" />
+                  <Toothbrush x={MUSEUM.tv - 45} y={MUSEUM_TV.y + 185} s={1.1} rot={-12} paste />
+                  <Txt x={MUSEUM.tv + 115} y={MUSEUM_TV.y + 195} t="3?" size={72} color={PAL.coral} />
+                </g>
+              </L>
+            )}
+          </g>
+        )}
+
+        {hopkinsIn > 0.01 && (
+          <Hopkins
+            x={5820}
+            y={FEET}
+            scale={CAST_S}
+            facing={1}
+            opacity={hopkinsIn}
+            expression={now >= T.notVanity ? "happy" : "neutral"}
+            rightArm={58}
+            leftArm={24}
+          />
+        )}
+
+        {/* Claude: Trump steps out for the Hopkins wrap-up (the treaty stamp and mistakes card landed on him) */}
+        <g opacity={1 - win(now, T.aPatch - 0.3, T.acidFilm + 10, 0.3, 0.3)}>
+        <HostLive
+          now={now}
+          x={hostX}
+          y={FEET}
+          scale={HOST_S}
+          pose="free"
+          leftArm={24}
+          rightArm={115}
+          pointer="point"
+          facing={now >= T.acidFilm ? 1 : -1}
+          mood={now >= T.threeMistakes ? "surprised" : "happy"}
+        />
+        </g>
+      </Museum>
+    </SafeShot>
+  );
+};
+
+const Museum7COverlay: React.FC<{ readonly now: number }> = ({ now }) => {
+  const hopHead = screenPos(MUSEUM7C_KEYS, now, 5820, FEET, MUSEUM_W);
+  const mistakesCard = win(now, T.threeMistakes, ACT7_END + 0.5, 0.25, 0.25);
+  return (
+    <g>
+      <Chip
+        x={960}
+        y={115}
+        t="CHEWING STICKS · SOOT & SALT"
+        p={win(now, T.chewSticks, T.y1780 - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#fff1c9"
+      />
+      <Chip
+        x={960}
+        y={115}
+        t="WILLIAM ADDIS · ~1780 · LONDON PRISON"
+        p={win(now, T.y1780, T.cheapSugar - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#dff0f7"
+      />
+      <Chip
+        x={960}
+        y={115}
+        t="CHEAP SUGAR + WHITE FLOUR"
+        p={win(now, T.cheapSugar, T.hopkins - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#fde2e4"
+      />
+
+      {now >= T.hopkins && now < T.notVanity && (
+        <NameTagPop
+          now={now}
+          at={T.hopkins}
+          x={Math.max(240, Math.min(480, hopHead.x)) + 250}
+          y={790}
+          name="CLAUDE HOPKINS"
+          sub="sold the habit"
+        />
+      )}
+
+      <Chip
+        x={960}
+        y={115}
+        t="NOT VANITY · A MODERN PATCH"
+        p={win(now, T.notVanity, T.treaty - 0.15, 0.25, 0.25)}
+        size={36}
+        fill="#e5f7f3"
+        tick
+      />
+      <Stamp
+        now={now}
+        at={T.aPatch}
+        x={960}
+        y={740}
+        t="TWO-MINUTE TREATY"
+        c={PAL.teal}
+        rot={-3}
+        out={T.acidFilm - 0.15}
+        size={48}
+      />
+      <Chip
+        x={960}
+        y={115}
+        t="ANCIENT TEETH ↔ MODERN DIET"
+        p={win(now, T.ancientSurvive - 0.3, T.acidFilm - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#fff1c9"
+      />
+
+      {mistakesCard > 0.01 && (
+        <Panel
+          x={720}
+          y={580}
+          w={620}
+          h={330}
+          p={mistakesCard}
+          title="EVEN TWICE-A-DAY BRUSHERS"
+          vx={0}
+          vy={0}
+          vw={620}
+          vh={260}
+          color="#fff4ec"
+        >
+          <Txt x={310} y={108} t="3 SMALL MISTAKES" size={50} color={PAL.coral} />
+          <Txt x={310} y={176} t="leave the worst of it behind" size={36} color={PAL.navy} />
+        </Panel>
+      )}
+    </g>
+  );
+};
+
+const viewMuseum7C = (now: number) => (
+  <g>
+    <Museum7CView now={now} />
+    <Museum7COverlay now={now} />
+  </g>
+);
+
+const Act7Body: React.FC<{ readonly now: number }> = ({ now }) => {
+  if (now >= ACT7_END - END_FILL_DUR) {
+    return (
+      <MatchFill
+        now={now}
+        start={ACT7_END - END_FILL_DUR}
+        dur={END_FILL_DUR}
+        x={960}
+        y={540}
+        color="#d6ecea"
+        mode="fill"
+        from={viewMuseum7C(now)}
+      />
+    );
+  }
+  return (
+    <Chain
+      now={now}
+      steps={[
+        { until: CUT_CAVE, view: viewMuseum7A, fill: { color: "#d8bc98", x: 960, y: 540 } },
+        { until: CUT_FIGHT, view: viewCave, fill: { color: "#f4ede0", x: 960, y: 540 } },
+        { until: ACT7_END + 999, view: viewMuseum7C },
+      ]}
+    />
+  );
+};
+
+export const ACT7_SCENES = [mkScene("Act7", ACT7_START, ACT7_END, Act7Body)];
+
+export const ACT7_SFX: SfxCue[] = [
+  cue(T.skulls, "camera-shutter"),
+  cue(T.wornFlat, "camera-shutter"),
+  cue(T.freeCavities, "camera-shutter"),
+  cue(T.neverBrushed, "click"),
+  cue(T.neverFlossed, "click"),
+  cue(T.hygienist, "click"),
+  cue(T.immune + 0.9, "slam", 0.65),
+  cue(T.notGenes, "swipe"),
+  cue(T.mutans, "camera-shutter"),
+  cue(T.sugarsSoft, "pop-small"),
+  cue(T.wildRoots, "pop-small"),
+  cue(T.scrubbed, "whoosh-soft"),
+  cue(T.pumpedSaliva, "drip"),
+  cue(CUT_CAVE - 0.5, "whoosh"),
+  cue(T.y2014, "camera-shutter"),
+  cue(T.grotte, "pop"),
+  cue(T.fifteenK, "clock-tick"),
+  cue(T.pct512, "ding"),
+  cue(T.acorns, "camera-shutter"),
+  cue(T.pineNuts, "camera-shutter"),
+  cue(T.softSticky, "swipe"),
+  cue(T.acidFactory, "power-down"),
+  cue(CUT_FIGHT - 0.5, "whoosh"),
+  cue(T.fightBack, "camera-shutter"),
+  cue(T.y1780, "camera-shutter"),
+  cue(T.boneBristle, "camera-shutter"),
+  cue(T.prison, "camera-shutter"),
+  cue(T.cheapSugar, "camera-shutter"),
+  cue(T.hopkins, "camera-shutter"),
+  cue(T.notVanity, "swipe"),
+  cue(T.aPatch, "deskbell"),
+  cue(T.acidFilm, "marker"),
+  cue(T.threeMistakes, "notification"),
+  cue(ACT7_END - 0.5, "whoosh"),
+];

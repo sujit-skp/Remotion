@@ -3,7 +3,7 @@ channel: bazinga-reality
 
 ## YOUTUBE · Video
 file: media/videos/Psychology of Self-Control - FULL-4K.mp4
-thumbnail: media/images/thumbnails/thumb1-8K.png
+thumbnail: media/images/thumbnails/flow1-not-weak-8K.png
 made-for-kids: no
 ai-content: no
 captions: voiceover.srt
@@ -21,13 +21,23 @@ recommended: 1
 Title + thumbnail pairs (use them together; the thumbnail never repeats the title's words):
 | # | Title | Thumbnail | Thumbnail text | Score |
 |---|---|---|---|---|
+| 1 ⭐ | The Psychology of Self-Control | media/images/thumbnails/flow1-not-weak-8K.png | NOT WEAK + 11:42 PM chip (man on his phone in bed at night) | 94 |
+| 2 | Why Your Willpower Keeps Failing | media/images/thumbnails/flow2-its-physics-8K.png | IT'S PHYSICS (woman in steel boots dragged toward a giant phone magnet) | 94 |
+| 3 | The 4 Traps That Wreck Your Self-Control | media/images/thumbnails/flow3-which-door-8K.png | WHICH DOOR? (four glowing doors in a dark hallway) | 100 |
+| 4 | 5 Laws of Effortless Self-Control | media/images/thumbnails/flow4-fight-less-8K.png | FIGHT LESS (calm reader, phone locked in a glass box) | 100 |
+| 5 | Why You Can't Put Your Phone Down | media/images/thumbnails/flow5-no-decision-8K.png | NO DECISION (glowing strings pull his hand to the phone) | 94 |
+
+Flow photo thumbnails (Story 07/10 style, 2026-12-03; code src/FlowThumbs/thumbs.tsx; images in media/images/flow-thumbs/; each pair re-linted with title.py). Extra Flow thumbnail: flow6-not-grit-8K.png "NOT GRIT" (girl peeking at one marshmallow; pairs with title 1, 94). The film's own drawn thumbnails (previous pairs, still valid):
+
+| # | Title | Thumbnail | Thumbnail text | Score |
+|---|---|---|---|---|
 | 1 ⭐ | The Psychology of Self-Control | media/images/thumbnails/thumb1-8K.png | NOT WEAK (Lena in steel boots dragged toward the giant glowing phone) | 94 |
 | 2 | Why Your Willpower Keeps Failing | media/images/thumbnails/thumb2-8K.png | STEEL BOOTS (the five-ton magnet pulling Lena in) | 94 |
 | 3 | The 4 Traps That Wreck Your Self-Control | media/images/thumbnails/thumb3-8K.png | WHICH DOOR? (four numbered doors, the smooth lawyer, Lena with her phone) | 100 |
 | 4 | 5 Laws of Effortless Self-Control | media/images/thumbnails/thumb4-8K.png | FIGHT LESS (Lena calm in sneakers, the steel boots left behind, the phone dimmed) | 100 |
 | 5 | Why You Can't Put Your Phone Down | media/images/thumbnails/thumb5-8K.png | NOT EVEN FUN (Lena hooked on her phone and miserable) | 94 |
 
-Not kept: "The Psychology of Self-Control (It's Not Willpower)" (62, too long for mobile), "How to Stop Grabbing Your Phone Without Willpower" (80), "Why Smart People Keep Breaking Their Own Rules" (80), "Why Disciplined People Don't Rely on Willpower" (80), "You're Not Weak, You're Outnumbered" (94, kept as a line for the community post). Pair 1 uses the exact search phrase; to A/B test, upload with pair 1 and use "Test & compare" with thumbnails 1, 2 and 4. All thumbnails are drawn from the film's own art.
+Not kept: "The Psychology of Self-Control (It's Not Willpower)" (62, too long for mobile), "How to Stop Grabbing Your Phone Without Willpower" (80), "Why Smart People Keep Breaking Their Own Rules" (80), "Why Disciplined People Don't Rely on Willpower" (80), "You're Not Weak, You're Outnumbered" (94, kept as a line for the community post). Pair 1 uses the exact search phrase; to A/B test, upload with pair 1 and use "Test & compare" with thumbnails 1, 2 and 4. The Flow thumbnails are AI photos; the drawn ones use the film's own art.
 
 ## YOUTUBE · Description
 
@@ -205,7 +215,7 @@ Which law are you trying first?
 - One tiny promise 🧱
 
 ## EXTRAS · Notes
-- ai-content: no — the film and thumbnails are our own drawings; four real images (Baumeister, Mischel, Brewer photos and the 1715 Epictetus engraving) are credited above.
+- ai-content: no — the film is our own drawings (the Flow AI photo thumbnails do not change the video's label); four real images (Baumeister, Mischel, Brewer photos and the 1715 Epictetus engraving) are credited above.
 - Every number and study on screen and in this description is in research.md with its source; softer claims are worded as the script words them ("one leading idea", "his explanation", the "stinky cheese" anecdote, "researchers later nicknamed it").
 - No free photos of Hagger, Inzlicht, Watts, Kidd, Berridge, Ward, Schultz, Hofmann, Milyavskaya, Monin, Wilson, Herman, Lally, Marlatt, Bowen, Gollwitzer or Achor were used → name tags only (channel rule: real photo first only when a free one exists).
 - Fiction: Lena, the smooth lawyer, the URGE, the friends and the kids are our story.

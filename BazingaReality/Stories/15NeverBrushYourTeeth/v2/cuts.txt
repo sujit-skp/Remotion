@@ -1,0 +1,75 @@
+# Cold open
+S8:Within weeks, your own immune system
+S10:And by the end
+# Hour 1 to Day 3
+P13
+P14
+P15
+P22
+S23:military recruiters
+P28
+P36
+# Day 4 to Week 2
+P45
+P46
+P50
+P53
+F54:it completely calcifies|it calcifies
+# Week 3 to Month 2
+F60:a Danish periodontist|a Norwegian periodontist
+P62
+P63
+P71
+S76:Immune cells release
+P78
+# Month 3 to Month 9
+P89
+P90
+S101:In a cross-sectional study
+S103:Because humans rely heavily
+S106:You open your jaw less widely
+S106:shrinks by fifteen percent
+P108
+S110:Over time, clinical research
+P112
+P113
+# Year 1 to Year 5
+S119:Because you have up to thirty-two teeth
+P121
+F122:raw, infected, palm-sized open wound|raw, infected open wound
+S126:Normally, a healthy immune system
+S126:When it happens once in a while
+P129
+S130:American Heart Association
+P132
+S134:Most bacteria just multiply
+S134:far more sinister
+S134:Why?
+S134:eat sugar
+S134:It feeds on iron
+S134:Keeping your gums bleeding
+P139
+P142
+P143
+P146
+S147:Chewing sends rhythmic
+# Ancient humans
+P157
+P162
+F166:—even five thousand years before the first farm—|, 
+# Reset
+S173:Dentists quietly cringe
+S177:Acid-trapping plaque hides
+S177:And up to most of the sulfur
+F175:wait at least thirty minutes|wait sixty minutes
+# Closing
+P181
+F183:keeping a palm-sized open wound|keeping an open wound
+S185:Or have you ever been on the other side
+# trim round 2
+S5:Not forever in some
+S32:hundreds of times more resistant
+S66:Here is what gingivitis actually
+S95:happen all at once
+S99:terrible at guessing
+S141:In fact, when early human clinical trials

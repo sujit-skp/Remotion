@@ -1,0 +1,895 @@
+// Story 15 · ACT 3 "Day 4 to Week 2 · The sulfur cloud" (ACT2_END → "…on purpose, with healthy volunteers.").
+//  A  SOCIAL SPACES (meeting room): Day 4 Owen leans over Nina's phone; Nina shifts half a step back while nodding
+//     politely; Owen totally unaware.
+//  B  MOUTH WORLD (tongue plain): dead cells/mucus silt blanket blocks O2 → Anaerobes puff StinkClouds (H2S rotten egg
+//     + methyl mercaptan rotting cabbage) + tongue papillae & coated-tongue ARCHIVE frames → Host explains why you
+//     can't smell your own breath (nose + "background" dial; cup-your-hand test fails).
+//  C  SOCIAL SPACES (hallway): Day 7 silence (nobody says anything) → Nina offers GumPack ("Want one? I'm having one.")
+//     → Host presents Spinach vs Breath risk/benefit two-scales comparison → dotted Bubble of polite distance.
+//  D  MOUTH WORLD (lower front teeth → rough tartar): minerals soak in → Day 10–14 dental calculus / tartar + clinical
+//     calculus ARCHIVE frame → Snow → Ice analogy board (electric brush fails) → dental probe/scaler ARCHIVE frame →
+//     zoom on rough tartar pits & ledges (+ clinical calculus/caries ARCHIVE frame) → "POINT OF NO RETURN" Stamp →
+//     1965 Aarhus teaser LabCard.
+import React from "react";
+import { SfxCue } from "../ExtremeWealth/lib/sfx";
+import { ARCHIVE } from "./archive";
+import { Chain, Gauge, Panel } from "./lib/beats";
+import { Chip, Speech, win } from "./lib/bits";
+import { ActCard, Stamp, cue, mid } from "./lib/cards";
+import { CAST_S, HOST_S, INK, Nina, O, Owen, PAL, Person } from "./lib/cast";
+import { HostLive } from "./lib/host";
+import { Mark, clamp01, ease, lerp, pop } from "./lib/kit";
+import { Anaerobe, Cocci, Filament } from "./lib/microbes";
+import {
+  Bubble,
+  CabbageIcon,
+  DayCounter,
+  EggIcon,
+  GumPack,
+  Scaler,
+  SnowIceBoard,
+  StinkCloud,
+  Toothbrush,
+} from "./lib/props";
+import { L, layered } from "./lib/qa";
+import { mkScene } from "./lib/scene";
+import { FEET, MOUTH_W, MouthWorld, SOCIAL_W, SocialSpaces } from "./lib/sets";
+import { Phone } from "./lib/places";
+import { ArchivePhoto, HandCaption, LabCard, Txt } from "./lib/ui";
+import { CamKey, SafeShot, screenPos, walk } from "./lib/view";
+import { at } from "./lib/words";
+import { ACT2_END } from "./act2";
+
+export const ACT3_START = ACT2_END;
+const A0 = ACT3_START;
+
+const T = {
+  day4: at("Around Day 4", A0),
+  leanOver: at("lean over", A0),
+  tiny: at("something tiny happens", A0),
+  noGasp: at("don't gasp", A0),
+  stepBack: at("half a step back", A0),
+  nodding: at("nodding politely", A0),
+  unaware: at("notice a thing", A0),
+
+  hereWhy: at("Here is why", A0),
+  deadCells: at("dead cells", A0),
+  tongue: at("back of your tongue", A0),
+  silt: at("silt on a riverbed", A0),
+  blocksO2: at("blocks oxygen", A0),
+  anaerobes: at("for the anaerobes", A0),
+  sulfur: at("volatile sulfur compounds", A0),
+  h2s: at("hydrogen sulfide", A0),
+  rottenEggs: at("rotten eggs", A0),
+  ch3sh: at("methyl mercaptan", A0),
+  rottingCabbage: at("rotting cabbage", A0),
+  cruelJoke: at("cruel joke", A0),
+  lastPerson: at("last person", A0),
+  noseTunes: at("nose tunes out", A0),
+  home: at("your own home", A0),
+  background: at("as background", A0),
+  studies: at("Studies of people", A0),
+  cupHand: at("cup-your-hand-and-sniff", A0),
+  unfiltered: at("unfiltered version", A0),
+
+  day7: at("by Day 7", A0),
+  nobody: at("Nobody says anything", A0),
+  coworkers: at("coworkers say nothing", A0),
+  friends: at("friends say nothing", A0),
+  offersGum: at("offers you a piece", A0),
+  wantOne: at("Want one", A0),
+  havingOne: at("having one", A0),
+  whySilence: at("Why the silence", A0),
+  spinach: at("spinach in their teeth", A0),
+  twoSec: at("fixed in two seconds", A0),
+  verdict: at("verdict on their body", A0),
+  speaksUp: at("person who speaks up", A0),
+  socialRisk: at("social risk", A0),
+  benefit: at("all the benefit", A0),
+  politeness: at("picks politeness", A0),
+  bubble: at("bubble of polite distance", A0),
+  secondClock: at("second clock is running", A0),
+
+  salivaLoaded: at("saliva is loaded", A0),
+  calcium: at("calcium and phosphate", A0),
+  lowerFront: at("lower front teeth", A0),
+  salivaGlands: at("saliva glands", A0),
+  soakIn: at("soak into the film", A0),
+  dayOrTwo: at("day or two", A0),
+  tenTo14: at("ten to fourteen days", A0),
+  calculus: at("dental calculus", A0),
+  tartar: at("Tartar", A0),
+  freshSnow: at("fresh snow", A0),
+  broom: at("broom clears it", A0),
+  meltsIce: at("melts and refreezes", A0),
+  electricBrush: at("electric toothbrush", A0),
+  scaler: at("dental scaler", A0),
+  notSmooth: at("not smooth", A0),
+  upClose: at("Up close", A0),
+  pitsLedges: at("pits and ledges", A0),
+  morePlaque: at("more plaque to pile", A0),
+  twoWeeks: at("Two weeks in", A0),
+  noReturn: at("point of no return", A0),
+  gumsDo: at("what do your gums do", A0),
+  in1965: at("In 1965", A0),
+  volunteers: at("healthy volunteers", A0),
+};
+
+const CUT_TONGUE = mid("notice a thing.", "Here is why.", A0);
+const CUT_SOC2 = mid("unfiltered version.", "And by Day 7", A0);
+const CUT_TARTAR = mid("clock is running.", "Your saliva is loaded", A0);
+export const ACT3_END = mid("with healthy volunteers.", "The leader was", A0);
+
+/** Framed archive photo in set space with wood border, slow zoom, and small credit underneath. */
+const FramedArchive0: React.FC<{
+  readonly rect: { readonly x: number; readonly y: number; readonly w: number; readonly h: number };
+  readonly src: string;
+  readonly credit: string;
+  readonly p: number;
+  readonly fit?: "cover" | "contain";
+}> = ({ rect, src, credit, p, fit = "cover" }) => (
+  <g>
+    <rect x={rect.x - 10} y={rect.y - 10} width={rect.w + 20} height={rect.h + 20} rx={10} fill={PAL.woodDark} {...O} />
+    <rect x={rect.x - 4} y={rect.y - 4} width={rect.w + 8} height={rect.h + 8} rx={6} fill={PAL.paper} {...O} />
+    <foreignObject x={rect.x} y={rect.y} width={rect.w} height={rect.h}>
+      <ArchivePhoto src={src} p={clamp01(p)} fit={fit} />
+    </foreignObject>
+    <rect x={rect.x} y={rect.y} width={rect.w} height={rect.h} fill="none" {...O} strokeWidth={2.4} />
+    <Txt x={rect.x + rect.w / 2} y={rect.y + rect.h + 28} t={credit} size={22} color={PAL.navy} />
+  </g>
+);
+const FramedArchive = layered("props", FramedArchive0);
+
+// ================================================================= A · SOCIAL DAY 4 (A0 → CUT_TONGUE)
+const SOC1_KEYS: readonly CamKey[] = [
+  [A0, 1.0, 1060, 520],
+  [T.leanOver, 1.08, 1140, 510],
+  [T.stepBack - 0.1, 1.16, 1250, 505],
+  [T.unaware, 1.12, 1270, 505],
+];
+
+const Soc1View: React.FC<{ readonly now: number }> = ({ now }) => {
+  const owenWalk = walk(now, T.day4 + 0.3, T.tiny - 0.1, 840, 1120);
+  const ninaStep = walk(now, T.stepBack, T.nodding + 0.4, 1340, 1495);
+  const nodBob = now >= T.nodding ? Math.sin((now - T.nodding) * 7) * 2.5 : 0;
+  return (
+    <SafeShot now={now} keys={SOC1_KEYS} worldW={SOCIAL_W}>
+      <SocialSpaces>
+        <Owen
+          x={owenWalk.x}
+          y={FEET}
+          scale={CAST_S}
+          walkPhase={owenWalk.walkPhase}
+          facing={1}
+          expression="happy"
+          teeth="dull"
+          rightArm={now >= T.leanOver ? 58 : 22}
+          leftArm={22}
+        />
+        <Nina
+          x={ninaStep.x}
+          y={FEET + nodBob}
+          scale={CAST_S}
+          walkPhase={ninaStep.walkPhase}
+          facing={-1}
+          expression="happy"
+          hold={<Phone x={0} y={-8} s={1.15} rot={-8} />}
+        />
+      </SocialSpaces>
+    </SafeShot>
+  );
+};
+
+const Soc1Overlay: React.FC<{ readonly now: number }> = ({ now }) => (
+  <g>
+    <g transform="translate(0 -32)">
+      <ActCard
+        now={now}
+        at={A0 + 0.15}
+        out={A0 + 1.1}
+        n="ACT 3"
+        title="DAY 4 TO WEEK 2 · THE SULFUR CLOUD"
+        color={PAL.orange}
+      />
+    </g>
+    <DayCounter x={280} y={145} day={4} sub="leaning in" p={win(now, T.leanOver, CUT_TONGUE - 0.25, 0.25, 0.3)} />
+    <Chip
+      x={1590}
+      y={160}
+      t="HALF A STEP BACK"
+      p={win(now, T.stepBack, CUT_TONGUE - 0.25, 0.25, 0.3)}
+      size={36}
+      fill="#fde2e4"
+    />
+    <Chip
+      x={1590}
+      y={275}
+      t="NODDING POLITELY"
+      p={win(now, T.nodding, CUT_TONGUE - 0.25, 0.25, 0.3)}
+      size={34}
+      fill="#fff1c9"
+    />
+    <HandCaption
+      now={now}
+      text="you don't notice a thing"
+      start={T.unaware - 0.4}
+      end={T.unaware + 0.9}
+      hide={CUT_TONGUE - 0.1}
+      x={320}
+      y={980}
+      anchor="start"
+      size={48}
+    />
+  </g>
+);
+
+const viewSoc1 = (now: number) => (
+  <g>
+    <Soc1View now={now} />
+    <Soc1Overlay now={now} />
+  </g>
+);
+
+// ================================================================= B · TONGUE PLAIN & NOSE BLINDNESS (CUT_TONGUE → CUT_SOC2)
+const TONGUE_KEYS: readonly CamKey[] = [
+  [CUT_TONGUE, 1.0, 4420, 520],
+  [T.silt, 1.08, 4520, 520],
+  [T.sulfur, 1.12, 4620, 505],
+  [T.cruelJoke, 1.0, 4440, 520],
+  [T.noseTunes, 1.05, 4400, 520],
+  [T.cupHand, 1.02, 4380, 520],
+];
+
+const TongueView: React.FC<{ readonly now: number }> = ({ now }) => {
+  const silt = ease(now, T.deadCells, T.blocksO2 + 0.5);
+  const o2Fade = 1 - ease(now, T.blocksO2, T.anaerobes);
+  const stinkLevel = ease(now, T.anaerobes - 0.2, T.sulfur + 0.6);
+  const showScent = win(now, T.h2s - 0.2, T.cruelJoke - 0.15, 0.3, 0.3);
+  const showNose = win(now, T.cruelJoke, CUT_SOC2 - 0.15, 0.3, 0.3);
+
+  // Framed tongue archive photos in empty upper wall left of the tongue slope (x: 3680..4050)
+  const tongueArch =
+    now >= T.deadCells && now < T.silt + 1.0
+      ? ARCHIVE.tonguePapillaeCloseup
+      : now >= T.silt + 1.0 && now < T.h2s
+        ? ARCHIVE.blackHairyCoatedTongue
+        : null;
+  const tongueArchP =
+    now < T.silt + 1.0
+      ? (now - T.deadCells) / Math.max(1, T.silt + 1.0 - T.deadCells)
+      : (now - (T.silt + 1.0)) / Math.max(1, T.h2s - (T.silt + 1.0));
+
+  return (
+    <SafeShot now={now} keys={TONGUE_KEYS} worldW={MOUTH_W}>
+      <MouthWorld now={now}>
+        {tongueArch && (
+          <FramedArchive
+            rect={{ x: 3850, y: 120, w: 360, h: 248 }}
+            src={tongueArch.src}
+            credit={tongueArch.credit}
+            p={tongueArchP}
+          />
+        )}
+
+        {/* Silt blanket (dead cells, proteins, mucus) settling into the back-tongue grooves */}
+        {silt > 0.01 && (
+          <L kind="props">
+            <g opacity={silt * 0.92}>
+              <path
+                d={`M 4120 658 Q 4450 ${595 - 12 * silt} 4820 606 Q 5120 618 5320 668 L 5320 698 Q 4820 644 4120 688 Z`}
+                fill="#c2b274"
+                stroke="#85753d"
+                strokeWidth={2.8}
+              />
+              {[4240, 4440, 4640, 4840, 5040].map((px, i) => (
+                <circle key={px} cx={px} cy={628 + (i % 2) * 10} r={10} fill="#a89858" stroke="none" />
+              ))}
+            </g>
+          </L>
+        )}
+
+        {/* Oxygen bubbles bouncing back off the silt blanket */}
+        {o2Fade > 0.01 && now >= T.tongue && (
+          <L kind="props">
+            <g opacity={o2Fade}>
+              {[4360, 4620, 4880].map((ox, i) => {
+                const bounce = Math.abs(Math.sin(now * 3.5 + i)) * 65;
+                return (
+                  <g key={ox} transform={`translate(${ox} ${540 - bounce})`}>
+                    <circle r={24} fill="#dff4fc" {...O} />
+                    <Txt x={0} y={9} t="O₂" size={24} color={PAL.blue} />
+                  </g>
+                );
+              })}
+            </g>
+          </L>
+        )}
+
+        {/* Anaerobes living under the blanket, puffing yellow sulfur StinkClouds */}
+        <Anaerobe x={4280} y={642} s={1.18} now={now} stink={stinkLevel} />
+        <Anaerobe x={4600} y={622} s={1.25} now={now} facing={-1} stink={stinkLevel} />
+        <Anaerobe x={4920} y={638} s={1.16} now={now} stink={stinkLevel} />
+
+        {stinkLevel > 0.15 && (
+          <g opacity={stinkLevel}>
+            <StinkCloud x={4320} y={480} s={1.05} now={now} />
+            <StinkCloud x={4640} y={445} s={1.2} now={now + 1.1} />
+            <StinkCloud x={4940} y={475} s={1.0} now={now + 2.2} />
+          </g>
+        )}
+
+        {/* Rotten egg (H2S) & rotting cabbage (CH3SH) sulfur compound icons in upper sky */}
+        {showScent > 0.01 && (
+          <L kind="props">
+            <g opacity={showScent}>
+              <g transform="translate(4320 265)">
+                <rect x={-165} y={-95} width={330} height={190} rx={22} fill={PAL.paper} {...O} strokeWidth={2.8} />
+                <EggIcon x={-80} y={-8} s={1.0} label="H₂S" />
+                <Txt x={58} y={-10} t="ROTTEN" size={34} color={PAL.coral} />
+                <Txt x={58} y={32} t="EGGS" size={34} color={PAL.navy} />
+              </g>
+              {now >= T.ch3sh - 0.1 && (
+                <g transform="translate(4760 265)">
+                  <rect x={-185} y={-95} width={370} height={190} rx={22} fill={PAL.paper} {...O} strokeWidth={2.8} />
+                  <CabbageIcon x={-95} y={-8} s={0.92} label="CH₃SH" />
+                  <Txt x={58} y={-10} t="ROTTING" size={34} color={PAL.coral} />
+                  <Txt x={58} y={32} t="CABBAGE" size={34} color={PAL.navy} />
+                </g>
+              )}
+            </g>
+          </L>
+        )}
+
+        {/* Nose + smell sensors fading to "background" */}
+        {showNose > 0.01 && (
+          <L kind="props">
+            <g opacity={showNose} transform="translate(3880 280)">
+              <rect x={-175} y={-120} width={350} height={240} rx={24} fill={PAL.paper} {...O} strokeWidth={2.8} />
+              {/* clean nose profile */}
+              <path
+                d="M -60 -78 Q -42 -20 -82 32 Q -96 58 -54 64 Q -10 66 28 50"
+                fill="#fde2c8"
+                stroke={INK}
+                strokeWidth={4}
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+              {/* incoming sulfur scent waves tuning out */}
+              {[0, 1, 2].map((i) => (
+                <path
+                  key={i}
+                  d={`M ${-132 + i * 16} ${30 - i * 12} Q ${-116 + i * 16} ${14 - i * 12} ${-102 + i * 16} ${26 - i * 12}`}
+                  fill="none"
+                  stroke="#a4ad32"
+                  strokeWidth={4}
+                  opacity={1 - 0.7 * ease(now, T.noseTunes, T.background)}
+                />
+              ))}
+              <Txt x={55} y={-20} t="YOUR NOSE" size={34} color={PAL.navy} />
+              <Txt x={55} y={24} t="TUNES OUT" size={34} color={PAL.coral} />
+            </g>
+          </L>
+        )}
+
+        <HostLive
+          now={now}
+          x={4030}
+          y={FEET}
+          scale={HOST_S}
+          pose="free"
+          leftArm={24}
+          rightArm={112}
+          pointer="point"
+          facing={1}
+          mood={now > T.cruelJoke ? "surprised" : "happy"}
+        />
+      </MouthWorld>
+    </SafeShot>
+  );
+};
+
+const TongueOverlay: React.FC<{ readonly now: number }> = ({ now }) => {
+  const gaugeP = win(now, T.noseTunes, CUT_SOC2 - 0.15, 0.25, 0.3);
+  const gaugeV = lerp(0.88, 0.08, ease(now, T.noseTunes, T.background + 0.5));
+  const cupPanel = win(now, T.studies, CUT_SOC2 - 0.15, 0.3, 0.3);
+  return (
+    <g>
+      <Chip
+        x={1460}
+        y={135}
+        t="TONGUE SILT BLOCKS O₂"
+        p={win(now, T.silt, T.anaerobes - 0.1, 0.25, 0.3)}
+        size={38}
+        fill="#fff1c9"
+      />
+      <Chip
+        x={1460}
+        y={135}
+        t="VOLATILE SULFUR GASES"
+        p={win(now, T.sulfur, T.h2s - 0.1, 0.25, 0.3)}
+        size={38}
+        fill="#fde2e4"
+      />
+      <HandCaption
+        now={now}
+        text="last person to smell it"
+        start={T.lastPerson - 0.2}
+        end={T.lastPerson + 1.0}
+        hide={T.noseTunes - 0.2}
+        x={960}
+        y={980}
+        size={56}
+      />
+      <Gauge x={960} y={265} r={118} v={gaugeV} label="SMELL: BACKGROUND" p={gaugeP} />
+      {cupPanel > 0.01 && (
+        <Panel
+          x={1320}
+          y={65}
+          w={530}
+          h={270}
+          p={cupPanel}
+          title="SELF-TEST FAILS"
+          vx={0}
+          vy={0}
+          vw={530}
+          vh={190}
+          color="#e5f4f7"
+        >
+          <Owen x={180} y={305} scale={1.05} facing={1} handOverMouth expression="neutral" />
+          <Mark x={380} y={55} kind="cross" r={32} />
+          <Txt x={380} y={118} t="CUP-HAND TEST" size={30} color={PAL.navy} />
+          <Txt x={380} y={155} t="DOESN'T WORK" size={30} color={PAL.coral} />
+        </Panel>
+      )}
+    </g>
+  );
+};
+
+const viewTongue = (now: number) => (
+  <g>
+    <TongueView now={now} />
+    <TongueOverlay now={now} />
+  </g>
+);
+
+// ================================================================= C · SOCIAL DAY 7, GUM & POLITE BUBBLE (CUT_SOC2 → CUT_TARTAR)
+const SOC2_KEYS: readonly CamKey[] = [
+  [CUT_SOC2, 1.0, 4150, 520],
+  [T.offersGum - 0.2, 1.05, 4220, 510],
+  [T.whySilence - 0.1, 1.0, 3660, 520],
+  [T.speaksUp, 1.04, 3660, 520],
+  [T.bubble - 0.2, 1.02, 4160, 520],
+];
+
+const Soc2View: React.FC<{ readonly now: number }> = ({ now }) => {
+  const cwLeave = walk(now, T.friends, T.offersGum + 0.4, 3910, 3510);
+  const cwIn = 1 - ease(now, T.offersGum, T.offersGum + 0.5);
+  const ninaStep = walk(now, T.offersGum - 0.2, T.wantOne, 4520, 4390);
+  const ninaBack = walk(now, T.bubble - 0.4, T.bubble + 0.5, 4390, 4620);
+  const ninaX = now < T.bubble - 0.4 ? ninaStep.x : ninaBack.x;
+  const ninaWalk = now < T.bubble - 0.4 ? ninaStep.walkPhase : ninaBack.walkPhase;
+  const hostIn = ease(now, T.whySilence - 0.2, T.whySilence + 0.3);
+  const hostX = now < T.bubble - 0.3 ? 3320 : walk(now, T.bubble - 0.3, T.bubble + 0.5, 3320, 3650).x;
+  const showBubble = ease(now, T.bubble - 0.1, T.bubble + 0.5);
+
+  return (
+    <SafeShot now={now} keys={SOC2_KEYS} worldW={SOCIAL_W}>
+      <SocialSpaces>
+        {/* Coworker who says nothing, leaves before gum offer */}
+        {cwIn > 0.01 && (
+          <Person
+            n={0}
+            x={cwLeave.x}
+            y={FEET}
+            scale={CAST_S}
+            walkPhase={cwLeave.walkPhase}
+            facing={now >= T.friends ? -1 : 1}
+            opacity={cwIn}
+            expression="neutral"
+          />
+        )}
+
+        <Owen
+          x={4090}
+          y={FEET}
+          scale={CAST_S}
+          facing={1}
+          expression={now >= T.offersGum && now < T.whySilence ? "happy" : "neutral"}
+          teeth={now >= T.offersGum && now < T.whySilence ? "dull" : undefined}
+          rightArm={now >= T.wantOne && now < T.whySilence ? 65 : 22}
+          leftArm={22}
+        />
+
+        <Nina
+          x={ninaX}
+          y={FEET}
+          scale={CAST_S}
+          walkPhase={ninaWalk}
+          facing={-1}
+          expression="happy"
+          leftArm={now >= T.offersGum && now < T.whySilence ? 74 : 24}
+          leftItem={now >= T.offersGum && now < T.whySilence + 0.4 ? <GumPack x={0} y={-8} s={0.95} /> : undefined}
+        />
+
+        {/* Polite distance dotted bubble around Owen */}
+        {showBubble > 0.01 && (
+          <g opacity={showBubble}>
+            <Bubble x={4090} y={560} r={260} label="" now={now} />
+          </g>
+        )}
+
+        {hostIn > 0.01 && (
+          <HostLive
+            now={now}
+            x={hostX}
+            y={FEET}
+            scale={HOST_S}
+            pose="free"
+            leftArm={24}
+            rightArm={114}
+            pointer="point"
+            facing={1}
+            opacity={hostIn}
+            mood={now >= T.bubble ? "worried" : "happy"}
+          />
+        )}
+      </SocialSpaces>
+    </SafeShot>
+  );
+};
+
+/** Two-scales comparison card (Spinach vs Breath: risk vs benefit) rendered cleanly in empty left sky. */
+const ScalesCard0: React.FC<{ readonly now: number; readonly p: number }> = ({ now, p }) => {
+  if (p <= 0.01) return null;
+  const breathIn = pop(now, T.verdict);
+  const riskBars = ease(now, T.speaksUp, T.politeness);
+  return (
+    <g opacity={p} transform={`translate(64 110) scale(0.75)`}>
+      <rect x={8} y={10} width={960} height={470} rx={24} fill={INK} opacity={0.16} stroke="none" />
+      <rect x={0} y={0} width={960} height={470} rx={24} fill={PAL.paper} {...O} strokeWidth={3} />
+      <Txt x={480} y={58} t="WHY NOBODY SPEAKS UP" size={40} color={PAL.navy} />
+
+      {/* Left scale: Spinach in teeth */}
+      <g transform="translate(245 190)">
+        <rect x={-195} y={-88} width={390} height={176} rx={18} fill="#e8f6f2" {...O} />
+        <Txt x={0} y={-36} t="SPINACH IN TEETH" size={34} color={PAL.navy} />
+        <Txt x={0} y={14} t="fixed in 2 seconds" size={34} color={PAL.blue} />
+        <Txt x={0} y={60} t="LOW SOCIAL RISK" size={34} color={PAL.teal} />
+        <Mark x={165} y={-68} kind="tick" r={24} />
+      </g>
+
+      {/* Right scale: Bad breath */}
+      {breathIn > 0.01 && (
+        <g opacity={clamp01(breathIn * 1.5)} transform={`translate(715 190) scale(${0.8 + 0.2 * Math.min(1, breathIn)})`}>
+          <rect x={-195} y={-88} width={390} height={176} rx={18} fill="#fdeae8" {...O} />
+          <Txt x={0} y={-36} t="BAD BREATH" size={34} color={PAL.navy} />
+          <Txt x={0} y={14} t="verdict on body" size={34} color={PAL.coral} />
+          <Txt x={0} y={60} t="HIGH SOCIAL RISK" size={34} color={PAL.bad} />
+          <Mark x={165} y={-68} kind="cross" r={24} />
+        </g>
+      )}
+
+      {/* Risk vs Benefit balance bar at bottom */}
+      {riskBars > 0.01 && (
+        <g opacity={riskBars} transform="translate(65 320)">
+          <Txt x={185} y={32} t="SPEAKER: ALL RISK" size={34} color={PAL.coral} />
+          <rect x={0} y={52} width={370} height={36} rx={12} fill={PAL.bad} {...O} />
+          <Txt x={645} y={32} t="OTHER: ALL BENEFIT" size={34} color={PAL.blue} />
+          <rect x={460} y={52} width={370} height={36} rx={12} fill={PAL.good} {...O} />
+        </g>
+      )}
+    </g>
+  );
+};
+const ScalesCard = layered("overlay", ScalesCard0);
+
+const Soc2Overlay: React.FC<{ readonly now: number }> = ({ now }) => {
+  const ninaHeadCenter = screenPos(SOC2_KEYS, now, 4390, FEET - 270 * CAST_S, SOCIAL_W);
+  const bubbleX = 1560;
+  const bubbleY = 125;
+  const bubbleAngle = Math.atan2(bubbleY - ninaHeadCenter.y, bubbleX - ninaHeadCenter.x);
+  const tailX = ninaHeadCenter.x + Math.cos(bubbleAngle) * 175;
+  const tailY = ninaHeadCenter.y + Math.sin(bubbleAngle) * 175;
+  const scalesWin = win(now, T.spinach, T.bubble - 0.15, 0.25, 0.3);
+  return (
+    <g>
+      <DayCounter x={240} y={120} day={7} p={win(now, T.day7, T.whySilence - 0.2, 0.25, 0.3)} />
+      <Chip
+        x={1520}
+        y={155}
+        t="NOBODY SAYS ANYTHING"
+        p={win(now, T.nobody, T.offersGum - 0.15, 0.25, 0.3)}
+        size={36}
+        fill="#fff1c9"
+      />
+      <Speech
+        x={bubbleX}
+        y={bubbleY}
+        lines={["Want one?", "I'm having one."]}
+        tx={tailX}
+        ty={tailY}
+        p={win(now, T.wantOne, T.whySilence - 0.15, 0.25, 0.25)}
+        size={32}
+      />
+
+      <ScalesCard now={now} p={scalesWin} />
+
+      <Chip
+        x={420}
+        y={165}
+        t="BUBBLE OF POLITE DISTANCE"
+        p={win(now, T.bubble, CUT_TARTAR - 0.2, 0.25, 0.3)}
+        size={36}
+        fill="#fde2e4"
+      />
+      <Chip
+        x={420}
+        y={285}
+        t="CLOCK 2 IS RUNNING"
+        p={win(now, T.secondClock, CUT_TARTAR - 0.2, 0.25, 0.3)}
+        size={36}
+        fill="#fff1c9"
+      />
+    </g>
+  );
+};
+
+const viewSoc2 = (now: number) => (
+  <g>
+    <Soc2View now={now} />
+    <Soc2Overlay now={now} />
+  </g>
+);
+
+// ================================================================= D · MOUTH WORLD TARTAR & POINT OF NO RETURN (CUT_TARTAR → ACT3_END)
+const TARTAR_KEYS: readonly CamKey[] = [
+  [CUT_TARTAR, 1.0, 960, 540],
+  [T.lowerFront, 1.15, 920, 560],
+  [T.dayOrTwo, 1.1, 900, 550],
+  [T.calculus, 1.02, 920, 520],
+  [T.freshSnow, 1.0, 1080, 520],
+  [T.scaler, 1.04, 940, 520],
+  [T.upClose, 1.72, 900, 560],
+  [T.twoWeeks, 1.04, 960, 530],
+  [T.in1965, 1.0, 1020, 530],
+];
+
+const MouthTartarView: React.FC<{ readonly now: number }> = ({ now }) => {
+  const tartar = ease(now, T.dayOrTwo, T.tartar + 0.6);
+  const minerals = win(now, T.salivaLoaded, T.tenTo14 - 0.1, 0.3, 0.3);
+  const roughOn = ease(now, T.notSmooth, T.pitsLedges + 0.4);
+  const extraPlaque = ease(now, T.morePlaque - 0.2, T.twoWeeks);
+  const showBrushFail = win(now, T.electricBrush - 0.2, T.scaler - 0.1, 0.25, 0.25);
+  const showScaler = win(now, T.scaler - 0.2, T.notSmooth - 0.1, 0.25, 0.25);
+
+  // Small framed clinical & probe archive photos in empty upper-left wall (x: 190..540, left of i1=700)
+  const archItem =
+    now >= T.calculus - 0.2 && now < T.freshSnow + 0.5
+      ? ARCHIVE.mandibularAnteriorCalculus
+      : now >= T.scaler - 0.2 && now < T.notSmooth
+        ? ARCHIVE.periodontalProbe
+        : now >= T.pitsLedges - 0.2 && now < T.twoWeeks + 0.8
+          ? ARCHIVE.cariesPeriodontalDiseaseCalculus
+          : null;
+  const archP =
+    now < T.freshSnow + 0.5
+      ? (now - (T.calculus - 0.2)) / Math.max(1, T.freshSnow + 0.5 - (T.calculus - 0.2))
+      : now < T.notSmooth
+        ? (now - (T.scaler - 0.2)) / Math.max(1, T.notSmooth - (T.scaler - 0.2))
+        : (now - (T.pitsLedges - 0.2)) / Math.max(1, T.twoWeeks + 0.8 - (T.pitsLedges - 0.2));
+
+  return (
+    <SafeShot now={now} keys={TARTAR_KEYS} worldW={MOUTH_W}>
+      <MouthWorld pellicle={1} biofilm={1} tartar={tartar} now={now}>
+        {/* Framed clinical archive photo on empty left mucosal wall */}
+        {archItem && (
+          <FramedArchive
+            rect={{ x: 330, y: 125, w: 350, h: 240 }}
+            src={archItem.src}
+            credit={archItem.credit}
+            p={archP}
+          />
+        )}
+
+        {/* Calcium & phosphate minerals soaking down into the plaque behind lower front teeth */}
+        {minerals > 0.01 && (
+          <L kind="props">
+            <g opacity={minerals}>
+              {[0, 1, 2, 3, 4, 5, 6].map((i) => {
+                const soak = ((now - T.salivaLoaded) * 68 + i * 28) % 210;
+                return (
+                  <g key={i} transform={`translate(${640 + (i % 4) * 145} ${380 + soak})`}>
+                    <circle r={11} fill="#e8f7ff" {...O} />
+                    <circle r={4} fill={PAL.blue} stroke="none" />
+                  </g>
+                );
+              })}
+            </g>
+          </L>
+        )}
+
+        {/* Snow → Ice analogy board (high right between m1 and m2, clear of teeth) */}
+        {now >= T.freshSnow - 0.2 && now < T.notSmooth && (
+          <g opacity={win(now, T.freshSnow - 0.2, T.notSmooth - 0.2, 0.25, 0.25)}>
+            <SnowIceBoard x={1520} y={190} s={0.98} stage={ease(now, T.meltsIce, T.meltsIce + 0.9)} />
+          </g>
+        )}
+
+        {/* Electric toothbrush bouncing off tartar (cross) */}
+        {showBrushFail > 0.01 && (
+          <g opacity={showBrushFail} transform={`translate(1100 ${460 - Math.sin(now * 16) * 8})`}>
+            <Toothbrush x={0} y={0} s={1.1} rot={-18} />
+            <Mark x={-60} y={-28} kind="cross" r={28} />
+          </g>
+        )}
+
+        {/* Dental scaler chipping at tartar crust */}
+        {showScaler > 0.01 && (
+          <g opacity={showScaler} transform={`translate(930 ${505 + Math.sin(now * 10) * 6})`}>
+            <Scaler x={0} y={0} s={1.15} rot={28} />
+          </g>
+        )}
+
+        {/* Rough pits & ledges on tartar + extra plaque piling on top */}
+        {roughOn > 0.01 && (
+          <L kind="props">
+            <g opacity={roughOn}>
+              {[635, 695, 760, 1030, 1105, 1170].map((tx, i) => (
+                <path
+                  key={tx}
+                  d={`M ${tx - 24} 616 L ${tx - 8} ${590 + (i % 2) * 8} L ${tx + 6} 612 L ${tx + 22} ${592 + ((i + 1) % 2) * 8} L ${tx + 32} 618 Z`}
+                  fill="#a66f19"
+                  {...O}
+                />
+              ))}
+              {extraPlaque > 0.01 && (
+                <g opacity={extraPlaque}>
+                  <Cocci x={690} y={562} s={0.78} now={now} />
+                  <Filament x={1070} y={536} s={0.78} now={now} />
+                  <Cocci x={1150} y={564} s={0.76} now={now} facing={-1} />
+                </g>
+              )}
+            </g>
+          </L>
+        )}
+
+        {/* Claude: Trump steps out during the close tartar zoom (he was cut at the left edge) */}
+        <g opacity={1 - win(now, T.upClose - 0.4, T.twoWeeks - 0.2, 0.35, 0.35)}>
+          <HostLive
+            now={now}
+            x={410}
+            y={FEET}
+            scale={HOST_S}
+            pose="free"
+            leftArm={24}
+            rightArm={115}
+            pointer="point"
+            facing={1}
+            mood={now >= T.noReturn ? "surprised" : "happy"}
+          />
+        </g>
+      </MouthWorld>
+    </SafeShot>
+  );
+};
+
+const MouthTartarOverlay: React.FC<{ readonly now: number }> = ({ now }) => (
+  <g>
+    {now >= T.dayOrTwo && now < T.tenTo14 && (
+      <DayCounter x={1470} y={148} day="DAY 5 → 6" sub="minerals hardening" p={pop(now, T.dayOrTwo)} />
+    )}
+    {now >= T.tenTo14 && (
+      <DayCounter
+        x={1470}
+        y={148}
+        day={14}
+        sub="tartar · dental calculus"
+        p={Math.max(win(now, T.tenTo14, T.freshSnow - 0.35, 0.25, 0.3), win(now, T.notSmooth, T.in1965 - 0.1, 0.25, 0.3))}
+      />
+    )}
+
+    <Chip
+      x={960}
+      y={115}
+      t="CALCIUM + PHOSPHATE SOAK IN"
+      p={win(now, T.calcium, T.dayOrTwo - 0.1, 0.25, 0.3)}
+      size={36}
+      fill="#dff0f7"
+    />
+    <Chip
+      x={870}
+      y={115}
+      t="ROUGH PITS & LEDGES"
+      p={win(now, T.pitsLedges, T.twoWeeks - 0.1, 0.25, 0.3)}
+      size={34}
+      fill="#fff1c9"
+    />
+
+    <Stamp
+      now={now}
+      at={T.noReturn}
+      x={760}
+      y={215}
+      t="POINT OF NO RETURN"
+      c={PAL.coral}
+      out={T.in1965 - 0.15}
+      size={54}
+    />
+
+    {now >= T.in1965 - 0.1 && (
+      <g opacity={pop(now, T.in1965 - 0.1)}>
+        <LabCard
+          x={960}
+          y={130}
+          w={880}
+          badge="NEXT · AARHUS, DENMARK 1965"
+          title="WHAT DO YOUR GUMS DO?"
+          line="Tested on purpose with healthy volunteers"
+          accent={PAL.teal}
+        />
+      </g>
+    )}
+  </g>
+);
+
+const viewTartar = (now: number) => (
+  <g>
+    <MouthTartarView now={now} />
+    <MouthTartarOverlay now={now} />
+  </g>
+);
+
+const Act3Body: React.FC<{ readonly now: number }> = ({ now }) => (
+  <Chain
+    now={now}
+    steps={[
+      { until: CUT_TONGUE, view: viewSoc1, fill: { color: "#fad6de", x: 960, y: 540 } },
+      { until: CUT_SOC2, view: viewTongue, fill: { color: "#e5ece8", x: 960, y: 540 } },
+      { until: CUT_TARTAR, view: viewSoc2, fill: { color: "#fad6de", x: 960, y: 540 } },
+      { until: ACT3_END + 999, view: viewTartar },
+    ]}
+  />
+);
+
+export const ACT3_SCENES = [mkScene("Act3", ACT3_START, ACT3_END, Act3Body)];
+
+export const ACT3_SFX: SfxCue[] = [
+  cue(T.day4, "clock-tick"),
+  cue(T.leanOver, "footsteps"),
+  cue(T.stepBack, "whoosh-soft"),
+  cue(T.unaware, "marker"),
+  cue(CUT_TONGUE - 0.5, "whoosh"),
+  cue(T.deadCells, "camera-shutter"),
+  cue(T.silt, "bubbles"),
+  cue(T.anaerobes, "pop"),
+  cue(T.h2s, "pop-small"),
+  cue(T.ch3sh, "pop-small"),
+  cue(T.cruelJoke, "ding"),
+  cue(T.noseTunes, "swipe"),
+  cue(T.studies, "pop"),
+  cue(T.cupHand, "click"),
+  cue(CUT_SOC2 - 0.5, "whoosh"),
+  cue(T.day7, "clock-tick"),
+  cue(T.nobody, "pop-small"),
+  cue(T.offersGum, "pop"),
+  cue(T.wantOne, "notification"),
+  cue(T.whySilence, "swipe"),
+  cue(T.spinach, "pop-small"),
+  cue(T.verdict, "pop-small"),
+  cue(T.speaksUp, "click"),
+  cue(T.bubble, "sparkle-twinkle"),
+  cue(T.secondClock, "clock-tick"),
+  cue(CUT_TARTAR - 0.5, "whoosh"),
+  cue(T.salivaLoaded, "drip"),
+  cue(T.dayOrTwo, "clock-tick"),
+  cue(T.tenTo14, "ding"),
+  cue(T.calculus, "camera-shutter"),
+  cue(T.freshSnow, "swipe"),
+  cue(T.meltsIce, "sparkle-twinkle"),
+  cue(T.electricBrush, "click"),
+  cue(T.scaler, "camera-shutter"),
+  cue(T.upClose, "whoosh-soft"),
+  cue(T.pitsLedges, "camera-shutter"),
+  cue(T.noReturn, "slam", 0.65),
+  cue(T.in1965, "deskbell"),
+];

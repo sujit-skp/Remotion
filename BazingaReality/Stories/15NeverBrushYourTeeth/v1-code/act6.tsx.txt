@@ -1,0 +1,897 @@
+// Story 15 · ACT 6 "Year 1 to Year 5 · The open wound" (ACT5_END → "…how did our ancestors keep any teeth at all?").
+//  A  BODY HIGHWAY (gum wound → blood vessel → arteries/heart → BBB → brain):
+//     - Nesse 2008 Src chip + Dot (0.3 cm²) vs CreditCard (37 cm²) + pockets unfold flat + forearm wound analogy.
+//     - Chewing piston pushes bacteria into blood vessel ("BACTEREMIA") → low-grade inflammation.
+//     - Liver → CRP marker; atherosclerosisArteryCrossSection ARCHIVE; mouth bacteria DNA in plaque; "close to half";
+//       AHA 2012/2026 "link, not proven cause".
+//     - P. gingivalis keystone villain (eats iron/blood, rejects sugar) + porphyromonasGingivalis ARCHIVE;
+//       Dominy 2019 Science Advances + bloodBrainBarrierAlzheimers + aloisAlzheimerPortrait (no PersonIntro) +
+//       gingipains + "without dementia" note + lab Mouse → amyloid beta + amyloidPlaqueHistology &
+//       neurofibrillaryTanglesHistology ARCHIVE + amyloid net "HYPOTHESIS" + honest "No one has shown that" card +
+//       drug trial missed + microgliaIschemicStroke & microgliaAndNeuronsFluorescence ARCHIVE + jumpy microglia.
+//  B  MUSEUM OF EVIDENCE (Chewing → Tooth loss → 300,000-yr Timeline):
+//     - Wobbling tooth + abscessedToothXray ARCHIVE + Owen "gaps"/"wince" + 2021 review + dentures note +
+//       BrainSide chewing signal → Wait-though recap ticker → 300,000 yrs / 1938 nylon / 1950s fluoride timeline
+//       with sixToothbrushes & calvertCarbolicToothPowderTin ARCHIVE images.
+import React from "react";
+import { SfxCue } from "../ExtremeWealth/lib/sfx";
+import { ARCHIVE } from "./archive";
+import { Chain, Panel } from "./lib/beats";
+import { Chip, win } from "./lib/bits";
+import { ActCard, Stamp, cue, mid } from "./lib/cards";
+import { CAST_S, HOST_S, INK, Mouse, O, Owen, PAL } from "./lib/cast";
+import { HostLive } from "./lib/host";
+import { BrainSide, Mark, Src, clamp01, ease, lerp, pop } from "./lib/kit";
+import { Cocci, Gingivalis, Spirochete, WhiteCell } from "./lib/microbes";
+import { CreditCard, DayCounter, Dot } from "./lib/props";
+import { L, layered } from "./lib/qa";
+import { mkScene } from "./lib/scene";
+import {
+  BODY,
+  BODY_W,
+  BodyHighway,
+  FEET,
+  MUSEUM,
+  MUSEUM_FRAMES,
+  MUSEUM_W,
+  Museum,
+} from "./lib/sets";
+import { ArchivePhoto, LabCard, Txt } from "./lib/ui";
+import { CamKey, SafeShot, walk } from "./lib/view";
+import { at } from "./lib/words";
+import { ACT5_END } from "./act5";
+
+export const ACT6_START = ACT5_END;
+const A0 = ACT6_START;
+
+const T = {
+  onePicture: at("need one picture", A0),
+  nesse: at("Willem Nesse", A0),
+  totalArea: at("total area", A0),
+  thirdSqCm: at("third of a square", A0),
+  aDot: at("A dot", A0),
+  severePerio: at("severe periodontitis", A0),
+  thirtySeven: at("thirty-seven square", A0),
+  creditCard: at("credit card", A0),
+  unfolded: at("unfolded and laid", A0),
+  forearm: at("on your forearm", A0),
+  neverCleaned: at("never cleaned", A0),
+  threeTimes: at("three times a day", A0),
+  doctorOffice: at("doctor's office", A0),
+  everyChew: at("every time you chew", A0),
+  pushes: at("pushes bacteria", A0),
+  bacteremia: at("call it bacteremia", A0),
+  clears: at("clears them quickly", A0),
+  lowGrade: at("low-grade state", A0),
+
+  firstStop: at("First stop", A0),
+  liver: at("Your liver answers", A0),
+  crp: at("C-reactive protein", A0),
+  fattyPlaques: at("fatty plaques", A0),
+  dnaMouth: at("DNA of mouth", A0),
+  closeToHalf: at("close to half", A0),
+  aha2012: at("In 2012", A0),
+  early2026: at("early 2026", A0),
+  aha: at("American Heart Association", A0),
+  sharedRisk: at("shared risk", A0),
+  notProven: at("not proven", A0),
+  linkShowing: at("a link that", A0),
+
+  secondStop: at("Second stop", A0),
+  airless: at("airless gum pockets", A0),
+  gingivalis: at("Porphyromonas gingivalis", A0),
+  keystone: at("keystone pathogen", A0),
+  disarms: at("disarms immune cells", A0),
+  notSugar: at("not eat sugar", A0),
+  feedsIron: at("feeds on iron", A0),
+  foodSupply: at("the food supply", A0),
+  dominy: at("Stephen Dominy", A0),
+  alzDead: at("died with Alzheimer's", A0),
+  gingipains: at("called gingipains", A0),
+  moreDamage: at("more of the damage", A0),
+  withoutDem: at("without dementia", A0),
+  mice: at("mouths of mice", A0),
+  amyloid: at("amyloid beta", A0),
+  likeANet: at("like a net", A0),
+  crossfire: at("in the crossfire", A0),
+  hypothesis: at("is a hypothesis", A0),
+  precise: at("be precise", A0),
+  causeAlz: at("skipping brushing cause", A0),
+  noOneShown: at("No one has shown", A0),
+  drugBlocked: at("block gingipains", A0),
+  missedGoals: at("missed its main", A0),
+  notReach: at("not need to reach", A0),
+  microglia: at("the microglia", A0),
+  jumpy: at("jumpy, overactive", A0),
+
+  oneMore: at("one more brain", A0),
+  chewing: at("Chewing", A0),
+  years3to5: at("Years 3 to 5", A0),
+  wobble: at("drift, tilt and wobble", A0),
+  nerveDies: at("nerve dies", A0),
+  abscess: at("an abscess", A0),
+  lifeThreat: at("spread into the", A0),
+  fallOut: at("loosen and fall", A0),
+  y2021: at("in 2021", A0),
+  dentures: at("used dentures", A0),
+  chewSignals: at("chewing itself sends", A0),
+  livingAnchors: at("living anchors", A0),
+
+  waitThough: at("Wait, though", A0),
+  tartar2w: at("Tartar in two", A0),
+  bleed3w: at("Bleeding in three", A0),
+  boneMonths: at("Bone loss in months", A0),
+  inflamYears: at("Inflammation for years", A0),
+  threeHundredK: at("three hundred thousand", A0),
+  y1938: at("in 1938", A0),
+  fifties: at("nineteen fifties", A0),
+  ancestors: at("our ancestors keep", A0),
+};
+
+const CUT_CHEWING = mid("harms healthy circuits.", "And there is one more", A0);
+export const ACT6_END = mid("keep any teeth at all?", "Look closely at the skulls", A0);
+
+/** Framed archive photo in set space with wood border, slow zoom, and small credit underneath. */
+const FramedArchive0: React.FC<{
+  readonly rect: { readonly x: number; readonly y: number; readonly w: number; readonly h: number };
+  readonly src: string;
+  readonly credit: string;
+  readonly p: number;
+}> = ({ rect, src, credit, p }) => (
+  <g>
+    <rect x={rect.x - 10} y={rect.y - 10} width={rect.w + 20} height={rect.h + 20} rx={10} fill={PAL.woodDark} {...O} />
+    <rect x={rect.x - 4} y={rect.y - 4} width={rect.w + 8} height={rect.h + 8} rx={6} fill={PAL.paper} {...O} />
+    <foreignObject x={rect.x} y={rect.y} width={rect.w} height={rect.h}>
+      <ArchivePhoto src={src} p={clamp01(p)} fit="cover" />
+    </foreignObject>
+    <rect x={rect.x} y={rect.y} width={rect.w} height={rect.h} fill="none" {...O} strokeWidth={2.4} />
+    <Txt x={rect.x + rect.w / 2} y={rect.y + rect.h + 28} t={credit} size={22} color={PAL.navy} />
+  </g>
+);
+const FramedArchive = layered("props", FramedArchive0);
+
+/** Simple non-gory forearm wound analogy: drawn forearm + neat red 37 cm² rectangle + missing bandage. */
+const ForearmWound0: React.FC<{ readonly x: number; readonly y: number; readonly p: number; readonly meals: boolean }> = ({ x, y, p, meals }) => {
+  if (p <= 0.01) return null;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${0.8 + 0.2 * clamp01(p)})`} opacity={clamp01(p * 1.4)} {...O}>
+      <rect x={-210} y={-125} width={420} height={250} rx={22} fill={PAL.paper} strokeWidth={2.8} />
+      <Txt x={0} y={-84} t="FOREARM ANALOGY" size={28} color={PAL.navy} />
+      {/* simple forearm silhouette */}
+      <path d="M -170 -20 L 110 -10 Q 155 -10 165 10 Q 155 30 110 30 L -170 42 Z" fill="#fce4cf" strokeWidth={2.4} />
+      {/* neat red 37 cm² rectangle */}
+      <rect x={-95} y={-8} width={130} height={36} rx={8} fill="#d94643" strokeWidth={2.2} />
+      <Txt x={-30} y={18} t="37 cm²" size={22} color={PAL.paper} />
+      {/* dashed missing bandage outline */}
+      <rect x={-105} y={-14} width={150} height={48} rx={10} fill="none" stroke={PAL.blue} strokeWidth={3} strokeDasharray="8 6" />
+      <Mark x={75} y={10} kind="cross" r={22} />
+      <Txt x={0} y={88} t={meals ? "NO BANDAGE · 3 MEALS/DAY" : "NEVER COVERED · 2 YEARS"} size={24} color={PAL.coral} />
+    </g>
+  );
+};
+const ForearmWound = layered("props", ForearmWound0);
+
+/** Chewing piston pushing microbes through the gum wall into the blood vessel. */
+const ChewingPiston0: React.FC<{ readonly x: number; readonly y: number; readonly now: number; readonly p: number }> = ({ x, y, now, p }) => {
+  if (p <= 0.01) return null;
+  const press = Math.abs(Math.sin(now * 4.5));
+  const drop = press * 34;
+  return (
+    <g transform={`translate(${x} ${y})`} opacity={clamp01(p * 1.4)}>
+      {/* upper tooth block pressing down */}
+      <rect x={-64} y={-95 + drop} width={128} height={64} rx={14} fill="#ffffff" {...O} strokeWidth={2.6} />
+      <path d={`M 0 ${-132 + drop} L 0 ${-98 + drop} M -14 ${-112 + drop} L 0 ${-96 + drop} L 14 ${-112 + drop}`} fill="none" stroke={PAL.coral} strokeWidth={5} strokeLinecap="round" />
+      <Txt x={0} y={-145} t="CHEWING PRESSURE" size={24} color={PAL.navy} />
+      {/* bacteria pushed down into vessel */}
+      {[0, 1, 2].map((i) => {
+        const flow = ((now - T.pushes) * 55 + i * 32) % 95;
+        return <circle key={i} cx={-28 + i * 28} cy={-10 + flow} r={9} fill="#62326b" {...O} />;
+      })}
+    </g>
+  );
+};
+const ChewingPiston = layered("props", ChewingPiston0);
+
+/** Liver releasing CRP markers into the bloodstream. */
+const LiverCrp0: React.FC<{ readonly x: number; readonly y: number; readonly now: number; readonly p: number }> = ({ x, y, now, p }) => {
+  if (p <= 0.01) return null;
+  return (
+    <g transform={`translate(${x} ${y})`} opacity={clamp01(p * 1.4)} {...O}>
+      <path d="M -90 20 Q -95 -45 15 -42 Q 95 -38 86 10 Q 52 38 -25 22 Q -65 42 -90 20 Z" fill="#b84f48" strokeWidth={2.6} />
+      <Txt x={0} y={4} t="LIVER" size={26} color={PAL.paper} />
+      {[0, 1, 2].map((i) => {
+        const rise = ((now - T.liver) * 48 + i * 34) % 105;
+        return (
+          <g key={i} transform={`translate(${-36 + i * 36} ${-55 - rise})`}>
+            <rect x={-30} y={-18} width={60} height={34} rx={12} fill="#fff1c9" />
+            <Txt x={0} y={7} t="CRP" size={22} color={PAL.coral} />
+          </g>
+        );
+      })}
+    </g>
+  );
+};
+const LiverCrp = layered("props", LiverCrp0);
+
+// ================================================================= A · BODY HIGHWAY (A0 → CUT_CHEWING)
+const BODY_KEYS: readonly CamKey[] = [
+  [A0, 1.0, 960, 520],
+  [T.creditCard, 1.04, 1020, 515],
+  [T.forearm, 1.04, 1180, 515],
+  [T.everyChew, 1.02, 1480, 515],
+  [T.firstStop, 1.0, 2240, 520],
+  [T.fattyPlaques, 1.06, 2660, 505],
+  [T.aha2012, 1.02, 2860, 515],
+  [T.secondStop, 1.0, 3560, 520],
+  [T.notSugar, 1.04, 3680, 515],
+  [T.dominy, 1.0, 4120, 520],
+  [T.mice, 1.04, 4340, 510],
+  [T.amyloid, 1.04, 4520, 505],
+  [T.precise, 1.0, 4460, 515],
+  [T.microglia, 1.04, 4520, 510],
+];
+
+const Body6View: React.FC<{ readonly now: number }> = ({ now }) => {
+  const hostWalk1 = walk(now, T.firstStop - 0.5, T.fattyPlaques, 640, 2460);
+  const hostWalk2 = walk(now, T.secondStop - 0.5, T.dominy, 2460, 4140);
+  const hostX =
+    now < T.firstStop - 0.5
+      ? 640
+      : now < T.secondStop - 0.5
+        ? hostWalk1.x
+        : hostWalk2.x;
+
+  const dotWin = ease(now, T.thirdSqCm - 0.3, T.aDot + 0.3) * (1 - ease(now, T.firstStop, T.firstStop + 0.4));
+  const cardWin = ease(now, T.thirtySeven - 0.3, T.creditCard + 0.3) * (1 - ease(now, T.firstStop, T.firstStop + 0.4));
+  const unfoldK = ease(now, T.unfolded, T.unfolded + 0.9);
+  const forearmWin = win(now, T.forearm - 0.3, T.everyChew - 0.2, 0.25, 0.25);
+  const pistonWin = win(now, T.everyChew - 0.2, T.firstStop - 0.1, 0.25, 0.25);
+  const liverWin = win(now, T.liver - 0.2, T.secondStop - 0.2, 0.25, 0.25);
+  const dnaWin = win(now, T.dnaMouth - 0.2, T.secondStop - 0.2, 0.25, 0.25);
+
+  const bbbOpen = ease(now, T.mice, T.amyloid);
+  const mouseWalk = walk(now, T.mice - 0.2, T.amyloid + 0.6, 3840, 4520);
+  const mouseIn = win(now, T.mice - 0.4, T.precise - 0.2, 0.25, 0.3);
+
+  const gingiIn = win(now, T.airless - 0.2, T.precise - 0.2, 0.3, 0.3);
+  const foodChoice = win(now, T.notSugar - 0.2, T.dominy - 0.2, 0.25, 0.25);
+  const netWin = win(now, T.likeANet - 0.2, T.precise - 0.15, 0.25, 0.25);
+  const microWin = win(now, T.microglia - 0.3, CUT_CHEWING + 0.5, 0.25, 0.25);
+
+  // Flowing bacteria in blood vessel
+  const flowOn = now >= T.pushes && now < T.secondStop;
+  const wbcClear = win(now, T.clears - 0.2, T.firstStop - 0.1, 0.25, 0.25);
+
+  // Framed ARCHIVE images in BodyHighway
+  const pArtery = (now - T.fattyPlaques) / Math.max(1, T.aha2012 - T.fattyPlaques);
+  const pGingi = (now - T.gingivalis) / Math.max(1, T.dominy - T.gingivalis);
+  const pBbb = (now - T.dominy) / Math.max(1, T.mice - T.dominy);
+  const pAlz = (now - T.alzDead) / Math.max(1, T.mice - T.alzDead);
+  const pAmy = (now - T.amyloid) / Math.max(1, T.notReach - T.amyloid);
+  const pMic = (now - T.microglia) / Math.max(1, CUT_CHEWING - T.microglia);
+
+  return (
+    <SafeShot now={now} keys={BODY_KEYS} worldW={BODY_W}>
+      <BodyHighway plaque={0.75} bbbOpen={bbbOpen}>
+        {/* 1. Dot 0.3 cm² vs CreditCard 37 cm² + unfolding pocket strips */}
+        {dotWin > 0.01 && (
+          <g opacity={dotWin}>
+            <Dot x={470} y={470} s={1.2} label="0.3 cm²" />
+            <L kind="props">
+              <Txt x={470} y={565} t="HEALTHY GUMS" size={26} color={PAL.navy} />
+            </L>
+          </g>
+        )}
+        {cardWin > 0.01 && (
+          <g opacity={cardWin}>
+            <CreditCard x={1010} y={470} s={1.08} />
+            <L kind="props">
+              <g>
+                <Txt x={1010} y={592} t="SEVERE PERIODONTITIS" size={26} color={PAL.coral} />
+                {unfoldK > 0.01 && (
+                  <g opacity={unfoldK}>
+                    {[0, 1, 2, 3].map((k) => (
+                      <rect
+                        key={k}
+                        x={lerp(890 + k * 24, 880 + k * 65, unfoldK)}
+                        y={lerp(330, 392, unfoldK)}
+                        width={lerp(18, 60, unfoldK)}
+                        height={lerp(50, 155, unfoldK)}
+                        rx={6}
+                        fill="#e05656"
+                        opacity={0.42}
+                        {...O}
+                      />
+                    ))}
+                    <Txt x={840} y={355} t="POCKETS UNFOLDED FLAT" size={24} color={PAL.coral} />
+                  </g>
+                )}
+              </g>
+            </L>
+          </g>
+        )}
+
+        {/* 2. Forearm wound analogy */}
+        <ForearmWound x={1560} y={665} p={forearmWin} meals={now >= T.threeTimes} />
+
+        {/* 3. Chewing piston + bacteria entering vessels */}
+        <ChewingPiston x={1560} y={405} now={now} p={pistonWin} />
+
+        {flowOn && (
+          <g>
+            {[0, 1, 2, 3, 4].map((i) => {
+              const bx = 1320 + (((now - T.pushes) * 140 + i * 240) % 1300);
+              const by = 370 + Math.sin(now * 4 + i) * 32;
+              return i % 2 === 0 ? <Cocci key={i} x={bx} y={by} s={0.58} now={now + i} /> : <Spirochete key={i} x={bx} y={by} s={0.62} now={now + i} />;
+            })}
+          </g>
+        )}
+        {wbcClear > 0.01 && (
+          <g opacity={wbcClear}>
+            <WhiteCell x={1880} y={405} s={0.95} now={now} />
+          </g>
+        )}
+
+        {/* 4. Liver + CRP + Artery Cross-Section ARCHIVE + DNA in plaque */}
+        <LiverCrp x={2220} y={645} now={now} p={liverWin} />
+        {now >= T.fattyPlaques - 0.3 && now < T.aha2012 + 0.3 && (
+          <FramedArchive
+            rect={{ x: 2220, y: 155, w: 340, h: 220 }}
+            src={ARCHIVE.atherosclerosisArteryCrossSection.src}
+            credit={ARCHIVE.atherosclerosisArteryCrossSection.credit}
+            p={pArtery}
+          />
+        )}
+        {dnaWin > 0.01 && (
+          <L kind="props">
+            <g opacity={dnaWin} transform={`translate(${BODY.heart - 360} 472)`} {...O}>
+              <path d="M -28 -16 Q -14 0 0 -16 Q 14 -32 28 -16 M -28 0 Q -14 -16 0 0 Q 14 16 28 0" fill="none" stroke={PAL.blue} strokeWidth={4.5} />
+              <Txt x={0} y={-42} t="ORAL BACTERIA DNA" size={24} color={PAL.navy} />
+            </g>
+          </L>
+        )}
+
+        {/* 5. Brain station: P. gingivalis villain + sugar vs iron + ARCHIVE micrograph */}
+        {now >= T.gingivalis - 0.2 && now < T.dominy && (
+          <FramedArchive
+            rect={{ x: 3340, y: 120, w: 310, h: 205 }}
+            src={ARCHIVE.porphyromonasGingivalis.src}
+            credit={ARCHIVE.porphyromonasGingivalis.credit}
+            p={pGingi}
+          />
+        )}
+        {gingiIn > 0.01 && (
+          <g opacity={gingiIn}>
+            <Gingivalis x={3580} y={475} s={1.38} now={now} />
+            {now >= T.disarms && now < T.dominy && (
+              <g>
+                <WhiteCell x={3830} y={450} s={0.95} now={now} facing={-1} />
+                <Mark x={3830} y={385} kind="cross" r={26} />
+              </g>
+            )}
+          </g>
+        )}
+        {foodChoice > 0.01 && (
+          <L kind="props">
+            <g opacity={foodChoice} transform="translate(3620 645)" {...O}>
+              <rect x={-165} y={-68} width={330} height={136} rx={18} fill={PAL.paper} strokeWidth={2.6} />
+              {/* sugar cube rejected */}
+              <rect x={-125} y={-32} width={48} height={48} rx={6} fill="#ffffff" />
+              <Mark x={-72} y={-34} kind="cross" r={20} />
+              <Txt x={-101} y={44} t="NO SUGAR" size={22} color={PAL.bad} />
+              {/* iron / blood drop accepted */}
+              <path d="M 85 -34 Q 108 -6 104 12 A 20 20 0 1 1 66 12 Q 62 -6 85 -34 Z" fill="#d94643" />
+              <Txt x={85} y={14} t="Fe" size={20} color={PAL.paper} />
+              <Mark x={122} y={-34} kind="tick" r={20} />
+              <Txt x={85} y={44} t="BLOOD IRON" size={22} color={PAL.good} />
+            </g>
+          </L>
+        )}
+
+        {/* 6. Dominy 2019: BBB + Alzheimer histology + Mouse + Amyloid Net + Microglia */}
+        {now >= T.dominy - 0.2 && now < T.mice + 0.5 && (
+          <FramedArchive
+            rect={{ x: 3920, y: 170, w: 340, h: 195 }}
+            src={ARCHIVE.bloodBrainBarrierAlzheimers.src}
+            credit={ARCHIVE.bloodBrainBarrierAlzheimers.credit}
+            p={pBbb}
+          />
+        )}
+        {now >= T.alzDead - 0.2 && now < T.mice + 0.5 && (
+          <FramedArchive
+            rect={{ x: 4320, y: 170, w: 210, h: 210 }}
+            src={ARCHIVE.aloisAlzheimerPortrait.src}
+            credit="Public domain (1906)"
+            p={pAlz}
+          />
+        )}
+        {now >= T.amyloid - 0.2 && now < T.notReach && (
+          <g>
+            <FramedArchive
+              rect={{ x: 4540, y: 170, w: 300, h: 190 }}
+              src={ARCHIVE.amyloidPlaqueHistology.src}
+              credit={ARCHIVE.amyloidPlaqueHistology.credit}
+              p={pAmy}
+            />
+            <FramedArchive
+              rect={{ x: 4890, y: 170, w: 300, h: 190 }}
+              src={ARCHIVE.neurofibrillaryTanglesHistology.src}
+              credit={ARCHIVE.neurofibrillaryTanglesHistology.credit}
+              p={pAmy}
+            />
+          </g>
+        )}
+        {now >= T.microglia - 0.3 && (
+          <g>
+            <FramedArchive
+              rect={{ x: 4540, y: 170, w: 300, h: 190 }}
+              src={ARCHIVE.microgliaIschemicStroke.src}
+              credit={ARCHIVE.microgliaIschemicStroke.credit}
+              p={pMic}
+            />
+            <FramedArchive
+              rect={{ x: 4890, y: 170, w: 300, h: 190 }}
+              src={ARCHIVE.microgliaAndNeuronsFluorescence.src}
+              credit={ARCHIVE.microgliaAndNeuronsFluorescence.credit}
+              p={pMic}
+            />
+          </g>
+        )}
+
+        {/* Mouse + invading P. gingivalis crossing BBB */}
+        {mouseIn > 0.01 && (
+          <g opacity={mouseIn}>
+            <Mouse x={mouseWalk.x} y={FEET} s={1.45} run={mouseWalk.walkPhase} facing={1} />
+            <Gingivalis x={lerp(3950, 4760, bbbOpen)} y={420} s={0.9} now={now} />
+          </g>
+        )}
+
+        {/* Amyloid net hypothesis inside brain ellipse */}
+        {netWin > 0.01 && (
+          <L kind="props">
+            <g opacity={netWin} transform={`translate(${BODY.brain} 535)`}>
+              <path
+                d="M -170 -65 Q 0 -100 170 -65 M -190 0 Q 0 -20 190 0 M -170 65 Q 0 100 170 65 M -90 -90 L -60 90 M 0 -100 L 0 100 M 90 -90 L 60 90"
+                fill="none"
+                stroke="#f5c946"
+                strokeWidth={5}
+              />
+              <rect x={-125} y={85} width={250} height={46} rx={12} fill={PAL.paper} {...O} />
+              <Txt x={0} y={118} t="HYPOTHESIS" size={28} color={PAL.plum} />
+            </g>
+          </L>
+        )}
+
+        {/* Jumpy overactive microglia */}
+        {microWin > 0.01 && (
+          <L kind="props">
+            <g opacity={microWin}>
+              {[
+                [4660, 520],
+                [4980, 540],
+                [4820, 610],
+              ].map(([mx, my], i) => {
+                const jx = Math.sin(now * 14 + i * 2) * 8;
+                const jy = Math.cos(now * 12 + i) * 7;
+                return (
+                  <g key={i} transform={`translate(${mx + jx} ${my + jy})`} {...O}>
+                    <path d="M 0 -30 L 12 -10 L 32 -16 L 14 4 L 26 26 L 0 14 L -24 26 L -12 4 L -30 -16 L -10 -10 Z" fill="#ff9f68" />
+                    <circle cx={0} cy={0} r={8} fill={PAL.coral} />
+                  </g>
+                );
+              })}
+              <rect x={4640} y={660} width={380} height={50} rx={12} fill={PAL.paper} {...O} />
+              <Txt x={4830} y={695} t="MICROGLIA: OVERACTIVE" size={26} color={PAL.coral} />
+            </g>
+          </L>
+        )}
+
+        {/* Claude: Trump steps out while the sugar/iron card is up (he walked into it) */}
+        <g opacity={1 - win(now, T.notSugar - 0.3, T.dominy + 0.3, 0.35, 0.35)}>
+        <HostLive
+          now={now}
+          x={hostX}
+          y={FEET}
+          scale={HOST_S}
+          pose="free"
+          leftArm={24}
+          rightArm={115}
+          pointer="point"
+          facing={1}
+          mood={now >= T.causeAlz ? "thinking" : now >= T.severePerio ? "worried" : "happy"}
+        />
+        </g>
+      </BodyHighway>
+    </SafeShot>
+  );
+};
+
+/** Honest science card ("Does skipping brushing cause Alzheimer's? No one has shown that."). */
+const HonestCard0: React.FC<{ readonly p: number }> = ({ p }) => {
+  if (p <= 0.01) return null;
+  return (
+    <g opacity={clamp01(p * 1.4)} transform={`translate(480 310) scale(${0.8 + 0.2 * clamp01(p)})`}>
+      <rect x={-390} y={-145} width={780} height={290} rx={24} fill={PAL.paper} {...O} strokeWidth={3} />
+      <rect x={-390} y={-145} width={780} height={56} rx={20} fill={PAL.blue} {...O} />
+      <Txt x={0} y={-106} t="REAL SCIENCE CHECK" size={30} color={PAL.paper} />
+      <Txt x={0} y={-30} t="Does skipping brushing cause Alzheimer's?" size={34} color={PAL.navy} />
+      <Txt x={0} y={42} t="NO ONE HAS SHOWN THAT." size={44} color={PAL.coral} />
+      <Txt x={0} y={104} t="Shaped by genes, age, sleep & blood vessels" size={30} color={INK} />
+    </g>
+  );
+};
+const HonestCard = layered("overlay", HonestCard0);
+
+const Body6Overlay: React.FC<{ readonly now: number }> = ({ now }) => (
+  <g>
+    <ActCard
+      now={now}
+      at={A0 + 0.15}
+      out={T.nesse - 0.25}
+      n="ACT 6"
+      title="YEAR 1 TO YEAR 5 · THE OPEN WOUND"
+      color={PAL.coral}
+    />
+    <Src
+      x={1380}
+      y={145}
+      t="Nesse et al. 2008, J Clin Periodontol"
+      p={win(now, T.nesse, T.forearm - 0.15, 0.25, 0.25)}
+      size={34}
+    />
+    <Chip
+      x={1450}
+      y={145}
+      t="BACTEREMIA · BACTERIA IN BLOOD"
+      p={win(now, T.bacteremia, T.firstStop - 0.15, 0.25, 0.25)}
+      size={34}
+      fill="#fde2e4"
+    />
+    <Chip
+      x={1450}
+      y={255}
+      t="LOW-GRADE INFLAMMATION"
+      p={win(now, T.lowGrade, T.firstStop - 0.15, 0.25, 0.25)}
+      size={34}
+      fill="#fff1c9"
+    />
+
+    <Chip
+      x={1450}
+      y={205}
+      t="CLOSE TO HALF OF TESTED PLAQUES"
+      p={win(now, T.closeToHalf, T.aha2012 - 0.15, 0.25, 0.25)}
+      size={34}
+      fill="#fff1c9"
+    />
+    {now >= T.aha2012 && now < T.secondStop - 0.1 && (
+      <g opacity={win(now, T.aha2012, T.secondStop - 0.15, 0.25, 0.25)}>
+        <LabCard
+          x={1370}
+          y={115}
+          w={880}
+          badge="AMERICAN HEART ASSOCIATION · 2012 & 2026"
+          title="A LINK, NOT PROVEN CAUSE"
+          line={now >= T.sharedRisk ? "Shared risks: smoking · age" : "More heart attacks & strokes with gum disease"}
+          accent={PAL.coral}
+        />
+      </g>
+    )}
+
+    <Chip
+      x={1450}
+      y={145}
+      t="KEYSTONE PATHOGEN · P. GINGIVALIS"
+      p={win(now, T.keystone, T.dominy - 0.15, 0.25, 0.25)}
+      size={34}
+      fill="#f0e6fb"
+    />
+    <Src
+      x={420}
+      y={135}
+      t="Dominy et al. 2019, Science Advances"
+      p={win(now, T.dominy, T.amyloid - 0.15, 0.25, 0.25)}
+      size={34}
+    />
+    <Chip
+      x={1450}
+      y={135}
+      t="ALSO IN SOME BRAINS WITHOUT DEMENTIA"
+      p={win(now, T.withoutDem, T.amyloid - 0.15, 0.25, 0.25)}
+      size={34}
+      fill="#dff0f7"
+    />
+
+    <HonestCard p={win(now, T.precise, T.drugBlocked - 0.15, 0.25, 0.25)} />
+    <Chip
+      x={480}
+      y={200}
+      t="GINGIPAIN DRUG TRIAL: MISSED GOALS"
+      p={win(now, T.drugBlocked, T.notReach - 0.15, 0.25, 0.25)}
+      size={34}
+      fill="#fde2e4"
+    />
+  </g>
+);
+
+const viewBody6 = (now: number) => (
+  <g>
+    <Body6View now={now} />
+    <Body6Overlay now={now} />
+  </g>
+);
+
+// ================================================================= B · MUSEUM: CHEWING, TOOTH LOSS & TIMELINE (CUT_CHEWING → ACT6_END)
+const MUSEUM6_KEYS: readonly CamKey[] = [
+  [CUT_CHEWING, 1.0, 1260, 520],
+  [T.abscess, 1.0, 1260, 520],
+  [T.y2021, 1.0, 1960, 520],
+  [T.waitThough, 1.0, 2660, 520],
+  [T.threeHundredK, 1.0, 3360, 520],
+  [T.y1938, 1.0, 3360, 520],
+];
+
+const Museum6View: React.FC<{ readonly now: number }> = ({ now }) => {
+  const wobbleA = now >= T.wobble && now < T.fallOut ? Math.sin(now * 9) * 14 : 0;
+  const toothFall = ease(now, T.fallOut, T.y2021);
+  const pXray = (now - T.abscess) / Math.max(1, T.y2021 - T.abscess);
+  const pBrush = (now - T.threeHundredK) / Math.max(1, ACT6_END - T.threeHundredK);
+  const hostWalk = walk(now, T.waitThough - 0.3, T.threeHundredK, 1180, 2820);
+  const hostX = now < T.waitThough - 0.3 ? 1180 : hostWalk.x;
+
+  return (
+    <SafeShot now={now} keys={MUSEUM6_KEYS} worldW={MUSEUM_W}>
+      <Museum>
+        {/* Frame 0: Wobbling tooth & dying nerve */}
+        {now < T.waitThough && (
+          <L kind="props">
+            <g>
+              <rect x={MUSEUM_FRAMES[0].x + 12} y={MUSEUM_FRAMES[0].y + 12} width={MUSEUM_FRAMES[0].w - 24} height={MUSEUM_FRAMES[0].h - 24} rx={8} fill="#fcebe8" {...O} />
+              <g transform={`translate(${MUSEUM.frames[0]} ${300 + toothFall * 70}) rotate(${wobbleA})`} {...O} strokeWidth={2.4}>
+                <path d="M -38 -70 Q 0 -86 38 -70 L 32 10 L 18 75 L 4 24 L -12 75 L -30 10 Z" fill="#ffffff" />
+                <path d="M 0 -48 L 0 58" stroke={now >= T.nerveDies ? "#4a4e69" : "#e53935"} strokeWidth={5} />
+              </g>
+              <Txt x={MUSEUM.frames[0]} y={462} t={now >= T.fallOut ? "TOOTH LOSS" : "BONE LOSS · WOBBLE"} size={28} color={PAL.coral} />
+            </g>
+          </L>
+        )}
+
+        {/* Frame 1: Abscess X-ray ARCHIVE */}
+        {now >= T.abscess - 0.3 && now < T.waitThough + 0.3 && (
+          <FramedArchive
+            rect={MUSEUM_FRAMES[1]}
+            src={ARCHIVE.abscessedToothXray.src}
+            credit={ARCHIVE.abscessedToothXray.credit}
+            p={pXray}
+          />
+        )}
+
+        {/* Frames 4 & 5: Toothbrush & Tooth powder ARCHIVE on the 300,000-yr Timeline */}
+        {now >= T.threeHundredK - 0.4 && (
+          <g>
+            <FramedArchive
+              rect={MUSEUM_FRAMES[4]}
+              src={ARCHIVE.sixToothbrushes.src}
+              credit={ARCHIVE.sixToothbrushes.credit}
+              p={pBrush}
+            />
+            <FramedArchive
+              rect={MUSEUM_FRAMES[5]}
+              src={ARCHIVE.calvertCarbolicToothPowderTin.src}
+              credit={ARCHIVE.calvertCarbolicToothPowderTin.credit}
+              p={pBrush}
+            />
+          </g>
+        )}
+
+        {/* Owen with gaps / wince in chewing beat */}
+        {now < T.waitThough + 0.3 && (
+          <Owen
+            x={900}
+            y={FEET}
+            scale={CAST_S}
+            facing={1}
+            opacity={1 - ease(now, T.waitThough - 0.2, T.waitThough + 0.3)}
+            expression={now >= T.nerveDies ? "wince" : "worried"}
+            teeth={now >= T.fallOut ? "gaps" : "redgums"}
+            rightArm={28}
+            leftArm={28}
+          />
+        )}
+
+        <HostLive
+          now={now}
+          x={hostX}
+          y={FEET}
+          scale={HOST_S}
+          pose="free"
+          leftArm={24}
+          rightArm={114}
+          pointer="point"
+          facing={1}
+          mood={now >= T.waitThough ? "thinking" : "worried"}
+        />
+      </Museum>
+    </SafeShot>
+  );
+};
+
+/** Recap ticker ("2 weeks / 3 weeks / months / years") + 300,000-yr Timeline overlay. */
+const TimelineCard0: React.FC<{ readonly now: number; readonly p: number }> = ({ now, p }) => {
+  if (p <= 0.01) return null;
+  const k1938 = pop(now, T.y1938);
+  const k1950 = pop(now, T.fifties);
+  return (
+    <g opacity={clamp01(p * 1.4)} transform="translate(1140 655)">
+      <rect x={-620} y={-95} width={1240} height={190} rx={24} fill={PAL.paper} {...O} strokeWidth={3} />
+      <path d="M -500 10 L 500 10" stroke={PAL.navy} strokeWidth={6} strokeLinecap="round" />
+      {/* 300,000 years */}
+      <circle cx={-410} cy={10} r={18} fill={PAL.teal} {...O} />
+      <Txt x={-410} y={-28} t="300,000 YRS AGO" size={32} color={PAL.navy} />
+      <Txt x={-410} y={58} t="HUMANS ARRIVE" size={28} color={PAL.teal} />
+      {/* 1938 nylon */}
+      {k1938 > 0.01 && (
+        <g opacity={clamp01(k1938 * 1.5)}>
+          <circle cx={60} cy={10} r={18} fill={PAL.orange} {...O} />
+          <Txt x={60} y={-28} t="1938" size={34} color={PAL.navy} />
+          <Txt x={60} y={58} t="NYLON BRUSH" size={28} color={PAL.orange} />
+        </g>
+      )}
+      {/* 1950s fluoride */}
+      {k1950 > 0.01 && (
+        <g opacity={clamp01(k1950 * 1.5)}>
+          <circle cx={430} cy={10} r={18} fill={PAL.blue} {...O} />
+          <Txt x={430} y={-28} t="MID-1950s" size={34} color={PAL.navy} />
+          <Txt x={430} y={58} t="FLUORIDE PASTE" size={28} color={PAL.blue} />
+        </g>
+      )}
+    </g>
+  );
+};
+const TimelineCard = layered("overlay", TimelineCard0);
+
+const Museum6Overlay: React.FC<{ readonly now: number }> = ({ now }) => {
+  const brainPanel = win(now, T.chewSignals - 0.3, T.waitThough - 0.15, 0.25, 0.25);
+  const tickerWin = win(now, T.tartar2w, T.threeHundredK - 0.15, 0.25, 0.25);
+  return (
+    <g>
+      <DayCounter x={1520} y={160} day="YEAR 3 → 5" sub="tooth loss" p={win(now, T.years3to5, T.lifeThreat - 0.15, 0.25, 0.25)} />
+
+      <Chip
+        x={1500}
+        y={155}
+        t="ABSCESS CAN SPREAD TO BLOOD"
+        p={win(now, T.lifeThreat, T.y2021 - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#fde2e4"
+      />
+      <Src
+        x={1450}
+        y={135}
+        t="Qi et al. 2021 · Tooth loss & dementia review"
+        p={win(now, T.y2021, T.waitThough - 0.15, 0.25, 0.25)}
+        size={34}
+      />
+      <Chip
+        x={1450}
+        y={220}
+        t="LINK WEAKER WITH DENTURES"
+        p={win(now, T.dentures, T.waitThough - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#e5f7f3"
+        tick
+      />
+
+      {brainPanel > 0.01 && (
+        <Panel
+          x={1260}
+          y={290}
+          w={560}
+          h={390}
+          p={brainPanel}
+          title="CHEWING → BRAIN SIGNALS"
+          vx={0}
+          vy={0}
+          vw={560}
+          vh={320}
+          color="#f5e3ed"
+        >
+          <BrainSide x={280} y={160} s={0.44} dmn={0.85} task={0.8} pulse={1} />
+        </Panel>
+      )}
+
+      {/* Recap ticker */}
+      {tickerWin > 0.01 && (
+        <g opacity={tickerWin}>
+          <Chip x={460} y={150} t="2 WEEKS: TARTAR" p={pop(now, T.tartar2w)} size={34} fill="#fff1c9" />
+          <Chip x={460} y={245} t="3 WEEKS: BLEEDING" p={pop(now, T.bleed3w)} size={34} fill="#fde2e4" />
+          <Chip x={460} y={340} t="MONTHS: BONE LOSS" p={pop(now, T.boneMonths)} size={34} fill="#fde2e4" />
+          <Chip x={460} y={435} t="YEARS: INFLAMMATION" p={pop(now, T.inflamYears)} size={34} fill="#f0e6fb" />
+        </g>
+      )}
+
+      <TimelineCard now={now} p={win(now, T.threeHundredK, ACT6_END + 1, 0.25, 0.25)} />
+      <Stamp
+        now={now}
+        at={T.ancestors}
+        x={1140}
+        y={900}
+        t="HOW DID ANCESTORS KEEP TEETH?"
+        c={PAL.teal}
+        rot={-2}
+        size={38}
+      />
+    </g>
+  );
+};
+
+const viewMuseum6 = (now: number) => (
+  <g>
+    <Museum6View now={now} />
+    <Museum6Overlay now={now} />
+  </g>
+);
+
+const Act6Body: React.FC<{ readonly now: number }> = ({ now }) => (
+  <Chain
+    now={now}
+    steps={[
+      { until: CUT_CHEWING, view: viewBody6, fill: { color: "#f4ede0", x: 960, y: 540 } },
+      { until: ACT6_END + 999, view: viewMuseum6 },
+    ]}
+  />
+);
+
+export const ACT6_SCENES = [mkScene("Act6", ACT6_START, ACT6_END, Act6Body)];
+
+export const ACT6_SFX: SfxCue[] = [
+  cue(T.nesse, "pop"),
+  cue(T.aDot, "pop-small"),
+  cue(T.creditCard, "swipe"),
+  cue(T.unfolded, "whoosh-soft"),
+  cue(T.forearm, "pop"),
+  cue(T.threeTimes, "click"),
+  cue(T.everyChew, "crunch-synth"),
+  cue(T.bacteremia, "notification"),
+  cue(T.clears, "ding"),
+  cue(T.lowGrade, "bubbles"),
+  cue(T.firstStop, "swipe"),
+  cue(T.liver, "drip"),
+  cue(T.fattyPlaques, "camera-shutter"),
+  cue(T.dnaMouth, "sparkle-twinkle"),
+  cue(T.closeToHalf, "pop"),
+  cue(T.aha2012, "deskbell"),
+  cue(T.sharedRisk, "click"),
+  cue(T.secondStop, "whoosh-soft"),
+  cue(T.gingivalis, "camera-shutter"),
+  cue(T.keystone, "boom", 0.65),
+  cue(T.disarms, "power-down"),
+  cue(T.notSugar, "click"),
+  cue(T.feedsIron, "pop-small"),
+  cue(T.dominy, "camera-shutter"),
+  cue(T.gingipains, "drip"),
+  cue(T.mice, "footsteps"),
+  cue(T.amyloid, "camera-shutter"),
+  cue(T.likeANet, "sparkle-twinkle"),
+  cue(T.precise, "ding"),
+  cue(T.drugBlocked, "buzzer-wrong", 0.65),
+  cue(T.microglia, "camera-shutter"),
+  cue(CUT_CHEWING - 0.5, "whoosh"),
+  cue(T.years3to5, "clock-tick"),
+  cue(T.wobble, "squeak"),
+  cue(T.nerveDies, "power-down"),
+  cue(T.abscess, "camera-shutter"),
+  cue(T.fallOut, "pop"),
+  cue(T.y2021, "pop-small"),
+  cue(T.dentures, "ding"),
+  cue(T.chewSignals, "neuron-zap"),
+  cue(T.waitThough, "swipe"),
+  cue(T.tartar2w, "clock-tick"),
+  cue(T.bleed3w, "clock-tick"),
+  cue(T.boneMonths, "clock-tick"),
+  cue(T.inflamYears, "clock-tick"),
+  cue(T.threeHundredK, "camera-shutter"),
+  cue(T.y1938, "pop-small"),
+  cue(T.fifties, "pop-small"),
+  cue(T.ancestors, "notification"),
+];

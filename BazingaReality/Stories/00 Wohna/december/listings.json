@@ -1,0 +1,62 @@
+[
+  {
+    "id": 0,
+    "url": "https://www.wohna.eu/property/a322abf6-1c58-49cb-9897-66fe2fc85c37",
+    "name": "Hilschergasse R2 #218",
+    "typical": 649,
+    "address": "Vienna,1120",
+    "photo": "https://br-noisy-field-b11n2fhy.storage.c-5.eu-central-1.aws.neon.tech/property-images/bulldog/218/gallery-01.dbb33a3cbd81.webp",
+    "blocked": "[{\"startDate\":\"2026-01-01T00:00:00Z\",\"endDate\":\"2026-11-30T00:00:00Z\"}]",
+    "monthly": "{\"2026-12-01\":550,\"2027-01-01\":550}"
+  },
+  {
+    "id": 1,
+    "url": "https://www.wohna.eu/property/28eaf27c-e0b6-489b-ae2a-780c7333b032/untere-r2-80?moveIn=2027-02-01",
+    "name": "Untere R2 #80",
+    "typical": 689,
+    "address": "Vienna,1020",
+    "photo": "https://br-noisy-field-b11n2fhy.storage.c-5.eu-central-1.aws.neon.tech/property-images/bulldog/80/gallery-01.ee2178f99dd2.webp",
+    "blocked": "[{\"startDate\":\"2026-01-01T00:00:00Z\",\"endDate\":\"2026-11-30T00:00:00Z\"}]",
+    "monthly": "{\"2026-12-01\":550,\"2027-01-01\":550}"
+  },
+  {
+    "id": 2,
+    "url": "https://www.wohna.eu/property/6fe6ca88-2876-4afc-8857-608caa4fb86f/hilschergasse-r3-357?moveIn=2027-07-01",
+    "name": "Hilschergasse R3 #357",
+    "typical": 599,
+    "address": "Vienna,1120",
+    "photo": "https://br-noisy-field-b11n2fhy.storage.c-5.eu-central-1.aws.neon.tech/property-images/bulldog/357/gallery-06.969b1ca9e808.webp",
+    "blocked": "[{\"startDate\":\"2026-01-01T00:00:00Z\",\"endDate\":\"2026-11-30T00:00:00Z\"}]",
+    "monthly": ""
+  },
+  {
+    "id": 3,
+    "url": "https://www.wohna.eu/property/636d55a7-a62d-461b-a22e-6905d517cf1b/baeuerlegasse-r3-112?moveIn=2026-12-01",
+    "name": "Bäuerlegasse R3 #112",
+    "typical": 599,
+    "address": "Vienna,1200",
+    "photo": "https://br-noisy-field-b11n2fhy.storage.c-5.eu-central-1.aws.neon.tech/property-images/bulldog/112/gallery-01.67fab9d324e2.webp",
+    "blocked": "[{\"startDate\":\"2026-01-01T00:00:00Z\",\"endDate\":\"2026-11-30T00:00:00Z\"}]",
+    "monthly": ""
+  },
+  {
+    "id": 4,
+    "url": "https://www.wohna.eu/property/db9614a1-38b5-4889-97b1-3a93656921d5/bennogasse-r5-155?moveIn=2026-12-01",
+    "name": "Bennogasse R5 #155",
+    "typical": 699,
+    "address": "Vienna,1080",
+    "photo": "https://br-noisy-field-b11n2fhy.storage.c-5.eu-central-1.aws.neon.tech/property-images/bulldog/155/gallery-01.e4e06be30241.webp",
+    "blocked": "[{\"startDate\":\"2026-01-01T00:00:00Z\",\"endDate\":\"2026-11-30T00:00:00Z\"}]",
+    "monthly": "{\"2026-12-01\":550,\"2027-01-01\":550}"
+  },
+  {
+    "id": 5,
+    "url": "https://www.wohna.eu/property/95bba7c4-a298-f71e-deb5-1097acb46f3f",
+    "name": "Laxenburgerstrasse Z2",
+    "typical": 599,
+    "address": "Vienna,1100",
+    "photo": "https://br-noisy-field-b11n2fhy.storage.c-5.eu-central-1.aws.neon.tech/property-images/bulldog/laxs60-28-z2/gallery-01.fb738ae041ba.webp",
+    "blocked": "[{\"startDate\":\"2026-01-01T00:00:00Z\",\"endDate\":\"2026-11-30T00:00:00Z\"}]",
+    "monthly": ""
+  }
+]

@@ -3,7 +3,7 @@ channel: bazinga-reality
 
 ## YOUTUBE · Video
 file: media/videos/What Happens If You Never Sleep in a Bed Again - FULL-4K.mp4
-thumbnail: media/images/thumbnails/thumb7-4K.png
+thumbnail: media/images/thumbnails/flow1-half-awake-8K.png
 made-for-kids: no
 ai-content: yes
 captions: captions-youtube.srt
@@ -19,6 +19,16 @@ category: Education
 recommended: 1
 
 Title + thumbnail pairs (use them together; the thumbnail never repeats the title's words):
+| # | Title | Thumbnail | Thumbnail text | Score |
+|---|---|---|---|---|
+| 1 ⭐ | Night 1 to Year 1 Sleeping on the Floor | media/images/thumbnails/flow1-half-awake-8K.png | HALF AWAKE (one eye open on a floor mat beside the empty bed) | 100 |
+| 2 | What Happens If You Never Sleep in a Bed Again? | media/images/thumbnails/flow5-1-year-later-8K.png | 1 YEAR LATER? (rested man on a floor mat, bare bed frame behind) | 84 |
+| 3 | 2,002 Adults Took This Floor Test. Can You Pass? | media/images/thumbnails/flow2-week-1-hurts-8K.png | WEEK 1 HURTS (woman getting up off the floor, hand on her sore hip) | 100 |
+| 4 | Ditch Your Bed for 1 Year: What Science Says | media/images/thumbnails/flow3-too-hot-8K.png | TOO HOT (man sweating in an overheating memory-foam mattress) | 98 |
+| 5 | Your Soft Mattress Is Quietly Bending Your Spine | media/images/thumbnails/flow4-hips-sink-8K.png | HIPS SINK (x-ray skeleton, hips sunk into a soft mattress) | 80 |
+
+Flow photo thumbnails (Story 07/10 style, 2026-12-03; code src/FlowThumbs/thumbs.tsx; images in media/images/flow-thumbs/; each pair re-linted with title.py). The film's own drawn thumbnails (previous pairs, still valid):
+
 | # | Title | Thumbnail | Thumbnail text | Score |
 |---|---|---|---|---|
 | 1 ⭐ | Night 1 to Year 1 Sleeping on the Floor | media/images/thumbnails/thumb7-4K.png | NO BED = ? (Theo on a floor mat, back pain, the glowing bed he gave up) | 100 |

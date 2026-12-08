@@ -1,0 +1,548 @@
+// Story 15 look sheets (NB-Cast, NB-Close, NB-Sets, NB-Props). Stills only, from BazingaReality/:
+//   npx remotion bundle src/Teeth/preview.tsx --out-dir=<tmp>
+//   npx remotion still <tmp> NB-Cast  ... --frame=15
+//   npx remotion still <tmp> NB-Close ... --frame=15
+//   npx remotion still <tmp> NB-Sets  ... --frame=5 (set 1), 15 (set 2), ... 95 (set 10)
+//   npx remotion still <tmp> NB-Props ... --frame=15
+import React from "react";
+import { AbsoluteFill, Composition, registerRoot, useCurrentFrame } from "remotion";
+import { HAND_FONT, TITLE_FONT } from "../ExtremeWealth/lib/theme";
+import { Host } from "../core";
+import { ARCHIVE } from "./archive";
+import {
+  CAST_S,
+  HOST_S,
+  Hopkins,
+  HunterGatherer,
+  Leeuwenhoek,
+  Loe,
+  Mouse,
+  Nina,
+  Owen,
+  PAL,
+  Person,
+  Student,
+  TeethStage,
+} from "./lib/cast";
+import { Anaerobe, Cocci, Filament, Gingivalis, Mutans, Spirochete, Swarm, WhiteCell } from "./lib/microbes";
+import {
+  Acorn,
+  Apple,
+  Billboard,
+  BloodVessel,
+  BrainSide,
+  Bubble,
+  CabbageIcon,
+  CreditCard,
+  DayCounter,
+  Dot,
+  EggIcon,
+  GumPack,
+  HeartIcon,
+  Microscope1683,
+  Mint,
+  Mirror,
+  ModernMicroscope,
+  PhGauge,
+  PineNut,
+  Probe,
+  Scaler,
+  Skull,
+  SnowIceBoard,
+  StinkCloud,
+  Stopwatch,
+  Toothbrush,
+  ToothpasteTube,
+} from "./lib/props";
+import {
+  AARHUS,
+  AARHUS_EASEL,
+  AARHUS_W,
+  AD,
+  AD_FRAMES,
+  AD_W,
+  AarhusLab,
+  AdAgency,
+  BATH,
+  BATH_W,
+  BODY,
+  BODY_W,
+  BathroomClose,
+  BodyHighway,
+  CAVE,
+  CAVE_FRAME,
+  CAVE_W,
+  FEET,
+  FLAT,
+  FLAT_W,
+  MOUTH,
+  MOUTH_W,
+  MUSEUM_FRAMES,
+  MUSEUM_W,
+  MicroscopeStudy,
+  MouthWorld,
+  Museum,
+  NightFlat,
+  STUDY,
+  STUDY_FRAME,
+  STUDY_LENS,
+  STUDY_W,
+  SOCIAL,
+  SOCIAL_W,
+  SocialSpaces,
+  TaforaltCave,
+} from "./lib/sets";
+import { ArchivePhoto, Txt } from "./lib/ui";
+import { CamKey, SafeShot } from "./lib/view";
+
+const INK = PAL.ink;
+
+const Card: React.FC<{
+  readonly x: number;
+  readonly y: number;
+  readonly name: string;
+  readonly role: string;
+  readonly color: string;
+  readonly w?: number;
+  readonly h?: number;
+  readonly children: React.ReactNode;
+}> = ({ x, y, name, role, color, w = 210, h = 410, children }) => (
+  <g>
+    <rect x={x - w / 2} y={y - h + 65} width={w} height={h} rx={22} fill={color} stroke={INK} strokeWidth={2.2} />
+    {children}
+    <text x={x} y={y + 8} textAnchor="middle" fontFamily={TITLE_FONT} fontSize={23} fill={INK} stroke="none">
+      {name}
+    </text>
+    <text x={x} y={y + 38} textAnchor="middle" fontFamily={HAND_FONT} fontSize={19} fill={INK} stroke="none">
+      {role}
+    </text>
+  </g>
+);
+
+const BGG = "linear-gradient(135deg, #e9f1ff 0%, #fff7dc 50%, #f9e1ea 100%)";
+const Sheet: React.FC<{ readonly children: React.ReactNode }> = ({ children }) => (
+  <AbsoluteFill style={{ background: BGG }}>
+    <svg viewBox="0 0 1920 1080" width={1920} height={1080}>
+      <g stroke={INK} strokeWidth={2.2} strokeLinecap="round" strokeLinejoin="round" fill="none">
+        {children}
+      </g>
+    </svg>
+  </AbsoluteFill>
+);
+
+const FramedArchive: React.FC<{
+  readonly rect: { readonly x: number; readonly y: number; readonly w: number; readonly h: number };
+  readonly src: string;
+  readonly credit: string;
+}> = ({ rect, src, credit }) => (
+  <g>
+    <foreignObject x={rect.x} y={rect.y} width={rect.w} height={rect.h}>
+      <ArchivePhoto src={src} p={0.5} fit="cover" />
+    </foreignObject>
+    <Txt x={rect.x + rect.w / 2} y={rect.y + rect.h + 26} t={credit} size={20} color={PAL.navy} />
+  </g>
+);
+
+// ------------------------------------------------------------------ 1. NB-Cast
+export const CastSheet: React.FC = () => {
+  const frame = useCurrentFrame();
+  const now = frame / 30;
+  return (
+    <Sheet>
+      <Txt x={960} y={56} t="STORY 15 · NEVER BRUSH TEETH · CAST & MICROBES" size={40} color={PAL.navy} />
+
+      {/* Top row: human leads + historical figures + host */}
+      <Card x={130} y={485} name="OWEN" role="lead · mint shirt" color="#dff5ec" w={195} h={410}>
+        <Owen x={130} y={440} scale={0.95} expression="happy" teeth="clean" />
+      </Card>
+      <Card x={340} y={485} name="NINA" role="coworker / friend" color="#fde4de" w={195} h={410}>
+        <Nina x={340} y={440} scale={0.95} expression="neutral" rightArm={45} />
+      </Card>
+      <Card x={550} y={485} name="HOPKINS" role="1920s ad man" color="#fff1d6" w={195} h={410}>
+        <Hopkins x={550} y={440} scale={0.92} expression="smug" />
+      </Card>
+      <Card x={760} y={485} name="HARALD LÖE" role="1965 Aarhus lab" color="#e3f0fa" w={195} h={410}>
+        <Loe x={760} y={440} scale={0.95} expression="neutral" />
+      </Card>
+      <Card x={970} y={485} name="LEEUWENHOEK" role="1683 · Delft" color="#ece8d8" w={195} h={410}>
+        <Leeuwenhoek x={970} y={440} scale={0.95} expression="happy" />
+      </Card>
+      <Card x={1180} y={485} name="TRUMP" role="host (HOST_S 0.5)" color="#e5f4ea" w={195} h={410}>
+        <Host x={1180} y={440} scale={0.55} pose="rest" mood="happy" />
+      </Card>
+      <Card x={1390} y={485} name="HUNTER MAN" role="Stone Age" color="#f5e7d8" w={195} h={410}>
+        <HunterGatherer variant="man" x={1390} y={440} scale={0.95} />
+      </Card>
+      <Card x={1600} y={485} name="HUNTER WOMAN" role="Stone Age" color="#f5e7d8" w={195} h={410}>
+        <HunterGatherer variant="woman" x={1600} y={440} scale={0.95} />
+      </Card>
+      <Card x={1805} y={485} name="LAB MOUSE" role="Dominy 2019" color="#eef6ff" w={180} h={410}>
+        <Mouse x={1805} y={400} s={1.0} happy />
+      </Card>
+
+      {/* Bottom row: dental students + bacteria cast + white cell */}
+      <Card x={125} y={995} name="STUDENT 1" role="volunteer" color="#fff4db" w={185} h={390}>
+        <Student n={0} x={125} y={950} scale={0.85} />
+      </Card>
+      <Card x={320} y={995} name="STUDENT 2" role="volunteer" color="#e3f2e8" w={185} h={390}>
+        <Student n={1} x={320} y={950} scale={0.85} />
+      </Card>
+      <Card x={515} y={995} name="STUDENT 3" role="volunteer" color="#e6f0fb" w={185} h={390}>
+        <Student n={2} x={515} y={950} scale={0.85} />
+      </Card>
+
+      <Card x={715} y={995} name="COCCI" role="pioneer" color="#e4f2fc" w={175} h={390}>
+        <Cocci x={715} y={810} s={1.35} now={now} />
+      </Card>
+      <Card x={900} y={995} name="S. MUTANS" role="acid maker" color="#ffeedb" w={175} h={390}>
+        <Mutans x={890} y={810} s={1.2} now={now} />
+      </Card>
+      <Card x={1085} y={995} name="FILAMENT" role="long thread" color="#e5f6ea" w={175} h={390}>
+        <Filament x={1085} y={820} s={1.35} now={now} />
+      </Card>
+      <Card x={1270} y={995} name="SPIROCHETE" role="corkscrew" color="#f0e7fc" w={175} h={390}>
+        <Spirochete x={1265} y={815} s={1.25} now={now} />
+      </Card>
+      <Card x={1455} y={995} name="P. GINGIVALIS" role="keystone villain" color="#f5e3ed" w={175} h={390}>
+        <Gingivalis x={1455} y={815} s={1.35} now={now} />
+      </Card>
+      <Card x={1640} y={995} name="ANAEROBE" role="tongue stink" color="#edf3e4" w={175} h={390}>
+        <Anaerobe x={1640} y={830} s={1.25} now={now} />
+      </Card>
+      <Card x={1820} y={995} name="WHITE CELL" role="immune shield" color="#eaf4ff" w={165} h={390}>
+        <WhiteCell x={1815} y={815} s={1.25} now={now} />
+      </Card>
+    </Sheet>
+  );
+};
+
+// ------------------------------------------------------------------ 2. NB-Close
+const MOUTH_STAGES: readonly { readonly label: string; readonly teeth?: TeethStage; readonly closedSmile?: boolean; readonly expr?: "tired" | "smug" | "worried" | "embarrassed" | "wince" }[] = [
+  { label: "clean", teeth: "clean" },
+  { label: "dull", teeth: "dull" },
+  { label: "tartar", teeth: "tartar" },
+  { label: "redgums", teeth: "redgums" },
+  { label: "gaps", teeth: "gaps" },
+  { label: "closedSmile", closedSmile: true, expr: "embarrassed" },
+  { label: "wince", expr: "wince" },
+  { label: "tired", expr: "tired" },
+];
+
+export const CloseSheet: React.FC = () => (
+  <Sheet>
+    <Txt x={960} y={58} t="OWEN CLOSE-UP · HANDS WITH FINGERS · NECK · TEETH STATES" size={38} color={PAL.navy} />
+
+    {/* Full-height Owen showing fingers + neck + collar */}
+    <Owen x={290} y={1020} scale={2.3} expression="smug" leftArm={35} rightArm={65} teeth="clean" />
+    <Txt x={290} y={1060} t="STANDING · NECK + FINGERS" size={26} color={PAL.navy} />
+
+    {/* handOverMouth pose */}
+    <Owen x={740} y={1020} scale={2.15} expression="embarrassed" handOverMouth leftArm={25} />
+    <Txt x={740} y={1060} t="POSE: handOverMouth" size={26} color={PAL.navy} />
+
+    {/* 8 mouth & expression close-up boxes */}
+    {MOUTH_STAGES.map((m, i) => {
+      const col = i % 4;
+      const row = Math.floor(i / 4);
+      const cx = 1120 + col * 215;
+      const cy = 430 + row * 450;
+      return (
+        <g key={m.label}>
+          <rect x={cx - 95} y={cy - 310} width={190} height={360} rx={20} fill={PAL.paper} stroke={INK} strokeWidth={2.2} />
+          <svg x={cx - 90} y={cy - 305} width={180} height={295} viewBox="-90 -395 180 240" overflow="hidden">
+            <Owen x={0} y={0} scale={1.15} teeth={m.teeth} closedSmile={m.closedSmile} expression={m.expr ?? "neutral"} />
+          </svg>
+          <Txt x={cx} y={cy + 30} t={m.label} size={24} color={PAL.navy} />
+        </g>
+      );
+    })}
+  </Sheet>
+);
+
+// ------------------------------------------------------------------ 3. NB-Sets (10 sets, 10 frames each)
+type View = { readonly name: string; readonly w: number; readonly cam: CamKey; readonly draw: (now: number) => React.ReactNode };
+const VIEWS: readonly View[] = [
+  {
+    name: "1 NIGHT FLAT · 11:30 PM",
+    w: FLAT_W,
+    cam: [0, 1, 2900, 540],
+    draw: () => (
+      <NightFlat>
+        <Owen x={FLAT.sink - 260} y={FEET} scale={CAST_S} expression="tired" rightArm={45} />
+        <Toothbrush x={FLAT.cup} y={FEET - 438} s={0.95} rot={-70} />
+        <ToothpasteTube x={FLAT.cup + 130} y={FEET - 356} s={0.8} />
+        <Host x={FLAT.hall + 280} y={FEET} scale={HOST_S} pose="rest" mood="happy" />
+      </NightFlat>
+    ),
+  },
+  {
+    name: "2 MOUTH WORLD · biofilm & acid",
+    w: MOUTH_W,
+    cam: [0, 1, 1850, 540],
+    draw: (now) => (
+      <MouthWorld pellicle={0.8} biofilm={0.8} acid={0.6} tartar={0.5} inflame={0.4} pocket={0.3} bone={0.2} now={now}>
+        <Cocci x={MOUTH.tooth2 - 110} y={470} s={1.1} now={now} />
+        <Mutans x={MOUTH.tooth2 + 95} y={440} s={1.15} now={now} />
+        <Gingivalis x={MOUTH.trench} y={660} s={1.2} now={now} />
+        <WhiteCell x={MOUTH.trench - 190} y={650} s={1.1} now={now} />
+        <PhGauge x={1120} y={320} value={4.8} s={0.95} />
+        <DayCounter x={2520} y={160} day={14} sub="acid zone" />
+        <Host x={2120} y={FEET} scale={HOST_S} pose="rest" mood="surprised" />
+      </MouthWorld>
+    ),
+  },
+  {
+    name: "3 AD AGENCY 1920s · Hopkins & Pepsodent",
+    w: AD_W,
+    cam: [0, 1, 2400, 540],
+    draw: () => (
+      <AdAgency>
+        <FramedArchive rect={AD_FRAMES.wall1} src={ARCHIVE.pebeco1909.src} credit={ARCHIVE.pebeco1909.credit} />
+        <FramedArchive rect={AD_FRAMES.billboard} src={ARCHIVE.pepsodent1929_08.src} credit={ARCHIVE.pepsodent1929_08.credit} />
+        <Hopkins x={AD.desk + 380} y={FEET} scale={CAST_S} expression="smug" leftArm={50} />
+        <Owen x={2180} y={FEET} scale={CAST_S} facing={-1} expression="worried" />
+        <Host x={AD.billboard - 590} y={FEET} scale={HOST_S} pose="free" rightArm={115} pointer="point" />
+      </AdAgency>
+    ),
+  },
+  {
+    name: "4 MICROSCOPE STUDY 1683 · Leeuwenhoek",
+    w: STUDY_W,
+    cam: [0, 1, 2100, 540],
+    draw: (now) => (
+      <MicroscopeStudy>
+        <FramedArchive rect={STUDY_FRAME} src={ARCHIVE.mutansGram.src} credit={ARCHIVE.mutansGram.credit} />
+        <Leeuwenhoek x={STUDY.desk + 260} y={FEET} scale={CAST_S} facing={-1} />
+        <Microscope1683 x={STUDY.scope} y={FEET - 344} s={1.0} />
+        <Swarm x={STUDY_LENS.x} y={STUDY_LENS.y} w={420} h={420} n={10} seed={7} now={now} s={0.85} />
+        <Host x={2320} y={FEET} scale={HOST_S} pose="rest" mood="happy" />
+      </MicroscopeStudy>
+    ),
+  },
+  {
+    name: "5 SOCIAL SPACES · polite distance",
+    w: SOCIAL_W,
+    cam: [0, 1, 2700, 540],
+    draw: (now) => (
+      <SocialSpaces>
+        <Owen x={SOCIAL.table - 240} y={FEET} scale={CAST_S} expression="embarrassed" closedSmile handOverMouth />
+        <Nina x={SOCIAL.table + 280} y={FEET} scale={CAST_S} facing={-1} expression="worried" rightArm={55} />
+        <Bubble x={SOCIAL.table - 240} y={480} r={240} now={now} />
+        <GumPack x={SOCIAL.table + 120} y={FEET - 294} s={1.0} />
+        <Host x={SOCIAL.table + 540} y={FEET} scale={HOST_S} pose="rest" mood="thinking" />
+      </SocialSpaces>
+    ),
+  },
+  {
+    name: "6 AARHUS LAB 1965 · Löe & volunteers",
+    w: AARHUS_W,
+    cam: [0, 1, 3450, 540],
+    draw: () => (
+      <AarhusLab>
+        <FramedArchive rect={AARHUS_EASEL} src={ARCHIVE.gingivitisScaling.src} credit={ARCHIVE.gingivitisScaling.credit} />
+        <Loe x={2950} y={FEET} scale={CAST_S} expression="neutral" rightArm={55} />
+        <Student n={0} x={2560} y={FEET} scale={CAST_S} facing={-1} />
+        <ModernMicroscope x={AARHUS.bench} y={FEET - 292} s={1.1} />
+        <Host x={3750} y={FEET} scale={HOST_S} pose="rest" mood="happy" />
+      </AarhusLab>
+    ),
+  },
+  {
+    name: "7 BODY HIGHWAY · 37 cm² wound to brain",
+    w: BODY_W,
+    cam: [0, 1, 3900, 540],
+    draw: (now) => (
+      <BodyHighway plaque={0.8} bbbOpen={0.4}>
+        <CreditCard x={3380} y={340} s={1.0} />
+        <Dot x={3120} y={340} s={1.1} />
+        <Gingivalis x={3920} y={380} s={1.1} now={now} />
+        <Mouse x={4500} y={FEET} s={1.4} happy />
+        <BrainSide x={BODY.brain + 120} y={450} s={0.75} dmn={0.7} sg={0.8} />
+        <Host x={3560} y={FEET} scale={HOST_S} pose="free" rightArm={120} pointer="point" />
+      </BodyHighway>
+    ),
+  },
+  {
+    name: "8 MUSEUM OF EVIDENCE · 8 archive frames",
+    w: MUSEUM_W,
+    cam: [0, 1, 1380, 540],
+    draw: () => (
+      <Museum>
+        <FramedArchive rect={MUSEUM_FRAMES[0]} src={ARCHIVE.sixToothbrushes.src} credit={ARCHIVE.sixToothbrushes.credit} />
+        <FramedArchive rect={MUSEUM_FRAMES[1]} src={ARCHIVE.duchenne1862.src} credit={ARCHIVE.duchenne1862.credit} />
+        <Owen x={960} y={FEET} scale={CAST_S} expression="shock" />
+        <Person n={0} x={1760} y={FEET} scale={CAST_S} facing={-1} />
+        <Host x={1350} y={FEET} scale={HOST_S} pose="rest" mood="happy" />
+      </Museum>
+    ),
+  },
+  {
+    name: "9 TAFORALT CAVE · 15,000 years ago",
+    w: CAVE_W,
+    cam: [0, 1, 2400, 540],
+    draw: () => (
+      <TaforaltCave>
+        <FramedArchive rect={CAVE_FRAME} src={ARCHIVE.taforaltCave.src} credit={ARCHIVE.taforaltCave.credit} />
+        <HunterGatherer variant="man" x={1950} y={FEET} scale={CAST_S} />
+        <HunterGatherer variant="woman" x={2380} y={FEET} scale={CAST_S} facing={-1} />
+        <Skull x={CAVE.shelf - 80} y={490} s={1.0} />
+        <Acorn x={CAVE.rock - 40} y={FEET - 90} s={0.9} />
+        <PineNut x={CAVE.rock + 40} y={FEET - 90} s={0.9} />
+        <Host x={2860} y={FEET} scale={HOST_S} pose="rest" mood="happy" />
+      </TaforaltCave>
+    ),
+  },
+  {
+    name: "10 BATHROOM CLOSE · three mistakes",
+    w: BATH_W,
+    cam: [0, 1, 1400, 540],
+    draw: () => (
+      <BathroomClose>
+        <Owen x={BATH.mirror - 220} y={FEET} scale={CAST_S} expression="happy" teeth="clean" />
+        <Toothbrush x={BATH.counter - 60} y={FEET - 350} s={1.1} wet paste />
+        <ToothpasteTube x={BATH.counter + 200} y={FEET - 358} s={1.0} />
+        <Mirror x={BATH.sink + 240} y={FEET - 430} s={0.85} />
+        <Host x={BATH.mirror + 260} y={FEET} scale={HOST_S} pose="rest" mood="happy" />
+      </BathroomClose>
+    ),
+  },
+];
+
+export const SetsSheet: React.FC = () => {
+  const frame = useCurrentFrame();
+  const v = VIEWS[Math.min(VIEWS.length - 1, Math.floor(frame / 10))];
+  const now = frame / 30;
+  return (
+    <AbsoluteFill style={{ background: "#fff" }}>
+      <svg viewBox="0 0 1920 1080" width={1920} height={1080}>
+        <SafeShot now={0} keys={[v.cam]} worldW={v.w}>
+          {v.draw(now)}
+        </SafeShot>
+        <rect x={20} y={1018} width={v.name.length * 18 + 44} height={48} rx={12} fill={PAL.paper} stroke={INK} strokeWidth={2} />
+        <Txt x={42} y={1052} t={v.name} size={28} anchor="start" color={PAL.navy} />
+      </svg>
+    </AbsoluteFill>
+  );
+};
+
+// ------------------------------------------------------------------ 4. NB-Props
+const PropCell: React.FC<{ readonly col: number; readonly row: number; readonly label: string; readonly children: React.ReactNode }> = ({
+  col,
+  row,
+  label,
+  children,
+}) => {
+  const x = 140 + col * 270;
+  const y = 210 + row * 235;
+  return (
+    <g>
+      <rect x={x - 115} y={y - 115} width={230} height={210} rx={16} fill={PAL.paper} stroke={INK} strokeWidth={2} />
+      {children}
+      <Txt x={x} y={y + 82} t={label} size={20} color={PAL.navy} />
+    </g>
+  );
+};
+
+export const PropsSheet: React.FC = () => {
+  const frame = useCurrentFrame();
+  const now = frame / 30;
+  return (
+    <Sheet>
+      <Txt x={960} y={54} t="STORY 15 · PROPS LOOK SHEET" size={38} color={PAL.navy} />
+
+      {/* Row 0 */}
+      <PropCell col={0} row={0} label="Toothbrush (dry/wet)">
+        <Toothbrush x={140} y={180} s={0.85} />
+        <Toothbrush x={140} y={230} s={0.85} wet paste />
+      </PropCell>
+      <PropCell col={1} row={0} label="ToothpasteTube">
+        <ToothpasteTube x={410} y={205} s={0.95} />
+      </PropCell>
+      <PropCell col={2} row={0} label="Mint + GumPack">
+        <Mint x={630} y={205} s={0.9} />
+        <GumPack x={720} y={210} s={0.9} />
+      </PropCell>
+      <PropCell col={3} row={0} label="Apple (pink smear)">
+        <Apple x={950} y={205} s={1.1} pinkSmear />
+      </PropCell>
+      <PropCell col={4} row={0} label="Mirror">
+        <Mirror x={1220} y={215} s={0.75} />
+      </PropCell>
+      <PropCell col={5} row={0} label="Stopwatch">
+        <Stopwatch x={1490} y={205} s={0.68} now={now} />
+      </PropCell>
+      <PropCell col={6} row={0} label="PhGauge">
+        <PhGauge x={1760} y={220} value={4.9} s={0.55} />
+      </PropCell>
+
+      {/* Row 1 */}
+      <PropCell col={0} row={1} label="DayCounter">
+        <DayCounter x={140} y={440} day={21} sub="Aarhus" />
+      </PropCell>
+      <PropCell col={1} row={1} label="CreditCard (37 cm²)">
+        <CreditCard x={410} y={440} s={0.68} />
+      </PropCell>
+      <PropCell col={2} row={1} label="Dot (0.3 cm²)">
+        <Dot x={680} y={435} s={1.1} />
+      </PropCell>
+      <PropCell col={3} row={1} label="Scaler">
+        <Scaler x={950} y={445} s={0.7} rot={25} />
+      </PropCell>
+      <PropCell col={4} row={1} label="Probe (mm)">
+        <Probe x={1220} y={430} s={0.5} mm={4} />
+      </PropCell>
+      <PropCell col={5} row={1} label="SnowIceBoard">
+        <SnowIceBoard x={1490} y={440} s={0.42} />
+      </PropCell>
+      <PropCell col={6} row={1} label="StinkCloud">
+        <StinkCloud x={1760} y={445} s={0.95} now={now} />
+      </PropCell>
+
+      {/* Row 2 */}
+      <PropCell col={0} row={2} label="Egg + Cabbage">
+        <EggIcon x={95} y={665} s={0.78} />
+        <CabbageIcon x={185} y={665} s={0.78} />
+      </PropCell>
+      <PropCell col={1} row={2} label="Acorn + PineNut">
+        <Acorn x={370} y={675} s={0.95} />
+        <PineNut x={450} y={675} s={1.05} />
+      </PropCell>
+      <PropCell col={2} row={2} label="Skull (worn teeth)">
+        <Skull x={680} y={670} s={1.15} />
+      </PropCell>
+      <PropCell col={3} row={2} label="Microscope1683">
+        <Microscope1683 x={950} y={675} s={0.95} />
+      </PropCell>
+      <PropCell col={4} row={2} label="ModernMicroscope">
+        <ModernMicroscope x={1220} y={715} s={0.78} />
+      </PropCell>
+      <PropCell col={5} row={2} label="Billboard">
+        <Billboard x={1490} y={670} w={175} h={115} title="AD" />
+      </PropCell>
+      <PropCell col={6} row={2} label="BloodVessel">
+        <BloodVessel x={1760} y={670} w={180} s={0.85} />
+      </PropCell>
+
+      {/* Row 3 */}
+      <PropCell col={0} row={3} label="HeartIcon">
+        <HeartIcon x={140} y={910} s={1.15} />
+      </PropCell>
+      <PropCell col={1} row={3} label="BrainSide">
+        <BrainSide x={410} y={905} s={0.28} dmn={0.8} sg={0.8} />
+      </PropCell>
+      <PropCell col={2} row={3} label="Bubble (distance)">
+        <Bubble x={680} y={915} r={54} label="BUBBLE" now={now} />
+      </PropCell>
+    </Sheet>
+  );
+};
+
+const Root: React.FC = () => (
+  <>
+    <Composition id="NB-Cast" component={CastSheet} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="NB-Close" component={CloseSheet} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="NB-Sets" component={SetsSheet} durationInFrames={VIEWS.length * 10} fps={30} width={1920} height={1080} />
+    <Composition id="NB-Props" component={PropsSheet} durationInFrames={30} fps={30} width={1920} height={1080} />
+  </>
+);
+registerRoot(Root);

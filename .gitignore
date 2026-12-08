@@ -91,3 +91,8 @@ DevKathaHQ/extension/flow_target.json
 
 # Traced character reference art (SVG/JSON next to the user's PNGs) — image media, not read by code
 **/Stories/**/Character/
+
+# used Flow prompt batches, loop status files, large terrain height maps (rebuilt by QuillAndKingdom/tools/crop_dem.py)
+prompts-*-done.txt
+*.status
+QuillAndKingdom/public/maps/*.bin

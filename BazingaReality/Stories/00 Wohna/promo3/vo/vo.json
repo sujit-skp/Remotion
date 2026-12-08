@@ -1,0 +1,346 @@
+{
+ "engine": "azure",
+ "text": "[warm encouragement] Vienna in December? Magical.\n[wry humor] Still no room? Not so magical.\n\n[warm encouragement] Let's get you somewhere that feels like home.\n\n[excited] Your December room shortlist just dropped.\n\n[confident] Five furnished rooms, ready for a new chapter.\n[playful] Different spaces, different budgets. Which one's yours?\n\n[confident] Choose your dates, request to book, and secure your room online.\n\n[warm encouragement] With verified listings and payment protection built in.\n\n[confident] Don't miss your December move. Find your place on Wohna.",
+ "words": [
+  {
+   "word": "Vienna",
+   "start": 0.031,
+   "end": 0.656
+  },
+  {
+   "word": "in",
+   "start": 0.697,
+   "end": 0.863
+  },
+  {
+   "word": "December?",
+   "start": 0.864,
+   "end": 1.7389999999999999
+  },
+  {
+   "word": "Magical.",
+   "start": 2.072,
+   "end": 2.904
+  },
+  {
+   "word": "Still",
+   "start": 3.276,
+   "end": 3.651
+  },
+  {
+   "word": "no",
+   "start": 3.651,
+   "end": 3.776
+  },
+  {
+   "word": "room?",
+   "start": 3.776,
+   "end": 4.692
+  },
+  {
+   "word": "Not",
+   "start": 4.776,
+   "end": 5.067
+  },
+  {
+   "word": "so",
+   "start": 5.068,
+   "end": 5.276
+  },
+  {
+   "word": "magical.",
+   "start": 5.276,
+   "end": 6.024
+  },
+  {
+   "word": "Let's",
+   "start": 6.833,
+   "end": 7.041
+  },
+  {
+   "word": "get",
+   "start": 7.042,
+   "end": 7.167
+  },
+  {
+   "word": "you",
+   "start": 7.167,
+   "end": 7.333
+  },
+  {
+   "word": "somewhere",
+   "start": 7.333,
+   "end": 7.708
+  },
+  {
+   "word": "that",
+   "start": 7.708,
+   "end": 7.8740000000000006
+  },
+  {
+   "word": "feels",
+   "start": 7.875,
+   "end": 8.166
+  },
+  {
+   "word": "like",
+   "start": 8.167,
+   "end": 8.375
+  },
+  {
+   "word": "home.",
+   "start": 8.375,
+   "end": 8.833
+  },
+  {
+   "word": "Your",
+   "start": 9.433,
+   "end": 9.618
+  },
+  {
+   "word": "December",
+   "start": 9.618,
+   "end": 9.914
+  },
+  {
+   "word": "room",
+   "start": 9.915,
+   "end": 10.1
+  },
+  {
+   "word": "shortlist",
+   "start": 10.1,
+   "end": 10.581
+  },
+  {
+   "word": "just",
+   "start": 10.581,
+   "end": 10.84
+  },
+  {
+   "word": "dropped.",
+   "start": 10.841,
+   "end": 11.248
+  },
+  {
+   "word": "Five",
+   "start": 12.202,
+   "end": 12.562
+  },
+  {
+   "word": "furnished",
+   "start": 12.562,
+   "end": 13.042
+  },
+  {
+   "word": "rooms,",
+   "start": 13.042,
+   "end": 13.522
+  },
+  {
+   "word": "ready",
+   "start": 13.602,
+   "end": 13.921000000000001
+  },
+  {
+   "word": "for",
+   "start": 13.921,
+   "end": 14.081999999999999
+  },
+  {
+   "word": "a",
+   "start": 14.082,
+   "end": 14.122
+  },
+  {
+   "word": "new",
+   "start": 14.122,
+   "end": 14.402
+  },
+  {
+   "word": "chapter.",
+   "start": 14.402,
+   "end": 15.081999999999999
+  },
+  {
+   "word": "Different",
+   "start": 15.557,
+   "end": 15.903
+  },
+  {
+   "word": "spaces,",
+   "start": 15.903,
+   "end": 16.518
+  },
+  {
+   "word": "different",
+   "start": 16.595,
+   "end": 16.941
+  },
+  {
+   "word": "budgets.",
+   "start": 16.941,
+   "end": 17.517
+  },
+  {
+   "word": "Which",
+   "start": 17.71,
+   "end": 17.941000000000003
+  },
+  {
+   "word": "one's",
+   "start": 17.941,
+   "end": 18.131999999999998
+  },
+  {
+   "word": "yours?",
+   "start": 18.133,
+   "end": 18.555999999999997
+  },
+  {
+   "word": "Choose",
+   "start": 19.47,
+   "end": 19.709999999999997
+  },
+  {
+   "word": "your",
+   "start": 19.71,
+   "end": 19.87
+  },
+  {
+   "word": "dates,",
+   "start": 19.87,
+   "end": 20.43
+  },
+  {
+   "word": "request",
+   "start": 20.51,
+   "end": 20.990000000000002
+  },
+  {
+   "word": "to",
+   "start": 20.99,
+   "end": 21.11
+  },
+  {
+   "word": "book,",
+   "start": 21.11,
+   "end": 21.71
+  },
+  {
+   "word": "and",
+   "start": 21.71,
+   "end": 21.87
+  },
+  {
+   "word": "secure",
+   "start": 21.87,
+   "end": 22.23
+  },
+  {
+   "word": "your",
+   "start": 22.23,
+   "end": 22.39
+  },
+  {
+   "word": "room",
+   "start": 22.39,
+   "end": 22.67
+  },
+  {
+   "word": "online.",
+   "start": 22.67,
+   "end": 23.149
+  },
+  {
+   "word": "With",
+   "start": 23.741,
+   "end": 23.948999999999998
+  },
+  {
+   "word": "verified",
+   "start": 23.949,
+   "end": 24.490000000000002
+  },
+  {
+   "word": "listings",
+   "start": 24.491,
+   "end": 24.948999999999998
+  },
+  {
+   "word": "and",
+   "start": 24.949,
+   "end": 25.157
+  },
+  {
+   "word": "payment",
+   "start": 25.157,
+   "end": 25.448
+  },
+  {
+   "word": "protection",
+   "start": 25.449,
+   "end": 25.949
+  },
+  {
+   "word": "built",
+   "start": 25.949,
+   "end": 26.197000000000003
+  },
+  {
+   "word": "in.",
+   "start": 26.198,
+   "end": 26.574
+  },
+  {
+   "word": "Don't",
+   "start": 27.443,
+   "end": 27.683
+  },
+  {
+   "word": "miss",
+   "start": 27.683,
+   "end": 27.923
+  },
+  {
+   "word": "your",
+   "start": 27.923,
+   "end": 28.043
+  },
+  {
+   "word": "December",
+   "start": 28.043,
+   "end": 28.442999999999998
+  },
+  {
+   "word": "move.",
+   "start": 28.443,
+   "end": 28.963
+  },
+  {
+   "word": "Find",
+   "start": 28.963,
+   "end": 29.442
+  },
+  {
+   "word": "your",
+   "start": 29.442,
+   "end": 29.602
+  },
+  {
+   "word": "place",
+   "start": 29.602,
+   "end": 29.843
+  },
+  {
+   "word": "on",
+   "start": 29.843,
+   "end": 29.962
+  },
+  {
+   "word": "Wohna.",
+   "start": 29.962,
+   "end": 30.482
+  }
+ ]
+}

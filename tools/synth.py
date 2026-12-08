@@ -598,6 +598,28 @@ def s_sneeze(L):
     return reverb(pan(np.tanh(1.4 * out), 0), 0.6, 0.12)
 
 
+def s_giggle(L):
+    """Tiny cartoon giggle 'hee-hee-hee' (a bug/fly/mouse laughing): short high 'ee' bursts, wobbling and falling."""
+    L = L or 2.6
+    out = np.zeros(int(L * SR))
+    pos, k = 0.02, 0
+    while pos < L - 0.18:
+        sec = 0.075 + 0.03 * rng.random()
+        f0 = (880 - 140 * pos / L) * (1 + 0.06 * rng.standard_normal())
+        tt = t(sec)
+        f = f0 * (1.08 - 0.16 * tt / sec) * (1 + 0.025 * np.sin(2 * np.pi * 22 * tt))
+        ph = 2 * np.pi * np.cumsum(f) / SR
+        src = sum(np.sin(h * ph) / h for h in range(1, 10))
+        v = moving_band(src, [2900], 0.6) + 0.6 * moving_band(src, [1100], 0.7)
+        v = v / (np.abs(v).max() + 1e-9) + 0.25 * moving_band(shaped_noise(sec, 0.3), [5200], 1.0)
+        burst = v * np.sin(np.pi * tt / sec) ** 0.6 * (0.75 + 0.25 * rng.random())
+        i = int(pos * SR)
+        out[i : i + len(burst)] += burst[: len(out) - i]
+        k += 1
+        pos += sec + (0.045 if k % 4 else 0.16) + 0.02 * rng.random()   # little breath every 4th 'hee'
+    return reverb(pan(np.tanh(1.3 * out), 0), 0.4, 0.1)
+
+
 def s_siren(L):
     """Alarm siren wailing up and down."""
     L = L or 2.4
@@ -1652,6 +1674,7 @@ SOUNDS = {
     "fire": (s_fire, "03-impacts-tension", -30.0, "fire catching: whoomph + crackle (length)"),
     "snore": (s_snore, "02-reactions-comedy", -32.0, "cartoon snore, repeats (length)"),
     "sneeze": (s_sneeze, "02-reactions-comedy", -24.0, "cartoon sneeze: ah... ah... choo!"),
+    "giggle": (s_giggle, "02-reactions-comedy", -24.0, "tiny cartoon giggle hee-hee-hee (bug/fly/mouse) (length)"),
     "roar": (s_roar, "08-nature-animals", -26.0, "big cartoon roar (length)"),
     "siren": (s_siren, "03-impacts-tension", -32.0, "alarm siren wail (length)"),
     "flies": (s_flies, "08-nature-animals", -36.0, "buzzing flies circling (length)"),

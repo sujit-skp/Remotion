@@ -1,0 +1,616 @@
+// Story 15 · ACT 8 "What almost everyone gets wrong" (ACT7_END → "…months or years earlier.").
+// BATHROOM CLOSE, Owen demonstrates all 3 habits + alarm-clock warning:
+//  1. Spit, don't rinse: rinsing washes foam/medicine away (cross) vs glowing fluoride trace repairing enamel (tick);
+//     NHS guidance Src chip + "SPIT, DON'T RINSE" Stamp.
+//  2. Coffee, juice, or soda → acid softens enamel; immediate scrubbing wears it down → Stopwatch/clock 60 min +
+//     ADA Src chip ("Brush before breakfast or wait ~1 hour").
+//  3. Aim for the border, not the billboard: 45° angle diagram at the gumline where P. gingivalis hides, gentle small
+//     movements (no sawing); floss between teeth + Moon icon (saliva drops at night); tongue 10 seconds.
+//  4. Never use pain as your alarm clock: alarm clock crossed out + pocket distress flare ("months or years earlier").
+import React from "react";
+import { SfxCue } from "../ExtremeWealth/lib/sfx";
+import { Panel } from "./lib/beats";
+import { Chip, win } from "./lib/bits";
+import { ActCard, Stamp, cue, mid } from "./lib/cards";
+import { CAST_S, HOST_S, O, Owen, PAL } from "./lib/cast";
+import { HostLive } from "./lib/host";
+import { Mark, Src, ToolCard, clamp01, ease } from "./lib/kit";
+import { Anaerobe, Gingivalis } from "./lib/microbes";
+import { Stopwatch, Toothbrush, ToothpasteTube } from "./lib/props";
+import { layered } from "./lib/qa";
+import { mkScene } from "./lib/scene";
+import { BATH, BATH_W, BathroomClose, FEET } from "./lib/sets";
+import { MatchFill } from "./lib/transitions";
+import { HandCaption, Txt } from "./lib/ui";
+import { CamKey, SafeShot, walk } from "./lib/view";
+import { at } from "./lib/words";
+import { ACT7_END } from "./act7";
+
+export const ACT8_START = ACT7_END;
+const A0 = ACT8_START;
+
+const T = {
+  madeIt: at("If you made it this far", A0),
+  twoMinWork: at("two minutes work", A0),
+
+  first: at("First, spit, don't rinse", A0),
+  swishFoam: at("swish away the foam", A0),
+  thinTrace: at("thin trace on your enamel", A0),
+  washMed: at("wash the medicine", A0),
+  ukGuidance: at("Dental guidance in the UK", A0),
+  leaveRest: at("leave the rest", A0),
+
+  second: at("Second, don't brush", A0),
+  coffeeJuice: at("coffee, juice or soda", A0),
+  acidSoftens: at("Acid softens", A0),
+  wearsDown: at("wears it down", A0),
+  beforeBkfst: at("before breakfast", A0),
+  waitHour: at("wait about an hour", A0),
+
+  third: at("Third, aim for the border", A0),
+  shinyFronts: at("shiny fronts", A0),
+  atGumline: at("at the gumline", A0),
+  gapsBetween: at("gaps between teeth", A0),
+  deg45: at("forty-five degrees", A0),
+  gentleMove: at("small, gentle movements", A0),
+  cleanBetween: at("Clean between your teeth", A0),
+  salivaStops: at("saliva almost stops", A0),
+  tongue10: at("tongue ten seconds", A0),
+  badBreath: at("sources of bad breath", A0),
+
+  neverPain: at("never use pain", A0),
+  alarmClock: at("alarm clock", A0),
+  pocketsDeepen: at("Pockets deepen quietly", A0),
+  sendsJolt: at("sends a jolt", A0),
+  distressFlare: at("distress flare", A0),
+  monthsYears: at("months or years earlier", A0),
+};
+
+export const ACT8_END = mid("months or years earlier.", "So let's go back", A0);
+const TRANS_DUR = 0.65;
+
+/** Coffee cup, orange juice glass, and soda can on the bathroom counter for Mistake 2. */
+const AcidDrinks0: React.FC<{ readonly x: number; readonly y: number; readonly p: number }> = ({ x, y, p }) => {
+  if (p <= 0.01) return null;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${0.8 + 0.2 * clamp01(p)})`} opacity={clamp01(p * 1.4)} {...O} strokeWidth={2.2}>
+      {/* coffee cup */}
+      <g transform="translate(-110 0)">
+        <path d="M -26 -54 L 26 -54 L 20 0 L -20 0 Z" fill={PAL.paper} />
+        <path d="M -22 -48 L 22 -48 L 20 -36 L -20 -36 Z" fill="#5e3a1e" stroke="none" />
+        <path d="M 24 -42 Q 40 -42 40 -26 Q 40 -10 21 -10" fill="none" strokeWidth={4} />
+        <Txt x={0} y={28} t="COFFEE" size={20} color={PAL.navy} />
+      </g>
+      {/* orange juice glass */}
+      <g transform="translate(0 0)">
+        <path d="M -22 -64 L 22 -64 L 18 0 L -18 0 Z" fill="#fff6e0" />
+        <path d="M -19 -50 L 19 -50 L 16 -4 L -16 -4 Z" fill="#ff9f1c" stroke="none" />
+        <Txt x={0} y={28} t="JUICE" size={20} color={PAL.navy} />
+      </g>
+      {/* soda can */}
+      <g transform="translate(110 0)">
+        <rect x={-22} y={-68} width={44} height={68} rx={8} fill={PAL.coral} />
+        <rect x={-22} y={-44} width={44} height={20} fill={PAL.paper} />
+        <Txt x={0} y={-28} t="SODA" size={16} color={PAL.coral} />
+        <Txt x={0} y={28} t="SODA" size={20} color={PAL.navy} />
+      </g>
+    </g>
+  );
+};
+const AcidDrinks = layered("props", AcidDrinks0);
+
+const BATH_KEYS: readonly CamKey[] = [
+  [A0, 1.0, 1380, 520],
+  [T.first, 1.04, 1380, 515],
+  [T.thinTrace, 1.06, 1460, 510],
+  [T.second, 1.02, 1620, 520],
+  [T.acidSoftens, 1.05, 1660, 515],
+  [T.third, 1.02, 1360, 520],
+  [T.deg45, 1.08, 1360, 510],
+  [T.cleanBetween, 1.04, 1400, 515],
+  [T.neverPain, 1.04, 1320, 520],
+  [T.distressFlare, 1.08, 1340, 510],
+];
+
+const Bath8View: React.FC<{ readonly now: number }> = ({ now }) => {
+  const owenWalk = walk(now, T.second - 0.3, T.coffeeJuice, 1020, 1180);
+  const owenBack = walk(now, T.third - 0.3, T.shinyFronts, 1180, 1000);
+  const owenX =
+    now < T.second - 0.3
+      ? 1020
+      : now < T.third - 0.3
+        ? owenWalk.x
+        : owenBack.x;
+  const owenWalkPhase =
+    now < T.second - 0.3
+      ? undefined
+      : now < T.third - 0.3
+        ? owenWalk.walkPhase
+        : owenBack.walkPhase;
+
+  const hostWalk = walk(now, T.second - 0.3, T.coffeeJuice, 660, 1520);
+  const hostBack = walk(now, T.third - 0.3, T.shinyFronts, 1520, 680);
+  const hostX =
+    now < T.second - 0.3
+      ? 660
+      : now < T.third - 0.3
+        ? hostWalk.x
+        : hostBack.x;
+
+  const brushMotion = now >= T.first && now < T.neverPain ? Math.sin(now * 6) * 14 : 0;
+  const drinksWin = win(now, T.second, T.third - 0.2, 0.25, 0.25);
+
+  return (
+    <SafeShot now={now} keys={BATH_KEYS} worldW={BATH_W}>
+      <BathroomClose>
+        {/* Cup & toothpaste on counter */}
+        <Toothbrush x={BATH.cup} y={FEET - 438} s={0.95} rot={-72} />
+        <ToothpasteTube x={BATH.counter + 210} y={FEET - 348} s={0.85} label="FLUORIDE" />
+
+        {/* Coffee, juice, soda on counter during Mistake 2 */}
+        <AcidDrinks x={BATH.counter} y={FEET - 324} p={drinksWin} />
+
+        <Owen
+          x={owenX}
+          y={FEET}
+          scale={CAST_S}
+          walkPhase={owenWalkPhase}
+          facing={1}
+          expression={now >= T.sendsJolt ? "wince" : "happy"}
+          teeth="clean"
+          rightArm={now >= T.first && now < T.neverPain ? 88 + brushMotion : 28}
+          leftArm={24}
+          rightItem={now < T.neverPain ? <Toothbrush x={0} y={-8} s={0.95} rot={-18} wet paste /> : undefined}
+        />
+
+        <HostLive
+          now={now}
+          x={hostX}
+          y={FEET}
+          scale={HOST_S}
+          pose="free"
+          leftArm={24}
+          rightArm={115}
+          pointer="point"
+          facing={now >= T.second && now < T.third - 0.2 ? 1 : 1}
+          mood={now >= T.neverPain ? "worried" : now >= T.deg45 ? "happy" : "thinking"}
+        />
+      </BathroomClose>
+    </SafeShot>
+  );
+};
+
+/** Mistake 1 diagram: Rinsing washes fluoride away vs Spitting leaves glowing fluoride trace on enamel. */
+const SpitDiagram0: React.FC<{ readonly now: number; readonly p: number }> = ({ now, p }) => {
+  if (p <= 0.01) return null;
+  const leaveGlow = ease(now, T.thinTrace, T.ukGuidance);
+  const rinseWash = ease(now, T.washMed, T.ukGuidance);
+  return (
+    <Panel
+      x={1100}
+      y={115}
+      w={730}
+      h={440}
+      p={p}
+      title="FLUORIDE ON ENAMEL"
+      vx={0}
+      vy={0}
+      vw={730}
+      vh={370}
+      color="#f3faf9"
+    >
+      {/* Left: Rinse away (X) */}
+      <g transform="translate(185 185)" {...O}>
+        <rect x={-145} y={-145} width={290} height={290} rx={18} fill="#fdeeee" strokeWidth={2.2} />
+        <path d="M -52 55 L -60 -20 Q -58 -68 0 -68 Q 58 -68 60 -20 L 52 55 Z" fill="#ffffff" strokeWidth={2.4} />
+        {/* weak spot */}
+        <circle cx={14} cy={-26} r={10} fill="#e6b85c" stroke="none" />
+        {/* water splash washing medicine down drain */}
+        <path
+          d={`M -75 ${-45 + rinseWash * 45} Q 0 ${-15 + rinseWash * 45} 75 ${-45 + rinseWash * 45}`}
+          fill="none"
+          stroke="#4ea8de"
+          strokeWidth={8}
+        />
+        <Mark x={110} y={-110} kind="cross" r={26} />
+        <Txt x={0} y={92} t="RINSE = WASHED AWAY" size={24} color={PAL.coral} />
+        <Txt x={0} y={124} t="down the drain" size={22} color={PAL.navy} />
+      </g>
+
+      {/* Right: Spit only (tick) */}
+      <g transform="translate(545 185)" {...O}>
+        <rect x={-145} y={-145} width={290} height={290} rx={18} fill="#e8f7f3" strokeWidth={2.2} />
+        {/* glowing fluoride trace aura */}
+        <path
+          d="M -58 58 L -68 -24 Q -66 -76 0 -76 Q 66 -76 68 -24 L 58 58 Z"
+          fill="#4cc9f0"
+          opacity={0.35 + 0.35 * leaveGlow}
+          stroke="none"
+        />
+        <path d="M -52 55 L -60 -20 Q -58 -68 0 -68 Q 58 -68 60 -20 L 52 55 Z" fill="#ffffff" strokeWidth={2.4} />
+        {/* fluoride shield border */}
+        <path
+          d="M -56 50 L -63 -20 Q -61 -71 0 -71 Q 61 -71 63 -20 L 56 50"
+          fill="none"
+          stroke="#00b4d8"
+          strokeWidth={8 * Math.max(0.3, leaveGlow)}
+        />
+        <Mark x={110} y={-110} kind="tick" r={26} />
+        <Txt x={0} y={92} t="SPIT = THIN TRACE STAYS" size={24} color={PAL.blue} />
+        <Txt x={0} y={124} t="repairs weak spots" size={22} color={PAL.teal} />
+      </g>
+    </Panel>
+  );
+};
+const SpitDiagram = layered("overlay", SpitDiagram0);
+
+/** Mistake 2 diagram: Acid softens enamel surface + scrubbing wears it down vs waiting ~60 min. */
+const AcidDiagram0: React.FC<{ readonly now: number; readonly p: number }> = ({ now, p }) => {
+  if (p <= 0.01) return null;
+  const wear = ease(now, T.wearsDown - 0.3, T.beforeBkfst);
+  const wait = ease(now, T.waitHour - 0.3, T.third);
+  return (
+    <Panel
+      x={1100}
+      y={110}
+      w={730}
+      h={380}
+      p={p}
+      title="ACID-SOFTENED ENAMEL"
+      vx={0}
+      vy={0}
+      vw={730}
+      vh={310}
+      color="#fff8ee"
+    >
+      {/* Enamel cross-section */}
+      <g transform="translate(215 155)" {...O}>
+        <rect x={-165} y={-20} width={330} height={110} rx={12} fill="#f5dc8a" />
+        {/* softened top enamel layer with wear dip */}
+        <path
+          d={`M -165 -20 L -60 -20 Q 0 ${-20 + 26 * wear} 60 -20 L 165 -20 L 165 28 L -165 28 Z`}
+          fill="#ffffff"
+        />
+        <path
+          d={`M -165 -20 L -60 -20 Q 0 ${-20 + 26 * wear} 60 -20 L 165 -20`}
+          fill="none"
+          stroke={PAL.coral}
+          strokeWidth={5}
+        />
+        {/* toothbrush bristles scrubbing */}
+        <g transform={`translate(${Math.sin(now * 10) * 28} -44)`}>
+          <Toothbrush x={0} y={0} s={0.78} />
+        </g>
+        <Mark x={135} y={-85} kind="cross" r={24} />
+        <Txt x={0} y={125} t="SCRUB RIGHT AWAY = WEAR" size={24} color={PAL.coral} />
+      </g>
+
+      {/* 60-min clock / wait option */}
+      <g transform="translate(555 145)">
+        <Stopwatch x={0} y={-10} s={0.95} now={now} running={wait > 0.1} label="WAIT ~60 MIN" />
+        {wait > 0.1 && <Mark x={85} y={-80} kind="tick" r={24} />}
+      </g>
+    </Panel>
+  );
+};
+const AcidDiagram = layered("overlay", AcidDiagram0);
+
+/** Mistake 3 diagram: 45° angle at the gum-tooth border (P. gingivalis hiding) + floss + moon + tongue. */
+const Border45Diagram0: React.FC<{ readonly now: number; readonly p: number }> = ({ now, p }) => {
+  if (p <= 0.01) return null;
+  const show45 = ease(now, T.deg45 - 0.2, T.gentleMove);
+  const wiggle = now >= T.deg45 && now < T.cleanBetween ? Math.sin(now * 10) * 6 : 0;
+  const showFloss = win(now, T.cleanBetween - 0.2, T.tongue10 - 0.1, 0.25, 0.25);
+  const showMoon = win(now, T.salivaStops - 0.3, T.tongue10 - 0.1, 0.25, 0.25);
+  const showTongue = win(now, T.tongue10 - 0.2, T.neverPain - 0.1, 0.25, 0.25);
+
+  return (
+    <Panel
+      x={1080}
+      y={115}
+      w={760}
+      h={455}
+      p={p}
+      title={showTongue > 0.1 ? "TONGUE · 10 SECONDS" : showFloss > 0.1 ? "FLOSS BEFORE BED" : "AIM FOR THE BORDER (45°)"}
+      vx={0}
+      vy={0}
+      vw={760}
+      vh={385}
+      color="#eef7f6"
+    >
+      {showTongue <= 0.1 ? (
+        <g>
+          {/* Gum + Tooth cutaway */}
+          <g transform="translate(275 215)" {...O}>
+            <path d="M -85 75 L -95 -65 Q -95 -115 0 -115 Q 95 -115 95 -65 L 85 75 Z" fill="#ffffff" strokeWidth={2.6} />
+            <path d="M -180 42 Q -95 16 -85 45 Q 0 65 85 45 Q 95 16 180 42 L 180 140 L -180 140 Z" fill="#f29aa7" strokeWidth={2.6} />
+            {/* Shiny billboard front crossed if before 45 deg */}
+            {now < T.atGumline + 0.5 && (
+              <g>
+                <Txt x={0} y={-40} t="FRONT" size={26} color={PAL.navy} />
+                <Mark x={64} y={-52} kind="cross" r={20} />
+              </g>
+            )}
+            {/* Gingivalis hiding at the gumline border */}
+            <Gingivalis x={-85} y={32} s={0.58} now={now} />
+            {/* 45° angle guide + gentle vibrating toothbrush */}
+            {show45 > 0.01 && (
+              <g opacity={show45}>
+                {/* 45 degree arc */}
+                <path d="M -210 38 L -85 38" stroke={PAL.blue} strokeWidth={3} strokeDasharray="6 5" />
+                <path d="M -145 38 A 60 60 0 0 1 -128 -4" fill="none" stroke={PAL.coral} strokeWidth={4} />
+                <Txt x={-168} y={-14} t="45°" size={34} color={PAL.coral} />
+                <g transform={`translate(${-130 + wiggle} ${-16 + wiggle * 0.5}) rotate(45)`}>
+                  <Toothbrush x={0} y={0} s={0.9} paste />
+                </g>
+                <Txt x={30} y={108} t="GENTLE · NOT SAWING" size={26} color={PAL.blue} />
+              </g>
+            )}
+          </g>
+
+          {/* Right side: Floss + Moon (saliva stops at night) */}
+          {showFloss > 0.01 && (
+            <g opacity={showFloss} transform="translate(590 190)" {...O}>
+              <rect x={-120} y={-130} width={240} height={260} rx={18} fill={PAL.paper} strokeWidth={2.4} />
+              {/* two teeth + floss thread */}
+              <rect x={-58} y={-68} width={44} height={82} rx={10} fill="#ffffff" />
+              <rect x={14} y={-68} width={44} height={82} rx={10} fill="#ffffff" />
+              <path
+                d={`M 0 -92 L 0 ${26 + Math.sin(now * 6) * 8}`}
+                stroke={PAL.teal}
+                strokeWidth={5}
+                strokeLinecap="round"
+              />
+              <Txt x={0} y={50} t="FLOSS 1×/DAY" size={24} color={PAL.teal} />
+              {showMoon > 0.01 && (
+                <g opacity={showMoon} transform="translate(0 92)">
+                  <circle cx={-56} cy={0} r={18} fill={PAL.mustard} />
+                  <circle cx={-48} cy={-4} r={14} fill={PAL.paper} stroke="none" />
+                  <Txt x={20} y={8} t="SALIVA STOPS" size={20} color={PAL.navy} />
+                </g>
+              )}
+            </g>
+          )}
+        </g>
+      ) : (
+        /* Tongue 10 seconds clean-sweep view */
+        <g transform="translate(380 205)" {...O}>
+          <path d="M -210 60 Q -200 -80 0 -80 Q 200 -80 210 60 Q 0 110 -210 60 Z" fill="#e97e91" strokeWidth={2.8} />
+          <path d="M 0 -55 L 0 55" stroke="#c4566c" strokeWidth={5} />
+          <Anaerobe x={-80} y={-10} s={0.85} now={now} stink={1 - ease(now, T.tongue10, T.badBreath)} />
+          <Anaerobe x={80} y={-10} s={0.85} now={now + 0.4} facing={-1} stink={1 - ease(now, T.tongue10, T.badBreath)} />
+          <g transform={`translate(${Math.sin(now * 7) * 55} -48)`}>
+            <Toothbrush x={0} y={0} s={0.95} />
+          </g>
+          <Txt x={0} y={135} t="BRUSH BACK OF TONGUE · 10 SEC" size={28} color={PAL.navy} />
+        </g>
+      )}
+    </Panel>
+  );
+};
+const Border45Diagram = layered("overlay", Border45Diagram0);
+
+/** Alarm clock crossed out + pocket distress flare diagram. */
+const AlarmFlarePanel0: React.FC<{ readonly now: number; readonly p: number }> = ({ now, p }) => {
+  if (p <= 0.01) return null;
+  const flare = ease(now, T.distressFlare - 0.2, T.monthsYears);
+  const pulse = 0.8 + 0.2 * Math.sin(now * 10);
+  return (
+    <Panel
+      x={1090}
+      y={120}
+      w={740}
+      h={430}
+      p={p}
+      title="PAIN IS NOT AN ALARM CLOCK"
+      vx={0}
+      vy={0}
+      vw={740}
+      vh={360}
+      color="#fff2f0"
+    >
+      {/* Left: Alarm clock crossed out */}
+      <g transform="translate(190 175)" {...O}>
+        <circle cx={0} cy={0} r={74} fill={PAL.paper} strokeWidth={3} />
+        <circle cx={-48} cy={-64} r={20} fill={PAL.coral} />
+        <circle cx={48} cy={-64} r={20} fill={PAL.coral} />
+        <path d="M 0 0 L 0 -42 M 0 0 L 30 18" stroke={PAL.navy} strokeWidth={5} />
+        <Mark x={62} y={-60} kind="cross" r={28} />
+        <Txt x={0} y={118} t="SILENT UNTIL LATE" size={26} color={PAL.navy} />
+      </g>
+
+      {/* Right: Deep pocket distress flare */}
+      <g transform="translate(530 185)" {...O}>
+        <path d="M -52 75 L -62 -25 Q -60 -78 0 -78 Q 60 -78 62 -25 L 52 75 Z" fill="#ffffff" strokeWidth={2.5} />
+        <path d="M -125 40 Q -62 35 -54 78 L 54 78 Q 62 35 125 40 L 125 110 L -125 110 Z" fill="#d94643" strokeWidth={2.5} />
+        {/* electric jolt / distress flare shooting up */}
+        <g opacity={Math.max(0.25, flare)}>
+          <path
+            d="M 0 55 L -16 12 L 14 -12 L -14 -45 L 12 -98"
+            fill="none"
+            stroke="#ff5400"
+            strokeWidth={7 * pulse}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+          <circle cx={12} cy={-105} r={20 * pulse} fill="#ffbd00" stroke="#ff5400" strokeWidth={4} />
+        </g>
+        <Txt x={0} y={142} t="DISTRESS FLARE" size={28} color={PAL.coral} />
+      </g>
+    </Panel>
+  );
+};
+const AlarmFlarePanel = layered("overlay", AlarmFlarePanel0);
+
+const Bath8Overlay: React.FC<{ readonly now: number }> = ({ now }) => {
+  const spitWin = win(now, T.first, T.second - 0.2, 0.25, 0.25);
+  const acidWin = win(now, T.second, T.third - 0.2, 0.25, 0.25);
+  const borderWin = win(now, T.third, T.neverPain - 0.2, 0.25, 0.25);
+  const flareWin = win(now, T.neverPain, ACT8_END + 0.5, 0.25, 0.25);
+
+  return (
+    <g>
+      <ActCard
+        now={now}
+        at={A0 + 0.15}
+        out={T.first - 0.2}
+        n="ACT 8"
+        title="WHAT ALMOST EVERYONE GETS WRONG"
+        color={PAL.teal}
+      />
+
+      {/* Mistake 1 */}
+      <ToolCard x={440} y={135} n={1} t="SPIT, DON'T RINSE" p={spitWin} />
+      <SpitDiagram now={now} p={spitWin} />
+      <Src
+        x={1460}
+        y={605}
+        t="NHS guidance (UK)"
+        p={win(now, T.ukGuidance, T.second - 0.2, 0.25, 0.25)}
+        size={34}
+      />
+      <Stamp
+        now={now}
+        at={T.leaveRest - 0.4}
+        x={1460}
+        y={720}
+        t="LEAVE THE REST"
+        c={PAL.blue}
+        rot={-3}
+        out={T.second - 0.15}
+        size={46}
+      />
+
+      {/* Mistake 2 */}
+      <ToolCard x={450} y={135} n={2} t="WAIT ~1 HOUR AFTER ACID" p={acidWin} />
+      <AcidDiagram now={now} p={acidWin} />
+      <Src
+        x={440}
+        y={255}
+        t="ADA guidance"
+        p={win(now, T.waitHour - 0.2, T.third - 0.2, 0.25, 0.25)}
+        size={34}
+      />
+      <Chip
+        x={1465}
+        y={540}
+        t="BEFORE BREAKFAST OR WAIT 60 MIN"
+        p={win(now, T.beforeBkfst, T.third - 0.2, 0.25, 0.25)}
+        size={34}
+        fill="#e5f7f3"
+        tick
+      />
+
+      {/* Mistake 3 */}
+      <ToolCard x={440} y={135} n={3} t="AIM FOR THE BORDER" p={borderWin} />
+      <Border45Diagram now={now} p={borderWin} />
+      <Chip
+        x={1460}
+        y={625}
+        t="GAPS BETWEEN TEETH · BEDTIME FLOSS"
+        p={win(now, T.gapsBetween, T.tongue10 - 0.2, 0.25, 0.25)}
+        size={34}
+        fill="#fff1c9"
+      />
+      <Chip
+        x={1460}
+        y={625}
+        t="10 SEC TONGUE = LESS BAD BREATH"
+        p={win(now, T.tongue10, T.neverPain - 0.2, 0.25, 0.25)}
+        size={34}
+        fill="#e5f7f3"
+        tick
+      />
+
+      {/* Never use pain as your alarm clock */}
+      <AlarmFlarePanel now={now} p={flareWin} />
+      <Chip
+        x={440}
+        y={155}
+        t="ENAMEL HAS NO NERVES"
+        p={win(now, T.neverPain + 1.5, T.distressFlare - 0.1, 0.25, 0.25)}
+        size={36}
+        fill="#fde2e4"
+      />
+      <HandCaption
+        now={now}
+        text="started months or years earlier"
+        start={T.distressFlare}
+        end={T.monthsYears + 0.5}
+        hide={ACT8_END}
+        x={1460}
+        y={635}
+        size={44}
+      />
+    </g>
+  );
+};
+
+const viewBath8 = (now: number) => (
+  <g>
+    <Bath8View now={now} />
+    <Bath8Overlay now={now} />
+  </g>
+);
+
+const Act8Body: React.FC<{ readonly now: number }> = ({ now }) => {
+  if (now < A0 + TRANS_DUR) {
+    return (
+      <MatchFill
+        now={now}
+        start={A0}
+        dur={TRANS_DUR}
+        x={960}
+        y={540}
+        color="#d6ecea"
+        mode="reveal"
+        to={viewBath8(now)}
+      />
+    );
+  }
+  if (now >= ACT8_END - TRANS_DUR) {
+    return (
+      <MatchFill
+        now={now}
+        start={ACT8_END - TRANS_DUR}
+        dur={TRANS_DUR}
+        x={960}
+        y={540}
+        color="#c4d0ed"
+        mode="fill"
+        from={viewBath8(now)}
+      />
+    );
+  }
+  return viewBath8(now);
+};
+
+export const ACT8_SCENES = [mkScene("Act8", ACT8_START, ACT8_END, Act8Body)];
+
+export const ACT8_SFX: SfxCue[] = [
+  cue(T.madeIt, "pop"),
+  cue(T.first, "swipe"),
+  cue(T.swishFoam, "splash"),
+  cue(T.thinTrace, "heavenly-shimmer"),
+  cue(T.washMed, "power-down"),
+  cue(T.ukGuidance, "pop-small"),
+  cue(T.leaveRest - 0.4, "ding"),
+  cue(T.second, "swipe"),
+  cue(T.coffeeJuice, "clink"),
+  cue(T.acidSoftens, "drip"),
+  cue(T.wearsDown, "marker"),
+  cue(T.beforeBkfst, "pop-small"),
+  cue(T.waitHour, "clock-tick"),
+  cue(T.third, "swipe"),
+  cue(T.atGumline, "pop-small"),
+  cue(T.deg45, "ding"),
+  cue(T.gentleMove, "sparkle-twinkle"),
+  cue(T.cleanBetween, "click"),
+  cue(T.salivaStops, "whoosh-soft"),
+  cue(T.tongue10, "clock-tick"),
+  cue(T.neverPain, "slam", 0.65),
+  cue(T.pocketsDeepen, "pop-small"),
+  cue(T.sendsJolt, "neuron-zap"),
+  cue(T.distressFlare, "notification"),
+  cue(ACT8_END - 0.5, "whoosh"),
+];

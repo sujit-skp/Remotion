@@ -1,0 +1,28 @@
+WOHNA / YOUR DECEMBER CHAPTER STARTS HERE
+30-second vertical campaign • December 2026
+
+Production notes
+The earlier promo2 project is a landscape homepage film. This independently registered Remotion composition is a 1080 × 1920 social cut at 30 fps. Use Wohna-December.mp4 for playback and Wohna-December.srt for optional captions. The images, mixed audio and site captures needed to render are in assets. From the story directory, run node december/render.mjs with the shared Remotion dependencies and Chrome installed.
+
+Room selection
+On 26 November 2026, all six public booking panels accepted a 1 December 2026–28 February 2027 rental period and quoted a first month's rent. Two supplied links opened with later move-in preferences. Checking a December stay established the campaign price. The five featured rooms give five neighborhoods. Hilschergasse R3 #357 (€599) is the alternate in District 12. listings.json records the supplied URLs, photo sources, standard prices, overrides and blocked dates as retrieved. Availability is subject to the provider approving a request.
+
+Room 01  Untere R2 #80                District 02  €550 Dec / €689 typical
+Room 02  Bennogasse R5 #155           District 08  €550 Dec / €699 typical
+Room 03  Hilschergasse R2 #218        District 12  €550 Dec / €649 typical
+Room 04  Laxenburgerstrasse Z2        District 10  €599 per month
+Room 05  Bäuerlegasse R3 #112         District 20  €599 per month
+
+Art and audio
+The five listing visuals come from Wohna's published gallery images. Desktop, mobile listing and calendar captures show Bäuerlegasse. The request-sent state comes from the genuine example screenshot in promo2/Wohna script.docx. It illustrates the approval process. No booking was submitted.
+
+The built-in image generator created the two lifestyle stills. Camera moves are animated in Remotion. The project’s existing electronic instrumental underlies a new Azure en-US-Andrew:DragonHDLatestNeural voice performance, edited phrase by phrase against the storyboard. audio.py rebuilds the mix and timed captions from the narration and the existing promo2 music stem.
+
+Lifestyle prompts
+assets/winter.png
+Vertical editorial photograph inside a modest Vienna student apartment in early December. Blue hour, snow-dusted Gründerzeit rooftops outside an ordinary sash window, steaming cobalt enamel coffee mug on wood sill, exercise book, knitted scarf. Warm amber lamp tone against cool blue sky. Realistic attainable home, intimate film still, no text. Portrait 9:16.
+
+assets/dinner.png
+Vertical editorial film still, candid young adult flatmates laughing while passing pasta at a small dinner table in a modest shared Viennese apartment. A suitcase just inside the door. Warm window lights, cozy winter clothes and ordinary mismatched crockery, authentic student housing, documentary camera, portrait 9:16, no text.
+
+

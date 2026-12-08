@@ -1,0 +1,922 @@
+// Story 15 · ACT 4 "Week 3 to Month 3 · The 1965 experiment" (ACT3_END → "…everything to do with your brain.").
+//  A  AARHUS LAB 1965: Harald Löe NameTag (no ARCHIVE portrait) + 1965 paper LabCard + Src chip + 12 volunteers
+//     (Students) → microscope screen (cocci → filaments → spirochetes marching in) + 4 ARCHIVE micrographs
+//     (dentalPlaqueGramStain, mutansGram, fusobacteriumPolymorphumGram, spirochetesGramStain) in frame →
+//     Day 1→21 chart highlight → "ALL TWELVE" Stamp.
+//  B  SOCIAL SPACES (dinner table): Week 3 gums swell red; Owen bites into Apple → copper taste + pink smear close-up.
+//  C  MOUTH WORLD: gums inflame 0→1 + WhiteCells rush in → hopeful "healthy within about a week" + gingivitis
+//     before/after ARCHIVE frame → "you ignore the alarm" → periodontal pocket deepens 0→1 (Probe 1–3 mm → 6 mm) +
+//     bacteria move below gumline + Gingivalis appears + periodontitis ARCHIVE frame → immune cells pull bone back
+//     (bone 0→0.5) + bone-loss X-ray ARCHIVE frame → dentin cavity + dentalCaries ARCHIVE frame → ice water electric
+//     needle jolt + Owen wince panel + chewing left side.
+//  D  BATHROOM CLOSE: Month 3 Owen at the mirror (redgums + yellow-brown crust) → BrainSide bridge into Act 5.
+import React from "react";
+import { SfxCue } from "../ExtremeWealth/lib/sfx";
+import { ARCHIVE } from "./archive";
+import { Chain, Panel } from "./lib/beats";
+import { Chip, NameTagPop, win } from "./lib/bits";
+import { ActCard, Stamp, cue, mid } from "./lib/cards";
+import { CAST_S, HOST_S, Loe, O, Owen, PAL, Student } from "./lib/cast";
+import { HostLive } from "./lib/host";
+import { BrainSide, Src, clamp01, ease, lerp } from "./lib/kit";
+import { Cocci, Filament, Gingivalis, Spirochete, WhiteCell } from "./lib/microbes";
+import { Apple, DayCounter, ModernMicroscope, Probe } from "./lib/props";
+import { L, layered } from "./lib/qa";
+import { mkScene } from "./lib/scene";
+import {
+  AARHUS,
+  AARHUS_W,
+  AarhusLab,
+  BATH,
+  BATH_W,
+  BathroomClose,
+  FEET,
+  Glow,
+  MOUTH_W,
+  MouthWorld,
+  SOCIAL_W,
+  SocialSpaces,
+} from "./lib/sets";
+import { ArchivePhoto, EraBadge, HandCaption, LabCard, Txt } from "./lib/ui";
+import { CamKey, SafeShot, screenPos, walk } from "./lib/view";
+import { at } from "./lib/words";
+import { ACT3_END } from "./act3";
+
+export const ACT4_START = ACT3_END;
+const A0 = ACT4_START;
+
+const T = {
+  loe: at("Harald Lur-eh", A0),
+  aarhus: at("Aarhus, Denmark", A0),
+  paper1965: at("published a paper", A0),
+  expTitle: at("Experimental Gingivitis", A0),
+  twelve: at("twelve healthy volunteers", A0),
+  stopHygiene: at("Stop all oral hygiene", A0),
+  noBrush: at("No brushing", A0),
+  nothing: at("Nothing", A0),
+  microscope: at("under a microscope", A0),
+  abandoned: at("abandoned city", A0),
+  firstDays: at("first days", A0),
+  roundHarm: at("round, harmless", A0),
+  threadLike: at("long thread-like", A0),
+  weekLater: at("After about a week", A0),
+  spirochetes: at("called spirochetes", A0),
+  tenTo21: at("ten to twenty-one days", A0),
+  gingivitis: at("had gingivitis", A0),
+  badGenes: at("bad genes", A0),
+  allTwelve: at("All twelve", A0),
+
+  week3: at("around Week 3", A0),
+  palePink: at("pale pink and firm", A0),
+  swell: at("Now they swell", A0),
+  redPurple: at("shiny and red", A0),
+  biteApple: at("bite into an apple", A0),
+  copper: at("taste copper", A0),
+  pinkSmear: at("pink smear", A0),
+
+  brushedHard: at("brushed too hard", A0),
+  opposite: at("is the opposite", A0),
+  battle: at("sign of a battle", A0),
+  invasion: at("as an invasion", A0),
+  widens: at("widens the tiny blood", A0),
+  whiteCells: at("white blood cells", A0),
+  tears: at("tears the tissue", A0),
+  hopeful: at("hopeful part", A0),
+  cleaningAgain: at("cleaning their teeth", A0),
+  healthyWeek: at("healthy within about a week", A0),
+  reversible: at("it is reversible", A0),
+  ignoreAlarm: at("ignore the alarm", A0),
+  nextMonths: at("next months", A0),
+  sealGivesWay: at("starts to give way", A0),
+  oneToThree: at("one to three millimeters", A0),
+  deepens: at("it deepens", A0),
+  pocket: at("periodontal pocket", A0),
+  belowGumline: at("below the gumline", A0),
+  periodontitis: at("between gingivitis and periodontitis", A0),
+  destroys: at("that destroys", A0),
+  strangePart: at("strange part", A0),
+  jawbone: at("chew away your jawbone", A0),
+  ownImmune: at("own immune system", A0),
+  scorchedEarth: at("scorched earth", A0),
+  enzymes: at("release enzymes", A0),
+  boneCells: at("bone-dissolving cells", A0),
+  pullsBone: at("pulls the bone back", A0),
+  dismantling: at("dismantling the sockets", A0),
+  acidSpots: at("acid spots from Week 1", A0),
+  cavities: at("real cavities", A0),
+  dentin: at("is dentin", A0),
+  tubes: at("microscopic tubes", A0),
+  nerve: at("toward the nerve", A0),
+  stopsSilent: at("stops being silent", A0),
+  icedWater: at("iced water", A0),
+  needle: at("electric needle", A0),
+  backMolar: at("back molar", A0),
+  sweetAche: at("Something sweet", A0),
+  leftSide: at("only on the left side", A0),
+
+  month3: at("Around Month 3", A0),
+  mirror: at("look in the mirror", A0),
+  puffyGums: at("Dark puffy gum", A0),
+  yellowCrust: at("yellow-brown crust", A0),
+  nothingBacteria: at("nothing to do with bacteria", A0),
+  yourBrain: at("with your brain", A0),
+};
+
+const CUT_APPLE = mid("All twelve.", "Here is what that looks like", A0);
+const CUT_MOUTH4 = mid("on the fruit.", "Most people think", A0);
+const CUT_MIRROR = mid("only on the left side.", "Around Month 3", A0);
+export const ACT4_END = mid("everything to do with your brain.", "We like to think", A0);
+
+/** Framed archive photo in set space with wood border, slow zoom, and small credit underneath. */
+const FramedArchive0: React.FC<{
+  readonly rect: { readonly x: number; readonly y: number; readonly w: number; readonly h: number };
+  readonly src: string;
+  readonly credit: string;
+  readonly p: number;
+}> = ({ rect, src, credit, p }) => (
+  <g>
+    <rect x={rect.x - 10} y={rect.y - 10} width={rect.w + 20} height={rect.h + 20} rx={10} fill={PAL.woodDark} {...O} />
+    <rect x={rect.x - 4} y={rect.y - 4} width={rect.w + 8} height={rect.h + 8} rx={6} fill={PAL.paper} {...O} />
+    <foreignObject x={rect.x} y={rect.y} width={rect.w} height={rect.h}>
+      <ArchivePhoto src={src} p={clamp01(p)} fit="cover" />
+    </foreignObject>
+    <rect x={rect.x} y={rect.y} width={rect.w} height={rect.h} fill="none" {...O} strokeWidth={2.4} />
+    <Txt x={rect.x + rect.w / 2} y={rect.y + rect.h + 28} t={credit} size={22} color={PAL.navy} />
+  </g>
+);
+const FramedArchive = layered("props", FramedArchive0);
+
+// ================================================================= A · AARHUS LAB 1965 (A0 → CUT_APPLE)
+const AARHUS_KEYS: readonly CamKey[] = [
+  [A0, 1.0, 1060, 520],
+  [T.aarhus, 1.05, 1140, 520],
+  [T.paper1965, 1.0, 1900, 520],
+  [T.twelve, 1.04, 1900, 520],
+  [T.microscope, 1.0, 2080, 520],
+  [T.firstDays, 1.06, 2080, 515],
+  [T.threadLike, 1.08, 2080, 515],
+  [T.spirochetes, 1.04, 2080, 515],
+  [T.tenTo21, 1.04, 3360, 515],
+  [T.allTwelve, 1.08, 3420, 515],
+];
+
+const AarhusView: React.FC<{ readonly now: number }> = ({ now }) => {
+  const loeWalk = walk(now, T.paper1965 - 0.2, T.microscope - 0.5, 1280, 2140);
+  const hostIn = ease(now, T.paper1965 - 0.2, T.paper1965 + 0.3);
+  const hostWalk = walk(now, T.tenTo21 - 0.4, T.tenTo21 + 0.7, 2860, 2980);
+  const hostX = now < T.tenTo21 - 0.4 ? 2860 : hostWalk.x;
+
+  // Microscope screen succession (cartoon microbes marching in)
+  const screenOn = ease(now, T.microscope - 0.3, T.microscope + 0.3) * (1 - ease(now, T.tenTo21, T.tenTo21 + 0.4));
+  const cocciP = ease(now, T.firstDays - 0.2, T.roundHarm + 0.5);
+  const threadP = ease(now, T.threadLike - 0.2, T.threadLike + 0.8);
+  const spiroP = ease(now, T.spirochetes - 0.4, T.spirochetes + 0.8);
+
+  // 4 ARCHIVE micrographs in frame (left of Loe at x=1620..2000) during microscope succession
+  const microItem =
+    now >= T.microscope && now < T.firstDays
+      ? ARCHIVE.dentalPlaqueGramStain
+      : now >= T.firstDays && now < T.threadLike
+        ? ARCHIVE.mutansGram
+        : now >= T.threadLike && now < T.spirochetes - 0.5
+          ? ARCHIVE.fusobacteriumPolymorphumGram
+          : now >= T.spirochetes - 0.5 && now < T.tenTo21
+            ? ARCHIVE.spirochetesGramStain
+            : null;
+  const microP =
+    now < T.firstDays
+      ? (now - T.microscope) / Math.max(1, T.firstDays - T.microscope)
+      : now < T.threadLike
+        ? (now - T.firstDays) / Math.max(1, T.threadLike - T.firstDays)
+        : now < T.spirochetes - 0.5
+          ? (now - T.threadLike) / Math.max(1, T.spirochetes - 0.5 - T.threadLike)
+          : (now - (T.spirochetes - 0.5)) / Math.max(1, T.tenTo21 - (T.spirochetes - 0.5));
+
+  // Day 10..21 chart highlight progress
+  const chartProg = ease(now, T.tenTo21, T.gingivitis + 0.8);
+
+  return (
+    <SafeShot now={now} keys={AARHUS_KEYS} worldW={AARHUS_W}>
+      <AarhusLab>
+        <ModernMicroscope x={2310} y={FEET - 290} s={1.15} />
+
+        {/* Framed ARCHIVE micrographs on left lightbox frame */}
+        {microItem && (
+          <FramedArchive
+            rect={{ x: 1620, y: 145, w: 380, h: 265 }}
+            src={microItem.src}
+            credit={microItem.credit}
+            p={microP}
+          />
+        )}
+
+        {/* Microscope Screen showing cocci -> filaments -> spirochetes marching in */}
+        {screenOn > 0.01 && (
+          <L kind="props">
+            <g opacity={screenOn}>
+              <rect x={2420} y={130} width={460} height={310} rx={18} fill="#2a3247" {...O} strokeWidth={3} />
+              <rect x={2436} y={146} width={428} height={278} rx={10} fill="#f2e6eb" {...O} />
+              <defs>
+                <clipPath id="aarhus-scope-clip">
+                  <rect x={2436} y={146} width={428} height={278} rx={10} />
+                </clipPath>
+              </defs>
+              <g clipPath="url(#aarhus-scope-clip)">
+                {/* gumline shelf inside microscope view */}
+                <path d="M 2436 370 Q 2650 352 2864 370 L 2864 430 L 2436 430 Z" fill={now >= T.spirochetes ? "#d94643" : "#f29aa7"} {...O} />
+                {/* 1. Round cocci */}
+                {cocciP > 0.01 && (
+                  <g opacity={cocciP}>
+                    <Cocci x={lerp(2880, 2520, cocciP)} y={335} s={0.78} now={now} />
+                    <Cocci x={lerp(2920, 2610, cocciP)} y={342} s={0.72} now={now + 0.5} facing={-1} />
+                  </g>
+                )}
+                {/* 2. Thread-like filaments */}
+                {threadP > 0.01 && (
+                  <g opacity={threadP}>
+                    <Filament x={lerp(2890, 2685, threadP)} y={308} s={0.82} now={now} />
+                    <Filament x={lerp(2940, 2765, threadP)} y={315} s={0.75} now={now + 0.8} facing={-1} />
+                  </g>
+                )}
+                {/* 3. Corkscrew spirochetes */}
+                {spiroP > 0.01 && (
+                  <g opacity={spiroP}>
+                    <Spirochete x={lerp(2890, 2580, spiroP)} y={232} s={0.86} now={now} />
+                    <Spirochete x={lerp(2930, 2740, spiroP)} y={252} s={0.82} now={now + 0.6} facing={-1} />
+                  </g>
+                )}
+              </g>
+              <Txt x={2650} y={176} t="GUMLINE SAMPLE" size={26} color={PAL.navy} />
+            </g>
+          </L>
+        )}
+
+        {/* Day 10 -> Day 21 highlight bar on Aarhus wall chart */}
+        {chartProg > 0.01 && (
+          <L kind="props">
+            <g>
+              <path
+                d={`M ${AARHUS.chart} 370 L ${AARHUS.chart + 240 * chartProg} 370`}
+                stroke={PAL.coral}
+                strokeWidth={12}
+                strokeLinecap="round"
+              />
+              <circle cx={AARHUS.chart + 240 * chartProg} cy={370} r={16} fill={PAL.coral} {...O} />
+              <Txt x={AARHUS.chart + 120} y={325} t="DAY 10 → 21: GINGIVITIS" size={28} color={PAL.coral} />
+            </g>
+          </L>
+        )}
+
+        {/* Volunteers */}
+        <Student n={0} x={470} y={FEET} scale={CAST_S} facing={1} expression="happy" />
+        <Student n={1} x={1560} y={FEET} scale={CAST_S} facing={-1} expression="happy" />
+        <Student
+          n={2}
+          x={3830}
+          y={FEET}
+          scale={CAST_S}
+          facing={-1}
+          expression={now >= T.gingivitis ? "worried" : "neutral"}
+        />
+
+        {/* Harald Löe */}
+        <Loe
+          x={loeWalk.x}
+          y={FEET}
+          scale={CAST_S}
+          walkPhase={loeWalk.walkPhase}
+          facing={now < T.paper1965 ? -1 : 1}
+          expression={now >= T.gingivitis ? "shock" : "neutral"}
+          rightArm={now >= T.microscope ? 62 : 24}
+          leftArm={24}
+        />
+
+        {hostIn > 0.01 && (
+          <HostLive
+            now={now}
+            x={hostX}
+            y={FEET}
+            scale={HOST_S}
+            pose="free"
+            leftArm={24}
+            rightArm={115}
+            pointer="point"
+            facing={now >= T.tenTo21 - 0.3 ? 1 : -1}
+            opacity={hostIn}
+            mood={now >= T.allTwelve ? "surprised" : "happy"}
+          />
+        )}
+      </AarhusLab>
+    </SafeShot>
+  );
+};
+
+const AarhusOverlay: React.FC<{ readonly now: number }> = ({ now }) => {
+  const loeFeet = screenPos(AARHUS_KEYS, now, 1280, FEET, AARHUS_W);
+  const paperWin = win(now, T.paper1965, T.microscope - 1.0, 0.25, 0.3);
+
+  return (
+    <g>
+      <ActCard
+        now={now}
+        at={A0 + 0.15}
+        out={T.aarhus + 1.2}
+        n="ACT 4"
+        title="WEEK 3 TO MONTH 3 · THE 1965 EXPERIMENT"
+        color={PAL.teal}
+      />
+      <EraBadge text="1965 · AARHUS, DENMARK" pop={win(now, T.aarhus + 1.35, CUT_APPLE - 0.2, 0.3, 0.3)} />
+
+      {now >= Math.max(T.loe, T.aarhus + 1.3) && now < T.paper1965 && (
+        <NameTagPop
+          now={now}
+          at={Math.max(T.loe, T.aarhus + 1.3)}
+          x={loeFeet.x + 90}
+          y={loeFeet.y - 790}
+          name="HARALD LÖE"
+          sub="periodontist · Aarhus 1965"
+        />
+      )}
+
+      {paperWin > 0.01 && (
+        <g opacity={paperWin}>
+          <LabCard
+            x={1470}
+            y={80}
+            w={740}
+            badge="LÖE, THEILADE & JENSEN · 1965"
+            title="Experimental Gingivitis in Man"
+            line={now >= T.twelve ? "12 healthy volunteers · Stop all hygiene" : undefined}
+            accent={PAL.blue}
+          />
+          <Src x={1470} y={380} t="Löe, Theilade & Jensen 1965, J Periodontol" p={paperWin} size={34} />
+        </g>
+      )}
+
+      {/* Claude: NO BRUSH chip removed — the LabCard line already says "Stop all hygiene" (it touched the microscope) */}
+
+      <Chip
+        x={960}
+        y={100}
+        t="DAY 1–3: ROUND HARMLESS COCCI"
+        p={win(now, T.firstDays, T.threadLike - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#dff0f7"
+      />
+      <Chip
+        x={960}
+        y={100}
+        t="THREAD-LIKE FILAMENTS MOVE IN"
+        p={win(now, T.threadLike, T.spirochetes - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#e5f7f3"
+      />
+      <Chip
+        x={960}
+        y={100}
+        t="WEEK 1+: SPIROCHETES SWIM IN"
+        p={win(now, T.spirochetes, T.tenTo21 - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#f0e6fb"
+      />
+
+      <Chip
+        x={440}
+        y={190}
+        t="NOT BAD GENES"
+        p={win(now, T.badGenes - 0.4, CUT_APPLE - 0.2, 0.25, 0.25)}
+        size={34}
+        fill="#fff1c9"
+      />
+      <Stamp
+        now={now}
+        at={T.allTwelve}
+        x={440}
+        y={315}
+        t="ALL TWELVE"
+        c={PAL.coral}
+        out={CUT_APPLE - 0.15}
+        size={56}
+      />
+    </g>
+  );
+};
+
+const viewAarhus = (now: number) => (
+  <g>
+    <AarhusView now={now} />
+    <AarhusOverlay now={now} />
+  </g>
+);
+
+// ================================================================= B · OWEN BITES THE APPLE (CUT_APPLE → CUT_MOUTH4)
+const APPLE_KEYS: readonly CamKey[] = [
+  [CUT_APPLE, 1.0, 2680, 530],
+  [T.swell, 1.12, 2620, 510],
+  [T.biteApple, 1.24, 2590, 470],
+  [T.pinkSmear, 1.04, 2820, 510],
+];
+
+const AppleView: React.FC<{ readonly now: number }> = ({ now }) => {
+  const bitten = now >= T.biteApple;
+  const pinkSmear = now >= T.pinkSmear - 0.1;
+  return (
+    <SafeShot now={now} keys={APPLE_KEYS} worldW={SOCIAL_W}>
+      <SocialSpaces>
+        <Owen
+          x={2540}
+          y={FEET}
+          scale={CAST_S}
+          facing={1}
+          expression={pinkSmear ? "worried" : bitten ? "shock" : "happy"}
+          teeth={now >= T.swell ? "redgums" : "tartar"}
+          rightArm={now >= T.biteApple - 0.4 && now < T.pinkSmear + 0.5 ? 105 : 68}
+          rightItem={<Apple x={0} y={-8} s={1.15} bitten={bitten} pinkSmear={pinkSmear} />}
+        />
+      </SocialSpaces>
+    </SafeShot>
+  );
+};
+
+const AppleOverlay: React.FC<{ readonly now: number }> = ({ now }) => {
+  const smearWin = win(now, T.pinkSmear, CUT_MOUTH4 - 0.15, 0.25, 0.3);
+  return (
+    <g>
+      <DayCounter x={300} y={145} day="WEEK 3" sub="swollen gums" p={win(now, T.week3, T.pinkSmear - 0.2, 0.25, 0.3)} />
+      <Chip
+        x={330}
+        y={290}
+        t="PALE PINK → SHINY RED"
+        p={win(now, T.swell, T.biteApple - 0.1, 0.25, 0.3)}
+        size={34}
+        fill="#fde2e4"
+      />
+      {smearWin > 0.01 && (
+        <Panel
+          x={1130}
+          y={135}
+          w={690}
+          h={470}
+          p={smearWin}
+          title="PINK SMEAR ON THE FRUIT"
+          vx={0}
+          vy={0}
+          vw={690}
+          vh={400}
+          color="#fff4ec"
+        >
+          <Apple x={225} y={205} s={2.8} bitten pinkSmear />
+          <Txt x={505} y={175} t="TASTE COPPER" size={36} color={PAL.coral} />
+          <Txt x={505} y={225} t="BLEEDING GUMS" size={34} color={PAL.navy} />
+        </Panel>
+      )}
+    </g>
+  );
+};
+
+const viewApple = (now: number) => (
+  <g>
+    <AppleView now={now} />
+    <AppleOverlay now={now} />
+  </g>
+);
+
+// ================================================================= C · MOUTH WORLD WEEK 3 → MONTH 3 (CUT_MOUTH4 → CUT_MIRROR)
+const MOUTH4_KEYS: readonly CamKey[] = [
+  [CUT_MOUTH4, 1.04, 2260, 540],
+  [T.whiteCells, 1.16, 2240, 570],
+  [T.hopeful, 1.02, 2320, 520],
+  [T.ignoreAlarm, 1.12, 2250, 560],
+  [T.oneToThree, 1.38, 2200, 610],
+  [T.belowGumline, 1.45, 2250, 660],
+  [T.periodontitis, 1.05, 2380, 540],
+  [T.strangePart, 1.16, 2250, 680],
+  [T.enzymes, 1.24, 2260, 720],
+  [T.pullsBone, 1.05, 2380, 560],
+  [T.acidSpots, 1.12, 2780, 500],
+  [T.dentin, 1.45, 2940, 440],
+  [T.icedWater, 1.12, 2720, 500],
+  [T.leftSide, 1.05, 2680, 510],
+];
+
+const Mouth4View: React.FC<{ readonly now: number }> = ({ now }) => {
+  // Inflammation climbs -> heals briefly in hopeful beat -> surges back when alarm is ignored
+  const inflameInitial = lerp(0.3, 0.95, ease(now, CUT_MOUTH4, T.tears));
+  const healK = ease(now, T.cleaningAgain, T.healthyWeek + 0.8);
+  const relapseK = ease(now, T.ignoreAlarm, T.nextMonths + 1.0);
+  const inflame = now < T.cleaningAgain ? inflameInitial : now < T.ignoreAlarm ? lerp(0.95, 0.14, healK) : lerp(0.14, 1.0, relapseK);
+
+  const pocket = ease(now, T.deepens, T.belowGumline + 0.8);
+  const bone = 0.5 * ease(now, T.pullsBone, T.dismantling + 1.4);
+
+  // White blood cells flooding the inflamed gum tissue
+  const wbcBattle = win(now, T.whiteCells - 0.3, T.cleaningAgain - 0.2, 0.3, 0.4);
+  const wbcSiege = win(now, T.ownImmune - 0.2, T.acidSpots - 0.2, 0.3, 0.4);
+
+  // Hopeful warm glow when volunteers resumed cleaning
+  const hopefulGlow = win(now, T.hopeful, T.ignoreAlarm - 0.1, 0.4, 0.3);
+
+  // Periodontal probe ruler 1–3 mm -> 6 mm
+  const showProbe = win(now, T.oneToThree - 0.2, T.periodontitis - 0.2, 0.25, 0.3);
+  const probeMm = now < T.deepens ? 2 : Math.round(lerp(3, 6, ease(now, T.deepens, T.pocket + 0.8)));
+
+  // Subgingival bacteria (Gingivalis + Spirochetes + Filaments) below the gumline
+  const subgingival = win(now, T.belowGumline - 0.3, T.acidSpots - 0.2, 0.3, 0.4);
+
+  // Collagen fibers dissolving & bone-dissolving signals
+  const enzymesOn = win(now, T.enzymes - 0.2, T.acidSpots - 0.2, 0.3, 0.3);
+
+  // Dentin cavity on Molar 3 (m3 = 2950) + tubules + electric nerve jolt
+  const cavityP = ease(now, T.acidSpots, T.tubes + 0.4);
+  const iceSplash = win(now, T.icedWater - 0.2, T.sweetAche - 0.1, 0.2, 0.3);
+  const nerveZap = win(now, T.needle - 0.1, T.sweetAche + 0.8, 0.1, 0.3);
+
+  // Small framed clinical ARCHIVE photos in empty gap between m2 (2250) and m3 (2950)
+  const archItem =
+    now >= T.cleaningAgain - 0.4 && now < T.ignoreAlarm - 0.1
+      ? ARCHIVE.gingivitisScaling
+      : now >= T.periodontitis && now < T.jawbone
+        ? ARCHIVE.periodontitisClinical
+        : now >= T.pullsBone - 0.4 && now < T.acidSpots - 0.2
+          ? ARCHIVE.periodontalBoneLossXray
+          : now >= T.acidSpots && now < T.dentin - 0.1
+            ? ARCHIVE.dentalCaries
+            : null;
+  const archP =
+    now < T.ignoreAlarm - 0.1
+      ? (now - (T.cleaningAgain - 0.4)) / Math.max(1, T.ignoreAlarm - 0.1 - (T.cleaningAgain - 0.4))
+      : now < T.jawbone
+        ? (now - T.periodontitis) / Math.max(1, T.jawbone - T.periodontitis)
+        : now < T.acidSpots - 0.2
+          ? (now - (T.pullsBone - 0.4)) / Math.max(1, T.acidSpots - 0.2 - (T.pullsBone - 0.4))
+          : (now - T.acidSpots) / Math.max(1, T.dentin - 0.1 - T.acidSpots);
+
+  const hostWalk = walk(now, T.acidSpots - 0.5, T.dentin - 0.2, 1880, 2560);
+
+  return (
+    <SafeShot now={now} keys={MOUTH4_KEYS} worldW={MOUTH_W}>
+      <MouthWorld pellicle={1} biofilm={1} tartar={1} inflame={inflame} pocket={pocket} bone={bone} now={now}>
+        {hopefulGlow > 0.01 && <Glow x={2250} y={480} r={540} o={0.5 * hopefulGlow} c="#fff2b8" />}
+
+        {archItem && (
+          <FramedArchive
+            rect={{ x: 2440, y: 190, w: 316, h: 224 }}
+            src={archItem.src}
+            credit={archItem.credit}
+            p={archP}
+          />
+        )}
+
+        {/* White blood cells rushing into the gum battle */}
+        {wbcBattle > 0.01 && (
+          <g opacity={wbcBattle}>
+            <WhiteCell x={2080} y={700 - wbcBattle * 55} s={0.9} now={now} />
+            <WhiteCell x={2250} y={730 - wbcBattle * 50} s={0.95} now={now + 0.5} facing={-1} />
+            <WhiteCell x={2410} y={695 - wbcBattle * 55} s={0.9} now={now + 1.0} facing={-1} />
+          </g>
+        )}
+
+        {/* Periodontal probe ruler measuring pocket depth */}
+        {showProbe > 0.01 && (
+          <g opacity={showProbe}>
+            <Probe x={2105} y={635 + pocket * 40} s={0.92} mm={probeMm} />
+          </g>
+        )}
+
+        {/* Bacteria moving below the gumline into the periodontal pocket + P. gingivalis */}
+        {subgingival > 0.01 && (
+          <g opacity={subgingival}>
+            <Filament x={2165} y={695} s={0.76} now={now} />
+            <Spirochete x={2330} y={700} s={0.82} now={now} facing={-1} />
+            <Gingivalis x={2250} y={718} s={0.88} now={now} />
+          </g>
+        )}
+
+        {/* Immune scorched-earth siege: enzymes dissolving collagen + bone-dissolving cells */}
+        {wbcSiege > 0.01 && (
+          <g opacity={wbcSiege}>
+            <WhiteCell x={2050} y={760} s={0.88} now={now} />
+            <WhiteCell x={2450} y={755} s={0.88} now={now + 0.4} facing={-1} />
+          </g>
+        )}
+        {enzymesOn > 0.01 && (
+          <L kind="props">
+            <g opacity={enzymesOn}>
+              {[2130, 2220, 2310, 2380].map((ex, i) => (
+                <circle
+                  key={ex}
+                  cx={ex}
+                  cy={805 + Math.sin(now * 4 + i) * 10}
+                  r={11}
+                  fill="#ff9f68"
+                  {...O}
+                />
+              ))}
+            </g>
+          </L>
+        )}
+
+        {/* Molar 3 (m3 = 2950) Dentin Cavity + Microscopic Tubules + Ice Water Electric Needle */}
+        {cavityP > 0.01 && (
+          <L kind="props">
+            <g opacity={cavityP}>
+              {/* Cavitation through enamel down into dentin */}
+              <path
+                d={`M 2945 244 Q 2975 242 3008 248 L ${lerp(2990, 2998, cavityP)} ${lerp(260, 355, cavityP)} Q 2975 ${lerp(265, 366, cavityP)} ${lerp(2960, 2952, cavityP)} ${lerp(260, 350, cavityP)} Z`}
+                fill="#5e3a1e"
+                {...O}
+              />
+              {/* Microscopic dentin tubules toward the nerve */}
+              {now >= T.tubes - 0.2 && (
+                <g stroke="#b87624" strokeWidth={3} strokeDasharray="6 6">
+                  <path d="M 2962 352 L 2968 395" />
+                  <path d="M 2976 362 L 2976 398" />
+                  <path d="M 2990 354 L 2984 395" />
+                </g>
+              )}
+            </g>
+          </L>
+        )}
+
+        {iceSplash > 0.01 && (
+          <L kind="props">
+            <g opacity={iceSplash} transform="translate(2975 215)">
+              <path d="M -42 18 Q -18 -20 0 10 Q 18 -18 42 18 Q 18 32 0 26 Q -18 32 -42 18 Z" fill="#8ee3ff" {...O} />
+              <Txt x={0} y={-22} t="ICE WATER" size={26} color={PAL.blue} />
+            </g>
+          </L>
+        )}
+
+        {nerveZap > 0.01 && (
+          <L kind="props">
+            <g opacity={nerveZap}>
+              <path
+                d="M 2976 340 L 2996 410 L 2964 460 L 2994 525 L 2968 585"
+                fill="none"
+                stroke="#ffe135"
+                strokeWidth={9}
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+            </g>
+          </L>
+        )}
+
+        {/* Claude: Trump steps out during the two close zooms (he was cut at the left / bottom edge) */}
+        <g opacity={1 - Math.max(win(now, T.enzymes - 0.4, T.pullsBone + 0.2, 0.35, 0.35), win(now, T.dentin - 0.4, T.icedWater + 0.2, 0.35, 0.35))}>
+          <HostLive
+            now={now}
+            x={hostWalk.x}
+            y={FEET}
+            scale={HOST_S}
+            pose="free"
+            leftArm={24}
+            rightArm={115}
+            pointer="point"
+            facing={1}
+            mood={now >= T.ignoreAlarm && now < T.acidSpots ? "worried" : now >= T.needle ? "surprised" : "happy"}
+          />
+        </g>
+      </MouthWorld>
+    </SafeShot>
+  );
+};
+
+const Mouth4Overlay: React.FC<{ readonly now: number }> = ({ now }) => {
+  const wincePanel = win(now, T.icedWater, CUT_MIRROR - 0.15, 0.25, 0.3);
+  return (
+    <g>
+      <Chip
+        x={440}
+        y={135}
+        t="BLEEDING = IMMUNE BATTLE"
+        p={win(now, T.battle, T.hopeful - 0.15, 0.25, 0.3)}
+        size={36}
+        fill="#fde2e4"
+      />
+      <Chip
+        x={460}
+        y={135}
+        t="HEALTHY WITHIN ~1 WEEK"
+        p={win(now, T.healthyWeek - 0.3, T.ignoreAlarm - 0.1, 0.25, 0.3)}
+        size={36}
+        fill="#e5f7f3"
+        tick
+      />
+      <HandCaption
+        now={now}
+        text="you ignore the alarm"
+        start={T.ignoreAlarm - 0.3}
+        end={T.ignoreAlarm + 0.9}
+        hide={T.oneToThree - 0.1}
+        x={960}
+        y={980}
+        size={56}
+      />
+      <Chip
+        x={380}
+        y={135}
+        t="HEALTHY GROOVE: 1–3 mm"
+        p={win(now, T.oneToThree, T.deepens - 0.1, 0.25, 0.25)}
+        size={34}
+        fill="#dff0f7"
+      />
+      <Chip
+        x={410}
+        y={135}
+        t="PERIODONTAL POCKET · AIRLESS"
+        p={win(now, T.pocket - 0.2, T.periodontitis - 0.1, 0.25, 0.25)}
+        size={34}
+        fill="#fde2e4"
+      />
+      <Chip
+        x={430}
+        y={135}
+        t="GINGIVITIS → PERIODONTITIS"
+        p={win(now, T.periodontitis, T.strangePart - 0.1, 0.25, 0.25)}
+        size={34}
+        fill="#fde2e4"
+      />
+      <Chip
+        x={1440}
+        y={100}
+        t="OWN IMMUNE CELLS PULL BONE BACK"
+        p={win(now, T.ownImmune, T.acidSpots - 0.1, 0.25, 0.3)}
+        size={32}
+        fill="#fff1c9"
+      />
+      <Chip
+        x={440}
+        y={135}
+        t="CAVITY REACHES SOFTER DENTIN"
+        p={win(now, T.dentin, T.icedWater - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#fff1c9"
+      />
+
+      {wincePanel > 0.01 && (
+        <Panel
+          x={90}
+          y={120}
+          w={530}
+          h={410}
+          p={wincePanel}
+          title="ELECTRIC NEEDLE PAIN"
+          vx={0}
+          vy={0}
+          vw={530}
+          vh={340}
+          color="#fff1eb"
+        >
+          <Owen x={265} y={530} scale={1.45} expression="wince" teeth="redgums" />
+        </Panel>
+      )}
+
+      <Chip
+        x={1480}
+        y={155}
+        t="← CHEWING LEFT SIDE ONLY"
+        p={win(now, T.leftSide - 0.3, CUT_MIRROR - 0.15, 0.25, 0.25)}
+        size={36}
+        fill="#fff1c9"
+      />
+    </g>
+  );
+};
+
+const viewMouth4 = (now: number) => (
+  <g>
+    <Mouth4View now={now} />
+    <Mouth4Overlay now={now} />
+  </g>
+);
+
+// ================================================================= D · MIRROR AT MONTH 3 (CUT_MIRROR → ACT4_END)
+const MIRROR_KEYS: readonly CamKey[] = [
+  [CUT_MIRROR, 1.04, 1400, 520],
+  [T.puffyGums, 1.6, 1400, 380],
+  [T.nothingBacteria, 1.14, 1420, 450],
+];
+
+const MirrorView: React.FC<{ readonly now: number }> = ({ now }) => (
+  <SafeShot now={now} keys={MIRROR_KEYS} worldW={BATH_W}>
+    <BathroomClose>
+      <Owen
+        x={BATH.mirror}
+        y={FEET}
+        scale={CAST_S}
+        facing={1}
+        expression="worried"
+        teeth="redgums"
+        rightArm={28}
+        leftArm={28}
+      />
+    </BathroomClose>
+  </SafeShot>
+);
+
+const MirrorOverlay: React.FC<{ readonly now: number }> = ({ now }) => {
+  const brainPanel = win(now, T.nothingBacteria, ACT4_END + 1, 0.25, 0.3);
+  return (
+    <g>
+      <DayCounter x={300} y={145} day="MONTH 3" sub="in the mirror" p={win(now, T.month3, ACT4_END + 1, 0.25, 0.3)} />
+      <Chip
+        x={330}
+        y={300}
+        t="DARK PUFFY GUMS"
+        p={win(now, T.puffyGums, ACT4_END + 1, 0.25, 0.3)}
+        size={34}
+        fill="#fde2e4"
+      />
+      <Chip
+        x={350}
+        y={415}
+        t="YELLOW-BROWN TARTAR"
+        p={win(now, T.yellowCrust, ACT4_END + 1, 0.25, 0.3)}
+        size={34}
+        fill="#fff1c9"
+      />
+      {brainPanel > 0.01 && (
+        <Panel
+          x={1320}
+          y={130}
+          w={510}
+          h={400}
+          p={brainPanel}
+          title="EVERYTHING WITH YOUR BRAIN"
+          vx={0}
+          vy={0}
+          vw={510}
+          vh={330}
+          color="#f5e3ed"
+        >
+          <BrainSide x={255} y={165} s={0.45} dmn={0.9} sg={0.85} pulse={1} />
+        </Panel>
+      )}
+    </g>
+  );
+};
+
+const viewMirror = (now: number) => (
+  <g>
+    <MirrorView now={now} />
+    <MirrorOverlay now={now} />
+  </g>
+);
+
+const Act4Body: React.FC<{ readonly now: number }> = ({ now }) => (
+  <Chain
+    now={now}
+    steps={[
+      { until: CUT_APPLE, view: viewAarhus, fill: { color: "#fae0ca", x: 960, y: 540 } },
+      { until: CUT_MOUTH4, view: viewApple, fill: { color: "#fad6de", x: 960, y: 540 } },
+      { until: CUT_MIRROR, view: viewMouth4, fill: { color: "#d6ecea", x: 960, y: 540 } },
+      { until: ACT4_END + 999, view: viewMirror },
+    ]}
+  />
+);
+
+export const ACT4_SCENES = [mkScene("Act4", ACT4_START, ACT4_END, Act4Body)];
+
+export const ACT4_SFX: SfxCue[] = [
+  cue(T.loe, "pop"),
+  cue(T.aarhus, "swipe"),
+  cue(T.paper1965, "pop"),
+  cue(T.twelve, "pop-small"),
+  cue(T.stopHygiene, "click"),
+  cue(T.microscope, "camera-shutter"),
+  cue(T.firstDays, "camera-shutter"),
+  cue(T.threadLike, "camera-shutter"),
+  cue(T.spirochetes, "camera-shutter"),
+  cue(T.tenTo21, "clock-tick"),
+  cue(T.allTwelve, "slam", 0.65),
+  cue(CUT_APPLE - 0.5, "whoosh"),
+  cue(T.week3, "clock-tick"),
+  cue(T.swell, "bubbles"),
+  cue(T.biteApple, "crunch-synth"),
+  cue(T.pinkSmear, "pop"),
+  cue(CUT_MOUTH4 - 0.5, "whoosh"),
+  cue(T.battle, "clank"),
+  cue(T.whiteCells, "whoosh-soft"),
+  cue(T.hopeful, "heavenly-shimmer"),
+  cue(T.cleaningAgain, "camera-shutter"),
+  cue(T.healthyWeek, "ding"),
+  cue(T.ignoreAlarm, "power-down"),
+  cue(T.oneToThree, "click"),
+  cue(T.deepens, "squeak"),
+  cue(T.belowGumline, "bubbles"),
+  cue(T.periodontitis, "camera-shutter"),
+  cue(T.ownImmune, "pop"),
+  cue(T.enzymes, "drip"),
+  cue(T.pullsBone, "camera-shutter"),
+  cue(T.acidSpots, "camera-shutter"),
+  cue(T.dentin, "whoosh-soft"),
+  cue(T.icedWater, "splash"),
+  cue(T.needle, "neuron-zap"),
+  cue(T.leftSide, "pop-small"),
+  cue(CUT_MIRROR - 0.5, "whoosh"),
+  cue(T.month3, "clock-tick"),
+  cue(T.puffyGums, "pop-small"),
+  cue(T.yellowCrust, "pop-small"),
+  cue(T.nothingBacteria, "notification"),
+];

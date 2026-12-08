@@ -52,6 +52,8 @@ saying "done". A failed check is fixed, then the check is re-run. Log each part'
   (~-24 to -23 LUFS); look at frames either side of every piece join; then report — with those numbers.
 
 ## The story pipeline (standard since Story 04, 2026-10-15)
+**Practical how-to for the next story: `NEXT-STORY-PLAYBOOK.md`** (the Story 15 pattern: acts per part, gateway travel,
+join contract, stills checklist, render loop, finishing, timings). Read it before building.
 Every Bazinga Reality story follows these steps, in order. Since 2026-11-29 Gemini writes the scene/character
 code through the bridge and Claude directs, reviews, renders and QCs (root `CLAUDE.md` → "Gemini builds, Claude
 directs"; `gemini` skill); one Gemini task at a time, no parallel builder agents. Reference story: `Stories/04 WhyIgnoringWorks/`
@@ -69,7 +71,8 @@ directs"; `gemini` skill); one Gemini task at a time, no parallel builder agents
    built before the OK. Iterate on feedback here, it is the cheapest place to change the look.
 4. **Hook sample**: build the hook (first ~10–17 s) and render a 720p sample for the user before building the rest.
 5. **Build part by part** (parts of 2.5–3 min since Story 07, cut in pauses): every beat on its words via `words.ts` (anchor
-   every lookup to a word, never to absolute seconds), own `Cam04`/`Stage04`, continuous camera, light SFX. Stills
+   every lookup to a word, never to absolute seconds), own `Cam04`/`Stage04`, continuous camera, light SFX, scene
+   changes by **zoom travel through gateway props** (see Style rules; no sideways slides between scenes). Stills
    check each part (frames at every transition and join), fix, re-check.
 6. **Dense stills check** of the whole film before the final render: a frame every ~3 s (`WI-Full`, SCALE 0.25,
    tiled sheets). Fix every crop, overlap, empty frame, and re-check those times.
@@ -110,6 +113,10 @@ Reference build: `src/Brainwash/` + `Stories/07 HowBrainwashingActuallyWorks/` (
   says "don't stop", go part after part; otherwise show each part and wait.
   **Join rule (Story 11):** anything that starts animating before a cut (a slide crossfade at `at − fade`, a wipe) must exist in
   BOTH parts' scenes, or start after the cut — otherwise the next part's first frame jumps. Check a still either side of every join.
+  **Join copy + edges (user, 2026-12-01, Story 15 P8):** a fix that changes a part's END must also update the next act's
+  opening copy of that frame (lead layers) in the same edit; render the next part's first-frame still and compare it with
+  the previous part's rendered last frame BEFORE rendering; scan all four frame edges of every still for slivers of
+  characters from neighbouring set areas.
   **Join through MPEG-TS, not the mp4 concat demuxer** (Story 12, 2026-11-25: `ffmpeg -f concat … -c copy` silently dropped
   4 of 35375 frames at part edges → picture drifted ahead of the sound). Per part `-c copy -bsf:v h264_mp4toannexb -f mpegts`,
   then `-i "concat:p01.ts|p02.ts|…" -c copy`; check `ffprobe -count_packets` = the sum of the parts' frames
@@ -154,6 +161,20 @@ The user does not want approval stops: make these decisions yourself from the st
 
 ## Style rules (agreed with the user)
 - **Continuous sequences, not cuts.** One set per sequence (~8–25 s), about 6–8 hard cuts per minute at most. Move between beats with the `Shot` keyframe camera (zoom/pan), walk-ins, crossfades and zoom-throughs (e.g. into a lamp → white flash → tunnel). Frequent cuts "tire the eye" — the user rejected a 23-scene, 89-second part.
+- **STANDARD for every BR story: zoom travel through gateway props, not slides** (user, 2026-12-01, Story 15: "sliding
+  to another scene in almost every scene is quite annoying"; after seeing Story 15 Parts 1–2 v3: "finish this film in
+  this style and update the rule for BR to have this way in future"). Plan it per scene when laying out the sets:
+  - each scene keeps one background prop that becomes the doorway to the next scene — dive/zoom into it and come out in
+    the next scene (used so far: a thought cloud, a lamp's glare, an alarm-clock display, a front door, closing
+    elevator doors, a whiteboard, a real archive photo → the next photo, a moving route dot, a lightbulb "idea", a
+    vintage ad);
+  - or zoom OUT until both places are in frame, then zoom IN on the next spot (neighbouring stations of one wall);
+  - a sideways camera slide only rarely, for variety; mix the kinds so no two travels in a row look the same;
+  - a travel takes ~0.8–1.3 s in a pause or on the line that names the next place; the next place's first label
+    lands just after it (no long empty frame).
+  Tool: Story 15 `src/Teeth/lib/travel.tsx` — `TravelShot` (keys hold shot A at `start`, shot B at `start + dur`;
+  circle or rect gateway in world coords; `render(ts)` lets a character stand in room A outside and room B inside;
+  pass `shot=` to pin the neon shot id). Check 5 stills through every travel (start, ¼, ½, ¾, end).
 - **Big characters, small host** (user, 2026-11-27, Story 14: "show our host more smaller and characters bigger"): story
   characters at scale ~1.85 (was ~1.5), the host Trump at ~0.5 (was 0.66–0.7); never cut off at the frame edge.
 - New visual beats land on the exact spoken words (labels pop, props enter, expressions change).

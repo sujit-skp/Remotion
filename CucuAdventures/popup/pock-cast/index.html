@@ -1,0 +1,63 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../fonts/fonts.css">
+<style>html,body{margin:0;background:#fbf3df;overflow:hidden}canvas{display:block}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+import * as A from '../pock/art.js';
+const sel = new URLSearchParams(location.search).get('sheet') || (location.search.includes('res=1.0001') ? 'poses' : location.search.includes('res=1.0002') ? 'sets' : 'cast');
+await document.fonts.load('40px "Lilita One"'); await document.fonts.load('600 40px Fredoka'); await document.fonts.load('700 40px Fredoka');
+const C = document.getElementById('c'), x = C.getContext('2d');
+const card = (fn, W, H, p, c) => { const k = document.createElement('canvas'); k.width = W; k.height = H; fn(k.getContext('2d'), p, c); return k; };
+function put(img, cx, by, h, bh, g, label) {
+  const s = h / bh, w = img.width * s, H = img.height * s;
+  x.drawImage(img, cx - w / 2, by - g * s, w, H);
+  if (label) { x.font = '600 26px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center'; x.fillText(label, cx, by + 38); }
+}
+const item = (it, cx, by, h, label) => {
+  const s = h / it.c.height;
+  x.drawImage(it.c, cx - it.c.width * s / 2, by - it.c.height * s, it.c.width * s, it.c.height * s);
+  if (label) { x.font = '600 24px Fredoka'; x.fillStyle = '#3a2a24'; x.textAlign = 'center'; x.fillText(label, cx, by + 32); }
+};
+window.render = () => {
+  x.fillStyle = '#fbf3df'; x.fillRect(0, 0, 1920, 1080);
+  x.font = '56px "Lilita One"'; x.fillStyle = '#5c3c8a'; x.textAlign = 'left';
+  if (sel === 'cast') {
+    x.fillText('The Little Bat Who Moved the Giant Pumpkin — the cast', 60, 80);
+    put(card(A.drawBat, A.BAT.W, A.BAT.H, {}, A.CAST.POCK), 210, 560, 320, A.BAT.BH, A.BAT.G, 'Pock');
+    put(card(A.drawBat, A.BAT.W, A.BAT.H, {}, A.CAST.BABY1), 460, 560, 220, A.BAT.BH, A.BAT.G, 'Baby Bat 1');
+    put(card(A.drawBat, A.BAT.W, A.BAT.H, {}, A.CAST.BABY2), 680, 560, 212, A.BAT.BH, A.BAT.G, 'Baby Bat 2');
+    put(card(A.drawBat, A.BAT.W, A.BAT.H, {}, A.CAST.BABY3), 890, 560, 194, A.BAT.BH, A.BAT.G, 'Baby Bat 3');
+    put(card(A.drawBear, A.BEAR.W, A.BEAR.H, {}), 1180, 560, 440, A.BEAR.BH, A.BEAR.G, 'Bear');
+    put(card(A.drawGoat, A.GOAT.W, A.GOAT.H, {}), 1470, 560, 380, A.GOAT.BH, A.GOAT.G, 'Goat');
+    put(card(A.drawHedgehog, A.HEDGE.W, A.HEDGE.H, {}), 1740, 560, 320, A.HEDGE.BH, A.HEDGE.G, 'Hedgehog');
+    x.textAlign = 'left'; x.font = '600 28px Fredoka'; x.fillStyle = '#3a2a24';
+    x.fillText('Rigged paper-cut puppets drawn in code matching Character/V2 refs.', 60, 660);
+    item(A.giantPumpkin(.12), 240, 980, 220, 'giant pumpkin');
+    item(A.stoneProp(.05), 500, 980, 110, 'stone');
+    item(A.rootProp(.05), 720, 980, 110, 'tree root');
+    item(A.harvestCart(.12), 1040, 980, 220, 'harvest cart + red scarf');
+    item(A.vineProp(.09), 1360, 980, 110, 'green vine');
+    item(A.leafProp(.024), 1560, 980, 60, 'leaf');
+    item(A.moonProp(.06), 1750, 960, 160, 'moon');
+  } else if (sel === 'poses') {
+    x.fillText('Rigged poses & expressions', 60, 80);
+    put(card(A.drawBat, A.BAT.W, A.BAT.H, { hang: 1, fold: .7, eyes: 'sleepy' }, A.CAST.POCK), 190, 510, 300, A.BAT.BH, A.BAT.G, 'Pock upside down');
+    put(card(A.drawBat, A.BAT.W, A.BAT.H, { speck: true, eyes: 'wide', mouth: 'o' }, A.CAST.POCK), 470, 510, 300, A.BAT.BH, A.BAT.G, 'orange speck clue');
+    put(card(A.drawBat, A.BAT.W, A.BAT.H, { wingL: .35, wingR: .35, hold: 'vine', eyes: 'happy', mouth: 'grin' }, A.CAST.POCK), 770, 510, 300, A.BAT.BH, A.BAT.G, 'flies with vine');
+    put(card(A.drawBat, A.BAT.W, A.BAT.H, { wingL: .3, wingR: .3, hold: 'leaf', eyes: 'happy' }, A.CAST.POCK), 1070, 510, 300, A.BAT.BH, A.BAT.G, 'drops leaf');
+    put(card(A.drawBat, A.BAT.W, A.BAT.H, { wingL: .4, wingR: .4, eyes: 'wide', mouth: 'open', talk: 1 }, A.CAST.BABY3), 1370, 510, 240, A.BAT.BH, A.BAT.G, 'Another pumpkin!');
+    put(card(A.drawBear, A.BEAR.W, A.BEAR.H, { armL: 1.25, armR: 1.25, scruff: true, eyes: 'squeeze', brow: 'angry' }), 260, 1000, 380, A.BEAR.BH, A.BEAR.G, 'Bear pushes hard');
+    put(card(A.drawBear, A.BEAR.W, A.BEAR.H, { armR: 1.1, finger: true, hold: 'vine', eyes: 'happy', mouth: 'grin' }), 620, 1000, 380, A.BEAR.BH, A.BEAR.G, '1 finger / vine');
+    put(card(A.drawGoat, A.GOAT.W, A.GOAT.H, { armL: 1.2, armR: 1.2, bellRing: true, eyes: 'squeeze' }), 980, 1000, 350, A.GOAT.BH, A.GOAT.G, 'Goat pushes, bells ring');
+    put(card(A.drawGoat, A.GOAT.W, A.GOAT.H, { bellHorn: true, brow: 'worried', mouth: 'o' }), 1330, 1000, 350, A.GOAT.BH, A.GOAT.G, 'bell caught on horn');
+    put(card(A.drawHedgehog, A.HEDGE.W, A.HEDGE.H, { vineWrap: true, armL: .4, armR: .4, eyes: 'happy' }), 1690, 1000, 310, A.HEDGE.BH, A.HEDGE.G, 'Hedgehog winds vine');
+  } else {
+    x.fillText('The hollow tree & hillside set', 60, 80);
+    item(A.hollowTree(), 520, 990, 840, 'cutaway hollow tree (perch + doorway + knothole)');
+    item(A.stoneProp(.05), 880, 990, 120, 'stone (left)');
+    item(A.giantPumpkin(.12), 1120, 990, 320, 'pumpkin wedged');
+    item(A.rootProp(.05), 1340, 990, 120, 'root (right)');
+    item(A.harvestCart(.12), 1650, 990, 290, 'harvest cart + red scarf');
+    item(A.moonProp(.06), 1680, 420, 220, 'moon');
+  }
+};
+window.render(0); window.READY = true;
+</script></body></html>

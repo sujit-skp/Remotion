@@ -1,0 +1,1120 @@
+// Story 15 · ACT 5 "Month 3 to Month 9 · The smile you hide" (ACT4_END → "…that wall has cracked.").
+//  A  MUSEUM OF EVIDENCE: Kershaw 2008 (3 frames with the SAME cartoon face: normal / whitened / decayed teeth,
+//     4 trait bars, Src chip, "180 women") → other studies → old evolutionary shortcut (Skull frame + class icon).
+//  B  SOCIAL SPACES (dinner, Month 6): Owen laughs → Nina's eyes drop to Owen's mouth and back → alarm ripple.
+//  C  MUSEUM (Shift 1): Duchenne PersonIntro + 3 ARCHIVE Duchenne 1862 photographs → Owen closedSmile → Stranger
+//     ThoughtCloud ("Cold / Insincere").
+//  D  SOCIAL SPACES (Shifts 2–5 + Year 1 finale): 2 hand shield (handOverMouth + PIDAQ QuoteCard) → 3 eye-contact
+//     drift (pupils slide aside, bright light) → 4 shrinking (half step back, smaller, mouth tilted down) →
+//     5 warmth loop breaks (arrows crack, group photo duck-out) → 3-step Cycle closes → "edits your personality" →
+//     Year 1 recap + Mouth/Body wall cracks.
+import React from "react";
+import { SfxCue } from "../ExtremeWealth/lib/sfx";
+import { ARCHIVE } from "./archive";
+import { Chain, ListRows, Row } from "./lib/beats";
+import { Chip, ThoughtCloud, win } from "./lib/bits";
+import { ActCard, BarCard, QuoteCard, Seat, cue, mid } from "./lib/cards";
+import { CAST_S, HOST_S, INK, Nina, O, Owen, PAL, Person } from "./lib/cast";
+import { HostLive } from "./lib/host";
+import { Cycle, Mark, Src, ToolCard, clamp01, ease, lerp } from "./lib/kit";
+import { DayCounter, Skull } from "./lib/props";
+import { L, layered } from "./lib/qa";
+import { mkScene } from "./lib/scene";
+import {
+  FEET,
+  MUSEUM,
+  MUSEUM_FRAMES,
+  MUSEUM_W,
+  Museum,
+  SOCIAL_W,
+  SocialSpaces,
+} from "./lib/sets";
+import { ArchivePhoto, HandCaption, PersonIntro, Txt } from "./lib/ui";
+import { CamKey, SafeShot, screenPos, walk } from "./lib/view";
+import { at } from "./lib/words";
+import { ACT4_END } from "./act4";
+
+export const ACT5_START = ACT4_END;
+const A0 = ACT5_START;
+
+const T = {
+  judge: at("judge people", A0),
+  psych: at("Psychology tells", A0),
+  y2008: at("In 2008", A0),
+  kershaw: at("Suzanne Kershaw", A0),
+  w180: at("180 women", A0),
+  onePlace: at("one place only", A0),
+  sameEyes: at("Same eyes", A0),
+  normal: at("normal teeth", A0),
+  whitened: at("whitened teeth", A0),
+  decay: at("showed decay", A0),
+  fourTraits: at("four traits", A0),
+  socialSkill: at("Social skill", A0),
+  intelligence: at("Intelligence", A0),
+  psychAdj: at("Psychological adjustment", A0),
+  relSat: at("Relationship satisfaction", A0),
+  scoredLower: at("scored lower", A0),
+  scoredHigher: at("scored higher", A0),
+  otherStudies: at("Other studies", A0),
+  lessWell: at("less well-adjusted", A0),
+  fewBones: at("few bones", A0),
+  quickSignal: at("quick signal", A0),
+  withClass: at("with class", A0),
+  outControl: at("out of control", A0),
+
+  month6: at("Month 6", A0),
+  feelThem: at("You feel them", A0),
+  dinner: at("story at dinner", A0),
+  laugh: at("you laugh", A0),
+  eyesDrop: at("eyes drop from", A0),
+  toMouth: at("to your mouth", A0),
+  alarm: at("like an alarm", A0),
+  fiveShifts: at("five quiet shifts", A0),
+
+  first: at("First, the replacement", A0),
+  duchenne: at("Duchenne smile", A0),
+  eighteen60s: at("eighteen sixties", A0),
+  pullsUp: at("pulls the corners", A0),
+  warmth: at("signal of warmth", A0),
+  brakes: at("hits the brakes", A0),
+  sealed: at("mouth sealed", A0),
+  flatLine: at("thin, flat line", A0),
+  strangers: at("Strangers almost never", A0),
+  selfConscious: at("self-conscious about", A0),
+  guarded: at("spotting guardedness", A0),
+  closedSmile: at("closed smile", A0),
+  smugness: at("distance, smugness", A0),
+
+  second: at("Second, the hand", A0),
+  handFlies: at("hand flies up", A0),
+  chinDrops: at("chin drops", A0),
+  questionnaire: at("into a questionnaire", A0),
+  quoteStart: at("sometimes catch myself", A0),
+
+  third: at("Third, eye contact", A0),
+  steerAway: at("steer attention away", A0),
+  glanceAside: at("glance aside", A0),
+  brightLights: at("bright lights", A0),
+  lessSure: at("look less sure", A0),
+  meetings: at("in meetings", A0),
+
+  fourth: at("Fourth, you shrink", A0),
+  halfStep: at("extra half step", A0),
+  tiltDown: at("tilt your mouth", A0),
+  clipWords: at("clip your words", A0),
+
+  fifth: at("And fifth", A0),
+  loopBreaks: at("warmth loop breaks", A0),
+  contagious: at("Smiles are contagious", A0),
+  duckingOut: at("ducking out", A0),
+  lunches: at("turning down lunches", A0),
+  loopCloses: at("loop closes", A0),
+  feelJudged: at("feel judged", A0),
+  looksCold: at("looks cold", A0),
+  worstFear: at("proves your worst", A0),
+  loneliness: at("with loneliness", A0),
+  edits: at("edits your personality", A0),
+
+  year1: at("close to Year 1", A0),
+  gumsPull: at("Gums inflamed", A0),
+  heavyBreath: at("Heavy breath", A0),
+  cavitiesNerve: at("Cavities near", A0),
+  ceiling: at("is the ceiling", A0),
+  heartBrain: at("heart and your brain", A0),
+  jawline: at("at the jawline", A0),
+  wallCracked: at("wall has cracked", A0),
+};
+
+const CUT_DINNER5 = mid("why they feel uneasy.", "Now put yourself at Month 6.", A0);
+const CUT_SHIFT1 = mid("you barely notice yourself.", "First, the replacement", A0);
+const CUT_SHIFTS2 = mid("only hiding your teeth.", "Second, the hand", A0);
+export const ACT5_END = mid("that wall has cracked.", "To understand what comes next", A0);
+
+/** Framed archive photo mounted inside a Museum wall frame, easel, or TV. */
+const FramedArchive0: React.FC<{
+  readonly rect: { readonly x: number; readonly y: number; readonly w: number; readonly h: number };
+  readonly src: string;
+  readonly credit: string;
+  readonly p: number;
+  readonly creditColor?: string;
+}> = ({ rect, src, credit, p, creditColor = PAL.navy }) => (
+  <g>
+    <foreignObject x={rect.x} y={rect.y} width={rect.w} height={rect.h}>
+      <ArchivePhoto src={src} p={clamp01(p)} fit="cover" />
+    </foreignObject>
+    <rect x={rect.x} y={rect.y} width={rect.w} height={rect.h} fill="none" {...O} strokeWidth={2.4} />
+    <Txt x={rect.x + rect.w / 2} y={rect.y + rect.h + 36} t={credit} size={22} color={creditColor} />
+  </g>
+);
+const FramedArchive = layered("props", FramedArchive0);
+
+/** Same cartoon face in three Museum frames: only the teeth differ (normal / whitened / decayed). */
+const KershawFace0: React.FC<{
+  readonly frame: { readonly x: number; readonly y: number; readonly w: number; readonly h: number };
+  readonly kind: "normal" | "whitened" | "decay";
+  readonly p: number;
+  readonly now: number;
+}> = ({ frame, kind, p, now }) => {
+  if (p <= 0.01) return null;
+  const cx = frame.x + frame.w / 2;
+  const cy = frame.y + 150;
+  const toothFill = kind === "whitened" ? "#ffffff" : kind === "normal" ? "#faf4de" : "#d8bf72";
+  const label = kind === "normal" ? "NORMAL TEETH" : kind === "whitened" ? "WHITENED TEETH" : "DECAYED TEETH";
+  const labelCol = kind === "whitened" ? PAL.blue : kind === "decay" ? PAL.coral : PAL.navy;
+  return (
+    <g opacity={clamp01(p * 1.4)}>
+      <rect x={frame.x + 6} y={frame.y + 6} width={frame.w - 12} height={frame.h - 12} rx={6} fill="#e8f1f7" stroke="none" />
+      <g transform={`translate(${cx} ${cy})`} {...O} strokeWidth={2.4}>
+        {/* identical shoulders + neck */}
+        <path d="M -82 140 Q -76 88 0 88 Q 76 88 82 140 Z" fill="#639cd9" />
+        <rect x={-18} y={64} width={36} height={34} fill="#fce4cf" />
+        {/* identical hair back & oval face */}
+        <ellipse cx={0} cy={-26} rx={72} ry={66} fill="#4b3224" />
+        <ellipse cx={0} cy={-6} rx={62} ry={74} fill="#fce4cf" />
+        <path d="M -62 -28 Q -32 -76 16 -72 Q 58 -68 62 -20 Q 26 -50 -20 -42 Z" fill="#4b3224" />
+        {/* identical eyes & brows */}
+        <circle cx={-22} cy={-16} r={5.5} fill={INK} stroke="none" />
+        <circle cx={22} cy={-16} r={5.5} fill={INK} stroke="none" />
+        <path d="M -34 -32 Q -22 -38 -10 -32 M 10 -32 Q 22 -38 34 -32" fill="none" strokeWidth={3} />
+        <path d="M -3 0 Q 3 10 -2 15" fill="none" strokeWidth={2.4} />
+        {/* identical smile shape — ONLY the teeth differ */}
+        <path d="M -32 24 Q 0 21 32 24 Q 28 54 0 56 Q -28 54 -32 24 Z" fill={kind === "decay" ? "#c94343" : "#e87886"} />
+        <path d="M -27 26 Q 0 24 27 26 L 25 38 Q 0 40 -25 38 Z" fill={toothFill} strokeWidth={1.6} />
+        <path d="M -23 39 Q 0 40 23 39 L 21 49 Q 0 51 -21 49 Z" fill={toothFill} strokeWidth={1.6} />
+        {[-12, 0, 12].map((tx) => (
+          <path key={tx} d={`M ${tx} 26 L ${tx} 39 M ${tx} 39 L ${tx} 49`} strokeWidth={1.4} />
+        ))}
+        {kind === "decay" && (
+          <g stroke="none">
+            <circle cx={-16} cy={32} r={4.5} fill="#5c3a1e" />
+            <circle cx={6} cy={34} r={5.2} fill="#4a2e16" />
+            <circle cx={15} cy={44} r={4} fill="#5c3a1e" />
+            <rect x={-7} y={27} width={6} height={9} fill="#3d2410" rx={1} />
+          </g>
+        )}
+        {kind === "whitened" && (
+          <g stroke="none" fill="#ffffff" opacity={0.7 + 0.3 * Math.sin(now * 6)}>
+            <path d="M -38 14 L -35 22 L -27 25 L -35 28 L -38 36 L -41 28 L -49 25 L -41 22 Z" />
+            <path d="M 38 18 L 40 24 L 46 26 L 40 28 L 38 34 L 36 28 L 30 26 L 36 24 Z" />
+          </g>
+        )}
+      </g>
+      <rect x={frame.x + 40} y={frame.y + frame.h - 46} width={frame.w - 80} height={38} rx={10} fill={PAL.paper} {...O} />
+      <Txt x={cx} y={frame.y + frame.h - 19} t={label} size={24} color={labelCol} />
+    </g>
+  );
+};
+const KershawFace = layered("props", KershawFace0);
+
+// ================================================================= A · MUSEUM: KERSHAW 2008 & OLD SHORTCUT (A0 → CUT_DINNER5)
+const MUSEUM5_KEYS: readonly CamKey[] = [
+  [A0, 1.0, 1260, 520],
+  [T.y2008, 1.0, 1260, 520],
+  [T.normal, 1.05, 1260, 500],
+  [T.fourTraits, 1.0, 1960, 520],
+  [T.scoredHigher, 1.0, 1960, 520],
+  [T.otherStudies, 1.0, 2660, 520],
+  [T.fewBones, 1.0, 3360, 515],
+  [T.withClass, 1.0, 4060, 520],
+];
+
+const Museum5View: React.FC<{ readonly now: number }> = ({ now }) => {
+  const hostWalk1 = walk(now, T.fourTraits - 0.5, T.fourTraits + 0.8, 900, 1940);
+  const hostWalk2 = walk(now, T.otherStudies - 0.3, T.fewBones, 1940, 2940);
+  const hostWalk3 = walk(now, T.withClass - 0.4, T.withClass + 0.8, 2940, 3620);
+  const hostX =
+    now < T.fourTraits - 0.5
+      ? 900
+      : now < T.otherStudies - 0.3
+        ? hostWalk1.x
+        : now < T.withClass - 0.4
+          ? hostWalk2.x
+          : hostWalk3.x;
+
+  const pNorm = ease(now, T.onePlace, T.normal + 0.5);
+  const pWhite = ease(now, T.whitened - 0.2, T.whitened + 0.5);
+  const pDecay = ease(now, T.decay - 0.2, T.decay + 0.5);
+  const pOther = ease(now, T.otherStudies, T.lessWell + 0.4);
+  const pSkull = ease(now, T.fewBones - 0.3, T.quickSignal + 0.3);
+  const pClass = ease(now, T.withClass - 0.3, T.outControl + 0.4);
+
+  return (
+    <SafeShot now={now} keys={MUSEUM5_KEYS} worldW={MUSEUM_W}>
+      <Museum>
+        {/* Frames 0, 1, 2: SAME cartoon face, only teeth change */}
+        <KershawFace frame={MUSEUM_FRAMES[0]} kind="normal" p={pNorm} now={now} />
+        <KershawFace frame={MUSEUM_FRAMES[1]} kind="whitened" p={pWhite} now={now} />
+        <KershawFace frame={MUSEUM_FRAMES[2]} kind="decay" p={pDecay} now={now} />
+
+        {/* Frame 3: Other studies summary */}
+        {pOther > 0.01 && (
+          <L kind="props">
+            <g opacity={pOther}>
+              <rect x={MUSEUM_FRAMES[3].x + 12} y={MUSEUM_FRAMES[3].y + 12} width={MUSEUM_FRAMES[3].w - 24} height={MUSEUM_FRAMES[3].h - 24} rx={8} fill="#fdeae8" {...O} />
+              <Txt x={MUSEUM.frames[3]} y={230} t="OTHER STUDIES" size={32} color={PAL.navy} />
+              <Txt x={MUSEUM.frames[3]} y={295} t="DENTAL DISEASE" size={28} color={PAL.coral} />
+              <Txt x={MUSEUM.frames[3]} y={355} t="↓ WELL-ADJUSTED" size={26} color={INK} />
+              <Txt x={MUSEUM.frames[3]} y={405} t="↓ INTELLECTUAL ABILITY" size={26} color={INK} />
+            </g>
+          </L>
+        )}
+
+        {/* Frame 4: Skull frame — teeth as visible bones */}
+        {pSkull > 0.01 && (
+          <L kind="props">
+            <g opacity={pSkull}>
+              <rect x={MUSEUM_FRAMES[4].x + 12} y={MUSEUM_FRAMES[4].y + 12} width={MUSEUM_FRAMES[4].w - 24} height={MUSEUM_FRAMES[4].h - 24} rx={8} fill="#e8f3f1" {...O} />
+              <Skull x={MUSEUM.frames[4]} y={295} s={1.55} />
+              <Txt x={MUSEUM.frames[4]} y={448} t="AGE · FOOD · ILLNESS" size={26} color={PAL.navy} />
+            </g>
+          </L>
+        )}
+
+        {/* Frame 5: Class shortcut icon */}
+        {pClass > 0.01 && (
+          <L kind="props">
+            <g opacity={pClass}>
+              <rect x={MUSEUM_FRAMES[5].x + 12} y={MUSEUM_FRAMES[5].y + 12} width={MUSEUM_FRAMES[5].w - 24} height={MUSEUM_FRAMES[5].h - 24} rx={8} fill="#fff4d8" {...O} />
+              {/* top hat + bow tie class icon */}
+              <g transform={`translate(${MUSEUM.frames[5]} 290)`} {...O}>
+                <rect x={-48} y={-74} width={96} height={68} rx={6} fill="#2d3142" />
+                <rect x={-72} y={-10} width={144} height={16} rx={6} fill="#2d3142" />
+                <rect x={-48} y={-22} width={96} height={12} fill={PAL.coral} />
+                <path d="M -44 38 L 0 58 L -44 78 Z M 44 38 L 0 58 L 44 78 Z" fill={PAL.blue} />
+                <circle cx={0} cy={58} r={9} fill={PAL.mustard} />
+              </g>
+              <Txt x={MUSEUM.frames[5]} y={430} t="CLASS SHORTCUT" size={28} color={PAL.navy} />
+              {now >= T.outControl && (
+                <Txt x={MUSEUM.frames[5]} y={472} t="“OUT OF CONTROL”" size={25} color={PAL.coral} />
+              )}
+            </g>
+          </L>
+        )}
+
+        {/* Claude: Trump sits out the museum-wall stretch (the chips under the frames kept landing on his head) */}
+        <g opacity={0}>
+        <HostLive
+          now={now}
+          x={hostX}
+          y={FEET}
+          scale={HOST_S}
+          pose="free"
+          leftArm={24}
+          rightArm={114}
+          pointer="point"
+          facing={1}
+          mood={now >= T.scoredLower && now < T.otherStudies ? "worried" : "happy"}
+        />
+        </g>
+      </Museum>
+    </SafeShot>
+  );
+};
+
+const Museum5Overlay: React.FC<{ readonly now: number }> = ({ now }) => {
+  const barWin = win(now, T.fourTraits, T.otherStudies - 0.15, 0.25, 0.25);
+  return (
+    <g>
+      <ActCard
+        now={now}
+        at={A0 + 0.15}
+        out={T.y2008 + 0.6}
+        n="ACT 5"
+        title="MONTH 3 TO MONTH 9 · THE SMILE YOU HIDE"
+        color={PAL.plum}
+      />
+
+      <Chip
+        x={960}
+        y={650}
+        t="180 WOMEN RATED THE SAME PERSON"
+        p={win(now, T.w180, T.fourTraits - 0.15, 0.25, 0.25)}
+        size={36}
+        fill="#fff1c9"
+      />
+      <Chip
+        x={960}
+        y={750}
+        t="CHANGED IN ONE PLACE ONLY: TEETH"
+        p={win(now, T.onePlace, T.fourTraits - 0.15, 0.25, 0.25)}
+        size={36}
+        fill="#dff0f7"
+      />
+
+      <Src
+        x={1400}
+        y={108}
+        t="Kershaw, Newton & Williams 2008, Br Dent J"
+        p={win(now, T.kershaw, T.otherStudies - 0.15, 0.25, 0.25)}
+        size={34}
+      />
+      <Chip
+        x={1400}
+        y={182}
+        t="180 WOMEN · WHITENED ↑ vs DECAY ↓"
+        p={barWin}
+        size={34}
+        fill="#fff1c9"
+      />
+      {/* Claude: traits card at 75 % in the band under the frames (it covered a frame / was cut at the bottom) */}
+      <g transform="translate(960 600) scale(0.75) translate(-960 -600)">
+      <BarCard
+        now={now}
+        x={960}
+        y={600}
+        w={890}
+        title="4 TRAITS RATED (DECAY vs WHITENED)"
+        max={100}
+        labelW={290}
+        p={barWin}
+        note={now >= T.scoredHigher ? "Same person · Different teeth" : undefined}
+        bars={[
+          { label: "Social skill", v: now >= T.scoredHigher ? 86 : 38, c: now >= T.scoredHigher ? PAL.blue : PAL.coral, tag: now >= T.scoredHigher ? "WHITENED ↑" : "LOWER", at: T.socialSkill },
+          { label: "Intelligence", v: now >= T.scoredHigher ? 84 : 36, c: now >= T.scoredHigher ? PAL.blue : PAL.coral, tag: now >= T.scoredHigher ? "WHITENED ↑" : "LOWER", at: T.intelligence },
+          { label: "Psych. adjust.", v: now >= T.scoredHigher ? 82 : 34, c: now >= T.scoredHigher ? PAL.blue : PAL.coral, tag: now >= T.scoredHigher ? "WHITENED ↑" : "LOWER", at: T.psychAdj },
+          { label: "Rel. satisfact.", v: now >= T.scoredHigher ? 85 : 35, c: now >= T.scoredHigher ? PAL.blue : PAL.coral, tag: now >= T.scoredHigher ? "WHITENED ↑" : "LOWER", at: T.relSat },
+        ]}
+      />
+      </g>
+
+      <Chip
+        x={540}
+        y={680}
+        t="ONLY VISIBLE BONES ON A LIVING PERSON"
+        p={win(now, T.fewBones, T.withClass - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#e5f7f3"
+      />
+      <Chip
+        x={540}
+        y={680}
+        t="OLD SHORTCUT TANGLED WITH CLASS"
+        p={win(now, T.withClass, CUT_DINNER5 - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#fde2e4"
+      />
+    </g>
+  );
+};
+
+const viewMuseum5 = (now: number) => (
+  <g>
+    <Museum5View now={now} />
+    <Museum5Overlay now={now} />
+  </g>
+);
+
+// ================================================================= B · SOCIAL DINNER MONTH 6 (CUT_DINNER5 → CUT_SHIFT1)
+const DINNER5_KEYS: readonly CamKey[] = [
+  [CUT_DINNER5, 1.0, 2700, 530],
+  [T.dinner, 1.08, 2700, 515],
+  [T.eyesDrop, 1.18, 2700, 480],
+  [T.alarm, 1.14, 2600, 490],
+  [T.fiveShifts, 1.04, 2700, 510],
+];
+
+const Dinner5View: React.FC<{ readonly now: number }> = ({ now }) => {
+  const glanceK = ease(now, T.eyesDrop, T.toMouth + 0.6);
+  const backUpK = ease(now, T.toMouth + 0.7, T.alarm - 0.4);
+  const eyeY = lerp(445, 505, glanceK) - backUpK * 60;
+  const eyeX = lerp(2960, 2465, glanceK);
+  const alarmR = now >= T.alarm ? ((now - T.alarm) * 180) % 240 : 0;
+  const alarmOp = now >= T.alarm && now < T.fiveShifts + 2.5 ? 1 - alarmR / 240 : 0;
+
+  return (
+    <SafeShot now={now} keys={DINNER5_KEYS} worldW={SOCIAL_W}>
+      <SocialSpaces>
+        {/* Dinner chairs + plates */}
+        <Seat x={2440} s={CAST_S} facing={1} feet={FEET} />
+        <Seat x={2960} s={CAST_S} facing={-1} feet={FEET} />
+        <L kind="props">
+          <g {...O}>
+            <ellipse cx={2560} cy={FEET - 274} rx={48} ry={10} fill={PAL.paper} />
+            <ellipse cx={2840} cy={FEET - 274} rx={48} ry={10} fill={PAL.paper} />
+            <rect x={2625} y={FEET - 318} width={22} height={44} rx={4} fill="#bfe6f5" />
+            <rect x={2755} y={FEET - 318} width={22} height={44} rx={4} fill="#bfe6f5" />
+          </g>
+        </L>
+
+        <Owen
+          x={2440}
+          y={FEET}
+          scale={CAST_S}
+          sitting
+          facing={1}
+          expression={now >= T.alarm ? "shock" : now >= T.laugh ? "happy" : "neutral"}
+          teeth={now >= T.laugh && now < T.alarm ? "redgums" : undefined}
+          rightArm={now >= T.laugh && now < T.alarm ? 55 : 28}
+          leftArm={28}
+        />
+
+        <Nina
+          x={2960}
+          y={FEET}
+          scale={CAST_S}
+          sitting
+          facing={-1}
+          expression={now >= T.eyesDrop ? "neutral" : "happy"}
+          rightArm={28}
+          leftArm={28}
+        />
+
+        {/* Downward glance dotted gaze line + eye marker */}
+        {now >= T.eyesDrop && now < T.alarm + 0.5 && (
+          <L kind="props">
+            <g>
+              <path
+                d={`M 2905 445 Q 2680 ${450 + glanceK * 55 - backUpK * 35} ${eyeX} ${eyeY}`}
+                fill="none"
+                stroke={PAL.coral}
+                strokeWidth={5}
+                strokeDasharray="12 10"
+              />
+              <circle cx={eyeX} cy={eyeY} r={14} fill={PAL.paper} {...O} />
+              <circle cx={eyeX - 3} cy={eyeY} r={6} fill={INK} stroke="none" />
+            </g>
+          </L>
+        )}
+
+        {/* Nervous system alarm ripple around Owen */}
+        {alarmOp > 0.01 && (
+          <L kind="props">
+            <g opacity={alarmOp}>
+              <circle cx={2440} cy={445} r={55 + alarmR} fill="none" stroke={PAL.coral} strokeWidth={6} />
+              <circle cx={2440} cy={445} r={25 + alarmR * 0.7} fill="none" stroke={PAL.orange} strokeWidth={4} />
+            </g>
+          </L>
+        )}
+      </SocialSpaces>
+    </SafeShot>
+  );
+};
+
+const Dinner5Overlay: React.FC<{ readonly now: number }> = ({ now }) => (
+  <g>
+    <DayCounter x={280} y={145} day="MONTH 6" sub="at dinner" p={win(now, T.month6, CUT_SHIFT1 - 0.15, 0.25, 0.25)} />
+    <Chip
+      x={1480}
+      y={155}
+      t="EYES DROP TO YOUR MOUTH"
+      p={win(now, T.eyesDrop, T.alarm - 0.15, 0.25, 0.25)}
+      size={34}
+      fill="#fde2e4"
+    />
+    <Chip
+      x={1480}
+      y={155}
+      t="NERVOUS SYSTEM ALARM"
+      p={win(now, T.alarm, T.fiveShifts - 0.15, 0.25, 0.25)}
+      size={36}
+      fill="#fde2e4"
+    />
+    <Chip
+      x={960}
+      y={140}
+      t="FIVE QUIET SHIFTS BEGIN"
+      p={win(now, T.fiveShifts, CUT_SHIFT1 - 0.1, 0.25, 0.25)}
+      size={40}
+      fill="#fff1c9"
+    />
+  </g>
+);
+
+const viewDinner5 = (now: number) => (
+  <g>
+    <Dinner5View now={now} />
+    <Dinner5Overlay now={now} />
+  </g>
+);
+
+// ================================================================= C · MUSEUM: SHIFT 1 DUCHENNE & CLOSED SMILE (CUT_SHIFT1 → CUT_SHIFTS2)
+const SHIFT1_KEYS: readonly CamKey[] = [
+  [CUT_SHIFT1, 1.0, 4760, 520],
+  [T.eighteen60s, 1.0, 4760, 520],
+  [T.pullsUp, 1.0, 4760, 520],
+  [T.brakes, 1.0, 4760, 520],
+  [T.strangers, 1.0, 5420, 520],
+  [T.closedSmile, 1.05, 5460, 510],
+];
+
+const Shift1View: React.FC<{ readonly now: number }> = ({ now }) => {
+  const hostWalk = walk(now, T.brakes - 0.4, T.strangers, 4410, 4760);
+  const hostX = now < T.brakes - 0.4 ? 4410 : hostWalk.x;
+  const strangerIn = ease(now, T.strangers - 0.3, T.strangers + 0.3);
+  const owenClosed = now >= T.sealed - 0.1;
+
+  const pF5 = (now - T.duchenne) / Math.max(1, T.strangers - T.duchenne);
+  const pF6 = (now - T.pullsUp) / Math.max(1, T.strangers - T.pullsUp);
+  const pF7 = (now - T.brakes) / Math.max(1, CUT_SHIFTS2 - T.brakes);
+
+  return (
+    <SafeShot now={now} keys={SHIFT1_KEYS} worldW={MUSEUM_W}>
+      <Museum>
+        {/* Frame 5: Duchenne 1862 experiment */}
+        {now >= T.eighteen60s - 0.6 && (
+          <FramedArchive
+            rect={MUSEUM_FRAMES[5]}
+            src={ARCHIVE.duchenne1862.src}
+            credit={ARCHIVE.duchenne1862.credit}
+            p={pF5}
+          />
+        )}
+        {/* Frame 6: Duchenne facial expressions 1862 */}
+        {now >= T.pullsUp - 0.6 && (
+          <FramedArchive
+            rect={MUSEUM_FRAMES[6]}
+            src={ARCHIVE.duchenneFacialExpressions1862.src}
+            credit={ARCHIVE.duchenneFacialExpressions1862.credit}
+            p={pF6}
+          />
+        )}
+        {/* Frame 7: Duchenne false smile */}
+        {now >= T.brakes - 0.4 && (
+          <FramedArchive
+            rect={MUSEUM_FRAMES[7]}
+            src={ARCHIVE.duchenneFalseSmileWellcome.src}
+            credit={ARCHIVE.duchenneFalseSmileWellcome.credit}
+            p={pF7}
+          />
+        )}
+
+        {/* Owen stands cleanly in gap between Frame 6 (4980) and Frame 7 (5240) */}
+        <Owen
+          x={5110}
+          y={FEET}
+          scale={CAST_S}
+          facing={1}
+          expression={owenClosed ? "neutral" : "happy"}
+          teeth={owenClosed ? undefined : "redgums"}
+          closedSmile={owenClosed}
+          rightArm={26}
+          leftArm={26}
+        />
+
+        {/* Stranger stands cleanly in gap between Frame 7 (5680) and Easel (6080) */}
+        {strangerIn > 0.01 && (
+          <Person
+            n={1}
+            x={5880}
+            y={FEET}
+            scale={CAST_S}
+            facing={-1}
+            opacity={strangerIn}
+            expression={now >= T.smugness ? "sad" : "neutral"}
+            crossedArms={now >= T.guarded}
+          />
+        )}
+
+        <HostLive
+          now={now}
+          x={hostX}
+          y={FEET}
+          scale={HOST_S}
+          pose="free"
+          leftArm={24}
+          rightArm={115}
+          pointer="point"
+          facing={1}
+          mood={now >= T.strangers ? "worried" : "happy"}
+        />
+      </Museum>
+    </SafeShot>
+  );
+};
+
+const Shift1Overlay: React.FC<{ readonly now: number }> = ({ now }) => {
+  const strangerHead = screenPos(SHIFT1_KEYS, now, 5880, FEET - 318 * CAST_S, MUSEUM_W);
+  const cloudWin = win(now, T.strangers + 0.6, CUT_SHIFTS2 - 0.15, 0.25, 0.25);
+  return (
+    <g>
+      <PersonIntro
+        now={now}
+        at={T.duchenne - 0.1}
+        dur={3.2}
+        src={ARCHIVE.duchenneDeBoulognePortrait.src}
+        name="Guillaume-Benjamin Duchenne"
+        sub="French doctor · 1806–1875"
+        credit={ARCHIVE.duchenneDeBoulognePortrait.credit}
+      />
+
+      <ToolCard x={440} y={135} n={1} t="REPLACEMENT SMILE" p={win(now, T.first, T.brakes - 0.15, 0.25, 0.25)} />
+
+      <Chip
+        x={440}
+        y={230}
+        t="EYES CRINKLE = WARMTH"
+        p={win(now, T.warmth - 0.5, T.brakes - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#e5f7f3"
+        tick
+      />
+      <Chip
+        x={440}
+        y={135}
+        t="SEALED MOUTH · THIN FLAT LINE"
+        p={win(now, T.sealed, T.strangers - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#fde2e4"
+      />
+
+      <ThoughtCloud
+        x={strangerHead.x - 300}
+        y={Math.max(150, strangerHead.y - 160)}
+        from={{ x: strangerHead.x, y: strangerHead.y - 30 }}
+        p={cloudWin}
+      >
+        <Txt x={strangerHead.x - 300} y={Math.max(150, strangerHead.y - 160) - 10} t="COLD OR" size={34} color={PAL.navy} />
+        <Txt x={strangerHead.x - 300} y={Math.max(150, strangerHead.y - 160) + 33} t="INSINCERE?" size={34} color={PAL.coral} />
+      </ThoughtCloud>
+
+      <Chip
+        x={450}
+        y={135}
+        t="READS AS GUARDED, NOT SHY"
+        p={win(now, T.guarded, CUT_SHIFTS2 - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#fff1c9"
+      />
+    </g>
+  );
+};
+
+const viewShift1 = (now: number) => (
+  <g>
+    <Shift1View now={now} />
+    <Shift1Overlay now={now} />
+  </g>
+);
+
+// ================================================================= D · SOCIAL SPACES: SHIFTS 2–5 + YEAR 1 FINALE (CUT_SHIFTS2 → ACT5_END)
+const SHIFTS2_KEYS: readonly CamKey[] = [
+  [CUT_SHIFTS2, 1.0, 2700, 530],
+  [T.questionnaire, 1.02, 3160, 520],
+  [T.third, 1.0, 4120, 520],
+  [T.glanceAside, 1.08, 4160, 505],
+  [T.fourth, 1.0, 4640, 520],
+  [T.halfStep, 1.06, 4680, 515],
+  [T.fifth, 1.0, 5260, 520],
+  [T.duckingOut, 1.02, 5300, 515],
+  [T.loopCloses, 1.0, 5160, 520],
+  [T.year1, 1.0, 5280, 520],
+  [T.wallCracked - 0.5, 1.06, 5300, 515],
+];
+
+const Shifts2View: React.FC<{ readonly now: number }> = ({ now }) => {
+  // Shift 2 Owen at table; then walks/transitions into hallway -> photo spot
+  const inShift2 = now < T.third - 0.2;
+  const inShift3 = now >= T.third - 0.2 && now < T.fourth - 0.2;
+  const inShift4 = now >= T.fourth - 0.2 && now < T.fifth - 0.2;
+  const inShift5 = now >= T.fifth - 0.2;
+
+  // Shift 4 shrink step back + scale down
+  const stepBack = walk(now, T.halfStep - 0.2, T.tiltDown + 0.5, 4720, 4560);
+  const shrinkScale = now < T.halfStep ? CAST_S : lerp(CAST_S, 1.5, ease(now, T.halfStep, T.clipWords));
+
+  // Shift 5 Owen ducking out of group photo
+  const duckWalk = walk(now, T.duckingOut - 0.3, T.lunches, 5200, 4920);
+  const owenOpacity5 = now < T.duckingOut ? 1 : lerp(1, 0.55, ease(now, T.duckingOut, T.lunches)) + (now >= T.year1 ? 0.45 * ease(now, T.year1, T.gumsPull) : 0);
+
+  // Warmth loop arrows break
+  const breakGap = ease(now, T.loopBreaks, T.loopBreaks + 0.6);
+  // Group photo flash
+  const flashOp = win(now, T.duckingOut + 0.4, T.duckingOut + 0.9, 0.08, 0.35);
+  // Coworkers fade out for Year 1 finale
+  const photoGroupOp = 1 - ease(now, T.year1 - 0.3, T.year1 + 0.4);
+
+  // Host Trump walks in during Shifts 4 & Year 1 finale
+  const hostIn = ease(now, T.fourth, T.fourth + 0.4) * (1 - ease(now, T.fifth, T.fifth + 0.3)) + ease(now, T.year1, T.year1 + 0.4);
+  const hostX = now < T.fifth ? 4120 : 5260;
+
+  return (
+    <SafeShot now={now} keys={SHIFTS2_KEYS} worldW={SOCIAL_W}>
+      <SocialSpaces>
+        {/* ---- Shift 2: Hand shield ---- */}
+        {inShift2 && (
+          <Owen
+            x={2680}
+            y={FEET}
+            scale={CAST_S}
+            facing={1}
+            expression={now >= T.chinDrops ? "embarrassed" : now >= T.handFlies ? "shock" : "happy"}
+            teeth={now >= T.handFlies ? undefined : "redgums"}
+            handOverMouth={now >= T.handFlies}
+            rightArm={26}
+            leftArm={26}
+          />
+        )}
+
+        {/* ---- Shift 3: Eye contact drifts ---- */}
+        {inShift3 && (
+          <g>
+            <Owen
+              x={3920}
+              y={FEET}
+              scale={CAST_S}
+              facing={1}
+              expression="embarrassed"
+              closedSmile
+              rightArm={26}
+              leftArm={26}
+            />
+            <Person n={2} x={4420} y={FEET} scale={CAST_S} facing={-1} expression="neutral" />
+            {/* Eye-drift pupils looking aside + bright light cone */}
+            {now >= T.glanceAside - 0.1 && (
+              <L kind="props">
+                <g>
+                  {/* subtle white eye-patch + shifted pupils on Owen's head (x=3920, head y=FEET-318*1.85=317) */}
+                  <circle cx={3920 + 4 * CAST_S - 14 * CAST_S} cy={317 - 2 * CAST_S} r={7} fill="#ffffff" stroke="none" />
+                  <circle cx={3920 + 4 * CAST_S + 14 * CAST_S} cy={317 - 2 * CAST_S} r={7} fill="#ffffff" stroke="none" />
+                  <circle cx={3920 + 4 * CAST_S - 14 * CAST_S - 4} cy={317 - 2 * CAST_S + 3} r={4} fill={INK} stroke="none" />
+                  <circle cx={3920 + 4 * CAST_S + 14 * CAST_S - 4} cy={317 - 2 * CAST_S + 3} r={4} fill={INK} stroke="none" />
+                  <path d="M 3920 260 Q 3860 220 3810 245" fill="none" stroke={PAL.coral} strokeWidth={4} strokeDasharray="8 8" />
+                </g>
+              </L>
+            )}
+            {now >= T.brightLights - 0.2 && (
+              <L kind="props">
+                <polygon points="4180,40 4340,40 4060,460 3820,460" fill="#fff4a8" opacity={0.38} stroke="none" />
+              </L>
+            )}
+          </g>
+        )}
+
+        {/* ---- Shift 4: Shrinking (half step back, smaller, mouth tilted down) ---- */}
+        {inShift4 && (
+          <g>
+            <Owen
+              x={now < T.halfStep - 0.2 ? 4720 : stepBack.x}
+              y={FEET}
+              scale={shrinkScale}
+              walkPhase={stepBack.walkPhase}
+              facing={1}
+              expression="tired"
+              rightArm={18}
+              leftArm={18}
+            />
+            <Person n={0} x={5080} y={FEET} scale={CAST_S} facing={-1} expression="neutral" />
+            {now >= T.clipWords - 0.2 && (
+              <L kind="props">
+                <g transform="translate(4860 440)" {...O}>
+                  <rect x={-70} y={-28} width={140} height={56} rx={14} fill={PAL.paper} />
+                  <Txt x={0} y={10} t="CLIPPED!" size={24} color={PAL.coral} />
+                </g>
+              </L>
+            )}
+          </g>
+        )}
+
+        {/* ---- Shift 5 + Finale: Warmth loop breaks, Group photo, Wall cracks ---- */}
+        {inShift5 && (
+          <g>
+            {/* Coworkers at SAY CHEESE group photo */}
+            {photoGroupOp > 0.01 && (
+              <g opacity={photoGroupOp}>
+                <Person n={0} x={5420} y={FEET} scale={CAST_S} facing={-1} expression="happy" />
+                <Person n={1} x={5620} y={FEET} scale={CAST_S} facing={-1} expression="happy" />
+                <Nina x={5820} y={FEET} scale={CAST_S} facing={-1} expression={now >= T.loopBreaks && now < T.duckingOut ? "neutral" : "happy"} />
+              </g>
+            )}
+
+            {/* Owen */}
+            <Owen
+              x={now < T.year1 ? duckWalk.x : 5840}
+              y={FEET}
+              scale={CAST_S}
+              walkPhase={now < T.year1 ? duckWalk.walkPhase : undefined}
+              facing={now < T.year1 ? 1 : -1}
+              opacity={owenOpacity5}
+              expression={now >= T.year1 ? "worried" : now >= T.loopBreaks ? "embarrassed" : "happy"}
+              teeth={now >= T.year1 ? "redgums" : now < T.loopBreaks ? "redgums" : undefined}
+              closedSmile={now >= T.loopBreaks && now < T.year1}
+              rightArm={22}
+              leftArm={22}
+            />
+
+            {/* Circular warmth arrows between Owen & Nina that break at T.loopBreaks */}
+            {now >= T.contagious - 0.3 && now < T.duckingOut + 0.2 && (
+              <L kind="props">
+                <g opacity={1 - ease(now, T.duckingOut - 0.2, T.duckingOut + 0.2)}>
+                  <path
+                    d={`M 5340 420 Q 5500 ${360 - breakGap * 20} ${5650 - breakGap * 60} 420`}
+                    fill="none"
+                    stroke={breakGap > 0.2 ? PAL.coral : PAL.teal}
+                    strokeWidth={6}
+                    strokeDasharray={breakGap > 0.2 ? "14 14" : undefined}
+                  />
+                  <path
+                    d={`M 5650 540 Q 5500 ${600 + breakGap * 20} ${5340 + breakGap * 60} 540`}
+                    fill="none"
+                    stroke={breakGap > 0.2 ? PAL.coral : PAL.teal}
+                    strokeWidth={6}
+                    strokeDasharray={breakGap > 0.2 ? "14 14" : undefined}
+                  />
+                  {breakGap > 0.2 && <Mark x={5500} y={480} kind="cross" r={30} />}
+                </g>
+              </L>
+            )}
+
+            {/* Camera flash burst on group photo */}
+            {flashOp > 0.01 && (
+              <L kind="props">
+                <circle cx={5560} cy={360} r={220 * flashOp} fill="#fffbe0" opacity={0.65 * flashOp} stroke="none" />
+              </L>
+            )}
+          </g>
+        )}
+
+        {hostIn > 0.01 && (
+          <HostLive
+            now={now}
+            x={hostX}
+            y={FEET}
+            scale={HOST_S}
+            pose="free"
+            leftArm={24}
+            rightArm={114}
+            pointer="point"
+            facing={1}
+            opacity={hostIn}
+            mood={now >= T.wallCracked ? "surprised" : "worried"}
+          />
+        )}
+      </SocialSpaces>
+    </SafeShot>
+  );
+};
+
+const YEAR1_ROWS: readonly Row[] = [
+  { t: "Gums inflamed & pulling back", at: T.gumsPull, mark: "cross" },
+  { t: "Heavy chronic breath", at: T.heavyBreath, mark: "cross" },
+  { t: "Cavities near the nerves", at: T.cavitiesNerve, mark: "cross" },
+];
+
+/** Stylised Mouth | Heart & Brain brick wall that cracks open at T.wallCracked. */
+const MouthBodyWall0: React.FC<{ readonly now: number; readonly p: number; readonly crack: number }> = ({ p, crack }) => {
+  if (p <= 0.01) return null;
+  return (
+    <g opacity={clamp01(p * 1.4)} transform={`translate(1000 390) scale(${0.8 + 0.2 * clamp01(p)})`}>
+      {/* Left side: MOUTH */}
+      <rect x={-320} y={-150} width={270} height={290} rx={20} fill="#fde2e4" {...O} strokeWidth={2.8} />
+      <Txt x={-185} y={-90} t="YOUR MOUTH" size={34} color={PAL.coral} />
+      <Txt x={-185} y={20} t="INFLAMED" size={30} color={PAL.navy} />
+      <Txt x={-185} y={62} t="POCKETS" size={30} color={PAL.navy} />
+
+      {/* Right side: HEART & BRAIN */}
+      <rect x={50} y={-150} width={270} height={290} rx={20} fill="#dff0f7" {...O} strokeWidth={2.8} />
+      <Txt x={185} y={-90} t="HEART & BRAIN" size={34} color={PAL.blue} />
+      <Txt x={185} y={20} t="SEALED OFF?" size={30} color={PAL.navy} />
+      <Txt x={185} y={62} t="NOT ANYMORE" size={30} color={crack > 0.2 ? PAL.coral : PAL.navy} />
+
+      {/* Dividing brick wall at the jawline */}
+      <g transform={`translate(${-crack * 14} 0)`}>
+        <rect x={-36} y={-165} width={36} height={320} rx={6} fill="#c97a63" {...O} strokeWidth={2.6} />
+      </g>
+      <g transform={`translate(${crack * 14} 0)`}>
+        <rect x={0} y={-165} width={36} height={320} rx={6} fill="#c97a63" {...O} strokeWidth={2.6} />
+      </g>
+      {crack > 0.05 && (
+        <path
+          d="M 0 -165 L -16 -90 L 14 -10 L -18 75 L 8 155"
+          fill="none"
+          stroke="#ffe135"
+          strokeWidth={8}
+          strokeLinecap="round"
+          opacity={crack}
+        />
+      )}
+    </g>
+  );
+};
+const MouthBodyWall = layered("overlay", MouthBodyWall0);
+
+const Year1Card0: React.FC<{ readonly now: number; readonly p: number }> = ({ now, p }) => {
+  if (p <= 0.01) return null;
+  return (
+    <g opacity={p}>
+      <rect x={80} y={115} width={540} height={355} rx={22} fill={PAL.paper} {...O} strokeWidth={2.8} />
+      <Txt x={350} y={175} t="CLOSE TO YEAR 1" size={38} color={PAL.navy} />
+      <ListRows now={now} x={155} y={245} rows={YEAR1_ROWS} gap={72} size={34} color={INK} />
+    </g>
+  );
+};
+const Year1Card = layered("overlay", Year1Card0);
+
+const Shifts2Overlay: React.FC<{ readonly now: number }> = ({ now }) => {
+  const quoteWin = win(now, T.questionnaire, T.third - 0.15, 0.25, 0.25);
+  const cycleWin = win(now, T.loopCloses, T.year1 - 0.15, 0.25, 0.25);
+  const year1Win = win(now, T.year1, ACT5_END + 1, 0.25, 0.25);
+  const wallWin = win(now, T.ceiling - 0.3, ACT5_END + 1, 0.25, 0.25);
+
+  return (
+    <g>
+      {/* Shift 2 */}
+      <ToolCard x={440} y={135} n={2} t="THE HAND SHIELD" p={win(now, T.second, T.questionnaire - 0.15, 0.25, 0.25)} />
+      <QuoteCard
+        x={1250}
+        y={255}
+        w={1040}
+        size={38}
+        lines={["I sometimes catch myself holding my hand", "in front of my mouth to hide my teeth."]}
+        who="PIDAQ Dental Impact Questionnaire"
+        p={quoteWin}
+      />
+
+      {/* Shift 3 */}
+      <ToolCard x={460} y={135} n={3} t="EYE CONTACT DRIFTS" p={win(now, T.third, T.lessSure - 0.15, 0.25, 0.25)} />
+      <Chip
+        x={1450}
+        y={155}
+        t="MEETINGS · DATES · INTERVIEWS"
+        p={win(now, T.meetings - 1.0, T.fourth - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#fff1c9"
+      />
+
+      {/* Shift 4 */}
+      <ToolCard x={420} y={135} n={4} t="YOU SHRINK" p={win(now, T.fourth, T.halfStep - 0.15, 0.25, 0.25)} />
+      <Chip
+        x={450}
+        y={145}
+        t="½ STEP BACK · MOUTH TILTED DOWN"
+        p={win(now, T.halfStep, T.fifth - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#fde2e4"
+      />
+
+      {/* Shift 5 */}
+      <ToolCard x={480} y={135} n={5} t="WARMTH LOOP BREAKS" p={win(now, T.fifth, T.duckingOut - 0.15, 0.25, 0.25)} />
+      <Chip
+        x={440}
+        y={145}
+        t="DUCKING OUT OF PHOTOS & LUNCHES"
+        p={win(now, T.duckingOut, T.loopCloses - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#fff1c9"
+      />
+
+      {cycleWin > 0.01 && (
+        <g opacity={cycleWin}>
+          <Cycle
+            x={255}
+            y={430}
+            r={135}
+            labels={["FEEL JUDGED", "GUARD FACE", "LOOK COLD"]}
+            p={ease(now, T.loopCloses, T.looksCold + 0.6)}
+            spin={0}
+            size={28}
+          />
+          <Chip
+            x={290}
+            y={120}
+            t="DISTANCE → WORST FEAR"
+            p={win(now, T.worstFear, T.year1 - 0.15, 0.25, 0.25)}
+            size={30}
+            fill="#fde2e4"
+          />
+        </g>
+      )}
+
+      <Chip
+        x={1400}
+        y={145}
+        t="POOR ORAL HEALTH ↔ LONELINESS"
+        p={win(now, T.loneliness, T.year1 - 0.15, 0.25, 0.25)}
+        size={34}
+        fill="#dff0f7"
+      />
+
+      <HandCaption
+        now={now}
+        text="edits your personality"
+        start={T.edits - 0.2}
+        end={T.edits + 1.2}
+        hide={T.year1 - 0.1}
+        x={960}
+        y={980}
+        size={56}
+      />
+
+      {/* Year 1 Recap List + Wall Cracks */}
+      <Year1Card now={now} p={year1Win} />
+
+      <MouthBodyWall now={now} p={wallWin} crack={ease(now, T.wallCracked - 0.2, T.wallCracked + 0.7)} />
+    </g>
+  );
+};
+
+const viewShifts2 = (now: number) => (
+  <g>
+    <Shifts2View now={now} />
+    <Shifts2Overlay now={now} />
+  </g>
+);
+
+const Act5Body: React.FC<{ readonly now: number }> = ({ now }) => (
+  <Chain
+    now={now}
+    steps={[
+      { until: CUT_DINNER5, view: viewMuseum5, fill: { color: "#fae0ca", x: 960, y: 540 } },
+      { until: CUT_SHIFT1, view: viewDinner5, fill: { color: "#f4ede0", x: 960, y: 540 } },
+      { until: CUT_SHIFTS2, view: viewShift1, fill: { color: "#fae0ca", x: 960, y: 540 } },
+      { until: ACT5_END + 999, view: viewShifts2 },
+    ]}
+  />
+);
+
+export const ACT5_SCENES = [mkScene("Act5", ACT5_START, ACT5_END, Act5Body)];
+
+export const ACT5_SFX: SfxCue[] = [
+  cue(T.y2008, "pop"),
+  cue(T.kershaw, "pop-small"),
+  cue(T.normal, "camera-shutter"),
+  cue(T.whitened, "sparkle-twinkle"),
+  cue(T.decay, "click"),
+  cue(T.fourTraits, "swipe"),
+  cue(T.socialSkill, "pop-small"),
+  cue(T.intelligence, "pop-small"),
+  cue(T.psychAdj, "pop-small"),
+  cue(T.relSat, "pop-small"),
+  cue(T.scoredLower, "power-down"),
+  cue(T.scoredHigher, "ding"),
+  cue(T.otherStudies, "swipe"),
+  cue(T.fewBones, "pop"),
+  cue(T.withClass, "click"),
+  cue(CUT_DINNER5 - 0.5, "whoosh"),
+  cue(T.month6, "clock-tick"),
+  cue(T.laugh, "pop-small"),
+  cue(T.eyesDrop, "swipe"),
+  cue(T.alarm, "heartbeat", 0.75),
+  cue(T.fiveShifts, "notification"),
+  cue(CUT_SHIFT1 - 0.5, "whoosh"),
+  cue(T.first, "pop"),
+  cue(T.duchenne, "camera-shutter"),
+  cue(T.pullsUp, "camera-shutter"),
+  cue(T.brakes, "click"),
+  cue(T.sealed, "power-down"),
+  cue(T.strangers, "pop-small"),
+  cue(T.guarded, "pop"),
+  cue(CUT_SHIFTS2 - 0.5, "whoosh"),
+  cue(T.second, "pop"),
+  cue(T.handFlies, "whoosh-soft"),
+  cue(T.questionnaire, "marker"),
+  cue(T.third, "pop"),
+  cue(T.glanceAside, "swipe"),
+  cue(T.brightLights, "ding"),
+  cue(T.fourth, "pop"),
+  cue(T.halfStep, "footsteps"),
+  cue(T.clipWords, "click"),
+  cue(T.fifth, "pop"),
+  cue(T.loopBreaks, "slam", 0.65),
+  cue(T.duckingOut, "camera-shutter"),
+  cue(T.loopCloses, "whoosh-soft"),
+  cue(T.loneliness, "pop-small"),
+  cue(T.edits, "marker"),
+  cue(T.year1, "clock-tick"),
+  cue(T.gumsPull, "pop-small"),
+  cue(T.heavyBreath, "pop-small"),
+  cue(T.cavitiesNerve, "pop-small"),
+  cue(T.ceiling, "swipe"),
+  cue(T.wallCracked, "boom", 0.7),
+];

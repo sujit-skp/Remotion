@@ -1,0 +1,489 @@
+// Story 15 · ACT 1 "The quiet experiment" (0 → "Let's start the clock.").
+//  A  NIGHT FLAT, bedroom (11:30 PM): ActCard opener; Owen in bed lights-off; thought taps his shoulder ("forgot to brush").
+//  B  (camera glides) bathroom: cold floor, blinding mirror light, deal ("brush twice tomorrow"); morning rush (oversleep,
+//     coffee, elevator mint, skip again); Saturday afternoon staring at dry toothbrush → "What if I just stopped?"
+//  C  Host Trump joins: "not survival" (shower/clothes/work ✓) → 4 crossed-out habits (brush/paste/floss/mouthwash) →
+//     "bad breath, yellow teeth, one cavity" pushed aside → 3 impact picture cards (stone, smile, brain) →
+//     roadmap (Hopkins Pepsodent ARCHIVE ad, 1965 lab, Stone Age cave) → Stopwatch starts → MouthDive into Owen's mouth.
+import React from "react";
+import { SfxCue } from "../ExtremeWealth/lib/sfx";
+import { ARCHIVE } from "./archive";
+import { Chip, ThoughtCloud, win } from "./lib/bits";
+import { ListRows, Panel } from "./lib/beats";
+import { ActCard, cue, mid } from "./lib/cards";
+import { CAST_S, HOST_S, INK, O, Owen, PAL } from "./lib/cast";
+import { HostLive } from "./lib/host";
+import { BrainSide, Mark, clamp01, ease, pop } from "./lib/kit";
+import { Mint, Stopwatch, Toothbrush, ToothpasteTube } from "./lib/props";
+import { L, layered } from "./lib/qa";
+import { mkScene } from "./lib/scene";
+import { FEET, FLAT, FLAT_W, MOUTH_W, MouthWorld, NightFlat } from "./lib/sets";
+import { MouthDive } from "./lib/transitions";
+import { ArchivePhoto, HandCaption, Txt } from "./lib/ui";
+import { CamKey, SafeShot, circleOnScreen, screenPos, walk } from "./lib/view";
+import { at } from "./lib/words";
+
+export const ACT1_START = 0;
+
+const T = {
+  eleven30: at("eleven-thirty"),
+  fourteen: at("fourteen days"),
+  lose: at("do you lose"),
+  small: at("starts so small"),
+  bed: at("finally in bed"),
+  tap: at("taps you on"),
+  forgot: at("forgot to brush"),
+  floor: at("bathroom floor is cold"),
+  mirror: at("mirror light is blinding"),
+  deal: at("make the deal"),
+  twice: at("brush twice as long"),
+  oversleep: at("Tomorrow you oversleep"),
+  coffee: at("grab a coffee"),
+  mint: at("pop a mint"),
+  nobody: at("nobody can tell"),
+  exhausted: at("next night you"),
+  saturday: at("Saturday afternoon"),
+  dry: at("dry toothbrush"),
+  strange: at("half-serious thought"),
+  stopped: at("What if I just stopped"),
+  survival: at("some survival experiment"),
+  shower: at("You still shower"),
+  drop: at("drop one"),
+  noBrush: at("No toothbrush"),
+  noPaste: at("no toothpaste"),
+  noFloss: at("no floss"),
+  noWash: at("no mouthwash"),
+  ends: at("story ends"),
+  breath: at("Bad breath"),
+  yellow: at("yellow teeth"),
+  cavity: at("one cavity"),
+  next: at("what happens next"),
+  stone: at("turns to stone"),
+  smile: at("how you smile"),
+  brain: at("human brain"),
+  adMan: at("advertising man"),
+  lab65: at("1965 experiment"),
+  cave: at("Stone Age cave"),
+  clock: at("start the clock"),
+};
+
+export const ACT1_END = mid("Let's start the clock.", "Here is the first thing", 0);
+const DIVE_DUR = 0.85;
+const DIVE_START = ACT1_END - DIVE_DUR;
+
+const OWEN_BED_X = FLAT.bed - 120;
+const OWEN_BATH_X = FLAT.sink - 320;
+const HOST_BATH_X = FLAT.cup + 180;
+
+const FLAT_KEYS: readonly CamKey[] = [
+  [0, 1.0, 960, 540],
+  [T.small, 1.04, 860, 520],
+  [T.tap, 1.12, 740, 480],
+  [T.forgot + 0.6, 1.16, 620, 500],
+  [T.floor - 0.1, 1.15, 1650, 540],
+  [T.mirror + 0.3, 1.12, 3050, 490],
+  [T.deal, 1.05, 3150, 540],
+  [T.oversleep, 1.06, 1980, 540],
+  [T.mint + 0.5, 1.08, 2320, 540],
+  [T.exhausted, 1.04, 2650, 540],
+  [T.saturday, 1.08, 3360, 480],
+  [T.dry + 0.8, 1.38, 3540, 360],
+  [T.stopped + 0.4, 1.0, 3120, 540],
+  [T.noBrush, 1.0, 3120, 540],
+  [T.ends, 1.02, 3140, 520],
+  [T.next, 1.0, 3450, 540],
+  [T.adMan, 1.02, 3450, 530],
+  [T.clock - 0.6, 1.0, 3420, 540],
+  [ACT1_END, 1.16, 3140, 500],
+];
+
+const walkPosAt = (now: number) => {
+  if (now >= T.oversleep && now < T.saturday) {
+    return now < T.exhausted + 0.6
+      ? walk(now, T.oversleep, T.exhausted + 0.6, 1650, 2380)
+      : walk(now, T.exhausted + 0.6, T.saturday, 2380, OWEN_BATH_X);
+  }
+  return walk(now, T.floor - 0.1, T.mirror + 0.5, FLAT.hall, OWEN_BATH_X);
+};
+
+/** Small coffee cup prop (world/overlay icon). */
+const CoffeeCup0: React.FC<{ readonly x: number; readonly y: number; readonly s?: number }> = ({ x, y, s = 1 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`} {...O} strokeWidth={2.2 / s}>
+    <path d="M -22 -18 L 22 -18 L 16 26 Q 0 32 -16 26 Z" fill={PAL.paper} />
+    <path d="M -26 -24 L 26 -24 L 24 -14 L -24 -14 Z" fill={PAL.coral} />
+    <path d="M 20 -8 Q 34 -8 34 4 Q 34 16 18 16" fill="none" strokeWidth={4 / s} />
+    <path d="M -8 -34 Q -12 -46 -4 -54 M 6 -34 Q 2 -46 10 -54" fill="none" stroke="#9aa3ad" strokeWidth={3 / s} />
+  </g>
+);
+const CoffeeCup = layered("props", CoffeeCup0);
+
+/** Small floss spool & mouthwash bottle icons (for crossed-out habit list). */
+const HabitIcon0: React.FC<{
+  readonly kind: "brush" | "paste" | "floss" | "wash";
+  readonly x: number;
+  readonly y: number;
+  readonly crossed: boolean;
+}> = ({ kind, x, y, crossed }) => (
+  <g transform={`translate(${x} ${y})`}>
+    <rect x={-198} y={-46} width={396} height={92} rx={18} fill={PAL.paper} {...O} strokeWidth={2.6} />
+    <g transform="translate(-128 0)">
+      {kind === "brush" && <Toothbrush x={0} y={4} s={0.48} rot={-12} />}
+      {kind === "paste" && <ToothpasteTube x={0} y={0} s={0.48} />}
+      {kind === "floss" && (
+        <g {...O}>
+          <rect x={-22} y={-26} width={44} height={52} rx={8} fill={PAL.skyLight} />
+          <circle cx={0} cy={0} r={13} fill={PAL.paper} />
+          <path d="M 12 -14 Q 26 -24 32 -10" fill="none" stroke={PAL.navy} strokeWidth={2.4} />
+        </g>
+      )}
+      {kind === "wash" && (
+        <g {...O}>
+          <rect x={-18} y={-16} width={36} height={42} rx={6} fill="#76d1c6" />
+          <rect x={-9} y={-28} width={18} height={12} rx={3} fill={PAL.navy} />
+          <rect x={-12} y={-4} width={24} height={20} rx={3} fill={PAL.paper} />
+        </g>
+      )}
+    </g>
+    <Txt
+      x={20}
+      y={12}
+      t={kind === "brush" ? "NO BRUSH" : kind === "paste" ? "NO PASTE" : kind === "floss" ? "NO FLOSS" : "NO RINSE"}
+      size={36}
+      color={PAL.navy}
+    />
+    {crossed && <Mark x={156} y={0} kind="cross" r={24} />}
+  </g>
+);
+const HabitIcon = layered("overlay", HabitIcon0);
+
+/** Framed archive preview inside screen space for roadmap cards. */
+const RoadmapArchive0: React.FC<{
+  readonly x: number;
+  readonly y: number;
+  readonly p: number;
+  readonly title: string;
+}> = ({ x, y, p, title }) => {
+  if (p <= 0.01) return null;
+  const w = 390;
+  const h = 270;
+  return (
+    <g opacity={clamp01(p * 1.6)} transform={`translate(${x} ${y}) scale(${0.75 + 0.25 * Math.min(1, p)})`}>
+      <rect x={-w / 2 + 8} y={-h / 2 + 10} width={w} height={h} rx={22} fill={INK} opacity={0.16} stroke="none" />
+      <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={22} fill={PAL.paper} {...O} strokeWidth={3} />
+      <rect x={-w / 2} y={-h / 2} width={w} height={52} rx={20} fill={PAL.mustard} {...O} />
+      <Txt x={0} y={-h / 2 + 37} t={title} size={34} color={PAL.navy} />
+      <foreignObject x={-w / 2 + 16} y={-h / 2 + 58} width={w - 32} height={h - 98}>
+        <ArchivePhoto src={ARCHIVE.pepsodent1929_08.src} p={clamp01(p)} fit="cover" />
+      </foreignObject>
+      <rect x={-w / 2 + 16} y={-h / 2 + 58} width={w - 32} height={h - 98} fill="none" {...O} />
+      <Txt x={0} y={h / 2 - 12} t={ARCHIVE.pepsodent1929_08.credit} size={22} color={PAL.blue} />
+    </g>
+  );
+};
+const RoadmapArchive = layered("overlay", RoadmapArchive0);
+
+const FlatView: React.FC<{ readonly now: number }> = ({ now }) => {
+  const inBed = now < T.floor - 0.1;
+  const lamp = now < T.bed ? 0.9 : now < T.floor ? 0.28 : now < T.mirror ? 1.0 : now < T.oversleep ? 1.65 : 1.0;
+  const owenWalk = walkPosAt(now);
+  const holdingCoffee = now >= T.coffee && now < T.mint;
+  const holdingMint = now >= T.mint && now < T.exhausted;
+  const brushAway = ease(now, T.stopped, T.stopped + 0.7);
+  const owenExpr =
+    now < T.tap
+      ? "tired"
+      : now < T.twice
+        ? "worried"
+        : now < T.oversleep
+          ? "smug"
+          : now < T.saturday
+            ? "tired"
+            : now < T.stopped
+              ? "neutral"
+              : now < T.clock
+                ? "smug"
+                : "happy";
+  const showTeeth = now >= T.clock - 0.4 ? "clean" : undefined;
+  const hostIn = ease(now, T.survival - 0.3, T.survival + 0.3);
+  const showStopped = now > T.stopped && now < T.survival + 0.5;
+  return (
+    <SafeShot now={now} keys={FLAT_KEYS} worldW={FLAT_W}>
+      <NightFlat lamp={lamp} clockText={now < T.oversleep ? "11:30" : now < T.saturday ? "08:15" : "14:00"}>
+        {/* Dry toothbrush in bathroom cup, gently pushed away on "What if I just stopped?" */}
+        <Toothbrush
+          x={FLAT.cup + brushAway * 130}
+          y={FEET - 438 + brushAway * 40}
+          s={0.95}
+          rot={-70 - brushAway * 25}
+        />
+        <ToothpasteTube x={FLAT.cup + 130} y={FEET - 356} s={0.8} />
+
+        {inBed ? (
+          <Owen
+            x={OWEN_BED_X}
+            y={FEET}
+            scale={CAST_S}
+            sitting
+            expression={owenExpr}
+            rightArm={now > T.tap && now < T.floor ? 55 : 22}
+            leftArm={20}
+          />
+        ) : (
+          <Owen
+            x={owenWalk.x}
+            y={FEET}
+            scale={CAST_S}
+            walkPhase={owenWalk.walkPhase}
+            expression={owenExpr}
+            teeth={showTeeth}
+            hold={holdingCoffee ? <CoffeeCup x={0} y={-8} s={0.9} /> : holdingMint ? <Mint x={0} y={-6} s={0.9} /> : undefined}
+            rightArm={holdingCoffee || holdingMint ? 72 : showStopped ? 85 : now > T.mirror && now < T.deal ? 110 : 28}
+            leftArm={24}
+          />
+        )}
+
+        {hostIn > 0.01 && (
+          <HostLive
+            now={now}
+            x={HOST_BATH_X}
+            y={FEET}
+            scale={HOST_S}
+            facing={-1}
+            pose="free"
+            leftArm={24}
+            rightArm={115}
+            pointer="point"
+            opacity={hostIn}
+            mood={now > T.brain ? "surprised" : "happy"}
+          />
+        )}
+      </NightFlat>
+    </SafeShot>
+  );
+};
+
+const FlatOverlay: React.FC<{ readonly now: number }> = ({ now }) => {
+  const introChips = win(now, T.fourteen, T.bed - 0.2, 0.3, 0.3);
+  const tapCloud = win(now, T.tap, T.floor - 0.45, 0.25, 0.3);
+  const dealCloud = win(now, T.deal, T.oversleep - 0.55, 0.25, 0.3);
+  const morning = win(now, T.oversleep, T.saturday - 0.65, 0.3, 0.3);
+  const satChip = win(now, T.saturday, T.dry + 1.0, 0.25, 0.3);
+  const showerList = win(now, T.shower, T.noBrush - 0.2, 0.3, 0.3);
+  const habitList = win(now, T.noBrush, T.ends - 0.2, 0.25, 0.3);
+  const mythIcons = win(now, T.ends, T.next - 0.35, 0.25, 0.3);
+  const impactCards = win(now, T.stone, T.adMan - 0.2, 0.3, 0.3);
+  const roadmap = win(now, T.adMan, T.clock - 0.85, 0.3, 0.3);
+  const clockP = pop(now, T.clock - 0.45) * (1 - ease(now, DIVE_START - 0.12, DIVE_START + 0.06));
+
+  const bedHead = screenPos(FLAT_KEYS, now, OWEN_BED_X, FEET - 228 * CAST_S, FLAT_W);
+  const tapCloudX = bedHead.x + 370;
+  const tapCloudY = Math.max(195, bedHead.y - 190);
+  const walkPos = walkPosAt(now);
+  const bathHead = screenPos(FLAT_KEYS, now, walkPos.x, FEET - 270 * CAST_S, FLAT_W);
+  const dealCloudX = bathHead.x - 360;
+  const dealCloudY = Math.max(200, bathHead.y - 140);
+  const showDealCloud = dealCloud > 0.01 && dealCloudX >= 230 && dealCloudX <= 1690;
+
+  return (
+    <g>
+      <ActCard now={now} at={0.15} out={T.small - 0.2} n="ACT 1" title="THE QUIET EXPERIMENT" color={PAL.teal} />
+
+      {introChips > 0.01 && (
+        <g opacity={introChips}>
+          <Chip x={1420} y={240} t="14 DAYS → STONE" p={pop(now, T.fourteen)} size={42} fill="#fff1c9" />
+          <Chip x={1420} y={360} t="WHAT ELSE DO YOU LOSE?" p={pop(now, T.lose)} size={36} fill="#fde2e4" />
+        </g>
+      )}
+
+      <ThoughtCloud x={tapCloudX} y={tapCloudY} from={{ x: bedHead.x + 95, y: bedHead.y - 45 }} p={tapCloud}>
+        <Txt x={tapCloudX} y={tapCloudY - 14} t="Forgot to brush" size={36} color={PAL.navy} />
+        <Txt x={tapCloudX} y={tapCloudY + 34} t="my teeth..." size={36} color={PAL.coral} />
+      </ThoughtCloud>
+
+      <HandCaption now={now} text="cold floor · bright mirror" start={T.floor} end={T.mirror + 0.1} hide={T.deal - 0.4} x={100} y={230} anchor="start" size={48} />
+
+      {showDealCloud && (
+        <ThoughtCloud x={dealCloudX} y={dealCloudY} from={{ x: bathHead.x - 95, y: bathHead.y - 45 }} p={dealCloud}>
+          <Txt x={dealCloudX} y={dealCloudY - 14} t="Brush TWICE as long" size={36} color={PAL.navy} />
+          <Txt x={dealCloudX} y={dealCloudY + 34} t="tomorrow..." size={36} color={PAL.blue} />
+        </ThoughtCloud>
+      )}
+
+      {morning > 0.01 && (
+        <g opacity={morning}>
+          <Panel x={1220} y={120} w={520} h={245} p={pop(now, T.oversleep)} title="8:15 AM · OVERSLEPT" vx={0} vy={0} vw={520} vh={180}>
+            <CoffeeCup x={110} y={95} s={1.45} />
+            <Txt x={315} y={106} t="GRAB COFFEE" size={38} color={PAL.coral} />
+          </Panel>
+          <Panel x={1220} y={400} w={520} h={235} p={pop(now, T.mint)} title="ELEVATOR FIX" vx={0} vy={0} vw={520} vh={170} color="#e5f7f3">
+            <Mint x={105} y={88} s={1.45} />
+            <Txt x={315} y={98} t="POP A MINT" size={38} color={PAL.navy} />
+          </Panel>
+          <Chip x={1480} y={710} t="EXHAUSTED → SKIP AGAIN" p={pop(now, T.exhausted)} size={36} fill="#fde2e4" />
+        </g>
+      )}
+
+      {satChip > 0.01 && (
+        <g opacity={satChip}>
+          <Chip x={310} y={104} t="SATURDAY · DRY BRUSH" p={pop(now, T.saturday)} size={36} fill="#fff1c9" />
+        </g>
+      )}
+      <HandCaption now={now} text="what if I just stopped?" start={T.stopped} end={T.stopped + 1.0} hide={T.survival - 0.3} x={960} y={980} size={56} />
+
+      {showerList > 0.01 && (
+        <L kind="overlay">
+          <g opacity={showerList}>
+            <rect x={75} y={135} width={490} height={390} rx={24} fill={PAL.paper} {...O} strokeWidth={3} />
+            <Txt x={320} y={200} t="EVERYTHING ELSE NORMAL" size={34} color={PAL.navy} />
+            <ListRows
+              now={now}
+              x={160}
+              y={278}
+              gap={82}
+              size={38}
+              color={PAL.ink}
+              rows={[
+                { t: "shower & clothes", at: T.shower, mark: "tick" },
+                { t: "drink water", at: T.shower + 1.6, mark: "tick" },
+                { t: "go to work", at: T.shower + 2.8, mark: "tick" },
+              ]}
+            />
+          </g>
+        </L>
+      )}
+
+      {habitList > 0.01 && (
+        <g opacity={habitList}>
+          <Chip x={300} y={130} t="DROP ONE 2-MIN HABIT" p={pop(now, T.drop)} size={34} fill="#fff1c9" />
+          <HabitIcon kind="brush" x={275} y={248} crossed={now >= T.noBrush} />
+          {now >= T.noPaste && <HabitIcon kind="paste" x={275} y={362} crossed />}
+          {now >= T.noFloss && <HabitIcon kind="floss" x={275} y={476} crossed />}
+          {now >= T.noWash && <HabitIcon kind="wash" x={275} y={590} crossed />}
+        </g>
+      )}
+
+      {mythIcons > 0.01 && (
+        <g opacity={mythIcons}>
+          <Chip x={285} y={145} t="WHAT PEOPLE EXPECT" p={pop(now, T.ends)} size={34} fill="#fff1c9" />
+          <Chip x={285} y={265} t="1. BAD BREATH" p={pop(now, T.breath)} size={36} />
+          <Chip x={285} y={380} t="2. YELLOW TEETH" p={pop(now, T.yellow)} size={36} />
+          <Chip x={285} y={495} t="3. ONE CAVITY, DONE" p={pop(now, T.cavity)} size={34} />
+        </g>
+      )}
+
+      {impactCards > 0.01 && (
+        <g opacity={impactCards}>
+          <Panel x={720} y={95} w={350} h={245} p={pop(now, T.stone)} title="TURNS TO STONE" vx={0} vy={0} vw={350} vh={175} color="#fff3d6">
+            <rect x={130} y={28} width={90} height={125} rx={16} fill="#ffffff" {...O} />
+            <path d="M 123 116 Q 175 96 227 116 L 229 148 L 121 148 Z" fill="#c78b2a" {...O} />
+          </Panel>
+          <Panel x={1095} y={95} w={370} h={245} p={pop(now, T.smile)} title="CHANGES YOUR SMILE" vx={0} vy={0} vw={370} vh={175} color="#fde4de">
+            <circle cx={185} cy={86} r={58} fill="#ffffff" {...O} />
+            <circle cx={165} cy={74} r={5.5} fill={INK} stroke="none" />
+            <circle cx={205} cy={74} r={5.5} fill={INK} stroke="none" />
+            <path d="M 163 104 L 207 104" stroke={INK} strokeWidth={4.5} />
+          </Panel>
+          <Panel x={1490} y={95} w={360} h={245} p={pop(now, T.brain)} title="IN THE HUMAN BRAIN" vx={0} vy={0} vw={360} vh={175} color="#f5e3ed">
+            <BrainSide x={180} y={92} s={0.32} dmn={0.9} sg={0.8} />
+          </Panel>
+        </g>
+      )}
+
+      {roadmap > 0.01 && (
+        <g opacity={roadmap}>
+          <RoadmapArchive x={915} y={225} p={pop(now, T.adMan)} title="1920s · THE FILM" />
+          <Panel x={1135} y={100} w={345} h={245} p={pop(now, T.lab65)} title="1965 EXPERIMENT" vx={0} vy={0} vw={345} vh={175} color="#dff0ea">
+            <Txt x={172} y={76} t="ALL 12 VOLUNTEERS" size={34} color={PAL.coral} />
+            <Txt x={172} y={124} t="GOT GINGIVITIS" size={34} color={PAL.navy} />
+          </Panel>
+          <Panel x={1505} y={100} w={345} h={245} p={pop(now, T.cave)} title="STONE AGE CAVE" vx={0} vy={0} vw={345} vh={175} color="#f3e5cf">
+            <Txt x={172} y={76} t="51.2% CAVITIES" size={34} color={PAL.coral} />
+            <Txt x={172} y={124} t="FLIPS THE STORY" size={34} color={PAL.navy} />
+          </Panel>
+        </g>
+      )}
+
+      {clockP > 0.01 && (
+        <g opacity={clamp01(clockP * 1.5)}>
+          <Stopwatch x={1240} y={260} s={1.2} now={now} running label="EXPERIMENT: DAY 0" />
+        </g>
+      )}
+    </g>
+  );
+};
+
+const viewFlat = (now: number) => (
+  <g>
+    <FlatView now={now} />
+    <FlatOverlay now={now} />
+  </g>
+);
+
+const mouthLanding = (
+  <SafeShot now={ACT1_END} keys={[[ACT1_END, 1.0, 1800, 540]]} worldW={MOUTH_W}>
+    <MouthWorld now={ACT1_END}>
+      <HostLive now={ACT1_END} x={1280} y={FEET} scale={HOST_S} pose="rest" mood="happy" />
+    </MouthWorld>
+  </SafeShot>
+);
+
+const Act1Body: React.FC<{ readonly now: number }> = ({ now }) => {
+  if (now >= DIVE_START) {
+    const mouth = circleOnScreen(
+      FLAT_KEYS,
+      now,
+      { x: OWEN_BATH_X + 7, y: FEET - 296 * CAST_S, r: 34 },
+      FLAT_W,
+    );
+    return (
+      <MouthDive
+        now={now}
+        start={DIVE_START}
+        dur={DIVE_DUR}
+        mouth={mouth}
+        outside={viewFlat(now)}
+        inside={mouthLanding}
+      />
+    );
+  }
+  return viewFlat(now);
+};
+
+export const ACT1_SCENES = [mkScene("Act1", ACT1_START, ACT1_END, Act1Body)];
+
+export const ACT1_SFX: SfxCue[] = [
+  cue(0.15, "clock-tick"),
+  cue(T.fourteen, "pop"),
+  cue(T.lose, "pop-small"),
+  cue(T.tap, "knock"),
+  cue(T.floor, "footsteps"),
+  cue(T.mirror, "ding"),
+  cue(T.deal, "pop-small"),
+  cue(T.oversleep, "whoosh-soft"),
+  cue(T.coffee, "clink"),
+  cue(T.mint, "pop-small"),
+  cue(T.exhausted, "power-down"),
+  cue(T.saturday, "swipe"),
+  cue(T.stopped, "whoosh-soft"),
+  cue(T.shower, "pop"),
+  cue(T.shower + 1.6, "pop-small"),
+  cue(T.shower + 2.8, "pop-small"),
+  cue(T.drop, "swipe"),
+  cue(T.noBrush, "click"),
+  cue(T.noPaste, "click"),
+  cue(T.noFloss, "click"),
+  cue(T.noWash, "click"),
+  cue(T.ends, "pop"),
+  cue(T.breath, "pop-small"),
+  cue(T.yellow, "pop-small"),
+  cue(T.cavity, "pop-small"),
+  cue(T.next, "whoosh"),
+  cue(T.stone, "stone-grind"),
+  cue(T.smile, "pop"),
+  cue(T.brain, "notification"),
+  cue(T.adMan, "camera-shutter"),
+  cue(T.lab65, "pop"),
+  cue(T.cave, "pop"),
+  cue(T.clock, "deskbell"),
+  cue(DIVE_START, "whoosh"),
+];

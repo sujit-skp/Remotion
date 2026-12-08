@@ -1,0 +1,496 @@
+// Story 15 · ACT 9 "Back to 11:30" (ACT8_END → FILM_END).
+//  A  NIGHT FLAT (11:30 PM → bathroom):
+//     - Bedroom 11:30 lights off: Owen wonders if two minutes are worth it → gets up, walks to bathroom.
+//     - Owen brushes at the sink; mirror Inset shows MouthWorld bacterial city breaking up & dispersing.
+//     - Credit-card wound closes & stays sealed ("WOUND KEPT CLOSED").
+//  B  SOCIAL SPACES (crowded room → finale):
+//     - Owen laughs freely with Nina & coworkers (open Duchenne smile, eye-to-eye, no hand over mouth).
+//     - "Two minutes, twice a day" card → Comment Question Card → Bazinga Reality Subscribe End Card (with
+//       branding/br-logo-transparent.png). Last 2 s fade to black in compositions.tsx.
+import React from "react";
+import { SfxCue } from "../ExtremeWealth/lib/sfx";
+import { Chain, Panel } from "./lib/beats";
+import { Chip, ThoughtCloud, win } from "./lib/bits";
+import { ActCard, Stamp, cue, mid } from "./lib/cards";
+import { CAST_S, HOST_S, Nina, O, Owen, PAL, Person } from "./lib/cast";
+import { HostLive } from "./lib/host";
+import { Mark, clamp01, ease, lerp, pop } from "./lib/kit";
+import { Cocci, Filament, Mutans } from "./lib/microbes";
+import { CreditCard, Toothbrush, ToothpasteTube } from "./lib/props";
+import { layered } from "./lib/qa";
+import { Inset, mkScene } from "./lib/scene";
+import {
+  FEET,
+  FLAT,
+  FLAT_W,
+  MouthWorld,
+  NightFlat,
+  SOCIAL_W,
+  SocialSpaces,
+} from "./lib/sets";
+import { MatchFill } from "./lib/transitions";
+import { HandCaption, SvgImg, Txt } from "./lib/ui";
+import { CamKey, SafeShot, screenPos, walk } from "./lib/view";
+import { at, endOf } from "./lib/words";
+import { ACT8_END } from "./act8";
+
+export const ACT9_START = ACT8_END;
+const A0 = ACT9_START;
+
+const T = {
+  goBack: at("So let's go back", A0),
+  eleven30: at("Eleven-thirty, lights off", A0),
+  worthTrouble: at("worth the trouble", A0),
+  otherSide: at("other side of", A0),
+  polishing: at("polishing enamel", A0),
+  breakingUp: at("breaking up a three-day", A0),
+  turnsStone: at("turns to stone", A0),
+  creditWound: at("credit-card-sized wound", A0),
+  inflamBlood: at("inflammation into your blood", A0),
+  untilGone: at("until it is gone", A0),
+
+  freedomLaugh: at("freedom to laugh", A0),
+  crowdedRoom: at("crowded room", A0),
+  inEye: at("someone in the eye", A0),
+  hideMouth: at("hide your mouth", A0),
+  twoMinTwice: at("Two minutes, twice a day", A0),
+  ecosystem: at("ancient ecosystem", A0),
+  inComments: at("in the comments", A0),
+  hiddenSmile: at("hidden your smile", A0),
+  stayedQuiet: at("stayed quiet about", A0),
+  readEvery: at("read every comment", A0),
+  differently: at("toothbrush differently tonight", A0),
+  subscribe: at("subscribe to Bazinga Reality", A0),
+  seeYouNext: at("see you in the next one", A0),
+};
+
+const CUT_LAUGH = mid("until it is gone.", "The freedom to laugh", A0);
+export const FILM_END = Math.round((endOf("see you in the next one", A0) + 2.5) * 30) / 30;
+const TRANS_DUR = 0.65;
+
+const OWEN_BED_X = FLAT.bed - 120;
+const OWEN_BATH_X = FLAT.sink - 290;
+
+// ================================================================= A · NIGHT FLAT 11:30 & BRUSHING (A0 → CUT_LAUGH)
+const FLAT9_KEYS: readonly CamKey[] = [
+  [A0, 1.0, 960, 540],
+  [T.eleven30, 1.08, 860, 520],
+  [T.otherSide, 1.0, 1980, 540],
+  [T.polishing, 1.02, 3160, 520],
+  [T.breakingUp, 1.12, 3220, 460],
+  [T.creditWound, 1.02, 3140, 520],
+];
+
+const Flat9View: React.FC<{ readonly now: number }> = ({ now }) => {
+  const inBed = now < T.otherSide - 0.5;
+  const lamp = now < T.otherSide - 0.4 ? 0.3 : lerp(0.3, 1.25, ease(now, T.otherSide - 0.4, T.polishing));
+  const owenWalk = walk(now, T.otherSide - 0.5, T.polishing + 0.5, FLAT.bed + 240, OWEN_BATH_X);
+  const brushing = now >= T.polishing;
+  const brushMotion = brushing ? Math.sin(now * 9) * 14 : 0;
+
+  const breakP = ease(now, T.breakingUp, T.turnsStone + 0.8);
+  const scatter = breakP * 180;
+  const hostIn = ease(now, T.otherSide, T.polishing);
+
+  return (
+    <SafeShot now={now} keys={FLAT9_KEYS} worldW={FLAT_W}>
+      <NightFlat lamp={lamp} clockText="11:30">
+        {/* Cup & toothpaste on counter; toothbrush leaves cup once Owen picks it up */}
+        {!brushing && <Toothbrush x={FLAT.cup} y={FEET - 438} s={0.95} rot={-72} />}
+        <ToothpasteTube x={FLAT.cup + 130} y={FEET - 356} s={0.8} />
+
+        {/* Mirror Inset: MouthWorld bacterial city breaking up while Owen brushes */}
+        {now >= T.breakingUp - 0.4 && (
+          <Inset
+            x={FLAT.mirror - 196}
+            y={184}
+            w={392}
+            h={302}
+            o={ease(now, T.breakingUp - 0.4, T.breakingUp + 0.2)}
+          >
+            <g transform="translate(-850 -100)">
+              <MouthWorld pellicle={0.35 * (1 - breakP)} biofilm={1 - breakP} now={now}>
+                <g opacity={1 - breakP * 0.8}>
+                  <Cocci x={1560 - scatter} y={560 - scatter * 0.6} s={1.25} now={now} />
+                  <Mutans x={1820 + scatter * 0.4} y={540 - scatter * 0.8} s={1.25} now={now} acid={0} />
+                  <Filament x={2080 + scatter} y={530 - scatter * 0.5} s={1.25} now={now} />
+                </g>
+                <Toothbrush x={1620 + breakP * 480} y={480 + Math.sin(now * 10) * 18} s={2.1} rot={-14} paste />
+              </MouthWorld>
+            </g>
+          </Inset>
+        )}
+
+        {inBed ? (
+          <Owen
+            x={OWEN_BED_X}
+            y={FEET}
+            scale={CAST_S}
+            sitting
+            expression="tired"
+            rightArm={24}
+            leftArm={20}
+          />
+        ) : (
+          <Owen
+            x={owenWalk.x}
+            y={FEET}
+            scale={CAST_S}
+            walkPhase={owenWalk.walkPhase}
+            facing={1}
+            expression="happy"
+            teeth="clean"
+            rightArm={brushing ? 92 + brushMotion : 28}
+            leftArm={24}
+            rightItem={brushing ? <Toothbrush x={0} y={-8} s={0.95} rot={-18} wet paste /> : undefined}
+          />
+        )}
+
+        {hostIn > 0.01 && (
+          <HostLive
+            now={now}
+            x={FLAT.cup + 150}
+            y={FEET}
+            scale={HOST_S}
+            pose="free"
+            leftArm={24}
+            rightArm={115}
+            pointer="point"
+            facing={-1}
+            opacity={hostIn}
+            mood="happy"
+          />
+        )}
+      </NightFlat>
+    </SafeShot>
+  );
+};
+
+/** Credit-card wound closing panel on the open left bathroom wall. */
+const WoundClosePanel0: React.FC<{ readonly now: number; readonly p: number }> = ({ now, p }) => {
+  if (p <= 0.01) return null;
+  const closeK = ease(now, T.creditWound + 0.3, T.inflamBlood + 0.5);
+  return (
+    <Panel
+      x={105}
+      y={215}
+      w={560}
+      h={370}
+      p={p}
+      title="CREDIT-CARD WOUND"
+      vx={0}
+      vy={0}
+      vw={560}
+      vh={300}
+      color="#f3faf9"
+    >
+      <g transform="translate(280 140)">
+        <g transform={`scale(${lerp(1.05, 0.35, closeK)})`} opacity={1 - closeK * 0.7}>
+          <CreditCard x={0} y={0} s={1} />
+          <rect x={-130} y={-82} width={260} height={164} rx={16} fill="#e05656" opacity={0.4} stroke="none" />
+        </g>
+        {closeK > 0.35 && <Mark x={0} y={0} kind="tick" r={44} />}
+      </g>
+      <Txt x={280} y={266} t="KEPT CLOSED · NO BLOOD LEAK" size={28} color={PAL.blue} />
+    </Panel>
+  );
+};
+const WoundClosePanel = layered("overlay", WoundClosePanel0);
+
+const Flat9Overlay: React.FC<{ readonly now: number }> = ({ now }) => {
+  const bedHead = screenPos(FLAT9_KEYS, now, OWEN_BED_X, FEET - 228 * CAST_S, FLAT_W);
+  const cloudWin = win(now, T.worthTrouble - 0.5, T.otherSide - 0.55, 0.25, 0.25);
+  const woundWin = win(now, T.creditWound, CUT_LAUGH - 0.1, 0.25, 0.25);
+
+  return (
+    <g>
+      <ActCard
+        now={now}
+        at={A0 + 0.15}
+        out={T.eleven30 + 2.0}
+        n="ACT 9"
+        title="BACK TO 11:30"
+        color={PAL.teal}
+      />
+
+      {cloudWin > 0.01 && (
+        <ThoughtCloud
+          x={Math.max(300, bedHead.x + 360)}
+          y={Math.max(195, bedHead.y - 165)}
+          from={{ x: bedHead.x + 95, y: bedHead.y - 45 }}
+          p={cloudWin}
+        >
+          <Txt x={Math.max(300, bedHead.x + 360)} y={Math.max(195, bedHead.y - 165) - 14} t="2 minutes" size={36} color={PAL.navy} />
+          <Txt x={Math.max(300, bedHead.x + 360)} y={Math.max(195, bedHead.y - 165) + 34} t="worth the trouble?" size={34} color={PAL.blue} />
+        </ThoughtCloud>
+      )}
+
+      <Chip
+        x={385}
+        y={135}
+        t="3-DAY BIOFILM BROKEN UP"
+        p={win(now, T.breakingUp, CUT_LAUGH - 0.1, 0.25, 0.25)}
+        size={34}
+        fill="#e5f7f3"
+        tick
+      />
+
+      <WoundClosePanel now={now} p={woundWin} />
+    </g>
+  );
+};
+
+const viewFlat9 = (now: number) => (
+  <g>
+    <Flat9View now={now} />
+    <Flat9Overlay now={now} />
+  </g>
+);
+
+// ================================================================= B · SOCIAL SPACES: LAUGHING FREELY & END CARDS (CUT_LAUGH → FILM_END)
+const SOCIAL9_KEYS: readonly CamKey[] = [
+  [CUT_LAUGH, 1.0, 2700, 520],
+  [T.inEye, 1.06, 2660, 510],
+  [T.twoMinTwice, 1.0, 2960, 520],
+  [T.inComments, 1.0, 3060, 520],
+  [T.subscribe, 1.0, 3060, 520],
+];
+
+const Social9View: React.FC<{ readonly now: number }> = ({ now }) => {
+  const laughBob = now < T.twoMinTwice ? Math.abs(Math.sin(now * 6)) * 4 : 0;
+  const extrasOp = 1 - ease(now, T.twoMinTwice - 0.2, T.twoMinTwice + 0.4);
+  const hostIn = ease(now, T.twoMinTwice - 0.3, T.twoMinTwice + 0.2);
+  const cheering = now >= T.subscribe;
+
+  return (
+    <SafeShot now={now} keys={SOCIAL9_KEYS} worldW={SOCIAL_W}>
+      <SocialSpaces>
+        {/* Coworkers in the crowded room (fade smoothly out as final cards appear on the right) */}
+        {extrasOp > 0.01 && (
+          <g opacity={extrasOp}>
+            <Person n={0} x={2120} y={FEET} scale={CAST_S} facing={1} expression="happy" />
+            <Person n={1} x={3240} y={FEET} scale={CAST_S} facing={-1} expression="happy" />
+          </g>
+        )}
+
+        {/* Owen laughing freely with open Duchenne smile, NO hand over mouth */}
+        <Owen
+          x={2440}
+          y={FEET - laughBob}
+          scale={CAST_S}
+          facing={1}
+          expression="happy"
+          teeth="clean"
+          rightArm={now >= T.subscribe ? 135 : 95}
+          leftArm={55}
+        />
+
+        {/* Nina smiling warmly eye-to-eye */}
+        <Nina
+          x={2820}
+          y={FEET - laughBob * 0.8}
+          scale={CAST_S}
+          facing={-1}
+          expression="happy"
+          leftArm={now >= T.subscribe ? 135 : 60}
+          rightArm={28}
+        />
+
+        {hostIn > 0.01 && (
+          <HostLive
+            now={now}
+            x={3070}
+            y={FEET}
+            scale={HOST_S}
+            pose="free"
+            leftArm={cheering ? 150 : 24}
+            rightArm={cheering ? 150 : 115}
+            pointer={cheering ? "up" : "point"}
+            facing={1}
+            opacity={hostIn}
+            mood="happy"
+          />
+        )}
+      </SocialSpaces>
+    </SafeShot>
+  );
+};
+
+/** Two minutes, twice a day summary card. */
+const TwoMinutesCard0: React.FC<{ readonly p: number }> = ({ p }) => {
+  if (p <= 0.01) return null;
+  return (
+    <g opacity={clamp01(p * 1.4)} transform={`translate(1455 310) scale(${0.8 + 0.2 * clamp01(p)})`}>
+      <rect x={-360} y={-155} width={720} height={310} rx={24} fill={PAL.paper} {...O} strokeWidth={3} />
+      <rect x={-360} y={-155} width={720} height={60} rx={20} fill={PAL.teal} {...O} />
+      <Txt x={0} y={-114} t="THE 2-MINUTE TREATY" size={32} color={PAL.paper} />
+      <Txt x={0} y={-22} t="2 MINUTES · TWICE A DAY" size={46} color={PAL.navy} />
+      <Txt x={0} y={48} t="Keep an ancient ecosystem" size={36} color={PAL.blue} />
+      <Txt x={0} y={98} t="on its side of the fence" size={36} color={PAL.coral} />
+    </g>
+  );
+};
+const TwoMinutesCard = layered("overlay", TwoMinutesCard0);
+
+/** Comment question card. */
+const CommentCard0: React.FC<{ readonly now: number; readonly p: number }> = ({ now, p }) => {
+  if (p <= 0.01) return null;
+  const q1 = pop(now, T.hiddenSmile);
+  const q2 = pop(now, T.stayedQuiet);
+  const readAll = pop(now, T.readEvery);
+  return (
+    <g opacity={clamp01(p * 1.4)} transform={`translate(1455 330) scale(${0.82 + 0.18 * clamp01(p)})`}>
+      <rect x={-375} y={-215} width={750} height={430} rx={24} fill={PAL.paper} {...O} strokeWidth={3} />
+      <rect x={-375} y={-215} width={750} height={62} rx={20} fill={PAL.blue} {...O} />
+      <Txt x={0} y={-172} t="TELL ME IN THE COMMENTS" size={32} color={PAL.paper} />
+      {q1 > 0.01 && (
+        <g opacity={clamp01(q1 * 1.4)}>
+          <rect x={-335} y={-125} width={670} height={94} rx={16} fill="#fff5e6" {...O} />
+          <Txt x={0} y={-84} t="1. Hidden your smile in a photo" size={32} color={PAL.navy} />
+          <Txt x={0} y={-44} t="because of your teeth?" size={30} color={PAL.coral} />
+        </g>
+      )}
+      {q2 > 0.01 && (
+        <g opacity={clamp01(q2 * 1.4)}>
+          <rect x={-335} y={-10} width={670} height={94} rx={16} fill="#e8f6f3" {...O} />
+          <Txt x={0} y={31} t="2. Stayed quiet about a friend's" size={32} color={PAL.navy} />
+          <Txt x={0} y={71} t="bad breath?" size={30} color={PAL.teal} />
+        </g>
+      )}
+      {readAll > 0.01 && (
+        <g opacity={clamp01(readAll * 1.4)}>
+          <Txt x={0} y={156} t="I READ EVERY COMMENT" size={38} color={PAL.blue} />
+        </g>
+      )}
+    </g>
+  );
+};
+const CommentCard = layered("overlay", CommentCard0);
+
+/** Subscribe end card with Bazinga Reality branding (logo + tagline + CTA). */
+const SubscribeCard0: React.FC<{ readonly now: number; readonly p: number }> = ({ now, p }) => {
+  if (p <= 0.01) return null;
+  const subPop = pop(now, T.subscribe);
+  const pulse = 1 + 0.03 * Math.sin(now * 6);
+  return (
+    <g opacity={clamp01(p * 1.4)} transform={`translate(1455 340) scale(${0.82 + 0.18 * clamp01(p)})`}>
+      <rect x={-375} y={-230} width={750} height={460} rx={26} fill={PAL.paper} {...O} strokeWidth={3.2} />
+      <rect x={-375} y={-230} width={750} height={64} rx={22} fill={PAL.navy} {...O} />
+      <Txt x={0} y={-186} t="BAZINGA REALITY" size={36} color={PAL.paper} />
+
+      <SvgImg src="branding/br-logo-transparent.png" x={-82} y={-150} w={164} h={164} fit="meet" />
+
+      <Txt x={0} y={48} t="Real science. Ridiculous drawings." size={32} color={PAL.navy} />
+
+      <g transform={`translate(0 120) scale(${pulse * Math.max(0.7, subPop)})`}>
+        <rect x={-210} y={-36} width={420} height={72} rx={36} fill={PAL.coral} {...O} strokeWidth={2.8} />
+        <Txt x={0} y={13} t="SUBSCRIBE" size={40} color={PAL.paper} />
+      </g>
+
+      <Txt x={0} y={200} t="See you in the next one!" size={32} color={PAL.blue} />
+    </g>
+  );
+};
+const SubscribeCard = layered("overlay", SubscribeCard0);
+
+const Social9Overlay: React.FC<{ readonly now: number }> = ({ now }) => {
+  const twoMinWin = win(now, T.twoMinTwice, T.inComments - 0.15, 0.25, 0.25);
+  const commentWin = win(now, T.inComments, T.differently - 0.15, 0.25, 0.25);
+  const subWin = win(now, T.differently, FILM_END + 1, 0.25, 0.3);
+
+  return (
+    <g>
+      <Chip
+        x={960}
+        y={135}
+        t="OPEN DUCHENNE SMILE · EYE TO EYE"
+        p={win(now, T.freedomLaugh, T.twoMinTwice - 0.2, 0.25, 0.25)}
+        size={38}
+        fill="#e5f7f3"
+        tick
+      />
+      <HandCaption
+        now={now}
+        text="no hand hiding your mouth"
+        start={T.hideMouth - 0.6}
+        end={T.hideMouth + 0.8}
+        hide={T.twoMinTwice - 0.15}
+        x={960}
+        y={980}
+        size={52}
+      />
+
+      <TwoMinutesCard p={twoMinWin} />
+      <Stamp
+        now={now}
+        at={T.ecosystem}
+        x={1455}
+        y={540}
+        t="2 MIN × 2 / DAY"
+        c={PAL.teal}
+        rot={-3}
+        out={T.inComments - 0.15}
+        size={46}
+      />
+
+      <CommentCard now={now} p={commentWin} />
+      <SubscribeCard now={now} p={subWin} />
+    </g>
+  );
+};
+
+const viewSocial9 = (now: number) => (
+  <g>
+    <Social9View now={now} />
+    <Social9Overlay now={now} />
+  </g>
+);
+
+const Act9Body: React.FC<{ readonly now: number }> = ({ now }) => {
+  if (now < A0 + TRANS_DUR) {
+    return (
+      <MatchFill
+        now={now}
+        start={A0}
+        dur={TRANS_DUR}
+        x={960}
+        y={540}
+        color="#c4d0ed"
+        mode="reveal"
+        to={viewFlat9(now)}
+      />
+    );
+  }
+  return (
+    <Chain
+      now={now}
+      steps={[
+        { until: CUT_LAUGH, view: viewFlat9, fill: { color: "#fae0ca", x: 960, y: 540 } },
+        { until: FILM_END + 999, view: viewSocial9 },
+      ]}
+    />
+  );
+};
+
+export const ACT9_SCENES = [mkScene("Act9", ACT9_START, FILM_END, Act9Body)];
+
+export const ACT9_SFX: SfxCue[] = [
+  cue(T.eleven30, "clock-tick"),
+  cue(T.worthTrouble, "pop-small"),
+  cue(T.otherSide, "footsteps"),
+  cue(T.polishing, "ding"),
+  cue(T.breakingUp, "sparkle-twinkle"),
+  cue(T.creditWound, "pop"),
+  cue(T.inflamBlood, "heavenly-shimmer"),
+  cue(CUT_LAUGH - 0.5, "whoosh"),
+  cue(T.freedomLaugh, "heavenly-shimmer"),
+  cue(T.twoMinTwice, "deskbell"),
+  cue(T.ecosystem, "pop"),
+  cue(T.inComments, "notification"),
+  cue(T.hiddenSmile, "pop-small"),
+  cue(T.stayedQuiet, "pop-small"),
+  cue(T.readEvery, "ding"),
+  cue(T.differently, "swipe"),
+  cue(T.subscribe, "sparkle-twinkle"),
+  cue(T.seeYouNext, "heavenly-shimmer"),
+];

@@ -1,0 +1,985 @@
+// Story 15 · ACT 2 "Hour 1 to Day 3 · The invisible city" (ACT1_END → "no toothbrush on earth can undo it.").
+//  A  MOUTH WORLD wide: "never had a clean mouth" → 700 bacteria kinds (StatCard + Swarm) → "few hundred per person" →
+//     crowded ecosystem vs hallway.
+//  B  MICROSCOPE STUDY 1683: Antonie van Leeuwenhoek (Delft), homemade microscope, 1683 animalcule plate in frame,
+//     round lens view with swimming animalcules, old man who never cleaned his teeth ("swarm was far worse").
+//  C  MOUTH WORLD neighborhoods: TOOTH FRONTS (O2 + saliva) / TONGUE GROOVES (anaerobes) / GUMLINE TRENCH →
+//     acquired pellicle glaze → pioneer cocci stick like Velcro → divide + sugary glue → Day 1 "fuzzy sweater".
+//  D  AD AGENCY 1920s: WWI dental draft card + Hopkins at desk + "mucin plaques → the film" QuoteCard + all six
+//     Pepsodent / 1920s toothpaste ARCHIVE images framed on walls & billboard + cool tingle + Duhigg 7%→65% BarCard + daily ritual.
+//  E  MOUTH WORLD biofilm city (Day 3): layered city (100× harder to kill) → sugars → S. mutans (with ARCHIVE micrograph)
+//     + lactic acid → PhGauge drops below 5.5 (in empty upper gap between molars) → minerals dissolving → Day 3 mirror
+//     "almost fine" → two clocks (Chemical & Geological).
+import React from "react";
+import { SfxCue } from "../ExtremeWealth/lib/sfx";
+import { ARCHIVE } from "./archive";
+import { Chip, NameTagPop, win } from "./lib/bits";
+import { ActCard, BarCard, QuoteCard, Stamp, StatCard, cue, mid } from "./lib/cards";
+import { CAST_S, HOST_S, INK, Leeuwenhoek, Hopkins, O, Owen, PAL, Person } from "./lib/cast";
+import { HostLive } from "./lib/host";
+import { Mark, Src, VsPanels, clamp01, ease, lerp, pop } from "./lib/kit";
+import { Anaerobe, Cocci, Mutans, Swarm } from "./lib/microbes";
+import { DayCounter, Microscope1683, PhGauge, Stopwatch, Toothbrush } from "./lib/props";
+import { L, layered } from "./lib/qa";
+import { mkScene } from "./lib/scene";
+import {
+  AD,
+  AD_FRAMES,
+  AD_W,
+  AdAgency,
+  FEET,
+  MOUTH_W,
+  MicroscopeStudy,
+  MouthWorld,
+  STUDY,
+  STUDY_FRAME,
+  STUDY_LENS,
+  STUDY_W,
+} from "./lib/sets";
+import { Chain, Panel } from "./lib/beats";
+import { ArchivePhoto, EraBadge, HandCaption, PersonIntro, Txt } from "./lib/ui";
+import { CamKey, SafeShot, screenPos, walk } from "./lib/view";
+import { at } from "./lib/words";
+import { ACT1_END } from "./act1";
+
+export const ACT2_START = ACT1_END;
+const A0 = ACT2_START;
+
+const T = {
+  never: at("never had a clean mouth", A0),
+  catalogued: at("seven hundred kinds", A0),
+  few: at("a few hundred", A0),
+  fungi: at("plus fungi and viruses", A0),
+  billions: at("in their billions", A0),
+  hallway: at("not a hallway", A0),
+  crowded: at("most crowded ecosystems", A0),
+  firstSee: at("The first person", A0),
+  leeuwen: at("Antonie van Layvenhook", A0),
+  y1683: at("In 1683", A0),
+  batter: at("thick as batter", A0),
+  microscopes: at("homemade microscopes", A0),
+  animalcules: at("living animalcules", A0),
+  salt: at("rubbed his teeth with salt", A0),
+  oldMan: at("checked an old man", A0),
+  swarmWorse: at("swarm was far worse", A0),
+  neigh: at("mouth has neighborhoods", A0),
+  fronts: at("flat fronts", A0),
+  tongue: at("back of your tongue", A0),
+  anaerobes: at("called anaerobes", A0),
+  trough: at("narrow trough", A0),
+  firstHours: at("watch the first hours", A0),
+  minutes: at("Within minutes", A0),
+  pellicle: at("acquired pellicle", A0),
+  protect: at("protect your teeth", A0),
+  pioneer: at("pioneer bacteria", A0),
+  velcro: at("like Velcro", A0),
+  divide: at("They divide", A0),
+  glue: at("sugary glue", A0),
+  day1: at("end of Day 1", A0),
+  glass: at("feel like glass", A0),
+  sweater: at("fuzzy sweater", A0),
+  strangeHist: at("very strange history", A0),
+  early1900: at("early nineteen hundreds", A0),
+  wwi: at("World War One", A0),
+  hopkins: at("Claude Hopkins", A0),
+  pepsodent: at("called Pepsodent", A0),
+  dozens: at("Dozens of toothpastes", A0),
+  books: at("stack of dental books", A0),
+  memoir: at("his own memoir", A0),
+  mucin: at("mucin plaques", A0),
+  theFilm: at("called the film", A0),
+  trick: at("was the trick", A0),
+  ads: at("Pepsodent ads", A0),
+  feelFilm: at("feel the film", A0),
+  tongueRun: at("run their tongue", A0),
+  mightDone: at("might have just done", A0),
+  mintCitric: at("mint oil and citric acid", A0),
+  tingle: at("cool tingle", A0),
+  duhigg: at("Charles Duhigg", A0),
+  reward: at("reward people craved", A0),
+  dirty: at("mouth felt dirty", A0),
+  seven65: at("seven percent", A0),
+  sixty5: at("sixty-five percent", A0),
+  thin: at("era are thin", A0),
+  ritual: at("daily ritual", A0),
+  beautyTrick: at("beauty trick", A0),
+  stillIs: at("Day 1", at("beauty trick", A0)),
+  byDay3: at("By Day 3", A0),
+  biofilm: at("into a biofilm", A0),
+  city: at("microscopic city", A0),
+  hundredsKill: at("hundreds of times harder", A0),
+  eat: at("every time you eat", A0),
+  sugars: at("sugars wash over", A0),
+  mutans: at("Streptococcus mutans", A0),
+  lactic: at("lactic acid", A0),
+  salivaNeut: at("Saliva normally neutralises", A0),
+  sponge: at("soaked sponge", A0),
+  ph55: at("five and a half", A0),
+  minerals: at("minerals start dissolving", A0),
+  noNerves: at("Enamel has no nerves", A0),
+  day3Mirror: at("On Day 3", A0),
+  almostFine: at("looks almost fine", A0),
+  twoClocks: at("two clocks", A0),
+  chemical: at("is chemical", A0),
+  geological: at("is geological", A0),
+  noBrushUndo: at("no toothbrush on earth", A0),
+};
+
+const CUT_STUDY = mid("on your body.", "The first person", A0);
+const CUT_NEIGH = mid("swarm was far worse.", "Like any city", A0);
+const CUT_AD = mid("fuzzy sweater.", "And that fuzzy feeling", A0);
+const CUT_BIO = mid("for a whole country.", "But Hopkins sold", A0);
+export const ACT2_END = mid("no toothbrush on earth can undo it.", "Around Day 4", A0);
+
+/** Framed archive photo mounted inside a set frame rect with slow zoom and credit line under the frame. */
+const FramedArchive0: React.FC<{
+  readonly rect: { readonly x: number; readonly y: number; readonly w: number; readonly h: number };
+  readonly src: string;
+  readonly credit: string;
+  readonly p: number;
+}> = ({ rect, src, credit, p }) => (
+  <g>
+    <foreignObject x={rect.x} y={rect.y} width={rect.w} height={rect.h}>
+      <ArchivePhoto src={src} p={clamp01(p)} fit="cover" />
+    </foreignObject>
+    <rect x={rect.x} y={rect.y} width={rect.w} height={rect.h} fill="none" {...O} strokeWidth={2.4} />
+    <Txt x={rect.x + rect.w / 2} y={rect.y + rect.h + 28} t={credit} size={22} color={PAL.navy} />
+  </g>
+);
+const FramedArchive = layered("props", FramedArchive0);
+
+// ================================================================= A · MOUTH WORLD WIDE (A0 → CUT_STUDY)
+const MOUTH1_KEYS: readonly CamKey[] = [
+  [A0, 1.0, 1800, 460],
+  [T.catalogued - 0.3, 1.0, 1800, 460],
+  [T.hallway, 1.03, 1950, 458],
+];
+
+const Mouth1View: React.FC<{ readonly now: number }> = ({ now }) => {
+  const swarm = ease(now, T.catalogued - 0.2, T.catalogued + 0.5);
+  return (
+    <SafeShot now={now} keys={MOUTH1_KEYS} worldW={MOUTH_W}>
+      <MouthWorld now={now}>
+        {swarm > 0.01 && (
+          <Swarm x={1900} y={550} w={1100} h={210} n={22} seed={3} now={now} s={0.8} opacity={swarm} />
+        )}
+        <HostLive
+          now={now}
+          x={1280}
+          y={FEET}
+          scale={HOST_S}
+          pose={now < A0 + 0.5 ? "rest" : "free"}
+          leftArm={24}
+          rightArm={now < A0 + 0.5 ? 28 : 112}
+          pointer={now < A0 + 0.5 ? "up" : "point"}
+          mood="happy"
+        />
+      </MouthWorld>
+    </SafeShot>
+  );
+};
+
+const Mouth1Overlay: React.FC<{ readonly now: number }> = ({ now }) => {
+  const vsP = win(now, T.hallway, CUT_STUDY - 0.7, 0.3, 0.3);
+  return (
+    <g>
+      <ActCard
+        now={now}
+        at={A0 + 0.15}
+        out={T.never - 0.2}
+        n="ACT 2"
+        title="HOUR 1 TO DAY 3 · THE INVISIBLE CITY"
+        color={PAL.coral}
+      />
+      <Stamp now={now} at={T.never + 0.38} x={480} y={145} t="NEVER CLEAN" out={T.catalogued - 0.2} size={46} />
+      <g transform="translate(1420 182) scale(0.84)">
+        <StatCard
+          now={now}
+          at={T.catalogued}
+          x={0}
+          y={0}
+          count={700}
+          cap="BACTERIA SPECIES"
+          w={580}
+          numSize={120}
+          out={T.hallway - 0.2}
+        />
+      </g>
+      <Chip
+        x={460}
+        y={115}
+        t="FEW HUNDRED PER PERSON"
+        p={win(now, T.few, T.hallway - 0.2, 0.25, 0.3)}
+        size={36}
+        fill="#fff1c9"
+      />
+      <Chip
+        x={460}
+        y={215}
+        t="+ FUNGI & VIRUSES · BILLIONS"
+        p={win(now, T.fungi, T.hallway - 0.2, 0.25, 0.3)}
+        size={36}
+        fill="#dff0f7"
+      />
+      {vsP > 0.01 && (
+        <VsPanels
+          x={960}
+          y={190}
+          a={{ h: "EMPTY HALLWAY", lines: ["just passing through"], mark: "cross" }}
+          b={{ h: "CROWDED ECOSYSTEM", lines: ["billions of residents"], mark: "tick" }}
+          pa={vsP}
+          pb={pop(now, T.crowded)}
+          w={560}
+          hgt={175}
+        />
+      )}
+    </g>
+  );
+};
+
+const viewMouth1 = (now: number) => (
+  <g>
+    <Mouth1View now={now} />
+    <Mouth1Overlay now={now} />
+  </g>
+);
+
+// ================================================================= B · MICROSCOPE STUDY 1683 (CUT_STUDY → CUT_NEIGH)
+const STUDY_KEYS: readonly CamKey[] = [
+  [CUT_STUDY, 1.0, 1320, 580],
+  [T.y1683 + 1.0, 1.05, 1380, 580],
+  [T.animalcules - 0.4, 1.05, 1460, 580],
+  [T.animalcules + 0.8, 1.0, 2600, 540],
+  [T.oldMan - 0.2, 1.0, 2600, 540],
+];
+
+const StudyView: React.FC<{ readonly now: number }> = ({ now }) => {
+  const oldIn = ease(now, T.oldMan - 0.3, T.oldMan + 0.3);
+  const hostP = walk(now, T.animalcules - 0.3, T.animalcules + 0.9, 1620, 1980);
+  const lensSwarm = ease(now, T.batter, T.animalcules + 0.4);
+  const nMicrobes = now > T.swarmWorse - 0.3 ? 28 : 14;
+  const animP = (now - CUT_STUDY) / Math.max(1, CUT_NEIGH - CUT_STUDY);
+  return (
+    <SafeShot now={now} keys={STUDY_KEYS} worldW={STUDY_W}>
+      <MicroscopeStudy>
+        {/* Claude: fades as the camera settles on the lens (it would sit half cut at the left edge, 2:40) */}
+        <g opacity={1 - ease(now, T.animalcules + 0.2, T.animalcules + 0.8)}>
+          <FramedArchive
+            rect={STUDY_FRAME}
+            src={ARCHIVE.leeuwenhoekAnimalcules1683.src}
+            credit={ARCHIVE.leeuwenhoekAnimalcules1683.credit}
+            p={animP}
+          />
+        </g>
+        <Microscope1683 x={STUDY.scope} y={FEET - 344} s={1.0} />
+        <Leeuwenhoek
+          x={STUDY.desk + 260}
+          y={FEET}
+          scale={CAST_S}
+          facing={-1}
+          expression="happy"
+          leftArm={24}
+          rightArm={now > T.microscopes ? 65 : 28}
+        />
+        {oldIn > 0.01 && (
+          <Person
+            n={2}
+            x={2220}
+            y={FEET}
+            scale={CAST_S}
+            facing={1}
+            opacity={oldIn}
+            expression={now > T.swarmWorse ? "shock" : "neutral"}
+          />
+        )}
+        {lensSwarm > 0.01 && (
+          <g opacity={lensSwarm}>
+            <defs>
+              <clipPath id="study-lens-clip">
+                <circle cx={STUDY_LENS.x} cy={STUDY_LENS.y} r={STUDY_LENS.r - 4} />
+              </clipPath>
+            </defs>
+            <g clipPath="url(#study-lens-clip)">
+              <Swarm
+                x={STUDY_LENS.x}
+                y={STUDY_LENS.y}
+                w={460}
+                h={460}
+                n={nMicrobes}
+                seed={11}
+                now={now}
+                s={0.86}
+              />
+            </g>
+          </g>
+        )}
+        <HostLive
+          now={now}
+          x={hostP.x}
+          y={FEET}
+          scale={HOST_S}
+          pose="free"
+          leftArm={22}
+          rightArm={115}
+          pointer="point"
+          facing={now > T.animalcules ? 1 : -1}
+          mood={now > T.swarmWorse ? "surprised" : "happy"}
+        />
+      </MicroscopeStudy>
+    </SafeShot>
+  );
+};
+
+const StudyOverlay: React.FC<{ readonly now: number }> = ({ now }) => {
+  const leeFeet = screenPos(STUDY_KEYS, now, STUDY.desk + 260, FEET, STUDY_W);
+  return (
+    <g>
+      <EraBadge text="1683 · DELFT, NETHERLANDS" pop={win(now, CUT_STUDY + 0.1, CUT_NEIGH - 0.2, 0.3, 0.3)} />
+      <PersonIntro
+        now={now}
+        at={T.leeuwen - 0.2}
+        dur={3.3}
+        src={ARCHIVE.leeuwenhoekPortraitVerkolje.src}
+        name="Antonie van Leeuwenhoek"
+        sub="Delft · 1632–1723"
+        credit={ARCHIVE.leeuwenhoekPortraitVerkolje.credit}
+      />
+      {now >= T.leeuwen + 3.2 && now < T.animalcules - 0.25 && (
+        <NameTagPop
+          now={now}
+          at={T.leeuwen + 3.2}
+          x={leeFeet.x}
+          y={Math.min(990, leeFeet.y + 84)}
+          name="ANTONIE VAN LEEUWENHOEK"
+          sub="cloth merchant · 1683"
+        />
+      )}
+      <Chip x={320} y={260} t="“THICK AS BATTER”" p={win(now, T.batter, T.animalcules - 0.2, 0.25, 0.3)} size={38} fill="#fff1c9" />
+      <Chip x={1000} y={110} t="“LIVING ANIMALCULES”" p={win(now, T.animalcules, T.salt - 0.2, 0.25, 0.3)} size={36} fill="#dff0f7" />
+      <Chip x={1000} y={200} t="SALT EVERY MORNING" p={win(now, T.salt, T.swarmWorse - 0.45, 0.25, 0.3)} size={36} tick />
+      <Chip x={1000} y={200} t="NEVER CLEANED → FAR WORSE" p={win(now, T.swarmWorse - 0.3, CUT_NEIGH - 0.2, 0.25, 0.3)} size={36} fill="#fde2e4" />
+    </g>
+  );
+};
+
+const viewStudy = (now: number) => (
+  <g>
+    <StudyView now={now} />
+    <StudyOverlay now={now} />
+  </g>
+);
+
+// ================================================================= C · MOUTH WORLD NEIGHBORHOODS & DAY 1 (CUT_NEIGH → CUT_AD)
+const NEIGH_KEYS: readonly CamKey[] = [
+  [CUT_NEIGH, 1.0, 1100, 540],
+  [T.tongue - 0.4, 1.0, 1100, 540],
+  [T.tongue + 0.9, 1.0, 4450, 540],
+  [T.trough - 0.4, 1.0, 4450, 540],
+  [T.trough + 0.9, 1.0, 2250, 540],
+  [T.firstHours, 1.05, 1650, 500],
+  [T.minutes + 0.5, 1.9, 1550, 430],
+  [T.pioneer, 2.05, 1550, 480],
+  [T.divide, 1.75, 1780, 520],
+  [T.day1, 1.32, 1650, 510],
+  [T.sweater, 1.5, 1550, 490],
+];
+
+const Mouth2View: React.FC<{ readonly now: number }> = ({ now }) => {
+  const pellicle = ease(now, T.minutes, T.pellicle + 0.8);
+  const bioEarly = 0.42 * ease(now, T.divide, T.day1 + 0.6);
+  const pioneerDrop = ease(now, T.pioneer, T.velcro + 0.4);
+  const divideOn = ease(now, T.divide, T.divide + 0.6);
+  const hostX =
+    now < T.tongue - 0.2
+      ? 1420
+      : now < T.trough
+        ? 4020
+        : 1260;
+  return (
+    <SafeShot now={now} keys={NEIGH_KEYS} worldW={MOUTH_W}>
+      <MouthWorld pellicle={pellicle} biofilm={bioEarly} now={now}>
+        {/* Tooth fronts aerobic crowd */}
+        {now > T.fronts - 0.2 && now < T.tongue + 1.2 && (
+          <g>
+            <Cocci x={890} y={480} s={1.05} now={now} />
+            <Cocci x={1290} y={510} s={0.95} now={now} facing={-1} />
+          </g>
+        )}
+
+        {/* Tongue plain anaerobes */}
+        {now > T.tongue - 0.3 && now < T.trough + 0.8 && (
+          <g>
+            <Anaerobe x={4200} y={620} s={1.15} now={now} stink={now > T.anaerobes ? 1 : 0.3} />
+            <Anaerobe x={4500} y={590} s={1.25} now={now} facing={-1} stink={now > T.anaerobes ? 1 : 0.3} />
+            <Anaerobe x={4800} y={610} s={1.1} now={now} stink={now > T.anaerobes ? 1 : 0.3} />
+          </g>
+        )}
+
+        {/* Pioneer cocci drifting onto m1's glossy pellicle & dividing */}
+        {pioneerDrop > 0.01 && (
+          <g opacity={pioneerDrop}>
+            <Cocci x={1480} y={lerp(220, 540, pioneerDrop)} s={1.05} now={now} />
+            <Cocci x={1620} y={lerp(200, 535, pioneerDrop)} s={1.05} now={now} facing={-1} />
+            <Cocci x={2210} y={lerp(210, 545, pioneerDrop)} s={1.0} now={now} />
+          </g>
+        )}
+        {divideOn > 0.01 && (
+          <g opacity={divideOn}>
+            <Cocci x={1420} y={570} s={0.92} now={now} />
+            <Cocci x={1550} y={565} s={0.9} now={now} facing={-1} />
+            <Cocci x={1680} y={570} s={0.92} now={now} />
+            <Cocci x={2150} y={575} s={0.9} now={now} />
+          </g>
+        )}
+
+        {/* Claude: Trump steps out during the big tooth zooms (he was cut at the bottom edge) */}
+        <g opacity={1 - win(now, T.minutes, T.day1 - 0.3, 0.4, 0.4)}>
+        <HostLive
+          now={now}
+          x={hostX}
+          y={FEET}
+          scale={HOST_S}
+          pose="free"
+          leftArm={24}
+          rightArm={112}
+          pointer="point"
+          facing={now > T.tongue && now < T.trough ? 1 : now >= T.firstHours ? 1 : -1}
+          mood="happy"
+        />
+        </g>
+      </MouthWorld>
+    </SafeShot>
+  );
+};
+
+/** Small Velcro hook-and-loop chip icon for "stick like Velcro". */
+const VelcroBadge0: React.FC<{ readonly x: number; readonly y: number; readonly p: number }> = ({ x, y, p }) => {
+  if (p <= 0.01) return null;
+  return (
+    <g opacity={clamp01(p * 1.5)} transform={`translate(${x} ${y}) scale(${0.75 + 0.25 * Math.min(1, p)})`}>
+      <rect x={-230} y={-50} width={460} height={100} rx={20} fill="#fff1c9" {...O} strokeWidth={2.8} />
+      <path d="M -188 14 Q -176 -20 -158 -12 M -158 14 Q -146 -20 -128 -12" fill="none" stroke={PAL.coral} strokeWidth={4.5} />
+      <Txt x={36} y={13} t="STICK LIKE VELCRO" size={36} color={PAL.navy} />
+    </g>
+  );
+};
+const VelcroBadge = layered("overlay", VelcroBadge0);
+
+const Mouth2Overlay: React.FC<{ readonly now: number }> = ({ now }) => (
+  <g>
+    <Chip x={960} y={135} t="MOUTH NEIGHBORHOODS" p={win(now, T.neigh, T.fronts - 0.2, 0.25, 0.3)} size={42} fill="#fff1c9" />
+    <Chip x={960} y={145} t="TOOTH FRONTS · O₂ + SALIVA" p={win(now, T.fronts, T.tongue - 0.2, 0.25, 0.3)} size={38} fill="#dff0f7" />
+    <Chip x={960} y={145} t="TONGUE GROOVES · NO AIR" p={win(now, T.tongue, T.trough - 0.2, 0.25, 0.3)} size={38} fill="#fde2e4" />
+    <Chip x={960} y={248} t="ANAEROBES (HATE AIR)" p={win(now, T.anaerobes, T.trough - 0.2, 0.25, 0.3)} size={36} />
+    <Chip x={960} y={145} t="GUMLINE TRENCH · FRONTIER" p={win(now, T.trough, T.firstHours - 0.2, 0.25, 0.3)} size={38} fill="#fff1c9" />
+
+    {now >= T.firstHours && now < T.day1 && (
+      <DayCounter x={345} y={145} day="HOUR 0 → 12" p={pop(now, T.firstHours)} />
+    )}
+    {now >= T.day1 && (
+      <DayCounter x={345} y={145} day={1} sub="fuzzy sweater" p={win(now, T.day1, CUT_AD - 0.2, 0.25, 0.3)} />
+    )}
+
+    <Chip x={1350} y={145} t="ACQUIRED PELLICLE · PROTECTS" p={win(now, T.pellicle, T.pioneer - 0.2, 0.25, 0.3)} size={36} fill="#dff0f7" tick />
+    <VelcroBadge x={1350} y={145} p={win(now, T.velcro, T.divide - 0.2, 0.25, 0.3)} />
+    <Chip x={1350} y={145} t="DIVIDE + SUGARY GLUE" p={win(now, T.glue, T.day1 - 0.2, 0.25, 0.3)} size={36} fill="#fff1c9" />
+    <HandCaption now={now} text="a fuzzy sweater" start={T.glass} end={T.sweater + 0.25} hide={CUT_AD - 0.15} x={960} y={980} size={58} />
+  </g>
+);
+
+const viewMouth2 = (now: number) => (
+  <g>
+    <Mouth2View now={now} />
+    <Mouth2Overlay now={now} />
+  </g>
+);
+
+// ================================================================= D · AD AGENCY 1920s (CUT_AD → CUT_BIO)
+const AD_KEYS: readonly CamKey[] = [
+  [CUT_AD, 1.04, 1120, 540],
+  [T.wwi + 1.2, 1.08, 1460, 520],
+  [T.hopkins, 1.0, 1280, 540],
+  [T.ads - 0.6, 1.0, 1280, 540],
+  [T.ads + 0.9, 1.0, 3060, 540],
+];
+
+const AdView: React.FC<{ readonly now: number }> = ({ now }) => {
+  const hopkinsIn = ease(now, T.early1900, T.early1900 + 0.5);
+  const hopkinsWalk = walk(now, T.early1900 + 0.3, T.hopkins - 0.2, 2120, AD.desk + 260);
+  const hopkinsSit = now >= T.hopkins;
+  const owenWalkOff = walk(now, T.duhigg - 0.3, T.duhigg + 1.4, 2480, 1680);
+  const owenIn = ease(now, T.ads - 0.3, T.ads + 0.3) * (1 - ease(now, T.duhigg + 0.8, T.duhigg + 1.4));
+  const hostP = walk(now, T.ads - 0.4, T.ads + 0.9, 1800, 2240);
+  const hostX = now < T.duhigg ? hostP.x : walk(now, T.duhigg, T.duhigg + 1.2, 2240, 2480).x;
+
+  // Wall frame 0: WWI inspection (1917) → Pepsodent bottle → Kolynos showcard → Colgate 1913
+  const wall0Item =
+    now < T.pepsodent
+      ? ARCHIVE.wwiNzDentalCorpsInspection1917
+      : now < T.memoir
+        ? ARCHIVE.pepsodentBottle
+        : now < T.trick
+          ? ARCHIVE.kolynosShowcard
+          : ARCHIVE.colgateRibbonDentalCream1913;
+  const wall0P =
+    now < T.pepsodent
+      ? (now - CUT_AD) / Math.max(1, T.pepsodent - CUT_AD)
+      : now < T.memoir
+        ? (now - T.pepsodent) / Math.max(1, T.memoir - T.pepsodent)
+        : now < T.trick
+          ? (now - T.memoir) / Math.max(1, T.trick - T.memoir)
+          : (now - T.trick) / Math.max(1, T.ads - T.trick);
+
+  // Wall frame 1: WWI dentures (1917) → Pebeco 1909 → Ipana display
+  const wall1Item =
+    now < T.dozens
+      ? ARCHIVE.wwiSoldierDentures1917
+      : now < T.memoir
+        ? ARCHIVE.pebeco1909
+        : ARCHIVE.ipanaDisplay;
+  const wall1P =
+    now < T.dozens
+      ? (now - CUT_AD) / Math.max(1, T.dozens - CUT_AD)
+      : now < T.memoir
+        ? (now - T.dozens) / Math.max(1, T.memoir - T.dozens)
+        : (now - T.memoir) / Math.max(1, T.ads - T.memoir);
+
+  // Billboard: Pepsodent 1929-08 → Pepsodent 1929-11 → School toothbrush drill ("daily ritual for a whole country")
+  const billItem =
+    now < T.mintCitric
+      ? ARCHIVE.pepsodent1929_08
+      : now < T.thin
+        ? ARCHIVE.pepsodent1929_11
+        : ARCHIVE.schoolToothbrushDrillEngland;
+  const billP =
+    now < T.mintCitric
+      ? (now - T.ads) / Math.max(1, T.mintCitric - T.ads)
+      : now < T.thin
+        ? (now - T.mintCitric) / Math.max(1, T.thin - T.mintCitric)
+        : (now - T.thin) / Math.max(1, CUT_BIO - T.thin);
+
+  return (
+    <SafeShot now={now} keys={AD_KEYS} worldW={AD_W}>
+      <AdAgency>
+        <FramedArchive rect={AD_FRAMES.wall0} src={wall0Item.src} credit={wall0Item.credit} p={wall0P} />
+        <FramedArchive rect={AD_FRAMES.wall1} src={wall1Item.src} credit={wall1Item.credit} p={wall1P} />
+        {now >= T.ads - 0.5 && (
+          /* Claude: the ad gives way while the toothpaste chart fills the board (no card over a photo) */
+          <g opacity={1 - win(now, T.duhigg + 0.8, T.thin - 0.1, 0.3, 0.3)}>
+            <FramedArchive rect={AD_FRAMES.billboard} src={billItem.src} credit={billItem.credit} p={billP} />
+          </g>
+        )}
+
+        {hopkinsIn > 0.01 && (
+          <Hopkins
+            x={hopkinsSit ? AD.desk : hopkinsWalk.x}
+            y={FEET}
+            scale={CAST_S}
+            sitting={hopkinsSit}
+            walkPhase={hopkinsSit ? undefined : hopkinsWalk.walkPhase}
+            facing={-1}
+            opacity={hopkinsIn}
+            expression={now > T.theFilm ? "smug" : "neutral"}
+            leftArm={now > T.books ? 55 : 24}
+            rightArm={24}
+          />
+        )}
+
+        {owenIn > 0.01 && (
+          <Owen
+            x={now < T.duhigg - 0.3 ? 2480 : owenWalkOff.x}
+            y={FEET}
+            scale={CAST_S}
+            walkPhase={now < T.duhigg - 0.3 ? undefined : owenWalkOff.walkPhase}
+            facing={now < T.duhigg - 0.3 ? 1 : -1}
+            opacity={owenIn}
+            expression={now > T.mightDone ? "shock" : now > T.tingle ? "happy" : "neutral"}
+            teeth={now >= T.tongueRun && now < T.tingle ? "dull" : undefined}
+            rightArm={now > T.tongueRun && now < T.mintCitric ? 75 : 24}
+          />
+        )}
+
+        <HostLive
+          now={now}
+          x={hostX}
+          y={FEET}
+          scale={HOST_S}
+          pose="free"
+          leftArm={22}
+          rightArm={115}
+          pointer="point"
+          facing={1}
+          mood={now > T.seven65 ? "surprised" : "happy"}
+        />
+      </AdAgency>
+    </SafeShot>
+  );
+};
+
+const AdOverlay: React.FC<{ readonly now: number }> = ({ now }) => {
+  const duhiggWin = win(now, T.duhigg + 1.0, T.thin - 0.1, 0.3, 0.3);
+  return (
+    <g>
+      <EraBadge text="1917–1920s · AD AGENCY" pop={win(now, T.early1900, CUT_BIO - 0.2, 0.3, 0.3)} />
+      {now >= T.hopkins && now < T.memoir && (
+        <NameTagPop now={now} at={T.hopkins} x={1130} y={965} name="CLAUDE HOPKINS" sub="1920s advertising man" />
+      )}
+      <QuoteCard
+        x={430}
+        y={600}
+        w={700}
+        size={40}
+        lines={['"mucin plaques on teeth"', '→ renamed "THE FILM"']}
+        who="Hopkins, My Life in Advertising (1927)"
+        p={win(now, T.mucin, T.ads - 0.7, 0.3, 0.3)}
+      />
+      <HandCaption
+        now={now}
+        text="feel the film on your teeth"
+        start={T.feelFilm}
+        end={T.feelFilm + 1.8}
+        hide={T.mintCitric - 0.2}
+        x={960}
+        y={980}
+        size={54}
+      />
+      <Chip
+        x={420}
+        y={985}
+        t="MINT + CITRIC · TINGLE"
+        p={win(now, T.mintCitric, T.duhigg - 0.2, 0.25, 0.3)}
+        size={36}
+        fill="#dff0f7"
+      />
+      {duhiggWin > 0.01 && (
+        <g opacity={duhiggWin}>
+          <BarCard
+            now={now}
+            x={640}
+            y={190}
+            w={820}
+            title="TOOTHPASTE IN U.S. HOMES"
+            max={75}
+            labelW={180}
+            p={duhiggWin}
+            note={now >= T.thin ? "era survey data are thin" : undefined}
+            bars={[
+              { label: "before", v: 7, c: PAL.orange, tag: "~7%", at: T.seven65 },
+              { label: "10 yrs", v: 65, c: PAL.blue, tag: "~65%", at: T.sixty5 },
+            ]}
+          />
+          <Src x={1050} y={785} t="Duhigg, The Power of Habit (2012)" p={pop(now, T.duhigg + 1.0)} size={32} />
+        </g>
+      )}
+      <Stamp now={now} at={T.ritual} x={290} y={360} t="DAILY RITUAL" c={PAL.blue} out={CUT_BIO - 0.2} size={52} />
+    </g>
+  );
+};
+
+const viewAd = (now: number) => (
+  <g>
+    <AdView now={now} />
+    <AdOverlay now={now} />
+  </g>
+);
+
+// ================================================================= E · BIOFILM CITY DAY 3 & TWO CLOCKS (CUT_BIO → ACT2_END)
+const BIO_KEYS: readonly CamKey[] = [
+  [CUT_BIO, 1.32, 1650, 510],
+  [T.byDay3, 1.0, 1950, 540],
+  [T.biofilm + 0.4, 1.65, 2220, 515],
+  [T.hundredsKill, 1.25, 2100, 480],
+  [T.eat, 1.05, 1950, 540],
+  [T.mutans, 1.15, 2100, 480],
+  [T.salivaNeut, 1.0, 1950, 540],
+  [T.twoClocks - 0.4, 1.0, 1950, 540],
+];
+
+const Mouth3View: React.FC<{ readonly now: number }> = ({ now }) => {
+  const biofilm = lerp(0.42, 1.0, ease(now, T.biofilm - 0.3, T.hundredsKill));
+  const acid = ease(now, T.lactic - 0.2, T.ph55 + 0.5);
+  const phVal = lerp(6.8, 4.7, ease(now, T.salivaNeut + 0.4, T.ph55 + 0.5));
+  const sugars = win(now, T.eat, T.mutans - 0.1, 0.3, 0.3);
+  const mutansOn = ease(now, T.mutans - 0.3, T.mutans + 0.3);
+  const acidDrop = ease(now, T.lactic, T.lactic + 0.6);
+  const minLoss = win(now, T.minerals, T.day3Mirror - 0.2, 0.3, 0.3);
+  const hostFade = 1 - ease(now, T.twoClocks - 0.4, T.twoClocks);
+
+  // Micrograph frame in empty upper gap between m2 (2250, right edge 2430) and m3 (2950, left edge 2765)
+  const microItem =
+    now >= T.biofilm && now < T.hundredsKill
+      ? ARCHIVE.mixedCultureBiofilmSem
+      : now >= T.hundredsKill && now < T.eat
+        ? ARCHIVE.dentalPlaqueGramStain
+        : now >= T.mutans && now < T.sponge
+          ? ARCHIVE.mutansGram
+          : null;
+  const microP =
+    now < T.hundredsKill
+      ? (now - T.biofilm) / Math.max(1, T.hundredsKill - T.biofilm)
+      : now < T.eat
+        ? (now - T.hundredsKill) / Math.max(1, T.eat - T.hundredsKill)
+        : (now - T.mutans) / Math.max(1, T.sponge - T.mutans);
+
+  return (
+    <SafeShot now={now} keys={BIO_KEYS} worldW={MOUTH_W}>
+      <MouthWorld pellicle={1} biofilm={biofilm} acid={acid} now={now}>
+        {/* Sugar particles washing over the biofilm */}
+        {sugars > 0.01 && (
+          <L kind="props">
+            <g opacity={sugars}>
+              {[0, 1, 2, 3, 4, 5, 6].map((i) => {
+                const drop = ((now - T.eat) * 120 + i * 45) % 240;
+                return (
+                  <rect
+                    key={i}
+                    x={1450 + i * 190}
+                    y={240 + drop}
+                    width={18}
+                    height={18}
+                    rx={4}
+                    fill="#ffffff"
+                    {...O}
+                  />
+                );
+              })}
+            </g>
+          </L>
+        )}
+
+        {/* Layered biofilm city microbes hugging the gumline */}
+        <Swarm x={2250} y={565} w={1320} h={90} n={24} seed={23} now={now} s={0.78} types={["cocci", "filament", "mutans"]} />
+
+        {/* S. mutans feeding & secreting lactic acid */}
+        {mutansOn > 0.01 && (
+          <g opacity={mutansOn}>
+            <Mutans x={1690} y={475} s={1.2} now={now} acid={acidDrop} />
+            <Mutans x={2110} y={460} s={1.15} now={now} facing={-1} acid={acidDrop} />
+          </g>
+        )}
+
+        {/* PhGauge placed cleanly in empty upper area between m1 (1550) and m2 (2250), lowered ~70 px */}
+        {now >= T.salivaNeut - 0.3 && now < T.twoClocks && (
+          <PhGauge x={1900} y={260} value={phVal} s={0.95} />
+        )}
+
+        {/* Framed SEM / plaque / S. mutans micrograph in empty upper gap between m2 (2250) and m3 (2950), fully inside */}
+        {microItem && (
+          <g>
+            <L kind="props">
+              <rect x={2430} y={232} width={305} height={235} rx={12} fill={PAL.woodDark} {...O} />
+              <rect x={2438} y={240} width={289} height={219} rx={6} fill={PAL.paper} {...O} />
+            </L>
+            <FramedArchive
+              rect={{ x: 2444, y: 246, w: 277, h: 185 }}
+              src={microItem.src}
+              credit={microItem.credit}
+              p={microP}
+            />
+          </g>
+        )}
+
+        {/* Dissolving mineral ions drifting out of enamel */}
+        {minLoss > 0.01 && (
+          <L kind="props">
+            <g opacity={minLoss}>
+              {[0, 1, 2, 3, 4, 5].map((i) => {
+                const lift = ((now - T.minerals) * 55 + i * 26) % 140;
+                return (
+                  <circle
+                    key={i}
+                    cx={1520 + (i % 2) * 70 + (i > 2 ? 700 : 0)}
+                    cy={540 - lift}
+                    r={9}
+                    fill="#fff6b8"
+                    {...O}
+                  />
+                );
+              })}
+            </g>
+          </L>
+        )}
+
+        {hostFade > 0.01 && (
+          <HostLive
+            now={now}
+            x={1260}
+            y={FEET}
+            scale={HOST_S}
+            pose="free"
+            leftArm={22}
+            rightArm={115}
+            pointer="point"
+            mood={now > T.ph55 ? "worried" : "happy"}
+            opacity={hostFade}
+          />
+        )}
+      </MouthWorld>
+    </SafeShot>
+  );
+};
+
+/** Clock card for the "two clocks" ending beat of Act 2. */
+const ClockCard0: React.FC<{
+  readonly x: number;
+  readonly y: number;
+  readonly title: string;
+  readonly sub: string;
+  readonly color: string;
+  readonly now: number;
+  readonly p: number;
+  readonly crossBrush?: boolean;
+}> = ({ x, y, title, sub, color, now, p, crossBrush }) => {
+  if (p <= 0.01) return null;
+  const w = 600;
+  const h = 280;
+  return (
+    <g opacity={clamp01(p * 1.6)} transform={`translate(${x} ${y}) scale(${0.75 + 0.25 * Math.min(1, p)})`}>
+      <rect x={-w / 2 + 8} y={-h / 2 + 10} width={w} height={h} rx={24} fill={INK} opacity={0.18} stroke="none" />
+      <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={24} fill={PAL.paper} {...O} strokeWidth={3} />
+      <rect x={-w / 2} y={-h / 2} width={w} height={64} rx={20} fill={color} {...O} strokeWidth={3} />
+      <Txt x={0} y={-h / 2 + 44} t={title} size={32} color={PAL.paper} />
+      <Stopwatch x={crossBrush ? -50 : 0} y={10} s={0.88} now={now} running />
+      <Txt x={0} y={108} t={sub} size={28} color={PAL.navy} />
+      {crossBrush && (
+        <g transform="translate(145 10)">
+          <Toothbrush x={0} y={0} s={0.72} rot={-20} />
+          <Mark x={0} y={0} kind="cross" r={22} />
+        </g>
+      )}
+    </g>
+  );
+};
+const ClockCard = layered("overlay", ClockCard0);
+
+const Mouth3Overlay: React.FC<{ readonly now: number }> = ({ now }) => {
+  const mirrorWin = win(now, T.day3Mirror, T.twoClocks - 0.2, 0.3, 0.3);
+  const clocksWin = win(now, T.twoClocks, ACT2_END + 1, 0.3, 0.3);
+  return (
+    <g>
+      {now >= T.stillIs && now < T.byDay3 && (
+        <DayCounter x={310} y={145} day={1} sub="mostly harmless" p={pop(now, T.stillIs)} />
+      )}
+      {now >= T.byDay3 && now < T.twoClocks && (
+        <DayCounter x={310} y={145} day={3} sub="biofilm city" p={win(now, T.byDay3, T.twoClocks - 0.2, 0.25, 0.3)} />
+      )}
+
+      <Chip x={960} y={140} t="100×+ HARDER TO KILL" p={win(now, T.hundredsKill, T.eat - 0.2, 0.25, 0.3)} size={40} fill="#fde2e4" />
+      <Chip x={1460} y={115} t="SUGARS → LACTIC ACID" p={win(now, T.sugars, T.salivaNeut - 0.2, 0.25, 0.3)} size={36} fill="#fff1c9" />
+      <Chip x={960} y={965} t="BELOW pH 5.5 · MINERALS DISSOLVE" p={win(now, T.ph55, T.noNerves - 0.1, 0.25, 0.3)} size={36} fill="#fde2e4" />
+      <HandCaption now={now} text="enamel has no nerves" start={T.noNerves} end={T.noNerves + 1.1} hide={T.day3Mirror + 0.5} x={960} y={980} size={58} />
+
+      {mirrorWin > 0.01 && (
+        <Panel x={1290} y={65} w={540} h={315} p={mirrorWin} title="DAY 3 · IN THE MIRROR" vx={0} vy={0} vw={540} vh={240} color="#e2f4fa">
+          <Owen x={270} y={370} scale={1.12} teeth="dull" expression="happy" />
+          <Txt x={270} y={222} t="“ALMOST FINE”" size={30} color={PAL.navy} />
+        </Panel>
+      )}
+
+      {clocksWin > 0.01 && (
+        <g opacity={clocksWin}>
+          <ClockCard
+            x={510}
+            y={205}
+            title="CLOCK 1 · CHEMICAL"
+            sub="changes every room"
+            color={PAL.orange}
+            now={now}
+            p={pop(now, T.chemical)}
+          />
+          <ClockCard
+            x={1410}
+            y={205}
+            title="CLOCK 2 · GEOLOGICAL"
+            sub="turns to stone · no undo"
+            color={PAL.coral}
+            now={now}
+            p={pop(now, T.geological)}
+            crossBrush={now >= T.noBrushUndo}
+          />
+        </g>
+      )}
+    </g>
+  );
+};
+
+const viewMouth3 = (now: number) => (
+  <g>
+    <Mouth3View now={now} />
+    <Mouth3Overlay now={now} />
+  </g>
+);
+
+const Act2Body: React.FC<{ readonly now: number }> = ({ now }) => (
+  <Chain
+    now={now}
+    steps={[
+      { until: CUT_STUDY, view: viewMouth1, fill: { color: "#e7dfc4", x: 960, y: 540 } },
+      { until: CUT_NEIGH, view: viewStudy, fill: { color: "#fad6de", x: 960, y: 540 } },
+      { until: CUT_AD, view: viewMouth2, fill: { color: "#f4e3c3", x: 960, y: 540 } },
+      { until: CUT_BIO, view: viewAd, fill: { color: "#fad6de", x: 960, y: 540 } },
+      { until: ACT2_END + 999, view: viewMouth3 },
+    ]}
+  />
+);
+
+export const ACT2_SCENES = [mkScene("Act2", ACT2_START, ACT2_END, Act2Body)];
+
+export const ACT2_SFX: SfxCue[] = [
+  cue(T.never, "pop"),
+  cue(T.catalogued, "ding"),
+  cue(T.few, "pop-small"),
+  cue(T.fungi, "pop-small"),
+  cue(T.hallway, "swipe"),
+  cue(T.crowded, "sparkle-twinkle"),
+  cue(CUT_STUDY - 0.5, "whoosh"),
+  cue(T.leeuwen, "pop"),
+  cue(T.batter, "pop-small"),
+  cue(T.animalcules, "sparkle-twinkle"),
+  cue(T.salt, "click"),
+  cue(T.oldMan, "pop"),
+  cue(T.swarmWorse, "squeak"),
+  cue(CUT_NEIGH - 0.5, "whoosh"),
+  cue(T.neigh, "pop"),
+  cue(T.fronts, "pop-small"),
+  cue(T.tongue, "whoosh-soft"),
+  cue(T.anaerobes, "bubbles"),
+  cue(T.trough, "whoosh-soft"),
+  cue(T.firstHours, "clock-tick"),
+  cue(T.pellicle, "heavenly-shimmer"),
+  cue(T.velcro, "click"),
+  cue(T.glue, "pop-small"),
+  cue(T.day1, "ding"),
+  cue(T.glass, "marker"),
+  cue(CUT_AD - 0.5, "whoosh"),
+  cue(T.early1900, "pop-small"),
+  cue(T.wwi, "clank"),
+  cue(T.hopkins, "pop"),
+  cue(T.pepsodent, "camera-shutter"),
+  cue(T.dozens, "camera-shutter"),
+  cue(T.memoir, "camera-shutter"),
+  cue(T.mucin, "swipe"),
+  cue(T.ads, "camera-shutter"),
+  cue(T.feelFilm, "marker"),
+  cue(T.mintCitric, "sparkle-twinkle"),
+  cue(T.duhigg, "pop"),
+  cue(T.seven65, "pop-small"),
+  cue(T.sixty5, "ding"),
+  cue(T.ritual, "slam", 0.6),
+  cue(CUT_BIO - 0.5, "whoosh"),
+  cue(T.stillIs, "pop-small"),
+  cue(T.byDay3, "clock-tick"),
+  cue(T.biofilm, "bubbles"),
+  cue(T.hundredsKill, "clank"),
+  cue(T.eat, "pop-small"),
+  cue(T.mutans, "camera-shutter"),
+  cue(T.lactic, "drip"),
+  cue(T.ph55, "power-down"),
+  cue(T.minerals, "squeak"),
+  cue(T.noNerves, "marker"),
+  cue(T.day3Mirror, "pop"),
+  cue(T.twoClocks, "clock-tick"),
+  cue(T.chemical, "pop"),
+  cue(T.geological, "stone-grind"),
+  cue(T.noBrushUndo, "click"),
+];

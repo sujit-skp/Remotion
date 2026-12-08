@@ -2,7 +2,7 @@
 channel: bazinga-reality
 
 ## YOUTUBE · Video
-file: media/videos/How Scammers Steal Your Money - FULL-4K.mp4
+file: mediav2/How Scammers Steal Your Money v2 - FULL-4K.mp4
 thumbnail: media/images/thumbnails/thumb1-8K.png
 made-for-kids: no
 ai-content: yes
