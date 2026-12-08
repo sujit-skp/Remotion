@@ -6,7 +6,10 @@ on, do not modify the script" · "we need archives as well, as much as you can g
 "do not prepare all the parts at once … since part1 is rendering prepare part2; once part1 finishes do QC, if it
 passes start part2 render and start preparing part3 … go like this".
 
-## ▶▶ RESUME HERE — FILM DELIVERED 2026-12-08 18:15, WAITING FOR THE USER'S REVIEW
+## ✅ CLOSED 2026-12-08 — user: "film is fine". Parts, per-part QC copies, logs and QC reports deleted (only
+## media/videos/China-4K.mp4 kept); code committed 88f7831. Package title: "The 4,000-Year Loop That Explains China".
+
+## (older) FILM DELIVERED 2026-12-08 18:15
 
 - `media/videos/China-4K.mp4` (47:13, 3840×2160, 84990/84990 frames, 9.6 GB) — film QC PASS (−16.7 LUFS, peak
   −3.8 dBTP, black/freeze 0). The film mixcheck says 21.7 dB / 15 "spots" but that is a measuring artefact: the joined
