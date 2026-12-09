@@ -3,6 +3,7 @@ import { Audio, Sequence, interpolate, staticFile } from "remotion";
 import { FPS } from "./theme";
 
 export type SfxName =
+  | "car-bump" | "hubcap-slap" | "tray-clatter" | "van-rolling"
   | "pop" | "pop-small" | "click" | "swipe" | "marker" | "typing"
   | "whoosh" | "whoosh-soft" | "ding" | "dingdong" | "owl-synth" | "crunch-synth" | "crunch-synth1" | "crunch-synth2"
   | "boing" | "boing-synth" | "boing-synth1" | "boing-synth2" | "fiddle-synth" | "fiddle-synth1" | "fiddle-synth2" | "clap-synth" | "clap-synth1" | "clap-synth2" | "claps" | "claps1" | "claps2" | "ollie-snore" | "bonk" | "knock" | "knock1" | "knock2" | "notification-v" | "notification-v1" | "notification-v2" | "clink-v" | "clink-v1" | "clink-v2" | "splash-v" | "splat-v" | "phone-buzz-v" | "phone-buzz-v1" | "record-scratch" | "buzzer-wrong" | "slam" | "angry-grumble"
@@ -42,7 +43,7 @@ export type SfxName =
 const MAX_LENGTH: Partial<Record<SfxName, number>> = {
   boom: 2.5, crickets: 2.5, heartbeat: 4, "tension-riser": 3, "clock-tick": 3, forklift: 3,
   helicopter: 3, plane: 3, "phone-hold": 3, thermostat: 3, treadmill: 3, savanna: 6, baboon: 4,
-  "cash-register": 1.8, ding: 1.8, "whoosh-soft": 1.5, typing: 2, "beep-monitor": 2.5, flatline: 2,
+  "tray-clatter": 2.2, "van-rolling": 11, "cash-register": 1.8, ding: 1.8, "whoosh-soft": 1.5, typing: 2, "beep-monitor": 2.5, flatline: 2,
   "tunnel-wind": 2.5, "heavenly-shimmer": 2.4, footsteps: 1.8,
   // katha sounds: long tails play out in full unless a cue sets `len`
   shankh: 6.9, damru: 3.3, mridang: 3.5, mridang1: 3.5, "war-drums": 6.5, thunder: 7, thunder1: 7, "divine-hit": 6, "divine-hit1": 6,

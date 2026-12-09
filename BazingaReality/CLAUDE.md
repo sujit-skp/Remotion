@@ -187,6 +187,13 @@ The user does not want approval stops: make these decisions yourself from the st
 - Serious stories: calm, awed tone with gentle humour; no comedy stings.
 - Recurring cast (`ExtremeWealth/lib/Figure.tsx`): Everyman (blue cap), Billionaire, Yes-men, Scientist (lab coat), Brain mascot. `Figure` also supports `hair` (short/long/bun), `outfit` gown/scrubs, `hat="surgical"`, `mask`, `ghost` (soul tail), expressions `asleep`/`blissful`.
 - Real people appear as plain stick figures with a name tag — no likenesses. **But the first time a real person is named, show their real photo first** when a free one exists (user, 2026-10-22): Story 07's `PersonIntro` (scene dims, framed real photo + name + credit, ~3 s), photos from Wikimedia Commons (public domain / CC, credited).
+- **MANDATORY in every story (user, 2026-12-09, Story 17): Google Flow media + neon.** "make it mandatory to have flow
+  images/video(very few) and neon for bazinga reality". Flow: ~3–5 photoreal stills per part in EVERY part (Part 1
+  included) and very few 8-s Veo clips, framed inside the sets (`MaskedClip`, rect x/y = centre), captioned
+  "Illustration · AI image / AI video", package `ai-content: yes` — pipeline = Story 17 `scripts/gen-prompts.py` →
+  `tools/flow-load.mjs` → `scripts/flow-clean.sh` → `scripts/flow-ts.py` (`lib/flow.ts`, null = drawing). Neon: every
+  part including Part 1 (below). Keep both off anything the script says must stay unseen or unchanged (Story 17: the
+  accident master/replays, the van's beacon, the driver's hands).
 - **Neon on the bright sets — every story** (user, 2026-11-27, Story 14: "follow story 12 neon thing", for all future
   stories): Story 12's `lib/neon.tsx` — each set gives 2–4 hero props a neon tube (`NeonGroup` of `rectProp`/`circleProp`/
   `pathProp` inside the set), the film stays bright; the moving light is a brighter stretch of the tube (same width, no

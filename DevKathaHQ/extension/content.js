@@ -5,7 +5,7 @@
 // Features:
 // 1. Sequential Generation (12 Character Cards, 112 Scenes) with 3 retries
 // 2. 100% Native Trusted Hardware Clicks & Keystrokes via Chrome DevTools Protocol
-// 3. Automated 2K Upscale & Image Download (Card Menu -> Download -> 2K Upscaled)
+// 3. Automated 2K Image Download (Card Menu -> Download -> "2K Original size"; older UI: "2K Upscaled")
 // 4. Batch 2K Downloader for all existing cards on canvas
 // 5. Automatic Download Routing to Downloads/DevKathaHQ/ without prompts
 // 6. Scene animation: a scene with a "Video:" prompt gets a second step after its image:
@@ -1775,10 +1775,13 @@
     return null;
   }
 
-  // Download qualities. Images: "2K Upscaled". Videos (Download flyout: 270p GIF / 720p Original /
-  // 1080p Upscaled / 4K Upgrade): "1080p Upscaled", which takes ~1 min to upscale before the file arrives.
-  const Q_IMAGE = { tag: '2K', label: '2K Upscaled', match: '2k', others: ['1k', '4k'], timeoutMs: 120000,
-                    fileOk: (f) => /2k/i.test(f), prefix: (n) => `scene${String(n).padStart(3, '0')}` };
+  // Download qualities. Images (Flow UI since 2026-12-09, Nano Banana 3: "2K Original size (2K)" /
+  // 4K Upscaled [Upgrade] / 8K Upscaled [Upgrade]): the 2K row, an instant PNG (2720x1530) whose name has
+  // no "2K" in it. The older UI had "2K Upscaled" and saved "..._2K_....jpg"; both are accepted.
+  // Videos (Download flyout: 270p GIF / 720p Original / 1080p Upscaled / 4K Upgrade): "1080p Upscaled",
+  // which takes ~1 min to upscale before the file arrives.
+  const Q_IMAGE = { tag: '2K', label: '2K', match: '2k', others: ['1k', '4k', '8k'], timeoutMs: 120000,
+                    fileOk: (f) => /2k/i.test(f) || /\.(png|jpe?g|webp)$/i.test(f), prefix: (n) => `scene${String(n).padStart(3, '0')}` };
   const Q_VIDEO = { tag: '1080p', label: '1080p Upscaled', match: '1080p', others: ['270p', '720p', '4k'], timeoutMs: 300000,
                     fileOk: (f) => /\.(mp4|webm|mov)$/i.test(f), prefix: (n) => `scene${String(n).padStart(3, '0')}-video` };
 

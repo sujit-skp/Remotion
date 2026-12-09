@@ -1,0 +1,722 @@
+# SEG 0
+
+[tense curiosity] A driver could lose his job over what two strangers say they saw through this window.
+[tense curiosity] You're about to see the same accident.
+[tense curiosity] I'm giving you a perfect view and eleven seconds.
+
+[tense curiosity] Would you sign your name under their story?
+
+[tense curiosity] Ready?
+
+[tense curiosity] That's it.
+[tense curiosity] You can already tell me quite a lot about what happened.
+[tense curiosity] Before anybody else gets a word in, pick the one detail you'd be willing to defend if somebody challenged you.
+[tense curiosity] Say it out loud if you can.
+[tense curiosity] Give it a confidence score out of ten.
+
+# SEG 1
+
+[tense curiosity] Now a very specific question.
+[tense curiosity] Was the yellow light on top of the van flashing before the impact?
+[tense curiosity] Yes, no, or you couldn't say?
+
+[tense curiosity] Keep that answer somewhere safe.
+[tense curiosity] Especially if you think the question is ridiculously easy.
+
+[tense curiosity] Inside the bakery, a woman called Bee is already on her way to the door.
+[tense curiosity] Across the street, a man called Vic has put down his shopping and is running toward the van.
+[tense curiosity] Both of them are going to do something extremely helpful.
+[tense curiosity] Between them, they're going to make it surprisingly difficult to find out what just happened.
+
+# SEG 2
+
+[tense curiosity] And somewhere in that little cartoon, you heard a noise.
+[tense curiosity] By the time we work out where it came from, you'll understand why the most convincing version of an accident can be the last one you should trust.
+
+# SEG 3
+
+[calm wonder] Bee has exactly one concern.
+[calm wonder] Her dad is on a stepladder behind her, trying to put a tray on a shelf that was installed by an optimist.
+[calm wonder] She hears a thump from outside.
+[calm wonder] Her dad jumps.
+[calm wonder] Down comes the tray.
+
+[calm wonder] By the time she reaches the pavement, the driver has opened his door and is doing the universal dance of a person who has just damaged somebody else's car.
+[calm wonder] Two steps toward the dent.
+[calm wonder] Hands on head.
+[calm wonder] Two steps away, as if the dent might reconsider.
+
+# SEG 4
+
+[calm wonder] Nobody appears hurt.
+[calm wonder] Bee checks anyway.
+[calm wonder] Then she remembers that the silver car belongs to the woman who runs the pharmacy.
+[calm wonder] She pulls out her phone and leaves a voice message.
+
+[calm wonder] "Ruth, somebody's bumped your car.
+[calm wonder] Blue delivery van.
+[calm wonder] I saw it coming past the window and then there was this almighty crash.
+[calm wonder] Come down when you can."
+
+[calm wonder] Over at the bus stop, Vic has a completely different emergency.
+[calm wonder] A cyclist just disappeared behind a van from where he was standing.
+[calm wonder] For one horrible second, Vic thinks the cyclist went underneath it.
+[calm wonder] Then the cyclist comes out the other side, looks back, and carries on pedalling.
+
+# SEG 5
+
+[calm wonder] Vic lets out a breath.
+[calm wonder] He picks up his shopping.
+[calm wonder] A carton of eggs has suffered the only serious injury of the afternoon.
+
+[calm wonder] He sends his wife a message too.
+[calm wonder] "Going to be late.
+[calm wonder] Van hit a parked car.
+[calm wonder] Thought it got a bike.
+[calm wonder] Didn't see what made him stop."
+
+[calm wonder] There are our first two accounts.
+[calm wonder] Listen to how ordinary they sound.
+[calm wonder] Neither person announces the exact sequence of events.
+[calm wonder] Neither volunteers a speed.
+[calm wonder] Neither mentions what the driver was doing with his hands.
+
+[calm wonder] Within twenty minutes, both of them will have an opinion about those hands.
+
+# SEG 6
+
+[calm wonder] First, Ruth arrives.
+[calm wonder] She looks at the dent, looks at the driver, and asks the question that will follow him all the way back to the depot.
+
+[calm wonder] "Was he looking down at his phone again?"
+
+[wry humor] Again.
+
+[wry humor] That little word has just delivered an entire criminal biography for the price of one syllable.
+[wry humor] You can almost see the previous incident.
+[wry humor] Same van, same distracted driver, probably scrolling through something deeply stupid.
+
+[calm wonder] Except Ruth had a near miss last week with a completely different delivery company.
+[calm wonder] She recognises the colour of the van.
+[calm wonder] That's as far as her information goes.
+
+# SEG 7
+
+[calm wonder] The driver says his name is Neil.
+[calm wonder] He's got a phone in his pocket, a badly timed lunch order going cold on the passenger seat, and a supervisor who takes complaints about phone use very seriously.
+
+[tense curiosity] Let's stop everybody right there.
+[tense curiosity] Could you see Neil's hands?
+
+[calm wonder] No.
+[calm wonder] The door was in the way.
+[calm wonder] You had the best seat in the story and even you can't settle the question.
+[calm wonder] Yet if I ask you to draw what happened inside that van, I bet you could give me something pretty convincing.
+
+[tense curiosity] Where did you get the material?
+
+# SEG 8
+
+[calm wonder] Think about everything you knew about the van without having to see it.
+[calm wonder] There was probably a steering wheel.
+[calm wonder] There was a seat under Neil.
+[calm wonder] Somewhere out of sight there was a brake pedal.
+[calm wonder] You'd be fairly surprised if we opened the bonnet and found six exhausted men turning a crank.
+
+[calm wonder] You fill in missing pieces constantly, and most of the time you're spectacularly good at it.
+[calm wonder] It lets a two second glimpse through a bakery window mean "delivery driver slowing down" instead of "blue rectangle getting bigger."
+
+# SEG 9
+
+[calm wonder] Now imagine getting home tonight and telling somebody this story.
+[calm wonder] You'll probably give it an order.
+[calm wonder] An object rolled out.
+[calm wonder] The driver reacted.
+[calm wonder] There was a collision.
+[calm wonder] It makes sense.
+[calm wonder] The person listening can follow along.
+
+[tense curiosity] Here's the tiny jump you just made.
+[tense curiosity] Did Neil actually see the object roll out?
+
+[calm wonder] All you saw was timing.
+[calm wonder] The object moved.
+[calm wonder] The van slowed.
+[calm wonder] To get from there to what Neil saw, you had to take a short trip inside somebody else's head.
+
+# SEG 10
+
+[calm wonder] There's a useful distinction here.
+[calm wonder] You can be right about something and still be wrong about how you know it.
+[calm wonder] Maybe Neil really did see the object.
+[calm wonder] If you remember seeing his eyes follow it, though, you've acquired a view our cartoon never gave you.
+
+[calm wonder] Psychologists use the term source monitoring for how we work out where information came from.
+[calm wonder] Try it with something much older than our accident.
+
+[calm wonder] Think of a story your family tells about you as a small child.
+[calm wonder] Something embarrassing works beautifully.
+[calm wonder] Say you put a sandwich into a video player because the machine looked hungry.
+
+# SEG 11
+
+[calm wonder] Can you remember doing it?
+[calm wonder] Can you remember somebody telling you about doing it?
+[calm wonder] Can you see yourself from the outside, holding the sandwich?
+
+[calm wonder] That last one is interesting.
+[calm wonder] Unless your family had a remarkably ambitious camera crew, your current point of view has probably had some help.
+[calm wonder] A photograph, a retelling, a mental picture you made while everybody laughed over dinner.
+[calm wonder] Any combination could contribute.
+[calm wonder] An outside view alone tells you very little about whether the sandwich incident really happened.
+
+# SEG 12
+
+[calm wonder] When you remember, you can use clues.
+[calm wonder] A certain texture.
+[calm wonder] A familiar voice.
+[calm wonder] The effort you remember putting into imagining something.
+[calm wonder] Those clues usually serve you well.
+[calm wonder] They can also overlap.
+[calm wonder] A story you've pictured twenty times may come to mind more easily than a real moment you barely noticed.
+
+# SEG 13
+
+[calm wonder] In our bakery, you now have two possible sources for the idea of a phone.
+[calm wonder] One is the original image through the window.
+[calm wonder] The other is Ruth drawing your attention to it after the event.
+[calm wonder] Right now you can probably separate them easily.
+[calm wonder] Give it a week, a few conversations and a very convincing drawing of a phone, and that job gets harder.
+
+[calm wonder] Which is why I haven't shown you a phone in Neil's hand.
+
+[tense curiosity] Did you picture one anyway?
+
+# SEG 14
+
+[calm wonder] Back on the pavement, Ruth needs to report the damage.
+[calm wonder] She asks Bee how fast the van was going when it smashed into her car.
+
+[wry humor] Neil objects to the word smashed with the intensity of a man about to spend an afternoon filling in forms.
+[wry humor] He would prefer tapped.
+[wry humor] If the paperwork allows it, he'd like to go with introduced itself.
+
+[calm wonder] They have a real disagreement about the damage.
+[calm wonder] They also have a surprisingly good reason to fight over the verb.
+
+# SEG 15
+
+[calm wonder] In nineteen seventy-four, Elizabeth Loftus and John Palmer published a pair of experiments with films of traffic accidents.
+[calm wonder] In the first, forty-five students watched several clips and answered questions.
+[calm wonder] Tucked into those questions was a request for a speed estimate.
+
+[calm wonder] The researchers changed a word.
+[calm wonder] Some students got a question about cars smashing into each other.
+[calm wonder] Others got hitting, colliding, bumping or making contact.
+
+[calm wonder] People who got the gentlest sounding version, contacted, gave an average estimate of about thirty-two miles an hour.
+[calm wonder] For smashed, the average was about forty-one.
+
+[calm wonder] Imagine a speedometer where you can move the needle nine miles an hour by changing the caption underneath the car.
+
+# SEG 16
+
+[calm wonder] Now, there's a perfectly sensible objection.
+[calm wonder] Maybe nobody's memory changed at all.
+[calm wonder] Estimating speed from a film is hard.
+[calm wonder] If a researcher hands you a question that sounds like they just watched a spectacular crash, you might round your guess up a bit.
+[calm wonder] The wording could change the answer you're willing to give while the picture in your head stays exactly the same.
+
+[calm wonder] So the researchers did something much more interesting.
+[calm wonder] They brought in a new group of a hundred and fifty students.
+[calm wonder] Everybody saw a film containing an accident.
+[calm wonder] Fifty were asked about speed using smashed.
+[calm wonder] Fifty got hit.
+[calm wonder] The remaining fifty got no speed question.
+
+# SEG 17
+
+[calm wonder] A week went by.
+[calm wonder] Then the students came back and answered more questions.
+[calm wonder] This time the researchers wanted to know whether they'd seen any broken glass.
+
+[calm wonder] There was no broken glass in the film.
+
+[calm wonder] In the smashed group, sixteen people said yes.
+[calm wonder] In the hit group, seven did.
+[calm wonder] In the group that never got the speed question, six did.
+
+[calm wonder] Look at the other dots for a second.
+[calm wonder] Even in the smashed group, most people correctly said no.
+[calm wonder] If you're imagining a magic word that lets you install a fake memory in anybody you like, those thirty-four people would like a word.
+
+# SEG 18
+
+[calm wonder] What makes the result interesting is that a difference showed up a week later, on a question about a different detail.
+[calm wonder] A suggestion about force can travel.
+[calm wonder] Broken glass makes sense in a violent collision.
+[calm wonder] Once you start imagining one, the glass fits right in.
+
+[calm wonder] A yes on a questionnaire still can't tell us exactly what each student experienced.
+[calm wonder] Somebody might have had a vivid picture.
+[calm wonder] Somebody else might have been leaning fifty-one percent toward yes and ticked the box.
+[calm wonder] Researchers have spent decades working out how later information competes with earlier details and how much depends on the way you test people.
+
+# SEG 19
+
+[calm wonder] That matters for Bee.
+[calm wonder] Imagine Ruth hears "I think so" and puts a tick beside phone on a form.
+[calm wonder] Anybody reading that form tomorrow gets the tick.
+[calm wonder] The little wobble in Bee's voice has vanished.
+
+[calm wonder] And Vic is about to supply the one thing Bee needs to stop wobbling.
+
+# SEG 20
+
+[calm wonder] Vic has found something relevant.
+[calm wonder] Just before the impact, he saw a pale reflection low in the windscreen.
+[calm wonder] It caught the sun.
+[calm wonder] He hadn't given it a second thought until Ruth mentioned the phone.
+
+[calm wonder] He walks over to Bee and says, "There was something shiny in front of him.
+[calm wonder] Could have been a screen, I suppose."
+
+[calm wonder] Bee turns toward the bakery window.
+[calm wonder] From here, the reflection of the sky makes it impossible to see much of anything inside the van.
+[calm wonder] Vic had a better angle.
+[calm wonder] She says, "That would explain why he looked down."
+
+[tense curiosity] Did you catch the upgrade?
+
+# SEG 21
+
+[calm wonder] Up until now, nobody had said they actually saw Neil look down.
+[calm wonder] Bee is trying to work out what must have happened.
+[calm wonder] Vic hears a woman standing ten feet from the driver tell him which way the driver was looking.
+
+[wry humor] That's excellent news for Vic.
+[wry humor] His shiny rectangle was a pretty flimsy little scrap of evidence.
+[wry humor] Now there's a witness who saw the man looking right at it.
+
+[calm wonder] He tells Ruth, "Yeah, I reckon it was his phone."
+
+[wry humor] Bee hears that.
+[wry humor] Excellent news for Bee.
+
+# SEG 22
+
+[calm wonder] Watch what happens if we give each person a pencil and ask them to write down their account separately at this point.
+[calm wonder] No talking.
+[calm wonder] No looking at each other's paper.
+[calm wonder] Put them in completely different buildings if you like.
+
+[calm wonder] Vic writes that the driver appeared to be looking at a phone.
+[calm wonder] Bee writes that the driver looked down toward a screen just before he hit the car.
+
+[calm wonder] Two signatures.
+[calm wonder] Beautiful agreement.
+[calm wonder] And we separated them about four sentences too late.
+
+# SEG 23
+
+[calm wonder] Here's how you can see that little loop in your own life.
+[calm wonder] Imagine three of your friends tell you a restaurant is absolutely terrible.
+[calm wonder] You cancel dinner.
+[calm wonder] Then you discover that two of them got their information from the third, who had one bad bowl of soup in February.
+
+[wry humor] You'd probably like to revise the weight you gave those reviews.
+
+[calm wonder] With witnesses, it can be much harder to find the original bowl of soup.
+[calm wonder] People can exchange a detail, forget who supplied it, and later give it back to the very person they got it from.
+[calm wonder] By then it sounds like independent confirmation.
+
+# SEG 24
+
+[calm wonder] Fiona Gabbert, Amina Memon and Kevin Allan designed a clever way to track that journey.
+[calm wonder] They let pairs of people watch what seemed to be the same event.
+[calm wonder] The trick was that each person's video contained details the other person couldn't see.
+
+[calm wonder] It's a lovely piece of experimental bookkeeping.
+[calm wonder] If a detail visible only to me turns up in your account, the researchers know you couldn't have picked it up, from your own film.
+
+[calm wonder] Some pairs discussed what they'd seen before giving individual accounts.
+[calm wonder] In that discussion condition, seventy-one percent of witnesses went on to report at least one detail they'd picked up from the conversation in error.
+
+# SEG 25
+
+[calm wonder] That number belongs to that particular setup.
+[calm wonder] It doesn't mean seventy-one percent of what witnesses say is wrong.
+[calm wonder] You could give a wonderfully accurate description of almost everything and still qualify because of one borrowed detail.
+
+[wry humor] And borrowing can be a very reasonable thing to do.
+[wry humor] If you and I are looking through opposite windows of a train and you tell me there's a lake on your side, I believe you.
+[wry humor] We'd have a miserable time travelling together if I demanded independent satellite imagery every time you spotted a duck.
+
+[calm wonder] The trouble starts when somebody needs to know which window the lake was visible from.
+
+# SEG 26
+
+[calm wonder] Let's open a third window on our accident.
+[calm wonder] This one belongs to somebody we've barely heard from.
+
+# SEG 27
+
+[wry humor] At the depot, Neil sits opposite his supervisor, Nina.
+[wry humor] She has a photograph of the dent and two statements about a phone.
+[wry humor] Neil has half a sandwich and the dawning realisation that he should have joined a union years ago.
+
+[calm wonder] Nina asks him to walk her through the delivery from the last stop he remembers clearly.
+
+[calm wonder] He remembers buying lunch.
+[calm wonder] He remembers being annoyed because the person at the counter had stapled the receipt to the bag in a way that made it almost impossible to open.
+[calm wonder] He remembers pulling away and seeing something red move near the curb.
+[calm wonder] He braked.
+[calm wonder] He heard metal hit metal.
+
+# SEG 28
+
+[tense curiosity] Was he looking at his phone?
+
+[calm wonder] He says no.
+[calm wonder] He says it was in his pocket when he got out.
+[calm wonder] He remembers having to lift his jacket to get at it.
+
+[calm wonder] You might be inclined to believe him.
+[calm wonder] We've spent quite a while watching the other two accounts go wrong.
+[calm wonder] But apply the same little test to Neil.
+[calm wonder] What does remembering a phone in your pocket after getting out tell you about where it was five seconds before the impact?
+
+[calm wonder] It's relevant.
+[calm wonder] There's still a gap.
+
+# SEG 29
+
+[calm wonder] And the lovely detail about the staple?
+[calm wonder] It makes his story feel lived in.
+[calm wonder] It gives you something very easy to picture.
+[calm wonder] It tells you almost nothing about the position of his hands.
+
+[calm wonder] Nina asks him about Vic's shiny rectangle.
+[calm wonder] Neil pulls the receipt out of the bag.
+[calm wonder] White paper.
+[calm wonder] About the right size.
+[calm wonder] He thinks it might have been sitting on the dashboard.
+
+[tense curiosity] Hold on.
+[tense curiosity] A minute ago, where did you imagine that receipt was?
+
+# SEG 30
+
+[calm wonder] Probably stapled to the bag.
+[calm wonder] Neil said he remembered the staple at the shop.
+[calm wonder] He never told us when he took it off.
+[calm wonder] You might already have a whole little film of him tearing the receipt away and tossing it onto the dashboard.
+[calm wonder] Or you might be thinking he's just been caught in a lie.
+
+[wry humor] We could make either version look completely convincing for about six dollars' worth of animation.
+
+[calm wonder] That's an uncomfortable amount of power for the person drawing the pictures.
+[calm wonder] So let's give Nina a rule.
+[calm wonder] Every time she draws a line between two events, she has to label the line with the reason she thinks they're connected.
+
+# SEG 31
+
+[calm wonder] Receipt on dashboard.
+[calm wonder] Reason?
+[calm wonder] Neil suggested it after hearing about a reflection.
+[calm wonder] Put a question mark there.
+
+[calm wonder] Driver looking down.
+[calm wonder] Reason?
+[calm wonder] Bee's statement.
+[calm wonder] Keep it, and find out when she first mentioned it.
+
+[calm wonder] Collision.
+[calm wonder] Reason?
+[calm wonder] Both early messages, the damage, Neil's account and the film you watched.
+[calm wonder] That line can carry some weight.
+
+[calm wonder] Nina calls Bee back.
+[calm wonder] She needs to know how sure Bee is.
+[calm wonder] And here Nina makes the most expensive mistake of the day.
+[calm wonder] She starts the call by saying, "Thanks, the gentleman across the street saw the same thing."
+
+# SEG 32
+
+[thoughtful reflection] Imagine I ask you to identify an old school friend in a blurry group photo.
+[thoughtful reflection] You point at the third kid from the left.
+[thoughtful reflection] I say, "Brilliant, even his brother took longer than that."
+
+[wry humor] Lovely feeling.
+[wry humor] Now if I ask how easy he was to recognise, you might tell me about the ears.
+[wry humor] Unmistakable ears.
+[wry humor] You'd know those ears anywhere.
+
+[thoughtful reflection] Suppose instead I wince, take the photo back and say, "Interesting."
+
+[thoughtful reflection] Same photograph.
+[thoughtful reflection] Same ears.
+[thoughtful reflection] How easy did that decision feel now?
+
+# SEG 33
+
+[thoughtful reflection] Researchers Gary Wells and Amy Bradfield studied what happens when witnesses get feedback after choosing somebody from a lineup.
+[thoughtful reflection] In their well-known work, the person the witnesses had seen was absent from the lineup.
+[thoughtful reflection] That gives the researchers a rather brutal advantage.
+[thoughtful reflection] They know a selection is wrong.
+
+[thoughtful reflection] When witnesses got confirmation suggesting they'd picked the right person, it could change what they later reported about the original experience.
+[thoughtful reflection] How certain they remembered being when they chose.
+[thoughtful reflection] How good a view they remembered having.
+[thoughtful reflection] Even how much attention they thought they'd paid.
+
+# SEG 34
+
+[thoughtful reflection] That's a remarkable direction for information to travel.
+[thoughtful reflection] A comment made after a decision can change your description of the conditions before you made it.
+
+[thoughtful reflection] The bakery case involves an object and an action, so we can't simply transfer a lineup result to Bee and announce how much her certainty changed.
+[thoughtful reflection] We can see why Nina's opening makes the next answer harder to interpret.
+
+[thoughtful reflection] Bee tells her, "Oh, I was looking straight through the window.
+[thoughtful reflection] I'm pretty sure."
+
+[thoughtful reflection] Nina writes down pretty sure.
+[thoughtful reflection] What she would dearly love to know is how sure Bee was five seconds before Nina opened her mouth.
+[thoughtful reflection] She can never make that exact call again.
+
+# SEG 35
+
+[thoughtful reflection] There's a temptation here to swing all the way to the opposite extreme.
+[thoughtful reflection] If confidence can be influenced, maybe we should ignore confident witnesses altogether.
+
+[thoughtful reflection] That throws away useful information too.
+[thoughtful reflection] In research on eyewitness identification, an initial, high confidence choice under fair, carefully controlled conditions can be quite informative.
+[thoughtful reflection] A confidence statement collected immediately, in the witness's own words, before anybody gives away the answer, has a history you can inspect.
+
+# SEG 36
+
+[wry humor] There's a nice way to understand the appeal of a fair lineup.
+[wry humor] Imagine describing a person with a spectacular moustache.
+[wry humor] Someone then shows you six photographs.
+[wry humor] Five people are clean shaven.
+[wry humor] The sixth looks like a walrus applying for a mortgage.
+[wry humor] Even somebody who missed the whole event could pick the person the organiser probably has in mind.
+
+# SEG 37
+
+[thoughtful reflection] Now give everybody a plausible resemblance to the description.
+[thoughtful reflection] Make sure the person presenting the pictures doesn't know which one is under suspicion.
+[thoughtful reflection] Explain that the person might be missing altogether.
+[thoughtful reflection] Record the first answer and the witness's confidence right there.
+[thoughtful reflection] You've taken away several ways of arriving at a very confident choice for a very bad reason.
+
+[thoughtful reflection] Compare that with a statement made after three conversations, a photograph in a group chat and a supervisor saying everybody agrees.
+[thoughtful reflection] The words "I'm sure" can sound exactly the same in both recordings.
+[thoughtful reflection] Their journeys were very different.
+
+# SEG 38
+
+[tense curiosity] Which brings us back to the confidence score you gave yourself at the beginning.
+[tense curiosity] Can you remember the number?
+[tense curiosity] Can you remember exactly which detail you attached it to?
+
+[thoughtful reflection] If you wrote it down, you have something Nina would now pay good money for.
+[thoughtful reflection] An answer that today's version of you can't quietly improve.
+
+[thoughtful reflection] And there's another record we've been sitting on this whole time.
+[thoughtful reflection] Two of them, actually.
+[thoughtful reflection] Both were made before Ruth arrived.
+
+# SEG 39
+
+[quiet intensity] Bee said, "Ruth, somebody's bumped your car.
+[quiet intensity] Blue delivery van.
+[quiet intensity] I saw it coming past the window and then there was this almighty crash.
+[quiet intensity] Come down when you can."
+
+[quiet intensity] Vic wrote, "Going to be late.
+[quiet intensity] Van hit a parked car.
+[quiet intensity] Thought it got a bike.
+[quiet intensity] Didn't see what made him stop."
+
+[quiet intensity] There's something beautiful about that last sentence.
+[quiet intensity] At the time, Vic was perfectly comfortable leaving a hole in the story.
+[quiet intensity] It took a small crowd of helpful adults to fill it.
+
+# SEG 40
+
+[quiet intensity] The absence of a phone from a quick message to your wife hardly proves you saw no phone.
+[quiet intensity] You might reasonably leave out all kinds of things.
+[quiet intensity] But "didn't see what made him stop" gives us a useful starting point for asking what changed.
+
+[quiet intensity] And listen to Bee.
+[quiet intensity] She remembers an almighty crash.
+[quiet intensity] Neil remembers metal hitting metal.
+[quiet intensity] Ruth is standing in front of a dent wondering how on earth a van going that slowly could have made a noise that loud.
+
+[quiet intensity] Let's play just the sound you heard at the start.
+
+[quiet intensity] There's a little thud.
+[quiet intensity] A flat metallic slap.
+[quiet intensity] Then a much bigger clatter.
+
+# SEG 41
+
+[wry humor] If I play that last sound over a close-up of the dent, the van sounds expensive.
+[wry humor] If I move the picture about fifteen feet to the left, we get Bee's dad, standing on a ladder, expressing an opinion about gravity.
+
+[wry humor] There goes the tray.
+
+[quiet intensity] The loudest part of the accident happened inside the bakery.
+[quiet intensity] Bee heard it perfectly.
+[quiet intensity] In the rush outside, she bundled it into one almighty crash.
+[quiet intensity] A person can give you a wonderfully accurate account of how loud something sounded and still lead you wildly astray if you use it to estimate the speed of a van.
+
+# SEG 42
+
+[tense curiosity] Now for your yellow light.
+[tense curiosity] Before I show you the film again, make your final call.
+[tense curiosity] Was the beacon flashing, was it dark, or did you never get a good look?
+
+[tense curiosity] And one question I deliberately left until now.
+[tense curiosity] What colour was the umbrella?
+
+[quiet intensity] Red umbrella.
+[quiet intensity] The light stays dark the entire time.
+[quiet intensity] There is a bright yellow circle in the scene, though.
+[quiet intensity] It's the clock on the bakery wall.
+
+[warm encouragement] If you got both right, good.
+[warm encouragement] Keep that result.
+[warm encouragement] It would be silly to make a whole film about the importance of evidence and then insist I'd fooled you when I hadn't.
+
+# SEG 43
+
+[quiet intensity] If you changed your answer, we can't tell from here whether the clock mattered, whether my repeated questions made the beacon seem important, or whether you simply guessed.
+[quiet intensity] This little cartoon has no control group.
+[quiet intensity] You've also heard several minutes of highly suspicious commentary from a person who clearly has an agenda involving a bakery tray.
+
+[quiet intensity] What we can do is compare your first answer with your last one.
+[quiet intensity] Did the picture get clearer while the beacon was off the screen?
+[quiet intensity] Did you become more certain about something without getting another look at it?
+
+# SEG 44
+
+[quiet intensity] That experience, if you had it, is what makes this problem so difficult from the inside.
+[quiet intensity] There's no little notification when a detail changes address.
+
+[quiet intensity] And now that we've played the film twice, Nina still has to make a decision about Neil.
+
+# SEG 45
+
+[thoughtful reflection] You're Nina for the next minute.
+[thoughtful reflection] You have to tell the owner of the silver car what the company accepts happened.
+[thoughtful reflection] You also have to decide what goes into Neil's employment record.
+[thoughtful reflection] You're allowed to give different answers to those two people.
+
+[tense curiosity] What would you write?
+
+[thoughtful reflection] Here's what Nina does.
+[thoughtful reflection] She accepts that the van hit the parked car.
+[thoughtful reflection] She gets the damage process moving.
+[thoughtful reflection] Under the complaint about phone use, she writes that the available accounts don't establish it.
+[thoughtful reflection] She keeps the original statements and adds a note explaining when the witnesses spoke to each other.
+
+# SEG 46
+
+[wry humor] Neil would like the record to say he's been proved right.
+[wry humor] Ruth would like it to say he's been caught.
+[wry humor] For once, these two people agree on something.
+[wry humor] They both think Nina's sentence is deeply unsatisfying.
+
+[wry humor] I'm with them.
+[wry humor] I wrote this accident.
+[wry humor] I could give you a camera inside that van right now.
+[wry humor] I could zoom in on a phone, or a greasy receipt, or Neil carefully rescuing a slice of tomato from his trousers.
+
+[thoughtful reflection] Any one of those endings would give you the wonderful feeling that all the clues had been pointing there the whole time.
+
+# SEG 47
+
+[thoughtful reflection] So here's a different ending.
+[thoughtful reflection] We're going to run the morning one last time and change exactly one thing.
+[thoughtful reflection] Everybody gets to keep their original view.
+[thoughtful reflection] Same lousy reflections.
+[thoughtful reflection] Same bicycle.
+[thoughtful reflection] Same dad with the tray.
+
+[thoughtful reflection] This time, Ruth arrives with a different idea.
+[thoughtful reflection] She asks each witness to leave her a separate voice note before they talk.
+[thoughtful reflection] She gives them one prompt.
+
+[thoughtful reflection] "Tell me what you noticed, starting wherever you like.
+[thoughtful reflection] It's fine to leave bits out if you don't know."
+
+# SEG 48
+
+[thoughtful reflection] Bee starts inside the shop.
+[thoughtful reflection] She mentions her dad because that's where her attention was.
+[thoughtful reflection] Suddenly we have a lead on the noise without anybody having to play amateur sound engineer.
+
+[thoughtful reflection] Vic starts with the cyclist.
+[thoughtful reflection] Halfway through, he remembers the reflection.
+[thoughtful reflection] He describes the shape and says he couldn't tell what it was.
+
+[thoughtful reflection] Now Ruth can ask a follow-up that seemed almost too boring to bother with the first time around.
+
+[thoughtful reflection] "Can you show me where you were standing?"
+
+# SEG 49
+
+[thoughtful reflection] Vic walks back to the bus stop.
+[thoughtful reflection] Bee goes behind the counter.
+[thoughtful reflection] From the pavement, Ruth can see that the stack of bread covers a surprising amount of the window.
+[thoughtful reflection] She takes a photograph from each position while the van is still there.
+[thoughtful reflection] The reflections will change with the light.
+[thoughtful reflection] The photographs at least give her a way to check the angles later.
+
+[thoughtful reflection] In this version, the witnesses may still talk afterwards.
+[thoughtful reflection] They may still influence each other.
+[thoughtful reflection] Somebody might still be wrong.
+[thoughtful reflection] But when tomorrow's accounts arrive, Ruth has a way to see what was added, what disappeared and what stayed remarkably stable.
+
+# SEG 50
+
+[thoughtful reflection] It's a modest improvement with a very practical consequence.
+[thoughtful reflection] If Vic later says he definitely saw a screen, there's a useful question waiting for him.
+[thoughtful reflection] "You described a reflection yesterday.
+[thoughtful reflection] What helped you identify it?"
+
+[warm encouragement] Maybe he'll remember something important.
+[warm encouragement] Maybe he'll point straight at Bee.
+[warm encouragement] Either answer gives us somewhere to go.
+
+[warm encouragement] You can borrow that question the next time your family gets into an argument about something that happened years ago.
+[warm encouragement] Before the loudest uncle takes charge of the historical record, get two people to tell the story separately.
+[warm encouragement] Ask each of them which bit they remember seeing and which bit they heard later.
+
+# SEG 51
+
+[warm encouragement] Try it with something harmless.
+[warm encouragement] The missing birthday cake.
+[warm encouragement] The holiday when everybody got on the wrong train.
+[warm encouragement] The precise identity of the child who fed a sandwich to the video player.
+
+[wry humor] You might find a detail everybody agrees on that goes all the way back to one magnificent liar aged six.
+[wry humor] You might also recover something lovely that the polished family version left out because it slowed down the joke.
+
+[quiet intensity] One last thing about that perfect view I promised you.
+
+# SEG 52
+
+[thoughtful reflection] You could see the umbrella.
+[thoughtful reflection] You could see the bicycle.
+[thoughtful reflection] You could even settle an argument about a tiny yellow light on a cartoon van.
+[thoughtful reflection] But the one detail that mattered most to Neil sat a few inches below the edge of a window.
+
+[quiet intensity] If somebody asks you tomorrow whether the driver was holding a phone, you now have about half an hour's worth of material for a really convincing answer.
+
+[quiet intensity] The best answer is five words long.
+
+[quiet intensity] I couldn't see his hands.
