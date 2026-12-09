@@ -1,0 +1,218 @@
+// Part 6 (12:30–15:00): chapter 5 "The city on the slope" (HSBC, a divided city, the Peak, 1860 Kowloon, how small it
+// was, the scramble) → chapter 6 "Ninety-nine years" (the 1898 lease, the New Territories, the clock). b167 (Hildebrandt
+// street archive) is the last item of p5.
+import type { Shot } from "../../../kit/film";
+import { PL, WO, zLat } from "../kit";
+
+/** Boundary Street, Kowloon (the 1860 line), west → east, approximate. */
+const BOUNDARY_ST: [number, number][] = [[114.158, 22.3245], [114.168, 22.3262], [114.178, 22.3275], [114.188, 22.329]];
+
+export const p6: Shot[] = [
+  {
+    b: 168,
+    kind: "card",
+    note: "1865: the Hongkong and Shanghai Bank is founded",
+    title: "MONEY FOR THE TRADE",
+    host: "r",
+    mood: "happy",
+    body: { icons: [["coin", "1865: the Hongkong and Shanghai Bank"], ["ship", "To finance the colony's trade"]] },
+  },
+  {
+    b: 170,
+    kind: "terrain",
+    note: "3D the island's north side: British up the hills, the Chinese majority crowded below",
+    map: "hk-city",
+    ex: 2,
+    cam: [
+      { at: 0, lon: 114.155, lat: 22.272, dist: 8, pitch: 38, yaw: 175 },
+      { at: 1, lon: 114.153, lat: 22.276, dist: 7, pitch: 42, yaw: 182 },
+    ],
+    layers: [
+      { label: [114.152, 22.272], text: "BRITISH: UP THE HILL", small: true, at: 0.1 },
+      { label: [114.147, 22.284], text: "CHINESE MAJORITY: CROWDED BELOW", small: true, at: 0.55 },
+    ],
+  },
+  {
+    b: 172,
+    kind: "archive",
+    note: "The view from the Peak today (photo, CC BY 3.0)",
+    img: "k05_peak.jpg",
+    cap: "THE PEAK",
+    sub: "for a time, rules kept Chinese residents off it (view today)",
+    focus: [0.5, 0.45],
+  },
+  {
+    b: 173,
+    kind: "card",
+    note: "The Second Opium War, 1856–1860",
+    title: "WAR AGAIN",
+    host: "l",
+    mood: "grumpy",
+    body: { timeline: [["1856", "Second Opium War begins"], ["1860", "British and French troops in Beijing"]] },
+  },
+  {
+    b: 173,
+    w: 20,
+    kind: "archive",
+    note: "Ruins of the Old Summer Palace, Beijing, today (photo, CC0)",
+    img: "k05_summerpalace.jpg",
+    cap: "RUINS OF THE OLD SUMMER PALACE, BEIJING",
+    sub: "burned by British and French troops in 1860 (photo today)",
+    focus: [0.5, 0.6],
+  },
+  {
+    b: 174,
+    kind: "archive",
+    note: "The Anglo-French military camp at Kowloon, 1860 (photograph, CC BY 4.0, Wellcome Collection)",
+    img: "k05_kowloon.jpg",
+    cap: "KOWLOON, 1860",
+    sub: "an Anglo-French army camp, the year Kowloon was ceded",
+    focus: [0.5, 0.5],
+  },
+  {
+    b: 175,
+    kind: "terrain",
+    note: "3D: Kowloon's tip up to Boundary Street (1860) + the island (1842): both sides of the harbour, 'forever'",
+    map: "hk-city",
+    ex: 2,
+    date: "1860",
+    cam: [
+      { at: 0, lon: 114.17, lat: 22.3, dist: 12, pitch: 80 },
+      { at: 1, lon: 114.17, lat: 22.308, dist: 10.5, pitch: 72 },
+    ],
+    layers: [
+      { route: BOUNDARY_ST, color: "#dc3b33", w: 7, at: 0.05, dur: 1 },
+      { label: [114.173, 22.333], text: "BOUNDARY STREET", small: true, at: 0.12 },
+      { label: [114.17, 22.305], text: "KOWLOON (1860)", size: 40, at: 0.45 },
+      { label: [114.16, 22.272], text: "THE ISLAND (1842)", size: 40, at: 0.35 },
+    ],
+  },
+  {
+    b: 179,
+    kind: "terrain",
+    note: "3D pull-out: a rocky island and a thumb of land; behind it hills, villages, farmland, water — still China",
+    map: "hk-city",
+    ex: 2,
+    cam: [
+      { at: 0, lon: 114.17, lat: 22.3, dist: 12, pitch: 66 },
+      { at: 1, lon: 114.13, lat: 22.38, dist: 38, pitch: 82 },
+    ],
+    layers: [
+      { route: BOUNDARY_ST, color: "#dc3b33", w: 7, at: 0 },
+      { label: [114.12, 22.45], text: "HILLS · VILLAGES · FARMLAND · WATER", small: true, at: 0.45 },
+      { label: [114.12, 22.42], text: "STILL CHINA", size: 56, color: "#f7bd2f", at: 0.7 },
+    ],
+  },
+  {
+    b: 183,
+    kind: "archive",
+    note: "'China — the cake of kings and emperors', Le Petit Journal, 1898 (public domain)",
+    img: "k06_cake.jpg",
+    cap: "'CHINA: THE CAKE OF KINGS AND EMPERORS'",
+    sub: "French cartoon, Le Petit Journal, 1898",
+    focus: [0.5, 0.45],
+  },
+  {
+    b: 185,
+    kind: "map",
+    map: "wo",
+    note: "Map, 1890s: Japan beats China; Germany, Russia and France grab ports",
+    c0: [116, 30],
+    z0: zLat(WO, 30),
+    c1: [115, 29],
+    z1: zLat(WO, 28),
+    date: "1894–1898",
+    layers: [
+      { text: [131, 34], label: "JAPAN WINS, 1895", size: 30, color: "#ffffff", at: 0.05 },
+      { city: [120.33, 36.07], label: "GERMANY: JIAOZHOU", at: 0.36 },
+      { pulse: [120.33, 36.07], at: 0.37 },
+      { city: [121.25, 38.81], label: "RUSSIA: PORT ARTHUR", at: 0.54 },
+      { pulse: [121.25, 38.81], at: 0.55 },
+      { city: [110.4, 21.2], label: "FRANCE: GUANGZHOUWAN", at: 0.66 },
+      { pulse: [110.4, 21.2], at: 0.67 },
+      { city: PL.harbour, label: "BRITAIN: HONG KONG", at: 0.85 },
+    ],
+  },
+  {
+    b: 189,
+    kind: "card",
+    note: "This time a lease, not a cession",
+    title: "THIS TIME: A LEASE",
+    host: "r",
+    mood: "smug",
+    body: {
+      vs: [
+        { h: "1842 · 1860", lines: ["Cession", "Forever"] },
+        { h: "1898", lines: ["A lease", "For 99 years"], c: "#dc3b33" },
+      ],
+    },
+  },
+  {
+    b: 192,
+    kind: "card",
+    note: "9 June 1898, Beijing: the Convention for the Extension of Hong Kong Territory",
+    title: "9 JUNE 1898, BEIJING",
+    host: "l",
+    mood: "happy",
+    body: { quote: "Convention for the Extension of Hong Kong Territory", who: "signed by Britain and China" },
+  },
+  {
+    b: 193,
+    kind: "terrain",
+    note: "3D: everything north of Boundary Street to the Shenzhen River, plus 235 islands — the New Territories",
+    map: "hk-city",
+    ex: 2,
+    date: "1898",
+    cam: [
+      { at: 0, lon: 114.16, lat: 22.33, dist: 18, pitch: 80 },
+      { at: 1, lon: 114.12, lat: 22.4, dist: 42, pitch: 86 },
+    ],
+    layers: [
+      { route: BOUNDARY_ST, color: "#dc3b33", w: 7, at: 0 },
+      { label: [114.07, 22.5], text: "SHENZHEN RIVER", small: true, at: 0.2 },
+      { route: [[113.99, 22.515], [114.04, 22.505], [114.08, 22.522], [114.11, 22.53], [114.14, 22.545]], color: "#6fc3ff", w: 6, at: 0.2, dur: 1 },
+      { label: [114.12, 22.42], text: "LEASED FOR 99 YEARS", size: 50, color: "#f7bd2f", at: 0.45 },
+      { label: [114.02, 22.3], text: "+ 235 ISLANDS", size: 40, at: 0.65 },
+    ],
+  },
+  {
+    b: 194,
+    kind: "card",
+    note: "The New Territories: most of Hong Kong's land",
+    title: "THE NEW TERRITORIES",
+    host: "r",
+    mood: "surprised",
+    body: {
+      vs: [
+        { h: "HELD 'FOREVER'", lines: ["The island", "Kowloon's tip", "A small part of the land"] },
+        { h: "LEASED, 1898", lines: ["The New Territories", "Most of the land"], c: "#dc3b33" },
+      ],
+    },
+  },
+  { b: 197, kind: "close", note: "Host close-up (wry): 99 YEARS ISN'T FOREVER", heading: "99 YEARS ISN'T FOREVER", mood: "smug" },
+  {
+    b: 199,
+    kind: "card",
+    note: "Do the sum: 1 July 1898 + 99 years = 30 June 1997",
+    title: "DO THE SUM",
+    host: "l",
+    mood: "surprised",
+    body: { timeline: [["1 JULY 1898", "lease begins"], ["+ 99 YEARS", ""], ["30 JUNE 1997", "lease ends"]] },
+  },
+  { b: 201, kind: "close", note: "Host close-up: A CLOCK STARTS TICKING", heading: "A CLOCK STARTS TICKING", mood: "grumpy" },
+  // first shot of Part 7 (kept here so Part 6's last shot ends at the right time; Part 7 continues in p7.ts)
+  {
+    b: 203,
+    kind: "scene",
+    note: "New Territories villagers, not asked, unhappy at the news",
+    set: "hkhills",
+    tint: "day",
+    tape: "THE NEW TERRITORIES · 1899",
+    pan: 1,
+    figs: [
+      { x: 520, y: 1035, hat: "none", hair: "#1f1a16", coat: "#3f4a6a", legs: "#2b2f38", outfit: "smock", mood: "angry", s: 1.0 },
+      { x: 820, y: 1035, hat: "headscarf", hair: "#1f1a16", dress: true, coat: "#2f3f5a", legs: "#2b2f38", hatColor: "#2a2a2a", mood: "scared", s: 0.93 },
+      { x: 1260, y: 1035, hat: "guan", outfit: "hanfu", coat: "#4a3a5a", legs: "#2b2230", mood: "angry", s: 1.0, facing: -1, label: "CLAN ELDER" },
+    ],
+  },
+];

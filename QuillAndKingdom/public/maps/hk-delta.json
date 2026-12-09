@@ -1,0 +1,10 @@
+{
+ "lonW": 112.6,
+ "lonE": 115.4,
+ "latS": 21.5,
+ "latN": 23.6,
+ "parallel": 22.55,
+ "width": 3840,
+ "height": 3118,
+ "source": "Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016), CC BY 4.0"
+}

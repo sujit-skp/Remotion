@@ -1,0 +1,4493 @@
+[
+{
+"i": 0,
+"ch": 0,
+"par": 0,
+"w0": 0,
+"start": 0.03,
+"end": 5.22,
+"text": "You could stand where Britain took Hong Kong in 1841 and never see the sea."
+},
+{
+"i": 1,
+"ch": 0,
+"par": 0,
+"w0": 15,
+"start": 5.659,
+"end": 9.039,
+"text": "156 years later, Britain lost it all."
+},
+{
+"i": 2,
+"ch": 0,
+"par": 0,
+"w0": 22,
+"start": 9.649,
+"end": 10.271,
+"text": "But why?"
+},
+{
+"i": 3,
+"ch": 0,
+"par": 1,
+"w0": 24,
+"start": 10.894,
+"end": 13.853,
+"text": "This is Possession Street, in the west of Hong Kong Island."
+},
+{
+"i": 4,
+"ch": 0,
+"par": 1,
+"w0": 35,
+"start": 14.568,
+"end": 18.008,
+"text": "Shops, steep lanes, towers on every side."
+},
+{
+"i": 5,
+"ch": 0,
+"par": 1,
+"w0": 42,
+"start": 18.518,
+"end": 20.918,
+"text": "No water anywhere in sight."
+},
+{
+"i": 6,
+"ch": 0,
+"par": 1,
+"w0": 47,
+"start": 20.918,
+"end": 25.568,
+"text": "But on a winter morning in 1841, this was a beach."
+},
+{
+"i": 7,
+"ch": 0,
+"par": 1,
+"w0": 58,
+"start": 25.858,
+"end": 30.298,
+"text": "British sailors came ashore here, raised the Union flag and fired a salute."
+},
+{
+"i": 8,
+"ch": 0,
+"par": 1,
+"w0": 71,
+"start": 30.938,
+"end": 32.858,
+"text": "They called the spot Possession Point."
+},
+{
+"i": 9,
+"ch": 0,
+"par": 2,
+"w0": 77,
+"start": 33.614,
+"end": 35.294,
+"text": "The sea is still out there."
+},
+{
+"i": 10,
+"ch": 0,
+"par": 2,
+"w0": 83,
+"start": 35.758,
+"end": 41.198,
+"text": "It's just a few hundred metres further away now, because Hong Kong did something most places never do."
+},
+{
+"i": 11,
+"ch": 0,
+"par": 2,
+"w0": 101,
+"start": 41.508,
+"end": 44.028,
+"text": "It ran out of land, so it made more."
+},
+{
+"i": 12,
+"ch": 0,
+"par": 2,
+"w0": 110,
+"start": 44.538,
+"end": 50.058,
+"text": "It pushed the shore out into the harbour, again and again, and built a city on top of it."
+},
+{
+"i": 13,
+"ch": 0,
+"par": 3,
+"w0": 129,
+"start": 50.944,
+"end": 53.503,
+"text": "That is the story of Hong Kong in one picture."
+},
+{
+"i": 14,
+"ch": 0,
+"par": 3,
+"w0": 139,
+"start": 53.998,
+"end": 59.478,
+"text": "A place that started with almost nothing, and kept making itself bigger than it had any right to be."
+},
+{
+"i": 15,
+"ch": 0,
+"par": 4,
+"w0": 158,
+"start": 60.014,
+"end": 64.774,
+"text": "When the flag went up, around seven thousand people lived on the island, by the first British count."
+},
+{
+"i": 16,
+"ch": 0,
+"par": 4,
+"w0": 176,
+"start": 65.238,
+"end": 69.958,
+"text": "Fishermen, farmers, stonecutters, families who lived on boats."
+},
+{
+"i": 17,
+"ch": 0,
+"par": 4,
+"w0": 184,
+"start": 70.638,
+"end": 77.038,
+"text": "A hundred and fifty-six years later, more than six million people lived in Hong Kong, in one of the richest cities on Earth."
+},
+{
+"i": 18,
+"ch": 0,
+"par": 5,
+"w0": 207,
+"start": 77.944,
+"end": 82.424,
+"text": "And then, at midnight, in the rain, Britain handed every bit of it to China."
+},
+{
+"i": 19,
+"ch": 0,
+"par": 6,
+"w0": 222,
+"start": 83.014,
+"end": 86.893,
+"text": "Along the way, there's a pirate queen with a fleet bigger than most navies."
+},
+{
+"i": 20,
+"ch": 0,
+"par": 6,
+"w0": 236,
+"start": 87.548,
+"end": 89.468,
+"text": "A war fought over a drug."
+},
+{
+"i": 21,
+"ch": 0,
+"par": 6,
+"w0": 242,
+"start": 90.088,
+"end": 93.607,
+"text": "A lease of ninety-nine years that felt like forever when it was signed."
+},
+{
+"i": 22,
+"ch": 0,
+"par": 6,
+"w0": 255,
+"start": 94.278,
+"end": 98.998,
+"text": "A walled city where, for decades, nobody was quite sure whose law applied."
+},
+{
+"i": 23,
+"ch": 0,
+"par": 6,
+"w0": 268,
+"start": 99.408,
+"end": 104.448,
+"text": "A Christmas Day surrender. A summer when the taps ran for four hours every four days."
+},
+{
+"i": 24,
+"ch": 0,
+"par": 6,
+"w0": 284,
+"start": 105.078,
+"end": 107.797,
+"text": "And a prime minister who slipped on the steps in Beijing."
+},
+{
+"i": 25,
+"ch": 0,
+"par": 7,
+"w0": 295,
+"start": 108.744,
+"end": 112.263,
+"text": "So here's the question. Britain was given Hong Kong Island forever."
+},
+{
+"i": 26,
+"ch": 0,
+"par": 7,
+"w0": 306,
+"start": 112.878,
+"end": 115.789,
+"text": "In writing. So why did it have to give it back?"
+},
+{
+"i": 27,
+"ch": 0,
+"par": 7,
+"w0": 317,
+"start": 116.101,
+"end": 121.653,
+"text": "And how did a rock that a British foreign secretary reportedly sneered at become one of the great cities of the world?"
+},
+{
+"i": 28,
+"ch": 0,
+"par": 8,
+"w0": 339,
+"start": 122.203,
+"end": 124.723,
+"text": "To answer that, we have to start with the water."
+},
+{
+"i": 29,
+"ch": 0,
+"par": 8,
+"w0": 349,
+"start": 125.202,
+"end": 128.642,
+"text": "Because in Hong Kong, the water always comes first."
+},
+{
+"i": 30,
+"ch": 1,
+"par": 9,
+"w0": 358,
+"start": 129.408,
+"end": 134.488,
+"text": "Look at the map. The Pearl River pours into the South China Sea through a wide, muddy mouth."
+},
+{
+"i": 31,
+"ch": 1,
+"par": 9,
+"w0": 376,
+"start": 134.712,
+"end": 136.711,
+"text": "On its western side sits Macau."
+},
+{
+"i": 32,
+"ch": 1,
+"par": 9,
+"w0": 382,
+"start": 137.592,
+"end": 141.712,
+"text": "On its eastern side, a tangle of hills and more than two hundred islands."
+},
+{
+"i": 33,
+"ch": 1,
+"par": 9,
+"w0": 396,
+"start": 142.352,
+"end": 143.192,
+"text": "That's Hong Kong."
+},
+{
+"i": 34,
+"ch": 1,
+"par": 10,
+"w0": 399,
+"start": 144.148,
+"end": 145.748,
+"text": "Most of the land here is steep."
+},
+{
+"i": 35,
+"ch": 1,
+"par": 10,
+"w0": 406,
+"start": 146.062,
+"end": 151.462,
+"text": "Granite and volcanic rock, very little flat ground, very little good soil."
+},
+{
+"i": 36,
+"ch": 1,
+"par": 10,
+"w0": 418,
+"start": 152.042,
+"end": 155.842,
+"text": "But between the island and the mainland lies something worth more than farmland."
+},
+{
+"i": 37,
+"ch": 1,
+"par": 10,
+"w0": 431,
+"start": 156.492,
+"end": 161.292,
+"text": "A deep, sheltered harbour, protected from typhoons on almost every side."
+},
+{
+"i": 38,
+"ch": 1,
+"par": 10,
+"w0": 442,
+"start": 161.842,
+"end": 165.962,
+"text": "Ships could sit there safely in water deep enough for the biggest vessels of the age."
+},
+{
+"i": 39,
+"ch": 1,
+"par": 11,
+"w0": 458,
+"start": 166.568,
+"end": 169.487,
+"text": "People have lived on these shores for thousands of years."
+},
+{
+"i": 40,
+"ch": 1,
+"par": 11,
+"w0": 468,
+"start": 170.062,
+"end": 174.742,
+"text": "Archaeologists have found stone tools, pottery and rock carvings along the coast."
+},
+{
+"i": 41,
+"ch": 1,
+"par": 11,
+"w0": 480,
+"start": 175.062,
+"end": 184.282,
+"text": "In 1955, workers building a housing estate in Kowloon broke into a brick tomb from China's Han dynasty, nearly two thousand years old."
+},
+{
+"i": 42,
+"ch": 1,
+"par": 11,
+"w0": 503,
+"start": 184.912,
+"end": 186.552,
+"text": "So this was never empty land."
+},
+{
+"i": 43,
+"ch": 1,
+"par": 11,
+"w0": 509,
+"start": 186.932,
+"end": 189.132,
+"text": "It was a quiet edge of the Chinese world."
+},
+{
+"i": 44,
+"ch": 1,
+"par": 12,
+"w0": 518,
+"start": 189.988,
+"end": 192.828,
+"text": "Now and then, that edge got a famous visitor."
+},
+{
+"i": 45,
+"ch": 1,
+"par": 12,
+"w0": 527,
+"start": 193.381,
+"end": 198.146,
+"text": "In the 1270s, the Song dynasty was collapsing under the Mongol invasion."
+},
+{
+"i": 46,
+"ch": 1,
+"par": 12,
+"w0": 539,
+"start": 198.818,
+"end": 206.987,
+"text": "According to tradition, its last two boy emperors fled south with their court and stayed for a time near what is now Kowloon."
+},
+{
+"i": 47,
+"ch": 1,
+"par": 12,
+"w0": 562,
+"start": 207.408,
+"end": 213.128,
+"text": "A great boulder there was later carved with the words Sung Wong Toi, the Terrace of the Song King."
+},
+{
+"i": 48,
+"ch": 1,
+"par": 12,
+"w0": 581,
+"start": 213.709,
+"end": 216.25,
+"text": "The Song lost. The boulder stayed."
+},
+{
+"i": 49,
+"ch": 1,
+"par": 13,
+"w0": 587,
+"start": 217.157,
+"end": 220.117,
+"text": "Over the centuries, the people settled into layers."
+},
+{
+"i": 50,
+"ch": 1,
+"par": 13,
+"w0": 595,
+"start": 220.711,
+"end": 227.751,
+"text": "Powerful clans, like the Tang family of Kam Tin, built walled villages on the northern plains and farmed rice."
+},
+{
+"i": 51,
+"ch": 1,
+"par": 13,
+"w0": 614,
+"start": 228.071,
+"end": 229.871,
+"text": "Hakka farmers worked the hills."
+},
+{
+"i": 52,
+"ch": 1,
+"par": 13,
+"w0": 619,
+"start": 230.561,
+"end": 238.081,
+"text": "And the Tanka, the boat people, lived their whole lives on the water, born on boats, married on boats, fishing the bays."
+},
+{
+"i": 53,
+"ch": 1,
+"par": 14,
+"w0": 641,
+"start": 238.631,
+"end": 240.751,
+"text": "Life here was not always gentle."
+},
+{
+"i": 54,
+"ch": 1,
+"par": 14,
+"w0": 647,
+"start": 241.37,
+"end": 248.49,
+"text": "In the 1660s, the new Qing dynasty, fighting rebels at sea, ordered the whole coast emptied for several years."
+},
+{
+"i": 55,
+"ch": 1,
+"par": 14,
+"w0": 666,
+"start": 249.139,
+"end": 254.756,
+"text": "Villages were burned and families forced inland, so the rebels would have no one to trade with."
+},
+{
+"i": 56,
+"ch": 1,
+"par": 14,
+"w0": 683,
+"start": 255.041,
+"end": 259.921,
+"text": "When people were finally allowed back, the land had to be settled almost from scratch."
+},
+{
+"i": 57,
+"ch": 1,
+"par": 15,
+"w0": 698,
+"start": 260.697,
+"end": 264.857,
+"text": "And the name? Hong Kong is usually explained as \"fragrant harbour\"."
+},
+{
+"i": 58,
+"ch": 1,
+"par": 15,
+"w0": 709,
+"start": 265.331,
+"end": 270.731,
+"text": "The most common story links it to the incense trade, sweet-smelling wood shipped from these shores."
+},
+{
+"i": 59,
+"ch": 1,
+"par": 15,
+"w0": 725,
+"start": 271.381,
+"end": 273.661,
+"text": "Others say it was the fresh water from a stream."
+},
+{
+"i": 60,
+"ch": 1,
+"par": 15,
+"w0": 735,
+"start": 274.041,
+"end": 279.441,
+"text": "Either way, the name started as one small spot on the coast, and then spread to everything."
+},
+{
+"i": 61,
+"ch": 1,
+"par": 16,
+"w0": 752,
+"start": 280.327,
+"end": 284.727,
+"text": "For centuries, then, Hong Kong was a backwater with a superb harbour."
+},
+{
+"i": 62,
+"ch": 1,
+"par": 16,
+"w0": 764,
+"start": 285.231,
+"end": 287.511,
+"text": "And a harbour like that attracts everyone."
+},
+{
+"i": 63,
+"ch": 1,
+"par": 16,
+"w0": 771,
+"start": 288.171,
+"end": 289.931,
+"text": "Including people you'd rather it didn't."
+},
+{
+"i": 64,
+"ch": 2,
+"par": 17,
+"w0": 777,
+"start": 290.647,
+"end": 296.527,
+"text": "By the end of the 1700s, the waters around the Pearl River belonged, in practice, to pirates."
+},
+{
+"i": 65,
+"ch": 2,
+"par": 18,
+"w0": 794,
+"start": 297.477,
+"end": 299.077,
+"text": "Not a few ships here and there."
+},
+{
+"i": 66,
+"ch": 2,
+"par": 18,
+"w0": 801,
+"start": 299.681,
+"end": 303.24,
+"text": "An organised confederation, split into fleets by colour."
+},
+{
+"i": 67,
+"ch": 2,
+"par": 18,
+"w0": 809,
+"start": 303.871,
+"end": 307.231,
+"text": "Red, black, white, blue, green and yellow."
+},
+{
+"i": 68,
+"ch": 2,
+"par": 18,
+"w0": 816,
+"start": 307.641,
+"end": 314.321,
+"text": "They taxed fishing boats, sold protection to merchants, kidnapped for ransom, and fought government warships when they had to."
+},
+{
+"i": 69,
+"ch": 2,
+"par": 18,
+"w0": 835,
+"start": 314.971,
+"end": 318.211,
+"text": "By some estimates, tens of thousands of people sailed with them."
+},
+{
+"i": 70,
+"ch": 2,
+"par": 19,
+"w0": 846,
+"start": 319.047,
+"end": 321.166,
+"text": "The strongest was the Red Flag Fleet."
+},
+{
+"i": 71,
+"ch": 2,
+"par": 19,
+"w0": 853,
+"start": 321.79,
+"end": 326.29,
+"text": "It was led by a man called Zheng Yi, until he died in 1807."
+},
+{
+"i": 72,
+"ch": 2,
+"par": 19,
+"w0": 867,
+"start": 327.345,
+"end": 328.625,
+"text": "Then it passed to his widow."
+},
+{
+"i": 73,
+"ch": 2,
+"par": 19,
+"w0": 873,
+"start": 329.375,
+"end": 334.455,
+"text": "History remembers her as Zheng Yi Sao, which simply means \"the wife of Zheng Yi\"."
+},
+{
+"i": 74,
+"ch": 2,
+"par": 20,
+"w0": 888,
+"start": 335.481,
+"end": 336.761,
+"text": "She was not a figurehead."
+},
+{
+"i": 75,
+"ch": 2,
+"par": 20,
+"w0": 893,
+"start": 337.385,
+"end": 341.425,
+"text": "She kept command of one of the biggest pirate forces the world has ever seen."
+},
+{
+"i": 76,
+"ch": 2,
+"par": 20,
+"w0": 908,
+"start": 341.885,
+"end": 348.525,
+"text": "Her fleet had written rules: what you could take, how loot was shared, and harsh punishments for those who broke them."
+},
+{
+"i": 77,
+"ch": 2,
+"par": 20,
+"w0": 929,
+"start": 349.065,
+"end": 357.264,
+"text": "Her partner and lieutenant was a young fisherman's son named Cheung Po Tsai, who had been captured by the pirates as a boy and rose to lead their fleet at sea."
+},
+{
+"i": 78,
+"ch": 2,
+"par": 21,
+"w0": 960,
+"start": 358.293,
+"end": 361.959,
+"text": "Honestly, this is a management story as much as a pirate story."
+},
+{
+"i": 79,
+"ch": 2,
+"par": 22,
+"w0": 972,
+"start": 362.509,
+"end": 364.429,
+"text": "The Qing navy tried to crush them."
+},
+{
+"i": 80,
+"ch": 2,
+"par": 22,
+"w0": 979,
+"start": 365.048,
+"end": 368.167,
+"text": "It failed. Portuguese and British ships were drawn in."
+},
+{
+"i": 81,
+"ch": 2,
+"par": 22,
+"w0": 988,
+"start": 368.568,
+"end": 375.348,
+"text": "In 1809, near Lantau Island, the pirates were trapped in a bay and fought their way out."
+},
+{
+"i": 82,
+"ch": 2,
+"par": 23,
+"w0": 1005,
+"start": 375.944,
+"end": 380.064,
+"text": "But in 1810, the end came not by battle, but by a deal."
+},
+{
+"i": 83,
+"ch": 2,
+"par": 23,
+"w0": 1018,
+"start": 380.568,
+"end": 383.448,
+"text": "Zheng Yi Sao negotiated the surrender herself."
+},
+{
+"i": 84,
+"ch": 2,
+"par": 23,
+"w0": 1025,
+"start": 384.068,
+"end": 388.188,
+"text": "Cheung Po Tsai handed over his ships and became an officer in the Qing navy."
+},
+{
+"i": 85,
+"ch": 2,
+"par": 23,
+"w0": 1040,
+"start": 388.887,
+"end": 395.696,
+"text": "Zheng Yi Sao kept her fortune, left the sea, and is said to have run a gambling house until she died in old age."
+},
+{
+"i": 86,
+"ch": 2,
+"par": 23,
+"w0": 1064,
+"start": 396.066,
+"end": 398.981,
+"text": "A remarkably comfortable retirement, for a pirate."
+},
+{
+"i": 87,
+"ch": 2,
+"par": 24,
+"w0": 1071,
+"start": 400.024,
+"end": 408.304,
+"text": "On the island of Cheung Chau, there's still a small cave that people call Cheung Po Tsai's Cave, where, legend says, he hid his treasure."
+},
+{
+"i": 88,
+"ch": 2,
+"par": 24,
+"w0": 1096,
+"start": 408.868,
+"end": 410.788,
+"text": "No treasure has ever been found."
+},
+{
+"i": 89,
+"ch": 2,
+"par": 24,
+"w0": 1102,
+"start": 411.439,
+"end": 413.146,
+"text": "The tourists keep looking anyway."
+},
+{
+"i": 90,
+"ch": 2,
+"par": 25,
+"w0": 1107,
+"start": 413.775,
+"end": 417.818,
+"text": "Remember the pirates, because they teach the first lesson of this coast."
+},
+{
+"i": 91,
+"ch": 2,
+"par": 25,
+"w0": 1119,
+"start": 418.328,
+"end": 420.648,
+"text": "The sea here belongs to whoever can hold it."
+},
+{
+"i": 92,
+"ch": 2,
+"par": 25,
+"w0": 1128,
+"start": 421.318,
+"end": 424.837,
+"text": "And very soon, someone was coming who could hold it better than anyone."
+},
+{
+"i": 93,
+"ch": 2,
+"par": 25,
+"w0": 1141,
+"start": 425.518,
+"end": 427.997,
+"text": "Not with junks, but with steam and iron."
+},
+{
+"i": 94,
+"ch": 2,
+"par": 25,
+"w0": 1149,
+"start": 428.438,
+"end": 430.478,
+"text": "And not for loot. For trade."
+},
+{
+"i": 95,
+"ch": 3,
+"par": 26,
+"w0": 1155,
+"start": 431.424,
+"end": 433.983,
+"text": "In the early 1800s, Britain had a problem."
+},
+{
+"i": 96,
+"ch": 3,
+"par": 26,
+"w0": 1163,
+"start": 434.618,
+"end": 436.458,
+"text": "Its people loved Chinese tea."
+},
+{
+"i": 97,
+"ch": 3,
+"par": 26,
+"w0": 1168,
+"start": 437.088,
+"end": 438.808,
+"text": "They drank enormous amounts of it."
+},
+{
+"i": 98,
+"ch": 3,
+"par": 26,
+"w0": 1174,
+"start": 439.188,
+"end": 441.788,
+"text": "But China wanted almost nothing that Britain made."
+},
+{
+"i": 99,
+"ch": 3,
+"par": 26,
+"w0": 1182,
+"start": 442.418,
+"end": 447.858,
+"text": "So British merchants had to pay for tea in silver, and silver kept flowing from Britain into China."
+},
+{
+"i": 100,
+"ch": 3,
+"par": 27,
+"w0": 1200,
+"start": 448.674,
+"end": 454.434,
+"text": "All foreign trade was squeezed through one city, Canton, today's Guangzhou, up the Pearl River."
+},
+{
+"i": 101,
+"ch": 3,
+"par": 27,
+"w0": 1215,
+"start": 455.018,
+"end": 463.097,
+"text": "Foreign merchants could only live in a narrow strip of warehouses outside its walls, for part of the year, and only deal with licensed Chinese firms."
+},
+{
+"i": 102,
+"ch": 3,
+"par": 28,
+"w0": 1241,
+"start": 463.744,
+"end": 466.224,
+"text": "Then the merchants found something China would buy."
+},
+{
+"i": 103,
+"ch": 3,
+"par": 28,
+"w0": 1249,
+"start": 466.818,
+"end": 475.168,
+"text": "Opium. It was grown in British-ruled India, shipped to the coast, and smuggled ashore, even though China's emperors had banned it."
+},
+{
+"i": 104,
+"ch": 3,
+"par": 28,
+"w0": 1270,
+"start": 475.168,
+"end": 478.327,
+"text": "As addiction spread, the flow of silver turned around."
+},
+{
+"i": 105,
+"ch": 3,
+"par": 28,
+"w0": 1279,
+"start": 478.968,
+"end": 481.487,
+"text": "Now silver was leaving China to pay for the drug."
+},
+{
+"i": 106,
+"ch": 3,
+"par": 29,
+"w0": 1289,
+"start": 482.144,
+"end": 485.264,
+"text": "In Beijing, the Daoguang Emperor decided to end it."
+},
+{
+"i": 107,
+"ch": 3,
+"par": 29,
+"w0": 1298,
+"start": 485.738,
+"end": 490.477,
+"text": "In 1839, he sent a tough, honest official to Canton."
+},
+{
+"i": 108,
+"ch": 3,
+"par": 29,
+"w0": 1308,
+"start": 491.138,
+"end": 492.618,
+"text": "His name was Lin Zexu."
+},
+{
+"i": 109,
+"ch": 3,
+"par": 30,
+"w0": 1313,
+"start": 493.168,
+"end": 496.648,
+"text": "Lin surrounded the foreign warehouses and demanded the opium."
+},
+{
+"i": 110,
+"ch": 3,
+"par": 30,
+"w0": 1322,
+"start": 497.257,
+"end": 504.537,
+"text": "After weeks of pressure, the British trade superintendent, Captain Charles Elliot, handed over more than twenty thousand chests."
+},
+{
+"i": 111,
+"ch": 3,
+"par": 30,
+"w0": 1340,
+"start": 505.257,
+"end": 507.177,
+"text": "Lin didn't sell them or burn them."
+},
+{
+"i": 112,
+"ch": 3,
+"par": 30,
+"w0": 1347,
+"start": 507.427,
+"end": 512.867,
+"text": "At Humen, he had them broken open, mixed with salt and lime in great trenches, and washed out to sea."
+},
+{
+"i": 113,
+"ch": 3,
+"par": 30,
+"w0": 1367,
+"start": 513.607,
+"end": 515.326,
+"text": "More than a thousand tonnes of opium."
+},
+{
+"i": 114,
+"ch": 3,
+"par": 30,
+"w0": 1374,
+"start": 516.107,
+"end": 520.027,
+"text": "He even wrote a prayer apologising to the spirits of the sea for the pollution."
+},
+{
+"i": 115,
+"ch": 3,
+"par": 31,
+"w0": 1389,
+"start": 520.913,
+"end": 523.392,
+"text": "China remembers Lin Zexu as a hero."
+},
+{
+"i": 116,
+"ch": 3,
+"par": 31,
+"w0": 1396,
+"start": 523.877,
+"end": 529.197,
+"text": "In Britain, the merchants called it an outrage against British property, and pushed London for war."
+},
+{
+"i": 117,
+"ch": 3,
+"par": 31,
+"w0": 1412,
+"start": 529.767,
+"end": 532.806,
+"text": "Some in Britain's own Parliament called it a shameful war."
+},
+{
+"i": 118,
+"ch": 3,
+"par": 31,
+"w0": 1422,
+"start": 533.407,
+"end": 534.567,
+"text": "It went ahead anyway."
+},
+{
+"i": 119,
+"ch": 3,
+"par": 32,
+"w0": 1426,
+"start": 535.363,
+"end": 538.533,
+"text": "The First Opium War began in 1839."
+},
+{
+"i": 120,
+"ch": 3,
+"par": 32,
+"w0": 1433,
+"start": 539.297,
+"end": 545.217,
+"text": "The Royal Navy brought steamships and modern guns against forts and war junks built for another age."
+},
+{
+"i": 121,
+"ch": 3,
+"par": 32,
+"w0": 1450,
+"start": 545.827,
+"end": 550.867,
+"text": "In 1840, a British fleet sailed north and showed it could threaten the heart of China."
+},
+{
+"i": 122,
+"ch": 3,
+"par": 33,
+"w0": 1466,
+"start": 551.563,
+"end": 555.603,
+"text": "And when the fighting paused, Captain Elliot needed somewhere to put the British."
+},
+{
+"i": 123,
+"ch": 3,
+"par": 33,
+"w0": 1479,
+"start": 556.147,
+"end": 558.306,
+"text": "Somewhere they couldn't be surrounded again."
+},
+{
+"i": 124,
+"ch": 3,
+"par": 33,
+"w0": 1485,
+"start": 558.597,
+"end": 560.157,
+"text": "Somewhere with deep water."
+},
+{
+"i": 125,
+"ch": 3,
+"par": 34,
+"w0": 1489,
+"start": 560.903,
+"end": 562.583,
+"text": "He looked at the fragrant harbour."
+},
+{
+"i": 126,
+"ch": 4,
+"par": 35,
+"w0": 1495,
+"start": 563.103,
+"end": 570.483,
+"text": "In January 1841, Elliot and the Qing negotiator Qishan reached a draft deal, called the Convention of Chuenpi."
+},
+{
+"i": 127,
+"ch": 4,
+"par": 35,
+"w0": 1513,
+"start": 571.097,
+"end": 574.497,
+"text": "Among its terms: the island of Hong Kong would go to Britain."
+},
+{
+"i": 128,
+"ch": 4,
+"par": 36,
+"w0": 1525,
+"start": 575.173,
+"end": 581.013,
+"text": "Neither government accepted it. The emperor was furious and had Qishan dragged back in chains."
+},
+{
+"i": 129,
+"ch": 4,
+"par": 36,
+"w0": 1540,
+"start": 581.657,
+"end": 583.297,
+"text": "Britain was not pleased either."
+},
+{
+"i": 130,
+"ch": 4,
+"par": 37,
+"w0": 1545,
+"start": 584.103,
+"end": 586.662,
+"text": "But Elliot didn't wait for anyone's approval."
+},
+{
+"i": 131,
+"ch": 4,
+"par": 37,
+"w0": 1552,
+"start": 587.107,
+"end": 594.677,
+"text": "On the twenty-sixth of January 1841, British forces landed at Possession Point, raised the flag and claimed the island."
+},
+{
+"i": 132,
+"ch": 4,
+"par": 37,
+"w0": 1571,
+"start": 595.077,
+"end": 600.917,
+"text": "Elliot announced that its people were now British subjects, and promised them they could keep their customs and their religion."
+},
+{
+"i": 133,
+"ch": 4,
+"par": 38,
+"w0": 1591,
+"start": 601.873,
+"end": 607.433,
+"text": "A few months later, the first count found around seven thousand four hundred and fifty people on the island."
+},
+{
+"i": 134,
+"ch": 4,
+"par": 38,
+"w0": 1610,
+"start": 608.117,
+"end": 610.477,
+"text": "About two thousand of them lived on boats."
+},
+{
+"i": 135,
+"ch": 4,
+"par": 38,
+"w0": 1618,
+"start": 610.997,
+"end": 615.277,
+"text": "The biggest village was Chek Chue, which we now call Stanley, on the south coast."
+},
+{
+"i": 136,
+"ch": 4,
+"par": 39,
+"w0": 1633,
+"start": 615.867,
+"end": 618.867,
+"text": "London's reaction was not exactly a celebration."
+},
+{
+"i": 137,
+"ch": 4,
+"par": 39,
+"w0": 1640,
+"start": 619.436,
+"end": 623.316,
+"text": "The foreign secretary, Lord Palmerston, wanted much more out of the war."
+},
+{
+"i": 138,
+"ch": 4,
+"par": 39,
+"w0": 1652,
+"start": 623.866,
+"end": 630.546,
+"text": "As Hong Kong's own government yearbook later quoted him, he dismissed the island as \"a barren island with hardly a house upon it\"."
+},
+{
+"i": 139,
+"ch": 4,
+"par": 39,
+"w0": 1675,
+"start": 630.836,
+"end": 635.596,
+"text": "He told Elliot he had treated his instructions as if they were waste paper, and replaced him."
+},
+{
+"i": 140,
+"ch": 4,
+"par": 40,
+"w0": 1692,
+"start": 636.384,
+"end": 641.259,
+"text": "Poor Elliot. He had just picked one of the best harbours on Earth, and got fired for it."
+},
+{
+"i": 141,
+"ch": 4,
+"par": 41,
+"w0": 1710,
+"start": 642.232,
+"end": 648.432,
+"text": "The war went on. British forces took Shanghai and moved up the Yangtze River, until they threatened Nanjing itself."
+},
+{
+"i": 142,
+"ch": 4,
+"par": 41,
+"w0": 1729,
+"start": 648.746,
+"end": 655.326,
+"text": "In August 1842, on board the British warship Cornwallis, the Qing signed the Treaty of Nanking."
+},
+{
+"i": 143,
+"ch": 4,
+"par": 42,
+"w0": 1745,
+"start": 655.872,
+"end": 658.831,
+"text": "China had to pay twenty-one million silver dollars."
+},
+{
+"i": 144,
+"ch": 4,
+"par": 42,
+"w0": 1753,
+"start": 659.496,
+"end": 662.055,
+"text": "It had to open five ports to British trade."
+},
+{
+"i": 145,
+"ch": 4,
+"par": 42,
+"w0": 1762,
+"start": 662.616,
+"end": 667.656,
+"text": "And Hong Kong Island was handed to Queen Victoria, in the treaty's words, \"in perpetuity\"."
+},
+{
+"i": 146,
+"ch": 4,
+"par": 43,
+"w0": 1777,
+"start": 668.502,
+"end": 669.142,
+"text": "Forever."
+},
+{
+"i": 147,
+"ch": 4,
+"par": 44,
+"w0": 1778,
+"start": 669.722,
+"end": 672.081,
+"text": "For Britain, this was the birth of a colony."
+},
+{
+"i": 148,
+"ch": 4,
+"par": 44,
+"w0": 1787,
+"start": 672.606,
+"end": 676.406,
+"text": "For China, it became the first of what it calls the unequal treaties."
+},
+{
+"i": 149,
+"ch": 4,
+"par": 44,
+"w0": 1800,
+"start": 677.096,
+"end": 683.096,
+"text": "Agreements signed at gunpoint, the start of what Chinese history remembers as the Century of Humiliation."
+},
+{
+"i": 150,
+"ch": 4,
+"par": 44,
+"w0": 1816,
+"start": 683.696,
+"end": 685.336,
+"text": "Hold on to both of those views."
+},
+{
+"i": 151,
+"ch": 4,
+"par": 44,
+"w0": 1823,
+"start": 685.716,
+"end": 691.036,
+"text": "Because every chapter of Hong Kong's story is seen through one, or the other, or both."
+},
+{
+"i": 152,
+"ch": 4,
+"par": 45,
+"w0": 1839,
+"start": 691.802,
+"end": 693.722,
+"text": "Forever was written into the treaty."
+},
+{
+"i": 153,
+"ch": 4,
+"par": 45,
+"w0": 1845,
+"start": 694.306,
+"end": 697.825,
+"text": "But forever, it turned out, only covered a small part of the map."
+},
+{
+"i": 154,
+"ch": 5,
+"par": 46,
+"w0": 1858,
+"start": 698.752,
+"end": 705.152,
+"text": "The new colony was named Victoria, after the queen, and was built along the north shore of the island, facing the harbour."
+},
+{
+"i": 155,
+"ch": 5,
+"par": 47,
+"w0": 1880,
+"start": 705.772,
+"end": 707.252,
+"text": "There was almost no flat land."
+},
+{
+"i": 156,
+"ch": 5,
+"par": 47,
+"w0": 1886,
+"start": 707.916,
+"end": 711.756,
+"text": "So from the very beginning, Hong Kong did two things that would become its habits."
+},
+{
+"i": 157,
+"ch": 5,
+"par": 47,
+"w0": 1901,
+"start": 712.316,
+"end": 713.596,
+"text": "It built up the slopes."
+},
+{
+"i": 158,
+"ch": 5,
+"par": 47,
+"w0": 1906,
+"start": 714.246,
+"end": 719.006,
+"text": "And it pushed out into the sea, filling the shallows with rock and earth to make new ground."
+},
+{
+"i": 159,
+"ch": 5,
+"par": 48,
+"w0": 1924,
+"start": 719.722,
+"end": 721.602,
+"text": "The early years were brutal."
+},
+{
+"i": 160,
+"ch": 5,
+"par": 48,
+"w0": 1929,
+"start": 722.006,
+"end": 725.205,
+"text": "Malaria and fever swept through the troops and settlers."
+},
+{
+"i": 161,
+"ch": 5,
+"par": 48,
+"w0": 1938,
+"start": 725.896,
+"end": 729.096,
+"text": "The colony's cemetery in Happy Valley filled up quickly."
+},
+{
+"i": 162,
+"ch": 5,
+"par": 48,
+"w0": 1947,
+"start": 729.696,
+"end": 733.536,
+"text": "For a while, many in London wondered if the whole thing had been a mistake."
+},
+{
+"i": 163,
+"ch": 5,
+"par": 49,
+"w0": 1962,
+"start": 734.086,
+"end": 736.126,
+"text": "But the harbour kept its promise."
+},
+{
+"i": 164,
+"ch": 5,
+"par": 49,
+"w0": 1968,
+"start": 736.775,
+"end": 738.415,
+"text": "Hong Kong was made a free port."
+},
+{
+"i": 165,
+"ch": 5,
+"par": 49,
+"w0": 1975,
+"start": 739.075,
+"end": 743.235,
+"text": "No customs duties. Ships could come and go, and trade could flow."
+},
+{
+"i": 166,
+"ch": 5,
+"par": 49,
+"w0": 1987,
+"start": 743.645,
+"end": 749.405,
+"text": "British trading houses moved in, like Jardine Matheson, which had made its fortune in the opium trade."
+},
+{
+"i": 167,
+"ch": 5,
+"par": 49,
+"w0": 2004,
+"start": 750.075,
+"end": 755.195,
+"text": "Chinese merchants, compradors, labourers and boat families arrived from the mainland by the thousand."
+},
+{
+"i": 168,
+"ch": 5,
+"par": 49,
+"w0": 2018,
+"start": 755.545,
+"end": 762.405,
+"text": "In 1865, a group of merchants founded the Hongkong and Shanghai Bank, to finance all this trade."
+},
+{
+"i": 169,
+"ch": 5,
+"par": 50,
+"w0": 2035,
+"start": 763.251,
+"end": 764.531,
+"text": "It was a divided city."
+},
+{
+"i": 170,
+"ch": 5,
+"par": 50,
+"w0": 2040,
+"start": 764.915,
+"end": 769.555,
+"text": "British officials and merchants at the top, living higher up the hills where the air was cooler."
+},
+{
+"i": 171,
+"ch": 5,
+"par": 50,
+"w0": 2057,
+"start": 770.095,
+"end": 773.535,
+"text": "The Chinese majority below, crowded into tight neighbourhoods."
+},
+{
+"i": 172,
+"ch": 5,
+"par": 50,
+"w0": 2065,
+"start": 774.145,
+"end": 779.265,
+"text": "For a time, rules even kept Chinese residents off the Peak, the best address on the island."
+},
+{
+"i": 173,
+"ch": 5,
+"par": 51,
+"w0": 2082,
+"start": 780.151,
+"end": 790.819,
+"text": "Then war came again. The Second Opium War, from 1856 to 1860, ended with British and French troops in Beijing, burning the emperor's Summer Palace."
+},
+{
+"i": 174,
+"ch": 5,
+"par": 51,
+"w0": 2107,
+"start": 790.819,
+"end": 800.059,
+"text": "In the Convention of Peking, in 1860, China ceded the tip of the Kowloon peninsula, across the harbour, up to a line later known as Boundary Street."
+},
+{
+"i": 175,
+"ch": 5,
+"par": 51,
+"w0": 2134,
+"start": 800.619,
+"end": 802.619,
+"text": "That was also handed over forever."
+},
+{
+"i": 176,
+"ch": 5,
+"par": 52,
+"w0": 2140,
+"start": 803.555,
+"end": 805.714,
+"text": "Now Britain held both sides of the harbour."
+},
+{
+"i": 177,
+"ch": 5,
+"par": 52,
+"w0": 2148,
+"start": 806.129,
+"end": 807.529,
+"text": "The island to the south."
+},
+{
+"i": 178,
+"ch": 5,
+"par": 52,
+"w0": 2153,
+"start": 807.819,
+"end": 809.059,
+"text": "Kowloon to the north."
+},
+{
+"i": 179,
+"ch": 5,
+"par": 53,
+"w0": 2157,
+"start": 809.945,
+"end": 811.505,
+"text": "But look at how small that is."
+},
+{
+"i": 180,
+"ch": 5,
+"par": 53,
+"w0": 2164,
+"start": 812.149,
+"end": 814.469,
+"text": "A rocky island and a thumb of land."
+},
+{
+"i": 181,
+"ch": 5,
+"par": 53,
+"w0": 2172,
+"start": 815.099,
+"end": 819.259,
+"text": "Behind it lay hills, villages, farmland, fresh water."
+},
+{
+"i": 182,
+"ch": 5,
+"par": 53,
+"w0": 2180,
+"start": 819.619,
+"end": 820.859,
+"text": "All of it still China."
+},
+{
+"i": 183,
+"ch": 5,
+"par": 54,
+"w0": 2185,
+"start": 821.805,
+"end": 825.885,
+"text": "And by the end of the century, other empires were circling China like sharks."
+},
+{
+"i": 184,
+"ch": 5,
+"par": 54,
+"w0": 2199,
+"start": 826.599,
+"end": 829.598,
+"text": "Britain wanted more room, and it wanted it fast."
+},
+{
+"i": 185,
+"ch": 6,
+"par": 55,
+"w0": 2208,
+"start": 830.455,
+"end": 833.454,
+"text": "In the 1890s, China lost a war to Japan."
+},
+{
+"i": 186,
+"ch": 6,
+"par": 55,
+"w0": 2217,
+"start": 833.819,
+"end": 837.339,
+"text": "Then the scramble began. Germany seized a port in the north."
+},
+{
+"i": 187,
+"ch": 6,
+"par": 55,
+"w0": 2228,
+"start": 837.999,
+"end": 841.158,
+"text": "Russia took another. France pressed in from the south."
+},
+{
+"i": 188,
+"ch": 6,
+"par": 55,
+"w0": 2237,
+"start": 841.849,
+"end": 843.729,
+"text": "Each power demanded a slice."
+},
+{
+"i": 189,
+"ch": 6,
+"par": 56,
+"w0": 2242,
+"start": 844.605,
+"end": 846.165,
+"text": "Britain made its demand too."
+},
+{
+"i": 190,
+"ch": 6,
+"par": 56,
+"w0": 2247,
+"start": 846.519,
+"end": 849.639,
+"text": "It wanted the land behind Kowloon, to protect the harbour."
+},
+{
+"i": 191,
+"ch": 6,
+"par": 56,
+"w0": 2257,
+"start": 850.109,
+"end": 853.349,
+"text": "But this time, instead of a cession, it took a lease."
+},
+{
+"i": 192,
+"ch": 6,
+"par": 57,
+"w0": 2268,
+"start": 853.899,
+"end": 861.219,
+"text": "On the ninth of June, 1898, in Beijing, Britain and China signed the Convention for the Extension of Hong Kong Territory."
+},
+{
+"i": 193,
+"ch": 6,
+"par": 57,
+"w0": 2289,
+"start": 861.788,
+"end": 873.248,
+"text": "It handed Britain all the land north of Boundary Street up to the Shenzhen River, plus two hundred and thirty-five islands, for ninety-nine years, starting on the first of July, 1898."
+},
+{
+"i": 194,
+"ch": 6,
+"par": 58,
+"w0": 2320,
+"start": 874.114,
+"end": 876.554,
+"text": "That land became known as the New Territories."
+},
+{
+"i": 195,
+"ch": 6,
+"par": 58,
+"w0": 2328,
+"start": 876.928,
+"end": 879.608,
+"text": "And it was huge compared to what Britain already held."
+},
+{
+"i": 196,
+"ch": 6,
+"par": 58,
+"w0": 2338,
+"start": 880.208,
+"end": 882.968,
+"text": "Most of Hong Kong's land is in the New Territories."
+},
+{
+"i": 197,
+"ch": 6,
+"par": 59,
+"w0": 2348,
+"start": 883.914,
+"end": 886.154,
+"text": "Ninety-nine years sounds like forever."
+},
+{
+"i": 198,
+"ch": 6,
+"par": 59,
+"w0": 2353,
+"start": 886.579,
+"end": 891.87,
+"text": "It isn't. It's just long enough for everyone who signed it to be long gone when the deadline arrives."
+},
+{
+"i": 199,
+"ch": 6,
+"par": 60,
+"w0": 2372,
+"start": 892.56,
+"end": 898.83,
+"text": "Now, do the sum. The first of July 1898, plus ninety-nine years."
+},
+{
+"i": 200,
+"ch": 6,
+"par": 60,
+"w0": 2384,
+"start": 899.504,
+"end": 902.623,
+"text": "The lease runs out on the thirtieth of June, 1997."
+},
+{
+"i": 201,
+"ch": 6,
+"par": 61,
+"w0": 2394,
+"start": 903.586,
+"end": 906.717,
+"text": "Remember that date. A clock had just started ticking."
+},
+{
+"i": 202,
+"ch": 6,
+"par": 61,
+"w0": 2403,
+"start": 907.382,
+"end": 908.342,
+"text": "Nobody heard it yet."
+},
+{
+"i": 203,
+"ch": 6,
+"par": 62,
+"w0": 2407,
+"start": 909.008,
+"end": 913.008,
+"text": "The people of the New Territories weren't asked, and many of them were not happy."
+},
+{
+"i": 204,
+"ch": 6,
+"par": 62,
+"w0": 2422,
+"start": 913.642,
+"end": 919.792,
+"text": "When the British came to take control in April 1899, armed men from the powerful clans rose up."
+},
+{
+"i": 205,
+"ch": 6,
+"par": 62,
+"w0": 2440,
+"start": 920.421,
+"end": 925.996,
+"text": "They burned the shed built for the flag-raising ceremony at Tai Po and fought the British in the hills."
+},
+{
+"i": 206,
+"ch": 6,
+"par": 62,
+"w0": 2459,
+"start": 926.612,
+"end": 928.812,
+"text": "It became known as the Six-Day War."
+},
+{
+"i": 207,
+"ch": 6,
+"par": 62,
+"w0": 2466,
+"start": 929.032,
+"end": 936.152,
+"text": "The British won, and they had the iron gates of a Tang clan walled village, Kat Hing Wai, taken away as a trophy."
+},
+{
+"i": 208,
+"ch": 6,
+"par": 63,
+"w0": 2489,
+"start": 937.018,
+"end": 941.818,
+"text": "By most accounts, the gates ended up in Ireland, at the home of the governor, Sir Henry Blake."
+},
+{
+"i": 209,
+"ch": 6,
+"par": 63,
+"w0": 2507,
+"start": 942.372,
+"end": 944.931,
+"text": "The villagers spent years asking for them back."
+},
+{
+"i": 210,
+"ch": 6,
+"par": 63,
+"w0": 2515,
+"start": 945.132,
+"end": 950.112,
+"text": "In 1925, the gates were finally returned and put back in place."
+},
+{
+"i": 211,
+"ch": 6,
+"par": 63,
+"w0": 2527,
+"start": 950.452,
+"end": 951.452,
+"text": "They're still there."
+},
+{
+"i": 212,
+"ch": 6,
+"par": 64,
+"w0": 2530,
+"start": 952.258,
+"end": 955.817,
+"text": "After that, Britain ruled the New Territories with a lighter hand."
+},
+{
+"i": 213,
+"ch": 6,
+"par": 64,
+"w0": 2541,
+"start": 956.482,
+"end": 960.962,
+"text": "It left village customs, land rights and clan elders largely in place."
+},
+{
+"i": 214,
+"ch": 6,
+"par": 64,
+"w0": 2553,
+"start": 961.482,
+"end": 963.722,
+"text": "But the deal had one strange hole in it."
+},
+{
+"i": 215,
+"ch": 6,
+"par": 64,
+"w0": 2562,
+"start": 964.052,
+"end": 966.491,
+"text": "A hole about the size of a few city blocks."
+},
+{
+"i": 216,
+"ch": 7,
+"par": 65,
+"w0": 2572,
+"start": 967.438,
+"end": 971.438,
+"text": "Inside the leased land, at Kowloon, stood a small Chinese fort."
+},
+{
+"i": 217,
+"ch": 7,
+"par": 65,
+"w0": 2583,
+"start": 971.992,
+"end": 975.551,
+"text": "A walled town with a garrison and officials, built to watch the coast."
+},
+{
+"i": 218,
+"ch": 7,
+"par": 65,
+"w0": 2596,
+"start": 976.142,
+"end": 981.422,
+"text": "When the treaty was signed in 1898, it held perhaps a few hundred people."
+},
+{
+"i": 219,
+"ch": 7,
+"par": 66,
+"w0": 2610,
+"start": 981.972,
+"end": 984.972,
+"text": "The 1898 convention had a special clause."
+},
+{
+"i": 220,
+"ch": 7,
+"par": 66,
+"w0": 2617,
+"start": 985.581,
+"end": 992.981,
+"text": "Chinese officials could stay inside Kowloon Walled City and keep doing their jobs, as long as they didn't interfere with the defence of Hong Kong."
+},
+{
+"i": 221,
+"ch": 7,
+"par": 67,
+"w0": 2642,
+"start": 993.817,
+"end": 1001.247,
+"text": "They didn't stay long. In 1899, after the uprising in the New Territories, the British drove the Qing officials out."
+},
+{
+"i": 222,
+"ch": 7,
+"par": 67,
+"w0": 2662,
+"start": 1001.501,
+"end": 1004.34,
+"text": "But China never agreed that it had given the walled city up."
+},
+{
+"i": 223,
+"ch": 7,
+"par": 67,
+"w0": 2674,
+"start": 1005.031,
+"end": 1006.631,
+"text": "Britain said it was British."
+},
+{
+"i": 224,
+"ch": 7,
+"par": 67,
+"w0": 2679,
+"start": 1007.001,
+"end": 1008.441,
+"text": "China said it was Chinese."
+},
+{
+"i": 225,
+"ch": 7,
+"par": 67,
+"w0": 2684,
+"start": 1009.141,
+"end": 1013.757,
+"text": "And for most of the next century, neither side wanted the fight it would take to settle it."
+},
+{
+"i": 226,
+"ch": 7,
+"par": 68,
+"w0": 2702,
+"start": 1013.757,
+"end": 1017.036,
+"text": "So the walled city drifted into a gap between two governments."
+},
+{
+"i": 227,
+"ch": 7,
+"par": 69,
+"w0": 2713,
+"start": 1017.987,
+"end": 1025.347,
+"text": "During the Second World War, the Japanese tore down the walls themselves, to use the stone to extend the nearby Kai Tak airport."
+},
+{
+"i": 228,
+"ch": 7,
+"par": 69,
+"w0": 2736,
+"start": 1025.881,
+"end": 1029.081,
+"text": "So the walled city lost its walls, but it kept the name."
+},
+{
+"i": 229,
+"ch": 7,
+"par": 70,
+"w0": 2748,
+"start": 1029.937,
+"end": 1032.217,
+"text": "After the war, refugees poured in."
+},
+{
+"i": 230,
+"ch": 7,
+"par": 70,
+"w0": 2754,
+"start": 1032.651,
+"end": 1036.53,
+"text": "No building rules applied in practice, and almost no taxes."
+},
+{
+"i": 231,
+"ch": 7,
+"par": 70,
+"w0": 2764,
+"start": 1037.141,
+"end": 1038.701,
+"text": "So the city grew upwards."
+},
+{
+"i": 232,
+"ch": 7,
+"par": 70,
+"w0": 2769,
+"start": 1039.381,
+"end": 1046.581,
+"text": "Blocks were stacked on blocks, until hundreds of buildings merged into one solid mass, more than a dozen storeys high."
+},
+{
+"i": 233,
+"ch": 7,
+"par": 70,
+"w0": 2789,
+"start": 1047.281,
+"end": 1050.92,
+"text": "Planes coming in to land at Kai Tak roared just over the rooftops."
+},
+{
+"i": 234,
+"ch": 7,
+"par": 71,
+"w0": 2802,
+"start": 1051.557,
+"end": 1056.637,
+"text": "By around 1990, by one estimate, some thirty-five thousand people lived there."
+},
+{
+"i": 235,
+"ch": 7,
+"par": 71,
+"w0": 2814,
+"start": 1057.241,
+"end": 1058.881,
+"text": "On about two and a half hectares."
+},
+{
+"i": 236,
+"ch": 7,
+"par": 71,
+"w0": 2821,
+"start": 1059.361,
+"end": 1061.361,
+"text": "Roughly three and a half football pitches."
+},
+{
+"i": 237,
+"ch": 7,
+"par": 72,
+"w0": 2828,
+"start": 1062.237,
+"end": 1064.716,
+"text": "It had a bad name, and for a while it earned it."
+},
+{
+"i": 238,
+"ch": 7,
+"par": 72,
+"w0": 2840,
+"start": 1065.051,
+"end": 1070.811,
+"text": "Criminal gangs ran opium dens, gambling and brothels inside, and police rarely went in."
+},
+{
+"i": 239,
+"ch": 7,
+"par": 72,
+"w0": 2854,
+"start": 1071.441,
+"end": 1074.281,
+"text": "But most of the people inside were ordinary families."
+},
+{
+"i": 240,
+"ch": 7,
+"par": 72,
+"w0": 2863,
+"start": 1074.941,
+"end": 1080.741,
+"text": "There were unlicensed dentists and doctors, noodle makers, sweet factories, schools and temples."
+},
+{
+"i": 241,
+"ch": 7,
+"par": 72,
+"w0": 2876,
+"start": 1081.351,
+"end": 1083.15,
+"text": "Light came through thin gaps."
+},
+{
+"i": 242,
+"ch": 7,
+"par": 72,
+"w0": 2881,
+"start": 1083.501,
+"end": 1085.541,
+"text": "Water came through a tangle of pipes."
+},
+{
+"i": 243,
+"ch": 7,
+"par": 72,
+"w0": 2888,
+"start": 1086.243,
+"end": 1089.243,
+"text": "People knew their neighbours, because they had no choice."
+},
+{
+"i": 244,
+"ch": 7,
+"par": 73,
+"w0": 2897,
+"start": 1089.786,
+"end": 1094.045,
+"text": "In 1987, Britain and China finally agreed to clear it."
+},
+{
+"i": 245,
+"ch": 7,
+"par": 73,
+"w0": 2907,
+"start": 1094.4,
+"end": 1098.199,
+"text": "Demolition began in 1993 and finished in 1994."
+},
+{
+"i": 246,
+"ch": 7,
+"par": 73,
+"w0": 2915,
+"start": 1098.439,
+"end": 1103.039,
+"text": "Today the site is a park, with a few stones and an old yamen building preserved."
+},
+{
+"i": 247,
+"ch": 7,
+"par": 74,
+"w0": 2931,
+"start": 1103.589,
+"end": 1106.028,
+"text": "The walled city was a warning, really."
+},
+{
+"i": 248,
+"ch": 7,
+"par": 74,
+"w0": 2938,
+"start": 1106.528,
+"end": 1111.968,
+"text": "It showed what happens to a place when two governments both claim it, and neither wants to be responsible."
+},
+{
+"i": 249,
+"ch": 7,
+"par": 74,
+"w0": 2957,
+"start": 1112.561,
+"end": 1118.909,
+"text": "Remember it, because in a much bigger way, that is exactly the question that was coming for the whole of Hong Kong."
+},
+{
+"i": 250,
+"ch": 8,
+"par": 75,
+"w0": 2979,
+"start": 1119.594,
+"end": 1122.754,
+"text": "By 1900, Hong Kong was a real port city."
+},
+{
+"i": 251,
+"ch": 8,
+"par": 75,
+"w0": 2988,
+"start": 1123.378,
+"end": 1125.497,
+"text": "And it was growing faster than its drains."
+},
+{
+"i": 252,
+"ch": 8,
+"par": 76,
+"w0": 2996,
+"start": 1126.184,
+"end": 1132.244,
+"text": "In 1894, bubonic plague struck the crowded Chinese district of Taipingshan."
+},
+{
+"i": 253,
+"ch": 8,
+"par": 76,
+"w0": 3007,
+"start": 1132.957,
+"end": 1137.382,
+"text": "Thousands died. People fled to the mainland by the tens of thousands."
+},
+{
+"i": 254,
+"ch": 8,
+"par": 76,
+"w0": 3019,
+"start": 1137.85,
+"end": 1143.85,
+"text": "The government sent soldiers house to house, burned belongings and eventually tore down part of the district."
+},
+{
+"i": 255,
+"ch": 8,
+"par": 77,
+"w0": 3036,
+"start": 1144.756,
+"end": 1146.996,
+"text": "But something else happened in Hong Kong that summer."
+},
+{
+"i": 256,
+"ch": 8,
+"par": 77,
+"w0": 3045,
+"start": 1147.6,
+"end": 1150.48,
+"text": "Two scientists raced to find the cause of the disease."
+},
+{
+"i": 257,
+"ch": 8,
+"par": 77,
+"w0": 3055,
+"start": 1151,
+"end": 1154.84,
+"text": "One was the Japanese researcher Kitasato Shibasaburo."
+},
+{
+"i": 258,
+"ch": 8,
+"par": 77,
+"w0": 3062,
+"start": 1155.32,
+"end": 1160.72,
+"text": "The other was Alexandre Yersin, a Swiss-born doctor working for France's Pasteur Institute."
+},
+{
+"i": 259,
+"ch": 8,
+"par": 77,
+"w0": 3075,
+"start": 1161.4,
+"end": 1166.44,
+"text": "Yersin, working in a straw hut, identified the bacterium that causes the plague."
+},
+{
+"i": 260,
+"ch": 8,
+"par": 77,
+"w0": 3088,
+"start": 1166.91,
+"end": 1170.429,
+"text": "Today it carries his name: Yersinia pestis."
+},
+{
+"i": 261,
+"ch": 8,
+"par": 78,
+"w0": 3095,
+"start": 1171.356,
+"end": 1177.006,
+"text": "The colony kept building. The Peak Tram began climbing the hill in 1888."
+},
+{
+"i": 262,
+"ch": 8,
+"par": 78,
+"w0": 3108,
+"start": 1177.29,
+"end": 1179.97,
+"text": "The University of Hong Kong opened in 1911."
+},
+{
+"i": 263,
+"ch": 8,
+"par": 78,
+"w0": 3116,
+"start": 1180.67,
+"end": 1183.229,
+"text": "Electric trams rattled along the north shore."
+},
+{
+"i": 264,
+"ch": 8,
+"par": 79,
+"w0": 3123,
+"start": 1183.976,
+"end": 1186.535,
+"text": "Across the border, China was in turmoil."
+},
+{
+"i": 265,
+"ch": 8,
+"par": 79,
+"w0": 3130,
+"start": 1186.94,
+"end": 1189.26,
+"text": "The Qing dynasty fell in 1911."
+},
+{
+"i": 266,
+"ch": 8,
+"par": 79,
+"w0": 3136,
+"start": 1189.59,
+"end": 1193.389,
+"text": "Warlords, nationalists and communists fought for the country."
+},
+{
+"i": 267,
+"ch": 8,
+"par": 79,
+"w0": 3144,
+"start": 1193.87,
+"end": 1198.39,
+"text": "And many Chinese people in Hong Kong were angry about foreign power on Chinese soil."
+},
+{
+"i": 268,
+"ch": 8,
+"par": 79,
+"w0": 3159,
+"start": 1198.79,
+"end": 1206.437,
+"text": "In 1925 and 1926, a huge strike and boycott shut down much of the colony's trade for over a year."
+},
+{
+"i": 269,
+"ch": 8,
+"par": 79,
+"w0": 3179,
+"start": 1206.987,
+"end": 1212.267,
+"text": "Hong Kong learned a lesson then that it would learn again: what happens in China does not stay in China."
+},
+{
+"i": 270,
+"ch": 8,
+"par": 80,
+"w0": 3199,
+"start": 1212.963,
+"end": 1217.235,
+"text": "Then, in 1937, Japan launched its full-scale war on China."
+},
+{
+"i": 271,
+"ch": 8,
+"par": 80,
+"w0": 3209,
+"start": 1217.79,
+"end": 1224.59,
+"text": "Refugees streamed south across the border, into the one corner of the coast that was still under a flag Japan wasn't fighting."
+},
+{
+"i": 272,
+"ch": 8,
+"par": 80,
+"w0": 3231,
+"start": 1225.07,
+"end": 1225.71,
+"text": "Not yet."
+},
+{
+"i": 273,
+"ch": 8,
+"par": 81,
+"w0": 3233,
+"start": 1226.346,
+"end": 1231.326,
+"text": "By 1941, Hong Kong had more than one and a half million people."
+},
+{
+"i": 274,
+"ch": 8,
+"par": 81,
+"w0": 3246,
+"start": 1231.51,
+"end": 1234.349,
+"text": "Many of them thought the British flag made them safe."
+},
+{
+"i": 275,
+"ch": 8,
+"par": 82,
+"w0": 3256,
+"start": 1235.156,
+"end": 1236.676,
+"text": "They were about to find out it didn't."
+},
+{
+"i": 276,
+"ch": 9,
+"par": 83,
+"w0": 3264,
+"start": 1237.226,
+"end": 1244.986,
+"text": "On the morning of the eighth of December, 1941, just hours after the attack on Pearl Harbor, Japanese planes bombed Kai Tak airport."
+},
+{
+"i": 277,
+"ch": 9,
+"par": 83,
+"w0": 3287,
+"start": 1245.615,
+"end": 1249.455,
+"text": "Japanese troops crossed the border into the New Territories the same day."
+},
+{
+"i": 278,
+"ch": 9,
+"par": 84,
+"w0": 3299,
+"start": 1250.331,
+"end": 1255.611,
+"text": "Hong Kong's defenders were British, Indian and Canadian soldiers, along with local volunteers."
+},
+{
+"i": 279,
+"ch": 9,
+"par": 84,
+"w0": 3312,
+"start": 1255.935,
+"end": 1259.734,
+"text": "They were outnumbered, short of planes, and Britain could not send help."
+},
+{
+"i": 280,
+"ch": 9,
+"par": 84,
+"w0": 3324,
+"start": 1260.365,
+"end": 1264.845,
+"text": "In London, Winston Churchill had already privately admitted the colony could not be held."
+},
+{
+"i": 281,
+"ch": 9,
+"par": 85,
+"w0": 3338,
+"start": 1265.671,
+"end": 1269.791,
+"text": "The defenders fell back across the New Territories and Kowloon, to the island."
+},
+{
+"i": 282,
+"ch": 9,
+"par": 85,
+"w0": 3351,
+"start": 1270.415,
+"end": 1272.015,
+"text": "The Japanese crossed the harbour."
+},
+{
+"i": 283,
+"ch": 9,
+"par": 85,
+"w0": 3356,
+"start": 1272.385,
+"end": 1279.985,
+"text": "The fighting in the hills of the island was fierce, and in places it ended in massacres of the wounded and those who had surrendered."
+},
+{
+"i": 284,
+"ch": 9,
+"par": 86,
+"w0": 3381,
+"start": 1280.821,
+"end": 1288.181,
+"text": "On the twenty-fifth of December, 1941, after eighteen days of fighting, the governor, Sir Mark Young, surrendered."
+},
+{
+"i": 285,
+"ch": 9,
+"par": 86,
+"w0": 3398,
+"start": 1288.865,
+"end": 1290.944,
+"text": "Locals called it Black Christmas."
+},
+{
+"i": 286,
+"ch": 9,
+"par": 87,
+"w0": 3403,
+"start": 1291.771,
+"end": 1295.011,
+"text": "What followed was three years and eight months of occupation."
+},
+{
+"i": 287,
+"ch": 9,
+"par": 88,
+"w0": 3413,
+"start": 1295.641,
+"end": 1301.281,
+"text": "Japan replaced the Hong Kong dollar with military yen, which became close to worthless by the end of the war."
+},
+{
+"i": 288,
+"ch": 9,
+"par": 88,
+"w0": 3433,
+"start": 1301.695,
+"end": 1303.854,
+"text": "Food was rationed, then ran short."
+},
+{
+"i": 289,
+"ch": 9,
+"par": 88,
+"w0": 3439,
+"start": 1304.534,
+"end": 1311.002,
+"text": "People starved. Civilians suffered arrests, torture and executions at the hands of the military police."
+},
+{
+"i": 290,
+"ch": 9,
+"par": 88,
+"w0": 3454,
+"start": 1311.624,
+"end": 1317.824,
+"text": "And to cut the number of mouths to feed, the occupiers pushed hundreds of thousands of people out, back to the mainland."
+},
+{
+"i": 291,
+"ch": 9,
+"par": 89,
+"w0": 3476,
+"start": 1318.5,
+"end": 1319.74,
+"text": "The numbers tell the story."
+},
+{
+"i": 292,
+"ch": 9,
+"par": 89,
+"w0": 3481,
+"start": 1320.443,
+"end": 1324.57,
+"text": "Around one point six million people lived in Hong Kong before the invasion."
+},
+{
+"i": 293,
+"ch": 9,
+"par": 89,
+"w0": 3494,
+"start": 1325.245,
+"end": 1329.685,
+"text": "By the end of the war, the government later reported, about six hundred thousand were left."
+},
+{
+"i": 294,
+"ch": 9,
+"par": 90,
+"w0": 3510,
+"start": 1330.331,
+"end": 1333.421,
+"text": "Japan surrendered in August 1945."
+},
+{
+"i": 295,
+"ch": 9,
+"par": 90,
+"w0": 3515,
+"start": 1333.785,
+"end": 1338.465,
+"text": "On the thirtieth of August, a British fleet sailed into the harbour, and the colony was British again."
+},
+{
+"i": 296,
+"ch": 9,
+"par": 91,
+"w0": 3533,
+"start": 1339.381,
+"end": 1344.141,
+"text": "But something had broken. Britain had promised to protect Hong Kong, and it had not."
+},
+{
+"i": 297,
+"ch": 9,
+"par": 91,
+"w0": 3548,
+"start": 1344.715,
+"end": 1346.915,
+"text": "Many local people never quite forgot that."
+},
+{
+"i": 298,
+"ch": 9,
+"par": 92,
+"w0": 3555,
+"start": 1347.651,
+"end": 1350.091,
+"text": "And China was now on the winning side of the war."
+},
+{
+"i": 299,
+"ch": 9,
+"par": 92,
+"w0": 3566,
+"start": 1350.435,
+"end": 1355.515,
+"text": "In the late stages of the fighting, its leader, Chiang Kai-shek, had wanted Hong Kong back."
+},
+{
+"i": 300,
+"ch": 9,
+"par": 92,
+"w0": 3582,
+"start": 1356.065,
+"end": 1363.345,
+"text": "Britain had refused. For now, the colony was saved, not by British strength, but by China's own civil war."
+},
+{
+"i": 301,
+"ch": 10,
+"par": 93,
+"w0": 3601,
+"start": 1363.895,
+"end": 1372.125,
+"text": "The civil war between Chiang Kai-shek's nationalists and Mao Zedong's communists ended in 1949, with a communist victory."
+},
+{
+"i": 302,
+"ch": 10,
+"par": 93,
+"w0": 3619,
+"start": 1372.704,
+"end": 1374.944,
+"text": "And once again, people ran south."
+},
+{
+"i": 303,
+"ch": 10,
+"par": 94,
+"w0": 3625,
+"start": 1375.72,
+"end": 1379.239,
+"text": "They came by train, by boat, on foot over the hills."
+},
+{
+"i": 304,
+"ch": 10,
+"par": 94,
+"w0": 3636,
+"start": 1379.674,
+"end": 1384.954,
+"text": "Factory owners from Shanghai, bringing their machines, their money and their skilled workers."
+},
+{
+"i": 305,
+"ch": 10,
+"par": 94,
+"w0": 3649,
+"start": 1385.564,
+"end": 1387.244,
+"text": "Soldiers from the losing side."
+},
+{
+"i": 306,
+"ch": 10,
+"par": 94,
+"w0": 3654,
+"start": 1387.904,
+"end": 1391.423,
+"text": "Farmers, students, families who had lost everything."
+},
+{
+"i": 307,
+"ch": 10,
+"par": 94,
+"w0": 3661,
+"start": 1392.054,
+"end": 1398.414,
+"text": "By mid-1950, the government estimated Hong Kong's population had swollen to about two point two million."
+},
+{
+"i": 308,
+"ch": 10,
+"par": 94,
+"w0": 3677,
+"start": 1398.724,
+"end": 1402.204,
+"text": "Close to four times what it had been just five years before."
+},
+{
+"i": 309,
+"ch": 10,
+"par": 95,
+"w0": 3689,
+"start": 1402.9,
+"end": 1405.385,
+"text": "Why didn't the new China simply take Hong Kong back?"
+},
+{
+"i": 310,
+"ch": 10,
+"par": 95,
+"w0": 3699,
+"start": 1406.01,
+"end": 1407.61,
+"text": "Its troops stopped at the border."
+},
+{
+"i": 311,
+"ch": 10,
+"par": 95,
+"w0": 3705,
+"start": 1408.17,
+"end": 1410.53,
+"text": "Historians usually give a practical answer."
+},
+{
+"i": 312,
+"ch": 10,
+"par": 95,
+"w0": 3711,
+"start": 1410.88,
+"end": 1412.64,
+"text": "A British Hong Kong was useful."
+},
+{
+"i": 313,
+"ch": 10,
+"par": 95,
+"w0": 3717,
+"start": 1413.21,
+"end": 1423.129,
+"text": "It was a window to the outside world, a place to trade, earn foreign money and buy what China couldn't get elsewhere, especially once the Korean War brought Western embargoes against China."
+},
+{
+"i": 314,
+"ch": 10,
+"par": 95,
+"w0": 3749,
+"start": 1423.71,
+"end": 1425.35,
+"text": "So Beijing waited."
+},
+{
+"i": 315,
+"ch": 10,
+"par": 96,
+"w0": 3752,
+"start": 1426.266,
+"end": 1428.825,
+"text": "But for the refugees, there was nowhere to live."
+},
+{
+"i": 316,
+"ch": 10,
+"par": 96,
+"w0": 3761,
+"start": 1429.23,
+"end": 1432.87,
+"text": "They built shacks on the hillsides out of wood, tin and canvas."
+},
+{
+"i": 317,
+"ch": 10,
+"par": 96,
+"w0": 3773,
+"start": 1433.56,
+"end": 1436.119,
+"text": "Whole slopes turned into squatter towns."
+},
+{
+"i": 318,
+"ch": 10,
+"par": 97,
+"w0": 3779,
+"start": 1437.093,
+"end": 1440.41,
+"text": "And on Christmas night, 1953, one of them burned."
+},
+{
+"i": 319,
+"ch": 10,
+"par": 97,
+"w0": 3788,
+"start": 1441.052,
+"end": 1445.652,
+"text": "The fire at Shek Kip Mei swept through the huts in a few hours."
+},
+{
+"i": 320,
+"ch": 10,
+"par": 97,
+"w0": 3802,
+"start": 1444.852,
+"end": 1449.132,
+"text": "By the government's count, more than fifty thousand people lost their homes overnight."
+},
+{
+"i": 321,
+"ch": 10,
+"par": 98,
+"w0": 3815,
+"start": 1449.988,
+"end": 1451.828,
+"text": "This time, the government acted."
+},
+{
+"i": 322,
+"ch": 10,
+"par": 98,
+"w0": 3820,
+"start": 1452.442,
+"end": 1457.242,
+"text": "Within months, it began building six- and seven-storey resettlement blocks on the site."
+},
+{
+"i": 323,
+"ch": 10,
+"par": 98,
+"w0": 3833,
+"start": 1457.732,
+"end": 1464.372,
+"text": "Plain concrete, with shared toilets and kitchens, and families of five living in rooms the size of a parking space."
+},
+{
+"i": 324,
+"ch": 10,
+"par": 98,
+"w0": 3853,
+"start": 1464.752,
+"end": 1470.432,
+"text": "Rough, but fireproof. It was the start of one of the largest public housing programmes in the world."
+},
+{
+"i": 325,
+"ch": 10,
+"par": 98,
+"w0": 3871,
+"start": 1470.952,
+"end": 1474.551,
+"text": "Today, close to half of Hong Kong's people live in public housing."
+},
+{
+"i": 326,
+"ch": 10,
+"par": 99,
+"w0": 3883,
+"start": 1475.438,
+"end": 1478.878,
+"text": "Historians still argue about how much the fire really changed."
+},
+{
+"i": 327,
+"ch": 10,
+"par": 99,
+"w0": 3893,
+"start": 1479.502,
+"end": 1482.722,
+"text": "Some say the government was planning to build anyway."
+},
+{
+"i": 328,
+"ch": 10,
+"par": 99,
+"w0": 3902,
+"start": 1482.202,
+"end": 1484.722,
+"text": "But the photographs of the ruins made the case for it."
+},
+{
+"i": 329,
+"ch": 10,
+"par": 100,
+"w0": 3913,
+"start": 1485.272,
+"end": 1487.472,
+"text": "Meanwhile, the refugees went to work."
+},
+{
+"i": 330,
+"ch": 10,
+"par": 100,
+"w0": 3919,
+"start": 1488.021,
+"end": 1490.7,
+"text": "The Shanghai industrialists set up spinning mills."
+},
+{
+"i": 331,
+"ch": 10,
+"par": 100,
+"w0": 3926,
+"start": 1491.241,
+"end": 1496.041,
+"text": "Small workshops made shirts, toys, wigs, torches and plastic flowers."
+},
+{
+"i": 332,
+"ch": 10,
+"par": 100,
+"w0": 3936,
+"start": 1496.431,
+"end": 1500.151,
+"text": "\"Made in Hong Kong\" became a label on cheap goods all over the world."
+},
+{
+"i": 333,
+"ch": 10,
+"par": 100,
+"w0": 3950,
+"start": 1500.761,
+"end": 1506.081,
+"text": "By the 1960s, textiles and clothing made up more than half of Hong Kong's own exports."
+},
+{
+"i": 334,
+"ch": 10,
+"par": 101,
+"w0": 3966,
+"start": 1506.927,
+"end": 1510.327,
+"text": "People worked long hours for low pay in hot, crowded rooms."
+},
+{
+"i": 335,
+"ch": 10,
+"par": 101,
+"w0": 3977,
+"start": 1510.888,
+"end": 1518.547,
+"text": "But they were working. The colony that had nearly died in the war was now growing at a speed that surprised everyone, including London."
+},
+{
+"i": 336,
+"ch": 10,
+"par": 102,
+"w0": 4001,
+"start": 1519.216,
+"end": 1520.696,
+"text": "Just one thing was missing."
+},
+{
+"i": 337,
+"ch": 10,
+"par": 102,
+"w0": 4006,
+"start": 1521.2,
+"end": 1524.96,
+"text": "Something so basic that nobody thinks about it, until it's gone."
+},
+{
+"i": 338,
+"ch": 11,
+"par": 103,
+"w0": 4017,
+"start": 1525.896,
+"end": 1531.616,
+"text": "Hong Kong has heavy rain in summer, but almost no large rivers and very little room to store water."
+},
+{
+"i": 339,
+"ch": 11,
+"par": 103,
+"w0": 4036,
+"start": 1532.09,
+"end": 1535.29,
+"text": "As the population exploded, the reservoirs couldn't keep up."
+},
+{
+"i": 340,
+"ch": 11,
+"par": 104,
+"w0": 4045,
+"start": 1535.916,
+"end": 1538.656,
+"text": "In 1963, the rains failed."
+},
+{
+"i": 341,
+"ch": 11,
+"par": 104,
+"w0": 4050,
+"start": 1539.27,
+"end": 1548.35,
+"text": "The government had to ration water harder and harder, until, from June that year, homes got water for just four hours, once every four days."
+},
+{
+"i": 342,
+"ch": 11,
+"par": 104,
+"w0": 4075,
+"start": 1549.02,
+"end": 1551.9,
+"text": "People queued at standpipes in the street with buckets."
+},
+{
+"i": 343,
+"ch": 11,
+"par": 104,
+"w0": 4084,
+"start": 1552.57,
+"end": 1555.37,
+"text": "Some hauled water up a dozen floors by hand."
+},
+{
+"i": 344,
+"ch": 11,
+"par": 105,
+"w0": 4093,
+"start": 1555.986,
+"end": 1558.106,
+"text": "The answer came from across the border."
+},
+{
+"i": 345,
+"ch": 11,
+"par": 105,
+"w0": 4100,
+"start": 1558.58,
+"end": 1566.02,
+"text": "Hong Kong and the province of Guangdong agreed to a pipeline and pumping scheme to bring water from the Dongjiang, the East River."
+},
+{
+"i": 346,
+"ch": 11,
+"par": 105,
+"w0": 4123,
+"start": 1566.52,
+"end": 1571.64,
+"text": "It was built in about a year, and on the first of March, 1965, the water arrived."
+},
+{
+"i": 347,
+"ch": 11,
+"par": 106,
+"w0": 4140,
+"start": 1572.476,
+"end": 1577.276,
+"text": "Today, Dongjiang water supplies around seventy to eighty per cent of what Hong Kong uses."
+},
+{
+"i": 348,
+"ch": 11,
+"par": 107,
+"w0": 4155,
+"start": 1577.986,
+"end": 1579.226,
+"text": "Think about what that means."
+},
+{
+"i": 349,
+"ch": 11,
+"par": 107,
+"w0": 4160,
+"start": 1579.83,
+"end": 1583.549,
+"text": "The colony that Britain held forever was now drinking water from China."
+},
+{
+"i": 350,
+"ch": 11,
+"par": 107,
+"w0": 4172,
+"start": 1584.16,
+"end": 1586.52,
+"text": "One more thread tying Hong Kong to the mainland."
+},
+{
+"i": 351,
+"ch": 11,
+"par": 107,
+"w0": 4181,
+"start": 1587.16,
+"end": 1589.239,
+"text": "A quiet one, but impossible to cut."
+},
+{
+"i": 352,
+"ch": 11,
+"par": 108,
+"w0": 4188,
+"start": 1589.936,
+"end": 1593.735,
+"text": "Two years later, the mainland came over the border in a very different way."
+},
+{
+"i": 353,
+"ch": 11,
+"par": 109,
+"w0": 4202,
+"start": 1594.386,
+"end": 1601.206,
+"text": "In 1966, Mao launched the Cultural Revolution, and its fury spilled across Chinese cities."
+},
+{
+"i": 354,
+"ch": 11,
+"par": 109,
+"w0": 4216,
+"start": 1601.6,
+"end": 1608.06,
+"text": "In May 1967, a labour dispute at a plastic flower factory in Hong Kong turned into a riot."
+},
+{
+"i": 355,
+"ch": 11,
+"par": 109,
+"w0": 4234,
+"start": 1608.72,
+"end": 1615.48,
+"text": "Then, with encouragement from the mainland's propaganda, local pro-Beijing groups turned it into a campaign against British rule."
+},
+{
+"i": 356,
+"ch": 11,
+"par": 110,
+"w0": 4252,
+"start": 1616.03,
+"end": 1619.789,
+"text": "There were strikes, street battles and mass arrests."
+},
+{
+"i": 357,
+"ch": 11,
+"par": 110,
+"w0": 4260,
+"start": 1619.789,
+"end": 1628.628,
+"text": "Then came the bombs. Through the second half of 1967, real and fake bombs were planted in streets, on trams and outside schools."
+},
+{
+"i": 358,
+"ch": 11,
+"par": 110,
+"w0": 4283,
+"start": 1629.288,
+"end": 1632.692,
+"text": "Two children were killed by a bomb wrapped to look like a gift."
+},
+{
+"i": 359,
+"ch": 11,
+"par": 110,
+"w0": 4296,
+"start": 1632.863,
+"end": 1640.31,
+"text": "A popular radio host, Lam Bun, who mocked the rioters on air, was attacked in his car and burned to death."
+},
+{
+"i": 360,
+"ch": 11,
+"par": 111,
+"w0": 4317,
+"start": 1641.118,
+"end": 1643.586,
+"text": "By the end, fifty-one people had died."
+},
+{
+"i": 361,
+"ch": 11,
+"par": 111,
+"w0": 4324,
+"start": 1644.228,
+"end": 1651.717,
+"text": "In December, China's premier, Zhou Enlai, reportedly told the local leftists to stop, and the bombs died away."
+},
+{
+"i": 362,
+"ch": 11,
+"par": 112,
+"w0": 4342,
+"start": 1652.45,
+"end": 1653.97,
+"text": "The riots changed Hong Kong."
+},
+{
+"i": 363,
+"ch": 11,
+"par": 112,
+"w0": 4347,
+"start": 1654.444,
+"end": 1658.884,
+"text": "Many people who had come to escape the mainland's turmoil decided they did not want it here."
+},
+{
+"i": 364,
+"ch": 11,
+"par": 112,
+"w0": 4364,
+"start": 1659.304,
+"end": 1663.584,
+"text": "And the colonial government realised it could not just police a city of refugees."
+},
+{
+"i": 365,
+"ch": 11,
+"par": 112,
+"w0": 4378,
+"start": 1664.274,
+"end": 1666.514,
+"text": "It had to give them a reason to call it home."
+},
+{
+"i": 366,
+"ch": 12,
+"par": 113,
+"w0": 4389,
+"start": 1667.05,
+"end": 1670.23,
+"text": "In 1971, a new governor arrived."
+},
+{
+"i": 367,
+"ch": 12,
+"par": 113,
+"w0": 4395,
+"start": 1670.664,
+"end": 1677.984,
+"text": "Murray MacLehose was a tall Scot, and he'd go on to rule Hong Kong for over a decade, longer than any governor before him."
+},
+{
+"i": 368,
+"ch": 12,
+"par": 114,
+"w0": 4419,
+"start": 1678.58,
+"end": 1683.66,
+"text": "He started building. A ten-year plan to house hundreds of thousands of people in new estates."
+},
+{
+"i": 369,
+"ch": 12,
+"par": 114,
+"w0": 4435,
+"start": 1684.344,
+"end": 1691.824,
+"text": "New towns in the New Territories, like Sha Tin and Tuen Mun, carved out of hills and rice fields, and of course, reclaimed land."
+},
+{
+"i": 370,
+"ch": 12,
+"par": 114,
+"w0": 4459,
+"start": 1692.494,
+"end": 1695.704,
+"text": "A tunnel under the harbour opened in 1972."
+},
+{
+"i": 371,
+"ch": 12,
+"par": 114,
+"w0": 4467,
+"start": 1696.434,
+"end": 1698.514,
+"text": "Nine years of free education."
+},
+{
+"i": 372,
+"ch": 12,
+"par": 114,
+"w0": 4472,
+"start": 1698.994,
+"end": 1703.944,
+"text": "And an underground railway, the MTR, which began running in 1979."
+},
+{
+"i": 373,
+"ch": 12,
+"par": 115,
+"w0": 4483,
+"start": 1705.13,
+"end": 1706.93,
+"text": "He also went after corruption."
+},
+{
+"i": 374,
+"ch": 12,
+"par": 115,
+"w0": 4488,
+"start": 1707.584,
+"end": 1710.464,
+"text": "In the early 1970s, it was everywhere."
+},
+{
+"i": 375,
+"ch": 12,
+"par": 115,
+"w0": 4495,
+"start": 1710.804,
+"end": 1712.324,
+"text": "You paid to get an ambulance."
+},
+{
+"i": 376,
+"ch": 12,
+"par": 115,
+"w0": 4501,
+"start": 1713.004,
+"end": 1714.324,
+"text": "You paid to get a phone line."
+},
+{
+"i": 377,
+"ch": 12,
+"par": 115,
+"w0": 4508,
+"start": 1714.944,
+"end": 1717.543,
+"text": "Police syndicates took cuts from drugs and gambling."
+},
+{
+"i": 378,
+"ch": 12,
+"par": 115,
+"w0": 4516,
+"start": 1718.144,
+"end": 1727.224,
+"text": "Then a senior police officer, Peter Godber, under investigation and with a fortune far beyond his salary, slipped out of Hong Kong in 1973."
+},
+{
+"i": 379,
+"ch": 12,
+"par": 115,
+"w0": 4540,
+"start": 1727.874,
+"end": 1729.554,
+"text": "The public was furious."
+},
+{
+"i": 380,
+"ch": 12,
+"par": 116,
+"w0": 4544,
+"start": 1730.18,
+"end": 1738.72,
+"text": "In 1974, MacLehose created the Independent Commission Against Corruption, the ICAC, answering only to the governor."
+},
+{
+"i": 381,
+"ch": 12,
+"par": 116,
+"w0": 4560,
+"start": 1739.374,
+"end": 1741.933,
+"text": "Godber was brought back from Britain and jailed."
+},
+{
+"i": 382,
+"ch": 12,
+"par": 116,
+"w0": 4568,
+"start": 1742.574,
+"end": 1747.854,
+"text": "Within a few years, Hong Kong had a name for being one of the cleanest places in Asia to do business."
+},
+{
+"i": 383,
+"ch": 12,
+"par": 117,
+"w0": 4589,
+"start": 1748.404,
+"end": 1753.044,
+"text": "Money poured in. Banks, shipping, property and the stock market."
+},
+{
+"i": 384,
+"ch": 12,
+"par": 117,
+"w0": 4599,
+"start": 1753.593,
+"end": 1756.592,
+"text": "Cantonese films and pop songs spread across Asia."
+},
+{
+"i": 385,
+"ch": 12,
+"par": 117,
+"w0": 4607,
+"start": 1757.073,
+"end": 1761.993,
+"text": "The skyline climbed. A colony of refugees was becoming a world city."
+},
+{
+"i": 386,
+"ch": 12,
+"par": 118,
+"w0": 4619,
+"start": 1762.569,
+"end": 1766.528,
+"text": "But under all this building, the clock from chapter six was still ticking."
+},
+{
+"i": 387,
+"ch": 12,
+"par": 119,
+"w0": 4632,
+"start": 1767.349,
+"end": 1770.348,
+"text": "Property in Hong Kong is held on land leases from the government."
+},
+{
+"i": 388,
+"ch": 12,
+"par": 119,
+"w0": 4644,
+"start": 1770.943,
+"end": 1776.023,
+"text": "And in the New Territories, every lease had to end before the thirtieth of June, 1997."
+},
+{
+"i": 389,
+"ch": 12,
+"par": 119,
+"w0": 4660,
+"start": 1776.703,
+"end": 1779.983,
+"text": "As the date got closer, banks started to ask a hard question."
+},
+{
+"i": 390,
+"ch": 12,
+"par": 119,
+"w0": 4672,
+"start": 1780.362,
+"end": 1785.177,
+"text": "Who would lend money on a twenty-year mortgage for a flat whose land might stop being British in fifteen?"
+},
+{
+"i": 391,
+"ch": 12,
+"par": 120,
+"w0": 4691,
+"start": 1785.82,
+"end": 1793.36,
+"text": "In 1979, MacLehose went to Beijing and quietly raised it with China's new leader, Deng Xiaoping."
+},
+{
+"i": 392,
+"ch": 12,
+"par": 120,
+"w0": 4707,
+"start": 1793.864,
+"end": 1795.824,
+"text": "Deng's answer was polite and firm."
+},
+{
+"i": 393,
+"ch": 12,
+"par": 120,
+"w0": 4713,
+"start": 1796.564,
+"end": 1798.984,
+"text": "Investors should put their hearts at ease."
+},
+{
+"i": 394,
+"ch": 12,
+"par": 120,
+"w0": 4720,
+"start": 1798.984,
+"end": 1800.864,
+"text": "But Hong Kong was part of China."
+},
+{
+"i": 395,
+"ch": 12,
+"par": 121,
+"w0": 4727,
+"start": 1801.77,
+"end": 1804.01,
+"text": "The quiet question had become a loud one."
+},
+{
+"i": 396,
+"ch": 12,
+"par": 121,
+"w0": 4735,
+"start": 1804.514,
+"end": 1806.354,
+"text": "And someone was going to have to answer it."
+},
+{
+"i": 397,
+"ch": 13,
+"par": 122,
+"w0": 4744,
+"start": 1806.89,
+"end": 1810.91,
+"text": "In September 1982, Margaret Thatcher flew to Beijing."
+},
+{
+"i": 398,
+"ch": 13,
+"par": 122,
+"w0": 4752,
+"start": 1811.154,
+"end": 1814.953,
+"text": "She had just won a war over the Falkland Islands, and she arrived confident."
+},
+{
+"i": 399,
+"ch": 13,
+"par": 123,
+"w0": 4766,
+"start": 1815.79,
+"end": 1818.11,
+"text": "Her argument was that the treaties were valid."
+},
+{
+"i": 400,
+"ch": 13,
+"par": 123,
+"w0": 4774,
+"start": 1818.734,
+"end": 1821.293,
+"text": "The island and Kowloon were British by law."
+},
+{
+"i": 401,
+"ch": 13,
+"par": 123,
+"w0": 4782,
+"start": 1821.934,
+"end": 1827.934,
+"text": "Maybe Britain could even keep running the whole territory after 1997, with China's flag over it."
+},
+{
+"i": 402,
+"ch": 13,
+"par": 124,
+"w0": 4798,
+"start": 1828.48,
+"end": 1830.64,
+"text": "Deng Xiaoping wasn't having it."
+},
+{
+"i": 403,
+"ch": 13,
+"par": 124,
+"w0": 4803,
+"start": 1831.114,
+"end": 1833.994,
+"text": "China had never accepted the unequal treaties."
+},
+{
+"i": 404,
+"ch": 13,
+"par": 124,
+"w0": 4810,
+"start": 1834.624,
+"end": 1840.864,
+"text": "And, as Thatcher later recalled, he told her China could walk in and take the whole of Hong Kong in an afternoon."
+},
+{
+"i": 405,
+"ch": 13,
+"par": 125,
+"w0": 4832,
+"start": 1841.81,
+"end": 1847.85,
+"text": "As she walked out of the Great Hall of the People after the meeting, Thatcher slipped and fell to her knees on the steps."
+},
+{
+"i": 406,
+"ch": 13,
+"par": 125,
+"w0": 4856,
+"start": 1848.274,
+"end": 1852.073,
+"text": "Television cameras caught it, and it was shown again and again in Hong Kong."
+},
+{
+"i": 407,
+"ch": 13,
+"par": 125,
+"w0": 4870,
+"start": 1852.754,
+"end": 1854.514,
+"text": "Plenty of people there took it as a sign."
+},
+{
+"i": 408,
+"ch": 13,
+"par": 126,
+"w0": 4879,
+"start": 1855.064,
+"end": 1857.264,
+"text": "But in the end, the treaty rights didn't matter."
+},
+{
+"i": 409,
+"ch": 13,
+"par": 126,
+"w0": 4888,
+"start": 1857.813,
+"end": 1863.893,
+"text": "Here's why. The part Britain owned forever, the island and the tip of Kowloon, couldn't survive alone."
+},
+{
+"i": 410,
+"ch": 13,
+"par": 126,
+"w0": 4905,
+"start": 1864.603,
+"end": 1866.523,
+"text": "Its water came across the border."
+},
+{
+"i": 411,
+"ch": 13,
+"par": 126,
+"w0": 4911,
+"start": 1866.723,
+"end": 1872.443,
+"text": "Its factories, its new towns, its airport and most of its land were in the leased territory."
+},
+{
+"i": 412,
+"ch": 13,
+"par": 126,
+"w0": 4928,
+"start": 1872.903,
+"end": 1877.023,
+"text": "A tiny British island, cut off from everything around it, made no sense."
+},
+{
+"i": 413,
+"ch": 13,
+"par": 126,
+"w0": 4941,
+"start": 1877.603,
+"end": 1880.082,
+"text": "The lease on the ninety per cent decided the fate of the ten."
+},
+{
+"i": 414,
+"ch": 13,
+"par": 127,
+"w0": 4954,
+"start": 1880.959,
+"end": 1882.839,
+"text": "So the negotiators worked out a bargain."
+},
+{
+"i": 415,
+"ch": 13,
+"par": 127,
+"w0": 4961,
+"start": 1883.223,
+"end": 1890.863,
+"text": "On the nineteenth of December, 1984, Thatcher and the Chinese premier, Zhao Ziyang, signed the Sino-British Joint Declaration."
+},
+{
+"i": 416,
+"ch": 13,
+"par": 128,
+"w0": 4979,
+"start": 1891.809,
+"end": 1895.969,
+"text": "The whole of Hong Kong would return to China on the first of July, 1997."
+},
+{
+"i": 417,
+"ch": 13,
+"par": 128,
+"w0": 4994,
+"start": 1896.603,
+"end": 1902.003,
+"text": "But under Deng's formula, \"one country, two systems\", it would become a Special Administrative Region."
+},
+{
+"i": 418,
+"ch": 13,
+"par": 128,
+"w0": 5009,
+"start": 1902.713,
+"end": 1908.473,
+"text": "It would keep its own laws, its own courts, its own currency and its capitalist way of life."
+},
+{
+"i": 419,
+"ch": 13,
+"par": 128,
+"w0": 5027,
+"start": 1908.713,
+"end": 1916.792,
+"text": "Hong Kong's later constitution, the Basic Law, set it out plainly: the previous system and way of life would remain unchanged for fifty years."
+},
+{
+"i": 420,
+"ch": 13,
+"par": 129,
+"w0": 5051,
+"start": 1917.429,
+"end": 1919.868,
+"text": "Fifty years. Until 2047."
+},
+{
+"i": 421,
+"ch": 13,
+"par": 130,
+"w0": 5055,
+"start": 1920.633,
+"end": 1922.873,
+"text": "Many people in Hong Kong had mixed feelings."
+},
+{
+"i": 422,
+"ch": 13,
+"par": 130,
+"w0": 5063,
+"start": 1923.447,
+"end": 1925.606,
+"text": "Some were proud that a piece of China would return."
+},
+{
+"i": 423,
+"ch": 13,
+"par": 130,
+"w0": 5073,
+"start": 1926.047,
+"end": 1927.607,
+"text": "Others feared what that would mean."
+},
+{
+"i": 424,
+"ch": 13,
+"par": 131,
+"w0": 5079,
+"start": 1928.583,
+"end": 1934.663,
+"text": "Then came 1989. In Beijing, students filled Tiananmen Square calling for reform."
+},
+{
+"i": 425,
+"ch": 13,
+"par": 131,
+"w0": 5091,
+"start": 1935.227,
+"end": 1938.427,
+"text": "In Hong Kong, hundreds of thousands marched in support."
+},
+{
+"i": 426,
+"ch": 13,
+"par": 131,
+"w0": 5100,
+"start": 1939.046,
+"end": 1944.833,
+"text": "On the fourth of June, the army cleared the square, and many hundreds, perhaps thousands, were killed."
+},
+{
+"i": 427,
+"ch": 13,
+"par": 131,
+"w0": 5117,
+"start": 1945.108,
+"end": 1949.108,
+"text": "The exact toll is still disputed, because the records have never been opened."
+},
+{
+"i": 428,
+"ch": 13,
+"par": 132,
+"w0": 5130,
+"start": 1950.094,
+"end": 1952.414,
+"text": "In Hong Kong, fear spread fast."
+},
+{
+"i": 429,
+"ch": 13,
+"par": 132,
+"w0": 5136,
+"start": 1952.998,
+"end": 1959.318,
+"text": "Tens of thousands of families a year began emigrating, to Canada, Australia, Britain and the United States."
+},
+{
+"i": 430,
+"ch": 13,
+"par": 132,
+"w0": 5153,
+"start": 1959.988,
+"end": 1963.788,
+"text": "By one count, about sixty thousand left in 1990 alone."
+},
+{
+"i": 431,
+"ch": 13,
+"par": 133,
+"w0": 5163,
+"start": 1964.514,
+"end": 1971.564,
+"text": "The last governor, Chris Patten, arrived in 1992 and pushed for more democratic elections before the handover."
+},
+{
+"i": 432,
+"ch": 13,
+"par": 133,
+"w0": 5180,
+"start": 1972.058,
+"end": 1979.378,
+"text": "Beijing was furious. It called him names that we can't really repeat, and promised to undo his changes the moment it took over."
+},
+{
+"i": 433,
+"ch": 13,
+"par": 133,
+"w0": 5203,
+"start": 1979.818,
+"end": 1980.378,
+"text": "It did."
+},
+{
+"i": 434,
+"ch": 13,
+"par": 134,
+"w0": 5205,
+"start": 1981.314,
+"end": 1982.714,
+"text": "And the clock kept ticking."
+},
+{
+"i": 435,
+"ch": 14,
+"par": 135,
+"w0": 5210,
+"start": 1983.284,
+"end": 1985.603,
+"text": "The thirtieth of June, 1997."
+},
+{
+"i": 436,
+"ch": 14,
+"par": 135,
+"w0": 5215,
+"start": 1986.218,
+"end": 1987.538,
+"text": "It rained all day."
+},
+{
+"i": 437,
+"ch": 14,
+"par": 136,
+"w0": 5219,
+"start": 1988.088,
+"end": 1991.608,
+"text": "In the afternoon, Chris Patten left Government House for the last time."
+},
+{
+"i": 438,
+"ch": 14,
+"par": 136,
+"w0": 5231,
+"start": 1992.227,
+"end": 1997.667,
+"text": "The British flag came down, the band played, and he wept openly as his car drove away."
+},
+{
+"i": 439,
+"ch": 14,
+"par": 137,
+"w0": 5248,
+"start": 1998.303,
+"end": 2005.263,
+"text": "That evening, on the waterfront at Tamar, Prince Charles read a farewell message on behalf of the Queen, in the downpour."
+},
+{
+"i": 440,
+"ch": 14,
+"par": 137,
+"w0": 5269,
+"start": 2005.548,
+"end": 2010.714,
+"text": "Then the ceremony moved indoors, to the new Convention Centre, built on, yes, reclaimed land."
+},
+{
+"i": 441,
+"ch": 14,
+"par": 138,
+"w0": 5284,
+"start": 2011.697,
+"end": 2015.857,
+"text": "China's president, Jiang Zemin, and its premier, Li Peng, were there."
+},
+{
+"i": 442,
+"ch": 14,
+"par": 138,
+"w0": 5295,
+"start": 2016.451,
+"end": 2019.01,
+"text": "So was Britain's new prime minister, Tony Blair."
+},
+{
+"i": 443,
+"ch": 14,
+"par": 138,
+"w0": 5303,
+"start": 2019.571,
+"end": 2023.17,
+"text": "Rows of soldiers, guests and cameras from all over the world."
+},
+{
+"i": 444,
+"ch": 14,
+"par": 139,
+"w0": 5314,
+"start": 2023.717,
+"end": 2026.237,
+"text": "Just before midnight, the British flag was lowered."
+},
+{
+"i": 445,
+"ch": 14,
+"par": 139,
+"w0": 5322,
+"start": 2026.771,
+"end": 2034.251,
+"text": "Then, at exactly midnight, the flag of China and the new flag of Hong Kong, a white bauhinia flower on red, went up."
+},
+{
+"i": 446,
+"ch": 14,
+"par": 140,
+"w0": 5345,
+"start": 2035.047,
+"end": 2039.207,
+"text": "A hundred and fifty-six years after the flag went up at Possession Point, it came down."
+},
+{
+"i": 447,
+"ch": 14,
+"par": 141,
+"w0": 5361,
+"start": 2040.107,
+"end": 2045.587,
+"text": "Soon after, the royal yacht Britannia slipped out of the harbour with Prince Charles and Patten on board."
+},
+{
+"i": 448,
+"ch": 14,
+"par": 141,
+"w0": 5379,
+"start": 2045.761,
+"end": 2051.561,
+"text": "And in the early hours of the morning, Chinese troops rolled across the border, in the rain, to take up their posts."
+},
+{
+"i": 449,
+"ch": 14,
+"par": 142,
+"w0": 5401,
+"start": 2052.417,
+"end": 2054.656,
+"text": "For many in China, it was a night of joy."
+},
+{
+"i": 450,
+"ch": 14,
+"par": 142,
+"w0": 5411,
+"start": 2055.261,
+"end": 2060.621,
+"text": "The end of the Century of Humiliation, the first wound of the Opium Wars finally healed."
+},
+{
+"i": 451,
+"ch": 14,
+"par": 142,
+"w0": 5427,
+"start": 2061.291,
+"end": 2064.091,
+"text": "For many in Britain, it was the end of an empire."
+},
+{
+"i": 452,
+"ch": 14,
+"par": 142,
+"w0": 5438,
+"start": 2064.361,
+"end": 2067.521,
+"text": "For many in Hong Kong, it was something harder to name."
+},
+{
+"i": 453,
+"ch": 14,
+"par": 142,
+"w0": 5449,
+"start": 2068.051,
+"end": 2074.491,
+"text": "Six and a half million people had been handed from one government to another, and the deal had been made without a vote from any of them."
+},
+{
+"i": 454,
+"ch": 14,
+"par": 143,
+"w0": 5476,
+"start": 2075.197,
+"end": 2077.756,
+"text": "Fifty years unchanged, the promise said."
+},
+{
+"i": 455,
+"ch": 14,
+"par": 143,
+"w0": 5482,
+"start": 2078.459,
+"end": 2079.274,
+"text": "So what happened?"
+},
+{
+"i": 456,
+"ch": 15,
+"par": 144,
+"w0": 5485,
+"start": 2079.875,
+"end": 2082.035,
+"text": "The first years went mostly as promised."
+},
+{
+"i": 457,
+"ch": 15,
+"par": 144,
+"w0": 5492,
+"start": 2082.799,
+"end": 2086.639,
+"text": "Hong Kong kept its courts, its currency and its free press."
+},
+{
+"i": 458,
+"ch": 15,
+"par": 144,
+"w0": 5503,
+"start": 2087.309,
+"end": 2088.469,
+"text": "Then the questions began."
+},
+{
+"i": 459,
+"ch": 15,
+"par": 145,
+"w0": 5507,
+"start": 2089.175,
+"end": 2093.715,
+"text": "In 2003, the government proposed a national security law."
+},
+{
+"i": 460,
+"ch": 15,
+"par": 145,
+"w0": 5516,
+"start": 2094.089,
+"end": 2098.809,
+"text": "On the first of July, around half a million people marched against it, by the organisers' count."
+},
+{
+"i": 461,
+"ch": 15,
+"par": 145,
+"w0": 5533,
+"start": 2099.289,
+"end": 2101.448,
+"text": "The police said three hundred and fifty thousand."
+},
+{
+"i": 462,
+"ch": 15,
+"par": 145,
+"w0": 5541,
+"start": 2101.979,
+"end": 2102.859,
+"text": "The law was shelved."
+},
+{
+"i": 463,
+"ch": 15,
+"par": 146,
+"w0": 5545,
+"start": 2103.409,
+"end": 2109.629,
+"text": "In 2014, protesters occupied main roads for weeks, demanding fully free elections."
+},
+{
+"i": 464,
+"ch": 15,
+"par": 146,
+"w0": 5557,
+"start": 2110.188,
+"end": 2114.748,
+"text": "They held up umbrellas against police pepper spray, and the movement took its name from them."
+},
+{
+"i": 465,
+"ch": 15,
+"par": 146,
+"w0": 5573,
+"start": 2115.228,
+"end": 2116.868,
+"text": "They didn't get what they asked for."
+},
+{
+"i": 466,
+"ch": 15,
+"par": 147,
+"w0": 5580,
+"start": 2117.294,
+"end": 2127.393,
+"text": "In 2019, a bill that would have allowed extraditions to mainland China brought the biggest protests in Hong Kong's history, by the organisers' counts, more than a million people."
+},
+{
+"i": 467,
+"ch": 15,
+"par": 147,
+"w0": 5609,
+"start": 2127.888,
+"end": 2131.888,
+"text": "The bill was withdrawn, but the protests turned into months of clashes."
+},
+{
+"i": 468,
+"ch": 15,
+"par": 148,
+"w0": 5621,
+"start": 2132.664,
+"end": 2138.264,
+"text": "Then, on the thirtieth of June, 2020, Beijing passed a national security law for Hong Kong."
+},
+{
+"i": 469,
+"ch": 15,
+"par": 148,
+"w0": 5637,
+"start": 2138.888,
+"end": 2145.128,
+"text": "Its supporters, in Beijing and in Hong Kong, say it restored order and stability after a year of violence."
+},
+{
+"i": 470,
+"ch": 15,
+"par": 148,
+"w0": 5656,
+"start": 2145.558,
+"end": 2152.648,
+"text": "Its critics, including Britain and many Western governments, say it ended the freedoms that were promised until 2047."
+},
+{
+"i": 471,
+"ch": 15,
+"par": 148,
+"w0": 5674,
+"start": 2153.458,
+"end": 2157.378,
+"text": "Many opposition figures were arrested, and some newspapers closed."
+},
+{
+"i": 472,
+"ch": 15,
+"par": 148,
+"w0": 5683,
+"start": 2157.958,
+"end": 2162.758,
+"text": "Tens of thousands of people left, many for Britain, which opened a new visa route for them."
+},
+{
+"i": 473,
+"ch": 15,
+"par": 149,
+"w0": 5700,
+"start": 2163.524,
+"end": 2165.764,
+"text": "As of recording, that's where things stand."
+},
+{
+"i": 474,
+"ch": 15,
+"par": 149,
+"w0": 5707,
+"start": 2166.078,
+"end": 2167.998,
+"text": "Seven and a half million people."
+},
+{
+"i": 475,
+"ch": 15,
+"par": 149,
+"w0": 5713,
+"start": 2168.618,
+"end": 2172.818,
+"text": "And a date, 2047, that still hangs over the city's future."
+},
+{
+"i": 476,
+"ch": 15,
+"par": 150,
+"w0": 5724,
+"start": 2173.574,
+"end": 2175.854,
+"text": "So let's go back to the question we started with."
+},
+{
+"i": 477,
+"ch": 15,
+"par": 150,
+"w0": 5734,
+"start": 2176.308,
+"end": 2178.548,
+"text": "Britain was given Hong Kong Island forever."
+},
+{
+"i": 478,
+"ch": 15,
+"par": 150,
+"w0": 5741,
+"start": 2178.777,
+"end": 2180.291,
+"text": "Why did it have to give it back?"
+},
+{
+"i": 479,
+"ch": 15,
+"par": 151,
+"w0": 5749,
+"start": 2181.074,
+"end": 2184.113,
+"text": "Because forever was only ever a small part of the deal."
+},
+{
+"i": 480,
+"ch": 15,
+"par": 151,
+"w0": 5760,
+"start": 2184.718,
+"end": 2187.877,
+"text": "The island and Kowloon were a harbour with a city around it."
+},
+{
+"i": 481,
+"ch": 15,
+"par": 151,
+"w0": 5772,
+"start": 2188.528,
+"end": 2194.808,
+"text": "The land, the water, the people and the growth came from the leased land, and from China behind it."
+},
+{
+"i": 482,
+"ch": 15,
+"par": 151,
+"w0": 5791,
+"start": 2195.228,
+"end": 2198.908,
+"text": "When the lease's clock ran out, the forever part couldn't stand alone."
+},
+{
+"i": 483,
+"ch": 15,
+"par": 151,
+"w0": 5803,
+"start": 2199.518,
+"end": 2203.398,
+"text": "And China had never accepted that any of it was Britain's to begin with."
+},
+{
+"i": 484,
+"ch": 15,
+"par": 152,
+"w0": 5817,
+"start": 2204.104,
+"end": 2207.52,
+"text": "And how did a barren rock become one of the great cities of the world?"
+},
+{
+"i": 485,
+"ch": 15,
+"par": 152,
+"w0": 5832,
+"start": 2208.144,
+"end": 2209.584,
+"text": "Not by staying the same."
+},
+{
+"i": 486,
+"ch": 15,
+"par": 152,
+"w0": 5837,
+"start": 2209.904,
+"end": 2211.704,
+"text": "By taking in whoever arrived."
+},
+{
+"i": 487,
+"ch": 15,
+"par": 152,
+"w0": 5842,
+"start": 2212.334,
+"end": 2218.054,
+"text": "Fishermen, merchants, pirates turned officers, refugees from every war next door."
+},
+{
+"i": 488,
+"ch": 15,
+"par": 152,
+"w0": 5853,
+"start": 2218.654,
+"end": 2222.574,
+"text": "And by building, upwards on the slopes and outwards into the sea."
+},
+{
+"i": 489,
+"ch": 15,
+"par": 153,
+"w0": 5865,
+"start": 2223.126,
+"end": 2226.212,
+"text": "Back at Possession Street, there's still no sea in sight."
+},
+{
+"i": 490,
+"ch": 15,
+"par": 153,
+"w0": 5875,
+"start": 2226.815,
+"end": 2233.587,
+"text": "The shore that the sailors landed on in 1841 lies under roads and towers now."
+},
+{
+"i": 491,
+"ch": 15,
+"par": 153,
+"w0": 5890,
+"start": 2234.059,
+"end": 2237.798,
+"text": "Hong Kong built over it, the way it built over everything."
+},
+{
+"i": 492,
+"ch": 15,
+"par": 154,
+"w0": 5901,
+"start": 2238.274,
+"end": 2241.968,
+"text": "Somewhere under those streets is the beach where it all began."
+},
+{
+"i": 493,
+"ch": 15,
+"par": 154,
+"w0": 5912,
+"start": 2242.63,
+"end": 2246.498,
+"text": "Which side of history it belongs to depends on who you ask."
+},
+{
+"i": 494,
+"ch": 15,
+"par": 154,
+"w0": 5924,
+"start": 2247.099,
+"end": 2249.143,
+"text": "In Hong Kong, it always has."
+},
+{
+"i": 495,
+"ch": 15,
+"par": 155,
+"w0": 5930,
+"start": 2250.054,
+"end": 2252.531,
+"text": "There is one more story buried in this one."
+},
+{
+"i": 496,
+"ch": 15,
+"par": 155,
+"w0": 5939,
+"start": 2252.916,
+"end": 2265.328,
+"text": "In 1843, just as Hong Kong was being born, a young man in Guangdong who had failed the imperial exams read a Christian pamphlet, and decided he was the younger brother of Jesus."
+},
+{
+"i": 497,
+"ch": 15,
+"par": 155,
+"w0": 5972,
+"start": 2265.995,
+"end": 2270.125,
+"text": "What he did next would start one of the deadliest wars in human history."
+},
+{
+"i": 498,
+"ch": 15,
+"par": 155,
+"w0": 5986,
+"start": 2270.638,
+"end": 2271.724,
+"text": "That's the next story."
+}
+]

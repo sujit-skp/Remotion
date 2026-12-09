@@ -23,7 +23,11 @@ export type SetName = "village" | "hall" | "plain" | "river" | "study" | "kremli
   | "tomb"
   | "silkroad"
   | "rome"
-  | "changan";
+  | "changan"
+  // 09 Hong Kong
+  | "hkstreet"
+  | "hkshore"
+  | "hkhills";
 export type Tint = "day" | "dusk" | "night" | "winter" | "fire" | "grey";
 
 export interface Fig extends Partial<Omit<PersonProps, "x" | "y">> {
@@ -128,6 +132,12 @@ export type PropKind =
   | "treasureship"
   | "shipcompare"
   | "gunboat"
+  // 09 Hong Kong
+  | "unionflag"
+  | "pirjunk"
+  | "shacks"
+  | "standpipe"
+  | "flag2"
   | "furnace";
 export interface PropSpec {
   k: PropKind;
@@ -700,6 +710,143 @@ const Prop: React.FC<{ p: PropSpec; c: Ctx; tint: Tint }> = ({ p, c, tint }) => 
           <circle cx={168} cy={-60} r={10} fill="#fff3b0" />
         </g>,
       );
+    case "unionflag": { // 09 Hong Kong: the Union flag (1801 design) rising up a pole and waving; a/b = rise start/end
+      // (shot fractions; default already up)
+      const a = p.a ?? -1;
+      const b = p.b ?? 0;
+      const k = Math.min(1, Math.max(0, (c.t - a) / (b - a)));
+      const e = k * k * (3 - 2 * k);
+      const top = -560;
+      const y = -330 + (top - -330) * e;
+      const wv = Math.sin(c.sec * 2.4) * 3;
+      return T(
+        <g {...st}>
+          <line x1={0} y1={0} x2={0} y2={top - 20} strokeWidth={7} />
+          <circle cx={0} cy={top - 24} r={8} fill={P.gold} strokeWidth={2.5} />
+          <defs>
+            <clipPath id="unionflag-clip">
+              <rect x={0} y={0} width={240} height={120} />
+            </clipPath>
+          </defs>
+          <g transform={`translate(4 ${y}) skewY(${wv})`}>
+            <g clipPath="url(#unionflag-clip)" strokeLinecap="butt">
+            <rect x={0} y={0} width={240} height={120} fill="#1f3a8a" stroke="none" />
+            <path d="M 0 0 L 240 120 M 240 0 L 0 120" stroke="#ffffff" strokeWidth={24} />
+            <path d="M 0 0 L 240 120 M 240 0 L 0 120" stroke="#c8282e" strokeWidth={8} />
+            <path d="M 120 0 L 120 120 M 0 60 L 240 60" stroke="#ffffff" strokeWidth={40} />
+            <path d="M 120 0 L 120 120 M 0 60 L 240 60" stroke="#c8282e" strokeWidth={24} />
+            </g>
+            <rect x={0} y={0} width={240} height={120} fill="none" strokeWidth={3} />
+          </g>
+        </g>,
+      );
+    }
+    case "pirjunk": { // 09 Hong Kong: a south-China pirate junk — high stern, three battened sails (c = sail colour,
+      // default dark red), a small fleet flag (red), gently rocking
+      const sail = p.c ?? "#9a2a22";
+      const rock = Math.sin(c.sec * 1.1 + p.x * 0.01) * 2;
+      return T(
+        <g {...st} transform={`rotate(${rock})`}>
+          <path d="M -220 0 Q -120 40 0 42 Q 140 40 230 -10 L 250 -60 L 170 -30 L -180 -30 L -240 -70 Z" fill="#6a4a2e" />
+          <rect x={-200} y={-20} width={400} height={10} fill="#3a2a1a" stroke="none" />
+          {[[-120, 230, 0.8], [20, 300, 1], [150, 220, 0.75]].map(([mx, h, k], i) => (
+            <g key={i}>
+              <line x1={mx} y1={-30} x2={mx} y2={-30 - h} strokeWidth={6} />
+              <path d={`M ${mx} ${-40 - h} L ${mx + 110 * k} ${-60 - h * 0.85} L ${mx + 120 * k} ${-45} L ${mx} ${-45} Z`} fill={sail} strokeWidth={3} />
+              {[0.2, 0.4, 0.6, 0.8].map((f) => (
+                <line key={f} x1={mx} y1={-45 - h * f} x2={mx + 118 * k} y2={-45 - h * f - 8 * k} strokeWidth={2} stroke="#2a1d12" />
+              ))}
+            </g>
+          ))}
+          <path d={`M 20 -330 L 80 ${-318 + 4 * Math.sin(c.sec * 3)} L 20 -300 Z`} fill="#dc3b33" strokeWidth={2.5} />
+          <circle cx={-170} cy={-10} r={9} fill="#f2ead2" strokeWidth={2} />
+        </g>,
+      );
+    }
+    case "shacks": { // 09 Hong Kong: a cluster of 1950s squatter shacks — wood, tin and canvas, stepping up a slope
+      // (c = "fire": flames in the windows and on the roofs)
+      const burn = p.c === "fire";
+      const huts: [number, number, number, string][] = [
+        [-260, 0, 1, "#8a6a44"], [-120, -20, 0.9, "#9aa0a6"], [10, 0, 1.05, "#7a5a3a"], [150, -30, 0.95, "#a9a28e"],
+        [280, -5, 1, "#8f969c"], [-200, -110, 0.8, "#9a7a54"], [-60, -130, 0.85, "#8f969c"], [80, -140, 0.8, "#7a5a3a"],
+        [220, -125, 0.85, "#a9a28e"], [-120, -220, 0.7, "#8a6a44"], [20, -235, 0.72, "#9aa0a6"], [160, -230, 0.7, "#8a6a44"],
+      ];
+      return T(
+        <g {...st}>
+          {huts.map(([hx, hy, k, col], i) => (
+            <g key={i} transform={`translate(${hx} ${hy}) scale(${k})`}>
+              <rect x={-55} y={-60} width={110} height={60} fill={col} strokeWidth={3} />
+              <path d={i % 3 === 1 ? "M -64 -58 L 64 -70 L 64 -58 L -64 -46 Z" : "M -66 -58 L 0 -92 L 66 -58 Z"} fill={i % 2 ? "#5d6470" : "#c9b48a"} strokeWidth={3} />
+              <rect x={-14} y={-38} width={28} height={38} fill="#3a2a1a" strokeWidth={2} />
+              {burn && (
+                <path d={`M -40 -60 Q -30 ${-110 - 8 * Math.sin(c.sec * 7 + i)} -18 -70 Q -6 ${-125 - 10 * Math.sin(c.sec * 6 + i)} 10 -66 Q 22 ${-105 - 8 * Math.sin(c.sec * 8 + i)} 40 -60 Z`}
+                  fill={i % 2 ? "#f7a04a" : "#dc3b33"} stroke="#f7bd2f" strokeWidth={2} />
+              )}
+            </g>
+          ))}
+        </g>,
+      );
+    }
+    case "standpipe": { // 09 Hong Kong, 1963: a street standpipe — a grey pipe with a brass tap, dripping into a bucket,
+      // a row of waiting buckets beside it
+      const drop = (c.sec * 1.6) % 1;
+      return T(
+        <g {...st}>
+          <rect x={-14} y={-170} width={28} height={170} fill="#8f969c" />
+          <path d="M -14 -150 L 60 -150 L 60 -120 L 46 -120 L 46 -136 L -14 -136 Z" fill="#8f969c" />
+          <rect x={40} y={-170} width={26} height={14} rx={4} fill={P.gold} />
+          <circle cx={53} cy={-112 + drop * 60} r={5} fill="#6fb0e0" stroke="none" opacity={1 - drop * 0.6} />
+          {[[53, 0, "#2552c4"], [130, 0, "#dc3b33"], [205, 0, "#f7bd2f"], [280, 0, "#3f8f5a"]].map(([bx, by, col], i) => (
+            <g key={i} transform={`translate(${bx} ${by})`}>
+              <path d="M -26 -52 L 26 -52 L 20 0 L -20 0 Z" fill={col as string} strokeWidth={3} />
+              <path d="M -24 -52 Q 0 -86 24 -52" fill="none" strokeWidth={3} />
+            </g>
+          ))}
+        </g>,
+      );
+    }
+    case "flag2": { // 09 Hong Kong: a flag on a pole that rises (a/b = rise start/end, shot fractions); c = "prc" (red, five
+      // yellow stars) or "hk" (red, a white five-petal bauhinia with small red stars)
+      const a = p.a ?? -1;
+      const b = p.b ?? 0;
+      const k = Math.min(1, Math.max(0, (c.t - a) / (b - a)));
+      const e = k * k * (3 - 2 * k);
+      const top = -560;
+      const y = -330 + (top - -330) * e;
+      const wv = Math.sin(c.sec * 2.4 + p.x) * 3;
+      const star = (cx: number, cy: number, r: number, fill: string, key: number) => (
+        <path key={key} fill={fill} stroke="none"
+          d={Array.from({ length: 10 }, (_, i) => {
+            const ang = -Math.PI / 2 + (i * Math.PI) / 5;
+            const rr = i % 2 ? r * 0.42 : r;
+            return `${i ? "L" : "M"} ${cx + rr * Math.cos(ang)} ${cy + rr * Math.sin(ang)}`;
+          }).join(" ") + " Z"} />
+      );
+      return T(
+        <g {...st}>
+          <line x1={0} y1={0} x2={0} y2={top - 20} strokeWidth={7} />
+          <circle cx={0} cy={top - 24} r={8} fill={P.gold} strokeWidth={2.5} />
+          <g transform={`translate(4 ${y}) skewY(${wv})`}>
+            <rect x={0} y={0} width={240} height={160} fill="#de2910" strokeWidth={3} />
+            {p.c === "hk" ? (
+              <g transform="translate(120 80)">
+                {[0, 1, 2, 3, 4].map((i) => (
+                  <g key={i} transform={`rotate(${i * 72})`}>
+                    <path d="M 0 0 C -30 -20 -24 -58 0 -62 C 10 -50 14 -30 0 0 Z" fill="#ffffff" stroke="none" />
+                    {star(-6, -36, 5, "#de2910", i)}
+                  </g>
+                ))}
+              </g>
+            ) : (
+              <>
+                {star(40, 42, 24, "#ffde00", 0)}
+                {[[80, 18], [94, 36], [94, 60], [80, 78]].map(([sx, sy], i) => star(sx, sy, 8, "#ffde00", i + 1))}
+              </>
+            )}
+          </g>
+        </g>,
+      );
+    }
     case "flagUS": // the Stars and Stripes on a pole (simplified: stripes + a canton of stars), waving
       return T(
         <g {...st}>
@@ -2741,6 +2888,148 @@ const SetBack: React.FC<{ spec: SceneSpec; tint: Tint; c: Ctx }> = ({ spec, tint
           ))}
         </>
       );
+    case "hkstreet": { // 09 Hong Kong: Possession Street today — a steep street climbing away between towers, shop
+      // signboards, a red taxi; no water anywhere in sight
+      const night = tint === "night";
+      const tower = (x: number, w: number, top: number, col: string, k: number) => (
+        <g key={k}>
+          <rect x={x} y={top} width={w} height={1100 - top} fill={col} />
+          {Array.from({ length: Math.floor((1000 - top) / 46) }, (_, r) =>
+            Array.from({ length: Math.max(1, Math.floor((w - 20) / 38)) }, (_, q) => (
+              <rect key={`${r}-${q}`} x={x + 14 + q * 38} y={top + 18 + r * 46} width={22} height={26}
+                fill={night ? ((r * 7 + q * 3 + k) % 5 ? "#f6d77a" : "#3a4660") : "#cfe3f2"} stroke="none" opacity={0.95} />
+            )),
+          )}
+        </g>
+      );
+      const signs = [[350, 560, "#dc3b33"], [470, 640, "#f7bd2f"], [1440, 600, "#2552c4"], [1560, 520, "#dc3b33"], [1330, 700, "#f7bd2f"]];
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <g {...st} strokeWidth={3}>
+            {tower(-200, 260, 80, "#c9c2b6", 1)}
+            {tower(60, 300, 200, "#e6ddd0", 2)}
+            {tower(1560, 300, 140, "#d7d0c4", 3)}
+            {tower(1860, 280, 40, "#bfb8ac", 4)}
+            {tower(700, 200, 300, "#ece6da", 5)}
+            {tower(1020, 220, 250, "#d9d2c6", 6)}
+            <path d="M 360 1100 L 860 610 L 1060 610 L 1560 1100 Z" fill={night ? "#4a4a52" : "#8c8a86"} />
+            <path d="M 940 1100 L 955 620 L 965 620 L 980 1100 Z" fill="#f4f1e8" stroke="none" />
+            <path d="M 360 1100 L 860 610 L 760 610 L 160 1100 Z" fill={night ? "#6a6560" : "#bdb3a4"} />
+            <path d="M 1560 1100 L 1060 610 L 1160 610 L 1760 1100 Z" fill={night ? "#6a6560" : "#bdb3a4"} />
+            {signs.map(([x, y, col], i) => (
+              <g key={i}>
+                <rect x={(x as number) - 34} y={y as number} width={68} height={190} rx={6} fill={col as string} />
+                {[0, 1, 2].map((k) => (
+                  <rect key={k} x={(x as number) - 18} y={(y as number) + 24 + k * 56} width={36} height={36} rx={4} fill="#fff7e0" stroke="none" opacity={0.9} />
+                ))}
+              </g>
+            ))}
+            <g transform="translate(1180 1000)">
+              <rect x={-120} y={-70} width={240} height={60} rx={14} fill="#dc3b33" />
+              <path d="M -80 -70 L -56 -112 L 56 -112 L 80 -70 Z" fill="#dc3b33" />
+              <path d="M -50 -104 L -34 -76 L 34 -76 L 50 -104 Z" fill="#cfe3f2" />
+              <circle cx={-70} cy={-8} r={24} fill="#2a2a2a" />
+              <circle cx={70} cy={-8} r={24} fill="#2a2a2a" />
+            </g>
+          </g>
+        </>
+      );
+    }
+    case "hkshore": { // 09 Hong Kong: the island's north shore, January 1841 — steep green hills to the Peak, a sandy
+      // beach with rocks, stilt huts and sampans; British warships at anchor (bare = no ships: the shore before 1841)
+      const sea = tint === "night" ? "#1f3f66" : tint === "dusk" ? "#4f7fae" : tint === "winter" ? "#4f86b8" : "#3f8fd0";
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <g {...st} strokeWidth={3.5}>
+            <path d="M -200 560 Q 100 260 380 330 Q 560 200 760 180 Q 980 170 1120 300 Q 1300 230 1500 330 Q 1800 300 2120 470 L 2120 620 L -200 620 Z" fill="#4f7f45" />
+            <path d="M -200 600 Q 200 420 520 470 Q 800 400 1100 470 Q 1500 420 2120 560 L 2120 640 L -200 640 Z" fill="#6f9a52" />
+            <path d="M 700 230 L 740 280 M 1180 330 L 1230 380 M 360 360 L 400 410" stroke="#3e6a37" strokeWidth={5} />
+          </g>
+          <rect x={-200} y={620} width={2320} height={260} fill={sea} />
+          {Array.from({ length: 18 }, (_, i) => (
+            <path key={i} d={`M ${-100 + ((i * 149 + c.sec * 16) % 2200)} ${650 + (i % 6) * 36} q 22 -8 44 0`} stroke="#bfe0f7" strokeWidth={4} fill="none" />
+          ))}
+          <g {...st}>
+            {!spec.bare &&
+              [[1250, 690, 1], [1650, 660, 0.8], [520, 650, 0.6]].map(([x, y, k], i) => (
+                <g key={i} transform={`translate(${x} ${y + 2 * Math.sin(c.sec * 0.9 + i)}) scale(${k})`}>
+                  <path d="M -170 0 L 170 0 L 140 46 L -150 46 Z" fill="#2f2a26" />
+                  <rect x={-150} y={8} width={290} height={10} fill="#f2e6c8" stroke="none" />
+                  {[-80, 10, 100].map((mx) => (
+                    <g key={mx}>
+                      <line x1={mx} y1={0} x2={mx} y2={-230} strokeWidth={5} />
+                      <path d={`M ${mx - 56} -200 Q ${mx} -186 ${mx + 56} -200 L ${mx + 50} -130 Q ${mx} -120 ${mx - 50} -130 Z`} fill="#f4efe2" strokeWidth={2.5} />
+                      <path d={`M ${mx - 46} -116 Q ${mx} -104 ${mx + 46} -116 L ${mx + 42} -52 Q ${mx} -44 ${mx - 42} -52 Z`} fill="#f4efe2" strokeWidth={2.5} />
+                    </g>
+                  ))}
+                  <path d="M 100 -230 L 136 -222 L 100 -214 Z" fill="#dc3b33" strokeWidth={2} />
+                </g>
+              ))}
+            {[[300, 770, 1], [880, 800, -1]].map(([x, y, f], i) => (
+              <g key={i} transform={`translate(${x} ${y + 3 * Math.sin(c.sec * 1.3 + i)}) scale(${f} 1)`}>
+                <path d="M -90 0 Q 0 26 90 0 L 70 -16 L -70 -16 Z" fill="#8a6a44" />
+                <path d="M -50 -16 Q -20 -60 30 -60 Q 60 -40 60 -16 Z" fill="#c9a86a" strokeWidth={2.5} />
+              </g>
+            ))}
+            {[[-40, 760], [130, 750]].map(([hx, hy], i) => (
+              <g key={i} transform={`translate(${hx} ${hy})`}>
+                {[-50, -10, 30, 60].map((px) => (
+                  <line key={px} x1={px} y1={0} x2={px} y2={110} strokeWidth={5} />
+                ))}
+                <rect x={-70} y={-70} width={150} height={70} fill="#b89a6a" />
+                <path d="M -86 -66 Q 5 -130 96 -66 Z" fill="#8a7050" />
+              </g>
+            ))}
+          </g>
+          <path d="M -200 880 Q 500 850 1100 868 Q 1600 880 2120 858 L 2120 1300 L -200 1300 Z" fill="#e8d6a4" {...st} strokeWidth={4} />
+          <path d={`M -200 ${880 + 3 * Math.sin(c.sec * 1.5)} Q 500 ${850 + 3 * Math.sin(c.sec * 1.5)} 1100 ${868 + 3 * Math.sin(c.sec * 1.5)} Q 1600 880 2120 858`} fill="none" stroke="#f4f7fb" strokeWidth={6} opacity={0.8} />
+          <g {...st}>
+            <ellipse cx={1820} cy={930} rx={130} ry={56} fill="#9a9488" />
+            <ellipse cx={1700} cy={950} rx={70} ry={34} fill="#aaa498" />
+          </g>
+        </>
+      );
+    }
+    case "hkhills": { // 09 Hong Kong: the hills of the New Territories before 1841 — steep green slopes cut into rice
+      // terraces, a few grey-tiled Hakka houses with whitewashed walls, a stream, pines (bare = no houses: emptied land)
+      const ground = tint === "night" ? "#3f5a3a" : tint === "fire" ? "#7a6a3a" : "#7fae5a";
+      return (
+        <>
+          <Clouds sec={c.sec} tint={tint} />
+          <g {...st} strokeWidth={3.5}>
+            <path d="M -200 520 Q 200 250 620 330 Q 900 200 1240 300 Q 1560 230 2120 420 L 2120 700 L -200 700 Z" fill="#4f7f45" />
+            {[0, 1, 2, 3, 4].map((k) => (
+              <path key={k} d={`M -200 ${600 + k * 70} Q 500 ${540 + k * 70} 960 ${575 + k * 70} Q 1500 ${610 + k * 70} 2120 ${560 + k * 70} L 2120 ${640 + k * 70} Q 1500 ${690 + k * 70} 960 ${655 + k * 70} Q 500 ${620 + k * 70} -200 ${680 + k * 70} Z`}
+                fill={k % 2 ? ground : "#9cc56a"} strokeWidth={2.5} />
+            ))}
+            {[0, 1, 2, 3].map((k) => (
+              <path key={k} d={`M -200 ${640 + k * 70} Q 500 ${580 + k * 70} 960 ${615 + k * 70} Q 1500 ${650 + k * 70} 2120 ${600 + k * 70}`} fill="none" stroke="#bfe0f7" strokeWidth={3} opacity={0.6} />
+            ))}
+            <path d="M 1500 300 Q 1460 500 1560 640 Q 1640 800 1600 1100" fill="none" stroke="#6fb0e0" strokeWidth={22} />
+            {[[160, 470, 0.7], [1800, 430, 0.75], [1040, 360, 0.55]].map(([x, y, k], i) => (
+              <Pine key={i} x={x} y={y} s={k} />
+            ))}
+            {!spec.bare &&
+              [[420, 560, 1], [700, 530, 0.85], [1280, 520, 0.9]].map(([hx, hy, k], i) => (
+                <g key={i} transform={`translate(${hx} ${hy}) scale(${k})`}>
+                  <rect x={-110} y={-80} width={220} height={80} fill="#f2ede2" />
+                  <path d="M -130 -76 L -90 -130 L 90 -130 L 130 -76 Z" fill="#5d6470" />
+                  {[-60, -20, 20, 60].map((lx) => (
+                    <line key={lx} x1={lx} y1={-128} x2={lx * 1.3} y2={-78} strokeWidth={2} />
+                  ))}
+                  <rect x={-20} y={-50} width={40} height={50} fill="#5a3b2b" />
+                  <rect x={-80} y={-60} width={30} height={24} fill="#3a2a1a" />
+                  <rect x={50} y={-60} width={30} height={24} fill="#3a2a1a" />
+                </g>
+              ))}
+          </g>
+          <rect x={-200} y={960} width={2320} height={200} fill="#c9b27a" />
+          <path d="M -200 960 Q 960 940 2120 965" fill="none" {...st} strokeWidth={4} />
+        </>
+      );
+    }
     case "edobay": { // Edo Bay, 1853: the open bay to the horizon, a rocky pine headland with a fishing hamlet and a fire-watch
       // tower on the left, a far hazy shore and a small Fuji, the beach across the front
       const sea = tint === "night" ? "#1f3f66" : tint === "dusk" ? "#4f7fae" : "#3f8fd0";

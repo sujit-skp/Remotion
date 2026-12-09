@@ -26,6 +26,10 @@ import { FILM_SECONDS as US_SECONDS } from "./stories/america/kit";
 import { JapanCheck, JapanFilm } from "./stories/japan/film";
 import { ChinaCheck, ChinaFilm } from "./stories/china/film";
 import { FILM_SECONDS as CN_SECONDS } from "./stories/china/kit";
+import { HongKongCheck, HongKongFilm } from "./stories/hongkong/film";
+import { FILM_SECONDS as HK_SECONDS } from "./stories/hongkong/kit";
+import { HkTh1, HkTh2, HkTh3, HkTh4 } from "./stories/hongkong/thumbs";
+import { HkPost1, HkPost2, HkPost3, HkPost4 } from "./stories/hongkong/community";
 import { FILM_SECONDS as JP_SECONDS } from "./stories/japan/kit";
 import { JpTh1, JpTh2, JpTh3, JpTh4 } from "./stories/japan/thumbs";
 import { JpPost1, JpPost2, JpPost3, JpPost4 } from "./stories/japan/community";
@@ -101,6 +105,14 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="JP-Film" component={JapanFilm} durationInFrames={Math.round(JP_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
     <Composition id="CN-Film" component={ChinaFilm} durationInFrames={Math.round(CN_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
     <Composition id="CN-Check" component={ChinaCheck} durationInFrames={Math.round(CN_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="HK-Film" component={HongKongFilm} durationInFrames={Math.round(HK_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="HK-Check" component={HongKongCheck} durationInFrames={Math.round(HK_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    {[HkTh1, HkTh2, HkTh3, HkTh4].map((T, i) => (
+      <Composition key={`hkth${i}`} id={`HK-Th${i + 1}`} component={T} durationInFrames={30} fps={30} width={1920} height={1080} />
+    ))}
+    {[HkPost1, HkPost2, HkPost3, HkPost4].map((T, i) => (
+      <Composition key={`hkp${i}`} id={`HK-Post${i + 1}`} component={T} durationInFrames={30} fps={30} width={1080} height={1080} />
+    ))}
     <Composition id="JP-Check" component={JapanCheck} durationInFrames={Math.round(JP_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
     {[JpTh1, JpTh2, JpTh3, JpTh4].map((T, i) => (
       <Composition key={`jpth${i}`} id={`JP-Th${i + 1}`} component={T} durationInFrames={30} fps={30} width={1920} height={1080} />
