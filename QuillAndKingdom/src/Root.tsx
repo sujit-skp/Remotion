@@ -38,6 +38,12 @@ import { UsPost1, UsPost2, UsPost3, UsPost4 } from "./stories/america/community"
 import { RoverCast, RoverTest, RT_FPS, RT_SECONDS } from "./stories/rovertest/film";
 import { MongolFilm, MN_FPS, MN_SECONDS } from "./stories/mongol/film";
 import { MongolCast } from "./stories/mongol/preview";
+import { TaipingCastA, TaipingCastB, TaipingCastClose } from "./stories/taiping/cast";
+import { TpScene1, TpScene2, TpScene3, TpScene4 } from "./stories/taiping/scenes";
+import { TaipingFilm, TaipingCheck } from "./stories/taiping/film";
+import { FILM_SECONDS as TP_SECONDS } from "./stories/taiping/kit";
+import { TpTh1, TpTh2, TpTh3, TpTh4 } from "./stories/taiping/thumbs";
+import { TpPost1, TpPost2, TpPost3, TpPost4 } from "./stories/taiping/community";
 import { UsTh1, UsTh2, UsTh3, UsTh4, UsTh5 } from "./stories/america/thumbs";
 import { DrainSea, DS_FPS, DS_SECONDS } from "./stories/drainsea/DrainSea";
 
@@ -152,6 +158,22 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="MN-Film" component={MongolFilm} durationInFrames={Math.round(MN_SECONDS * MN_FPS)} fps={MN_FPS} width={1920} height={1080} />
     {/* Sample 2026-12-07: "drain the sea" effect (satellite + seabed terrain), 00_DrainTheNorthSea */}
     <Composition id="DS-Sample" component={DrainSea} durationInFrames={DS_SECONDS * DS_FPS} fps={DS_FPS} width={1920} height={1080} />
+    {/* 10 Taiping — the film (render in parts) + stills check */}
+    <Composition id="TP-Film" component={TaipingFilm} durationInFrames={Math.round(TP_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="TP-Check" component={TaipingCheck} durationInFrames={Math.round(TP_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    {[TpTh1, TpTh2, TpTh3, TpTh4].map((T, i) => (
+      <Composition key={`tpth${i}`} id={`TP-Th${i + 1}`} component={T} durationInFrames={1} fps={30} width={1920} height={1080} />
+    ))}
+    {[TpPost1, TpPost2, TpPost3, TpPost4].map((T, i) => (
+      <Composition key={`tpp${i}`} id={`TP-Post${i + 1}`} component={T} durationInFrames={1} fps={30} width={1080} height={1080} />
+    ))}
+    {/* 10 Taiping — Bean-style cast sheets */}
+    <Composition id="TP-CastA" component={TaipingCastA} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="TP-CastB" component={TaipingCastB} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="TP-CastClose" component={TaipingCastClose} durationInFrames={1} fps={30} width={1920} height={1080} />
+    {[TpScene1, TpScene2, TpScene3, TpScene4].map((T, i) => (
+      <Composition key={`tps${i}`} id={`TP-Scene${i + 1}`} component={T} durationInFrames={1} fps={30} width={1920} height={1080} />
+    ))}
     <Composition id="MN-Cast" component={MongolCast} durationInFrames={1} fps={30} width={1920} height={1080} />
   </>
 );

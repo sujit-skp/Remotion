@@ -50,6 +50,11 @@ headscarf). Who someone is shows through headwear + garment + one colour, not ne
 Palette: royal blue #2552c4, gold #f7bd2f, crimson #dc3b33, parchment #f7e8c6, ink #2a1d12. Fonts: Cinzel (titles),
 Cormorant Garamond italic (taglines).
 
+## Bean figures — 10 Taiping onward (user, 2026-12-10: "Yes I like it")
+`src/kit/Bean.tsx`: big round white head, dot eyes, bean body = costume, stick limbs, round white hands, thick outlines
+(look test: `Stories/10_Taiping/media/images/look/`). **Every character in a scene does an action** fitting the line
+(writing, kneeling, marching, digging, handing over, fighting…) — never just standing or waving (user, 2026-12-10).
+
 ## Upload schedule (user, 2026-11-20)
 **Long-form only, no Shorts. Two films a week**, aimed at English-speaking viewers (US, UK, Canada, Australia).
 Schedule them in YouTube Studio (times in IST; US Eastern in brackets):

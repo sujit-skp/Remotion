@@ -60,7 +60,7 @@ export interface MapShot extends Base {
 }
 export type CardBody =
   | { num: string; caption: string; note?: string }
-  | { timeline: [string, string][] }
+  | { timeline: [string, string][]; y?: number }
   | { icons: [IconName, string][] }
   | { vs: { h: string; lines: string[]; c?: string }[] }
   | { photo: string; caption?: string }
@@ -108,7 +108,15 @@ export interface SceneShot extends Base, SceneSpec {
 export interface TerrainShot extends Base, TerrainSpec {
   kind: "terrain";
 }
-export type Shot = MapShot | CardShot | CloseShot | ArchiveShot | TextShot | SceneShot | TerrainShot;
+/** 10 Taiping+: a hand-built scene (Bean figures acting on a drawn set) — `draw` gets the shot context and returns
+ *  the full 1920×1080 picture (an <AbsoluteFill>/<svg>). */
+export interface DrawShot extends Base {
+  kind: "draw";
+  draw: (c: Ctx) => React.ReactNode;
+  /** light SFX cues inside the shot: [fraction of the shot, family (map | card | close | archive | pin)] */
+  sfx?: [number, string][];
+}
+export type Shot = MapShot | CardShot | CloseShot | ArchiveShot | TextShot | SceneShot | TerrainShot | DrawShot;
 
 export interface StoryKit {
   maps: Record<string, { name: string; meta: MapMeta }>;
@@ -490,7 +498,7 @@ const CardContent: React.FC<{ body: CardBody; c: Ctx; x0: number; x1: number; ha
   }
   if ("timeline" in body) {
     const n = body.timeline.length;
-    const y = 560;
+    const y = body.y ?? 560;
     const lineF = ramp(c.sec, 0.1, 1.0);
     return (
       <svg viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0 }}>
@@ -1050,6 +1058,8 @@ const renderShot = (pl: Planned, c: Ctx, prev?: { pl: Planned; c: Ctx }): React.
       return <SceneView spec={s} c={c} />;
     case "terrain":
       return <TerrainShotView s={s} c={c} />;
+    case "draw":
+      return <>{s.draw(c)}</>;
   }
 };
 

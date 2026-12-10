@@ -1,0 +1,4327 @@
+1
+00:00:00,030 --> 00:00:02,270
+July 19, 1864.
+
+2
+00:00:02,303 --> 00:00:05,463
+Beneath the ancient stone walls of Nanjing, forty
+
+3
+00:00:05,463 --> 00:00:08,263
+thousand pounds of black powder sit stacked inside
+
+4
+00:00:08,263 --> 00:00:09,943
+a damp, hand-dug tunnel.
+
+5
+00:00:10,442 --> 00:00:13,402
+Directly above those buried timbers stands the capital
+
+6
+00:00:13,402 --> 00:00:15,522
+of a nation that exists on no modern
+
+7
+00:00:15,522 --> 00:00:18,882
+map— a breakaway Christian theocracy carved straight out
+
+8
+00:00:18,882 --> 00:00:20,322
+of the heart of the Qing Empire.
+
+9
+00:00:21,348 --> 00:00:24,308
+For fourteen years, this breakaway state has minted
+
+10
+00:00:24,308 --> 00:00:27,428
+its own coins, rewritten its own Bible, fielded
+
+11
+00:00:27,428 --> 00:00:30,308
+armies half a million strong, and waged total
+
+12
+00:00:30,308 --> 00:00:32,908
+war across seventeen Chinese provinces.
+
+13
+00:00:33,312 --> 00:00:35,112
+When that spark hits the kegs in less
+
+14
+00:00:35,112 --> 00:00:37,392
+than thirty seconds, the blast will rip a
+
+15
+00:00:37,392 --> 00:00:40,312
+huge breach through Ming-era masonry and end the
+
+16
+00:00:40,312 --> 00:00:43,152
+deadliest civil war in recorded human history.
+
+17
+00:00:43,719 --> 00:00:46,314
+Standard historical estimates put the death toll between
+
+18
+00:00:46,314 --> 00:00:48,527
+twenty and thirty million people.
+
+19
+00:00:49,039 --> 00:00:53,239
+Broader demographic studies counting war-driven famines, ruined dikes,
+
+20
+00:00:53,239 --> 00:00:55,679
+and epidemics push the human cost as high
+
+21
+00:00:55,679 --> 00:00:56,798
+as seventy million.
+
+22
+00:00:57,695 --> 00:01:00,895
+Before that wall comes down, rewind twenty-eight years.
+
+23
+00:01:01,259 --> 00:01:04,538
+Forget cannons, river gunboats, and siege trenches.
+
+24
+00:01:05,199 --> 00:01:07,119
+Start on a humid street in Canton in
+
+25
+00:01:07,119 --> 00:01:10,519
+the spring of 1836, where a nervous twenty-two-year-old
+
+26
+00:01:10,519 --> 00:01:13,919
+village schoolteacher pauses beside two preachers and accepts
+
+27
+00:01:13,919 --> 00:01:15,879
+a thin stack of Chinese pamphlets.
+
+28
+00:01:16,724 --> 00:01:18,474
+He barely glances at them.
+
+29
+00:01:18,962 --> 00:01:21,081
+He carries them home, slides them onto a
+
+30
+00:01:21,081 --> 00:01:23,682
+wooden shelf, and forgets they exist for seven
+
+31
+00:01:23,682 --> 00:01:24,202
+years.
+
+32
+00:01:24,788 --> 00:01:27,227
+Most tellings of the Taiping Rebellion treat what
+
+33
+00:01:27,227 --> 00:01:30,188
+happens next as a dark historical joke: a
+
+34
+00:01:30,188 --> 00:01:32,947
+man fails a test, hallucinates that he is
+
+35
+00:01:32,947 --> 00:01:35,668
+the younger brother of Jesus Christ, and accidentally
+
+36
+00:01:35,668 --> 00:01:36,868
+burns down an empire.
+
+37
+00:01:37,446 --> 00:01:40,467
+That version misses almost everything that actually made
+
+38
+00:01:40,467 --> 00:01:41,956
+the catastrophe possible.
+
+39
+00:01:42,660 --> 00:01:45,659
+One unhinged schoolteacher cannot raise an army of
+
+40
+00:01:45,659 --> 00:01:48,540
+half a million people, govern thirty million citizens
+
+41
+00:01:48,540 --> 00:01:51,340
+for a decade, and push a two-hundred-year-old dynasty
+
+42
+00:01:51,340 --> 00:01:52,540
+to the edge of collapse.
+
+43
+00:01:53,090 --> 00:01:56,409
+To understand how nine missionary booklets ignited China's
+
+44
+00:01:56,409 --> 00:01:58,890
+bloodiest war, you have to watch two men
+
+45
+00:01:58,890 --> 00:02:01,249
+shaped by the exact same institution.
+
+46
+00:02:01,779 --> 00:02:04,139
+One was a poor southern farmer's son who
+
+47
+00:02:04,139 --> 00:02:07,499
+failed the imperial civil service exam four times—
+
+48
+00:02:07,659 --> 00:02:10,098
+and concluded the entire Chinese universe had to
+
+49
+00:02:10,098 --> 00:02:11,499
+be smashed and rebuilt.
+
+50
+00:02:12,179 --> 00:02:14,658
+The other was an orthodox Confucian scholar who
+
+51
+00:02:14,658 --> 00:02:17,139
+passed that exam— and realized that to save
+
+52
+00:02:17,139 --> 00:02:19,299
+the dynasty, he would have to break the
+
+53
+00:02:19,299 --> 00:02:21,338
+dynasty's own military rules.
+
+54
+00:02:22,005 --> 00:02:24,085
+This is the story of a pamphlet, a
+
+55
+00:02:24,085 --> 00:02:26,765
+fever dream, and the war of two paper
+
+56
+00:02:26,765 --> 00:02:29,645
+empires that nearly tore China in half.
+
+57
+00:02:30,385 --> 00:02:33,544
+In nineteenth-century China, there was only one legitimate
+
+58
+00:02:33,544 --> 00:02:36,665
+door to wealth, rank, and legal protection: the
+
+59
+00:02:36,665 --> 00:02:38,905
+imperial civil service examination.
+
+60
+00:02:39,735 --> 00:02:42,294
+For more than a thousand years, that examination
+
+61
+00:02:42,294 --> 00:02:45,335
+system acted as the spine of Chinese society.
+
+62
+00:02:45,929 --> 00:02:48,769
+Every few years, tens of thousands of ambitious
+
+63
+00:02:48,769 --> 00:02:51,969
+men poured into provincial capitals like Guangzhou— known
+
+64
+00:02:51,969 --> 00:02:54,928
+to Westerners as Canton— and locked themselves inside
+
+65
+00:02:54,928 --> 00:02:57,129
+cramped brick cells for days at a time.
+
+66
+00:02:57,399 --> 00:03:00,238
+Each candidate carried his own bedding, chamber pot,
+
+67
+00:03:00,318 --> 00:03:01,839
+candles, and inkstone.
+
+68
+00:03:02,529 --> 00:03:05,088
+His task was simple to describe and brutal
+
+69
+00:03:05,088 --> 00:03:08,849
+to survive: memorize hundreds of thousands of characters
+
+70
+00:03:08,849 --> 00:03:13,089
+of ancient Confucian classics, interpret obscure moral passages,
+
+71
+00:03:13,288 --> 00:03:16,608
+and compose flawless eight-legged essays without a single
+
+72
+00:03:16,608 --> 00:03:19,249
+smudged brushstroke or taboo character.
+
+73
+00:03:20,135 --> 00:03:21,735
+The odds were crushing.
+
+74
+00:03:21,815 --> 00:03:24,455
+At the prefectural and provincial tiers, the pass
+
+75
+00:03:24,455 --> 00:03:26,735
+rate routinely dipped below one percent.
+
+76
+00:03:27,329 --> 00:03:30,008
+Families gambled everything on it anyway, because a
+
+77
+00:03:30,008 --> 00:03:32,529
+single passing grade lifted a peasant's son into
+
+78
+00:03:32,529 --> 00:03:36,449
+the scholar-gentry— exempt from beatings, excused from forced
+
+79
+00:03:36,449 --> 00:03:39,488
+labor, and eligible for lucrative government office.
+
+80
+00:03:40,155 --> 00:03:42,554
+In Hua County, thirty miles north of Canton,
+
+81
+00:03:42,755 --> 00:03:45,395
+a farming clan named Hong placed that exact
+
+82
+00:03:45,395 --> 00:03:46,875
+wager on their youngest son.
+
+83
+00:03:47,425 --> 00:03:51,747
+Born on January 1, 1814, as Hong Huoxiu, he belonged
+
+84
+00:03:51,747 --> 00:03:55,307
+to the Hakka— literally the" guest people." Centuries
+
+85
+00:03:55,307 --> 00:03:58,067
+earlier, Hakka migrants had moved south from northern
+
+86
+00:03:58,067 --> 00:04:01,467
+China, settling on steep, rocky hillsides that earlier
+
+87
+00:04:01,467 --> 00:04:04,307
+Cantonese settlers, the Punti, did not want.
+
+88
+00:04:04,866 --> 00:04:07,985
+Hakka communities were fiercely insular and self-reliant.
+
+89
+00:04:08,766 --> 00:04:11,325
+Unlike most Han Chinese families of the period,
+
+90
+00:04:11,405 --> 00:04:13,686
+Hakka women did not bind their feet; they
+
+91
+00:04:13,686 --> 00:04:16,366
+hauled timber, worked the rice terraces beside their
+
+92
+00:04:16,366 --> 00:04:19,005
+husbands, and picked up spears when village feuds
+
+93
+00:04:19,005 --> 00:04:19,925
+turned bloody.
+
+94
+00:04:20,442 --> 00:04:23,162
+By age five, young Hong displayed a startling
+
+95
+00:04:23,162 --> 00:04:24,401
+photographic memory.
+
+96
+00:04:24,936 --> 00:04:26,816
+Within a few years he could recite the
+
+97
+00:04:26,816 --> 00:04:28,615
+Confucian Four Books by heart.
+
+98
+00:04:29,266 --> 00:04:32,425
+His father, an elected village headman, scraped together
+
+99
+00:04:32,425 --> 00:04:34,706
+every spare copper coin to keep the boy
+
+100
+00:04:34,706 --> 00:04:35,346
+in school.
+
+101
+00:04:35,966 --> 00:04:37,965
+His older brothers bent double in the mud
+
+102
+00:04:38,085 --> 00:04:40,046
+so their youngest brother could pull the entire
+
+103
+00:04:40,046 --> 00:04:41,366
+clan out of poverty.
+
+104
+00:04:41,842 --> 00:04:45,332
+In 1827, at thirteen, Hong topped the initial county
+
+105
+00:04:45,332 --> 00:04:46,532
+qualifying test.
+
+106
+00:04:47,046 --> 00:04:48,286
+The village celebrated.
+
+107
+00:04:48,526 --> 00:04:50,366
+Then he walked into the prefectural hall in
+
+108
+00:04:50,366 --> 00:04:51,846
+Canton— and failed.
+
+109
+00:04:52,536 --> 00:04:53,816
+Family savings dried up.
+
+110
+00:04:54,486 --> 00:04:56,886
+Forced out of full-time study, Hong worked the
+
+111
+00:04:56,886 --> 00:04:58,566
+fields and took a meager post as a
+
+112
+00:04:58,566 --> 00:05:01,726
+village schoolteacher, spending his nights grinding ink and
+
+113
+00:05:01,726 --> 00:05:04,166
+drilling himself on classical commentary for the next
+
+114
+00:05:04,166 --> 00:05:04,686
+cycle.
+
+115
+00:05:05,262 --> 00:05:09,172
+Nine years later, in 1836, he returned to Canton
+
+116
+00:05:09,172 --> 00:05:10,092
+at age twenty-two.
+
+117
+00:05:10,866 --> 00:05:13,465
+The city had transformed into the single collision
+
+118
+00:05:13,465 --> 00:05:17,026
+point between European silver, Chinese tea, and smuggled
+
+119
+00:05:17,026 --> 00:05:17,786
+British opium.
+
+120
+00:05:18,506 --> 00:05:21,025
+Foreign merchants were legally confined to a narrow
+
+121
+00:05:21,025 --> 00:05:23,986
+riverfront strip outside the city walls, yet their
+
+122
+00:05:23,986 --> 00:05:26,905
+ships choked the Pearl River— and foreign ideas
+
+123
+00:05:26,905 --> 00:05:28,665
+were beginning to slip through the gates.
+
+124
+00:05:29,572 --> 00:05:31,651
+On a crowded street near the exam halls,
+
+125
+00:05:31,852 --> 00:05:34,652
+Hong stopped to watch an American Protestant missionary
+
+126
+00:05:34,652 --> 00:05:37,732
+named Edwin Stevens and his Chinese assistant, Liang
+
+127
+00:05:37,732 --> 00:05:38,172
+Fa.
+
+128
+00:05:38,626 --> 00:05:41,465
+Liang was among the very first Chinese Protestant
+
+129
+00:05:41,465 --> 00:05:42,226
+converts.
+
+130
+00:05:42,906 --> 00:05:45,146
+In his hands sat nine thin booklets he
+
+131
+00:05:45,146 --> 00:05:48,186
+had written himself, titled Good Words for Exhorting
+
+132
+00:05:48,186 --> 00:05:48,986
+the Age.
+
+133
+00:05:49,556 --> 00:05:51,635
+They were not a complete Bible— just a
+
+134
+00:05:51,635 --> 00:05:55,396
+patchwork of translated scripture, thunderous warnings against idol
+
+135
+00:05:55,396 --> 00:05:58,236
+worship, and urgent sermons about the judgment of
+
+136
+00:05:58,236 --> 00:05:59,955
+a single almighty God.
+
+137
+00:06:00,505 --> 00:06:01,545
+Hong took a set.
+
+138
+00:06:01,745 --> 00:06:03,864
+He skimmed a few pages, sat for his
+
+139
+00:06:03,864 --> 00:06:06,065
+exams, and failed a second time.
+
+140
+00:06:06,594 --> 00:06:09,394
+He carried the pamphlets home to Guanlubu, tucked
+
+141
+00:06:09,394 --> 00:06:11,394
+them onto a shelf, and went back to
+
+142
+00:06:11,394 --> 00:06:12,594
+teaching village children.
+
+143
+00:06:13,600 --> 00:06:16,279
+In the spring of 1837, Hong returned to
+
+144
+00:06:16,279 --> 00:06:17,720
+Canton for his third attempt.
+
+145
+00:06:18,114 --> 00:06:21,033
+He was twenty-three, carrying the unpaid sacrifice of
+
+146
+00:06:21,033 --> 00:06:23,514
+his parents, brothers, and village on his back.
+
+147
+00:06:24,154 --> 00:06:26,193
+When the official pass lists were pasted onto
+
+148
+00:06:26,193 --> 00:06:28,874
+the city wall, Hong scanned every column from
+
+149
+00:06:28,874 --> 00:06:29,914
+top to bottom.
+
+150
+00:06:30,394 --> 00:06:31,674
+His name was missing.
+
+151
+00:06:32,370 --> 00:06:34,370
+Something inside his mind fractured.
+
+152
+00:06:35,060 --> 00:06:37,299
+He collapsed in the streets of Canton, too
+
+153
+00:06:37,299 --> 00:06:38,180
+weak to stand.
+
+154
+00:06:38,844 --> 00:06:40,883
+Relatives hired a sedan chair to haul him
+
+155
+00:06:40,883 --> 00:06:43,244
+thirty miles home, convinced he was dying.
+
+156
+00:06:43,994 --> 00:06:46,194
+For forty days, Hong lay trapped in a
+
+157
+00:06:46,194 --> 00:06:49,114
+violent fever delirium while his family crowded his
+
+158
+00:06:49,114 --> 00:06:51,674
+room, whispering that his soul had already left
+
+159
+00:06:51,674 --> 00:06:52,313
+his body.
+
+160
+00:06:53,227 --> 00:06:55,312
+While his body burned on a straw mat,
+
+161
+00:06:55,481 --> 00:06:57,865
+Hong believed he was carried upward into a
+
+162
+00:06:57,865 --> 00:06:59,822
+blazing palace in the clouds.
+
+163
+00:07:00,229 --> 00:07:02,389
+There sat an elderly man with a flowing
+
+164
+00:07:02,389 --> 00:07:04,869
+golden beard wearing a black dragon robe.
+
+165
+00:07:05,559 --> 00:07:07,919
+The old man wept, telling Hong that he
+
+166
+00:07:07,919 --> 00:07:11,039
+had created all human beings, yet mortals had
+
+167
+00:07:11,039 --> 00:07:13,999
+forgotten him and bowed instead to carved wooden
+
+168
+00:07:13,999 --> 00:07:15,318
+idols and demons.
+
+169
+00:07:16,265 --> 00:07:19,424
+Before Hong could approach this Heavenly Father, celestial
+
+170
+00:07:19,424 --> 00:07:22,385
+attendants sliced open his chest, lifted out his
+
+171
+00:07:22,385 --> 00:07:25,545
+polluted heart and internal organs, washed them clean
+
+172
+00:07:25,545 --> 00:07:27,865
+in a river, and sealed fresh red ones
+
+173
+00:07:27,865 --> 00:07:28,745
+inside him.
+
+174
+00:07:29,219 --> 00:07:31,699
+Then the bearded patriarch handed Hong a jade
+
+175
+00:07:31,699 --> 00:07:35,659
+seal and a gleaming" demon-slaying sword," ordering him
+
+176
+00:07:35,659 --> 00:07:37,699
+to purge the earth of evil spirits.
+
+177
+00:07:38,285 --> 00:07:41,164
+Beside Hong fought a stern, middle-aged warrior he
+
+178
+00:07:41,164 --> 00:07:43,485
+called his" Elder Brother," who showed him how
+
+179
+00:07:43,485 --> 00:07:45,805
+to strike down the demons swarming through heaven.
+
+180
+00:07:46,459 --> 00:07:48,699
+At one point in the delirium, Hong saw
+
+181
+00:07:48,699 --> 00:07:51,819
+the sage Confucius himself— the patron saint of
+
+182
+00:07:51,819 --> 00:07:54,178
+the very exam hall that had rejected him—
+
+183
+00:07:54,258 --> 00:07:57,458
+dragged before the Heavenly Father in chains, whipped
+
+184
+00:07:57,458 --> 00:07:59,899
+until he wept, and forced to confess that
+
+185
+00:07:59,899 --> 00:08:02,139
+his books had led mankind astray.
+
+186
+00:08:02,689 --> 00:08:05,729
+Back on his village bed, Hong thrashed wildly,
+
+187
+00:08:05,769 --> 00:08:07,809
+leaping up to slash the empty air with
+
+188
+00:08:07,809 --> 00:08:11,208
+imaginary blades and roaring," Slay the demons!
+
+189
+00:08:11,798 --> 00:08:15,758
+Slay the demons!" Terrified, his father summoned local
+
+190
+00:08:15,758 --> 00:08:18,158
+Daoist exorcists and muttered that his son had
+
+191
+00:08:18,158 --> 00:08:18,998
+lost his mind.
+
+192
+00:08:19,884 --> 00:08:22,284
+After forty days, the fever broke.
+
+193
+00:08:22,698 --> 00:08:25,418
+Hong recovered physically, though neighbors noticed he walked
+
+194
+00:08:25,418 --> 00:08:28,698
+stiffer, spoke with strange gravity, and seemed faintly
+
+195
+00:08:28,698 --> 00:08:30,658
+detached from ordinary village talk.
+
+196
+00:08:31,268 --> 00:08:33,548
+Even so, he did not start a religion.
+
+197
+00:08:34,178 --> 00:08:34,978
+He did not preach.
+
+198
+00:08:34,978 --> 00:08:39,278
+He returned quietly to his schoolroom— and in 1843,
+
+199
+00:08:39,498 --> 00:08:42,458
+at age twenty-nine, he made one final, desperate
+
+200
+00:08:42,458 --> 00:08:45,578
+journey to Canton for his fourth imperial examination.
+
+201
+00:08:46,454 --> 00:08:47,414
+He failed again.
+
+202
+00:08:48,074 --> 00:08:49,954
+This time, there was no fever.
+
+203
+00:08:50,558 --> 00:08:53,358
+There was only cold, furious certainty.
+
+204
+00:08:53,898 --> 00:08:57,057
+Walking home, Hong cursed the Manchu rulers sitting
+
+205
+00:08:57,057 --> 00:08:59,738
+on the Dragon Throne in Beijing, blaming corrupt
+
+206
+00:08:59,738 --> 00:09:02,578
+examiners and a rotten imperial order for slamming
+
+207
+00:09:02,578 --> 00:09:03,817
+the door in his face.
+
+208
+00:09:04,704 --> 00:09:07,323
+Back in Hua County, a cousin named Li
+
+209
+00:09:07,323 --> 00:09:10,424
+Jingfang visited Hong's study and spotted the nine
+
+210
+00:09:10,424 --> 00:09:14,994
+dusty pamphlets sitting untouched on the bookshelf since 1836.
+
+211
+00:09:15,478 --> 00:09:18,958
+Curious, Li borrowed them, read them overnight, and
+
+212
+00:09:18,958 --> 00:09:21,798
+hurried back insisting Hong examine them carefully.
+
+213
+00:09:22,674 --> 00:09:25,394
+Hong opened Good Words for Exhorting the Age.
+
+214
+00:09:25,968 --> 00:09:29,007
+Page by page, every surreal image from six
+
+215
+00:09:29,007 --> 00:09:31,528
+years earlier clicked together like tumblers in a
+
+216
+00:09:31,528 --> 00:09:32,048
+lock.
+
+217
+00:09:32,974 --> 00:09:35,854
+Liang Fa wrote of a single supreme God
+
+218
+00:09:35,854 --> 00:09:38,414
+named Shangdi— the Heavenly Father.
+
+219
+00:09:38,738 --> 00:09:41,418
+That was the golden-bearded patriarch in the black
+
+220
+00:09:41,418 --> 00:09:42,177
+dragon robe.
+
+221
+00:09:42,918 --> 00:09:45,957
+Liang Fa wrote of Jesus Christ, the Savior
+
+222
+00:09:45,957 --> 00:09:46,998
+who battled Satan.
+
+223
+00:09:47,718 --> 00:09:49,437
+That was the Elder Brother who had fought
+
+224
+00:09:49,437 --> 00:09:51,118
+at Hong's side in the sky.
+
+225
+00:09:51,668 --> 00:09:53,747
+Even the words seemed to call his name.
+
+226
+00:09:54,038 --> 00:09:57,558
+The tracts wrote God's name, Jehovah, as Ye-huo-hua,
+
+227
+00:09:57,558 --> 00:10:00,158
+and huo was the very character in Hong's
+
+228
+00:10:00,158 --> 00:10:01,998
+birth name, Huoxiu.
+
+229
+00:10:02,518 --> 00:10:04,798
+Out of reverence, he soon changed his name
+
+230
+00:10:04,798 --> 00:10:06,077
+to Hong Xiuquan.
+
+231
+00:10:06,768 --> 00:10:09,008
+And his surname, Hong, was the word the
+
+232
+00:10:09,008 --> 00:10:10,848
+tracts used for Noah's flood.
+
+233
+00:10:11,398 --> 00:10:13,918
+Hong did not read the pamphlet as poetry.
+
+234
+00:10:14,407 --> 00:10:16,606
+He read it as an imperial dispatch mailed
+
+235
+00:10:16,606 --> 00:10:17,646
+directly from Heaven.
+
+236
+00:10:18,337 --> 00:10:20,217
+He was not a failed peasant candidate from
+
+237
+00:10:20,217 --> 00:10:20,896
+Hua County.
+
+238
+00:10:21,207 --> 00:10:23,247
+He was the second son of God, the
+
+239
+00:10:23,247 --> 00:10:26,367
+literal younger brother of Jesus Christ, commanded to
+
+240
+00:10:26,367 --> 00:10:28,527
+cleanse China of idols and demons.
+
+241
+00:10:29,413 --> 00:10:31,893
+History is crowded with broken men who declare
+
+242
+00:10:31,893 --> 00:10:33,132
+themselves prophets.
+
+243
+00:10:33,747 --> 00:10:35,667
+Nearly all of them die ignored in the
+
+244
+00:10:35,667 --> 00:10:37,027
+villages where they were born.
+
+245
+00:10:37,677 --> 00:10:39,386
+So why didn't Hong Xiuquan?
+
+246
+00:10:39,794 --> 00:10:42,549
+Why did one schoolteacher's radical misreading of nine
+
+247
+00:10:42,550 --> 00:10:45,152
+tracts ignite a firestorm that engulfed half an
+
+248
+00:10:45,153 --> 00:10:45,852
+empire?
+
+249
+00:10:46,646 --> 00:10:48,446
+The answer had very little to do with
+
+250
+00:10:48,446 --> 00:10:50,886
+theology— and everything to do with what was
+
+251
+00:10:50,886 --> 00:10:52,846
+rotting three hundred miles to the west.
+
+252
+00:10:53,696 --> 00:10:55,616
+To see why southern China was soaked in
+
+253
+00:10:55,616 --> 00:11:00,026
+kerosene by 1844, look at the Qing Empire's balance
+
+254
+00:11:00,026 --> 00:11:00,306
+sheet.
+
+255
+00:11:00,986 --> 00:11:06,479
+Between 1750 and 1850, China's population more than doubled past four
+
+256
+00:11:06,479 --> 00:11:10,159
+hundred million people— while usable farmland barely expanded.
+
+257
+00:11:10,573 --> 00:11:15,103
+Then came the First Opium War from 1839 to 1842.
+
+258
+00:11:15,539 --> 00:11:19,619
+British iron steamers shattered Qing coastal forts, seized
+
+259
+00:11:19,619 --> 00:11:22,299
+Hong Kong, and forced open five treaty ports,
+
+260
+00:11:22,299 --> 00:11:23,338
+including Shanghai.
+
+261
+00:11:24,335 --> 00:11:26,454
+That settlement broke the economy of the deep
+
+262
+00:11:26,454 --> 00:11:26,894
+south.
+
+263
+00:11:27,579 --> 00:11:31,218
+For generations, hundreds of thousands of porters, boatmen,
+
+264
+00:11:31,258 --> 00:11:34,979
+and warehouse guards across Guangdong and Guangxi had
+
+265
+00:11:34,979 --> 00:11:37,779
+earned their bread hauling tea and silk overland
+
+266
+00:11:37,779 --> 00:11:38,658
+to Canton.
+
+267
+00:11:38,999 --> 00:11:42,398
+Almost overnight, foreign shipping shifted north to Shanghai.
+
+268
+00:11:43,129 --> 00:11:46,168
+Armies of tough, unemployed young men drifted back
+
+269
+00:11:46,168 --> 00:11:47,489
+into the inland hills.
+
+270
+00:11:48,139 --> 00:11:52,619
+Simultaneously, opium imports drained silver out of circulation,
+
+271
+00:11:52,739 --> 00:11:55,739
+crashing the value of copper coins— meaning poor
+
+272
+00:11:55,739 --> 00:11:57,859
+farmers suddenly had to sell twice as much
+
+273
+00:11:57,859 --> 00:12:00,338
+rice just to pay the exact same silver
+
+274
+00:12:00,338 --> 00:12:01,938
+tax to the local magistrate.
+
+275
+00:12:02,885 --> 00:12:06,404
+In the jagged, mist-choked mountains of neighboring Guangxi
+
+276
+00:12:06,404 --> 00:12:09,525
+province, imperial law had nearly evaporated.
+
+277
+00:12:09,849 --> 00:12:13,288
+Triads, river pirates, and opium smugglers owned the
+
+278
+00:12:13,288 --> 00:12:14,009
+highways.
+
+279
+00:12:14,689 --> 00:12:17,768
+Worst of all, savage blood feuds raged between
+
+280
+00:12:17,768 --> 00:12:22,049
+established Punti settlers and marginalized Hakka villages fighting
+
+281
+00:12:22,049 --> 00:12:24,648
+over shrinking water and hillside soil.
+
+282
+00:12:25,485 --> 00:12:28,604
+Into that powder keg walked Hong Xiuquan— and
+
+283
+00:12:28,604 --> 00:12:31,165
+the quiet organizer who actually built his movement,
+
+284
+00:12:31,365 --> 00:12:33,804
+his childhood friend Feng Yunshan.
+
+285
+00:12:34,354 --> 00:12:37,724
+Back home in 1843, Hong had baptized himself and
+
+286
+00:12:37,724 --> 00:12:40,043
+his closest kin by pouring basins of water
+
+287
+00:12:40,043 --> 00:12:40,924
+over their heads.
+
+288
+00:12:41,513 --> 00:12:43,873
+Then he smashed the tablet of Confucius hanging
+
+289
+00:12:43,873 --> 00:12:44,793
+in his schoolroom.
+
+290
+00:12:45,313 --> 00:12:49,032
+To traditional elders, attacking Confucius and abandoning ancestral
+
+291
+00:12:49,032 --> 00:12:51,473
+shrines was unforgivable sacrilege.
+
+292
+00:12:51,853 --> 00:12:53,573
+Hong lost his job on the spot.
+
+293
+00:12:54,509 --> 00:12:57,309
+Out of options in Guangdong, Hong and Feng
+
+294
+00:12:57,309 --> 00:13:00,109
+Yunshan packed ink brushes and tracts and trekked
+
+295
+00:13:00,109 --> 00:13:01,579
+west into Guangxi in 1844.
+
+296
+00:13:03,703 --> 00:13:05,862
+Hong stayed only a few months before returning
+
+297
+00:13:05,862 --> 00:13:08,623
+home to write religious treatises— and spent two
+
+298
+00:13:08,623 --> 00:13:13,133
+months in Canton in 1847 studying Scripture under an
+
+299
+00:13:13,133 --> 00:13:17,213
+American Southern Baptist missionary named Issachar Jacox Roberts.
+
+300
+00:13:17,833 --> 00:13:20,472
+Roberts was fascinated at first, then alarmed by
+
+301
+00:13:20,472 --> 00:13:24,233
+Hong's insistence on his own heavenly visions, and
+
+302
+00:13:24,233 --> 00:13:24,873
+ultimately refused to baptize him.
+
+303
+00:13:25,459 --> 00:13:28,619
+While Hong wrote essays in Guangdong, Feng Yunshan
+
+304
+00:13:28,619 --> 00:13:32,179
+stayed deep in Guangxi's remote Thistle Mountain district
+
+305
+00:13:32,179 --> 00:13:32,779
+and built the engine.
+
+306
+00:13:33,539 --> 00:13:36,419
+Feng was a patient, brilliant organizer.
+
+307
+00:13:37,083 --> 00:13:39,323
+He worked as a hired farmhand by day
+
+308
+00:13:39,323 --> 00:13:42,323
+and preached by night to exhausted charcoal burners,
+
+309
+00:13:42,403 --> 00:13:45,922
+silver miners, and Hakka families terrified of Punti
+
+310
+00:13:45,922 --> 00:13:46,803
+militia raids.
+
+311
+00:13:47,493 --> 00:13:49,933
+He gave them something corrupt Qing officials never
+
+312
+00:13:49,933 --> 00:13:53,533
+could: a fiercely loyal mutual-aid brotherhood called the
+
+313
+00:13:53,533 --> 00:13:56,932
+God Worshippers' Society— the Baishangdi Hui.
+
+314
+00:13:57,509 --> 00:14:00,509
+Inside the God Worshippers, nobody stood alone.
+
+315
+00:14:01,233 --> 00:14:04,073
+Members pooled their savings, swore off opium and
+
+316
+00:14:04,073 --> 00:14:07,313
+gambling, bowed to one supreme Heavenly Father instead
+
+317
+00:14:07,313 --> 00:14:09,793
+of paying greedy temple priests, and drilled in
+
+318
+00:14:09,793 --> 00:14:10,992
+armed self-defense.
+
+319
+00:14:11,733 --> 00:14:13,968
+By the time Hong returned to Guangxi in
+
+320
+00:14:13,968 --> 00:14:18,623
+1847, Feng had quietly forged thousands of destitute
+
+321
+00:14:18,623 --> 00:14:21,023
+outsiders into a disciplined network.
+
+322
+00:14:21,828 --> 00:14:25,828
+Then, in early 1848, disaster hit— and changed
+
+323
+00:14:25,828 --> 00:14:27,615
+the movement's DNA forever.
+
+324
+00:14:27,839 --> 00:14:30,638
+Local gentry had Feng Yunshan arrested and locked
+
+325
+00:14:30,638 --> 00:14:33,079
+in jail, while Hong hurried back to Canton
+
+326
+00:14:33,079 --> 00:14:34,639
+to petition for his release.
+
+327
+00:14:35,189 --> 00:14:38,388
+Leaderless and surrounded by hostile militias, the God
+
+328
+00:14:38,388 --> 00:14:40,069
+Worshippers began to panic.
+
+329
+00:14:40,875 --> 00:14:44,155
+Into that void stepped an illiterate, fiercely ambitious
+
+330
+00:14:44,155 --> 00:14:46,755
+charcoal burner named Yang Xiuqing.
+
+331
+00:14:47,305 --> 00:14:50,425
+One night, Yang collapsed into a shaking trance.
+
+332
+00:14:51,144 --> 00:14:53,143
+When he spoke, he did not speak as
+
+333
+00:14:53,143 --> 00:14:54,303
+Yang Xiuqing.
+
+334
+00:14:54,994 --> 00:14:57,234
+He spoke in the thundering voice of God
+
+335
+00:14:57,274 --> 00:15:00,874
+the Father Himself— exposing spies inside the camp,
+
+336
+00:15:00,914 --> 00:15:04,874
+calming frightened families, and issuing immediate tactical commands.
+
+337
+00:15:05,364 --> 00:15:08,844
+Weeks later, a peasant named Xiao Chaogui began
+
+338
+00:15:08,844 --> 00:15:11,084
+channeling the voice of Jesus Christ.
+
+339
+00:15:12,050 --> 00:15:14,089
+Look closely at the lethal trap that just
+
+340
+00:15:14,089 --> 00:15:15,970
+closed around Hong Xiuquan.
+
+341
+00:15:16,614 --> 00:15:18,974
+When Hong returned to Guangxi, he faced an
+
+342
+00:15:18,974 --> 00:15:20,213
+impossible choice.
+
+343
+00:15:20,804 --> 00:15:24,044
+If he denounced Yang Xiuqing's trances as fraud,
+
+344
+00:15:24,044 --> 00:15:26,404
+he risked tearing his own church apart and
+
+345
+00:15:26,404 --> 00:15:28,204
+casting doubt on his own visions.
+
+346
+00:15:28,615 --> 00:15:31,406
+If he authenticated them, he handed an illiterate
+
+347
+00:15:31,406 --> 00:15:34,989
+subordinate a direct divine hotline that outranked him—
+
+348
+00:15:35,115 --> 00:15:37,781
+because God the Father outranks his younger son.
+
+349
+00:15:38,732 --> 00:15:41,451
+Hong validated Yang's trances as genuine.
+
+350
+00:15:42,116 --> 00:15:44,675
+In the short run, it supercharged the movement.
+
+351
+00:15:45,266 --> 00:15:48,226
+Every tactical argument could be settled instantly by
+
+352
+00:15:48,226 --> 00:15:50,906
+a" voice from Heaven." Joined by wealthy Hakka
+
+353
+00:15:50,906 --> 00:15:54,946
+pawnbroker Wei Changhui and a charismatic nineteen-year-old strategist
+
+354
+00:15:54,946 --> 00:15:58,185
+named Shi Dakai, the God Worshippers hardened from
+
+355
+00:15:58,185 --> 00:16:01,586
+a persecuted sect into a coiled, disciplined army.
+
+356
+00:16:02,192 --> 00:16:05,392
+By late 1850, thousands of Hakka families sold
+
+357
+00:16:05,392 --> 00:16:08,552
+their land, hammered iron plows into spearheads, and
+
+358
+00:16:08,552 --> 00:16:11,152
+converged on a single rally point: the village
+
+359
+00:16:11,152 --> 00:16:12,032
+of Jintian.
+
+360
+00:16:12,676 --> 00:16:15,315
+Qing provincial troops marched in to scatter them—
+
+361
+00:16:15,355 --> 00:16:17,516
+and walked straight into an ambush.
+
+362
+00:16:17,976 --> 00:16:20,896
+The God Worshippers butchered the imperial column and
+
+363
+00:16:20,896 --> 00:16:22,456
+severed its commander's head.
+
+364
+00:16:23,042 --> 00:16:28,007
+On January 11, 1851— Hong Xiuquan's birthday by the Chinese
+
+365
+00:16:28,007 --> 00:16:31,287
+calendar— twenty thousand men, women, and children stood
+
+366
+00:16:31,287 --> 00:16:32,887
+massed at Jintian.
+
+367
+00:16:33,291 --> 00:16:36,090
+Hong stepped forward and proclaimed a new sovereign
+
+368
+00:16:36,090 --> 00:16:40,131
+state: the Taiping Tianguo— the Heavenly Kingdom of
+
+369
+00:16:40,131 --> 00:16:41,051
+Great Peace.
+
+370
+00:16:41,731 --> 00:16:44,931
+He took the title Tianwang, the Heavenly King.
+
+371
+00:16:45,837 --> 00:16:47,677
+Every man in the crowd turned his back
+
+372
+00:16:47,677 --> 00:16:50,397
+on the braided queue— the shaved forehead and
+
+373
+00:16:50,397 --> 00:16:52,997
+long braid forced upon Han Chinese by the
+
+374
+00:16:52,997 --> 00:16:55,996
+Manchu Qing dynasty as a badge of submission.
+
+375
+00:16:56,631 --> 00:16:59,230
+Under Qing law, refusing the queue meant high
+
+376
+00:16:59,230 --> 00:17:01,391
+treason and instant execution.
+
+377
+00:17:01,651 --> 00:17:03,891
+Imperial troops would soon curse them as the"
+
+378
+00:17:03,891 --> 00:17:05,851
+Changmao"— the Long-Hairs.
+
+379
+00:17:06,681 --> 00:17:08,601
+The bridge behind them was ash.
+
+380
+00:17:09,131 --> 00:17:11,770
+Either they toppled the Qing Dynasty, or every
+
+381
+00:17:11,770 --> 00:17:13,731
+family at Jintian would die.
+
+382
+00:17:14,281 --> 00:17:16,720
+They were twenty thousand mountain peasants armed mostly
+
+383
+00:17:16,720 --> 00:17:20,441
+with bamboo pikes, farm blades, and antiquated matchlocks,
+
+384
+00:17:20,481 --> 00:17:22,921
+squaring off against an empire of four hundred
+
+385
+00:17:22,921 --> 00:17:23,441
+million.
+
+386
+00:17:24,020 --> 00:17:26,579
+On paper, they should have been erased before
+
+387
+00:17:26,579 --> 00:17:26,579
+autumn.
+
+388
+00:17:27,180 --> 00:17:30,699
+Instead, within twenty-six months, they would stand victorious
+
+389
+00:17:30,739 --> 00:17:33,220
+inside the ancient southern capital of China.
+
+390
+00:17:33,845 --> 00:17:35,863
+How did a mountain religious sect outmarch an
+
+391
+00:17:35,864 --> 00:17:37,028
+entire empire?
+
+392
+00:17:37,841 --> 00:17:40,801
+The imperial army Beijing sent south to crush
+
+393
+00:17:40,801 --> 00:17:43,081
+the Taiping was a painted corpse.
+
+394
+00:17:44,071 --> 00:17:46,991
+On paper, the Qing Dynasty fielded two vast
+
+395
+00:17:46,991 --> 00:17:50,351
+forces: the hereditary Manchu Eight Banners and the
+
+396
+00:17:50,351 --> 00:17:53,031
+half-million-strong Chinese Green Standard Army.
+
+397
+00:17:53,665 --> 00:17:57,065
+In reality, decades of corruption and opium addiction
+
+398
+00:17:57,144 --> 00:17:58,465
+had hollowed both out.
+
+399
+00:17:58,735 --> 00:18:02,094
+Commanders pocketed paychecks for phantom soldiers who existed
+
+400
+00:18:02,094 --> 00:18:03,335
+only on parchment.
+
+401
+00:18:03,915 --> 00:18:07,594
+Troops carried rusted matchlocks, robbed the very villagers
+
+402
+00:18:07,594 --> 00:18:09,795
+they were ordered to defend, and bolted at
+
+403
+00:18:09,795 --> 00:18:10,795
+the first volley.
+
+404
+00:18:11,621 --> 00:18:14,700
+The Taiping army was their exact mirror opposite.
+
+405
+00:18:15,465 --> 00:18:18,425
+Every recruit memorized the Ten Heavenly Commandments.
+
+406
+00:18:18,835 --> 00:18:22,515
+Looting civilians, smoking opium, or assaulting women brought
+
+407
+00:18:22,515 --> 00:18:23,755
+immediate beheading.
+
+408
+00:18:24,365 --> 00:18:26,685
+They marched in tight family units fueled by
+
+409
+00:18:26,685 --> 00:18:30,245
+apocalyptic certainty— convinced that dying against the" Manchu
+
+410
+00:18:30,245 --> 00:18:32,805
+demons" carried their souls straight into Heaven.
+
+411
+00:18:33,671 --> 00:18:36,190
+Cornered briefly inside the walled town of Yongan
+
+412
+00:18:36,190 --> 00:18:39,391
+in late 1851, Hong organized his high command
+
+413
+00:18:39,391 --> 00:18:43,391
+into five subordinate kings: Yang Xiuqing as East
+
+414
+00:18:43,391 --> 00:18:47,231
+King and chief military strategist, Xiao Chaogui as
+
+415
+00:18:47,231 --> 00:18:50,891
+West King, Feng Yunshan as South King, Wei
+
+416
+00:18:50,891 --> 00:18:53,591
+Changhui as North King, and young Shi Dakai
+
+417
+00:18:53,591 --> 00:18:54,751
+as Wing King.
+
+418
+00:18:55,135 --> 00:18:59,354
+In April 1852, they punched straight through the Qing
+
+419
+00:18:59,354 --> 00:19:01,595
+siege lines and surged north into Hunan.
+
+420
+00:19:02,112 --> 00:19:04,920
+That breakout carried a quiet catastrophe whose bill
+
+421
+00:19:04,921 --> 00:19:07,048
+would come due four years later.
+
+422
+00:19:07,594 --> 00:19:11,041
+During heavy fighting in Guangxi and outside Changsha,
+
+423
+00:19:11,338 --> 00:19:15,381
+both Feng Yunshan— the movement's calm political architect—
+
+424
+00:19:15,552 --> 00:19:19,083
+and Xiao Chaogui— the voice of Jesus— were
+
+425
+00:19:19,084 --> 00:19:20,147
+killed in battle.
+
+426
+00:19:21,009 --> 00:19:22,609
+Watch what just disappeared.
+
+427
+00:19:22,929 --> 00:19:25,769
+Feng Yunshan was the only founding leader steady
+
+428
+00:19:25,769 --> 00:19:28,329
+enough to check Yang Xiuqing's ambition.
+
+429
+00:19:28,953 --> 00:19:31,592
+With Feng and Xiao gone, nobody remained to
+
+430
+00:19:31,592 --> 00:19:34,873
+balance Yang— and nobody remained to channel Jesus.
+
+431
+00:19:35,273 --> 00:19:37,433
+Only God the Father's voice still spoke in
+
+432
+00:19:37,433 --> 00:19:40,673
+camp, and Yang Xiuqing owned it exclusively.
+
+433
+00:19:41,223 --> 00:19:44,982
+Even so, on the battlefield, the Taiping moved
+
+434
+00:19:44,982 --> 00:19:46,103
+like wildfire.
+
+435
+00:19:46,622 --> 00:19:50,221
+Skirting stubbornly held Changsha, they captured thousands of
+
+436
+00:19:50,221 --> 00:19:53,102
+river junks, coal barges, and merchant hulls along
+
+437
+00:19:53,102 --> 00:19:55,741
+the Xiang River and spilled straight onto the
+
+438
+00:19:55,741 --> 00:19:58,741
+Yangtze— the commercial lifeline of the Qing Empire.
+
+439
+00:19:59,388 --> 00:20:02,891
+In January 1853, they stormed the great river hub
+
+440
+00:20:02,891 --> 00:20:03,811
+of Wuchang.
+
+441
+00:20:04,194 --> 00:20:07,194
+Tens of thousands of destitute boatmen, smugglers, and
+
+442
+00:20:07,194 --> 00:20:09,794
+starving tenant farmers flooded into their ranks.
+
+443
+00:20:10,484 --> 00:20:12,884
+The twenty thousand zealots who had left Jintian
+
+444
+00:20:12,884 --> 00:20:15,324
+had swelled into a floating nation of half
+
+445
+00:20:15,324 --> 00:20:18,323
+a million people— ten thousand timber boats stretching
+
+446
+00:20:18,323 --> 00:20:20,364
+for miles along the brown waters of the
+
+447
+00:20:20,604 --> 00:20:21,044
+Yangtze.
+
+448
+00:20:21,510 --> 00:20:26,097
+On March 19, 1853, after detonating tunnels beneath the outer
+
+449
+00:20:26,097 --> 00:20:30,418
+masonry, the Taiping stormed Nanjing— the old southern
+
+450
+00:20:30,418 --> 00:20:33,218
+capital of the Ming Dynasty, the last native
+
+451
+00:20:33,218 --> 00:20:36,177
+Han Chinese dynasty before the Manchu conquest two
+
+452
+00:20:36,177 --> 00:20:37,218
+centuries earlier.
+
+453
+00:20:37,998 --> 00:20:40,918
+What happened inside the inner Manchu citadel exposed
+
+454
+00:20:40,918 --> 00:20:43,278
+the merciless core of Hong's theology.
+
+455
+00:20:43,562 --> 00:20:46,881
+Having branded the Manchus not merely political opponents
+
+456
+00:20:46,881 --> 00:20:50,962
+but literal" demons," Taiping fighters systematically slaughtered the
+
+457
+00:20:50,962 --> 00:20:53,921
+city's Manchu Banner garrison along with tens of
+
+458
+00:20:53,921 --> 00:20:56,522
+thousands of Manchu men, women, and children.
+
+459
+00:20:57,458 --> 00:21:00,458
+Then Hong Xiuquan rode into Nanjing inside a
+
+460
+00:21:00,458 --> 00:21:03,618
+gilded sedan chair carried by dozens of bearers,
+
+461
+00:21:03,698 --> 00:21:07,257
+renamed the city Tianjing— the" Heavenly Capital"— and
+
+462
+00:21:07,257 --> 00:21:09,698
+launched one of the most radical social experiments
+
+463
+00:21:09,698 --> 00:21:10,938
+of the nineteenth century.
+
+464
+00:21:11,758 --> 00:21:14,797
+To an ordinary Chinese peasant stepping into Tianjing
+
+465
+00:21:14,797 --> 00:21:18,748
+in 1853, the world had been turned completely
+
+466
+00:21:18,748 --> 00:21:19,628
+upside down.
+
+467
+00:21:20,468 --> 00:21:22,868
+First, Hong published the Land System of the
+
+468
+00:21:22,868 --> 00:21:26,868
+Heavenly Dynasty— a blueprint for total agrarian communalism
+
+469
+00:21:26,868 --> 00:21:30,387
+drafted decades before Marxism ever reached East Asia.
+
+470
+00:21:30,582 --> 00:21:33,182
+Private land ownership was abolished on paper.
+
+471
+00:21:33,812 --> 00:21:36,411
+Farmland was graded into nine tiers of fertility
+
+472
+00:21:36,451 --> 00:21:39,492
+and divided equally among families by headcount, counting
+
+473
+00:21:39,492 --> 00:21:41,132
+women as full equals to men.
+
+474
+00:21:41,912 --> 00:21:44,991
+Households kept enough grain to live; every surplus
+
+475
+00:21:44,991 --> 00:21:47,712
+coin, bushel of rice, and roll of silk
+
+476
+00:21:47,712 --> 00:21:50,552
+went directly into the state's Sacred Treasury, which
+
+477
+00:21:50,552 --> 00:21:54,032
+promised to fund every citizen's weddings, funerals, and
+
+478
+00:21:54,032 --> 00:21:55,991
+care in sickness or old age.
+
+479
+00:21:56,541 --> 00:22:00,380
+Second, the Taiping outlawed the deepest vices and
+
+480
+00:22:00,380 --> 00:22:02,221
+hierarchies of Qing society.
+
+481
+00:22:02,849 --> 00:22:05,571
+Opium smoking meant instant death.
+
+482
+00:22:06,118 --> 00:22:11,038
+Gambling, alcohol, tobacco, slavery, prostitution, and bride-buying were
+
+483
+00:22:11,038 --> 00:22:11,478
+banned.
+
+484
+00:22:11,938 --> 00:22:15,458
+Most shocking to traditional Confucian gentry, foot-binding was
+
+485
+00:22:15,458 --> 00:22:16,178
+abolished.
+
+486
+00:22:16,778 --> 00:22:20,098
+Women served in dedicated administrative offices and fought
+
+487
+00:22:20,098 --> 00:22:21,938
+in all-female combat units.
+
+488
+00:22:22,618 --> 00:22:25,378
+Even the state's civil service exams changed: the
+
+489
+00:22:25,378 --> 00:22:28,378
+Confucian classics were scrapped overnight in favor of
+
+490
+00:22:28,378 --> 00:22:31,738
+Hong Xiuquan's annotated Bible and religious tracts.
+
+491
+00:22:32,544 --> 00:22:36,263
+Yet beneath that egalitarian manifesto lay a suffocating,
+
+492
+00:22:36,263 --> 00:22:39,664
+militarized reality that shattered ordinary family life.
+
+493
+00:22:40,194 --> 00:22:43,874
+The moment Nanjing fell, Taiping authorities enforced total
+
+494
+00:22:43,874 --> 00:22:45,194
+gender segregation.
+
+495
+00:22:45,728 --> 00:22:49,247
+Husbands were separated from wives; fathers from daughters.
+
+496
+00:22:49,868 --> 00:22:52,748
+Men slept in all-male military camps and labor
+
+497
+00:22:52,748 --> 00:22:56,228
+guilds; women lived inside guarded female barracks.
+
+498
+00:22:56,878 --> 00:22:59,358
+Even legally married couples were forbidden to share
+
+499
+00:22:59,358 --> 00:23:01,518
+a room— a husband could talk to his
+
+500
+00:23:01,518 --> 00:23:03,238
+wife only briefly at the doorway of her
+
+501
+00:23:03,238 --> 00:23:05,157
+hall under an officer's gaze.
+
+502
+00:23:05,489 --> 00:23:08,170
+Violating that decree carried the death penalty.
+
+503
+00:23:08,791 --> 00:23:12,031
+Leaders insisted this monastic purity would last only
+
+504
+00:23:12,031 --> 00:23:14,511
+until the Manchus were driven from China, yet
+
+505
+00:23:14,511 --> 00:23:17,111
+to conquered Nanjing residents who had never chosen
+
+506
+00:23:17,111 --> 00:23:19,670
+to join a sect, the Heavenly Capital felt
+
+507
+00:23:19,670 --> 00:23:21,990
+less like Zion and more like an armed
+
+508
+00:23:21,990 --> 00:23:22,910
+prison camp.
+
+509
+00:23:23,687 --> 00:23:25,207
+And at the summit of the kingdom sat
+
+510
+00:23:25,207 --> 00:23:26,806
+a glaring hypocrisy.
+
+511
+00:23:27,637 --> 00:23:30,796
+While ordinary citizens ate rationed millet in segregated
+
+512
+00:23:30,796 --> 00:23:33,797
+dormitories and surrendered their wedding rings to the
+
+513
+00:23:33,797 --> 00:23:36,677
+Sacred Treasury, Hong Xiuquan moved into the vast
+
+514
+00:23:36,677 --> 00:23:40,277
+former imperial governor's palace— and quietly exempted himself
+
+515
+00:23:40,277 --> 00:23:42,796
+from his own laws on austerity and monogamy.
+
+516
+00:23:43,201 --> 00:23:46,480
+Behind high yellow walls, attended entirely by female
+
+517
+00:23:46,480 --> 00:23:49,921
+attendants, Hong assembled a sprawling harem of dozens
+
+518
+00:23:49,921 --> 00:23:50,921
+of concubines.
+
+519
+00:23:51,650 --> 00:23:54,968
+Yang Xiuqing and the rival kings erected lavish
+
+520
+00:23:54,968 --> 00:23:58,501
+palaces of their own, paraded behind brass gongs
+
+521
+00:23:58,501 --> 00:24:02,586
+and yellow silk parasols, and executed bystanders who
+
+522
+00:24:02,586 --> 00:24:05,223
+failed to drop to their knees fast enough.
+
+523
+00:24:05,961 --> 00:24:09,120
+Even more costly than royal hypocrisy was one
+
+524
+00:24:09,120 --> 00:24:12,361
+strategic decision made in the spring of 1853.
+
+525
+00:24:12,911 --> 00:24:16,670
+The week Nanjing fell, Beijing stood practically naked.
+
+526
+00:24:17,310 --> 00:24:20,349
+The imperial treasury was scraped bare, and northern
+
+527
+00:24:20,349 --> 00:24:23,230
+banner regiments were scattered and demoralized.
+
+528
+00:24:23,850 --> 00:24:27,770
+Had Hong Xiuquan driven his entire half-million-strong juggernaut
+
+529
+00:24:27,770 --> 00:24:31,670
+straight up the Grand Canal in 1853, the Qing
+
+530
+00:24:31,670 --> 00:24:34,030
+Dynasty almost certainly would have collapsed on the
+
+531
+00:24:34,030 --> 00:24:34,550
+spot.
+
+532
+00:24:35,196 --> 00:24:38,115
+Instead, Hong paused to build his New Jerusalem
+
+533
+00:24:38,115 --> 00:24:39,316
+along the Yangtze.
+
+534
+00:24:39,770 --> 00:24:43,409
+He dispatched only a modest, under-supplied Northern Expedition—
+
+535
+00:24:43,610 --> 00:24:45,570
+by most estimates a few tens of thousands
+
+536
+00:24:45,570 --> 00:24:47,450
+of soldiers— toward Beijing.
+
+537
+00:24:47,920 --> 00:24:50,439
+Used to warm southern rice paddies and riverboats,
+
+538
+00:24:50,519 --> 00:24:52,920
+those troops marched straight into the freezing northern
+
+539
+00:24:52,920 --> 00:24:56,319
+plains without winter coats, cavalry, or local supply
+
+540
+00:24:56,319 --> 00:24:56,880
+bases.
+
+541
+00:24:57,570 --> 00:25:01,170
+By early 1855, Qing Mongol horsemen under Sengge
+
+542
+00:25:01,170 --> 00:25:04,050
+Rinchen surrounded and wiped out the entire northern
+
+543
+00:25:04,050 --> 00:25:04,610
+force.
+
+544
+00:25:05,246 --> 00:25:09,005
+Even after that setback, the Taiping remained terrifyingly
+
+545
+00:25:09,005 --> 00:25:10,646
+strong along the Yangtze.
+
+546
+00:25:10,941 --> 00:25:15,643
+In June 1856, Taiping armies under Shi Dakai and
+
+547
+00:25:15,644 --> 00:25:19,303
+Qin Rigang executed a brilliant pincer assault that
+
+548
+00:25:19,303 --> 00:25:23,601
+annihilated the main imperial siege camp— the Jiangnan
+
+549
+00:25:23,601 --> 00:25:26,537
+Great Camp— outside Nanjing's walls.
+
+550
+00:25:27,126 --> 00:25:30,018
+The Qing commander fled in disgrace and died
+
+551
+00:25:30,018 --> 00:25:30,996
+weeks later.
+
+552
+00:25:31,836 --> 00:25:34,995
+In the summer of 1856, the Heavenly Kingdom
+
+553
+00:25:34,995 --> 00:25:37,276
+stood at the absolute height of its power.
+
+554
+00:25:37,600 --> 00:25:39,999
+Beijing had no army left on the lower
+
+555
+00:25:39,999 --> 00:25:42,040
+Yangtze capable of stopping them.
+
+556
+00:25:42,920 --> 00:25:45,558
+Yet less than ninety days later, the Heavenly
+
+557
+00:25:45,558 --> 00:25:48,197
+Kingdom would drive a blade straight through its
+
+558
+00:25:48,197 --> 00:25:50,281
+own heart— and butcher twenty thousand of its
+
+559
+00:25:50,282 --> 00:25:53,132
+own best veterans without the Qing firing a
+
+560
+00:25:53,133 --> 00:25:54,111
+single shot.
+
+561
+00:25:55,080 --> 00:25:58,520
+Every absolute regime hides a structural fault line.
+
+562
+00:25:59,024 --> 00:26:02,564
+Inside Tianjing, that fault line was theological— and
+
+563
+00:26:02,564 --> 00:26:06,583
+by 1856, Yang Xiuqing had turned it into a
+
+564
+00:26:06,583 --> 00:26:09,984
+loaded pistol pressed against Hong Xiuquan's temple.
+
+565
+00:26:10,570 --> 00:26:13,889
+After taking Nanjing, Hong withdrew deeper behind palace
+
+566
+00:26:13,889 --> 00:26:17,450
+curtains, spending his days writing dense mystical commentary
+
+567
+00:26:17,450 --> 00:26:19,089
+in the margins of the Old and New
+
+568
+00:26:19,089 --> 00:26:23,210
+Testaments while leaving armies, intelligence networks, and taxation
+
+569
+00:26:23,210 --> 00:26:25,570
+to Yang Xiuqing, the East King.
+
+570
+00:26:26,204 --> 00:26:29,484
+Yang was genuinely brilliant at logistics and command,
+
+571
+00:26:29,564 --> 00:26:32,924
+yet unchecked power bloated him with ruthless arrogance.
+
+572
+00:26:33,604 --> 00:26:37,604
+Whenever anyone— including Hong himself— resisted his orders,
+
+573
+00:26:37,844 --> 00:26:40,484
+Yang simply slipped into a trance and let
+
+574
+00:26:40,484 --> 00:26:41,883
+God the Father speak.
+
+575
+00:26:42,433 --> 00:26:45,192
+In late 1853, Yang had already used a
+
+576
+00:26:45,192 --> 00:26:48,033
+divine trance to scold Hong for mistreating palace
+
+577
+00:26:48,033 --> 00:26:51,233
+attendants and actually ordered the Heavenly King publicly
+
+578
+00:26:51,233 --> 00:26:54,393
+flogged forty strokes— only" forgiving" him at the
+
+579
+00:26:54,393 --> 00:26:57,032
+last moment after Hong knelt and accepted the
+
+580
+00:26:57,032 --> 00:26:57,913
+humiliation.
+
+581
+00:26:58,482 --> 00:27:01,482
+From that afternoon onward, every officer in Nanjing
+
+582
+00:27:01,482 --> 00:27:03,122
+knew who really held the whip.
+
+583
+00:27:03,698 --> 00:27:06,178
+Then came August 1856.
+
+584
+00:27:06,340 --> 00:27:09,180
+Fresh off smashing the Qing siege camp outside
+
+585
+00:27:09,180 --> 00:27:11,820
+the walls, Yang decided he was finished playing
+
+586
+00:27:11,820 --> 00:27:12,660
+second fiddle.
+
+587
+00:27:13,210 --> 00:27:15,810
+In Taiping court rank, titles were measured in
+
+588
+00:27:15,810 --> 00:27:16,649
+millennia.
+
+589
+00:27:17,284 --> 00:27:21,084
+Hong Xiuquan alone was hailed as Wansui—" Lord
+
+590
+00:27:21,084 --> 00:27:24,484
+of Ten Thousand Years," the ancient salutation reserved
+
+591
+00:27:24,484 --> 00:27:26,484
+exclusively for China's Emperor.
+
+592
+00:27:27,134 --> 00:27:31,054
+Yang Xiuqing was Jiuqiansui—" Lord of Nine Thousand
+
+593
+00:27:31,054 --> 00:27:35,430
+Years." One August afternoon, Yang summoned Hong to
+
+594
+00:27:35,430 --> 00:27:36,870
+the East King's palace.
+
+595
+00:27:37,254 --> 00:27:40,173
+Once Hong entered, Yang snapped into a trance.
+
+596
+00:27:40,934 --> 00:27:42,854
+Speaking in the booming voice of God the
+
+597
+00:27:42,854 --> 00:27:46,254
+Father, he lectured Hong on Yang's unmatched sacrifices
+
+598
+00:27:46,254 --> 00:27:49,013
+for the Kingdom— and demanded that Hong immediately
+
+599
+00:27:49,013 --> 00:27:52,253
+elevate Yang to Wansui, Lord of Ten Thousand
+
+600
+00:27:52,253 --> 00:27:55,414
+Years, equal in supreme majesty to the Heavenly
+
+601
+00:27:55,414 --> 00:27:56,294
+King himself.
+
+602
+00:27:57,302 --> 00:27:59,131
+Hong stood motionless.
+
+603
+00:27:59,556 --> 00:28:01,983
+Every witness in that hall understood what a
+
+604
+00:28:01,983 --> 00:28:05,641
+second" Ten Thousand Years" meant: a quiet coup
+
+605
+00:28:05,641 --> 00:28:08,663
+turning Hong into a powerless puppet— or a
+
+606
+00:28:08,664 --> 00:28:09,344
+dead man.
+
+607
+00:28:10,430 --> 00:28:12,639
+Hong did not argue with God.
+
+608
+00:28:12,814 --> 00:28:16,213
+Smiling evenly, he consented on the spot, promising
+
+609
+00:28:16,213 --> 00:28:19,054
+to stage the grand elevation ceremony on Yang's
+
+610
+00:28:19,094 --> 00:28:21,093
+upcoming birthday in late September.
+
+611
+00:28:22,000 --> 00:28:24,119
+The instant Hong stepped back inside his own
+
+612
+00:28:24,119 --> 00:28:27,400
+palace gates, he drafted secret blood-sealed orders to
+
+613
+00:28:27,400 --> 00:28:30,159
+three men who despised Yang's tyranny as much
+
+614
+00:28:30,159 --> 00:28:33,399
+as he did: Wei Changhui, the North King;
+
+615
+00:28:33,560 --> 00:28:36,659
+Qin Rigang, a veteran field general; and Shi
+
+616
+00:28:36,659 --> 00:28:40,440
+Dakai, the Wing King commanding Taiping armies upstream
+
+617
+00:28:40,440 --> 00:28:41,240
+on the Yangtze.
+
+618
+00:28:42,150 --> 00:28:45,149
+Hong's command was blunt: return to Tianjing and
+
+619
+00:28:45,390 --> 00:28:46,670
+remove the East King.
+
+620
+00:28:47,600 --> 00:28:49,840
+Wei Changhui got there first.
+
+621
+00:28:50,054 --> 00:28:52,614
+He reached Nanjing on the night of September 1
+
+622
+00:28:52,654 --> 00:28:55,654
+with three thousand hand-picked soldiers— and a ledger
+
+623
+00:28:55,654 --> 00:28:57,254
+of bitter personal grudges.
+
+624
+00:28:57,984 --> 00:29:01,144
+Yang had previously humiliated Wei in public, punished
+
+625
+00:29:01,144 --> 00:29:03,224
+members of his family, and stripped away his
+
+626
+00:29:03,224 --> 00:29:03,824
+troops.
+
+627
+00:29:04,494 --> 00:29:06,613
+Wei did not ride into Nanjing to arrest
+
+628
+00:29:06,613 --> 00:29:07,334
+a rival.
+
+629
+00:29:07,894 --> 00:29:09,694
+He rode in to exterminate a clan.
+
+630
+00:29:10,244 --> 00:29:14,849
+Before dawn on September 2, 1856, Wei's men ringed the
+
+631
+00:29:14,849 --> 00:29:18,129
+East King's palace, smashed the doors, and stormed
+
+632
+00:29:18,129 --> 00:29:18,969
+the bedrooms.
+
+633
+00:29:19,568 --> 00:29:22,247
+Yang Xiuqing was hauled from his quarters and
+
+634
+00:29:22,247 --> 00:29:23,648
+hacked down on the floor.
+
+635
+00:29:24,208 --> 00:29:27,847
+His wives, children, brothers, and palace attendants were
+
+636
+00:29:27,847 --> 00:29:29,488
+butchered across the courtyards.
+
+637
+00:29:30,084 --> 00:29:32,764
+Had the slaughter ended at sunrise, the Heavenly
+
+638
+00:29:32,764 --> 00:29:34,164
+Kingdom might have recovered.
+
+639
+00:29:34,858 --> 00:29:38,178
+Instead, Wei Changhui realized Yang still had over
+
+640
+00:29:38,178 --> 00:29:42,218
+twenty thousand loyal veteran soldiers stationed inside Nanjing.
+
+641
+00:29:42,678 --> 00:29:45,797
+Terrified of a counter-coup, Wei sprang a treacherous
+
+642
+00:29:45,797 --> 00:29:48,798
+trap— with Hong Xiuquan's silent consent.
+
+643
+00:29:49,674 --> 00:29:52,193
+Wei publicly confessed that he had overstepped by
+
+644
+00:29:52,193 --> 00:29:55,154
+killing Yang, and staged a theatrical mock trial
+
+645
+00:29:55,154 --> 00:29:58,113
+where Hong supposedly ordered Wei flogged before Yang's
+
+646
+00:29:58,113 --> 00:29:59,354
+furious soldiers.
+
+647
+00:29:59,728 --> 00:30:02,208
+To watch Wei's punishment, Yang's troops were told
+
+648
+00:30:02,208 --> 00:30:05,048
+to stack their weapons outside and file unarmed
+
+649
+00:30:05,048 --> 00:30:07,488
+into large walled compounds and storehouses.
+
+650
+00:30:08,384 --> 00:30:10,943
+The moment the bolts slammed shut, Wei's troops
+
+651
+00:30:10,943 --> 00:30:13,144
+poured out of hiding and massacred them.
+
+652
+00:30:13,708 --> 00:30:17,187
+For nearly two months, Tianjing drowned in paranoia.
+
+653
+00:30:17,708 --> 00:30:21,628
+Anyone suspected of loyalty to Yang— clerks, officers,
+
+654
+00:30:21,668 --> 00:30:25,427
+veterans, entire households— was hunted through side streets
+
+655
+00:30:25,427 --> 00:30:28,668
+and dumped into the Qinhuai River until corpses
+
+656
+00:30:28,668 --> 00:30:29,748
+jammed the bridges.
+
+657
+00:30:30,129 --> 00:30:33,192
+Historians estimate more than twenty thousand— and by
+
+658
+00:30:33,192 --> 00:30:37,278
+some accounts over twenty-seven thousand— Taiping loyalists were
+
+659
+00:30:37,278 --> 00:30:39,192
+murdered by their own comrades.
+
+660
+00:30:40,165 --> 00:30:43,284
+In October, Shi Dakai finally rode back into
+
+661
+00:30:43,284 --> 00:30:44,845
+Nanjing from the front lines.
+
+662
+00:30:45,509 --> 00:30:48,508
+At twenty-five, Shi was the most respected commander
+
+663
+00:30:48,508 --> 00:30:52,109
+in the entire state— disciplined, beloved by troops
+
+664
+00:30:52,109 --> 00:30:55,709
+and civilians alike, and untainted by palace greed.
+
+665
+00:30:56,209 --> 00:30:59,848
+Stepping through blood-stained lanes, Shi confronted Wei Changhui
+
+666
+00:30:59,848 --> 00:31:02,529
+to his face and demanded an immediate end
+
+667
+00:31:02,529 --> 00:31:03,209
+to the killing.
+
+668
+00:31:03,885 --> 00:31:06,684
+Wei Changhui's paranoid eyes narrowed.
+
+669
+00:31:07,359 --> 00:31:09,759
+Anyone who pitied Yang's followers had to be
+
+670
+00:31:09,759 --> 00:31:10,878
+a traitor too.
+
+671
+00:31:11,625 --> 00:31:14,565
+That night, Wei sent killers to surround Shi
+
+672
+00:31:14,565 --> 00:31:15,785
+Dakai's residence.
+
+673
+00:31:16,409 --> 00:31:19,289
+Tipped off minutes before the perimeter closed, Shi
+
+674
+00:31:19,289 --> 00:31:22,529
+lowered himself by rope down Nanjing's massive stone
+
+675
+00:31:22,529 --> 00:31:25,209
+wall in pitch darkness and vanished into the
+
+676
+00:31:25,209 --> 00:31:26,049
+countryside.
+
+677
+00:31:26,469 --> 00:31:29,669
+Enraged, Wei burst into Shi's empty mansion and
+
+678
+00:31:29,669 --> 00:31:33,629
+slaughtered everyone left behind— Shi's mother, his wives,
+
+679
+00:31:33,869 --> 00:31:36,349
+his young children, and his household staff.
+
+680
+00:31:36,899 --> 00:31:39,658
+Within weeks, Shi Dakai assembled a furious army
+
+681
+00:31:39,658 --> 00:31:42,139
+of Taiping veterans— by some accounts a hundred
+
+682
+00:31:42,139 --> 00:31:44,739
+thousand strong— outside the capital and sent an
+
+683
+00:31:44,739 --> 00:31:48,018
+ultimatum straight to Hong Xiuquan: deliver Wei Changhui's
+
+684
+00:31:48,098 --> 00:31:50,219
+head, or watch Tianjing burn.
+
+685
+00:31:51,044 --> 00:31:54,123
+Cornered, Wei Changhui snapped completely and ordered his
+
+686
+00:31:54,123 --> 00:31:56,884
+men to storm Hong Xiuquan's own palace.
+
+687
+00:31:57,548 --> 00:32:00,707
+This time, the palace guards and surviving loyalists
+
+688
+00:32:00,707 --> 00:32:02,548
+inside the walls held the gates.
+
+689
+00:32:02,909 --> 00:32:08,080
+By November 1856, Wei was captured, executed, and dismembered,
+
+690
+00:32:08,419 --> 00:32:10,675
+his head packed in a wooden box and
+
+691
+00:32:10,675 --> 00:32:12,292
+sent to Shi Dakai's camp.
+
+692
+00:32:13,003 --> 00:32:15,981
+Qin Rigang was lured back and executed soon
+
+693
+00:32:15,982 --> 00:32:16,746
+after.
+
+694
+00:32:17,475 --> 00:32:19,395
+Quiet returned to Tianjing.
+
+695
+00:32:19,634 --> 00:32:22,395
+Yet the Heavenly Kingdom that survived the Tianjing
+
+696
+00:32:22,395 --> 00:32:25,354
+Incident was a hollow ghost of the revolutionary
+
+697
+00:32:25,354 --> 00:32:28,355
+force that had taken Nanjing three years earlier.
+
+698
+00:32:29,194 --> 00:32:31,490
+Of the five founding kings who marched out
+
+699
+00:32:31,491 --> 00:32:36,332
+of Jintian in 1851, four were dead— two
+
+700
+00:32:36,333 --> 00:32:38,970
+killed by the Qing, two slaughtered by their
+
+701
+00:32:38,971 --> 00:32:40,077
+own brothers-in-arms.
+
+702
+00:32:40,645 --> 00:32:42,485
+Only Shi Dakai survived.
+
+703
+00:32:42,805 --> 00:32:45,245
+When Shi returned to rebuild the wrecked government,
+
+704
+00:32:45,325 --> 00:32:47,605
+ordinary soldiers cheered him in the streets.
+
+705
+00:32:48,411 --> 00:32:51,010
+That popularity terrified Hong Xiuquan.
+
+706
+00:32:51,981 --> 00:32:54,781
+Poisoned by suspicion after Yang's power grab and
+
+707
+00:32:54,781 --> 00:32:57,741
+Wei's rampage, Hong decided he could trust nobody
+
+708
+00:32:57,741 --> 00:32:59,301
+outside his own bloodline.
+
+709
+00:32:59,825 --> 00:33:02,504
+He sidelined Shi Dakai and elevated his own
+
+710
+00:33:02,504 --> 00:33:06,225
+two incompetent, grasping elder brothers— Hong Renfa and
+
+711
+00:33:06,225 --> 00:33:08,025
+Hong Renda— to police him.
+
+712
+00:33:08,601 --> 00:33:11,741
+In June 1857, realizing he was next on the
+
+713
+00:33:11,741 --> 00:33:14,821
+block, Shi Dakai made a fateful choice.
+
+714
+00:33:15,275 --> 00:33:18,595
+Rather than ignite another bloodbath inside Nanjing, he
+
+715
+00:33:18,595 --> 00:33:20,875
+quietly marched out of the capital, taking the
+
+716
+00:33:20,875 --> 00:33:24,075
+Taiping's finest veterans— by some estimates a hundred
+
+717
+00:33:24,075 --> 00:33:27,115
+thousand or more— west on an independent campaign.
+
+718
+00:33:27,864 --> 00:33:31,607
+For six years, Shi fought brilliantly across central
+
+719
+00:33:31,608 --> 00:33:35,651
+and southwestern China— until rising floodwaters and Qing
+
+720
+00:33:35,651 --> 00:33:38,034
+armies pinned him against the Dadu River in
+
+721
+00:33:38,035 --> 00:33:42,342
+Sichuan in 1863, where he was captured and
+
+722
+00:33:42,343 --> 00:33:44,300
+executed by slow slicing.
+
+723
+00:33:45,108 --> 00:33:47,787
+Those hundred thousand hardened fighters never came back
+
+724
+00:33:47,787 --> 00:33:49,068
+to defend Nanjing.
+
+725
+00:33:49,598 --> 00:33:52,278
+Even Hong's theology lay shattered.
+
+726
+00:33:52,906 --> 00:33:55,799
+To smooth over the massacre, Hong later declared
+
+727
+00:33:55,799 --> 00:33:59,076
+that Yang Xiuqing had been innocent after all
+
+728
+00:33:59,119 --> 00:34:02,182
+and had simply" ascended to Heaven"— turning the
+
+729
+00:34:02,183 --> 00:34:05,246
+anniversary of Yang's murder into a holiday.
+
+730
+00:34:05,882 --> 00:34:07,802
+Almost no veteran believed it.
+
+731
+00:34:08,382 --> 00:34:10,941
+The fire of Jintian had gone cold.
+
+732
+00:34:11,491 --> 00:34:15,051
+With the Taiping devouring themselves inside Nanjing, the
+
+733
+00:34:15,051 --> 00:34:17,411
+Qing Dynasty should have marched in and ended
+
+734
+00:34:17,411 --> 00:34:19,521
+the war in 1857.
+
+735
+00:34:20,370 --> 00:34:23,489
+Yet Beijing could not— because its imperial army
+
+736
+00:34:23,489 --> 00:34:25,050
+barely existed anymore.
+
+737
+00:34:25,866 --> 00:34:28,505
+To destroy the Heavenly Kingdom, the Dragon Throne
+
+738
+00:34:28,505 --> 00:34:31,026
+had to rely on the exact mirror opposite
+
+739
+00:34:31,026 --> 00:34:35,546
+of Hong Xiuquan: a rigid, hyper-disciplined Confucian scholar
+
+740
+00:34:35,546 --> 00:34:38,225
+who was about to reinvent Chinese warfare— and
+
+741
+00:34:38,225 --> 00:34:40,786
+accidentally seal the Qing Dynasty's own doom in
+
+742
+00:34:40,786 --> 00:34:41,666
+the process.
+
+743
+00:34:42,326 --> 00:34:43,726
+Meet Zeng Guofan.
+
+744
+00:34:44,726 --> 00:34:47,965
+If Hong Xiuquan embodied the fury of China's
+
+745
+00:34:47,965 --> 00:34:52,486
+rejected outsider, Zeng Guofan embodied everything Hong tried
+
+746
+00:34:52,486 --> 00:34:53,045
+to burn.
+
+747
+00:34:53,750 --> 00:34:57,269
+Born in 1811 in Hunan province, Zeng had conquered
+
+748
+00:34:57,269 --> 00:35:00,750
+the exact examination ladder that broke Hong— passing
+
+749
+00:35:00,750 --> 00:35:04,149
+the highest-tier jinshi exam in Beijing at twenty-seven
+
+750
+00:35:04,390 --> 00:35:08,069
+and entering the elite Hanlin Academy, the intellectual
+
+751
+00:35:08,069 --> 00:35:09,950
+crown jewel of the Qing state.
+
+752
+00:35:10,756 --> 00:35:13,996
+In late 1852, Zeng was home in Hunan
+
+753
+00:35:13,996 --> 00:35:17,436
+observing the traditional three-year Confucian mourning period for
+
+754
+00:35:17,436 --> 00:35:20,515
+his mother when an urgent imperial edict arrived
+
+755
+00:35:20,515 --> 00:35:21,316
+from Beijing.
+
+756
+00:35:21,720 --> 00:35:24,999
+Taiping armies were roaring down the Yangtze, regular
+
+757
+00:35:24,999 --> 00:35:27,960
+imperial divisions were dissolving on contact, and the
+
+758
+00:35:27,960 --> 00:35:31,159
+Emperor ordered Zeng to organize local Hunan gentry
+
+759
+00:35:31,159 --> 00:35:32,880
+militias to save the province.
+
+760
+00:35:33,766 --> 00:35:36,285
+Zeng Guofan had never led a single soldier
+
+761
+00:35:36,285 --> 00:35:36,965
+in battle.
+
+762
+00:35:37,510 --> 00:35:40,629
+What he understood coldly was Chinese society— and
+
+763
+00:35:40,629 --> 00:35:42,990
+why the imperial army kept collapsing.
+
+764
+00:35:43,716 --> 00:35:46,636
+Regular Qing soldiers fought for distant officers they
+
+765
+00:35:46,636 --> 00:35:50,236
+despised, for starvation wages their commanders skimmed.
+
+766
+00:35:50,620 --> 00:35:53,300
+Zeng ripped up the imperial rulebook and forged
+
+767
+00:35:53,300 --> 00:35:57,380
+something radically different: the Xiang Army— the Hunan
+
+768
+00:35:57,380 --> 00:35:57,940
+Army.
+
+769
+00:35:58,806 --> 00:36:02,485
+Instead of drafting urban drifters, Zeng hand-picked fellow
+
+770
+00:36:02,485 --> 00:36:06,126
+Confucian scholar-gentry from Hunan as senior officers.
+
+771
+00:36:06,800 --> 00:36:08,799
+Each officer went home to his own county
+
+772
+00:36:08,799 --> 00:36:11,640
+to pick battalion leaders, who in turn recruited
+
+773
+00:36:11,640 --> 00:36:13,800
+sturdy farm boys from their own valleys and
+
+774
+00:36:13,800 --> 00:36:14,519
+lineages.
+
+775
+00:36:15,200 --> 00:36:17,920
+If a Xiang soldier deserted or looted, he
+
+776
+00:36:17,920 --> 00:36:20,800
+didn't merely break military code— he shamed his
+
+777
+00:36:20,800 --> 00:36:22,080
+own clan back home.
+
+778
+00:36:22,630 --> 00:36:25,350
+Zeng paid them more than double standard imperial
+
+779
+00:36:25,350 --> 00:36:29,030
+wages, financed not by Beijing's empty treasury, but
+
+780
+00:36:29,030 --> 00:36:31,630
+by a new provincial commercial transit tax called
+
+781
+00:36:31,630 --> 00:36:32,430
+the likin.
+
+782
+00:36:33,069 --> 00:36:36,068
+He drilled them relentlessly in Confucian duty alongside
+
+783
+00:36:36,068 --> 00:36:39,669
+marksmanship, framing the conflict not merely as loyalty
+
+784
+00:36:39,669 --> 00:36:41,908
+to a Manchu Emperor, but as a moral
+
+785
+00:36:41,908 --> 00:36:44,709
+crusade to rescue three thousand years of Chinese
+
+786
+00:36:44,709 --> 00:36:49,489
+civilization— ancestors, families, and classical learning— from Hong
+
+787
+00:36:49,489 --> 00:36:54,315
+Xiuquan's" foreign heresy." Crucially, Zeng grasped a strategic
+
+788
+00:36:54,315 --> 00:36:57,635
+truth Beijing had overlooked: nobody could defeat the
+
+789
+00:36:57,635 --> 00:37:00,074
+Taiping on land while they controlled the Yangtze
+
+790
+00:37:00,074 --> 00:37:00,675
+River.
+
+791
+00:37:00,939 --> 00:37:02,859
+So he built a custom riverine fleet of
+
+792
+00:37:02,859 --> 00:37:06,259
+shallow-draft war junks mounting heavy iron guns to
+
+793
+00:37:06,259 --> 00:37:08,379
+strangle their floating supply lines.
+
+794
+00:37:09,195 --> 00:37:12,834
+Zeng Guofan was no flashy battlefield genius— his
+
+795
+00:37:12,834 --> 00:37:16,195
+early defeats humiliated him so deeply he twice
+
+796
+00:37:16,195 --> 00:37:17,594
+tried to drown himself.
+
+797
+00:37:18,069 --> 00:37:20,989
+His weapon was glacial, suffocating patience.
+
+798
+00:37:21,769 --> 00:37:24,928
+Instead of chasing fast Taiping columns across open
+
+799
+00:37:24,928 --> 00:37:28,089
+fields, Zeng practiced what he called" building hard
+
+800
+00:37:28,089 --> 00:37:31,362
+fortresses and fighting dull battles." His troops ringed
+
+801
+00:37:31,362 --> 00:37:34,162
+one strategic Yangtze city at a time with
+
+802
+00:37:34,162 --> 00:37:37,802
+deep earthworks, choked off its grain barges, secured
+
+803
+00:37:37,802 --> 00:37:40,242
+the river behind them, and crept one notch
+
+804
+00:37:40,242 --> 00:37:41,561
+closer to Nanjing.
+
+805
+00:37:42,375 --> 00:37:44,255
+Yet the Taiping were not finished.
+
+806
+00:37:44,639 --> 00:37:50,051
+Between 1859 and 1860, the Heavenly Kingdom staged an astonishing final
+
+807
+00:37:50,051 --> 00:37:53,652
+revival— led by three remarkably gifted younger men.
+
+808
+00:37:54,597 --> 00:37:58,557
+First, Hong Xiuquan's younger cousin Hong Rengan slipped
+
+809
+00:37:58,557 --> 00:38:03,027
+into Nanjing in April 1859 after years living in
+
+810
+00:38:03,027 --> 00:38:05,947
+British-ruled Hong Kong alongside Western missionaries.
+
+811
+00:38:06,331 --> 00:38:08,891
+Elevated to Prime Minister as the Shield King,
+
+812
+00:38:09,011 --> 00:38:11,931
+Hong Rengan handed his cousin a visionary treatise
+
+813
+00:38:11,931 --> 00:38:15,091
+titled A New Treatise on Aids to Administration—
+
+814
+00:38:15,251 --> 00:38:19,971
+proposing steamships, railroads, modern postal service, patent laws,
+
+815
+00:38:20,171 --> 00:38:24,411
+public newspapers, Western-style banking, and equal diplomacy with
+
+816
+00:38:24,411 --> 00:38:25,371
+foreign nations.
+
+817
+00:38:26,061 --> 00:38:28,901
+It was the boldest modernization blueprint written in
+
+818
+00:38:28,901 --> 00:38:30,221
+nineteenth-century China.
+
+819
+00:38:30,923 --> 00:38:33,840
+Hong Xiuquan scribbled warm praise in the margins—
+
+820
+00:38:33,923 --> 00:38:36,006
+and left it gathering dust while the war
+
+821
+00:38:36,007 --> 00:38:36,714
+closed in.
+
+822
+00:38:37,264 --> 00:38:40,344
+Second, on the battlefield, two brilliant young generals
+
+823
+00:38:40,344 --> 00:38:43,504
+stepped out of the ruins of 1856: Chen
+
+824
+00:38:43,504 --> 00:38:46,863
+Yucheng, the Heroic King, and Li Xiucheng, the
+
+825
+00:38:46,863 --> 00:38:47,783
+Loyal King.
+
+826
+00:38:48,203 --> 00:38:51,842
+In May 1860, Li Xiucheng pulled off a dazzling
+
+827
+00:38:51,842 --> 00:38:54,523
+feint that shattered a rebuilt Qing siege camp
+
+828
+00:38:54,523 --> 00:38:57,683
+outside Nanjing, then swept east through the wealthy
+
+829
+00:38:57,683 --> 00:39:02,202
+silk heartland of Jiangsu and Zhejiang— capturing Suzhou
+
+830
+00:39:02,202 --> 00:39:04,683
+and bearing straight down on the booming international
+
+831
+00:39:04,683 --> 00:39:05,923
+treaty port of Shanghai.
+
+832
+00:39:06,829 --> 00:39:10,349
+That lunge toward Shanghai triggered the decisive geopolitical
+
+833
+00:39:10,349 --> 00:39:11,389
+turn of the war.
+
+834
+00:39:11,929 --> 00:39:13,928
+For years, Britain and France had watched the
+
+835
+00:39:13,928 --> 00:39:18,249
+Taiping with cautious curiosity; some missionaries even dreamed
+
+836
+00:39:18,249 --> 00:39:20,409
+Hong might open China to Christianity.
+
+837
+00:39:20,953 --> 00:39:23,992
+Yet when Western envoys sailed upriver to Nanjing
+
+838
+00:39:23,992 --> 00:39:26,793
+and read Hong's edicts— which treated every foreign
+
+839
+00:39:26,793 --> 00:39:29,032
+ruler as a subject of God's Chinese younger
+
+840
+00:39:29,032 --> 00:39:31,673
+brother— those illusions vanished.
+
+841
+00:39:32,313 --> 00:39:36,032
+More decisively, in October 1860, after defeating the Qing
+
+842
+00:39:36,032 --> 00:39:38,393
+in the Second Opium War and burning Beijing's
+
+843
+00:39:38,393 --> 00:39:41,793
+Summer Palace, Britain and France extracted the Convention
+
+844
+00:39:41,793 --> 00:39:45,393
+of Beijing, locking in huge trade privileges, legalized
+
+845
+00:39:45,393 --> 00:39:47,432
+opium, and inland river rights.
+
+846
+00:39:48,319 --> 00:39:51,319
+Suddenly, Western powers had a massive financial stake
+
+847
+00:39:51,319 --> 00:39:53,999
+in keeping the weakened Qing court alive— because
+
+848
+00:39:53,999 --> 00:39:57,639
+a victorious, anti-opium Taiping state would shred those
+
+849
+00:39:57,639 --> 00:39:58,719
+lucrative treaties.
+
+850
+00:39:59,073 --> 00:40:02,273
+In Beijing, the imperial court— now guided by
+
+851
+00:40:02,273 --> 00:40:04,873
+the new regency of Prince Gong and Empress
+
+852
+00:40:04,873 --> 00:40:08,873
+Dowager Cixi— swallowed its Manchu pride, handed Han
+
+853
+00:40:08,873 --> 00:40:12,553
+provincial strongmen like Zeng Guofan sweeping command over
+
+854
+00:40:12,553 --> 00:40:16,033
+armies and revenues, and quietly accepted foreign military
+
+855
+00:40:16,033 --> 00:40:17,273
+aid around Shanghai.
+
+856
+00:40:18,259 --> 00:40:21,019
+Wealthy Chinese merchants in Shanghai didn't wait for
+
+857
+00:40:21,019 --> 00:40:22,099
+London or Paris.
+
+858
+00:40:22,803 --> 00:40:25,763
+In June 1860, they pooled silver to hire a
+
+859
+00:40:25,763 --> 00:40:30,802
+swaggering twenty-eight-year-old American adventurer from Salem, Massachusetts: Frederick Townsend
+
+860
+00:40:30,802 --> 00:40:31,283
+Ward.
+
+861
+00:40:32,109 --> 00:40:34,949
+Ward had already packed several lifetimes into twenty-eight
+
+862
+00:40:34,949 --> 00:40:38,709
+years— clipper-ship mate, filibuster in Mexico, and, by
+
+863
+00:40:38,709 --> 00:40:40,868
+some accounts, an officer in the French army
+
+864
+00:40:40,868 --> 00:40:41,749
+in the Crimea.
+
+865
+00:40:42,124 --> 00:40:44,591
+His first attempt, leading a drunken mob of
+
+866
+00:40:44,591 --> 00:40:48,550
+foreign sailors and deserters, ended in bloody disaster
+
+867
+00:40:48,550 --> 00:40:52,421
+at Qingpu, where, by most accounts, a Taiping
+
+868
+00:40:52,421 --> 00:40:55,527
+bullet tore through Ward's jaw and permanently slurred
+
+869
+00:40:55,528 --> 00:40:56,294
+his voice.
+
+870
+00:40:56,844 --> 00:40:59,364
+Then Ward made a breakthrough that changed Chinese
+
+871
+00:40:59,364 --> 00:41:00,643
+military history.
+
+872
+00:41:01,083 --> 00:41:04,602
+Instead of hiring unreliable Western drifters as infantry,
+
+873
+00:41:04,602 --> 00:41:07,883
+he recruited local Chinese men near Songjiang, dressed
+
+874
+00:41:07,883 --> 00:41:10,883
+them in Western-style uniforms, equipped them with British
+
+875
+00:41:10,883 --> 00:41:13,883
+Enfield rifles and mobile artillery, drilled them under
+
+876
+00:41:13,883 --> 00:41:16,883
+foreign officers, and paid them reliably in silver.
+
+877
+00:41:17,659 --> 00:41:18,979
+It worked like a scalpel.
+
+878
+00:41:19,353 --> 00:41:22,672
+Moving far faster than bloated traditional armies, Ward's
+
+879
+00:41:22,672 --> 00:41:25,073
+compact corps of three to five thousand shock
+
+880
+00:41:25,073 --> 00:41:28,073
+troops smashed Taiping formations ten times their size
+
+881
+00:41:28,073 --> 00:41:30,833
+around Shanghai in early 1862.
+
+882
+00:41:31,383 --> 00:41:34,223
+Thrilled, the Qing court officially named them the
+
+883
+00:41:34,223 --> 00:41:37,343
+Ever-Victorious Army— the Changsheng Jun.
+
+884
+00:41:38,339 --> 00:41:41,018
+Ward never lived to see Nanjing fall.
+
+885
+00:41:41,702 --> 00:41:44,382
+Leading from the front without armor as always,
+
+886
+00:41:44,467 --> 00:41:46,426
+he took a musket ball to the abdomen
+
+887
+00:41:46,426 --> 00:41:49,149
+at the Battle of Cixi in Zhejiang and
+
+888
+00:41:49,149 --> 00:41:53,815
+died in September 1862, at just thirty— honored by
+
+889
+00:41:53,816 --> 00:41:56,880
+imperial decree with memorial shrines.
+
+890
+00:41:57,516 --> 00:42:00,236
+After a chaotic interlude under an erratic American
+
+891
+00:42:00,236 --> 00:42:02,836
+named Henry Burgevine— who later defected to the
+
+892
+00:42:02,836 --> 00:42:06,516
+Taiping— command of the Ever-Victorious Army passed in
+
+893
+00:42:06,566 --> 00:42:11,866
+March 1863 to a devout, intensely eccentric thirty-year-old British
+
+894
+00:42:11,866 --> 00:42:14,666
+Royal Engineers major: Charles George Gordon.
+
+895
+00:42:15,578 --> 00:42:18,536
+Gordon carried neither pistol nor sword into battle—
+
+896
+00:42:18,662 --> 00:42:21,244
+only a thin rattan cane his soldiers called
+
+897
+00:42:21,245 --> 00:42:25,412
+his" magic wand." Paired with Zeng Guofan's ruthless,
+
+898
+00:42:25,412 --> 00:42:28,911
+ambitious protégé Li Hongzhang and his newly raised
+
+899
+00:42:28,912 --> 00:42:32,745
+Huai Army, Gordon turned the canal-webbed Yangtze Delta
+
+900
+00:42:32,828 --> 00:42:34,912
+into a precision siege machine.
+
+901
+00:42:35,501 --> 00:42:38,660
+Using shallow-draft armed river steamers like the Hyson,
+
+902
+00:42:38,821 --> 00:42:42,661
+Gordon flanked massive Taiping earthworks, hammered walls with
+
+903
+00:42:42,661 --> 00:42:45,381
+heavy siege guns, and peeled away the rich
+
+904
+00:42:45,381 --> 00:42:49,821
+silk cities feeding Nanjing— Kunshan, Taicang, and in
+
+905
+00:42:49,821 --> 00:42:53,820
+December 1863, the vital stronghold of Suzhou.
+
+906
+00:42:54,708 --> 00:42:56,748
+Even victory dripped with betrayal.
+
+907
+00:42:57,142 --> 00:43:00,941
+When Suzhou's Taiping princes surrendered under Gordon's personal
+
+908
+00:43:00,941 --> 00:43:03,902
+pledge of safety, Li Hongzhang invited them to
+
+909
+00:43:03,902 --> 00:43:05,982
+a banquet aboard his boat— and had them
+
+910
+00:43:05,982 --> 00:43:07,181
+beheaded on the spot.
+
+911
+00:43:07,822 --> 00:43:11,102
+Furious, Gordon grabbed a revolver and reportedly stalked
+
+912
+00:43:11,102 --> 00:43:13,502
+through the city searching for Li Hongzhang before
+
+913
+00:43:13,502 --> 00:43:16,581
+cooling down enough to finish the spring 1864
+
+914
+00:43:16,581 --> 00:43:17,262
+campaign.
+
+915
+00:43:17,812 --> 00:43:19,692
+Yet for all the fame Ward and Gordon
+
+916
+00:43:19,692 --> 00:43:23,292
+drew in Western headlines, the Ever-Victorious Army fought
+
+917
+00:43:23,292 --> 00:43:25,532
+mostly in the delta around Shanghai.
+
+918
+00:43:26,220 --> 00:43:29,070
+The iron noose that actually choked the Heavenly
+
+919
+00:43:29,070 --> 00:43:32,347
+Kingdom to death was tightened upstream by Chinese
+
+920
+00:43:32,348 --> 00:43:32,901
+hands.
+
+921
+00:43:33,606 --> 00:43:37,745
+In September 1861, after a year-long siege marked by
+
+922
+00:43:37,745 --> 00:43:42,106
+horrific starvation, Zeng Guofan's younger brother Zeng Guoquan
+
+923
+00:43:42,106 --> 00:43:45,625
+finally took Anqing— the western gate to Nanjing.
+
+924
+00:43:45,971 --> 00:43:48,906
+Nine months later, the Taiping's finest young field
+
+925
+00:43:48,907 --> 00:43:52,396
+general, Chen Yucheng, was betrayed and executed.
+
+926
+00:43:53,295 --> 00:43:57,175
+By spring 1864, every outer bastion was gone.
+
+927
+00:43:57,889 --> 00:43:59,249
+Every grain route was cut.
+
+928
+00:43:59,769 --> 00:44:03,408
+Zeng Guoquan's Xiang Army sat entrenched along Nanjing's
+
+929
+00:44:03,488 --> 00:44:06,929
+twenty-one-mile stone perimeter, digging deeper every week.
+
+930
+00:44:07,515 --> 00:44:11,035
+Inside those walls sat Hong Xiuquan— fifty years
+
+931
+00:44:11,035 --> 00:44:15,115
+old, skeletal, surrounded by starving fighters and flaking
+
+932
+00:44:15,115 --> 00:44:18,275
+yellow palaces— still refusing to believe Heaven could
+
+933
+00:44:18,275 --> 00:44:19,034
+let him lose.
+
+934
+00:44:19,964 --> 00:44:23,410
+By the spring of 1864, the Heavenly Capital
+
+935
+00:44:23,411 --> 00:44:24,730
+was starving to death.
+
+936
+00:44:25,660 --> 00:44:27,980
+Not a single grain barge had slipped past
+
+937
+00:44:27,980 --> 00:44:30,380
+Zeng Guoquan's river blockade in months.
+
+938
+00:44:31,054 --> 00:44:34,414
+Residents boiled leather belts, stripped bark from mulberry
+
+939
+00:44:34,414 --> 00:44:37,454
+trees, and dug roots out of palace courtyards.
+
+940
+00:44:37,824 --> 00:44:41,024
+Li Xiucheng, the Loyal King— now the last
+
+941
+00:44:41,024 --> 00:44:44,444
+veteran commander defending the walls— knelt before Hong
+
+942
+00:44:44,444 --> 00:44:47,464
+Xiuquan and begged him to abandon Nanjing while
+
+943
+00:44:47,464 --> 00:44:49,103
+a breakout remained possible.
+
+944
+00:44:49,704 --> 00:44:53,624
+Punch west, Li pleaded, join surviving Taiping forces
+
+945
+00:44:53,624 --> 00:44:55,984
+in the provinces, and fight a mobile war
+
+946
+00:44:55,984 --> 00:44:56,784
+of survival.
+
+947
+00:44:57,710 --> 00:45:00,590
+Hong Xiuquan stared back in cold anger.
+
+948
+00:45:01,230 --> 00:45:03,789
+He told Li Xiucheng that he held ironclad
+
+949
+00:45:03,789 --> 00:45:05,950
+mandates from the Heavenly Father and his Elder
+
+950
+00:45:05,950 --> 00:45:08,510
+Brother Jesus to govern all under Heaven.
+
+951
+00:45:08,923 --> 00:45:10,398
+Who dared speak of retreat?
+
+952
+00:45:11,156 --> 00:45:13,476
+Even if Qing armies wrapped Nanjing in a
+
+953
+00:45:13,476 --> 00:45:16,636
+million spears, God would send down legions of
+
+954
+00:45:16,636 --> 00:45:18,836
+heavenly angels to sweep them away.
+
+955
+00:45:19,612 --> 00:45:22,171
+When starving courtiers cried out that no rice
+
+956
+00:45:22,171 --> 00:45:24,812
+remained in the granaries, Hong walked into his
+
+957
+00:45:24,812 --> 00:45:28,011
+overgrown palace gardens, tore up handfuls of bitter
+
+958
+00:45:28,011 --> 00:45:30,931
+wild weeds and dandelion greens, boiled them into
+
+959
+00:45:30,931 --> 00:45:34,812
+dark cakes, and proclaimed them tianlu—" sweet dew,"
+
+960
+00:45:35,132 --> 00:45:37,652
+the biblical manna sent by God to feed
+
+961
+00:45:37,652 --> 00:45:39,092
+the Israelites in the desert.
+
+962
+00:45:39,736 --> 00:45:41,895
+He commanded the city to eat weeds and
+
+963
+00:45:41,895 --> 00:45:43,056
+wait for deliverance.
+
+964
+00:45:43,682 --> 00:45:45,282
+Hong ate them himself.
+
+965
+00:45:45,602 --> 00:45:49,082
+By mid-May 1864, he was violently ill.
+
+966
+00:45:49,633 --> 00:45:54,405
+On June 1, 1864, Hong Xiuquan died inside his palace
+
+967
+00:45:54,406 --> 00:45:55,383
+at age fifty.
+
+968
+00:45:55,919 --> 00:45:58,199
+Historians still weigh two accounts of his final
+
+969
+00:45:58,199 --> 00:45:58,799
+hour.
+
+970
+00:45:59,279 --> 00:46:02,199
+In his prison confession to Qing captors, Li
+
+971
+00:46:02,199 --> 00:46:05,239
+Xiucheng wrote that Hong swallowed poison in despair
+
+972
+00:46:05,319 --> 00:46:08,238
+as enemy sappers closed beneath the walls, an
+
+973
+00:46:08,238 --> 00:46:10,959
+account widely echoed in official Qing reports.
+
+974
+00:46:11,339 --> 00:46:14,419
+Yet modern scholarship and surviving Taiping records point
+
+975
+00:46:14,419 --> 00:46:17,739
+strongly toward a twenty-day wasting illness— organ failure
+
+976
+00:46:17,739 --> 00:46:20,778
+or accidental poisoning triggered by eating toxic wild
+
+977
+00:46:20,778 --> 00:46:22,618
+weeds during extreme malnutrition.
+
+978
+00:46:23,179 --> 00:46:25,778
+Whether by deliberate suicide or by a prophet
+
+979
+00:46:25,778 --> 00:46:29,179
+fatally trusting his own" manna," the outcome was
+
+980
+00:46:29,179 --> 00:46:32,138
+identical: the Heavenly King was gone, leaving his
+
+981
+00:46:32,138 --> 00:46:35,939
+frightened teenage son, Hong Tianguifu, crowned over a
+
+982
+00:46:35,939 --> 00:46:36,899
+dying city.
+
+983
+00:46:37,675 --> 00:46:40,555
+For forty-eight more days, Li Xiucheng and a
+
+984
+00:46:40,555 --> 00:46:43,995
+skeleton force of emaciated defenders held twenty-one miles
+
+985
+00:46:43,995 --> 00:46:47,235
+of stone rampart against fifty thousand Xiang Army
+
+986
+00:46:47,235 --> 00:46:47,795
+troops.
+
+987
+00:46:48,735 --> 00:46:52,435
+Then came the afternoon of July 19, 1864.
+
+988
+00:46:53,068 --> 00:46:56,148
+Zeng Guoquan's sappers had spent weeks tunneling directly
+
+989
+00:46:56,148 --> 00:46:57,748
+beneath the Taiping Gate.
+
+990
+00:46:58,302 --> 00:47:00,821
+At midday, they lit forty thousand pounds of
+
+991
+00:47:00,821 --> 00:47:01,742
+black powder.
+
+992
+00:47:02,548 --> 00:47:04,988
+The blast hurled a massive section of Ming-era
+
+993
+00:47:04,988 --> 00:47:07,188
+wall into the sky and dropped it into
+
+994
+00:47:07,188 --> 00:47:09,268
+a broad, sloping ramp of rubble.
+
+995
+00:47:09,942 --> 00:47:13,621
+Thousands of Xiang Army veterans poured screaming through
+
+996
+00:47:13,782 --> 00:47:13,782
+the smoke.
+
+997
+00:47:14,318 --> 00:47:16,637
+What followed was not a surrender— it was
+
+998
+00:47:16,637 --> 00:47:17,558
+an apocalypse.
+
+999
+00:47:18,342 --> 00:47:21,821
+Starving Taiping defenders refused to drop their swords,
+
+1000
+00:47:21,981 --> 00:47:24,702
+fighting room by room through burning lanes.
+
+1001
+00:47:25,392 --> 00:47:27,991
+As Xiang Army divisions fanned out across the
+
+1002
+00:47:27,991 --> 00:47:31,912
+city, days of unchecked looting, arson, and slaughter
+
+1003
+00:47:31,912 --> 00:47:33,072
+swept Nanjing.
+
+1004
+00:47:33,719 --> 00:47:36,314
+Tens of thousands of fighters and civilians burned
+
+1005
+00:47:36,314 --> 00:47:39,931
+themselves alive inside their compounds or drowned themselves
+
+1006
+00:47:39,932 --> 00:47:42,611
+in canals rather than be taken alive.
+
+1007
+00:47:43,015 --> 00:47:46,121
+Even Zeng Guofan— riding into the blackened ruins
+
+1008
+00:47:46,121 --> 00:47:49,823
+days later— reported in stunned disbelief to Beijing
+
+1009
+00:47:49,866 --> 00:47:52,630
+that nearly a hundred thousand defenders had chosen
+
+1010
+00:47:52,631 --> 00:47:55,143
+death over capture, and that not one of
+
+1011
+00:47:55,143 --> 00:47:56,462
+them had surrendered.
+
+1012
+00:47:57,013 --> 00:47:59,991
+Li Xiucheng surrendered his own warhorse to Hong's
+
+1013
+00:47:59,991 --> 00:48:02,162
+teenage son so the boy could flee in
+
+1014
+00:48:02,162 --> 00:48:04,758
+the smoke, was captured days later in the
+
+1015
+00:48:04,758 --> 00:48:08,756
+hills, wrote a sweeping, candid prison confession explaining
+
+1016
+00:48:08,757 --> 00:48:11,013
+why the Kingdom rose and failed, and was
+
+1017
+00:48:11,013 --> 00:48:12,587
+executed on August 7.
+
+1018
+00:48:13,268 --> 00:48:16,800
+Young Hong Tianguifu was tracked down in Jiangxi
+
+1019
+00:48:16,800 --> 00:48:19,609
+that autumn and executed by slow slicing in
+
+1020
+00:48:19,609 --> 00:48:20,374
+November.
+
+1021
+00:48:21,215 --> 00:48:23,725
+Inside the burned-out ruins of the Heavenly King's
+
+1022
+00:48:23,726 --> 00:48:27,130
+palace, Zeng Guofan's troops pried open a shallow
+
+1023
+00:48:27,130 --> 00:48:30,662
+brick floor and dragged out Hong Xiuquan's corpse,
+
+1024
+00:48:30,832 --> 00:48:32,363
+wrapped in yellow silk.
+
+1025
+00:48:32,645 --> 00:48:35,326
+Zeng had the body identified, then ordered the
+
+1026
+00:48:35,326 --> 00:48:36,261
+remains burned.
+
+1027
+00:48:37,001 --> 00:48:39,480
+According to a widely told account, the ashes
+
+1028
+00:48:39,480 --> 00:48:41,641
+were mixed with gunpowder and fired from a
+
+1029
+00:48:41,641 --> 00:48:44,281
+cannon over the Yangtze River, ensuring the younger
+
+1030
+00:48:44,281 --> 00:48:46,320
+brother of Jesus would leave behind no tomb,
+
+1031
+00:48:46,320 --> 00:48:49,521
+no relics, and no shrine for future rebels
+
+1032
+00:48:49,521 --> 00:48:50,481
+to rally around.
+
+1033
+00:48:51,457 --> 00:48:53,017
+Now read the final ledger.
+
+1034
+00:48:53,527 --> 00:48:59,560
+Between 1850 and 1864, the Taiping Rebellion tore across seventeen Chinese
+
+1035
+00:48:59,560 --> 00:49:02,640
+provinces— roughly half the populated territory of the
+
+1036
+00:49:02,640 --> 00:49:03,280
+empire.
+
+1037
+00:49:03,615 --> 00:49:06,423
+Standard scholarly estimates place the death toll between
+
+1038
+00:49:06,424 --> 00:49:09,827
+twenty and thirty million people, while broader demographic
+
+1039
+00:49:09,828 --> 00:49:14,551
+reconstructions counting collapsed agriculture, ruptured dikes, post-war famine,
+
+1040
+00:49:14,764 --> 00:49:17,402
+and cholera epidemics push the loss as high
+
+1041
+00:49:17,403 --> 00:49:18,849
+as seventy million lives.
+
+1042
+00:49:19,563 --> 00:49:21,963
+By any measure, it stands as the deadliest
+
+1043
+00:49:21,963 --> 00:49:24,043
+civil war in recorded human history.
+
+1044
+00:49:24,819 --> 00:49:28,378
+The Lower Yangtze Delta— for centuries China's richest
+
+1045
+00:49:28,378 --> 00:49:31,459
+economic and cultural heartland— lay hollowed out.
+
+1046
+00:49:31,963 --> 00:49:36,003
+Cities like Nanjing, Suzhou, and Hangzhou stood half-empty,
+
+1047
+00:49:36,483 --> 00:49:40,643
+ancient libraries reduced to ash, silk workshops smashed,
+
+1048
+00:49:40,843 --> 00:49:44,122
+and Nanjing's famed nine-story Porcelain Tower blown to
+
+1049
+00:49:44,122 --> 00:49:48,043
+rubble during the turmoil of 1856, reportedly so
+
+1050
+00:49:48,083 --> 00:49:49,763
+enemies could not use it to watch the
+
+1051
+00:49:49,763 --> 00:49:50,203
+city.
+
+1052
+00:49:50,583 --> 00:49:54,983
+Across vast stretches of Jiangsu and Anhui, fertile
+
+1053
+00:49:54,983 --> 00:49:57,903
+rice paddies reverted to wild marshland prowled by
+
+1054
+00:49:57,903 --> 00:50:01,343
+wolves and pheasants; generations would pass before the
+
+1055
+00:50:01,343 --> 00:50:02,663
+population recovered.
+
+1056
+00:50:03,429 --> 00:50:07,699
+Yet the sharpest irony of July 1864 belonged to
+
+1057
+00:50:07,699 --> 00:50:08,419
+the victor.
+
+1058
+00:50:09,365 --> 00:50:13,104
+On paper, Zeng Guofan— the orthodox scholar who
+
+1059
+00:50:13,105 --> 00:50:16,539
+passed the imperial examination— had rescued the Qing
+
+1060
+00:50:16,539 --> 00:50:18,626
+Dynasty from the man who failed it.
+
+1061
+00:50:19,277 --> 00:50:22,408
+In reality, saving the throne broke the imperial
+
+1062
+00:50:22,408 --> 00:50:24,146
+system beyond repair.
+
+1063
+00:50:24,698 --> 00:50:28,697
+To survive Hong Xiuquan, the Manchu court in Beijing
+
+1064
+00:50:28,698 --> 00:50:31,350
+had been forced to surrender its ancient monopoly
+
+1065
+00:50:31,350 --> 00:50:34,480
+on armies and taxation to Han provincial strongmen
+
+1066
+00:50:34,481 --> 00:50:37,219
+like Zeng Guofan and Li Hongzhang.
+
+1067
+00:50:37,865 --> 00:50:41,211
+Regional armies loyal to personal commanders, paid by
+
+1068
+00:50:41,212 --> 00:50:44,560
+regional taxes and armed with modern Western rifles,
+
+1069
+00:50:44,692 --> 00:50:47,647
+had saved the empire— and proved that Beijing
+
+1070
+00:50:47,647 --> 00:50:49,778
+could no longer govern China alone.
+
+1071
+00:50:50,446 --> 00:50:53,314
+Every major convulsion of the next century— the
+
+1072
+00:50:53,315 --> 00:50:56,446
+rise of provincial warlords, the collapse of two
+
+1073
+00:50:56,446 --> 00:50:59,010
+thousand years of imperial rule, and even the
+
+1074
+00:50:59,011 --> 00:51:02,359
+later revolutions of Sun Yat-sen and Mao Zedong,
+
+1075
+00:51:02,533 --> 00:51:04,924
+both of whom looked back to the Taiping—
+
+1076
+00:51:05,055 --> 00:51:08,098
+grew straight out of the ashes of 1864.
+
+1077
+00:51:08,628 --> 00:51:11,713
+One failed candidate never won his government post.
+
+1078
+00:51:12,320 --> 00:51:15,102
+One orthodox scholar saved a dynasty that was
+
+1079
+00:51:15,102 --> 00:51:16,102
+already hollow.
+
+1080
+00:51:16,910 --> 00:51:19,735
+And between them, a thin pamphlet handed out
+
+1081
+00:51:19,735 --> 00:51:22,606
+on a crowded street in Canton reshaped the
+
+1082
+00:51:22,606 --> 00:51:24,910
+fate of four hundred million people.

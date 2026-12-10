@@ -1,0 +1,83 @@
+# 10 Taiping — the script's own visual / SFX notes, per chapter (from Taiping.md)
+
+## 1. The tunnel under heaven  (original plan 0:00–2:20)
+[VISUAL: Pitch black. A thin line of orange sparks hisses across the bottom of the frame. Camera pulls back to reveal a cramped, timber-shored earth tunnel packed wall-to-wall with wooden casks of black powder beneath a massive gray brick foundation.]
+[SFX: Low subterranean rumble. The sharp hiss of a burning fuse.]
+[VISUAL: Split screen. Top: silhouette of Nanjing's 21-mile wall shimmering in July heat. Bottom: an ink-wash map of southern China fracturing in vermilion and stark gold.]
+[VISUAL: Freeze frame on the burning fuse—one inch from the powder. Hard cut to white silence.]
+[SFX: Fuse snaps dead. Replaced by the dry rustle of thin paper turning in a breeze.]
+[VISUAL: Crisp woodblock illustration of a young scholar in a worn cotton gown holding nine slim stitched booklets. The characters 勸世良言 — "Good Words for Exhorting the Age" — stamp onto the screen in stark gold.]
+[VISUAL: Dual silhouette framing. Left (Gold/Cobalt): Hong Xiuquan holding a brush and jade seal. Right (Sepia/Vermilion): Zeng Guofan seated at a campaign desk stacked with imperial dispatches.]
+[VISUAL: Title card burns across ink-and-gold calligraphy: TAIPING — THE HEAVENLY KINGDOM THAT NEARLY TOOK CHINA.]
+[SFX: Deep bronze bell toll.]
+
+## 2. The examination hall and the fever dream  (original plan 2:20–9:10)
+[VISUAL: Architectural cross-section of the Canton examination compound — endless honeycomb rows of narrow brick stalls, each barely wide enough for a seated candidate and two wooden planks.]
+[SFX: Scratching of hundreds of ink brushes moving simultaneously across bamboo paper.]
+[VISUAL: Animated ink funnel. 10,000 tiny figures pour into the top of the Canton exam hall; fewer than 100 emerge at the bottom wearing official scholar caps.]
+[VISUAL: Soft sepia landscape of Guanlubu village—terraced rice paddies, mud-brick houses, low green hills.]
+[VISUAL: Four vertical examination scrolls unroll sequentially across the screen, dated 1827, 1836, 1837, and 1843. A vermilion stamp slams onto 1827.]
+[SFX: Heavy wooden seal thud.]
+[VISUAL: Street-level woodblock scene outside the examination compound. A tall Westerner in dark wool stands beside a Chinese evangelist handing out stitched tracts.]
+[VISUAL: Vermilion stamp slams onto 1836. Then 1837 unrolls—cracking visually like dried parchment.]
+[VISUAL: The muted ink-wash palette shatters abruptly into luminous gold, deep obsidian, and stark cobalt woodcuts.]
+[SFX: Low resonant drone laced with distant metallic chimes.]
+[VISUAL: Stark woodcut of a cracked Confucian tablet dissolving into embers as a bearded silhouette points toward the horizon.]
+[VISUAL: The fourth red stamp hits 1843. Vermilion ink bleeds downward across the paper like a jagged fissure.]
+[VISUAL: Split-frame revelation. Left: glowing Chinese characters from Liang Fa's booklets. Right: flashes of the 1837 fever dream snapping into place like interlocking gears.]
+[VISUAL: Map of southern China pulls back from tiny Hua County, spreading west into the jagged limestone peaks of Guangxi.]
+
+## 3. Fire in the thistle mountains  (original plan 9:10–15:20)
+[VISUAL: Animated ledger of the Qing Empire in the 1840s: population climbing past 400 million, silver draining toward British clippers at Canton, tax burden spiking sharply upward.]
+[SFX: Silver coins clinking away, replaced by the heavy creak of empty wooden grain carts.]
+[VISUAL: Inside Hua County's schoolroom, a carved wooden tablet of Confucius shatters across stone tiles. Village elders point angrily toward the door.]
+[VISUAL: Animated network web spreading across the dark green ridges of Thistle Mountain—clusters of charcoal burners, unemployed silver miners, and Hakka farmsteads linking into disciplined cells.]
+[VISUAL: Flickering torchlight inside a packed mountain barn. A gaunt, ragged charcoal burner drops to his knees, shuddering violently as followers lean closer.]
+[SFX: Crackling pinewood fire, nervous murmurs cut short by a harsh, booming voice.]
+[VISUAL: January 11, 1851. Brilliant yellow silk banners snap open against gray mountain mist. Rows of men slice off their braided Manchu queues with short knives, letting thick black hair fall loose over their shoulders.]
+[SFX: Sharp blades slicing hair, rising into a roar of twenty thousand voices.]
+
+## 4. The march to zion and life inside tianjing  (original plan 15:20–22:20)
+[VISUAL: Animated campaign map of southern China, 1851–1853. A stark gold-and-crimson arrow breaks north out of Guangxi, curves through Hunan, strikes the Yangtze River at Wuchang, and floods east toward Nanjing.]
+[SFX: Rhythmic wooden marching clappers accelerating into rushing river water.]
+[VISUAL: Two portrait medallions crack and fade on the Taiping hierarchy chart, while Yang Xiuqing's gold medallion swells visibly until it overshadows the center.]
+[VISUAL: Vast armada of river junks converging on the massive 21-mile stone walls of Nanjing. Subterranean mines blow open the Yifeng Gate as yellow-turbaned assault columns pour inside.]
+[VISUAL: Blueprint-style woodblock diagram titled "LIFE INSIDE TIANJING (1853–1856)." Animated clauses unroll from the Land System of the Heavenly Dynasty.]
+[VISUAL: Stark split-frame map of Tianjing streets. Left: all-male barracks and artisan workshops. Right: guarded all-female halls. A husband and wife speak briefly across a chalk line while a Taiping patrol officer watches.]
+[VISUAL: Camera rises above austere gray communal barracks into the gleaming gilded eaves of Hong Xiuquan's expanded Ming palace compound.]
+[VISUAL: Map of China. From Nanjing, a huge bright arrow aims straight north toward Beijing—then hesitates, splits into a thin fragile thread, and freezes inside white snowdrifts south of Tianjin.]
+[VISUAL: Kingdom Ledger graphic flashes peak metrics: Heartland — YANGTZE CONTROLLED; Qing Siege — BROKEN; Peak Momentum — JUNE 1856. Suddenly a crimson hairline crack splits the frame down the middle.]
+
+## 5. The blood bath of 1856 — the tianjing incident  (original plan 22:20–28:50)
+[VISUAL: Dim, claustrophobic interior of the East King's audience hall. Long shadows stretch across red lacquer pillars. Yang Xiuqing stands rigid, eyes lifted slightly, while Hong Xiuquan kneels slowly on cold stone.]
+[SFX: Tense, low bowed string drone. Slow footsteps echoing across stone.]
+[VISUAL: Two stark calligraphy banners appear side by side. Over Hong Xiuquan: 萬歲 (Wansui — "Ten Thousand Years"). Over Yang Xiuqing: 九千歲 (Jiuqiansui — "Nine Thousand Years"). A gold brush strikes out the nine and paints ten.]
+[VISUAL: Nighttime aerial ink-and-gold map of Nanjing. Red arrows slip silently through the city gates under driving rain on September 1, 1856, closing around the lit compound of the East King.]
+[SFX: Heavy rain, muffled hooves, the iron groan of a forced palace gate.]
+[VISUAL: Overhead architectural view of a walled yard packed with tiny silhouettes. Heavy timber doors slam shut from outside. Fire and crimson ink flood the courtyard.]
+[SFX: Heavy wooden bars dropping into place. Distant shouting drowned by a hollow roar.]
+[VISUAL: Map pulls back outside Nanjing. A massive gold banner marked "SHI DAKAI — 100,000 MEN" swells along the southern bank of the Yangtze, aimed squarely back at the Heavenly Capital.]
+[VISUAL: Hong Xiuquan retreats behind layered yellow silk curtains as two shadowy figures—his elder brothers Hong Renfa and Hong Renda—step forward clutching oversized wooden seals.]
+[VISUAL: Kingdom Ledger graphic flashes red: High Command — GUTTED; Veteran Army — SPLIT; Moral Credibility — BROKEN.]
+
+## 6. The scholar's army and the foreign mercenaries  (original plan 28:50–36:30)
+[VISUAL: Full aesthetic shift back to crisp, meticulous sepia ink-wash. A bearded middle-aged scholar in plain mourning robes sits by candlelight, brushing neat columns into a private diary while maps of Hunan cover his desk.]
+[SFX: Crisp ink brush strokes. Light rain tapping against paper windows.]
+[VISUAL: Split schematic comparing the Qing Green Standard Army (scattered dots labeled "Strangers / Unpaid / Rusted Gear") against Zeng Guofan's Xiang Army (interlocked clan-and-village web labeled "Kinship Ties / Double Pay / Confucian Drill").]
+[VISUAL: Map of the Yangtze River, 1854–1861. Blue-and-vermilion Qing gunboat squadrons inch steadily east from Hunan, retaking Wuchang, Jiujiang, and locking iron trenches around the fortress city of Anqing.]
+[VISUAL: Map zooms tight on Shanghai, 1860. Gold Taiping divisions advance toward the foreign concessions along the Huangpu River, where British and French flags flutter above warehouses and steam gunboats.]
+[VISUAL: Crisp woodblock-and-ink portrait of Frederick Townsend Ward—lean, dark-haired, wearing a dark coat and holding a riding cane—beside ranks of Western-drilled Chinese infantry in dark green turbans carrying modern rifled muskets.]
+[SFX: Crisp European snare drum rhythm, bugle note, and tight volley fire.]
+[VISUAL: Portrait transition to Major Charles George "Chinese" Gordon—calm, intense eyes, standing atop a river steamer holding a thin rattan cane over a canal siege map.]
+[VISUAL: Wide map of the Yangtze Valley, 1861–1864. Zeng Guofan's pincers close: Anqing falls (Sept 1861), Chen Yucheng is executed (1862), Li Hongzhang and Gordon seal the east (1863–64), and Zeng Guoquan's massive trench ring locks around Tianjing.]
+
+## 7. The fall of heaven and the final ledger  (original plan 36:30–42:20)
+[VISUAL: Desaturated ash-and-gold interior of Nanjing in spring 1864. Barren stalls. Gaunt defenders chewing mulberry bark along the battlements while Qing cannon puffs rise beyond the moat.]
+[SFX: Distant muffled artillery thuds. Dry wind rattling cracked roof tiles.]
+[VISUAL: Close-up on a porcelain bowl holding dark boiled wild greens beside an open, densely margin-annotated Chinese Bible. A lone candle flame flickers out.]
+[VISUAL: Return straight to the cold-open tunnel. The glowing orange spark hits the first powder keg. Cut to wide exterior shot of Nanjing's Taiping Gate—a colossal pillar of gray brick, earth, and yellow flame blasts hundreds of feet skyward.]
+[SFX: Earth-shaking subterranean detonation, crashing masonry, and roaring fire.]
+[VISUAL: The final Kingdom Ledger sweeps across the full frame—no longer gold or vermilion, just stark charcoal ink over a silent map of China as seventeen provinces dim to ash gray.]
+[SFX: Single slow bronze chime fading into quiet wind.]
+[VISUAL: Final mirror split-screen. Left: Zeng Guofan standing over Nanjing's smoking ruins, methodically disbanding his Xiang Army so Beijing will not accuse him of treason. Right: the Qing Dragon Throne fracturing silently down its center.]
+[VISUAL: Slow fade from the smoking brick breach at Nanjing back to a single wooden desk in a quiet village schoolroom. A thin, stitched yellow pamphlet rests beside an unused inkstone. Fade to black.]
