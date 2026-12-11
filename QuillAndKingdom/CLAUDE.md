@@ -18,6 +18,9 @@ renamed to this.
   **Titles too**: never lead with the "The Entire History of X in N Minutes" template (01–07 all did) — each film gets
   its own title from its own hook, checked against competitors and our earlier films (user, 2026-12-08: "we need unique
   title, to avoid inauthentic and repetitive content").
+- **Card text must fit** (user, 2026-12-11, after Cixi Part 15 shipped a cut-off 5th list line): before marking a part
+  ready, render a full-size still at the END of every card/label shot (all items shown) and check that the last line of
+  every card, list and label box sits inside it. The kit list card shrinks for 5+ items; check anything longer.
 - Remotion workspace like the others (root `npm install` only). `npx remotion studio` from this folder.
 - Channel art lives in `Quill & Kingdom History/` (logo, banner, host, watermark), drawn in `src/branding/`
   (`art.tsx` palette + quill, `HostV4.tsx` the host, `Channel.tsx` the stills). Re-render with

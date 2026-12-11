@@ -23,9 +23,20 @@ export type BeanHat =
   | "forage" // British peaked cap (Gordon)
   | "greenwrap" // Ever-Victorious Army green turban
   | "fur" // Mongol fur hat (Sengge Rinchen)
-  | "helmet"; // Taiping general: iron helmet with a red plume
+  | "helmet" // Taiping general: iron helmet with a red plume
+  // ---- 1930s–40s (11 Manchukuo) ----
+  | "peaked" // military peaked cap: crown hatColor, band hatBand, star hatStar
+  | "fieldcap" // Japanese soft field cap with a small star
+  | "pilotka" // Soviet side cap with a red star
+  | "steel" // steel helmet (hatColor), optional star
+  | "plumed" // Puyi's Manchukuo dress cap with a white plume
+  | "fedora" // civilian felt hat
+  | "scarf" // woman's head scarf tied at the side (hair still shows)
+  | "surgcap" // white cloth cap (lab / hospital)
+  // ---- Qing court (12 Cixi) ----
+  | "manchu"; // Manchu court lady's winged headdress (liangbatou): black flared board, flowers (hatColor), side tassel; hair shows below
 
-export type BeanHair = "queue" | "long" | "bun" | "western" | "curly" | "none";
+export type BeanHair = "queue" | "long" | "bun" | "western" | "curly" | "bob" | "parted" | "none";
 export type BeanOutfit =
   | "gown" // scholar's long gown, side-buttoned
   | "dragon" // Heavenly King's yellow dragon robe
@@ -40,9 +51,22 @@ export type BeanOutfit =
   | "frock" // western frock coat
   | "patrol" // British patrol jacket with frogging (Gordon)
   | "armour" // Taiping general's scale armour
-  | "deel"; // Mongol robe with fur trim
+  | "deel" // Mongol robe with fur trim
+  // ---- 1930s–40s (11 Manchukuo) ----
+  | "uniform" // military tunic: standing collar + tabs (trim), buttons, pockets, belt
+  | "soviet" // Soviet gymnastyorka: short placket, pockets, shoulder boards (trim), star buckle
+  | "greatcoat" // long double-breasted army greatcoat
+  | "kangde" // Puyi's Manchukuo dress uniform: epaulettes, sash (trim), star
+  | "suit" // western suit, shirt + tie (trim)
+  | "qipao" // 1930s qipao: high collar, diagonal fastening, piping (trim)
+  | "labcoat" // long white coat
+  | "mao" // Zhongshan (Mao) suit: turn-down collar, four pockets
+  // ---- Qing court (12 Cixi) ----
+  | "manchu" // Manchu court lady's long robe: wide diagonal border (trim), roundels, striped wave hem
+  | "dress"; // western long dress: high lace collar, button front, waist sash (trim)
 export type BeanMood = "calm" | "smug" | "angry" | "happy" | "surprised" | "worried" | "stern" | "sly";
-export type BeanProp = "spear" | "musket" | "cane" | "tracts" | "sword" | "seal" | "brush" | "scroll" | "book" | "flag" | "keg" | "hammer" | "lantern" | "shovel" | "pole" | "torch" | "none";
+export type BeanProp = "spear" | "musket" | "cane" | "tracts" | "sword" | "seal" | "brush" | "scroll" | "book" | "flag" | "keg" | "hammer" | "lantern" | "shovel" | "pole" | "torch"
+  | "rifle" | "smg" | "suitcase" | "papers" | "gunto" | "pickaxe" | "hoe" | "wateringcan" | "clipboard" | "dynamite" | "newspaper" | "flagMK" | "flagJP" | "flagSU" | "none";
 
 export interface BeanProps {
   x: number;
@@ -51,6 +75,9 @@ export interface BeanProps {
   facing?: 1 | -1;
   hat?: BeanHat;
   hatColor?: string; // plate (kingwrap), plume, cap colour
+  hatBand?: string; // band of a peaked / plumed cap
+  hatStar?: string; // star on a peaked cap / field cap / pilotka / steel helmet
+  glasses?: boolean; // round spectacles (Puyi)
   hair?: BeanHair;
   hairColor?: string;
   outfit?: BeanOutfit;
@@ -82,7 +109,7 @@ export const shade = (hex: string, k: number) => {
   return `#${[(n >> 16) & 255, (n >> 8) & 255, n & 255].map((c) => f(c).toString(16).padStart(2, "0")).join("")}`;
 };
 
-const LONG: BeanOutfit[] = ["gown", "dragon", "king", "official", "deel"];
+const LONG: BeanOutfit[] = ["gown", "dragon", "king", "official", "deel", "greatcoat", "qipao", "labcoat", "manchu", "dress"];
 const bodyPath = (bottom: number, flare: number) => {
   const w = 62 + flare;
   return `M -44 -262 C -62 -262 -64 -238 -63 -212 L ${-w} ${bottom - 34} C ${-w - 2} ${bottom - 6} -42 ${bottom} 0 ${bottom} C 42 ${bottom} ${w + 2} ${bottom - 6} ${w} ${bottom - 34} L 63 -212 C 64 -238 62 -262 44 -262 Z`;
@@ -92,6 +119,13 @@ const handAt = (side: -1 | 1, deg: number) => {
   const a = (deg * Math.PI) / 180;
   return { x: side * (SH.x + Math.sin(a) * ARM), y: SH.y + Math.cos(a) * ARM };
 };
+
+const starPath = (cx: number, cy: number, r: number) =>
+  Array.from({ length: 10 }, (_, i) => {
+    const a = (i * Math.PI) / 5 - Math.PI / 2;
+    const rr = i % 2 ? r * 0.45 : r;
+    return `${i ? "L" : "M"} ${(cx + Math.cos(a) * rr).toFixed(1)} ${(cy + Math.sin(a) * rr).toFixed(1)}`;
+  }).join(" ") + " Z";
 
 // ---------- props (drawn at the hand, in figure units) ----------
 const Prop: React.FC<{ kind: BeanProp; x: number; y: number; side: -1 | 1 }> = ({ kind, x, y, side }) => {
@@ -213,6 +247,114 @@ const Prop: React.FC<{ kind: BeanProp; x: number; y: number; side: -1 | 1 }> = (
           <path d={`M ${x - 7} ${y - 84} Q ${x - 9} ${y - 104} ${x} ${y - 122} Q ${x + 9} ${y - 104} ${x + 7} ${y - 84} Z`} fill="#ffe27a" strokeWidth={2} />
         </g>
       );
+    case "rifle": // bolt-action rifle with bayonet, held upright at the side
+      return (
+        <g {...s} transform={`rotate(${side * -10} ${x} ${y})`}>
+          <path d={`M ${x - 8} ${y + 30} L ${x - 4} ${y - 200} L ${x + 4} ${y - 200} L ${x + 8} ${y + 30} Q ${x + 14} ${y + 84} ${x} ${y + 94} Q ${x - 14} ${y + 84} ${x - 8} ${y + 30} Z`} fill="#8a5a2b" />
+          <line x1={x} y1={y - 198} x2={x} y2={y - 90} stroke="#4d555d" strokeWidth={5} />
+          <path d={`M ${x - 3} ${y - 198} L ${x} ${y - 270} L ${x + 3} ${y - 198} Z`} fill="#cfd6dc" strokeWidth={3} />
+        </g>
+      );
+    case "smg": // Soviet submachine gun with a drum magazine, held across the body
+      return (
+        <g {...s} transform={`rotate(${side * -35} ${x} ${y})`}>
+          <path d={`M ${x - 70} ${y - 8} L ${x - 20} ${y - 10} L ${x - 20} ${y + 12} L ${x - 64} ${y + 22} Z`} fill="#8a5a2b" />
+          <rect x={x - 22} y={y - 14} width={80} height={20} rx={4} fill="#3d4349" />
+          <rect x={x + 56} y={y - 8} width={44} height={9} rx={3} fill="#2a2e33" />
+          <circle cx={x + 10} cy={y + 24} r={20} fill="#3d4349" />
+        </g>
+      );
+    case "suitcase":
+      return (
+        <g {...s}>
+          <path d={`M ${x - 14} ${y + 4} Q ${x - 14} ${y - 12} ${x} ${y - 12} Q ${x + 14} ${y - 12} ${x + 14} ${y + 4}`} fill="none" strokeWidth={5} />
+          <rect x={x - 48} y={y + 4} width={96} height={68} rx={8} fill="#8a4a24" />
+          <line x1={x - 48} y1={y + 24} x2={x + 48} y2={y + 24} stroke="#5a2e14" strokeWidth={4} />
+          {[-30, 30].map((k) => <rect key={k} x={x + k - 5} y={y + 2} width={10} height={14} fill={P.gold} strokeWidth={2.5} />)}
+        </g>
+      );
+    case "papers":
+      return (
+        <g {...s}>
+          <rect x={x - 6} y={y - 70} width={60} height={80} rx={3} fill="#fbf6e6" transform={`rotate(${side * 8} ${x} ${y})`} />
+          {[0, 1, 2, 3].map((i) => <line key={i} x1={x + 4} y1={y - 54 + i * 14} x2={x + 42} y2={y - 54 + i * 14} stroke="#9a8a6a" strokeWidth={3} transform={`rotate(${side * 8} ${x} ${y})`} />)}
+          <circle cx={x + 34} cy={y - 4} r={8} fill={P.crimson} strokeWidth={2.5} transform={`rotate(${side * 8} ${x} ${y})`} />
+        </g>
+      );
+    case "gunto": // Japanese officer's sword, sheathed, held upright
+      return (
+        <g {...s}>
+          <path d={`M ${x - 4} ${y - 16} Q ${x - 10} ${y - 120} ${x + side * 10} ${y - 210} L ${x + side * 18} ${y - 206} Q ${x + 6} ${y - 120} ${x + 6} ${y - 16} Z`} fill="#24211f" />
+          <ellipse cx={x + 1} cy={y - 14} rx={16} ry={6} fill={P.gold} strokeWidth={3} />
+          <rect x={x - 5} y={y - 10} width={11} height={34} rx={3} fill="#e9dcc0" />
+        </g>
+      );
+    case "pickaxe":
+      return (
+        <g {...s}>
+          <line x1={x} y1={y + 30} x2={x + side * 8} y2={y - 140} stroke="#7a4a22" strokeWidth={9} />
+          <path d={`M ${x + side * 8 - 70} ${y - 120} Q ${x + side * 8} ${y - 160} ${x + side * 8 + 70} ${y - 120} Q ${x + side * 8} ${y - 146} ${x + side * 8 - 70} ${y - 120} Z`} fill="#6d757d" />
+        </g>
+      );
+    case "hoe":
+      return (
+        <g {...s}>
+          <line x1={x} y1={y + 70} x2={x + side * 6} y2={y - 200} stroke="#7a4a22" strokeWidth={8} />
+          <path d={`M ${x + side * 6} ${y - 196} L ${x + side * 52} ${y - 182} L ${x + side * 48} ${y - 150} L ${x + side * 8} ${y - 168} Z`} fill="#6d757d" />
+        </g>
+      );
+    case "wateringcan":
+      return (
+        <g {...s}>
+          <path d={`M ${x - 10} ${y - 6} Q ${x} ${y - 30} ${x + 30} ${y - 6}`} fill="none" strokeWidth={5} />
+          <path d={`M ${x - 30} ${y} L ${x + 40} ${y} L ${x + 34} ${y + 64} L ${x - 24} ${y + 64} Z`} fill="#3f8a5a" />
+          <path d={`M ${x + 36} ${y + 40} L ${x + side * 90 + (side < 0 ? 76 : 0)} ${y + 6}`} fill="none" stroke="#3f8a5a" strokeWidth={9} />
+        </g>
+      );
+    case "clipboard":
+      return (
+        <g {...s}>
+          <rect x={x - 4} y={y - 64} width={56} height={74} rx={4} fill="#9a6a3a" />
+          <rect x={x + 2} y={y - 54} width={44} height={58} fill="#fbf6e6" strokeWidth={3} />
+          <rect x={x + 14} y={y - 70} width={20} height={10} rx={3} fill="#8a8f96" strokeWidth={3} />
+          {[0, 1, 2].map((i) => <line key={i} x1={x + 8} y1={y - 40 + i * 14} x2={x + 38} y2={y - 40 + i * 14} stroke="#9a8a6a" strokeWidth={3} />)}
+        </g>
+      );
+    case "dynamite":
+      return (
+        <g {...s}>
+          {[-14, 0, 14].map((k) => <rect key={k} x={x + k - 7} y={y - 46} width={14} height={56} rx={5} fill="#c8323a" />)}
+          <rect x={x - 24} y={y - 26} width={48} height={8} fill="#3a2a1c" strokeWidth={2.5} />
+          <path d={`M ${x} ${y - 46} Q ${x + 10} ${y - 70} ${x + 26} ${y - 74}`} fill="none" stroke="#3a2a1c" strokeWidth={4} />
+        </g>
+      );
+    case "newspaper":
+      return (
+        <g {...s}>
+          <rect x={x - 10} y={y - 76} width={70} height={90} rx={2} fill="#f1ece0" />
+          <rect x={x - 2} y={y - 68} width={54} height={14} fill="#2a2420" strokeWidth={2} />
+          {[0, 1, 2, 3].map((i) => <line key={i} x1={x - 2} y1={y - 44 + i * 13} x2={x + 52} y2={y - 44 + i * 13} stroke="#8a8478" strokeWidth={3} />)}
+        </g>
+      );
+    case "flagMK": // Manchukuo state flag: yellow field, four stripes in the upper corner
+    case "flagJP":
+    case "flagSU": {
+      const fx = (k: number) => x + side * k;
+      const field = kind === "flagMK" ? "#f2c41f" : kind === "flagJP" ? "#fbfaf6" : "#c8282e";
+      return (
+        <g {...s}>
+          <line x1={x} y1={y + 110} x2={x} y2={y - 320} stroke="#7a4a22" strokeWidth={8} />
+          <rect x={Math.min(fx(0), fx(150))} y={y - 316} width={150} height={100} fill={field} />
+          {kind === "flagMK" &&
+            ["#d1262c", "#2a55b8", "#fbfaf6", "#1a1a1a"].map((c, i) => (
+              <rect key={c} x={Math.min(fx(0), fx(56))} y={y - 316 + i * 12} width={56} height={12} fill={c} stroke="none" />
+            ))}
+          {kind === "flagJP" && <circle cx={fx(75)} cy={y - 266} r={28} fill="#c8282e" stroke="none" />}
+          {kind === "flagSU" && <path d={starPath(fx(28), y - 292, 13)} fill={P.gold} stroke="none" />}
+          <rect x={Math.min(fx(0), fx(150))} y={y - 316} width={150} height={100} fill="none" />
+        </g>
+      );
+    }
     case "brush":
       return (
         <g {...s}>
@@ -239,6 +381,7 @@ const HairBack: React.FC<{ hair: BeanHair; c: string }> = ({ hair, c }) => {
       </g>
     );
   if (hair === "bun") return <path {...s} fill={c} d={`M -82 -320 Q -92 -262 -70 -232 L 70 -232 Q 92 -262 82 -320 Z`} />;
+  if (hair === "bob") return <path {...s} fill={c} d={`M -90 -330 Q -104 -262 -84 -238 Q -40 -250 0 -246 Q 40 -250 84 -238 Q 104 -262 90 -330 Z`} />;
   return null;
 };
 
@@ -260,6 +403,21 @@ const HairFront: React.FC<{ hair: BeanHair; c: string; hat: BeanHat }> = ({ hair
     );
   if (hair === "western")
     return <path {...s} fill={c} d={`M -80 -318 Q -80 ${top - 8} 0 ${top - 10} Q 82 ${top - 6} 80 -318 Q 70 -356 20 -366 Q -10 -350 -60 -350 Q -76 -340 -80 -318 Z`} />;
+  if (hair === "bob")
+    // 1930s waved bob: side parting, a wave over the brow
+    return (
+      <g {...s}>
+        <path fill={c} d={`M -88 -296 Q -92 ${top - 8} 0 ${top - 10} Q 92 ${top - 8} 88 -296 Q 84 -352 44 -372 Q 10 -356 -30 -370 Q -70 -368 -88 -296 Z`} />
+        <path d={`M -34 -376 Q -14 -366 2 -374`} fill="none" stroke={shade(c, 0.25)} strokeWidth={4} />
+      </g>
+    );
+  if (hair === "parted")
+    return (
+      <g {...s}>
+        <path fill={c} d={`M -80 -320 Q -80 ${top - 8} 0 ${top - 10} Q 82 ${top - 6} 80 -320 Q 74 -348 34 -360 Q 0 -352 -36 -362 Q -70 -350 -80 -320 Z`} />
+        <path d={`M -30 ${top - 6} Q -26 -370 -20 -360`} fill="none" stroke={shade(c, 0.3)} strokeWidth={4} />
+      </g>
+    );
   if (hair === "curly")
     return (
       <g {...s} fill={c}>
@@ -272,7 +430,7 @@ const HairFront: React.FC<{ hair: BeanHair; c: string; hat: BeanHat }> = ({ hair
 };
 
 // ---------- hats ----------
-const Hat: React.FC<{ hat: BeanHat; c?: string }> = ({ hat, c }) => {
+const Hat: React.FC<{ hat: BeanHat; c?: string; band?: string; star?: string }> = ({ hat, c, band, star }) => {
   const s = { stroke: INK, strokeWidth: SW - 1, strokeLinejoin: "round" as const, strokeLinecap: "round" as const };
   const top = HEAD.cy - HEAD.ry; // -396
   switch (hat) {
@@ -380,13 +538,104 @@ const Hat: React.FC<{ hat: BeanHat; c?: string }> = ({ hat, c }) => {
           <rect x={-8} y={top - 58} width={16} height={14} rx={3} fill={P.gold} />
         </g>
       );
+    case "peaked":
+      return (
+        <g {...s}>
+          <path d={`M -80 ${top + 40} L -100 ${top - 16} Q 0 ${top - 50} 100 ${top - 16} L 80 ${top + 40} Z`} fill={c ?? "#8f8150"} />
+          <path d={`M -84 ${top + 14} L 84 ${top + 14} L 80 ${top + 40} L -80 ${top + 40} Z`} fill={band ?? P.crimson} />
+          <path d={`M -78 ${top + 38} Q 0 ${top + 74} 78 ${top + 38} Q 0 ${top + 48} -78 ${top + 38} Z`} fill="#141414" />
+          <path d={starPath(0, top + 26, 11)} fill={star ?? P.gold} strokeWidth={2.5} />
+        </g>
+      );
+    case "fieldcap":
+      return (
+        <g {...s}>
+          <path d={`M -84 ${top + 44} Q -88 ${top - 22} 0 ${top - 28} Q 88 ${top - 22} 84 ${top + 44} Q 0 ${top + 28} -84 ${top + 44} Z`} fill={c ?? "#a08f5a"} />
+          <path d={`M 0 ${top - 26} L 0 ${top + 24}`} fill="none" stroke={shade(c ?? "#a08f5a", -0.25)} strokeWidth={3} />
+          <path d={`M -64 ${top + 38} Q 0 ${top + 64} 64 ${top + 38} Q 0 ${top + 44} -64 ${top + 38} Z`} fill={shade(c ?? "#a08f5a", -0.3)} />
+          <path d={starPath(0, top + 18, 10)} fill={star ?? P.gold} strokeWidth={2.5} />
+        </g>
+      );
+    case "pilotka":
+      return (
+        <g {...s}>
+          <path d={`M -78 ${top + 34} L -66 ${top - 12} Q 0 ${top - 30} 70 ${top - 20} L 80 ${top + 34} Q 0 ${top + 20} -78 ${top + 34} Z`} fill={c ?? "#7d8448"} />
+          <path d={`M -74 ${top + 12} Q 0 ${top + 2} 76 ${top + 10}`} fill="none" stroke={shade(c ?? "#7d8448", -0.3)} strokeWidth={4} />
+          <path d={starPath(-34, top + 22, 11)} fill={star ?? "#d6262c"} strokeWidth={2.5} />
+        </g>
+      );
+    case "steel":
+      return (
+        <g {...s}>
+          <path d={`M -92 ${top + 42} Q -94 ${top - 48} 0 ${top - 52} Q 94 ${top - 48} 92 ${top + 42} Q 0 ${top + 26} -92 ${top + 42} Z`} fill={c ?? "#5f6b3a"} />
+          <path d={`M -90 ${top + 32} Q 0 ${top + 14} 90 ${top + 32}`} fill="none" stroke={shade(c ?? "#5f6b3a", -0.3)} strokeWidth={5} />
+          <ellipse cx={-34} cy={top - 22} rx={20} ry={10} fill="#fff" opacity={0.18} stroke="none" />
+          {star && <path d={starPath(0, top + 2, 12)} fill={star} strokeWidth={2.5} />}
+        </g>
+      );
+    case "plumed":
+      return (
+        <g {...s}>
+          {[-14, 0, 14].map((k) => (
+            <path key={k} d={`M ${k - 8} ${top - 30} Q ${k * 3 - 30} ${top - 110} ${k * 2} ${top - 150} Q ${k * 3 + 24} ${top - 104} ${k + 8} ${top - 30} Z`} fill="#fbfaf6" strokeWidth={3.5} />
+          ))}
+          <path d={`M -72 ${top + 38} L -78 ${top - 30} Q 0 ${top - 44} 78 ${top - 30} L 72 ${top + 38} Z`} fill={c ?? "#1c2547"} />
+          <path d={`M -76 ${top + 12} L 76 ${top + 12} L 74 ${top + 38} L -74 ${top + 38} Z`} fill={band ?? P.gold} />
+          <path d={`M -74 ${top + 36} Q 0 ${top + 70} 74 ${top + 36} Q 0 ${top + 46} -74 ${top + 36} Z`} fill="#141414" />
+          <circle cx={0} cy={top - 6} r={13} fill={P.gold} strokeWidth={3} />
+          <circle cx={0} cy={top - 6} r={5} fill={P.crimson} stroke="none" />
+        </g>
+      );
+    case "fedora":
+      return (
+        <g {...s}>
+          <ellipse cx={0} cy={top + 26} rx={122} ry={20} fill={c ?? "#5a5048"} />
+          <path d={`M -66 ${top + 24} Q -72 ${top - 40} -20 ${top - 44} Q 0 ${top - 30} 20 ${top - 44} Q 72 ${top - 40} 66 ${top + 24} Z`} fill={c ?? "#5a5048"} />
+          <path d={`M -68 ${top + 6} Q 0 ${top - 4} 68 ${top + 6} L 67 ${top + 22} Q 0 ${top + 12} -67 ${top + 22} Z`} fill={band ?? "#24211f"} />
+        </g>
+      );
+    case "scarf":
+      return (
+        <g {...s}>
+          <path d={`M -88 ${top + 44} Q -94 ${top - 28} 0 ${top - 32} Q 94 ${top - 28} 88 ${top + 44} Q 0 ${top + 22} -88 ${top + 44} Z`} fill={c ?? "#d65a4a"} />
+          {[-50, -10, 30, 64].map((xx, i) => <circle key={xx} cx={xx} cy={top + (i % 2 ? 2 : 18)} r={5} fill="#fbfaf6" stroke="none" />)}
+          <path d={`M 82 ${top + 30} L 124 ${top + 8} L 118 ${top + 44} Z M 82 ${top + 30} L 116 ${top + 62} L 96 ${top + 66} Z`} fill={shade(c ?? "#d65a4a", -0.15)} />
+        </g>
+      );
+    case "surgcap":
+      return <path {...s} d={`M -82 ${top + 38} Q -86 ${top - 24} 0 ${top - 28} Q 86 ${top - 24} 82 ${top + 38} Q 0 ${top + 24} -82 ${top + 38} Z`} fill="#f2f3ef" />;
+    case "manchu": {
+      const fl = c ?? "#e0567a";
+      return (
+        <g {...s}>
+          {/* hair swept up under the frame (visible at the temples) */}
+          <path d={`M -84 ${top + 70} Q -86 ${top + 6} 0 ${top + 2} Q 86 ${top + 6} 84 ${top + 70} Q 60 ${top + 30} 0 ${top + 28} Q -60 ${top + 30} -84 ${top + 70} Z`} fill="#1f1a17" />
+          {/* the stem rising from the crown and the wide flat wing */}
+          <path d={`M -46 ${top + 18} L -58 ${top - 44} L 58 ${top - 44} L 46 ${top + 18} Z`} fill="#24201d" />
+          <path d={`M -150 ${top - 40} Q -150 ${top - 92} -120 ${top - 96} L 120 ${top - 96} Q 150 ${top - 92} 150 ${top - 40} Q 0 ${top - 54} -150 ${top - 40} Z`} fill="#2a2522" />
+          <path d={`M -126 ${top - 84} L 126 ${top - 84}`} fill="none" stroke="#4a423c" strokeWidth={3} />
+          {/* flowers + a jewel in the middle */}
+          {[-96, -60, 60, 96].map((xx, i) => (
+            <g key={xx}>
+              {[0, 72, 144, 216, 288].map((a) => <circle key={a} cx={xx + Math.cos((a * Math.PI) / 180) * 10} cy={top - 64 + Math.sin((a * Math.PI) / 180) * 10} r={8} fill={i % 3 ? fl : shade(fl, 0.3)} strokeWidth={2.5} />)}
+              <circle cx={xx} cy={top - 64} r={5} fill={P.goldLight} strokeWidth={2} />
+            </g>
+          ))}
+          <circle cx={0} cy={top - 64} r={14} fill={P.gold} />
+          <circle cx={0} cy={top - 64} r={6} fill={P.crimson} strokeWidth={2.5} />
+          {/* side tassel */}
+          <line x1={140} y1={top - 44} x2={144} y2={top + 40} stroke={fl} strokeWidth={5} />
+          <path d={`M 134 ${top + 36} L 154 ${top + 36} L 150 ${top + 70} L 138 ${top + 70} Z`} fill={fl} />
+        </g>
+      );
+    }
     default:
       return null;
   }
 };
 
 // ---------- face ----------
-const Face: React.FC<{ mood: BeanMood; look: number; beard: BeanProps["beard"]; bc: string }> = ({ mood, look, beard, bc }) => {
+const Face: React.FC<{ mood: BeanMood; look: number; beard: BeanProps["beard"]; bc: string; glasses?: boolean }> = ({ mood, look, beard, bc, glasses }) => {
   const ex = 27, ey = HEAD.cy - 6, lx = look * 7;
   const s = { stroke: INK, strokeWidth: 6, strokeLinecap: "round" as const, fill: "none" };
   const eyes =
@@ -437,6 +686,14 @@ const Face: React.FC<{ mood: BeanMood; look: number; beard: BeanProps["beard"]; 
   return (
     <g>
       {eyes}
+      {glasses && (
+        <g fill="none" stroke={INK} strokeWidth={5}>
+          {[-ex, ex].map((x) => <circle key={x} cx={x} cy={ey} r={21} fill="#fff" fillOpacity={0.12} />)}
+          <path d={`M ${-ex + 21} ${ey - 2} Q 0 ${ey - 10} ${ex - 21} ${ey - 2}`} />
+          <line x1={-ex - 21} y1={ey - 4} x2={-HEAD.rx + 2} y2={ey - 10} />
+          <line x1={ex + 21} y1={ey - 4} x2={HEAD.rx - 2} y2={ey - 10} />
+        </g>
+      )}
       {brows.map((d) => (
         <path key={d} d={d} stroke={INK} strokeWidth={7} strokeLinecap="round" fill="none" />
       ))}
@@ -596,6 +853,148 @@ const Details: React.FC<{ o: BeanOutfit; coat: string; trim: string; badge?: str
           <path d={`M -100 ${bottom - 14} Q 0 ${bottom} 100 ${bottom - 14}`} fill="none" stroke="#7a5a3a" strokeWidth={16} />
         </g>
       );
+    case "uniform":
+      return (
+        <g {...s}>
+          <path d="M -40 -266 L -34 -236 L 34 -236 L 40 -266 Z" fill={dark} />
+          <rect x={-34} y={-258} width={18} height={18} fill={trim} strokeWidth={3} />
+          <rect x={16} y={-258} width={18} height={18} fill={trim} strokeWidth={3} />
+          <line x1={0} y1={-236} x2={0} y2={-104} stroke={dark} strokeWidth={4} />
+          {[-222, -196, -170].map((y) => <circle key={y} cx={0} cy={y} r={5.5} fill={P.gold} strokeWidth={2.5} />)}
+          {[-1, 1].map((k) => (
+            <g key={k}>
+              <rect x={k > 0 ? 14 : -54} y={-224} width={40} height={32} rx={3} fill={coat} />
+              <path d={`M ${k > 0 ? 14 : -54} -224 L ${k > 0 ? 54 : -14} -224 L ${k > 0 ? 50 : -18} -210 L ${k > 0 ? 18 : -50} -210 Z`} fill={dark} strokeWidth={3} />
+            </g>
+          ))}
+          <rect x={-82} y={-150} width={164} height={18} fill="#4a3018" />
+          <rect x={-12} y={-153} width={24} height={24} rx={3} fill={P.gold} strokeWidth={3} />
+        </g>
+      );
+    case "soviet":
+      return (
+        <g {...s}>
+          <path d="M -36 -262 L -30 -240 L 30 -240 L 36 -262 Z" fill={dark} />
+          <line x1={0} y1={-240} x2={0} y2={-190} stroke={dark} strokeWidth={4} />
+          {[-228, -210, -192].map((y) => <circle key={y} cx={0} cy={y} r={5} fill={P.gold} strokeWidth={2.5} />)}
+          {[-1, 1].map((k) => (
+            <g key={k}>
+              <rect x={k > 0 ? 18 : -58} y={-214} width={40} height={30} rx={3} fill={coat} />
+              <path d={`M ${k > 0 ? 18 : -58} -214 L ${k > 0 ? 58 : -18} -214 L ${k > 0 ? 54 : -22} -200 L ${k > 0 ? 22 : -54} -200 Z`} fill={dark} strokeWidth={3} />
+              <rect x={k > 0 ? 36 : -66} y={-262} width={30} height={14} rx={3} fill={trim} strokeWidth={3} />
+            </g>
+          ))}
+          <rect x={-82} y={-150} width={164} height={18} fill="#5a3a1c" />
+          <rect x={-14} y={-154} width={28} height={26} rx={3} fill={P.gold} strokeWidth={3} />
+          <path d={starPath(0, -141, 9)} fill={P.crimson} strokeWidth={2} />
+        </g>
+      );
+    case "greatcoat":
+      return (
+        <g {...s}>
+          <path d="M -50 -264 L -6 -200 L -52 -228 Z M 50 -264 L 6 -200 L 52 -228 Z" fill={dark} />
+          {[-190, -160, -130, -100].map((y) => [-24, 24].map((xx) => <circle key={`${y}${xx}`} cx={xx} cy={y} r={5.5} fill={P.gold} strokeWidth={2.5} />))}
+          <path d={`M 8 -200 L 8 ${bottom}`} fill="none" stroke={dark} strokeWidth={4} />
+          <rect x={-90} y={-150} width={180} height={16} fill={dark} />
+          <path d={`M -100 ${bottom - 16} Q 0 ${bottom - 4} 100 ${bottom - 16}`} fill="none" stroke={dark} strokeWidth={8} />
+        </g>
+      );
+    case "kangde":
+      return (
+        <g {...s}>
+          <path d="M -40 -266 L -34 -238 L 34 -238 L 40 -266 Z" fill={P.gold} />
+          {[-1, 1].map((k) => (
+            <g key={k}>
+              <ellipse cx={k * 58} cy={-256} rx={26} ry={12} fill={P.gold} />
+              {[0, 1, 2, 3].map((i) => <line key={i} x1={k * (44 + i * 8)} y1={-250} x2={k * (42 + i * 8)} y2={-234} stroke={P.goldDeep} strokeWidth={3} />)}
+            </g>
+          ))}
+          <path d="M -60 -246 L 70 -120" fill="none" stroke={trim} strokeWidth={18} />
+          {[-222, -198, -174, -150].map((y) => <circle key={y} cx={-6} cy={y} r={5} fill={P.gold} strokeWidth={2.5} />)}
+          <path d={starPath(-36, -196, 16)} fill={P.goldLight} strokeWidth={3} />
+          <path d="M -46 -248 Q -20 -220 6 -236" fill="none" stroke={P.gold} strokeWidth={5} />
+          <rect x={-82} y={-132} width={164} height={16} fill={P.gold} />
+        </g>
+      );
+    case "suit":
+      return (
+        <g {...s}>
+          <path d="M -34 -262 L 0 -180 L 34 -262 Z" fill="#fbfaf6" />
+          <path d="M -8 -250 L 0 -240 L 8 -250 L 6 -196 L 0 -184 L -6 -196 Z" fill={trim} strokeWidth={3} />
+          <path d="M -48 -262 L -8 -176 L -12 -104 M 48 -262 L 8 -176 L 12 -104" fill="none" stroke={dark} strokeWidth={6} />
+          <path d="M -48 -262 L -26 -214 L -40 -206 Z M 48 -262 L 26 -214 L 40 -206 Z" fill={dark} />
+          {[-160, -134].map((y) => <circle key={y} cx={10} cy={y} r={5} fill={dark} strokeWidth={2.5} />)}
+          <path d="M -60 -222 L -38 -222 L -40 -214 L -60 -214 Z" fill="#fbfaf6" strokeWidth={2.5} />
+        </g>
+      );
+    case "qipao":
+      return (
+        <g {...s}>
+          <rect x={-34} y={-268} width={68} height={22} rx={6} fill={trim} />
+          <path d={`M -6 -246 Q 30 -236 44 -200`} fill="none" stroke={trim} strokeWidth={8} />
+          {[[18, -240], [38, -214]].map(([xx, yy]) => <circle key={xx} cx={xx} cy={yy} r={6} fill={P.gold} strokeWidth={2.5} />)}
+          {[[-40, -180], [30, -140], [-20, -100], [40, -84], [-50, -120]].map(([xx, yy]) => (
+            <g key={`${xx}${yy}`}>
+              {[0, 72, 144, 216, 288].map((a) => <circle key={a} cx={xx + Math.cos((a * Math.PI) / 180) * 8} cy={yy + Math.sin((a * Math.PI) / 180) * 8} r={6} fill={shade(coat, 0.35)} stroke="none" />)}
+              <circle cx={xx} cy={yy} r={4} fill={P.gold} stroke="none" />
+            </g>
+          ))}
+          <path d={`M -100 ${bottom - 14} Q 0 ${bottom - 2} 100 ${bottom - 14}`} fill="none" stroke={trim} strokeWidth={9} />
+          <line x1={62} y1={bottom - 70} x2={64} y2={bottom} stroke={dark} strokeWidth={4} />
+        </g>
+      );
+    case "manchu":
+      return (
+        <g {...s}>
+          <path d={`M -40 -262 Q -6 -240 4 -244 Q 34 -238 58 -196 L 72 -196 Q 44 -250 6 -262 Z`} fill={trim} />
+          {[[-40, -186], [26, -150], [-30, -112], [36, -96]].map(([xx, yy]) => (
+            <g key={`${xx}${yy}`}>
+              <circle cx={xx} cy={yy} r={15} fill={shade(coat, 0.3)} strokeWidth={3} />
+              <circle cx={xx} cy={yy} r={6} fill={P.gold} strokeWidth={2} />
+            </g>
+          ))}
+          <rect x={-110} y={bottom - 44} width={220} height={44} fill={trim} />
+          {[0, 1, 2].map((k) => (
+            <path key={k} d={`M -110 ${bottom - 6 - k * 12} Q -73 ${bottom - 18 - k * 12} -36 ${bottom - 6 - k * 12} Q 0 ${bottom - 18 - k * 12} 36 ${bottom - 6 - k * 12} Q 73 ${bottom - 18 - k * 12} 110 ${bottom - 6 - k * 12}`} fill="none" stroke={[P.royal, "#fbfaf6", P.crimson][k]} strokeWidth={5} />
+          ))}
+          <path d={`M -110 ${bottom - 44} L 110 ${bottom - 44}`} fill="none" />
+        </g>
+      );
+    case "dress":
+      return (
+        <g {...s}>
+          <path d="M -34 -264 Q 0 -240 34 -264 L 30 -250 Q 0 -230 -30 -250 Z" fill="#fbfaf6" />
+          {[-226, -200, -174].map((y) => <circle key={y} cx={0} cy={y} r={5} fill={shade(coat, 0.4)} strokeWidth={2.5} />)}
+          <rect x={-90} y={-160} width={180} height={18} fill={trim} />
+          <path d={`M -100 ${bottom - 26} Q 0 ${bottom - 12} 100 ${bottom - 26}`} fill="none" stroke={shade(coat, -0.25)} strokeWidth={7} />
+          <path d={`M -30 -142 L -44 ${bottom} M 30 -142 L 44 ${bottom}`} fill="none" stroke={shade(coat, -0.15)} strokeWidth={3} />
+        </g>
+      );
+    case "labcoat":
+      return (
+        <g {...s}>
+          <path d="M -26 -262 L 0 -206 L 26 -262 Z" fill={trim} />
+          <path d={`M -46 -262 L -6 -196 L -6 ${bottom} M 46 -262 L 6 -196`} fill="none" stroke="#c9cac4" strokeWidth={6} />
+          {[-178, -146, -114].map((y) => <circle key={y} cx={12} cy={y} r={5} fill="#e4e5e0" strokeWidth={2.5} />)}
+          <rect x={30} y={-224} width={34} height={26} fill="#f2f3ef" strokeWidth={3} />
+          <rect x={-70} y={-120} width={40} height={34} fill="#f2f3ef" strokeWidth={3} />
+        </g>
+      );
+    case "mao":
+      return (
+        <g {...s}>
+          <path d="M -40 -264 L -12 -240 L 0 -246 L 12 -240 L 40 -264 Z" fill={dark} />
+          <line x1={0} y1={-244} x2={0} y2={-104} stroke={dark} strokeWidth={4} />
+          {[-226, -200, -174, -148, -122].map((y) => <circle key={y} cx={0} cy={y} r={5} fill={dark} strokeWidth={2.5} />)}
+          {[-1, 1].map((k) => (
+            <g key={k}>
+              <rect x={k > 0 ? 16 : -54} y={-222} width={38} height={28} rx={3} fill={coat} />
+              <path d={`M ${k > 0 ? 16 : -54} -222 L ${k > 0 ? 54 : -16} -222 L ${k > 0 ? 52 : -18} -210 L ${k > 0 ? 18 : -52} -210 Z`} fill={dark} strokeWidth={3} />
+              <rect x={k > 0 ? 18 : -66} y={-152} width={48} height={38} rx={3} fill={coat} />
+            </g>
+          ))}
+        </g>
+      );
     default:
       return null;
   }
@@ -608,6 +1007,9 @@ export const Bean: React.FC<BeanProps> = ({
   facing = 1,
   hat = "none",
   hatColor,
+  hatBand,
+  hatStar,
+  glasses = false,
   hair = "none",
   hairColor = "#231c18",
   outfit = "peasant",
@@ -639,7 +1041,7 @@ export const Bean: React.FC<BeanProps> = ({
   // kneeling / sitting lower the whole upper figure; walking bobs it
   const lift = pose === "kneel" ? 74 : pose === "sit" ? 52 : walk === undefined ? 0 : -Math.abs(Math.sin(walk)) * 7;
   const trousers = !long && outfit !== "frock" && outfit !== "patrol" && outfit !== "eva";
-  const legC = outfit === "frock" || outfit === "patrol" || outfit === "eva" ? "#26232a" : shade(coat, -0.45);
+  const legC = outfit === "frock" || outfit === "patrol" || outfit === "eva" ? "#26232a" : outfit === "uniform" || outfit === "soviet" || outfit === "mao" || outfit === "kangde" ? shade(coat, -0.18) : shade(coat, -0.45);
   // hands: arms behind the body when hanging, in front when raised
   const arm = (side: -1 | 1, h: { x: number; y: number }, hold: BeanProp) => (
     <g key={side}>
@@ -724,8 +1126,8 @@ export const Bean: React.FC<BeanProps> = ({
       <g transform={`rotate(${nod} 0 ${HEAD.cy + HEAD.ry - 10})`}>
         <ellipse cx={0} cy={HEAD.cy} rx={HEAD.rx} ry={HEAD.ry} fill={`url(#h${id})`} stroke={INK} strokeWidth={SW} />
         <HairFront hair={hair} c={hairColor} hat={hat} />
-        <Face mood={mood} look={look} beard={beard} bc={beardColor} />
-        <Hat hat={hat} c={hatColor} />
+        <Face mood={mood} look={look} beard={beard} bc={beardColor} glasses={glasses} />
+        <Hat hat={hat} c={hatColor} band={hatBand} star={hatStar} />
       </g>
       </g>
     </g>

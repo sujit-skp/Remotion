@@ -7,8 +7,7 @@ media/videos/Taiping-4K.mp4 (51:29, 3840×2160, 92670/92670 frames, −16.6 LUFS
 (Film-level mixcheck said 21.3 dB / 15 spots: an alignment artefact on the 51-min file — null test of film vs Part 5 at 10:50–11:10
 after a 16-sample alignment = −43 dB residual, i.e. identical mix; every part measured 26–27 dB, 0 spots.) All 20 joins checked
 both sides. Thumbnails Th1–4 4K PNG, community cards 1–4, Package.md re-checked against the film.
-Left for the user: OK the film → then delete media/videos/parts/, Taiping-PartN-4K.mp4, qcN.*, render4k-pN.log, chain.log
-(keep the film + qc-film.*); decide ai-content for Th1/Th2; commit code/docs when asked.
+Cleanup done 2026-12-10 (parts, per-part QC/logs, VO logs, temp Chrome profiles deleted); committed + pushed 186de89.
 
 ## (older) RESUME HERE — NEXT SESSION (written 2026-12-10 ~10:45; user moved to a new session)
 State: **Parts 1–7 rendered in 4K + QC PASS** (media/videos/Taiping-Part1..7-4K.mp4 + parts/Taiping-4K-01..07.mp4).

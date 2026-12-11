@@ -1,0 +1,3017 @@
+[
+{
+"i": 0,
+"ch": 0,
+"par": 0,
+"w0": 0,
+"start": 0.03,
+"end": 8.5,
+"text": "On a humid morning in August 1945, a small twin-engine transport plane sits idling on a muddy airfield in northeastern China."
+},
+{
+"i": 1,
+"ch": 0,
+"par": 0,
+"w0": 21,
+"start": 9.049,
+"end": 16.489,
+"text": "Inside the wooden terminal building beside the runway, a thirty-nine-year-old man in round tortoiseshell glasses nervously adjusts his military coat."
+},
+{
+"i": 2,
+"ch": 0,
+"par": 0,
+"w0": 41,
+"start": 17.149,
+"end": 25.469,
+"text": "Around his feet sit leather suitcases packed with pearls, jade seals, and rolled scrolls—the portable fragments of a three-hundred-year-old dynasty."
+},
+{
+"i": 3,
+"ch": 0,
+"par": 1,
+"w0": 62,
+"start": 26.015,
+"end": 27.455,
+"text": "He is waiting for the next plane."
+},
+{
+"i": 4,
+"ch": 0,
+"par": 1,
+"w0": 69,
+"start": 28.159,
+"end": 31.718,
+"text": "Within hours, he expects to be airborne, bound for Japan."
+},
+{
+"i": 5,
+"ch": 0,
+"par": 2,
+"w0": 79,
+"start": 32.695,
+"end": 36.015,
+"text": "Then the drone of unfamiliar engines breaks through the clouds."
+},
+{
+"i": 6,
+"ch": 0,
+"par": 3,
+"w0": 89,
+"start": 36.865,
+"end": 41.225,
+"text": "Soviet transport aircraft touch down on the same strip without asking permission."
+},
+{
+"i": 7,
+"ch": 0,
+"par": 3,
+"w0": 101,
+"start": 41.559,
+"end": 45.999,
+"text": "Out of their hatches spill Red Army airborne troops, submachine guns raised."
+},
+{
+"i": 8,
+"ch": 0,
+"par": 3,
+"w0": 113,
+"start": 46.609,
+"end": 48.889,
+"text": "Within minutes, the terminal is surrounded."
+},
+{
+"i": 9,
+"ch": 0,
+"par": 3,
+"w0": 119,
+"start": 49.539,
+"end": 52.979,
+"text": "The Japanese guards at the airfield put down their weapons without a fight."
+},
+{
+"i": 10,
+"ch": 0,
+"par": 4,
+"w0": 132,
+"start": 53.895,
+"end": 55.815,
+"text": "The man in the glasses steps forward."
+},
+{
+"i": 11,
+"ch": 0,
+"par": 4,
+"w0": 139,
+"start": 56.209,
+"end": 59.168,
+"text": "His name is Aisin-Gioro Puyi."
+},
+{
+"i": 12,
+"ch": 0,
+"par": 4,
+"w0": 144,
+"start": 59.809,
+"end": 63.249,
+"text": "Twice he had been the Son of Heaven, Emperor of China."
+},
+{
+"i": 13,
+"ch": 0,
+"par": 4,
+"w0": 155,
+"start": 63.889,
+"end": 73.808,
+"text": "For the past eleven years, he had been Emperor Kangde of Manchukuo—a nation of more than forty million people, larger than France and Germany combined."
+},
+{
+"i": 14,
+"ch": 0,
+"par": 5,
+"w0": 181,
+"start": 74.757,
+"end": 78.757,
+"text": "Except most of the world refused to recognize it as a real country."
+},
+{
+"i": 15,
+"ch": 0,
+"par": 6,
+"w0": 194,
+"start": 79.389,
+"end": 87.067,
+"text": "Between 1932 and 1945, the Empire of Japan attempted one of the most audacious political illusions in modern history."
+},
+{
+"i": 16,
+"ch": 0,
+"par": 6,
+"w0": 213,
+"start": 87.62,
+"end": 96.66,
+"text": "Out of a contested frontier, rogue army officers, corporate railway magnates, and modernist architects manufactured an entire nation-state from scratch."
+},
+{
+"i": 17,
+"ch": 0,
+"par": 6,
+"w0": 233,
+"start": 97.3,
+"end": 100.5,
+"text": "They built a brand-new futuristic capital out of bare steppe."
+},
+{
+"i": 18,
+"ch": 0,
+"par": 6,
+"w0": 243,
+"start": 101.16,
+"end": 104.879,
+"text": "They launched the fastest air-conditioned luxury express train in Asia."
+},
+{
+"i": 19,
+"ch": 0,
+"par": 6,
+"w0": 253,
+"start": 105.22,
+"end": 109.98,
+"text": "They ran Hollywood-scale film studios to broadcast the myth of a five-race utopia."
+},
+{
+"i": 20,
+"ch": 0,
+"par": 6,
+"w0": 266,
+"start": 110.65,
+"end": 122.37,
+"text": "And at the center of the stage, they placed China's deposed child emperor—giving him a palace, a golden orchid crest, and an army, while forbidding him from walking out his own front gate without Japanese permission."
+},
+{
+"i": 21,
+"ch": 0,
+"par": 7,
+"w0": 303,
+"start": 123.206,
+"end": 138.566,
+"text": "Yet beneath the marble ministries and streamlined steel lay something far darker: an unaccountable military laboratory that broke the League of Nations, bankrupted millions of Japanese dreams, and housed the most horrific secret weapons program of the Second World War."
+},
+{
+"i": 22,
+"ch": 0,
+"par": 8,
+"w0": 343,
+"start": 139.406,
+"end": 144.605,
+"text": "In eleven days in August 1945, the entire apparatus evaporated."
+},
+{
+"i": 23,
+"ch": 0,
+"par": 9,
+"w0": 353,
+"start": 145.155,
+"end": 158.514,
+"text": "This is the anatomy of Manchukuo—how a railway built an empire, how an empire built a fake country, and how the man sitting on its throne ended his days walking into his own palace as an ordinary visitor."
+},
+{
+"i": 24,
+"ch": 1,
+"par": 10,
+"w0": 392,
+"start": 159.3,
+"end": 169.76,
+"text": "To understand how a country could be invented overnight in 1932, you have to look at the strange, empty geography that three empires spent a century fighting over."
+},
+{
+"i": 25,
+"ch": 1,
+"par": 11,
+"w0": 420,
+"start": 170.62,
+"end": 184.06,
+"text": "On a map, Manchuria sits like a vast horseshoe of black-earth plains cupped inside forested mountain ranges—the Greater and Lesser Khingan to the west and north, the Changbai Mountains along the Korean border to the east."
+},
+{
+"i": 26,
+"ch": 1,
+"par": 11,
+"w0": 457,
+"start": 184.384,
+"end": 190.744,
+"text": "Beneath its soil lay some of the richest untapped coal, iron ore, and timber deposits in East Asia."
+},
+{
+"i": 27,
+"ch": 1,
+"par": 12,
+"w0": 475,
+"start": 191.63,
+"end": 197.35,
+"text": "Yet for more than two hundred years, this enormous territory was deliberately kept nearly empty."
+},
+{
+"i": 28,
+"ch": 1,
+"par": 13,
+"w0": 490,
+"start": 197.94,
+"end": 211.199,
+"text": "In 1644, when the Manchu bannermen swept through the Great Wall and conquered Ming China to found the Qing Dynasty, they did not want their ancestral homeland absorbed by the vast Han Chinese majority they now ruled."
+},
+{
+"i": 29,
+"ch": 1,
+"par": 13,
+"w0": 527,
+"start": 211.884,
+"end": 223.004,
+"text": "So the Qing emperors drew a physical boundary across the landscape: hundreds of miles of earthen embankments planted with dense rows of willow trees, punctuated by guarded gates."
+},
+{
+"i": 30,
+"ch": 1,
+"par": 13,
+"w0": 555,
+"start": 223.404,
+"end": 229.764,
+"text": "Known as the Willow Palisade, it was designed to preserve Manchuria as an imperial hunting reserve and ethnic sanctuary."
+},
+{
+"i": 31,
+"ch": 1,
+"par": 13,
+"w0": 574,
+"start": 230.434,
+"end": 233.674,
+"text": "Han Chinese migration into the region was officially restricted."
+},
+{
+"i": 32,
+"ch": 1,
+"par": 14,
+"w0": 583,
+"start": 234.51,
+"end": 237.47,
+"text": "For two centuries, that policy largely held."
+},
+{
+"i": 33,
+"ch": 1,
+"par": 14,
+"w0": 590,
+"start": 237.934,
+"end": 245.574,
+"text": "Then, in the late nineteenth century, two aggressive industrial powers arrived at the borders—and realized the Qing were too weak to guard the vault."
+},
+{
+"i": 34,
+"ch": 1,
+"par": 15,
+"w0": 615,
+"start": 246.16,
+"end": 247.72,
+"text": "First came Imperial Russia."
+},
+{
+"i": 35,
+"ch": 1,
+"par": 15,
+"w0": 619,
+"start": 248.344,
+"end": 257.223,
+"text": "Tsar Nicholas the Second was building the Trans-Siberian Railway, the longest rail corridor on earth, to bind European Russia to the Pacific port of Vladivostok."
+},
+{
+"i": 36,
+"ch": 1,
+"par": 15,
+"w0": 644,
+"start": 257.744,
+"end": 264.304,
+"text": "Routing the tracks around Manchuria's northern curve along the Amur River meant hundreds of extra miles of frozen swamp and mountain."
+},
+{
+"i": 37,
+"ch": 1,
+"par": 15,
+"w0": 665,
+"start": 264.864,
+"end": 269.144,
+"text": "Cutting straight across Chinese Manchuria shaved hundreds of miles off the journey."
+},
+{
+"i": 38,
+"ch": 1,
+"par": 16,
+"w0": 677,
+"start": 269.734,
+"end": 279.834,
+"text": "In 1896, following China's humiliating defeat by Japan in the First Sino-Japanese War, Russia pressured the weakened Qing court into a secret concession."
+},
+{
+"i": 39,
+"ch": 1,
+"par": 16,
+"w0": 700,
+"start": 280.453,
+"end": 293.973,
+"text": "Moscow received permission to build the Chinese Eastern Railway directly across northern Manchuria—and two years later, a southern branch running all the way down to the ice-free warm-water harbor of Port Arthur on the Liaodong Peninsula."
+},
+{
+"i": 40,
+"ch": 1,
+"par": 17,
+"w0": 737,
+"start": 294.819,
+"end": 299.299,
+"text": "Around those railway junctions, Russia built European cities in the middle of China."
+},
+{
+"i": 41,
+"ch": 1,
+"par": 17,
+"w0": 750,
+"start": 299.623,
+"end": 310.583,
+"text": "Harbin rose out of muddy river flats in 1898 with onion-domed Orthodox cathedrals, cobblestone boulevards, Russian banks, and Cyrillic street signs."
+},
+{
+"i": 42,
+"ch": 1,
+"par": 17,
+"w0": 771,
+"start": 311.273,
+"end": 316.393,
+"text": "And to guard the tracks, Russia stationed tens of thousands of troops inside Qing territory."
+},
+{
+"i": 43,
+"ch": 1,
+"par": 18,
+"w0": 786,
+"start": 317.279,
+"end": 320.358,
+"text": "Watching from across the Sea of Japan, Tokyo panicked."
+},
+{
+"i": 44,
+"ch": 1,
+"par": 19,
+"w0": 795,
+"start": 321.279,
+"end": 330.319,
+"text": "Meiji Japan had modernized at breakneck speed since 1868, transforming from a feudal archipelago into an industrial military power."
+},
+{
+"i": 45,
+"ch": 1,
+"par": 19,
+"w0": 814,
+"start": 330.513,
+"end": 340.952,
+"text": "Yet Japan had a structural vulnerability that terrified its generals and economists alike: the home islands lacked iron ore, oil, and enough farmland to feed a surging population."
+},
+{
+"i": 46,
+"ch": 1,
+"par": 19,
+"w0": 842,
+"start": 341.593,
+"end": 348.353,
+"text": "To Japanese strategists, a Russian-dominated Manchuria and Korea looked like a dagger pointed directly at the heart of Tokyo."
+},
+{
+"i": 47,
+"ch": 1,
+"par": 20,
+"w0": 861,
+"start": 349.069,
+"end": 355.969,
+"text": "In February 1904, Japan struck first, launching a surprise torpedo attack on the Russian fleet at Port Arthur."
+},
+{
+"i": 48,
+"ch": 1,
+"par": 20,
+"w0": 879,
+"start": 356.533,
+"end": 363.973,
+"text": "Nineteen months of brutal, industrial trench warfare followed across the Manchurian plains—a dress rehearsal for the First World War."
+},
+{
+"i": 49,
+"ch": 1,
+"par": 20,
+"w0": 899,
+"start": 364.233,
+"end": 371.012,
+"text": "When the dust settled in September 1905, Japan had shocked the world by defeating a major European empire."
+},
+{
+"i": 50,
+"ch": 1,
+"par": 21,
+"w0": 917,
+"start": 371.899,
+"end": 378.019,
+"text": "The Treaty of Portsmouth did not give Japan ownership of Manchuria—legally, the region remained Chinese soil."
+},
+{
+"i": 51,
+"ch": 1,
+"par": 21,
+"w0": 934,
+"start": 378.583,
+"end": 388.982,
+"text": "Instead, Japan inherited something far more potent: Russia's leased territory around Port Arthur and Dalian, and the southern half of Russia's railway line stretching north toward Changchun."
+},
+{
+"i": 52,
+"ch": 1,
+"par": 22,
+"w0": 961,
+"start": 389.989,
+"end": 399.469,
+"text": "To run that track, Tokyo created a company in 1906 that looked like a railroad on paper, but functioned like a colonial government in practice."
+},
+{
+"i": 53,
+"ch": 1,
+"par": 23,
+"w0": 986,
+"start": 400.019,
+"end": 406.179,
+"text": "It was called the South Manchuria Railway Company—known universally by its Japanese shorthand, Mantetsu."
+},
+{
+"i": 54,
+"ch": 1,
+"par": 23,
+"w0": 1001,
+"start": 406.678,
+"end": 412.198,
+"text": "Half-owned by the Japanese government, Mantetsu was often compared to the British East India Company."
+},
+{
+"i": 55,
+"ch": 1,
+"par": 23,
+"w0": 1016,
+"start": 412.668,
+"end": 414.468,
+"text": "It did not just run locomotives."
+},
+{
+"i": 56,
+"ch": 1,
+"par": 23,
+"w0": 1022,
+"start": 414.828,
+"end": 419.868,
+"text": "It owned the gigantic open-pit coal mines at Fushun and the ironworks at Anshan."
+},
+{
+"i": 57,
+"ch": 1,
+"par": 23,
+"w0": 1036,
+"start": 420.558,
+"end": 431.118,
+"text": "It built modernist hotels, Western-style hospitals, agricultural labs, and its own sprawling intelligence and economic Research Department that grew to thousands of staff."
+},
+{
+"i": 58,
+"ch": 1,
+"par": 23,
+"w0": 1059,
+"start": 431.618,
+"end": 442.858,
+"text": "Along a narrow corridor flanking its tracks—the South Manchuria Railway Zone—Japanese police patrolled, Japanese courts sat, and a dedicated garrison of the Imperial Japanese Army stood watch."
+},
+{
+"i": 59,
+"ch": 1,
+"par": 24,
+"w0": 1088,
+"start": 443.724,
+"end": 446.243,
+"text": "That garrison was called the Kwantung Army."
+},
+{
+"i": 60,
+"ch": 1,
+"par": 25,
+"w0": 1095,
+"start": 446.784,
+"end": 462.624,
+"text": "Meanwhile, the old ban on settlement had crumbled, and after the Qing Dynasty collapsed in 1912, millions of impoverished Han Chinese peasants from Shandong and Hebei poured northward by train and junk, clearing the prairies and planting soybeans."
+},
+{
+"i": 61,
+"ch": 1,
+"par": 25,
+"w0": 1133,
+"start": 463.308,
+"end": 467.468,
+"text": "By 1930, Manchuria was no longer an empty Manchu preserve."
+},
+{
+"i": 62,
+"ch": 1,
+"par": 25,
+"w0": 1143,
+"start": 468.008,
+"end": 482.728,
+"text": "Its population had exploded to roughly thirty million—overwhelmingly Han Chinese, ruled not by a unified Beijing government, but by a savvy, ruthless former bandit turned regional warlord named Zhang Zuolin, the \"Old Marshal.\""
+},
+{
+"i": 63,
+"ch": 1,
+"par": 26,
+"w0": 1177,
+"start": 483.514,
+"end": 491.794,
+"text": "For years, Japan tried to work through Zhang Zuolin, propping him up with money and weapons while expecting him to protect Mantetsu's monopoly."
+},
+{
+"i": 64,
+"ch": 1,
+"par": 26,
+"w0": 1200,
+"start": 492.078,
+"end": 504.738,
+"text": "But by 1928, Zhang was growing too independent, building rival Chinese railways that threatened to siphon traffic away from Japanese tracks, while Chiang Kai-shek's Nationalist armies marched north to reunify China."
+},
+{
+"i": 65,
+"ch": 1,
+"par": 27,
+"w0": 1231,
+"start": 505.644,
+"end": 511.564,
+"text": "A radical colonel in the Kwantung Army named Kōmoto Daisaku decided that diplomacy was finished."
+},
+{
+"i": 66,
+"ch": 1,
+"par": 27,
+"w0": 1246,
+"start": 512.178,
+"end": 521.337,
+"text": "Without authorization from Tokyo, without telling the Prime Minister, and without telling the Emperor, Kōmoto's men packed explosives at a railway crossing outside Mukden."
+},
+{
+"i": 67,
+"ch": 1,
+"par": 27,
+"w0": 1270,
+"start": 521.748,
+"end": 529.064,
+"text": "On June 4, 1928, as Zhang Zuolin's armored private train rolled through, the blast tore it apart."
+},
+{
+"i": 68,
+"ch": 1,
+"par": 27,
+"w0": 1287,
+"start": 529.315,
+"end": 531.527,
+"text": "The warlord died within hours."
+},
+{
+"i": 69,
+"ch": 1,
+"par": 28,
+"w0": 1292,
+"start": 532.077,
+"end": 542.237,
+"text": "The assassination backfired politically—Zhang's son, the \"Young Marshal\" Zhang Xueliang, took over and within months pledged allegiance to Chiang Kai-shek's Nationalist Republic."
+},
+{
+"i": 70,
+"ch": 1,
+"par": 28,
+"w0": 1315,
+"start": 542.776,
+"end": 546.976,
+"text": "Yet the aftermath inside Japan proved far more dangerous than the blast itself."
+},
+{
+"i": 71,
+"ch": 1,
+"par": 28,
+"w0": 1328,
+"start": 547.566,
+"end": 555.606,
+"text": "When Prime Minister Tanaka Giichi tried to court-martial Kōmoto for insubordination, the Imperial Army closed ranks to protect its reputation."
+},
+{
+"i": 72,
+"ch": 1,
+"par": 28,
+"w0": 1348,
+"start": 555.986,
+"end": 560.626,
+"text": "Tanaka's government fell. Kōmoto received only an administrative suspension."
+},
+{
+"i": 73,
+"ch": 1,
+"par": 29,
+"w0": 1357,
+"start": 561.422,
+"end": 571.902,
+"text": "A lethal precedent had just been written into the bloodstream of the Japanese military: a junior officer on the frontier could murder a head of state, defy Tokyo, and walk away unpunished."
+},
+{
+"i": 74,
+"ch": 1,
+"par": 30,
+"w0": 1389,
+"start": 572.872,
+"end": 580.232,
+"text": "Three years later, two far smarter officers inside the Kwantung Army decided to take that lesson to its logical conclusion."
+},
+{
+"i": 75,
+"ch": 2,
+"par": 31,
+"w0": 1409,
+"start": 581.132,
+"end": 589.892,
+"text": "If Kōmoto Daisaku had been a crude assassin, the man who arrived at Kwantung Army headquarters in late 1928 was an apocalyptic visionary."
+},
+{
+"i": 76,
+"ch": 2,
+"par": 32,
+"w0": 1432,
+"start": 590.492,
+"end": 598.132,
+"text": "Lieutenant Colonel Ishiwara Kanji was eccentric, fiercely intelligent, and devoted to Nichiren Buddhism."
+},
+{
+"i": 77,
+"ch": 2,
+"par": 32,
+"w0": 1445,
+"start": 598.576,
+"end": 606.256,
+"text": "While stationed in Germany after the First World War, Ishiwara had studied European total war and reached a chilling conclusion."
+},
+{
+"i": 78,
+"ch": 2,
+"par": 32,
+"w0": 1465,
+"start": 606.866,
+"end": 616.986,
+"text": "Human history, he believed, was hurtling toward one final, cataclysmic war between East and West—specifically between Japan, champion of Asia, and the United States."
+},
+{
+"i": 79,
+"ch": 2,
+"par": 33,
+"w0": 1490,
+"start": 617.922,
+"end": 623.602,
+"text": "In Ishiwara's mind, Japan could never survive that coming war as a resource-poor island chain."
+},
+{
+"i": 80,
+"ch": 2,
+"par": 33,
+"w0": 1505,
+"start": 623.986,
+"end": 639.585,
+"text": "To build a self-sufficient fortress economy capable of fighting a modern industrial superpower, Japan needed Manchuria's coal, iron, food, and strategic depth—not leased by treaty, not negotiated with Chinese warlords, but owned outright."
+},
+{
+"i": 81,
+"ch": 2,
+"par": 34,
+"w0": 1539,
+"start": 640.093,
+"end": 652.326,
+"text": "By 1931, the Great Depression had smashed Japan's silk exports, plunged rural prefectures into famine, and radicalized both young officers and desperate farmers."
+},
+{
+"i": 82,
+"ch": 2,
+"par": 34,
+"w0": 1562,
+"start": 652.938,
+"end": 664.098,
+"text": "Inside the Kwantung Army, Ishiwara found his ideal operational partner: Colonel Itagaki Seishirō, a cool-headed master of logistics and secret politics."
+},
+{
+"i": 83,
+"ch": 2,
+"par": 35,
+"w0": 1583,
+"start": 665.044,
+"end": 678.604,
+"text": "Together, with a tiny circle of co-conspirators—and once again, in flat defiance of Tokyo's civilian government—they drafted a plan to seize a territory three times the size of Japan using barely ten thousand troops."
+},
+{
+"i": 84,
+"ch": 2,
+"par": 36,
+"w0": 1619,
+"start": 679.254,
+"end": 680.814,
+"text": "All they needed was a spark."
+},
+{
+"i": 85,
+"ch": 2,
+"par": 37,
+"w0": 1625,
+"start": 681.364,
+"end": 695.431,
+"text": "At around 10:20 on the night of September 18, 1931, a junior Japanese lieutenant named Kawamoto Suemori knelt beside the South Manchuria Railway tracks near a village called Liutiaohu, a few miles north of the city of Mukden."
+},
+{
+"i": 86,
+"ch": 2,
+"par": 37,
+"w0": 1663,
+"start": 696.101,
+"end": 705.701,
+"text": "His team had strapped a small bundle of dynamite directly onto the steel rail—carefully measured to make noise without derailing the southbound express train due from Changchun minutes later."
+},
+{
+"i": 87,
+"ch": 2,
+"par": 38,
+"w0": 1693,
+"start": 706.476,
+"end": 710.858,
+"text": "The fuse burned down. A sharp crack echoed across the sorghum fields."
+},
+{
+"i": 88,
+"ch": 2,
+"par": 39,
+"w0": 1705,
+"start": 711.466,
+"end": 717.266,
+"text": "When the smoke cleared, by most accounts the explosion had damaged barely five feet of rail on one side of the track."
+},
+{
+"i": 89,
+"ch": 2,
+"par": 39,
+"w0": 1727,
+"start": 717.89,
+"end": 727.09,
+"text": "It was so minor that moments later, the Changchun express thundered right over the damaged section, swayed slightly, and pulled safely into Mukden station right on schedule."
+},
+{
+"i": 90,
+"ch": 2,
+"par": 40,
+"w0": 1754,
+"start": 728.008,
+"end": 730.466,
+"text": "It did not matter. The theater had begun."
+},
+{
+"i": 91,
+"ch": 2,
+"par": 41,
+"w0": 1762,
+"start": 731.461,
+"end": 746.953,
+"text": "Claiming Chinese soldiers from the nearby Beidaying barracks had sabotaged the railway, Japanese units pre-positioned in the dark immediately opened fire with heavy artillery—two heavy 240-millimeter guns that had been secretly installed in Mukden weeks earlier."
+},
+{
+"i": 92,
+"ch": 2,
+"par": 42,
+"w0": 1799,
+"start": 747.472,
+"end": 754.152,
+"text": "Inside the Chinese barracks, several thousand troops under Zhang Xueliang could have crushed the small Japanese assault force."
+},
+{
+"i": 93,
+"ch": 2,
+"par": 42,
+"w0": 1817,
+"start": 754.68,
+"end": 764.892,
+"text": "Instead, Zhang—hospitalized in Beijing with typhoid and worried that fighting would give Japan an excuse for a wider invasion—ordered his men not to resist."
+},
+{
+"i": 94,
+"ch": 2,
+"par": 42,
+"w0": 1843,
+"start": 765.473,
+"end": 770.273,
+"text": "Hundreds of Chinese soldiers were cut down or driven from their barracks without firing back."
+},
+{
+"i": 95,
+"ch": 2,
+"par": 42,
+"w0": 1858,
+"start": 770.923,
+"end": 774.602,
+"text": "By dawn on September 19, Mukden was in Japanese hands."
+},
+{
+"i": 96,
+"ch": 2,
+"par": 43,
+"w0": 1868,
+"start": 775.299,
+"end": 781.299,
+"text": "In Tokyo, Prime Minister Wakatsuki Reijirō read the morning cables in stunned disbelief."
+},
+{
+"i": 97,
+"ch": 2,
+"par": 43,
+"w0": 1881,
+"start": 781.833,
+"end": 786.313,
+"text": "His cabinet ordered the Kwantung Army to halt immediately and localize the incident."
+},
+{
+"i": 98,
+"ch": 2,
+"par": 44,
+"w0": 1894,
+"start": 787.275,
+"end": 791.316,
+"text": "Ishiwara and Itagaki simply ignored the orders."
+},
+{
+"i": 99,
+"ch": 2,
+"par": 45,
+"w0": 1901,
+"start": 792.129,
+"end": 812.969,
+"text": "Worse still, the commander of the Japanese Korean Army across the Yalu River, General Hayashi Senjūrō, marched his troops across the international border into Manchuria without imperial authorization to reinforce the Kwantung Army—creating a crisis so severe that the Emperor and the cabinet feared a military coup if they ordered a humiliating retreat."
+},
+{
+"i": 100,
+"ch": 2,
+"par": 45,
+"w0": 1955,
+"start": 813.423,
+"end": 821.743,
+"text": "Every time Tokyo demanded a halt, the Kwantung Army reported a new \"Chinese threat\" fifty miles further north and captured another city."
+},
+{
+"i": 101,
+"ch": 2,
+"par": 46,
+"w0": 1977,
+"start": 822.293,
+"end": 825.092,
+"text": "And back in Japan, something unexpected happened."
+},
+{
+"i": 102,
+"ch": 2,
+"par": 46,
+"w0": 1984,
+"start": 825.692,
+"end": 831.332,
+"text": "The newspapers—sensing an economic lifeline out of the Depression—erupted in war fever."
+},
+{
+"i": 103,
+"ch": 2,
+"par": 46,
+"w0": 1998,
+"start": 831.932,
+"end": 834.732,
+"text": "Citizens donated coins to buy warplanes."
+},
+{
+"i": 104,
+"ch": 2,
+"par": 46,
+"w0": 2004,
+"start": 835.102,
+"end": 838.501,
+"text": "Overnight, the civilian government lost control of the narrative."
+},
+{
+"i": 105,
+"ch": 2,
+"par": 46,
+"w0": 2013,
+"start": 838.952,
+"end": 850.412,
+"text": "Within five months, by February 1932, the Kwantung Army had seized every major city and rail hub in Manchuria, from Jinzhou in the south to Harbin in the frozen north."
+},
+{
+"i": 106,
+"ch": 2,
+"par": 47,
+"w0": 2043,
+"start": 851.269,
+"end": 855.429,
+"text": "Yet Ishiwara Kanji now faced a trap of his own making."
+},
+{
+"i": 107,
+"ch": 2,
+"par": 48,
+"w0": 2054,
+"start": 856.169,
+"end": 870.529,
+"text": "If Japan simply annexed Manchuria outright, the United States and Britain might impose crippling trade embargoes, the Soviet Union might mobilize along the Amur River, and China's thirty million residents in Manchuria would wage endless guerrilla war."
+},
+{
+"i": 108,
+"ch": 2,
+"par": 48,
+"w0": 2091,
+"start": 870.883,
+"end": 874.963,
+"text": "Already, on January 7, 1932, U.S."
+},
+{
+"i": 109,
+"ch": 2,
+"par": 48,
+"w0": 2097,
+"start": 875.619,
+"end": 883.579,
+"text": "Secretary of State Henry Stimson had announced the Stimson Doctrine: America would refuse to recognize any territory seized by force."
+},
+{
+"i": 110,
+"ch": 2,
+"par": 49,
+"w0": 2117,
+"start": 884.485,
+"end": 889.184,
+"text": "How do you keep a conquered empire while swearing to the entire world that you never conquered it at all?"
+},
+{
+"i": 111,
+"ch": 2,
+"par": 50,
+"w0": 2137,
+"start": 890.092,
+"end": 896.532,
+"text": "Ishiwara and Itagaki arrived at a breathtaking answer: you don't annex Manchuria."
+},
+{
+"i": 112,
+"ch": 2,
+"par": 50,
+"w0": 2149,
+"start": 896.906,
+"end": 903.066,
+"text": "You announce that the Manchurian people themselves have risen up in spontaneous joy to declare their own independent nation."
+},
+{
+"i": 113,
+"ch": 2,
+"par": 51,
+"w0": 2168,
+"start": 903.902,
+"end": 909.702,
+"text": "And to prove it wasn't a Japanese colony, you put the last Manchu Emperor of China at the head of the parade."
+},
+{
+"i": 114,
+"ch": 3,
+"par": 52,
+"w0": 2190,
+"start": 910.542,
+"end": 922.941,
+"text": "While gunfire cracked across Manchuria in the autumn of 1931, twenty-five-year-old Aisin-Gioro Puyi was living a strange half-life hundreds of miles to the south in the port city of Tianjin."
+},
+{
+"i": 115,
+"ch": 3,
+"par": 53,
+"w0": 2220,
+"start": 923.852,
+"end": 926.772,
+"text": "His life had already been an exercise in whiplash."
+},
+{
+"i": 116,
+"ch": 3,
+"par": 53,
+"w0": 2229,
+"start": 927.156,
+"end": 940.265,
+"text": "Crowned Emperor of China in December 1908 at the age of two—screaming and crying as his father carried him onto the Dragon Throne—Puyi had been forced to abdicate in February 1912 before he could even read."
+},
+{
+"i": 117,
+"ch": 3,
+"par": 53,
+"w0": 2267,
+"start": 940.806,
+"end": 951.326,
+"text": "For twelve more years, the Republic allowed him to live inside Beijing's Forbidden City as a museum piece, surrounded by eunuchs and courtiers who still bowed to the floor whenever he passed."
+},
+{
+"i": 118,
+"ch": 3,
+"par": 53,
+"w0": 2299,
+"start": 951.716,
+"end": 956.606,
+"text": "Then, in November 1924, a rival warlord evicted him at gunpoint."
+},
+{
+"i": 119,
+"ch": 3,
+"par": 53,
+"w0": 2310,
+"start": 957.097,
+"end": 961.497,
+"text": "Fearing for his life, Puyi fled into the Japanese Concession of Tianjin."
+},
+{
+"i": 120,
+"ch": 3,
+"par": 54,
+"w0": 2322,
+"start": 962.047,
+"end": 967.447,
+"text": "In Tianjin, the deposed emperor wore tailored Western suits, played tennis, and called himself \"Henry\"."
+},
+{
+"i": 121,
+"ch": 3,
+"par": 54,
+"w0": 2337,
+"start": 969.456,
+"end": 977.176,
+"text": "Yet beneath the cosmopolitan veneer, Puyi remained consumed by a single obsession: restoring the Qing Dynasty."
+},
+{
+"i": 122,
+"ch": 3,
+"par": 54,
+"w0": 2353,
+"start": 977.736,
+"end": 986.536,
+"text": "As he later admitted in his memoirs, every relationship in his life—even his miserable marriage to Empress Wanrong—was subordinated to reclaiming his throne."
+},
+{
+"i": 123,
+"ch": 3,
+"par": 55,
+"w0": 2378,
+"start": 987.162,
+"end": 991.762,
+"text": "Japanese intelligence had been cultivating him for seven years for precisely this moment."
+},
+{
+"i": 124,
+"ch": 3,
+"par": 56,
+"w0": 2391,
+"start": 992.312,
+"end": 1003.823,
+"text": "In early November 1931, the Kwantung Army's master spy, Colonel Kenji Doihara—known in the foreign press as the \"Lawrence of Manchuria\"—slipped into Puyi's villa."
+},
+{
+"i": 125,
+"ch": 3,
+"par": 56,
+"w0": 2417,
+"start": 1004.488,
+"end": 1011.368,
+"text": "Doihara spoke smoothly. The Japanese Army, he claimed, had zero territorial ambitions in Manchuria."
+},
+{
+"i": 126,
+"ch": 3,
+"par": 56,
+"w0": 2431,
+"start": 1011.898,
+"end": 1017.418,
+"text": "They merely wanted to help the Manchu people reclaim their ancestral homeland from corrupt Chinese warlords."
+},
+{
+"i": 127,
+"ch": 3,
+"par": 56,
+"w0": 2447,
+"start": 1017.808,
+"end": 1021.928,
+"text": "If Puyi came north, he would be restored as head of an independent state."
+},
+{
+"i": 128,
+"ch": 3,
+"par": 57,
+"w0": 2461,
+"start": 1022.794,
+"end": 1031.274,
+"text": "When Puyi hesitated—asking the obvious question of whether he would truly be an emperor—Doihara applied pressure of a less diplomatic kind."
+},
+{
+"i": 129,
+"ch": 3,
+"par": 57,
+"w0": 2484,
+"start": 1031.938,
+"end": 1037.338,
+"text": "A mysterious fruit basket arrived at Puyi's residence; tucked beneath the fruit were two bombs."
+},
+{
+"i": 130,
+"ch": 3,
+"par": 57,
+"w0": 2499,
+"start": 1037.988,
+"end": 1042.308,
+"text": "A waiter from a café he liked phoned to warn him that assassins were waiting for him."
+},
+{
+"i": 131,
+"ch": 3,
+"par": 57,
+"w0": 2516,
+"start": 1042.608,
+"end": 1046.047,
+"text": "Paid thugs staged riots outside the concession gates."
+},
+{
+"i": 132,
+"ch": 3,
+"par": 58,
+"w0": 2524,
+"start": 1046.964,
+"end": 1050.043,
+"text": "Convinced his life was in danger, Puyi agreed."
+},
+{
+"i": 133,
+"ch": 3,
+"par": 59,
+"w0": 2532,
+"start": 1050.854,
+"end": 1069.696,
+"text": "On the night of November 10, 1931, disguised in a Japanese army overcoat and cap, the last emperor of China climbed into the cramped trunk of a sports car, was smuggled past Chinese checkpoints to the riverfront, and boarded a darkened motor launch down the Hai River to a waiting Japanese steamer."
+},
+{
+"i": 134,
+"ch": 3,
+"par": 60,
+"w0": 2584,
+"start": 1070.445,
+"end": 1076.245,
+"text": "When he landed at Yingkou and was escorted to Port Arthur, the dream began to sour almost immediately."
+},
+{
+"i": 135,
+"ch": 3,
+"par": 61,
+"w0": 2602,
+"start": 1076.705,
+"end": 1089.333,
+"text": "On February 18, 1932, a Japanese-assembled committee of cooperative Chinese generals and Qing loyalists formally proclaimed the birth of a new country: Manchukuo—literally, \"the State of the Manchus\"."
+},
+{
+"i": 136,
+"ch": 3,
+"par": 62,
+"w0": 2631,
+"start": 1089.883,
+"end": 1095.763,
+"text": "When Colonel Itagaki brought the founding charter to Puyi, the former emperor scanned the pages in horror."
+},
+{
+"i": 137,
+"ch": 3,
+"par": 62,
+"w0": 2648,
+"start": 1096.332,
+"end": 1097.972,
+"text": "There was no Qing Dynasty."
+},
+{
+"i": 138,
+"ch": 3,
+"par": 62,
+"w0": 2653,
+"start": 1098.432,
+"end": 1099.672,
+"text": "There was no Dragon Throne."
+},
+{
+"i": 139,
+"ch": 3,
+"par": 62,
+"w0": 2658,
+"start": 1100.092,
+"end": 1109.012,
+"text": "Instead, the charter named him Zhizheng—Chief Executive, or Regent—of a republic under the era name Datong, \"Great Unity\"."
+},
+{
+"i": 140,
+"ch": 3,
+"par": 62,
+"w0": 2678,
+"start": 1109.572,
+"end": 1118.731,
+"text": "Puyi protested furiously. Itagaki was polite and immovable: if Puyi refused, the Kwantung Army would treat him as an enemy."
+},
+{
+"i": 141,
+"ch": 3,
+"par": 63,
+"w0": 2698,
+"start": 1119.628,
+"end": 1128.428,
+"text": "Backed into a corner, Puyi signed—consoling himself with Itagaki's quiet promise that it was only a temporary stepping stone to a real crown."
+},
+{
+"i": 142,
+"ch": 3,
+"par": 63,
+"w0": 2722,
+"start": 1128.742,
+"end": 1138.962,
+"text": "On March 9, 1932, inside a hastily converted government building in Changchun, Puyi was formally inaugurated as Chief Executive of Manchukuo."
+},
+{
+"i": 143,
+"ch": 3,
+"par": 64,
+"w0": 2743,
+"start": 1139.679,
+"end": 1145.279,
+"text": "Meanwhile, on the other side of the world, the international community was finally moving—at glacial speed."
+},
+{
+"i": 144,
+"ch": 3,
+"par": 65,
+"w0": 2760,
+"start": 1146.159,
+"end": 1153.268,
+"text": "Immediately after the Mukden blast in September 1931, China had appealed to the League of Nations under Article 11."
+},
+{
+"i": 145,
+"ch": 3,
+"par": 65,
+"w0": 2779,
+"start": 1153.933,
+"end": 1161.333,
+"text": "Built in 1920 out of the ashes of the First World War, the League rested on one noble promise: collective security."
+},
+{
+"i": 146,
+"ch": 3,
+"par": 65,
+"w0": 2800,
+"start": 1161.983,
+"end": 1166.023,
+"text": "If one nation attacked another, the world would stand together to stop it."
+},
+{
+"i": 147,
+"ch": 3,
+"par": 66,
+"w0": 2813,
+"start": 1166.599,
+"end": 1177.319,
+"text": "Yet the League had no army, the United States was not a member, and Britain and France—reeling from the Great Depression—had zero appetite to sanction Japan or risk a war in Asia."
+},
+{
+"i": 148,
+"ch": 3,
+"par": 66,
+"w0": 2847,
+"start": 1177.883,
+"end": 1180.082,
+"text": "Instead of acting, the League stalled."
+},
+{
+"i": 149,
+"ch": 3,
+"par": 66,
+"w0": 2853,
+"start": 1180.394,
+"end": 1196.926,
+"text": "In December 1931, three months after the invasion began, it appointed a five-man fact-finding commission led by a British aristocrat, Victor Bulwer-Lytton, the Second Earl of Lytton, joined by representatives from the United States, France, Germany, and Italy."
+},
+{
+"i": 150,
+"ch": 3,
+"par": 67,
+"w0": 2891,
+"start": 1197.71,
+"end": 1208.12,
+"text": "The Lytton Commission did not even set foot in Manchuria until April 1932—seven months after the Mukden Incident, and a month after Manchukuo had already been proclaimed."
+},
+{
+"i": 151,
+"ch": 3,
+"par": 68,
+"w0": 2919,
+"start": 1208.78,
+"end": 1216.42,
+"text": "For months, the five commissioners traveled across Japan, China, and Manchuria, trailed constantly by Japanese plainclothes police."
+},
+{
+"i": 152,
+"ch": 3,
+"par": 68,
+"w0": 2936,
+"start": 1216.964,
+"end": 1224.843,
+"text": "When Lord Lytton met Puyi in Changchun, Japanese officials sat directly beside the Chief Executive, and he recited the answers he had been given."
+},
+{
+"i": 153,
+"ch": 3,
+"par": 68,
+"w0": 2960,
+"start": 1225.454,
+"end": 1235.613,
+"text": "Still, ordinary Chinese residents slipped over a thousand secret letters into the commissioners' hotel rooms—many at real risk to themselves—pleading that Manchukuo was a fraud."
+},
+{
+"i": 154,
+"ch": 3,
+"par": 69,
+"w0": 2987,
+"start": 1236.164,
+"end": 1242.719,
+"text": "In October 1932—more than a year after the first shot—the Lytton Report was finally published."
+},
+{
+"i": 155,
+"ch": 3,
+"par": 69,
+"w0": 3004,
+"start": 1243.36,
+"end": 1248.4,
+"text": "Its language was diplomatic, even sympathetic to Japan's economic grievances in the region."
+},
+{
+"i": 156,
+"ch": 3,
+"par": 69,
+"w0": 3017,
+"start": 1249.01,
+"end": 1264.89,
+"text": "Yet its verdict was devastatingly clear: the Japanese military action on September 18 could not be justified as legitimate self-defense, and the state of Manchukuo was not a genuine independence movement—it was an artificial creation kept alive solely by Japanese bayonets."
+},
+{
+"i": 157,
+"ch": 3,
+"par": 69,
+"w0": 3059,
+"start": 1265.33,
+"end": 1272.33,
+"text": "The report recommended withdrawing Japanese troops back into the railway zone and establishing an autonomous Manchuria under Chinese sovereignty."
+},
+{
+"i": 158,
+"ch": 3,
+"par": 70,
+"w0": 3078,
+"start": 1272.986,
+"end": 1278.365,
+"text": "In February 1933, the League of Nations General Assembly put the Lytton Report to a vote."
+},
+{
+"i": 159,
+"ch": 3,
+"par": 71,
+"w0": 3094,
+"start": 1279.116,
+"end": 1281.036,
+"text": "Forty-two nations voted to adopt it."
+},
+{
+"i": 160,
+"ch": 3,
+"par": 71,
+"w0": 3100,
+"start": 1281.69,
+"end": 1284.289,
+"text": "Only one nation voted against it: Japan."
+},
+{
+"i": 161,
+"ch": 3,
+"par": 72,
+"w0": 3107,
+"start": 1284.966,
+"end": 1300.165,
+"text": "Before the applause faded, Japan's chief delegate, Matsuoka Yōsuke, rose to the podium, declared that Japan had reached the limit of its cooperation with Geneva, and led the entire Japanese delegation straight down the central aisle and out the double doors."
+},
+{
+"i": 162,
+"ch": 3,
+"par": 72,
+"w0": 3148,
+"start": 1300.61,
+"end": 1306.39,
+"text": "On March 27, 1933, Japan formally announced its withdrawal from the League of Nations."
+},
+{
+"i": 163,
+"ch": 3,
+"par": 73,
+"w0": 3162,
+"start": 1307.259,
+"end": 1308.54,
+"text": "And what did the League do next?"
+},
+{
+"i": 164,
+"ch": 3,
+"par": 73,
+"w0": 3169,
+"start": 1309.203,
+"end": 1312.643,
+"text": "Nothing. No trade embargo. No financial sanctions."
+},
+{
+"i": 165,
+"ch": 3,
+"par": 73,
+"w0": 3176,
+"start": 1313.023,
+"end": 1322.222,
+"text": "No military threat. In Rome and Berlin, Benito Mussolini and Adolf Hitler were watching—and the lesson was plain: the world's peacekeepers had no teeth."
+},
+{
+"i": 166,
+"ch": 3,
+"par": 74,
+"w0": 3201,
+"start": 1323.159,
+"end": 1327.599,
+"text": "Freed from international restraint, Tokyo decided to upgrade its puppet's costume."
+},
+{
+"i": 167,
+"ch": 3,
+"par": 75,
+"w0": 3212,
+"start": 1328.279,
+"end": 1340.275,
+"text": "On March 1, 1934, on an earthen altar built outside Changchun, Puyi knelt in traditional Manchu dragon robes to offer sacrifices to Heaven—just as his Qing ancestors had done."
+},
+{
+"i": 168,
+"ch": 3,
+"par": 75,
+"w0": 3242,
+"start": 1340.809,
+"end": 1352.928,
+"text": "Hours later, he stripped off the silk robes, stepped into a crisp Japanese-designed field marshal's uniform, and ascended an orchid-crested throne as Emperor Kangde of the Great Empire of Manchukuo."
+},
+{
+"i": 169,
+"ch": 3,
+"par": 76,
+"w0": 3272,
+"start": 1353.485,
+"end": 1355.764,
+"text": "Puyi believed the dynasty had returned."
+},
+{
+"i": 170,
+"ch": 3,
+"par": 77,
+"w0": 3278,
+"start": 1356.735,
+"end": 1369.055,
+"text": "In truth, back in 1932 he had already signed a secret letter handing national defense, railways, ports, waterways, and the appointment of officials directly to the commander of the Kwantung Army."
+},
+{
+"i": 171,
+"ch": 3,
+"par": 77,
+"w0": 3309,
+"start": 1369.651,
+"end": 1373.568,
+"text": "He was the emperor of a state that did not even let him choose his own visitors."
+},
+{
+"i": 172,
+"ch": 3,
+"par": 78,
+"w0": 3326,
+"start": 1374.118,
+"end": 1381.958,
+"text": "And right outside his palace wall, the men who actually owned Manchukuo were already building a city designed to astonish the world."
+},
+{
+"i": 173,
+"ch": 4,
+"par": 79,
+"w0": 3348,
+"start": 1382.723,
+"end": 1390.762,
+"text": "If you want to understand why Manchukuo fooled so many foreign visitors in the 1930s, forget the cliché of a bleak military occupation."
+},
+{
+"i": 174,
+"ch": 4,
+"par": 79,
+"w0": 3371,
+"start": 1391.357,
+"end": 1394.157,
+"text": "Look at what Japanese planners built in Changchun."
+},
+{
+"i": 175,
+"ch": 4,
+"par": 80,
+"w0": 3379,
+"start": 1394.833,
+"end": 1405.032,
+"text": "Renamed Xinjing—literally, \"New Capital\"—the city was treated by Japan's boldest young architects and urban planners as a blank canvas they could never have back home."
+},
+{
+"i": 176,
+"ch": 4,
+"par": 80,
+"w0": 3406,
+"start": 1405.707,
+"end": 1414.427,
+"text": "Xinjing, by contrast, was designed from scratch under the 1932 Capital Construction Plan to rival Washington, D.C., Paris, and Canberra."
+},
+{
+"i": 177,
+"ch": 4,
+"par": 81,
+"w0": 3426,
+"start": 1415.363,
+"end": 1422.483,
+"text": "Planners carved boulevards wider than any in Tokyo, radiating outward from monumental traffic circles like Datong Plaza."
+},
+{
+"i": 178,
+"ch": 4,
+"par": 81,
+"w0": 3443,
+"start": 1423.107,
+"end": 1427.187,
+"text": "They buried power lines underground—a rarity even in Tokyo."
+},
+{
+"i": 179,
+"ch": 4,
+"par": 81,
+"w0": 3453,
+"start": 1427.477,
+"end": 1433.997,
+"text": "They installed modern sewers, piped clean water, dedicated industrial zoning, and vast public parks."
+},
+{
+"i": 180,
+"ch": 4,
+"par": 81,
+"w0": 3467,
+"start": 1434.707,
+"end": 1438.627,
+"text": "Within a single decade, Xinjing's population passed half a million."
+},
+{
+"i": 181,
+"ch": 4,
+"par": 82,
+"w0": 3477,
+"start": 1439.613,
+"end": 1447.932,
+"text": "Along the central ceremonial axis rose a brand-new architectural style, sometimes called Kōa-shiki—the Rising Asia style."
+},
+{
+"i": 182,
+"ch": 4,
+"par": 82,
+"w0": 3494,
+"start": 1448.417,
+"end": 1466.977,
+"text": "The Manchukuo State Council building, the Ministries of Justice and Finance, and the Kwantung Army Headquarters were gleaming steel-and-concrete modernist monoliths crowned with sweeping glazed Chinese pagoda roofs—a physical metaphor for Japanese industrial power wearing traditional East Asian heritage like a hat."
+},
+{
+"i": 183,
+"ch": 4,
+"par": 83,
+"w0": 3537,
+"start": 1467.633,
+"end": 1472.833,
+"text": "And if Xinjing was the showroom, the Asia Express was the sports car parked out front."
+},
+{
+"i": 184,
+"ch": 4,
+"par": 84,
+"w0": 3553,
+"start": 1473.433,
+"end": 1482.73,
+"text": "Launched in November 1934 by the South Manchuria Railway, the Ajia-gō—the Asia Express—was an engineering sensation."
+},
+{
+"i": 185,
+"ch": 4,
+"par": 84,
+"w0": 3571,
+"start": 1483.294,
+"end": 1499.744,
+"text": "Pulled by an aerodynamically shrouded Pashina-class steam locomotive hitting speeds up to eighty miles an hour, it raced from the port of Dalian to Xinjing, and from 1935 all the way to Harbin, 586 miles in about thirteen and a half hours."
+},
+{
+"i": 186,
+"ch": 4,
+"par": 84,
+"w0": 3613,
+"start": 1500.384,
+"end": 1509.294,
+"text": "Every passenger carriage—even third class—was sealed and air-conditioned, a rare luxury anywhere in the world in 1934."
+},
+{
+"i": 187,
+"ch": 4,
+"par": 84,
+"w0": 3632,
+"start": 1509.824,
+"end": 1516.384,
+"text": "First-class passengers sat in armchairs inside a panoramic rear observation car, and a dining car served Western meals."
+},
+{
+"i": 188,
+"ch": 4,
+"par": 85,
+"w0": 3650,
+"start": 1516.934,
+"end": 1527.373,
+"text": "Mantetsu showed the train off to foreign visitors as proof that Japan had brought order and modernity to a chaotic corner of China, and it became the star of the company's travel posters."
+},
+{
+"i": 189,
+"ch": 4,
+"par": 85,
+"w0": 3683,
+"start": 1527.973,
+"end": 1551.013,
+"text": "To reinforce the image, the state founded Man'ei—the Manchuria Film Association—one of the largest movie studios in Asia, churning out slick melodramas and newsreels promoting Manchukuo's official founding motto: Gozoku Kyōwa, the \"Harmony of Five Races\"—Japanese, Manchu, Han Chinese, Mongol, and Korean living together in harmony under the \"Kingly Way.\""
+},
+{
+"i": 190,
+"ch": 4,
+"par": 86,
+"w0": 3736,
+"start": 1551.929,
+"end": 1554.769,
+"text": "It was an extraordinarily convincing stage set."
+},
+{
+"i": 191,
+"ch": 4,
+"par": 86,
+"w0": 3743,
+"start": 1554.993,
+"end": 1556.873,
+"text": "Until you walked behind the flats."
+},
+{
+"i": 192,
+"ch": 4,
+"par": 87,
+"w0": 3749,
+"start": 1557.829,
+"end": 1578.545,
+"text": "In reality, Manchukuo operated as a rigid \"Two-Track State.\" Every ministry had a Chinese or Manchu figurehead minister sitting at the front desk—and a Japanese vice-minister sitting in the adjoining office who drafted every law, controlled the budget, and worked through a Japanese-run General Affairs Board that took its lead from the Kwantung Army."
+},
+{
+"i": 193,
+"ch": 4,
+"par": 87,
+"w0": 3804,
+"start": 1579.183,
+"end": 1585.903,
+"text": "Japanese citizens enjoyed extraterritorial privileges, higher wages, better rations, and separate schools."
+},
+{
+"i": 194,
+"ch": 4,
+"par": 87,
+"w0": 3816,
+"start": 1586.243,
+"end": 1596.323,
+"text": "In the war years, white rice was reserved for Japanese residents; Chinese families caught eating white rice rather than coarse sorghum or cornmeal could be arrested as \"economic criminals.\""
+},
+{
+"i": 195,
+"ch": 4,
+"par": 88,
+"w0": 3845,
+"start": 1597.229,
+"end": 1607.789,
+"text": "Inside his own palace—a cramped compound that had never been replaced by the grand new imperial city constantly promised to him—Emperor Kangde lived in a gilded cage."
+},
+{
+"i": 196,
+"ch": 4,
+"par": 89,
+"w0": 3874,
+"start": 1608.689,
+"end": 1620.888,
+"text": "A Japanese liaison officer named Yoshioka Yasunori was permanently attached to Puyi's side, reading his correspondence, screening his visitors, and instructing him on what to say to his own cabinet."
+},
+{
+"i": 197,
+"ch": 4,
+"par": 89,
+"w0": 3904,
+"start": 1621.573,
+"end": 1627.853,
+"text": "Empress Wanrong, isolated and watched day and night, spiraled into severe opium addiction."
+},
+{
+"i": 198,
+"ch": 4,
+"par": 89,
+"w0": 3917,
+"start": 1628.143,
+"end": 1642.502,
+"text": "On a visit to Tokyo in 1940, he was pressured into enshrining the Japanese Sun Goddess Amaterasu as the official founding deity of Manchukuo, effectively demoting his own Qing ancestors to junior partners of the Japanese Imperial House."
+},
+{
+"i": 199,
+"ch": 4,
+"par": 90,
+"w0": 3955,
+"start": 1643.349,
+"end": 1647.269,
+"text": "And beneath the clean streets of Xinjing ran a ruthless economic engine."
+},
+{
+"i": 200,
+"ch": 4,
+"par": 91,
+"w0": 3967,
+"start": 1647.819,
+"end": 1656.567,
+"text": "In 1936, a brilliant, coldly ambitious Japanese technocrat arrived in Manchukuo to oversee its Industrial Five-Year Plan."
+},
+{
+"i": 201,
+"ch": 4,
+"par": 91,
+"w0": 3984,
+"start": 1657.206,
+"end": 1659.486,
+"text": "His name was Kishi Nobusuke."
+},
+{
+"i": 202,
+"ch": 4,
+"par": 91,
+"w0": 3989,
+"start": 1660.216,
+"end": 1673.056,
+"text": "Working alongside giant new industrial conglomerates like Ayukawa Yoshisuke's Nissan—which moved its headquarters directly into Manchuria—Kishi transformed Manchukuo into a state-planned heavy-industry juggernaut."
+},
+{
+"i": 203,
+"ch": 4,
+"par": 91,
+"w0": 4014,
+"start": 1673.426,
+"end": 1688.105,
+"text": "Steel mills at Anshan, hydroelectric mega-dams like Supung on the Yalu River, coal mines at Fushun, and synthetic fuel plants surged in output, turning Manchukuo into one of the most industrialized regions in Asia outside Japan itself."
+},
+{
+"i": 204,
+"ch": 4,
+"par": 92,
+"w0": 4051,
+"start": 1688.736,
+"end": 1691.997,
+"text": "How was this massive industrial boom financed and staffed?"
+},
+{
+"i": 205,
+"ch": 4,
+"par": 92,
+"w0": 4060,
+"start": 1692.642,
+"end": 1696.002,
+"text": "Two brutal pillars rarely appeared on the travel brochures."
+},
+{
+"i": 206,
+"ch": 4,
+"par": 93,
+"w0": 4069,
+"start": 1696.898,
+"end": 1717.9,
+"text": "First, forced and coerced Chinese labor—millions of workers, many recruited by force under harsh quotas to dig coal, pour concrete, and lay rail, tens of thousands dying from exhaustion, cold, and mine collapses, buried in mass pits known locally as \"ten-thousand-man graves.\" Second, a state-run opium monopoly."
+},
+{
+"i": 207,
+"ch": 4,
+"par": 93,
+"w0": 4117,
+"start": 1718.542,
+"end": 1730.222,
+"text": "Under the pretext of \"gradual suppression,\" the Manchukuo government licensed opium production and dens across the country, turning narcotic addiction into one of the regime's biggest sources of revenue."
+},
+{
+"i": 208,
+"ch": 4,
+"par": 94,
+"w0": 4146,
+"start": 1730.768,
+"end": 1739.868,
+"text": "Yet by 1936, the Kwantung Army still faced a demographic nightmare that neither steel mills nor streamlined trains could solve."
+},
+{
+"i": 209,
+"ch": 4,
+"par": 95,
+"w0": 4166,
+"start": 1740.818,
+"end": 1746.418,
+"text": "Manchukuo held more than thirty-five million people—and almost all of them were Chinese."
+},
+{
+"i": 210,
+"ch": 4,
+"par": 95,
+"w0": 4180,
+"start": 1746.832,
+"end": 1753.192,
+"text": "If war ever came with the Soviet Union, Japanese soldiers would be outnumbered on a hostile sea of people."
+},
+{
+"i": 211,
+"ch": 4,
+"par": 95,
+"w0": 4199,
+"start": 1753.712,
+"end": 1759.992,
+"text": "To make Manchukuo permanently Japanese, Tokyo decided it wasn't enough to export engineers and generals."
+},
+{
+"i": 212,
+"ch": 4,
+"par": 96,
+"w0": 4214,
+"start": 1760.838,
+"end": 1763.437,
+"text": "It was time to export an entire peasantry."
+},
+{
+"i": 213,
+"ch": 5,
+"par": 97,
+"w0": 4222,
+"start": 1763.988,
+"end": 1777.608,
+"text": "In August 1936—just months after a failed nationalist military coup in Tokyo broke civilian resistance inside the cabinet—the Japanese government unveiled one of the most ambitious social-engineering schemes of the twentieth century."
+},
+{
+"i": 214,
+"ch": 5,
+"par": 98,
+"w0": 4256,
+"start": 1778.258,
+"end": 1782.298,
+"text": "It was called the Twenty-Year Plan for the Migration of One Million Households."
+},
+{
+"i": 215,
+"ch": 5,
+"par": 99,
+"w0": 4269,
+"start": 1782.848,
+"end": 1796.624,
+"text": "The goal was staggering in its scale: between 1937 and 1956, Japan would uproot one million impoverished farming families—roughly five million Japanese men, women, and children—and transplant them onto the northern plains of Manchuria."
+},
+{
+"i": 216,
+"ch": 5,
+"par": 99,
+"w0": 4305,
+"start": 1799.022,
+"end": 1810.961,
+"text": "By 1956, Japanese colonists were supposed to make up ten percent of Manchukuo's population, solving Japan's rural poverty at home while anchoring the northern empire forever."
+},
+{
+"i": 217,
+"ch": 5,
+"par": 100,
+"w0": 4331,
+"start": 1811.728,
+"end": 1817.688,
+"text": "To make it happen, the Ministry of Agriculture invented a program called Bunson—\"split villages\"."
+},
+{
+"i": 218,
+"ch": 5,
+"par": 100,
+"w0": 4346,
+"start": 1818.032,
+"end": 1829.111,
+"text": "Bureaucrats went into debt-ridden prefectures like Nagano and Yamagata, calculated how many farmers the local terraced rice paddies could sustainably support, and labeled the remainder \"excess population\"."
+},
+{
+"i": 219,
+"ch": 5,
+"par": 100,
+"w0": 4373,
+"start": 1829.622,
+"end": 1838.582,
+"text": "Entire half-villages were urged to pack up, leave their ancestral graves behind, and establish a \"sister village\" across the sea on the Manchurian frontier."
+},
+{
+"i": 220,
+"ch": 5,
+"par": 100,
+"w0": 4397,
+"start": 1839.082,
+"end": 1857.062,
+"text": "When adult volunteers fell short after full-scale war erupted with China in July 1937, the state launched the Manchuria-Mongolia Youth Volunteer Corps, recruiting tens of thousands of teenage boys—many still in their mid-teens—with promises of land ownership, adventure, and patriotic glory."
+},
+{
+"i": 221,
+"ch": 5,
+"par": 101,
+"w0": 4440,
+"start": 1857.948,
+"end": 1871.068,
+"text": "On the propaganda posters hung in Japanese train stations, Manchuria looked like the American Midwest: endless golden horizons where a tenant farmer who worked half an acre in Nagano was promised around twenty-five acres of rich black earth."
+},
+{
+"i": 222,
+"ch": 5,
+"par": 102,
+"w0": 4478,
+"start": 1871.518,
+"end": 1876.598,
+"text": "The reality that greeted them stepping off the trains in northern Heilongjiang was brutal."
+},
+{
+"i": 223,
+"ch": 5,
+"par": 103,
+"w0": 4492,
+"start": 1877.448,
+"end": 1880.007,
+"text": "First, the climate was unforgiving."
+},
+{
+"i": 224,
+"ch": 5,
+"par": 103,
+"w0": 4497,
+"start": 1880.492,
+"end": 1883.452,
+"text": "Winters plunged to minus forty degrees Fahrenheit."
+},
+{
+"i": 225,
+"ch": 5,
+"par": 103,
+"w0": 4504,
+"start": 1884.092,
+"end": 1893.931,
+"text": "The growing season was short, the soil required unfamiliar dry-farming techniques instead of flooded rice paddies, and promised tractors and housing frequently failed to materialize."
+},
+{
+"i": 226,
+"ch": 5,
+"par": 103,
+"w0": 4529,
+"start": 1894.362,
+"end": 1898.522,
+"text": "Many settlers arrived to find bare mud huts and half-cleared scrubland."
+},
+{
+"i": 227,
+"ch": 5,
+"par": 104,
+"w0": 4540,
+"start": 1899.448,
+"end": 1903.408,
+"text": "Second, the land was rarely as \"empty\" as Tokyo claimed."
+},
+{
+"i": 228,
+"ch": 5,
+"par": 104,
+"w0": 4550,
+"start": 1904.002,
+"end": 1923.482,
+"text": "While state agencies did acquire uncultivated tracts in the far north, colonial land companies routinely forced Chinese smallholders and landlords to sell fertile fields at rock-bottom prices—or cleared villages outright under \"anti-bandit\" pacification sweeps—breeding simmering hatred between the newcomers and their dispossessed neighbors."
+},
+{
+"i": 229,
+"ch": 5,
+"par": 105,
+"w0": 4595,
+"start": 1924.398,
+"end": 1931.078,
+"text": "Third—and most cynically of all—the Kwantung Army was not placing these farm families where the soil was richest."
+},
+{
+"i": 230,
+"ch": 5,
+"par": 105,
+"w0": 4615,
+"start": 1931.412,
+"end": 1933.771,
+"text": "It was placing them along the Soviet border."
+},
+{
+"i": 231,
+"ch": 5,
+"par": 106,
+"w0": 4623,
+"start": 1934.322,
+"end": 1946.833,
+"text": "Structured as semi-militarized \"pioneer corps\"—Kaitakudan—these agricultural villages were designed to double as a forward logistical buffer and human tripwire against a Red Army invasion."
+},
+{
+"i": 232,
+"ch": 5,
+"par": 106,
+"w0": 4649,
+"start": 1947.317,
+"end": 1949.916,
+"text": "Settlers drilled with rifles between harvests."
+},
+{
+"i": 233,
+"ch": 5,
+"par": 106,
+"w0": 4655,
+"start": 1950.477,
+"end": 1955.357,
+"text": "Their villages sat along strategic rail spurs and river crossings facing Siberia."
+},
+{
+"i": 234,
+"ch": 5,
+"par": 107,
+"w0": 4667,
+"start": 1955.933,
+"end": 1959.413,
+"text": "The five-million dream collapsed under the weight of total war."
+},
+{
+"i": 235,
+"ch": 5,
+"par": 107,
+"w0": 4677,
+"start": 1959.907,
+"end": 1970.867,
+"text": "Once Japan plunged into China in 1937 and the Pacific in 1941, factories and the military draft devoured Japan's young manpower."
+},
+{
+"i": 236,
+"ch": 5,
+"par": 107,
+"w0": 4698,
+"start": 1971.217,
+"end": 1990.707,
+"text": "By 1945, while the total Japanese civilian population across Manchukuo—including railway employees, bureaucrats, merchants, and urban families—reached roughly one to one-and-a-half million, the actual number of agricultural settlers who made it onto the frontier stalled at approximately 270,000."
+},
+{
+"i": 237,
+"ch": 5,
+"par": 108,
+"w0": 4738,
+"start": 1991.733,
+"end": 1996.053,
+"text": "And by the final year of the war, even those border villages had been stripped bare."
+},
+{
+"i": 238,
+"ch": 5,
+"par": 108,
+"w0": 4754,
+"start": 1996.407,
+"end": 2004.887,
+"text": "Desperate for soldiers to defend the Pacific islands and the Japanese mainland, the Kwantung Army drafted nearly every able-bodied man out of the settlements."
+},
+{
+"i": 239,
+"ch": 5,
+"par": 108,
+"w0": 4778,
+"start": 2005.497,
+"end": 2015.376,
+"text": "By the summer of 1945, the remote pioneer colonies along the Soviet frontier were inhabited almost entirely by women, young children, and elderly grandparents."
+},
+{
+"i": 240,
+"ch": 5,
+"par": 109,
+"w0": 4802,
+"start": 2016.293,
+"end": 2018.693,
+"text": "They had been told they were building the future of Asia."
+},
+{
+"i": 241,
+"ch": 5,
+"par": 109,
+"w0": 4813,
+"start": 2019.297,
+"end": 2022.537,
+"text": "None of them realized how close the perimeter was to breaking."
+},
+{
+"i": 242,
+"ch": 5,
+"par": 110,
+"w0": 4824,
+"start": 2023.063,
+"end": 2036.703,
+"text": "And fewer still knew that just south of Harbin, behind a high wall and an electrified fence, the same army that had promised them a peaceful paradise had turned Manchukuo into something the outside world was never meant to see."
+},
+{
+"i": 243,
+"ch": 6,
+"par": 111,
+"w0": 4864,
+"start": 2037.593,
+"end": 2048.473,
+"text": "To understand why one of the darkest chapters of the twentieth century happened in Manchukuo rather than inside Japan itself, you have to understand what an unaccountable puppet state makes possible."
+},
+{
+"i": 244,
+"ch": 6,
+"par": 112,
+"w0": 4895,
+"start": 2049.393,
+"end": 2057.673,
+"text": "Back in Japan, even during wartime, military programs still faced ministries, budgets, legal conventions, and curious journalists."
+},
+{
+"i": 245,
+"ch": 6,
+"par": 112,
+"w0": 4912,
+"start": 2058.337,
+"end": 2068.576,
+"text": "Manchukuo was different. It was an extralegal black box—sovereign on paper, immune to international inspection, and ruled exclusively by the Kwantung Army."
+},
+{
+"i": 246,
+"ch": 6,
+"par": 113,
+"w0": 4935,
+"start": 2069.213,
+"end": 2076.773,
+"text": "That exact insulation was what a charismatic, ambitious army bacteriologist named Shirō Ishii had been searching for."
+},
+{
+"i": 247,
+"ch": 6,
+"par": 114,
+"w0": 4952,
+"start": 2077.323,
+"end": 2083.863,
+"text": "In 1925, the Geneva Protocol had banned the use of biological and chemical weapons in warfare."
+},
+{
+"i": 248,
+"ch": 6,
+"par": 114,
+"w0": 4968,
+"start": 2084.432,
+"end": 2086.352,
+"text": "Ishii read that ban backward."
+},
+{
+"i": 249,
+"ch": 6,
+"par": 114,
+"w0": 4973,
+"start": 2086.901,
+"end": 2104.135,
+"text": "If Western powers bothered to outlaw germ warfare, he argued to Japan's military leadership, it meant biological weapons must be devastatingly effective—and for a resource-starved empire facing huge Chinese and Soviet armies, pathogens were cheap, scalable, and decisive."
+},
+{
+"i": 250,
+"ch": 6,
+"par": 115,
+"w0": 5012,
+"start": 2104.665,
+"end": 2118.164,
+"text": "In 1936, under imperial authorization, Ishii established an officially benign-sounding organization inside Manchukuo: the Epidemic Prevention and Water Purification Department of the Kwantung Army."
+},
+{
+"i": 251,
+"ch": 6,
+"par": 115,
+"w0": 5036,
+"start": 2118.529,
+"end": 2127.674,
+"text": "Later designated Unit 731, its headquarters moved in the late 1930s to a vast, sealed complex in Pingfang, on the outskirts of Harbin."
+},
+{
+"i": 252,
+"ch": 6,
+"par": 116,
+"w0": 5059,
+"start": 2128.64,
+"end": 2147.84,
+"text": "Covering roughly six square kilometers, Pingfang was an industrial fortress of medical horror: more than one hundred and fifty buildings, an independent power plant, a private railway spur, its own airfield, and roughly three thousand scientists, physicians, technicians, and guards, including doctors from Japan's leading medical schools."
+},
+{
+"i": 253,
+"ch": 6,
+"par": 116,
+"w0": 5106,
+"start": 2148.484,
+"end": 2152.003,
+"text": "Its inner prison blocks could hold up to six hundred detainees at a time."
+},
+{
+"i": 254,
+"ch": 6,
+"par": 117,
+"w0": 5120,
+"start": 2152.61,
+"end": 2155.449,
+"text": "To local residents, the cover story was a lumber mill."
+},
+{
+"i": 255,
+"ch": 6,
+"par": 117,
+"w0": 5130,
+"start": 2155.984,
+"end": 2170.464,
+"text": "Inside the walls, staff referred to human prisoners—mostly Chinese anti-Japanese resisters, civilians swept up by the Kempeitai military police, Soviet captives, and Koreans—by a chilling euphemism: maruta, \"logs\"."
+},
+{
+"i": 256,
+"ch": 6,
+"par": 118,
+"w0": 5160,
+"start": 2171.27,
+"end": 2176.87,
+"text": "We do not need graphic descriptions to grasp the systematic nature of what occurred behind Pingfang's walls."
+},
+{
+"i": 257,
+"ch": 6,
+"par": 118,
+"w0": 5177,
+"start": 2177.584,
+"end": 2191.123,
+"text": "Treating human beings as disposable laboratory material, Unit 731 researchers deliberately infected prisoners with bubonic plague, anthrax, cholera, and typhoid to measure disease progression and lethality."
+},
+{
+"i": 258,
+"ch": 6,
+"par": 118,
+"w0": 5203,
+"start": 2191.374,
+"end": 2198.494,
+"text": "They tested frostbite tolerance in Harbin's sub-zero winters to design cold-weather treatment protocols for a potential war with the Soviet Union."
+},
+{
+"i": 259,
+"ch": 6,
+"par": 118,
+"w0": 5224,
+"start": 2199.154,
+"end": 2206.594,
+"text": "They tested experimental ceramic fragmentation bombs designed to disperse bacteria and plague-bearing fleas without killing the pathogens with heat."
+},
+{
+"i": 260,
+"ch": 6,
+"par": 119,
+"w0": 5243,
+"start": 2207.47,
+"end": 2209.229,
+"text": "Historians such as Sheldon H."
+},
+{
+"i": 261,
+"ch": 6,
+"par": 119,
+"w0": 5248,
+"start": 2209.831,
+"end": 2224.936,
+"text": "Harris and Hal Gold estimate that more than three thousand prisoners were murdered inside the Pingfang facility alone between 1940 and 1945, and that ten thousand or more perished across Unit 731 and its sister branches."
+},
+{
+"i": 262,
+"ch": 6,
+"par": 119,
+"w0": 5284,
+"start": 2225.343,
+"end": 2227.263,
+"text": "No prisoner is known to have survived."
+},
+{
+"i": 263,
+"ch": 6,
+"par": 120,
+"w0": 5291,
+"start": 2227.813,
+"end": 2230.293,
+"text": "Nor did the work remain inside the walls."
+},
+{
+"i": 264,
+"ch": 6,
+"par": 120,
+"w0": 5299,
+"start": 2230.672,
+"end": 2248.003,
+"text": "Beginning in 1940, Unit 731 and affiliated detachments conducted live biological field trials and operational attacks against Chinese towns and villages—dropping grain mixed with plague-infected fleas from aircraft and contaminating wells and reservoirs with cholera and typhoid."
+},
+{
+"i": 265,
+"ch": 6,
+"par": 120,
+"w0": 5337,
+"start": 2248.523,
+"end": 2265.384,
+"text": "Because Japan systematically destroyed its archives in August 1945, exact totals will never be established with certainty, but some scholarly estimates place the death toll from Japanese biological warfare operations across China at 200,000 or more."
+},
+{
+"i": 266,
+"ch": 6,
+"par": 121,
+"w0": 5373,
+"start": 2266.032,
+"end": 2271.012,
+"text": "Unit 731 exposed the ultimate lie of Manchukuo."
+},
+{
+"i": 267,
+"ch": 6,
+"par": 121,
+"w0": 5381,
+"start": 2271.486,
+"end": 2281.925,
+"text": "The same empire that showed Western reporters air-conditioned observation lounges on the Asia Express was simultaneously mass-producing plague fleas just outside the train's northern terminus."
+},
+{
+"i": 268,
+"ch": 6,
+"par": 122,
+"w0": 5406,
+"start": 2282.792,
+"end": 2288.472,
+"text": "Yet for all its cruelty, Ishii's program never delivered the miracle weapon Tokyo hoped for."
+},
+{
+"i": 269,
+"ch": 6,
+"par": 122,
+"w0": 5421,
+"start": 2289.026,
+"end": 2296.346,
+"text": "Pathogens proved impossible to steer; in at least one campaign, the disease rebounded onto Japanese troops themselves."
+},
+{
+"i": 270,
+"ch": 6,
+"par": 123,
+"w0": 5438,
+"start": 2297.052,
+"end": 2301.112,
+"text": "And by the first week of August 1945, time ran out."
+},
+{
+"i": 271,
+"ch": 7,
+"par": 124,
+"w0": 5449,
+"start": 2301.922,
+"end": 2310.962,
+"text": "For four years of the Pacific War, Manchukuo had felt strangely insulated from the firestorms engulfing Tokyo and the island slaughterhouses of the South Pacific."
+},
+{
+"i": 272,
+"ch": 7,
+"par": 124,
+"w0": 5474,
+"start": 2311.446,
+"end": 2316.766,
+"text": "Protected by the 1941 Soviet-Japanese Neutrality Pact, Manchuria sat quiet."
+},
+{
+"i": 273,
+"ch": 7,
+"par": 125,
+"w0": 5484,
+"start": 2317.602,
+"end": 2322.362,
+"text": "Yet beneath the surface, the once-feared Kwantung Army had become a hollow shell."
+},
+{
+"i": 274,
+"ch": 7,
+"par": 125,
+"w0": 5497,
+"start": 2322.716,
+"end": 2333.895,
+"text": "Starting in 1943, Tokyo had drained Manchuria of its finest veteran divisions, elite pilots, and modern tanks to plug collapsing fronts in Burma, the Philippines, and Okinawa."
+},
+{
+"i": 275,
+"ch": 7,
+"par": 125,
+"w0": 5524,
+"start": 2334.566,
+"end": 2342.526,
+"text": "To replace them, commanders swept up teenaged conscripts, middle-aged reservists, and barely trained Manchukuo auxiliary units."
+},
+{
+"i": 276,
+"ch": 7,
+"par": 125,
+"w0": 5540,
+"start": 2343.166,
+"end": 2348.046,
+"text": "On paper, the Kwantung Army and its auxiliaries still fielded close to a million men."
+},
+{
+"i": 277,
+"ch": 7,
+"par": 125,
+"w0": 5555,
+"start": 2348.766,
+"end": 2358.886,
+"text": "In reality, its divisions lacked artillery, anti-tank weapons, and ammunition, and its few tanks were light, outdated models spread across an area the size of Western Europe."
+},
+{
+"i": 278,
+"ch": 7,
+"par": 126,
+"w0": 5582,
+"start": 2359.592,
+"end": 2363.912,
+"text": "Worst of all, Japanese intelligence miscalculated when Moscow would strike."
+},
+{
+"i": 279,
+"ch": 7,
+"par": 126,
+"w0": 5592,
+"start": 2364.516,
+"end": 2372.116,
+"text": "Monitoring traffic on the Trans-Siberian Railway, Kwantung Army planners convinced themselves the Red Army could not finish deploying until autumn."
+},
+{
+"i": 280,
+"ch": 7,
+"par": 127,
+"w0": 5612,
+"start": 2373.082,
+"end": 2373.722,
+"text": "They were wrong."
+},
+{
+"i": 281,
+"ch": 7,
+"par": 128,
+"w0": 5615,
+"start": 2374.273,
+"end": 2387.015,
+"text": "On August 8, 1945—two days after the atomic bomb leveled Hiroshima—Soviet Foreign Minister Vyacheslav Molotov summoned the Japanese ambassador in Moscow and read a formal declaration of war."
+},
+{
+"i": 282,
+"ch": 7,
+"par": 129,
+"w0": 5645,
+"start": 2387.77,
+"end": 2393.49,
+"text": "Hours later, just after midnight on August 9, the sky along thousands of miles of border exploded."
+},
+{
+"i": 283,
+"ch": 7,
+"par": 130,
+"w0": 5662,
+"start": 2394.42,
+"end": 2401.42,
+"text": "Known in the West as Operation August Storm, it was one of the fastest, largest blitzkrieg campaigns in military history."
+},
+{
+"i": 284,
+"ch": 7,
+"par": 130,
+"w0": 5682,
+"start": 2401.634,
+"end": 2417.923,
+"text": "Under Marshal Aleksandr Vasilevsky, 1.57 million battle-hardened Red Army troops—fresh from crushing Nazi Germany, joined by sixteen thousand Mongolian cavalry—poured across deserts, swollen rivers, and mountain ranges simultaneously."
+},
+{
+"i": 285,
+"ch": 7,
+"par": 130,
+"w0": 5712,
+"start": 2418.384,
+"end": 2427.392,
+"text": "Behind them rolled 5,556 tanks and self-propelled guns, some twenty-six thousand guns and mortars, and thousands of aircraft."
+},
+{
+"i": 286,
+"ch": 7,
+"par": 131,
+"w0": 5730,
+"start": 2428.329,
+"end": 2446.369,
+"text": "In the west, the Soviet 6th Guards Tank Army achieved what Japanese generals had declared geographically impossible: driving armored columns straight across the arid Gobi steppe and over the trackless Greater Khingan Mountains, slicing hundreds of miles behind Japanese lines before defenders could even form a front."
+},
+{
+"i": 287,
+"ch": 7,
+"par": 132,
+"w0": 5777,
+"start": 2447.189,
+"end": 2449.429,
+"text": "The Kwantung Army did not just lose."
+},
+{
+"i": 288,
+"ch": 7,
+"par": 132,
+"w0": 5784,
+"start": 2449.643,
+"end": 2450.803,
+"text": "It disintegrated."
+},
+{
+"i": 289,
+"ch": 7,
+"par": 133,
+"w0": 5786,
+"start": 2451.689,
+"end": 2456.929,
+"text": "And in that collapse, the moral bankruptcy of Manchukuo lay completely exposed."
+},
+{
+"i": 290,
+"ch": 7,
+"par": 134,
+"w0": 5798,
+"start": 2457.848,
+"end": 2466.401,
+"text": "Within days of the invasion, the first evacuation trains out of Xinjing carried mostly the families of army officers and senior officials south."
+},
+{
+"i": 291,
+"ch": 7,
+"par": 134,
+"w0": 5821,
+"start": 2467.064,
+"end": 2480.822,
+"text": "As retreating soldiers pulled back toward southern Manchuria and Korea, they dynamited bridges and cut telegraph lines behind them—abandoning the 270,000 Japanese agricultural settlers they had deliberately stationed along the border."
+},
+{
+"i": 292,
+"ch": 7,
+"par": 135,
+"w0": 5853,
+"start": 2481.368,
+"end": 2484.134,
+"text": "What followed was a humanitarian catastrophe."
+},
+{
+"i": 293,
+"ch": 7,
+"par": 135,
+"w0": 5859,
+"start": 2484.813,
+"end": 2492.413,
+"text": "Stranded women, children, and elderly farmers trekked hundreds of miles on foot through pouring rain toward railheads that no longer ran."
+},
+{
+"i": 294,
+"ch": 7,
+"par": 135,
+"w0": 5880,
+"start": 2493.113,
+"end": 2503.913,
+"text": "Attacked by vengeful local militias, caught in Soviet advances, and ravaged by starvation, typhus, and despair, some settlements descended into tragic mass suicides."
+},
+{
+"i": 295,
+"ch": 7,
+"par": 135,
+"w0": 5903,
+"start": 2504.613,
+"end": 2512.293,
+"text": "Historians estimate that roughly 80,000 Japanese agricultural settlers perished during the collapse and its brutal winter aftermath."
+},
+{
+"i": 296,
+"ch": 7,
+"par": 136,
+"w0": 5920,
+"start": 2512.883,
+"end": 2516.642,
+"text": "At Pingfang, Shirō Ishii moved with ruthless efficiency."
+},
+{
+"i": 297,
+"ch": 7,
+"par": 136,
+"w0": 5928,
+"start": 2517.251,
+"end": 2525.421,
+"text": "Within days, he ordered all remaining prisoners executed, their bodies burned, and the concrete laboratories dynamited to rubble."
+},
+{
+"i": 298,
+"ch": 7,
+"par": 136,
+"w0": 5946,
+"start": 2526.039,
+"end": 2547.509,
+"text": "Loading his core staff, families, and crates of experimental data onto a special train, Ishii escaped south to Korea and across to Japan—where, in one of the Cold War's most infamous bargains, U.S. occupation authorities later granted Ishii and his senior colleagues immunity from prosecution in exchange for exclusive access to their biological warfare research."
+},
+{
+"i": 299,
+"ch": 7,
+"par": 136,
+"w0": 6002,
+"start": 2547.509,
+"end": 2558.549,
+"text": "Only twelve Japanese defendants tied to the germ-warfare program, captured by the Red Army, ever faced justice, convicted at the Soviet Khabarovsk War Crimes Trials in December 1949."
+},
+{
+"i": 300,
+"ch": 7,
+"par": 137,
+"w0": 6030,
+"start": 2559.535,
+"end": 2565.015,
+"text": "Meanwhile, inside Xinjing, Emperor Kangde's thirteen-year illusion ended in frantic flight."
+},
+{
+"i": 301,
+"ch": 7,
+"par": 138,
+"w0": 6041,
+"start": 2565.965,
+"end": 2580.364,
+"text": "On the night of August 11, Kwantung Army officers bundled Puyi, his frail opium-ravaged wife Wanrong, and his entourage onto a blackout train heading southeast toward the remote mountain town of Talizigou near the Korean border."
+},
+{
+"i": 302,
+"ch": 7,
+"par": 138,
+"w0": 6077,
+"start": 2581.009,
+"end": 2587.449,
+"text": "Four days later, on August 15, Emperor Hirohito's crackling voice broadcast Japan's surrender over the radio."
+},
+{
+"i": 303,
+"ch": 7,
+"par": 139,
+"w0": 6093,
+"start": 2588.085,
+"end": 2596.863,
+"text": "In the early hours of August 17, 1945, inside a dim wooden room in Talizigou, Puyi read a brief decree of abdication."
+},
+{
+"i": 304,
+"ch": 7,
+"par": 139,
+"w0": 6115,
+"start": 2597.478,
+"end": 2600.037,
+"text": "Manchukuo had ceased to exist."
+},
+{
+"i": 305,
+"ch": 7,
+"par": 140,
+"w0": 6120,
+"start": 2600.984,
+"end": 2613.034,
+"text": "Leaving Wanrong and most of his household behind to travel overland—she would die in a Chinese jail less than a year later—Puyi flew to Shenyang airport on a desperate relay to reach Japan."
+},
+{
+"i": 306,
+"ch": 7,
+"par": 141,
+"w0": 6155,
+"start": 2613.034,
+"end": 2619.914,
+"text": "Where, on the airfield on August 19, Soviet paratroopers stepped out of the clouds and ended his flight for good."
+},
+{
+"i": 307,
+"ch": 8,
+"par": 142,
+"w0": 6175,
+"start": 2620.454,
+"end": 2625.534,
+"text": "Most puppet rulers of the Second World War ended their stories against a firing-squad wall."
+},
+{
+"i": 308,
+"ch": 8,
+"par": 142,
+"w0": 6190,
+"start": 2626.078,
+"end": 2629.518,
+"text": "Puyi's strangest transformation was only just beginning."
+},
+{
+"i": 309,
+"ch": 8,
+"par": 143,
+"w0": 6197,
+"start": 2630.068,
+"end": 2637.468,
+"text": "For five years, the Soviet Union held him comfortably in detention near Khabarovsk, treating him as a valuable diplomatic bargaining chip."
+},
+{
+"i": 310,
+"ch": 8,
+"par": 143,
+"w0": 6218,
+"start": 2637.777,
+"end": 2645.437,
+"text": "In August 1946, Soviet escorts flew him to Tokyo to testify at the International Military Tribunal for the Far East."
+},
+{
+"i": 311,
+"ch": 8,
+"par": 143,
+"w0": 6238,
+"start": 2646.096,
+"end": 2661.882,
+"text": "Taking the witness stand for eight dramatic days, Puyi delivered a polished, self-serving performance—claiming he had been kidnapped against his will and forced to sign every decree under threat of death, conveniently omitting his own eager ambition to regain a throne."
+},
+{
+"i": 312,
+"ch": 8,
+"par": 144,
+"w0": 6280,
+"start": 2662.628,
+"end": 2667.928,
+"text": "Then, in 1949, Mao Zedong's Communists won the Chinese Civil War."
+},
+{
+"i": 313,
+"ch": 8,
+"par": 144,
+"w0": 6291,
+"start": 2668.472,
+"end": 2673.472,
+"text": "In August 1950, Stalin handed Puyi over to the People's Republic of China."
+},
+{
+"i": 314,
+"ch": 8,
+"par": 145,
+"w0": 6304,
+"start": 2674.347,
+"end": 2689.665,
+"text": "Convinced he was being sent home to be executed, Puyi stepped off the train at the Fushun War Criminals Management Centre—ironically built in the very same Manchurian coal town whose mines had once fueled Mantetsu—and became Prisoner Number 981."
+},
+{
+"i": 315,
+"ch": 8,
+"par": 146,
+"w0": 6345,
+"start": 2690.501,
+"end": 2691.735,
+"text": "He was not executed."
+},
+{
+"i": 316,
+"ch": 8,
+"par": 146,
+"w0": 6349,
+"start": 2692.125,
+"end": 2703.285,
+"text": "Instead, the Chinese Communist Party saw something far more powerful in him than a corpse: living proof that even a feudal emperor and Japanese collaborator could be remade into an ordinary citizen."
+},
+{
+"i": 317,
+"ch": 8,
+"par": 147,
+"w0": 6381,
+"start": 2704.261,
+"end": 2709.101,
+"text": "For nearly ten years, Puyi underwent intensive ideological re-education."
+},
+{
+"i": 318,
+"ch": 8,
+"par": 147,
+"w0": 6390,
+"start": 2709.855,
+"end": 2722.335,
+"text": "At forty-four years old, the man who had once commanded thousands of palace servants learned for the first time in his life how to tie his own shoelaces, brush his own teeth, patch his own trousers, and wash his own laundry."
+},
+{
+"i": 319,
+"ch": 8,
+"par": 147,
+"w0": 6431,
+"start": 2722.865,
+"end": 2729.745,
+"text": "He confronted former palace attendants and ordinary Manchurian citizens who testified to the cruelties committed under his seal."
+},
+{
+"i": 320,
+"ch": 8,
+"par": 147,
+"w0": 6449,
+"start": 2730.075,
+"end": 2737.995,
+"text": "Slowly—whether through genuine remorse, survival instinct, or both—Puyi stopped defending the myth of his own innocence."
+},
+{
+"i": 321,
+"ch": 8,
+"par": 148,
+"w0": 6467,
+"start": 2738.631,
+"end": 2743.099,
+"text": "On December 4, 1959, he was released under a special pardon."
+},
+{
+"i": 322,
+"ch": 8,
+"par": 149,
+"w0": 6478,
+"start": 2743.649,
+"end": 2751.289,
+"text": "Returning to Beijing for the first time in thirty-five years, China's last emperor was assigned a modest job at the Beijing Botanical Garden."
+},
+{
+"i": 323,
+"ch": 8,
+"par": 149,
+"w0": 6501,
+"start": 2751.988,
+"end": 2756.308,
+"text": "He swept greenhouse paths, watered plants, and potted seedlings."
+},
+{
+"i": 324,
+"ch": 8,
+"par": 149,
+"w0": 6510,
+"start": 2756.658,
+"end": 2766.118,
+"text": "In 1962, he married a hospital nurse named Li Shuxian—by all accounts, the first genuinely affectionate partnership of his life."
+},
+{
+"i": 325,
+"ch": 8,
+"par": 149,
+"w0": 6531,
+"start": 2766.428,
+"end": 2778.581,
+"text": "Later, he worked as a historical researcher, publishing his bestselling autobiography, From Emperor to Citizen, before dying quietly of kidney cancer in October 1967 at the age of sixty-one."
+},
+{
+"i": 326,
+"ch": 8,
+"par": 150,
+"w0": 6560,
+"start": 2779.577,
+"end": 2792.537,
+"text": "In one of history's sharpest ironies, when Puyi went back to the Forbidden City—the vast gilded palace where he had been carried onto the Dragon Throne as a weeping toddler—he walked in as an ordinary visitor, among the tourists."
+},
+{
+"i": 327,
+"ch": 8,
+"par": 151,
+"w0": 6601,
+"start": 2793.417,
+"end": 2796.657,
+"text": "Yet Manchukuo itself never truly disappeared."
+},
+{
+"i": 328,
+"ch": 8,
+"par": 152,
+"w0": 6607,
+"start": 2797.317,
+"end": 2818.287,
+"text": "When the Red Army dismantled factories in 1945 and withdrew the following year, the heavy industrial heartland Japan had poured billions into—the steel mills, railways, coal pits, and power grids—fell into the hands of Mao's armies, helping to power their victory in the Chinese Civil War and China's industrial Northeast for decades."
+},
+{
+"i": 329,
+"ch": 8,
+"par": 153,
+"w0": 6661,
+"start": 2818.949,
+"end": 2827.687,
+"text": "And across the sea in postwar Japan, the bureaucrats who had engineered Manchukuo's state-directed economy returned home to build something else."
+},
+{
+"i": 330,
+"ch": 8,
+"par": 153,
+"w0": 6682,
+"start": 2828.046,
+"end": 2840.806,
+"text": "In 1957, Kishi Nobusuke—the man who had directed Manchukuo's Five-Year Industrial Plan—became Prime Minister of Japan, in the years of its postwar economic boom."
+},
+{
+"i": 331,
+"ch": 8,
+"par": 154,
+"w0": 6708,
+"start": 2841.756,
+"end": 2845.452,
+"text": "Manchukuo lasted barely thirteen and a half years."
+},
+{
+"i": 332,
+"ch": 8,
+"par": 154,
+"w0": 6716,
+"start": 2846.069,
+"end": 2856.85,
+"text": "On paper, it was a phantom—a nation recognized mostly by Japan's allies and friends, built out of stolen rails, modernist facades, and a borrowed emperor."
+},
+{
+"i": 333,
+"ch": 8,
+"par": 154,
+"w0": 6742,
+"start": 2857.209,
+"end": 2867.468,
+"text": "Yet its ghost reshaped all of East Asia, leaving behind a sobering reminder that the most dangerous empires in modern history rarely arrive announcing conquest."
+},
+{
+"i": 334,
+"ch": 8,
+"par": 155,
+"w0": 6767,
+"start": 2868.282,
+"end": 2873.238,
+"text": "They arrive with blueprints, express trains, and a promise of paradise."
+}
+]

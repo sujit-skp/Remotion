@@ -615,7 +615,7 @@ const CardContent: React.FC<{ body: CardBody; c: Ctx; x0: number; x1: number; ha
         {body.list.map((ln, i) => {
           const o = ramp(c.sec, stag(i, n), 0.4);
           return (
-            <div key={i} style={{ fontFamily: HAND, fontSize: 58, color: P.ink, margin: "18px 0", opacity: o, transform: `translateX(${(1 - o) * -30}px)`, display: "flex", gap: 22, alignItems: "baseline" }}>
+            <div key={i} style={{ fontFamily: HAND, fontSize: n >= 5 ? 50 : 58, color: P.ink, margin: n >= 5 ? "8px 0" : "18px 0", opacity: o, transform: `translateX(${(1 - o) * -30}px)`, display: "flex", gap: 22, alignItems: "baseline" }}>
               <span style={{ color: P.crimson, fontFamily: NUM, fontWeight: 700 }}>{i + 1}</span>
               <span>{ln}</span>
             </div>

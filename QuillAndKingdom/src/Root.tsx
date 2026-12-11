@@ -44,6 +44,17 @@ import { TaipingFilm, TaipingCheck } from "./stories/taiping/film";
 import { FILM_SECONDS as TP_SECONDS } from "./stories/taiping/kit";
 import { TpTh1, TpTh2, TpTh3, TpTh4 } from "./stories/taiping/thumbs";
 import { TpPost1, TpPost2, TpPost3, TpPost4 } from "./stories/taiping/community";
+import { MkCastA, MkCastB, MkCastClose } from "./stories/manchukuo/cast";
+import { MkScene1, MkScene2, MkScene3, MkScene4 } from "./stories/manchukuo/scenes";
+import { ManchukuoFilm, ManchukuoCheck } from "./stories/manchukuo/film";
+import { FILM_SECONDS as MK_SECONDS } from "./stories/manchukuo/kit";
+import { MkTh1, MkTh2, MkTh3, MkTh4 } from "./stories/manchukuo/thumbs";
+import { MkPost1, MkPost2, MkPost3, MkPost4 } from "./stories/manchukuo/community";
+import { CxCastA, CxCastB, CxCastClose } from "./stories/cixi/cast";
+import { CixiFilm, CixiCheck } from "./stories/cixi/film";
+import { FILM_SECONDS as CX_SECONDS } from "./stories/cixi/kit";
+import { CxTh1, CxTh2, CxTh3, CxTh4 } from "./stories/cixi/thumbs";
+import { CxPost1, CxPost2, CxPost3, CxPost4 } from "./stories/cixi/community";
 import { UsTh1, UsTh2, UsTh3, UsTh4, UsTh5 } from "./stories/america/thumbs";
 import { DrainSea, DS_FPS, DS_SECONDS } from "./stories/drainsea/DrainSea";
 
@@ -168,6 +179,32 @@ export const RemotionRoot: React.FC = () => (
       <Composition key={`tpp${i}`} id={`TP-Post${i + 1}`} component={T} durationInFrames={1} fps={30} width={1080} height={1080} />
     ))}
     {/* 10 Taiping — Bean-style cast sheets */}
+    {/* 12 Cixi */}
+    <Composition id="CX-Film" component={CixiFilm} durationInFrames={Math.round(CX_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="CX-Check" component={CixiCheck} durationInFrames={Math.round(CX_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="CX-CastA" component={CxCastA} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="CX-CastB" component={CxCastB} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="CX-CastClose" component={CxCastClose} durationInFrames={1} fps={30} width={1920} height={1080} />
+    {[CxTh1, CxTh2, CxTh3, CxTh4].map((T, i) => (
+      <Composition key={`cxth${i}`} id={`CX-Th${i + 1}`} component={T} durationInFrames={1} fps={30} width={1920} height={1080} />
+    ))}
+    {[CxPost1, CxPost2, CxPost3, CxPost4].map((T, i) => (
+      <Composition key={`cxp${i}`} id={`CX-Post${i + 1}`} component={T} durationInFrames={1} fps={30} width={1080} height={1080} />
+    ))}
+    <Composition id="MK-Film" component={ManchukuoFilm} durationInFrames={Math.round(MK_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="MK-Check" component={ManchukuoCheck} durationInFrames={Math.round(MK_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="MK-CastA" component={MkCastA} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="MK-CastB" component={MkCastB} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="MK-CastClose" component={MkCastClose} durationInFrames={1} fps={30} width={1920} height={1080} />
+    {[MkScene1, MkScene2, MkScene3, MkScene4].map((T, i) => (
+      <Composition key={`mks${i}`} id={`MK-Scene${i + 1}`} component={T} durationInFrames={1} fps={30} width={1920} height={1080} />
+    ))}
+    {[MkTh1, MkTh2, MkTh3, MkTh4].map((T, i) => (
+      <Composition key={`mkth${i}`} id={`MK-Th${i + 1}`} component={T} durationInFrames={1} fps={30} width={1920} height={1080} />
+    ))}
+    {[MkPost1, MkPost2, MkPost3, MkPost4].map((T, i) => (
+      <Composition key={`mkp${i}`} id={`MK-Post${i + 1}`} component={T} durationInFrames={1} fps={30} width={1080} height={1080} />
+    ))}
     <Composition id="TP-CastA" component={TaipingCastA} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="TP-CastB" component={TaipingCastB} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="TP-CastClose" component={TaipingCastClose} durationInFrames={1} fps={30} width={1920} height={1080} />
