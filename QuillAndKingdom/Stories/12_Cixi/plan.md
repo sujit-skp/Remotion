@@ -7,7 +7,7 @@ Process: copied from 11 Manchukuo (Bean figures, draw shots, host in every part,
 User 2026-12-11 00:25: "lets start this one, follow story 11,12 to avoid mistakes … I am going to sleep so do not stop …
 start with VO directly, no approval needed, finish the movie in the same style as 11, proper QC, don't forget the host".
 Limit resets 5:20 AM → auto-resume cron jobs set for 05:26 and 06:41 (session-only).
-STATUS 2026-12-11 13:50: FILM COMPLETE — media/videos/"Cixi - The 47-Year Reign Behind the Yellow Silk.mp4" (46:26, 4K, film QC PASS −16.4 LUFS / −3.9 dBTP / 21.3 dB), parts deleted (user OK), Package.md filled (film check, title-named file, repeated sentences reworded), thumbs Th1–4 + cards 1–4 done. Known, accepted by the user: Part 15 NEW POLICIES card line 5 cut off at film 37:04–37:11 (no re-render). Not committed.
+STATUS 2026-12-11 13:50: FILM COMPLETE — media/videos/"Cixi - The 47-Year Reign Behind the Yellow Silk.mp4" (46:26, 4K, film QC PASS −16.4 LUFS / −3.9 dBTP / 21.3 dB), parts deleted (user OK), Package.md filled (film check, title-named file, repeated sentences reworded), thumbs Th1–4 + cards 1–4 done. Known, accepted by the user: Part 15 NEW POLICIES card line 5 cut off at film 37:04–37:11 (no re-render). Committed + pushed 1ec8e52.
 CX-CastA/B/Close). Film = 2786 s = 83,580 frames = 19 parts (P19 = 2700–2786 s). Render: `bash Stories/12_Cixi/render-part.sh N`
 (from QuillAndKingdom/, ALWAYS via the Bash tool's run_in_background) → qcN.txt/.jpg. Stills: `COMP=CX-Check bash
 tools/stills_sheet.sh <start-2> <end+2> <scratch>/cxN 3 90`. If render-parts.mjs dies mid-render: see 11_Manchukuo/plan.md
