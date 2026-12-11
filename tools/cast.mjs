@@ -6,7 +6,7 @@
 // cast.json (same folder) maps each SPEAKER to { voice, styles, style, rate, pitch }; "groups" lists speakers
 // who say a line together (their takes are mixed).
 // A speaker can be a sound instead of a voice (an animal): { "sfx": { "<style>": "<library name>", ... }, "default": "<style>",
-// "variants": 3, "gain": 0.6 } plays one library sound (BazingaReality/public/sfx/<name>.mp3, <name>1, <name>2 …, rotated) for every
+// "variants": 3, "gain": 0.6 } plays one library sound (sfx/<name>.mp3 at the repo root, <name>1, <name>2 …, rotated) for every
 // word of the line, e.g.  GOLDIE (sad): Honk... Honk...  → two "honk-sad" sounds, each timed as a word for lip sync.
 //
 // Writes into the script's folder:
@@ -188,7 +188,7 @@ const toFloat = (pcm) => {
 const peakOf = (f) => f.reduce((m, x) => Math.max(m, Math.abs(x)), 1e-6);
 
 // An animal line: one library sound per word, rotating through the variants
-const SFX_DIR = path.join(root, "BazingaReality", "public", "sfx");
+const SFX_DIR = path.join(root, "sfx"); // the shared library (every project's public/sfx is a junction to it)
 const sfxTurn = {};
 const decode = (file) => {
   const r = spawnSync("ffmpeg", ["-loglevel", "error", "-i", file, "-f", "s16le", "-ac", "1", "-ar", String(SR), "-"], { maxBuffer: 1 << 28 });

@@ -42,11 +42,10 @@ media/
 *.hdr
 *.exr
 
-# ...except the sound-effect library, which every video needs (small, ~2 MB)
-!BazingaReality/public/sfx/
-!BazingaReality/public/sfx/*.mp3
-# the grouped duplicates are not needed
-BazingaReality/public/sfx/category/
+# The shared sound-effect library lives in /sfx (one copy, local only, not in git since 2026-12-11);
+# each project's public/sfx is a directory junction to it.
+/sfx/
+**/public/sfx
 
 # ...and the Cucu Adventures channel logo used as the kids-video watermark (small, ~260 KB)
 !CucuAdventures/Stories/cucu-logo-watermark.png

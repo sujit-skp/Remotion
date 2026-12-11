@@ -1,13 +1,14 @@
 """Shared procedural sound-effect generator for all Remotion projects (numpy + ffmpeg, no licences).
 
     python tools/synth.py --list
-    python tools/synth.py whoosh --variants 3 --to BazingaReality          -> BazingaReality/public/sfx/whoosh-synth.mp3, -synth1, -synth2
+    python tools/synth.py whoosh --variants 3 --to BazingaReality          -> sfx/whoosh-synth.mp3, -synth1, -synth2 (shared library)
     python tools/synth.py ding --name soft-ding --length 2 --to CucuAdventures
     python tools/synth.py riser --length 4 --match tension-riser --to BazingaReality
     python tools/synth.py bell --to "C:/some/folder"
 
 Options
-    --to       BazingaReality | CucuAdventures | <folder>   (projects go to <project>/public/sfx; BazingaReality also copies into category/)
+    --to       BazingaReality | CucuAdventures | DevKathaHQ | QuillAndKingdom | <folder>   (any project name writes to the
+               shared library <repo>/sfx, plus a copy in category/; every project's public/sfx is a junction to it)
     --name     base file name (default <sound>-synth)
     --variants N files: name, name1, name2 ... each with its own random seed
     --length   seconds, for sounds that have a length (whoosh, riser, wind, drone, heartbeat, tick ...)
@@ -1795,8 +1796,8 @@ def main():
     if a.sound not in SOUNDS:
         sys.exit(f"unknown sound '{a.sound}' — run with --list")
 
-    project = a.to if a.to in ("BazingaReality", "CucuAdventures") else None
-    out_dir = os.path.join(REPO, a.to, "public", "sfx") if project else os.path.abspath(a.to)
+    project = a.to if a.to in ("BazingaReality", "CucuAdventures", "DevKathaHQ", "QuillAndKingdom", "sfx") else None
+    out_dir = os.path.join(REPO, "sfx") if project else os.path.abspath(a.to)
     os.makedirs(out_dir, exist_ok=True)
     fn, cat, lib_peak, _ = SOUNDS[a.sound]
     peak = a.peak if a.peak is not None else lib_peak
@@ -1810,7 +1811,7 @@ def main():
         name = base if v == 0 else f"{base}{v}"
         path = os.path.join(out_dir, f"{name}.mp3")
         dur = write(fn(a.length), path, peak)
-        if project == "BazingaReality":
+        if project:
             cdir = os.path.join(out_dir, "category", cat)
             os.makedirs(cdir, exist_ok=True)
             shutil.copy(path, cdir)
