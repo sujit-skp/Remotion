@@ -59,7 +59,7 @@ export interface MapShot extends Base {
   layers: Layer[];
 }
 export type CardBody =
-  | { num: string; caption: string; note?: string }
+  | { num: string; caption: string; note?: string; still?: boolean } // still: no count-up (dates)
   | { timeline: [string, string][]; y?: number }
   | { icons: [IconName, string][] }
   | { vs: { h: string; lines: string[]; c?: string }[] }
@@ -480,7 +480,7 @@ const CardContent: React.FC<{ body: CardBody; c: Ctx; x0: number; x1: number; ha
     const m = body.num.match(/^([^\d]*)([\d,.]+)(.*)$/);
     const f = ramp(c.sec, 0.15, 1.0);
     let shown = body.num;
-    if (m) {
+    if (m && !body.still) {
       const target = parseFloat(m[2].replace(/,/g, ""));
       const dec = (m[2].split(".")[1] ?? "").length;
       const v = target * ease(f);
@@ -710,8 +710,10 @@ const CardContent: React.FC<{ body: CardBody; c: Ctx; x0: number; x1: number; ha
     const n = body.bars.length;
     const max = Math.max(...body.bars.map((b) => b.v));
     const bh = Math.min(90, 420 / n);
-    const y0 = top + 120;
-    const gap = Math.min(150, 520 / n);
+    // 3+ bars AND a caption: compact rows so the caption stays inside the 690-px card (Boxer b259 spilled below it)
+    const compact = !!body.caption && n >= 3;
+    const y0 = top + (compact ? 50 : 120);
+    const gap = compact ? Math.min(124, 372 / n) : Math.min(150, 520 / n);
     const bw = W - 120;
     return (
       <>
@@ -729,7 +731,7 @@ const CardContent: React.FC<{ body: CardBody; c: Ctx; x0: number; x1: number; ha
           );
         })}
         {body.caption && (
-          <div style={{ position: "absolute", left: cx, top: y0 + n * gap + 30, transform: "translate(-50%, 0)", width: W, textAlign: "center", fontFamily: HAND, fontSize: 48, color: P.crimson, opacity: ramp(c.sec, 0.6 + n * 0.5) }}>
+          <div style={{ position: "absolute", left: cx, top: y0 + n * gap + (compact ? 20 : 30), transform: "translate(-50%, 0)", width: W, textAlign: "center", fontFamily: HAND, fontSize: 48, color: P.crimson, opacity: ramp(c.sec, 0.6 + n * 0.5) }}>
             {body.caption}
           </div>
         )}

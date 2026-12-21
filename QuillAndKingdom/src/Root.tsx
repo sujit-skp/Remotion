@@ -54,7 +54,13 @@ import { CxCastA, CxCastB, CxCastClose } from "./stories/cixi/cast";
 import { CixiFilm, CixiCheck } from "./stories/cixi/film";
 import { FILM_SECONDS as CX_SECONDS } from "./stories/cixi/kit";
 import { CxTh1, CxTh2, CxTh3, CxTh4 } from "./stories/cixi/thumbs";
+import { BxTh1, BxTh2, BxTh3, BxTh4 } from "./stories/boxer/thumbs";
+import { BxPost1, BxPost2, BxPost3, BxPost4 } from "./stories/boxer/community";
 import { CxPost1, CxPost2, CxPost3, CxPost4 } from "./stories/cixi/community";
+import { BxCastA, BxCastB, BxCastClose } from "./stories/boxer/cast";
+import { BxScene1, BxScene2, BxScene3, BxScene4 } from "./stories/boxer/scenes";
+import { BoxerFilm, BoxerCheck } from "./stories/boxer/film";
+import { FILM_SECONDS as BX_SECONDS } from "./stories/boxer/kit";
 import { UsTh1, UsTh2, UsTh3, UsTh4, UsTh5 } from "./stories/america/thumbs";
 import { DrainSea, DS_FPS, DS_SECONDS } from "./stories/drainsea/DrainSea";
 
@@ -179,6 +185,21 @@ export const RemotionRoot: React.FC = () => (
       <Composition key={`tpp${i}`} id={`TP-Post${i + 1}`} component={T} durationInFrames={1} fps={30} width={1080} height={1080} />
     ))}
     {/* 10 Taiping — Bean-style cast sheets */}
+    {/* 13 Boxer Rebellion */}
+    <Composition id="BX-Film" component={BoxerFilm} durationInFrames={Math.round(BX_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="BX-Check" component={BoxerCheck} durationInFrames={Math.round(BX_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="BX-CastA" component={BxCastA} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="BX-CastB" component={BxCastB} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="BX-CastClose" component={BxCastClose} durationInFrames={1} fps={30} width={1920} height={1080} />
+    {[BxScene1, BxScene2, BxScene3, BxScene4].map((T, i) => (
+      <Composition key={`bxsc${i}`} id={`BX-Scene${i + 1}`} component={T} durationInFrames={1} fps={30} width={1920} height={1080} />
+    ))}
+    {[BxTh1, BxTh2, BxTh3, BxTh4].map((T, i) => (
+      <Composition key={`bxth${i}`} id={`BX-Th${i + 1}`} component={T} durationInFrames={1} fps={30} width={1920} height={1080} />
+    ))}
+    {[BxPost1, BxPost2, BxPost3, BxPost4].map((T, i) => (
+      <Composition key={`bxp${i}`} id={`BX-Post${i + 1}`} component={T} durationInFrames={1} fps={30} width={1080} height={1080} />
+    ))}
     {/* 12 Cixi */}
     <Composition id="CX-Film" component={CixiFilm} durationInFrames={Math.round(CX_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
     <Composition id="CX-Check" component={CixiCheck} durationInFrames={Math.round(CX_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />

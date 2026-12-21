@@ -17,3 +17,16 @@ Trapped 3,700 People Inside Peking for 55 Days".
 **Verify**: siege 20 June – 14 August 1900 (55 days); indemnity 450 million taels; Tsinghua 1911 from the remission
 (MIT earlychinesemit page — confirmed); Chinese Christian death figures from academic sources.
 **Overlap guard**: Cixi as a decision-maker only (her film is 12).
+
+
+do deep analysis and find a way to have unique representation of above topic to avoid youtube inauthentic content and repititve content
+and
+Based on your findings, recreate a stronger, more engaging version with:
+A powerful opening hook that instantly grabs attention.
+Better storytelling, pacing, and audience retention.
+Strong curiosity gaps and smooth transitions.
+More engaging visuals and narration.
+No unnecessary filler or repetitive content.
+
+Keep everything relevant, impactful, and to the point. The goal is to outperform the original video in engagement, retention, and overall viewer experience while maintaining originality. Make sure story runs 40-45 minutes only 40 45 minutes - 6,000–6,700 spoken words. 
+output the ENTIRE final response inside ONE single raw Markdown code block

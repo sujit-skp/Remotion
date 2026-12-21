@@ -1610,7 +1610,8 @@
   // Flow video cards hold a <video> (or show a play icon on the thumbnail until hovered)
   function isVideoCard(card) {
     if (card.querySelector('video')) return true;
-    if (card.querySelector('[aria-label*="play" i], [aria-label*="video" i]')) return true;
+    // whole words only: an image card's aria-label is its prompt, and "playground" must not make it a video (2026-12-20)
+    if (Array.from(card.querySelectorAll('[aria-label]')).some(el => /\b(play|video)\b/i.test(el.getAttribute('aria-label') || ''))) return true;
     // icon ligature runs straight into the prompt text ("play_circleAnimate the…"), so no trailing \b
     return /\b(play_circle|play_arrow|videocam)/.test(card.textContent || '');
   }

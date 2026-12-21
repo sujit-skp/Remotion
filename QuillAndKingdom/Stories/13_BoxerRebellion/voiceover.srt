@@ -1,0 +1,3895 @@
+1
+00:00:00,030 --> 00:00:02,869
+In the spring of 1911, on the northwestern
+
+2
+00:00:02,869 --> 00:00:05,710
+edge of Beijing, a brand-new school opened its
+
+3
+00:00:05,710 --> 00:00:08,069
+gates inside an old imperial garden.
+
+4
+00:00:08,679 --> 00:00:10,599
+Many of its teachers had been recruited from
+
+5
+00:00:10,599 --> 00:00:11,278
+America.
+
+6
+00:00:11,879 --> 00:00:13,879
+And the young Chinese men walking through its
+
+7
+00:00:13,879 --> 00:00:16,479
+white archway were there for one purpose: to
+
+8
+00:00:16,479 --> 00:00:20,998
+master physics, engineering, chemistry, and English before boarding
+
+9
+00:00:20,998 --> 00:00:24,279
+steamships across the Pacific to places like Cornell,
+
+10
+00:00:24,399 --> 00:00:27,479
+Columbia, and the Massachusetts Institute of Technology.
+
+11
+00:00:28,045 --> 00:00:31,324
+That preparatory school would grow into Tsinghua University—
+
+12
+00:00:31,444 --> 00:00:34,565
+today one of the most formidable scientific institutions
+
+13
+00:00:34,565 --> 00:00:34,965
+on Earth.
+
+14
+00:00:36,015 --> 00:00:38,267
+Now ask yourself a question that almost nobody
+
+15
+00:00:38,268 --> 00:00:39,976
+thinks to ask when they walk past that
+
+16
+00:00:39,977 --> 00:00:41,608
+gate: who paid for it?
+
+17
+00:00:42,501 --> 00:00:43,834
+Not a billionaire.
+
+18
+00:00:43,918 --> 00:00:45,501
+Not a charitable foundation.
+
+19
+00:00:46,168 --> 00:00:48,247
+That campus was paid for by a war
+
+20
+00:00:48,247 --> 00:00:51,688
+fine— a crushing silver indemnity squeezed out of
+
+21
+00:00:51,688 --> 00:00:54,327
+a defeated empire after eight foreign armies marched
+
+22
+00:00:54,327 --> 00:00:57,247
+into Beijing, looted its palaces, and made the
+
+23
+00:00:57,247 --> 00:00:59,528
+Chinese government pay one tael of silver for
+
+24
+00:00:59,567 --> 00:01:01,848
+every single person alive in the country.
+
+25
+00:01:02,394 --> 00:01:05,474
+Eleven years before Tsinghua's first bell rang, northern
+
+26
+00:01:05,474 --> 00:01:08,034
+China erupted into a summer of violence that
+
+27
+00:01:08,034 --> 00:01:10,314
+the West called the Boxer Rebellion.
+
+28
+00:01:10,918 --> 00:01:14,517
+You have probably heard the Hollywood version: a
+
+29
+00:01:14,517 --> 00:01:18,038
+handful of brave European diplomats trapped inside Beijing's
+
+30
+00:01:18,038 --> 00:01:21,198
+Legation Quarter for fifty-five days, holding off waves
+
+31
+00:01:21,198 --> 00:01:22,438
+of fanatics until the cavalry arrives.
+
+32
+00:01:23,234 --> 00:01:25,833
+That version leaves out almost everything that actually
+
+33
+00:01:25,833 --> 00:01:26,353
+mattered.
+
+34
+00:01:26,918 --> 00:01:28,518
+It leaves out the floods and drought in
+
+35
+00:01:28,518 --> 00:01:31,758
+Shandong that drove starving teenagers to believe rituals
+
+36
+00:01:31,758 --> 00:01:33,198
+could stop rifle bullets.
+
+37
+00:01:33,582 --> 00:01:35,665
+It leaves out the forgotten siege two miles
+
+38
+00:01:35,666 --> 00:01:38,944
+away at a Catholic cathedral that lasted longer,
+
+39
+00:01:38,986 --> 00:01:41,496
+killed far more of the people inside, and
+
+40
+00:01:41,497 --> 00:01:44,347
+was shaken by giant underground explosions.
+
+41
+00:01:44,983 --> 00:01:46,863
+It leaves out the startling fact that when
+
+42
+00:01:46,863 --> 00:01:49,503
+Beijing declared war on the foreign powers, most
+
+43
+00:01:49,503 --> 00:01:52,862
+of China's richest provinces simply refused to fight.
+
+44
+00:01:53,779 --> 00:01:55,539
+This is not a story of heroes and
+
+45
+00:01:55,539 --> 00:01:56,298
+fanatics.
+
+46
+00:01:57,023 --> 00:01:59,303
+It is the story of how mud, drought,
+
+47
+00:01:59,542 --> 00:02:02,783
+railway steel, and imperial arrogance collided in the
+
+48
+00:02:02,783 --> 00:02:05,262
+summer of 1900— and how one of the
+
+49
+00:02:05,262 --> 00:02:08,942
+most humiliating financial punishments in modern Chinese history
+
+50
+00:02:09,022 --> 00:02:11,823
+accidentally helped train the minds that would remake
+
+51
+00:02:11,823 --> 00:02:12,383
+China.
+
+52
+00:02:12,933 --> 00:02:15,973
+To understand why thousands of teenage farmhands stood
+
+53
+00:02:15,973 --> 00:02:17,773
+in front of repeating rifles in the summer
+
+54
+00:02:17,773 --> 00:02:20,573
+of 1900, you cannot start in Beijing.
+
+55
+00:02:21,182 --> 00:02:22,542
+You have to start in the mud of
+
+56
+00:02:22,542 --> 00:02:25,902
+western Shandong Province, a flat, crowded farming plain
+
+57
+00:02:25,902 --> 00:02:29,342
+that by 1898 looked like the end of the
+
+58
+00:02:29,342 --> 00:02:29,822
+world.
+
+59
+00:02:30,668 --> 00:02:33,307
+For centuries, the Yellow River had emptied into
+
+60
+00:02:33,307 --> 00:02:35,548
+the sea south of the Shandong peninsula.
+
+61
+00:02:35,962 --> 00:02:39,702
+Then, in 1855, its dikes burst, and the entire
+
+62
+00:02:39,702 --> 00:02:43,142
+river swung north— carving a new, unstable path
+
+63
+00:02:43,142 --> 00:02:44,462
+across Shandong.
+
+64
+00:02:45,031 --> 00:02:47,924
+Stretches of the old Grand Canal, the artery
+
+65
+00:02:47,925 --> 00:02:50,946
+that had fed boatmen, porters, and market towns
+
+66
+00:02:50,946 --> 00:02:54,434
+for generations, silted up and died, and thousands
+
+67
+00:02:54,434 --> 00:02:56,605
+of transport workers lost their living.
+
+68
+00:02:57,077 --> 00:02:59,236
+And the new river refused to stay inside
+
+69
+00:02:59,236 --> 00:02:59,957
+its banks.
+
+70
+00:03:00,617 --> 00:03:03,937
+Through the 1880s and 1890s, it broke out
+
+71
+00:03:03,937 --> 00:03:04,457
+again and again.
+
+72
+00:03:05,043 --> 00:03:08,743
+In August 1898, the dikes gave way once more.
+
+73
+00:03:09,287 --> 00:03:13,407
+Floodwaters swallowed dozens of counties, drowning villages, washing
+
+74
+00:03:13,407 --> 00:03:15,927
+away the autumn harvest, and turning, by some
+
+75
+00:03:15,927 --> 00:03:19,046
+estimates, a million or more peasants into wandering
+
+76
+00:03:19,046 --> 00:03:19,927
+refugees.
+
+77
+00:03:20,557 --> 00:03:23,077
+People stripped bark from elm trees and ground
+
+78
+00:03:23,077 --> 00:03:24,677
+dry grass into flour.
+
+79
+00:03:25,413 --> 00:03:27,492
+And then, as if Heaven itself were mocking
+
+80
+00:03:27,492 --> 00:03:28,853
+them, the rain stopped.
+
+81
+00:03:29,463 --> 00:03:34,063
+Through 1899 and into the spring of 1900,
+
+82
+00:03:34,063 --> 00:03:35,503
+a blistering drought settled over the North China
+
+83
+00:03:35,503 --> 00:03:35,503
+Plain.
+
+84
+00:03:36,037 --> 00:03:37,477
+Wells dried to cracks.
+
+85
+00:03:37,797 --> 00:03:39,516
+The winter wheat never sprouted.
+
+86
+00:03:40,156 --> 00:03:42,921
+In village belief, a catastrophe of that scale
+
+87
+00:03:42,921 --> 00:03:44,582
+was never just bad weather.
+
+88
+00:03:45,168 --> 00:03:46,608
+It was a sign that the world was
+
+89
+00:03:46,608 --> 00:03:49,608
+out of balance— that something alien was offending
+
+90
+00:03:49,608 --> 00:03:51,208
+the spirits who governed the rain.
+
+91
+00:03:51,844 --> 00:03:54,283
+And in Shandong in the late 1890s, you
+
+92
+00:03:54,283 --> 00:03:55,884
+did not have to look far to find
+
+93
+00:03:55,884 --> 00:03:56,804
+something alien.
+
+94
+00:03:57,354 --> 00:04:01,014
+In 1895, Japan— a neighbor China had long looked
+
+95
+00:04:01,014 --> 00:04:03,974
+down on— had shattered the Qing dynasty's modern
+
+96
+00:04:03,974 --> 00:04:05,094
+fleet and army.
+
+97
+00:04:05,663 --> 00:04:08,702
+Watching China bleed, the European powers moved in
+
+98
+00:04:08,702 --> 00:04:11,343
+like creditors circling a bankrupt estate.
+
+99
+00:04:11,584 --> 00:04:16,286
+In November 1897, two German Catholic missionaries were murdered
+
+100
+00:04:16,287 --> 00:04:19,350
+by armed men in southern Shandong— the Juye
+
+101
+00:04:19,350 --> 00:04:19,945
+Incident.
+
+102
+00:04:20,399 --> 00:04:22,678
+Kaiser Wilhelm the Second did not wait for
+
+103
+00:04:22,678 --> 00:04:23,599
+a local trial.
+
+104
+00:04:24,289 --> 00:04:27,928
+Within two weeks, German warships steamed into Jiaozhou
+
+105
+00:04:27,928 --> 00:04:29,329
+Bay and seized it.
+
+106
+00:04:30,039 --> 00:04:32,198
+Beijing was soon forced to grant Germany a
+
+107
+00:04:32,198 --> 00:04:35,359
+ninety-nine-year lease, plus the right to build railways
+
+108
+00:04:35,399 --> 00:04:37,399
+and dig mines across Shandong.
+
+109
+00:04:38,165 --> 00:04:41,045
+Within months, the scramble for concessions tore open
+
+110
+00:04:41,045 --> 00:04:41,685
+the coast.
+
+111
+00:04:42,059 --> 00:04:43,579
+Russia grabbed Port Arthur.
+
+112
+00:04:43,859 --> 00:04:45,539
+Britain took Weihaiwei.
+
+113
+00:04:46,189 --> 00:04:48,109
+France claimed a port in the far south.
+
+114
+00:04:48,839 --> 00:04:51,759
+In a famous French cartoon, emperors and queens
+
+115
+00:04:51,759 --> 00:04:54,799
+sat around a giant cake labeled China, knives
+
+116
+00:04:54,799 --> 00:04:55,359
+in hand.
+
+117
+00:04:56,255 --> 00:04:59,215
+To diplomats in London or Berlin, railways and
+
+118
+00:04:59,215 --> 00:05:01,735
+telegraph lines were symbols of progress.
+
+119
+00:05:02,159 --> 00:05:04,719
+To a hungry villager in Shandong, they were
+
+120
+00:05:04,719 --> 00:05:05,639
+open wounds.
+
+121
+00:05:06,299 --> 00:05:08,898
+Survey lines and tracks cut through farmland and
+
+122
+00:05:08,898 --> 00:05:11,859
+ancestral graves, disturbing the feng shui— the harmony
+
+123
+00:05:11,859 --> 00:05:13,379
+of the soil.
+
+124
+00:05:13,989 --> 00:05:16,949
+Telegraph wires hummed in the wind, and rumors
+
+125
+00:05:16,949 --> 00:05:19,469
+raced through teahouses that the wires were blocking
+
+126
+00:05:19,469 --> 00:05:20,429
+the rain clouds.
+
+127
+00:05:21,305 --> 00:05:23,665
+Worse still, there was the daily friction of
+
+128
+00:05:23,665 --> 00:05:24,745
+the mission stations.
+
+129
+00:05:25,415 --> 00:05:28,135
+Under the unequal treaties signed after the Opium
+
+130
+00:05:28,135 --> 00:05:30,495
+Wars, Western missionaries had the legal right to
+
+131
+00:05:30,495 --> 00:05:33,414
+travel into the Chinese interior, acquire land, and
+
+132
+00:05:33,414 --> 00:05:34,295
+build churches.
+
+133
+00:05:34,909 --> 00:05:37,028
+They answered to their own consuls, not to
+
+134
+00:05:37,028 --> 00:05:38,229
+Chinese magistrates.
+
+135
+00:05:38,849 --> 00:05:41,769
+And over time, many missionaries began stretching that
+
+136
+00:05:41,769 --> 00:05:44,529
+umbrella of protection over their Chinese converts.
+
+137
+00:05:45,495 --> 00:05:47,415
+Imagine how that played out in a dusty
+
+138
+00:05:47,415 --> 00:05:48,895
+Shandong market town.
+
+139
+00:05:49,209 --> 00:05:51,608
+A dispute breaks out over water rights, an
+
+140
+00:05:51,608 --> 00:05:53,809
+unpaid debt, or a temple festival.
+
+141
+00:05:54,389 --> 00:05:57,468
+Chinese Christians, following their faith, refused to pay
+
+142
+00:05:57,468 --> 00:06:00,109
+the village levy that funded opera performances and
+
+143
+00:06:00,109 --> 00:06:02,029
+rain ceremonies for the local gods.
+
+144
+00:06:02,649 --> 00:06:04,209
+When a neighbor took a convert to the
+
+145
+00:06:04,209 --> 00:06:07,049
+county magistrate, a European priest might step into
+
+146
+00:06:07,049 --> 00:06:09,729
+the case, demand a ruling for his parishioner,
+
+147
+00:06:09,769 --> 00:06:11,649
+and threaten to complain to his consul.
+
+148
+00:06:12,209 --> 00:06:15,649
+Terrified of another international incident like Juye, local
+
+149
+00:06:15,649 --> 00:06:17,089
+officials often caved.
+
+150
+00:06:17,639 --> 00:06:19,998
+Local toughs and outlaws noticed the loophole.
+
+151
+00:06:20,528 --> 00:06:22,848
+As historians have documented, some of them joined
+
+152
+00:06:22,848 --> 00:06:24,688
+churches just to gain that protection.
+
+153
+00:06:25,278 --> 00:06:27,757
+To many peasants, Christianity looked less like a
+
+154
+00:06:27,757 --> 00:06:30,438
+religion of peace than a foreign protection racket
+
+155
+00:06:30,438 --> 00:06:33,517
+operating inside their own villages— and Chinese converts
+
+156
+00:06:33,517 --> 00:06:37,478
+earned a bitter nickname: ermaozi, the secondary hairy
+
+157
+00:06:37,478 --> 00:06:40,437
+ones, trailing behind the foreign devils themselves.
+
+158
+00:06:41,104 --> 00:06:45,644
+By 1899, northwestern Shandong was a dry timber yard
+
+159
+00:06:45,644 --> 00:06:47,044
+waiting for a spark.
+
+160
+00:06:47,468 --> 00:06:49,348
+The river had drowned the fields.
+
+161
+00:06:49,858 --> 00:06:51,578
+The sky had withheld the rain.
+
+162
+00:06:52,298 --> 00:06:54,138
+Foreign steel was cutting the land.
+
+163
+00:06:54,518 --> 00:06:55,918
+The courts seemed rigged.
+
+164
+00:06:56,158 --> 00:06:59,198
+And the imperial government in Beijing seemed paralyzed.
+
+165
+00:07:00,164 --> 00:07:02,164
+When the state fails to protect you, and
+
+166
+00:07:02,164 --> 00:07:05,404
+the gods stop answering your prayers, someone always
+
+167
+00:07:05,404 --> 00:07:07,604
+steps into the courtyard with a new ritual
+
+168
+00:07:07,644 --> 00:07:08,484
+and a promise.
+
+169
+00:07:09,414 --> 00:07:11,334
+They never called themselves Boxers.
+
+170
+00:07:11,908 --> 00:07:14,748
+That was a foreign nickname, coined by Westerners
+
+171
+00:07:14,748 --> 00:07:17,508
+watching village boys perform martial arts routines in
+
+172
+00:07:17,508 --> 00:07:18,708
+dusty courtyards.
+
+173
+00:07:19,118 --> 00:07:23,158
+Their own name was the Yihequan— the Fists
+
+174
+00:07:23,158 --> 00:07:27,557
+of Righteous Harmony— and later the Yihetuan, the
+
+175
+00:07:27,557 --> 00:07:29,557
+Militia United in Righteousness.
+
+176
+00:07:30,404 --> 00:07:33,003
+Look closely at the few surviving photographs of
+
+177
+00:07:33,003 --> 00:07:35,084
+them, and one detail jumps out.
+
+178
+00:07:35,648 --> 00:07:37,568
+Many of them are shockingly young.
+
+179
+00:07:38,248 --> 00:07:40,327
+They were not hardened rebel veterans.
+
+180
+00:07:40,718 --> 00:07:44,477
+Many were teenage peasant boys— unemployed farmhands, canal
+
+181
+00:07:44,477 --> 00:07:47,718
+laborers, and apprentices with nothing left to harvest
+
+182
+00:07:47,758 --> 00:07:49,198
+and nothing left to lose.
+
+183
+00:07:49,898 --> 00:07:52,858
+Alongside them came teenage girls dressed in red—
+
+184
+00:07:53,017 --> 00:07:56,498
+the Red Lanterns— who, village stories claimed, could
+
+185
+00:07:56,498 --> 00:07:58,418
+fly through the night air and set foreign
+
+186
+00:07:58,418 --> 00:08:00,817
+buildings ablaze with a wave of a fan.
+
+187
+00:08:01,754 --> 00:08:04,634
+And unlike the great rebellions of Chinese history—
+
+188
+00:08:04,674 --> 00:08:07,874
+like the Taiping Rebellion forty years earlier— the
+
+189
+00:08:07,874 --> 00:08:11,794
+Boxers had no emperor, no headquarters, no supreme
+
+190
+00:08:11,794 --> 00:08:14,194
+general, and no single manifesto.
+
+191
+00:08:14,868 --> 00:08:17,427
+They spread the way a rumor spreads: from
+
+192
+00:08:17,427 --> 00:08:19,748
+village to village, altar to altar.
+
+193
+00:08:20,298 --> 00:08:22,178
+Here is how a Boxer altar worked.
+
+194
+00:08:22,737 --> 00:08:25,216
+A wandering master would arrive in a drought-stricken
+
+195
+00:08:25,216 --> 00:08:26,897
+village and set up an altar on a
+
+196
+00:08:26,897 --> 00:08:28,137
+patch of swept earth.
+
+197
+00:08:28,787 --> 00:08:31,386
+Boys would gather before incense and paper slips
+
+198
+00:08:31,386 --> 00:08:32,947
+bearing the names of gods.
+
+199
+00:08:33,357 --> 00:08:36,037
+Not the lofty deities of court ritual, but
+
+200
+00:08:36,037 --> 00:08:39,297
+the heroes of village opera and storytellers: Guan
+
+201
+00:08:39,297 --> 00:08:42,796
+Yu, the red-faced god of war; Zhang Fei,
+
+202
+00:08:42,997 --> 00:08:45,976
+the fierce general of the Three Kingdoms; Sun
+
+203
+00:08:45,976 --> 00:08:49,317
+Wukong, the Monkey King who defied Heaven itself.
+
+204
+00:08:50,155 --> 00:08:53,898
+The initiate kowtowed toward the southeast, swallowed the
+
+205
+00:08:53,898 --> 00:08:56,878
+ashes of a burned paper charm, and repeated
+
+206
+00:08:56,878 --> 00:09:00,664
+a simple incantation over and over, breathing hard.
+
+207
+00:09:01,341 --> 00:09:04,101
+Before long, his eyes rolled back and his
+
+208
+00:09:04,101 --> 00:09:05,061
+limbs stiffened.
+
+209
+00:09:05,711 --> 00:09:07,191
+Some foamed at the mouth.
+
+210
+00:09:07,511 --> 00:09:10,270
+He collapsed— and then leaped up, swinging a
+
+211
+00:09:10,270 --> 00:09:13,471
+staff or a broadsword in wild, jerky strokes.
+
+212
+00:09:14,307 --> 00:09:16,506
+To the boy, and to the crowd watching
+
+213
+00:09:16,506 --> 00:09:19,147
+him, the god had descended into his body.
+
+214
+00:09:19,791 --> 00:09:22,470
+He was no longer a hungry seventeen-year-old whose
+
+215
+00:09:22,470 --> 00:09:23,911
+family couldn't afford millet.
+
+216
+00:09:24,521 --> 00:09:25,521
+He was Guan Yu.
+
+217
+00:09:25,521 --> 00:09:27,200
+He was the Monkey King.
+
+218
+00:09:27,611 --> 00:09:30,050
+And while the spirit held him, his skin
+
+219
+00:09:30,050 --> 00:09:30,811
+was iron.
+
+220
+00:09:31,747 --> 00:09:33,427
+This was spirit boxing.
+
+221
+00:09:33,667 --> 00:09:37,187
+Its central promise was electrifying: keep the discipline—
+
+222
+00:09:37,507 --> 00:09:41,307
+no looting, no lust, no greed, strict obedience
+
+223
+00:09:41,307 --> 00:09:43,986
+to the altar— and foreign bullets would not
+
+224
+00:09:43,986 --> 00:09:44,627
+pierce you.
+
+225
+00:09:45,597 --> 00:09:48,317
+Now, from the comfort of the twenty-first century,
+
+226
+00:09:48,317 --> 00:09:50,517
+it is easy to sneer at that belief.
+
+227
+00:09:51,141 --> 00:09:51,781
+Don't.
+
+228
+00:09:51,821 --> 00:09:53,700
+Think about the world of 1900.
+
+229
+00:09:54,111 --> 00:09:56,990
+First, spirit possession was already a familiar part
+
+230
+00:09:56,990 --> 00:09:58,631
+of North Chinese folk religion.
+
+231
+00:09:59,341 --> 00:10:01,820
+Second, few of these village boys had ever
+
+232
+00:10:01,820 --> 00:10:04,141
+seen a modern rifle fired in anger.
+
+233
+00:10:04,710 --> 00:10:08,752
+Third, some masters reportedly staged demonstrations with guns
+
+234
+00:10:08,753 --> 00:10:11,135
+loaded with powder and no real shot.
+
+235
+00:10:11,977 --> 00:10:14,216
+And most importantly, when your whole world is
+
+236
+00:10:14,216 --> 00:10:16,937
+collapsing— when the drought won't break and foreign
+
+237
+00:10:16,937 --> 00:10:19,856
+gunboats seem to dictate your laws— you desperately
+
+238
+00:10:19,856 --> 00:10:21,777
+want a force bigger than steel on your
+
+239
+00:10:21,777 --> 00:10:22,296
+side.
+
+240
+00:10:22,846 --> 00:10:25,966
+Everywhere the Boxers went, they pasted placards onto
+
+241
+00:10:25,966 --> 00:10:26,765
+town walls.
+
+242
+00:10:27,395 --> 00:10:30,954
+One widely copied placard said, in effect: no
+
+243
+00:10:30,954 --> 00:10:33,515
+rain falls from the sky, the earth is
+
+244
+00:10:33,515 --> 00:10:36,475
+parched and dry, because the churches have stopped
+
+245
+00:10:36,475 --> 00:10:37,075
+up Heaven.
+
+246
+00:10:37,735 --> 00:10:38,975
+Tear up the railways.
+
+247
+00:10:39,175 --> 00:10:40,734
+Pull down the telegraph lines.
+
+248
+00:10:41,155 --> 00:10:42,395
+Smash the steamships.
+
+249
+00:10:43,301 --> 00:10:45,621
+And notice the slogan on their banners: Fu
+
+250
+00:10:45,621 --> 00:10:48,901
+Qing, mie yang— support the Qing, destroy the
+
+251
+00:10:48,901 --> 00:10:49,581
+foreigners.
+
+252
+00:10:50,491 --> 00:10:52,771
+That slogan created a nightmare dilemma for the
+
+253
+00:10:52,771 --> 00:10:53,691
+Qing dynasty.
+
+254
+00:10:54,335 --> 00:10:57,974
+Traditionally, imperial officials crushed armed peasant sects without
+
+255
+00:10:57,974 --> 00:10:58,495
+blinking.
+
+256
+00:10:58,855 --> 00:11:02,614
+For months, Shandong's Manchu governor, Yuxian, did the
+
+257
+00:11:02,614 --> 00:11:03,135
+opposite.
+
+258
+00:11:03,785 --> 00:11:07,185
+He tolerated the Boxers, sympathizing with their anti-foreign
+
+259
+00:11:07,185 --> 00:11:07,745
+fury.
+
+260
+00:11:08,385 --> 00:11:10,625
+Foreign diplomats in Beijing raged.
+
+261
+00:11:11,285 --> 00:11:14,045
+Under Western pressure, the court pulled Yuxian out
+
+262
+00:11:14,045 --> 00:11:18,125
+of Shandong in December 1899— and within months made
+
+263
+00:11:18,125 --> 00:11:21,365
+him governor of Shanxi province, a decision that
+
+264
+00:11:21,365 --> 00:11:23,205
+would soon cost many lives.
+
+265
+00:11:23,881 --> 00:11:27,240
+To replace him, Beijing sent a ruthless, pragmatic
+
+266
+00:11:27,240 --> 00:11:30,481
+military modernizer named Yuan Shikai, at the head
+
+267
+00:11:30,481 --> 00:11:33,400
+of one of China's best-drilled, foreign-trained armies.
+
+268
+00:11:34,331 --> 00:11:36,970
+Yuan Shikai had no patience for magic.
+
+269
+00:11:37,605 --> 00:11:39,925
+The story goes that when Boxers insisted they
+
+270
+00:11:39,925 --> 00:11:42,645
+were bulletproof, Yuan invited them to prove it
+
+271
+00:11:42,645 --> 00:11:43,725
+in front of his riflemen.
+
+272
+00:11:44,505 --> 00:11:46,584
+Whether or not that tale is literal, the
+
+273
+00:11:46,584 --> 00:11:49,545
+outcome is not in doubt: Yuan hunted Boxer
+
+274
+00:11:49,545 --> 00:11:52,705
+bands across Shandong and broke them with disciplined
+
+275
+00:11:52,705 --> 00:11:53,465
+firepower.
+
+276
+00:11:54,131 --> 00:11:57,291
+It was effective provincial policing— with a catastrophic
+
+277
+00:11:57,291 --> 00:11:58,090
+side effect.
+
+278
+00:11:58,655 --> 00:12:01,334
+Like water squeezed in a fist, the Boxers
+
+279
+00:12:01,334 --> 00:12:02,334
+didn't disappear.
+
+280
+00:12:02,825 --> 00:12:05,464
+They spread north across the border into Zhili—
+
+281
+00:12:05,665 --> 00:12:09,025
+the metropolitan province surrounding Tianjin and the imperial
+
+282
+00:12:09,025 --> 00:12:10,025
+capital itself.
+
+283
+00:12:10,911 --> 00:12:14,151
+By May 1900, the drought had gripped Zhili too.
+
+284
+00:12:14,525 --> 00:12:17,085
+Red turbans began appearing in the markets outside
+
+285
+00:12:17,085 --> 00:12:18,165
+Beijing's walls.
+
+286
+00:12:18,775 --> 00:12:21,454
+And suddenly, the village revolt was knocking on
+
+287
+00:12:21,454 --> 00:12:22,975
+the gates of the Forbidden City.
+
+288
+00:12:23,911 --> 00:12:27,271
+In late May 1900, the modern world around Beijing
+
+289
+00:12:27,271 --> 00:12:29,991
+began shutting off, one wire at a time.
+
+290
+00:12:30,541 --> 00:12:32,940
+In the last days of May, Boxers attacked
+
+291
+00:12:32,940 --> 00:12:36,141
+stations along the Belgian-built railway south of Beijing,
+
+292
+00:12:36,181 --> 00:12:39,140
+ripping up sleepers, burning bridges, and torching the
+
+293
+00:12:39,140 --> 00:12:41,701
+Fengtai junction just outside the capital.
+
+294
+00:12:42,149 --> 00:12:45,171
+In early June, two British missionaries were killed
+
+295
+00:12:45,171 --> 00:12:47,553
+at Yongqing, and the telegraph lines to the
+
+296
+00:12:47,554 --> 00:12:49,170
+coast were soon hacked down.
+
+297
+00:12:49,829 --> 00:12:52,508
+News raced into the foreign legations like smoke
+
+298
+00:12:52,508 --> 00:12:55,949
+under a door: Christian villages attacked near Baoding,
+
+299
+00:12:55,989 --> 00:12:59,148
+and red-sashed fighters pouring into Beijing while Qing
+
+300
+00:12:59,148 --> 00:13:00,389
+police stood aside.
+
+301
+00:13:00,955 --> 00:13:03,635
+Inside the Legation Quarter, the foreign ministers called
+
+302
+00:13:03,635 --> 00:13:05,795
+for guards from the warships off the coast
+
+303
+00:13:05,795 --> 00:13:06,675
+at Dagu.
+
+304
+00:13:07,329 --> 00:13:09,928
+Just before the trains stopped running, roughly four
+
+305
+00:13:09,928 --> 00:13:12,409
+hundred marines and sailors from eight nations made
+
+306
+00:13:12,409 --> 00:13:13,369
+it into Beijing.
+
+307
+00:13:13,889 --> 00:13:17,129
+On June 10, British Vice Admiral Edward Seymour set
+
+308
+00:13:17,129 --> 00:13:19,569
+out from Tianjin by train with a relief
+
+309
+00:13:19,569 --> 00:13:22,248
+column of about two thousand sailors and marines,
+
+310
+00:13:22,369 --> 00:13:24,609
+expecting to reach Beijing within days.
+
+311
+00:13:25,556 --> 00:13:26,930
+He never got close.
+
+312
+00:13:27,468 --> 00:13:30,588
+Near the town of Langfang, Seymour's trains ground
+
+313
+00:13:30,588 --> 00:13:33,188
+to a halt before miles of missing rails.
+
+314
+00:13:33,852 --> 00:13:36,332
+Behind him, Boxers tore up the tracks he
+
+315
+00:13:36,332 --> 00:13:37,292
+had just crossed.
+
+316
+00:13:37,992 --> 00:13:40,111
+Then came the shock that changed the nature
+
+317
+00:13:40,111 --> 00:13:40,872
+of the conflict.
+
+318
+00:13:41,542 --> 00:13:45,902
+On June 18, regular Qing troops— the fiercely anti-foreign
+
+319
+00:13:45,902 --> 00:13:49,902
+Gansu soldiers of General Dong Fuxiang— attacked with
+
+320
+00:13:49,902 --> 00:13:50,861
+modern rifles.
+
+321
+00:13:51,263 --> 00:13:54,071
+Seymour was forced into a grueling fighting retreat
+
+322
+00:13:54,072 --> 00:13:57,859
+toward Tianjin, his column losing sixty-two killed and
+
+323
+00:13:57,859 --> 00:13:59,348
+more than two hundred wounded.
+
+324
+00:14:00,297 --> 00:14:02,577
+Back in Beijing, things had already crossed the
+
+325
+00:14:02,577 --> 00:14:03,697
+point of no return.
+
+326
+00:14:04,275 --> 00:14:09,338
+On June 11, Dong Fuxiang's soldiers pulled Sugiyama Akira,
+
+327
+00:14:09,509 --> 00:14:11,977
+the chancellor of the Japanese legation, from his
+
+328
+00:14:11,977 --> 00:14:14,573
+cart near the Yongding Gate and killed him.
+
+329
+00:14:15,010 --> 00:14:18,290
+Two nights later, Boxers swept through the city
+
+330
+00:14:18,290 --> 00:14:20,930
+with torches, burning churches and the homes of
+
+331
+00:14:20,930 --> 00:14:24,050
+Chinese Christians and killing many of them, while
+
+332
+00:14:24,050 --> 00:14:25,249
+the night sky glowed orange above the palace
+
+333
+00:14:25,249 --> 00:14:25,249
+roofs.
+
+334
+00:14:25,736 --> 00:14:28,336
+Inside the Forbidden City, the court was tearing
+
+335
+00:14:28,336 --> 00:14:29,216
+itself apart.
+
+336
+00:14:30,116 --> 00:14:33,316
+Empress Dowager Cixi's own story belongs to our
+
+337
+00:14:33,316 --> 00:14:34,036
+previous film.
+
+338
+00:14:34,810 --> 00:14:37,010
+Here, look only at the decision on her
+
+339
+00:14:37,010 --> 00:14:37,570
+desk.
+
+340
+00:14:37,950 --> 00:14:43,400
+Between June 16 and June 19, 1900, she presided over four
+
+341
+00:14:43,400 --> 00:14:46,920
+imperial councils crowded with princes and high ministers.
+
+342
+00:14:47,300 --> 00:14:48,820
+The room split down the middle.
+
+343
+00:14:49,370 --> 00:14:52,209
+On one side stood moderates like Yuan Chang
+
+344
+00:14:52,209 --> 00:14:53,450
+and Xu Jingcheng.
+
+345
+00:14:53,929 --> 00:14:56,568
+They begged the throne not to commit suicide.
+
+346
+00:14:57,169 --> 00:14:59,569
+China had lost to Japan alone five years
+
+347
+00:14:59,569 --> 00:15:02,729
+earlier; fighting all the powers at once was
+
+348
+00:15:02,729 --> 00:15:03,449
+madness.
+
+349
+00:15:03,779 --> 00:15:06,819
+And the Boxers' invulnerability, they warned, could not
+
+350
+00:15:06,819 --> 00:15:07,499
+be trusted.
+
+351
+00:15:08,515 --> 00:15:11,315
+On the other side stood hardline Manchu princes
+
+352
+00:15:11,315 --> 00:15:15,995
+led by Zaiyi, Prince Duan— an intensely anti-foreign
+
+353
+00:15:15,995 --> 00:15:18,475
+aristocrat whose son had recently been named heir
+
+354
+00:15:18,475 --> 00:15:19,115
+to the throne.
+
+355
+00:15:19,859 --> 00:15:22,139
+Prince Duan argued that the foreign powers meant
+
+356
+00:15:22,139 --> 00:15:25,299
+to carve up China and push Cixi aside.
+
+357
+00:15:25,729 --> 00:15:27,569
+Turn the army on the Boxers, and the
+
+358
+00:15:27,569 --> 00:15:30,009
+court would lose millions of angry subjects and
+
+359
+00:15:30,009 --> 00:15:31,089
+still be carved up.
+
+360
+00:15:31,379 --> 00:15:34,099
+Better to ride the tiger of popular rage.
+
+361
+00:15:34,915 --> 00:15:37,235
+Then two pieces of news blew away the
+
+362
+00:15:37,235 --> 00:15:39,035
+last shred of moderation.
+
+363
+00:15:39,765 --> 00:15:43,045
+At the coast, allied naval commanders— fearing for
+
+364
+00:15:43,045 --> 00:15:45,885
+Seymour's column— demanded that the Qing hand over
+
+365
+00:15:45,885 --> 00:15:48,164
+the Dagu Forts guarding the river mouth to
+
+366
+00:15:48,164 --> 00:15:49,125
+Tianjin.
+
+367
+00:15:49,719 --> 00:15:53,238
+When the garrison refused, allied gunboats bombarded and
+
+368
+00:15:53,238 --> 00:15:55,479
+stormed the forts on June 17.
+
+369
+00:15:55,679 --> 00:15:57,519
+To the court, that was an act of
+
+370
+00:15:57,519 --> 00:15:59,159
+war on Chinese soil.
+
+371
+00:15:59,865 --> 00:16:02,705
+Around the same time, a diplomatic note reached
+
+372
+00:16:02,705 --> 00:16:06,665
+Cixi— most likely forged, many historians believe, inside
+
+373
+00:16:06,665 --> 00:16:09,585
+Prince Duan's circle— claiming the powers demanded that
+
+374
+00:16:09,585 --> 00:16:11,784
+she hand power back to the emperor and
+
+375
+00:16:11,784 --> 00:16:14,184
+give up control of China's revenues and armies.
+
+376
+00:16:15,125 --> 00:16:17,284
+Whether she believed in the Boxers or simply
+
+377
+00:16:17,284 --> 00:16:20,285
+saw no exit left, Cixi made her gamble.
+
+378
+00:16:21,015 --> 00:16:23,654
+On June 19, the Qing Foreign Office sent the
+
+379
+00:16:23,654 --> 00:16:26,815
+eleven foreign legations a chilling message: because of
+
+380
+00:16:26,815 --> 00:16:29,414
+the attack on the Dagu Forts, the ministers
+
+381
+00:16:29,414 --> 00:16:32,254
+had twenty-four hours to leave Beijing for Tianjin
+
+382
+00:16:32,254 --> 00:16:33,135
+under escort.
+
+383
+00:16:33,736 --> 00:16:36,374
+The ministers stared at that message in terror.
+
+384
+00:16:36,955 --> 00:16:40,018
+A journey of eighty miles through countryside swarming
+
+385
+00:16:40,019 --> 00:16:42,486
+with Boxers looked like a death march.
+
+386
+00:16:43,132 --> 00:16:46,532
+The next morning, June 20, the German minister, Baron
+
+387
+00:16:46,532 --> 00:16:49,412
+Clemens von Ketteler, refused to wait.
+
+388
+00:16:50,082 --> 00:16:52,322
+Ignoring warnings, he set out in his sedan
+
+389
+00:16:52,322 --> 00:16:54,162
+chair with his interpreter to protest at the
+
+390
+00:16:54,162 --> 00:16:55,442
+Foreign Office in person.
+
+391
+00:16:56,049 --> 00:16:59,027
+On Hatamen Street, a Manchu bannerman of the
+
+392
+00:16:59,027 --> 00:17:01,198
+Tiger and Divine Corps stepped up to the
+
+393
+00:17:01,198 --> 00:17:03,836
+sedan chair and shot Baron von Ketteler dead.
+
+394
+00:17:04,386 --> 00:17:06,306
+At four o'clock that afternoon— the hour the
+
+395
+00:17:06,466 --> 00:17:09,546
+deadline expired— the first rifle fire cracked against
+
+396
+00:17:09,546 --> 00:17:11,306
+the walls of the foreign legations.
+
+397
+00:17:12,841 --> 00:17:14,721
+The fifty-five-day siege had begun.
+
+398
+00:17:15,681 --> 00:17:19,606
+The next day, June 21, 1900, the throne issued an
+
+399
+00:17:19,606 --> 00:17:23,006
+edict declaring war on the foreign powers— effectively
+
+400
+00:17:23,006 --> 00:17:24,366
+against all of them at once.
+
+401
+00:17:24,719 --> 00:17:26,879
+The edict said the throne had announced the
+
+402
+00:17:26,879 --> 00:17:29,999
+war in tears at its ancestral shrines, and
+
+403
+00:17:29,999 --> 00:17:32,639
+that rather than cling to life in disgrace,
+
+404
+00:17:32,718 --> 00:17:33,918
+it was better to fight.
+
+405
+00:17:34,855 --> 00:17:37,255
+And now comes the twist that most popular
+
+406
+00:17:37,255 --> 00:17:38,374
+histories skip.
+
+407
+00:17:39,195 --> 00:17:41,154
+The orders from the court reached the great
+
+408
+00:17:41,154 --> 00:17:45,155
+regional viceroys who actually controlled China's richest provinces,
+
+409
+00:17:45,235 --> 00:17:48,074
+their taxes, their arsenals, and many of their
+
+410
+00:17:48,074 --> 00:17:52,515
+best troops: Liu Kunyi in Nanjing, Zhang Zhidong
+
+411
+00:17:52,515 --> 00:17:56,075
+in Wuchang, Li Hongzhang in Guangzhou, and Yuan
+
+412
+00:17:56,075 --> 00:17:57,355
+Shikai in Shandong.
+
+413
+00:17:59,255 --> 00:18:00,815
+They read the call to war.
+
+414
+00:18:01,069 --> 00:18:03,269
+And, in effect, they decided it did not
+
+415
+00:18:03,269 --> 00:18:03,908
+apply to them.
+
+416
+00:18:04,855 --> 00:18:08,135
+Quietly and audaciously, the southern governors and their
+
+417
+00:18:08,135 --> 00:18:10,815
+agents worked out an understanding with foreign consuls
+
+418
+00:18:10,815 --> 00:18:13,335
+in Shanghai, known as the Mutual Protection of
+
+419
+00:18:13,335 --> 00:18:14,135
+the Southeast.
+
+420
+00:18:14,799 --> 00:18:17,438
+Li Hongzhang called the war edict an illegitimate
+
+421
+00:18:17,438 --> 00:18:20,199
+order, issued while rebels held sway over the
+
+422
+00:18:20,199 --> 00:18:20,759
+court.
+
+423
+00:18:21,299 --> 00:18:23,499
+If foreign navies stayed out of the Yangtze
+
+424
+00:18:23,499 --> 00:18:26,059
+and the southern ports, the viceroys would suppress
+
+425
+00:18:26,059 --> 00:18:29,018
+the Boxers in their provinces, protect foreigners, and
+
+426
+00:18:29,018 --> 00:18:30,099
+keep trade flowing.
+
+427
+00:18:30,725 --> 00:18:32,605
+Stop and appreciate what just happened.
+
+428
+00:18:33,219 --> 00:18:35,139
+At the very moment the Qing Empire went
+
+429
+00:18:35,139 --> 00:18:37,099
+to war with the world, many of its
+
+430
+00:18:37,099 --> 00:18:40,459
+most capable officials and richest provinces quietly opted
+
+431
+00:18:40,459 --> 00:18:40,859
+out.
+
+432
+00:18:41,499 --> 00:18:43,059
+The war would not be fought by a
+
+433
+00:18:43,059 --> 00:18:45,659
+united empire of four hundred million people.
+
+434
+00:18:46,149 --> 00:18:48,109
+It would be fought almost entirely in the
+
+435
+00:18:48,109 --> 00:18:51,109
+north, in one scorched corridor between Beijing and
+
+436
+00:18:51,109 --> 00:18:53,469
+the sea— while much of China watched in
+
+437
+00:18:53,469 --> 00:18:54,589
+tense silence.
+
+438
+00:18:55,275 --> 00:18:57,554
+Picture a neighborhood barely three-quarters of a mile
+
+439
+00:18:57,554 --> 00:18:59,875
+across, dropped right next to the heart of
+
+440
+00:18:59,875 --> 00:19:00,995
+an enemy capital.
+
+441
+00:19:01,545 --> 00:19:03,785
+On its southern edge rose the Tartar Wall,
+
+442
+00:19:03,984 --> 00:19:06,505
+a colossal rampart of earth and grey brick
+
+443
+00:19:06,505 --> 00:19:09,305
+around forty feet high, so wide on top
+
+444
+00:19:09,305 --> 00:19:10,945
+that carriages could drive along it.
+
+445
+00:19:11,584 --> 00:19:13,303
+Just to the north lay the walls of
+
+446
+00:19:13,303 --> 00:19:14,424
+the Imperial City.
+
+447
+00:19:15,084 --> 00:19:16,604
+And running down the middle of the quarter
+
+448
+00:19:16,604 --> 00:19:19,204
+was a foul, half-dry drainage channel called the
+
+449
+00:19:19,204 --> 00:19:20,164
+Jade Canal.
+
+450
+00:19:20,810 --> 00:19:23,569
+Crowded inside those compounds were nearly four thousand
+
+451
+00:19:23,569 --> 00:19:26,890
+people: around four hundred and seventy foreign civilians—
+
+452
+00:19:27,050 --> 00:19:32,249
+diplomats, wives, children, journalists, customs men, and missionaries—
+
+453
+00:19:32,610 --> 00:19:35,290
+about four hundred guards from eight countries, and
+
+454
+00:19:35,290 --> 00:19:37,570
+some three thousand Chinese Christians who had fled
+
+455
+00:19:37,570 --> 00:19:38,610
+behind the barricades.
+
+456
+00:19:39,510 --> 00:19:41,309
+At first, it was chaos.
+
+457
+00:19:41,944 --> 00:19:44,864
+Eleven nations, each with its own officers and
+
+458
+00:19:44,864 --> 00:19:45,744
+its own pride.
+
+459
+00:19:46,344 --> 00:19:48,344
+Within days, necessity won.
+
+460
+00:19:48,344 --> 00:19:51,504
+The ministers handed overall command to Sir Claude
+
+461
+00:19:51,504 --> 00:19:54,864
+MacDonald, the British minister— a former army officer.
+
+462
+00:19:55,154 --> 00:19:57,953
+The marines and sailors stopped acting like rivals
+
+463
+00:19:58,033 --> 00:20:00,754
+and started fighting like a single desperate garrison.
+
+464
+00:20:01,690 --> 00:20:04,570
+And almost immediately, they faced a terrible problem:
+
+465
+00:20:04,610 --> 00:20:06,810
+the British Legation, where most of the women
+
+466
+00:20:06,810 --> 00:20:09,250
+and children had sheltered, shared a wall with
+
+467
+00:20:09,250 --> 00:20:11,929
+one of the most revered institutions in China—
+
+468
+00:20:12,009 --> 00:20:13,370
+the Hanlin Academy.
+
+469
+00:20:14,190 --> 00:20:16,910
+On June 23, with a strong wind blowing from
+
+470
+00:20:16,910 --> 00:20:19,630
+the north, smoke billowed over the British wall.
+
+471
+00:20:20,284 --> 00:20:22,843
+The Hanlin Academy had been set on fire,
+
+472
+00:20:22,843 --> 00:20:24,724
+and the wind threatened to carry the flames
+
+473
+00:20:24,724 --> 00:20:26,364
+straight into the British compound.
+
+474
+00:20:27,010 --> 00:20:29,690
+Defenders rushed into the burning halls— and into
+
+475
+00:20:29,690 --> 00:20:31,610
+a scene that broke scholars' hearts.
+
+476
+00:20:32,204 --> 00:20:35,763
+The Hanlin held irreplaceable books, including much of
+
+477
+00:20:35,763 --> 00:20:39,324
+what survived of the Yongle Encyclopedia, the vast
+
+478
+00:20:39,324 --> 00:20:42,564
+handwritten encyclopedia of the Ming dynasty that had
+
+479
+00:20:42,564 --> 00:20:45,283
+once filled more than eleven thousand volumes.
+
+480
+00:20:45,953 --> 00:20:49,059
+In the chaos, volumes were tossed into ponds,
+
+481
+00:20:49,186 --> 00:20:52,762
+stuffed into barricades, or carried off as souvenirs,
+
+482
+00:20:52,847 --> 00:20:53,995
+while others burned.
+
+483
+00:20:54,688 --> 00:20:57,247
+By evening, the British Legation had survived.
+
+484
+00:20:57,658 --> 00:20:59,858
+Much of the Hanlin's library had not.
+
+485
+00:21:00,794 --> 00:21:03,833
+Inside the perimeter, life settled into a surreal
+
+486
+00:21:03,833 --> 00:21:06,994
+blend of Victorian etiquette and trench warfare.
+
+487
+00:21:07,544 --> 00:21:10,463
+Every able-bodied man took shifts on the barricades.
+
+488
+00:21:11,083 --> 00:21:13,883
+Women and Chinese Christian refugees sewed thousands of
+
+489
+00:21:13,883 --> 00:21:16,643
+sandbags from whatever cloth they could find— curtains,
+
+490
+00:21:16,963 --> 00:21:20,723
+carpets, and silks from abandoned shops and houses.
+
+491
+00:21:21,395 --> 00:21:24,060
+Few fortresses in history have been defended behind
+
+492
+00:21:24,061 --> 00:21:25,060
+finer fabric.
+
+493
+00:21:25,615 --> 00:21:27,775
+Soon the fresh meat was gone, and the
+
+494
+00:21:27,775 --> 00:21:30,615
+besieged began eating the diplomats' racing ponies and
+
+495
+00:21:30,615 --> 00:21:31,215
+mules.
+
+496
+00:21:31,901 --> 00:21:34,234
+Pony for breakfast, pony for dinner.
+
+497
+00:21:34,741 --> 00:21:37,461
+Water came from wells inside the compounds, while
+
+498
+00:21:37,461 --> 00:21:39,581
+the summer heat climbed and climbed.
+
+499
+00:21:40,497 --> 00:21:42,097
+And then there was the weapons problem.
+
+500
+00:21:42,311 --> 00:21:44,431
+The defenders had only a handful of machine
+
+501
+00:21:44,431 --> 00:21:47,871
+guns— an American Colt, an Austrian Maxim, and
+
+502
+00:21:47,871 --> 00:21:50,350
+a British Nordenfelt that reportedly jammed every few
+
+503
+00:21:50,350 --> 00:21:53,430
+rounds— plus one tiny Italian one-pounder cannon.
+
+504
+00:21:54,091 --> 00:21:55,971
+The Russians had brought a supply of artillery
+
+505
+00:21:55,971 --> 00:21:58,051
+shells, only to discover they had left the
+
+506
+00:21:58,051 --> 00:21:59,971
+gun itself behind in Tianjin.
+
+507
+00:22:00,947 --> 00:22:02,747
+So the defenders improvised a legend.
+
+508
+00:22:03,441 --> 00:22:05,841
+Chinese Christians dug up an old cannon barrel—
+
+509
+00:22:05,881 --> 00:22:09,001
+dated 1860, possibly left over from the Second
+
+510
+00:22:09,001 --> 00:22:09,761
+Opium War.
+
+511
+00:22:10,161 --> 00:22:12,361
+The defenders mounted it on an Italian gun
+
+512
+00:22:12,361 --> 00:22:14,961
+carriage, loaded it with the Russian shells, and
+
+513
+00:22:14,961 --> 00:22:18,041
+an American gunner's mate named Joseph Mitchell fired
+
+514
+00:22:18,121 --> 00:22:18,121
+it.
+
+515
+00:22:18,959 --> 00:22:22,001
+They nicknamed it Old Betsy, or the International
+
+516
+00:22:22,001 --> 00:22:22,417
+Gun.
+
+517
+00:22:23,303 --> 00:22:25,822
+When Betsy fired, she kicked like a mule
+
+518
+00:22:25,862 --> 00:22:27,663
+and roared across the quarter.
+
+519
+00:22:28,197 --> 00:22:30,356
+She couldn't hit much with precision, but her
+
+520
+00:22:30,356 --> 00:22:32,917
+booming voice told the attackers outside that the
+
+521
+00:22:32,917 --> 00:22:34,277
+foreigners had artillery.
+
+522
+00:22:34,773 --> 00:22:37,293
+Even so, the perimeter was shrinking.
+
+523
+00:22:37,797 --> 00:22:40,717
+Across the Jade Canal, the Japanese officer Lieutenant
+
+524
+00:22:40,717 --> 00:22:43,557
+Colonel Shiba Goro, with a small band of
+
+525
+00:22:43,557 --> 00:22:47,477
+Japanese and Italian marines and Chinese Christian volunteers,
+
+526
+00:22:47,597 --> 00:22:50,116
+held the burning ruins of Prince Su's palace,
+
+527
+00:22:50,277 --> 00:22:53,437
+where most of the Chinese refugees sheltered, courtyard
+
+528
+00:22:53,437 --> 00:22:54,157
+by courtyard.
+
+529
+00:22:55,153 --> 00:22:57,033
+But the real knife at the defenders' throat
+
+530
+00:22:57,033 --> 00:22:59,153
+sat forty feet above their heads, on the
+
+531
+00:22:59,153 --> 00:22:59,953
+Tartar Wall.
+
+532
+00:23:00,853 --> 00:23:03,093
+If Qing troops cleared the American and German
+
+533
+00:23:03,093 --> 00:23:05,453
+marines off that wall, they could fire straight
+
+534
+00:23:05,453 --> 00:23:07,253
+down into the legation courtyards.
+
+535
+00:23:07,617 --> 00:23:09,697
+By the start of July, Chinese soldiers had
+
+536
+00:23:09,697 --> 00:23:11,576
+pushed their barricades along the top of the
+
+537
+00:23:11,576 --> 00:23:14,617
+wall until they stood right against the American
+
+538
+00:23:14,617 --> 00:23:14,617
+position.
+
+539
+00:23:15,167 --> 00:23:17,606
+In the early hours of July 3, in pouring
+
+540
+00:23:17,606 --> 00:23:20,687
+rain, American Marine Captain John Twiggs Myers led
+
+541
+00:23:20,687 --> 00:23:23,647
+a mixed force of about fifty-five American, British,
+
+542
+00:23:23,647 --> 00:23:25,606
+and Russian men over the barricade.
+
+543
+00:23:26,106 --> 00:23:28,506
+The message was simple: if the wall fell,
+
+544
+00:23:28,665 --> 00:23:30,066
+the legations fell with it.
+
+545
+00:23:30,972 --> 00:23:32,612
+They charged in the darkness.
+
+546
+00:23:32,926 --> 00:23:34,646
+The fighting was hand to hand.
+
+547
+00:23:35,325 --> 00:23:38,303
+Two American marines were killed, and Myers was
+
+548
+00:23:38,304 --> 00:23:40,091
+wounded in the leg by a spear.
+
+549
+00:23:40,722 --> 00:23:43,361
+But the Chinese barricade was taken, and Qing
+
+550
+00:23:43,361 --> 00:23:46,842
+forces never seriously threatened that stretch of the
+
+551
+00:23:46,842 --> 00:23:46,842
+wall again.
+
+552
+00:23:47,568 --> 00:23:50,288
+And yet, right here, history drops one of
+
+553
+00:23:50,288 --> 00:23:51,768
+its strangest mysteries.
+
+554
+00:23:52,438 --> 00:23:55,357
+Outside those walls sat thousands of Boxers and
+
+555
+00:23:55,357 --> 00:23:58,358
+thousands of regular Qing troops, some with modern
+
+556
+00:23:58,358 --> 00:23:59,118
+artillery.
+
+557
+00:23:59,662 --> 00:24:02,661
+Inside sat a few hundred exhausted fighting men
+
+558
+00:24:02,661 --> 00:24:04,102
+with dwindling ammunition.
+
+559
+00:24:04,812 --> 00:24:07,891
+A full, coordinated assault could very likely have
+
+560
+00:24:07,891 --> 00:24:08,932
+overwhelmed them.
+
+561
+00:24:09,620 --> 00:24:10,551
+So why didn't it come?
+
+562
+00:24:11,240 --> 00:24:13,760
+Many historians point to a second war inside
+
+563
+00:24:13,760 --> 00:24:15,840
+Beijing— one between factions.
+
+564
+00:24:16,394 --> 00:24:18,314
+The commander of the main Qing forces in
+
+565
+00:24:18,314 --> 00:24:21,594
+the capital was Ronglu, one of Cixi's closest
+
+566
+00:24:21,594 --> 00:24:24,513
+confidants, and a man who understood that slaughtering
+
+567
+00:24:24,513 --> 00:24:26,874
+foreign ministers would invite the destruction of the
+
+568
+00:24:26,874 --> 00:24:27,634
+dynasty.
+
+569
+00:24:28,214 --> 00:24:30,733
+By many accounts, Ronglu held back.
+
+570
+00:24:31,214 --> 00:24:34,014
+Heavy guns were used sparingly, and attacks came
+
+571
+00:24:34,014 --> 00:24:35,814
+in uncoordinated bursts.
+
+572
+00:24:36,490 --> 00:24:39,650
+In mid-July, after allied forces captured the walled
+
+573
+00:24:39,650 --> 00:24:42,330
+city of Tianjin— proof that a larger army
+
+574
+00:24:42,330 --> 00:24:44,050
+would follow— the court blinked.
+
+575
+00:24:44,824 --> 00:24:47,903
+On July 17, a truce settled over the Legation
+
+576
+00:24:47,903 --> 00:24:48,383
+Quarter.
+
+577
+00:24:49,064 --> 00:24:52,024
+Even more surreal, messengers from the palace arrived
+
+578
+00:24:52,024 --> 00:24:54,624
+with gifts from the throne: watermelons and other
+
+579
+00:24:54,624 --> 00:24:57,544
+fruit, vegetables, and flour— sent to the very
+
+580
+00:24:57,544 --> 00:24:59,784
+foreigners whose walls had been under fire the
+
+581
+00:24:59,784 --> 00:25:00,584
+week before.
+
+582
+00:25:01,480 --> 00:25:04,679
+The besieged laughed in disbelief, wondering whether the
+
+583
+00:25:04,679 --> 00:25:07,040
+court was trying to poison them— or buying
+
+584
+00:25:07,040 --> 00:25:10,040
+an insurance policy before the allied armies arrived.
+
+585
+00:25:10,641 --> 00:25:13,766
+Two miles away, nobody was sending watermelons.
+
+586
+00:25:14,659 --> 00:25:15,979
+If you want to know why the Hollywood
+
+587
+00:25:15,979 --> 00:25:18,338
+version is half a story, go about two
+
+588
+00:25:18,338 --> 00:25:21,019
+miles northwest of the Legation Quarter, beside the
+
+589
+00:25:21,019 --> 00:25:23,299
+lakes of the Imperial City, to the Gothic
+
+590
+00:25:23,299 --> 00:25:26,419
+spires of Beitang— the North Cathedral, the Church
+
+591
+00:25:26,419 --> 00:25:27,299
+of the Saviour.
+
+592
+00:25:27,849 --> 00:25:30,288
+When the legations threw up their barricades, the
+
+593
+00:25:30,288 --> 00:25:33,249
+ministers had no soldiers to spare for Beitang.
+
+594
+00:25:33,738 --> 00:25:35,618
+The cathedral was largely on its own.
+
+595
+00:25:36,594 --> 00:25:39,673
+Its master was a towering French Lazarist missionary
+
+596
+00:25:39,713 --> 00:25:43,074
+who had designed the building himself: Bishop Alphonse
+
+597
+00:25:43,074 --> 00:25:44,114
+Favier.
+
+598
+00:25:44,608 --> 00:25:47,848
+Weeks before the diplomats grasped the danger, Favier
+
+599
+00:25:47,848 --> 00:25:49,888
+read the mood in the alleys, laid in
+
+600
+00:25:49,888 --> 00:25:52,528
+stores of grain, and took in Catholic families
+
+601
+00:25:52,528 --> 00:25:53,647
+from across the city.
+
+602
+00:25:54,544 --> 00:25:57,984
+By mid-June— days before the Legation siege began—
+
+603
+00:25:58,183 --> 00:26:01,664
+more than three thousand Chinese Catholics, men, women,
+
+604
+00:26:01,664 --> 00:26:04,184
+and children, along with priests and nuns, were
+
+605
+00:26:04,184 --> 00:26:06,424
+crammed inside the cathedral compound.
+
+606
+00:26:07,384 --> 00:26:09,248
+And who stood between those civilians and the
+
+607
+00:26:09,249 --> 00:26:11,113
+Boxers and Qing troops outside?
+
+608
+00:26:11,876 --> 00:26:13,676
+About forty foreign sailors.
+
+609
+00:26:13,836 --> 00:26:15,996
+Thirty French marines led by a young naval
+
+610
+00:26:15,996 --> 00:26:19,276
+officer named Paul Henry, and eleven Italian sailors
+
+611
+00:26:19,276 --> 00:26:21,916
+under Lieutenant Angelo Olivieri.
+
+612
+00:26:22,340 --> 00:26:25,020
+That was it— plus hundreds of Chinese Catholic
+
+613
+00:26:25,020 --> 00:26:28,020
+men with spears, swords, and whatever else they
+
+614
+00:26:28,020 --> 00:26:28,700
+could find.
+
+615
+00:26:29,526 --> 00:26:31,126
+There was no foreign minister here.
+
+616
+00:26:31,720 --> 00:26:32,840
+No press corps.
+
+617
+00:26:33,120 --> 00:26:35,840
+To the attackers outside, Beitang was a nest
+
+618
+00:26:35,840 --> 00:26:38,680
+of secondary devils right beside the palace— and
+
+619
+00:26:38,680 --> 00:26:40,160
+they threw a great deal at it.
+
+620
+00:26:41,026 --> 00:26:44,226
+For two months, shells slammed into the cathedral.
+
+621
+00:26:44,490 --> 00:26:47,769
+Fire was a constant danger, and defenders scrambled
+
+622
+00:26:47,769 --> 00:26:49,730
+onto roofs to beat out the flames.
+
+623
+00:26:50,676 --> 00:26:51,956
+Then came hunger.
+
+624
+00:26:52,116 --> 00:26:54,916
+As the weeks passed, rations were cut again
+
+625
+00:26:54,916 --> 00:26:58,475
+and again, until, by survivors' accounts, people were
+
+626
+00:26:58,475 --> 00:27:01,476
+eating leaves, roots, and whatever grew between the
+
+627
+00:27:01,476 --> 00:27:02,075
+stones.
+
+628
+00:27:02,747 --> 00:27:04,278
+The weakest went first.
+
+629
+00:27:04,704 --> 00:27:07,470
+In the orphanage, children died in large numbers.
+
+630
+00:27:08,411 --> 00:27:11,431
+On July 30, Paul Henry, still in his early
+
+631
+00:27:11,432 --> 00:27:14,240
+twenties, was shot while directing the defense.
+
+632
+00:27:14,511 --> 00:27:16,351
+He became one of the most mourned men
+
+633
+00:27:16,351 --> 00:27:17,631
+of the whole siege.
+
+634
+00:27:18,467 --> 00:27:20,347
+Then the attackers went underground.
+
+635
+00:27:21,127 --> 00:27:23,766
+Defenders heard the faint scrape of digging beneath
+
+636
+00:27:23,766 --> 00:27:24,487
+the walls.
+
+637
+00:27:25,141 --> 00:27:27,941
+Qing sappers were tunneling under the compound and
+
+638
+00:27:27,941 --> 00:27:29,941
+packing the tunnels with black powder.
+
+639
+00:27:30,211 --> 00:27:33,691
+In August, mines began to explode under Beitang.
+
+640
+00:27:34,241 --> 00:27:36,721
+The worst blast tore open an enormous crater
+
+641
+00:27:36,721 --> 00:27:39,081
+beneath part of the compound, near the Italian
+
+642
+00:27:39,081 --> 00:27:40,561
+post and the orphanage.
+
+643
+00:27:41,199 --> 00:27:44,178
+Dozens of Chinese refugees— many of them children—
+
+644
+00:27:44,306 --> 00:27:46,689
+and several Italian sailors were killed in an
+
+645
+00:27:46,689 --> 00:27:47,327
+instant.
+
+646
+00:27:48,022 --> 00:27:50,942
+Lieutenant Olivieri himself was buried in the rubble
+
+647
+00:27:50,942 --> 00:27:52,182
+and dug out alive.
+
+648
+00:27:52,749 --> 00:27:55,132
+By the time help came, hundreds of people
+
+649
+00:27:55,132 --> 00:27:58,579
+inside Beitang were dead— Chinese Catholics above all,
+
+650
+00:27:58,664 --> 00:28:00,834
+along with several of the foreign sailors.
+
+651
+00:28:01,391 --> 00:28:03,135
+That is several times as many as the
+
+652
+00:28:03,136 --> 00:28:05,902
+foreigners who died in the entire Legation Quarter.
+
+653
+00:28:06,673 --> 00:28:08,713
+And Beitang was only one island in a
+
+654
+00:28:08,713 --> 00:28:09,832
+much larger storm.
+
+655
+00:28:10,803 --> 00:28:14,043
+Outside Beijing, across the plains of Zhili, Inner
+
+656
+00:28:14,043 --> 00:28:17,803
+Mongolia, and especially Shanxi— where Yuxian was now
+
+657
+00:28:17,803 --> 00:28:20,642
+governor— there were no fortresses and no marines
+
+658
+00:28:20,642 --> 00:28:21,363
+at all.
+
+659
+00:28:21,568 --> 00:28:26,185
+On July 9, 1900, in the provincial capital, Taiyuan, more
+
+660
+00:28:26,185 --> 00:28:30,695
+than forty foreign missionaries and family members, including
+
+661
+00:28:30,951 --> 00:28:30,951
+children, were executed.
+
+662
+00:28:31,473 --> 00:28:34,152
+By most accounts, Yuxian had brought them to
+
+663
+00:28:34,152 --> 00:28:35,833
+the city with a promise of protection.
+
+664
+00:28:36,373 --> 00:28:39,012
+Across the countryside, Christian villages were put to
+
+665
+00:28:39,012 --> 00:28:39,813
+the torch.
+
+666
+00:28:40,598 --> 00:28:43,023
+When historians count the dead of that summer,
+
+667
+00:28:43,109 --> 00:28:46,044
+the numbers overturn the Eurocentric story.
+
+668
+00:28:46,340 --> 00:28:48,552
+More than two hundred foreign missionaries and their
+
+669
+00:28:48,553 --> 00:28:49,998
+family members were killed.
+
+670
+00:28:50,561 --> 00:28:54,305
+Alongside them died an estimated thirty-two thousand Chinese
+
+671
+00:28:54,305 --> 00:28:57,454
+Christians— roughly thirty thousand Catholics and two thousand
+
+672
+00:28:57,455 --> 00:29:01,624
+Protestants— killed by neighbors, Boxers, and troops simply
+
+673
+00:29:01,624 --> 00:29:03,071
+for the faith they practiced.
+
+674
+00:29:04,025 --> 00:29:06,664
+The Boxer summer was never merely a siege
+
+675
+00:29:06,664 --> 00:29:07,905
+of European embassies.
+
+676
+00:29:08,553 --> 00:29:11,360
+Its heaviest cost was borne by Chinese people—
+
+677
+00:29:11,403 --> 00:29:14,170
+the Chinese Christians killed by the Boxers, and
+
+678
+00:29:14,170 --> 00:29:16,766
+the Chinese villagers and townspeople about to be
+
+679
+00:29:16,766 --> 00:29:18,765
+crushed by the armies marching up from the
+
+680
+00:29:18,766 --> 00:29:19,360
+coast.
+
+681
+00:29:19,904 --> 00:29:22,424
+While the sieges dragged on, the world's empires
+
+682
+00:29:22,424 --> 00:29:25,064
+did something they rarely managed at home: they
+
+683
+00:29:25,064 --> 00:29:27,184
+set aside their rivalries long enough to form
+
+684
+00:29:27,184 --> 00:29:28,423
+a single coalition.
+
+685
+00:29:29,284 --> 00:29:33,524
+Eight flags flew at Tianjin: Japan, Russia, Britain,
+
+686
+00:29:33,644 --> 00:29:38,043
+France, the United States, Germany, Italy, and Austria-Hungary—
+
+687
+00:29:38,283 --> 00:29:39,844
+the Eight-Nation Alliance.
+
+688
+00:29:40,388 --> 00:29:42,828
+They were rivals who distrusted each other's plans
+
+689
+00:29:42,828 --> 00:29:45,828
+for China, united by outrage over the sieges
+
+690
+00:29:45,948 --> 00:29:48,028
+and the hope of leverage in whatever came
+
+691
+00:29:48,028 --> 00:29:48,667
+next.
+
+692
+00:29:49,434 --> 00:29:52,194
+First, they had to take Tianjin, the gateway
+
+693
+00:29:52,194 --> 00:29:52,953
+to the capital.
+
+694
+00:29:53,503 --> 00:29:56,302
+For weeks, Tianjin was a slaughterhouse.
+
+695
+00:29:56,852 --> 00:29:58,812
+And there fell one of the most tragic
+
+696
+00:29:58,812 --> 00:30:02,732
+figures of the war: General Nie Shicheng, commander
+
+697
+00:30:02,732 --> 00:30:04,532
+of one of China's modern armies.
+
+698
+00:30:05,242 --> 00:30:08,082
+Earlier, Nie had obeyed orders to stop Boxers
+
+699
+00:30:08,082 --> 00:30:10,762
+from wrecking the railways— and the Boxers branded
+
+700
+00:30:10,762 --> 00:30:12,922
+him a traitor and attacked his family.
+
+701
+00:30:13,262 --> 00:30:15,701
+When the war came, Nie fought the allies
+
+702
+00:30:15,701 --> 00:30:17,502
+anyway, hard and well.
+
+703
+00:30:18,076 --> 00:30:21,479
+On July 9, outside Tianjin, he was killed by
+
+704
+00:30:21,479 --> 00:30:22,586
+allied fire.
+
+705
+00:30:23,066 --> 00:30:25,866
+Five days later, the allies stormed the walled
+
+706
+00:30:25,866 --> 00:30:29,226
+city, Japanese troops blowing open its South Gate,
+
+707
+00:30:29,306 --> 00:30:32,026
+and Tianjin fell into chaos and looting.
+
+708
+00:30:33,062 --> 00:30:36,982
+Three weeks later, on August 4, 1900, a relief force
+
+709
+00:30:36,982 --> 00:30:39,902
+of roughly twenty thousand men— Japanese and Russian
+
+710
+00:30:39,902 --> 00:30:43,142
+troops in the largest numbers, alongside British, Indian,
+
+711
+00:30:43,182 --> 00:30:46,461
+American, and French contingents— marched out of Tianjin
+
+712
+00:30:46,461 --> 00:30:48,502
+for the eighty-mile push to Beijing.
+
+713
+00:30:49,012 --> 00:30:50,732
+It was a march through a furnace.
+
+714
+00:30:51,692 --> 00:30:54,412
+August on the North China Plain brought suffocating
+
+715
+00:30:54,412 --> 00:30:55,532
+heat and humidity.
+
+716
+00:30:56,146 --> 00:30:59,386
+Stalks of sorghum, taller than a man, smothered
+
+717
+00:30:59,386 --> 00:31:02,306
+every breeze along the road and hid snipers.
+
+718
+00:31:02,946 --> 00:31:05,585
+Men collapsed by the hundreds from heatstroke and
+
+719
+00:31:05,585 --> 00:31:06,386
+exhaustion.
+
+720
+00:31:07,013 --> 00:31:09,311
+And along the line of march, any illusion
+
+721
+00:31:09,311 --> 00:31:11,054
+of chivalry died in the dust.
+
+722
+00:31:11,692 --> 00:31:15,132
+Weeks earlier, London newspapers had falsely reported that
+
+723
+00:31:15,132 --> 00:31:17,492
+everyone in the legations had been massacred.
+
+724
+00:31:17,982 --> 00:31:20,902
+Now, allied troops swept through towns like Tongzhou
+
+725
+00:31:20,902 --> 00:31:22,462
+with terrible brutality.
+
+726
+00:31:23,101 --> 00:31:27,185
+Civilians were killed, homes burned, women assaulted, and
+
+727
+00:31:27,186 --> 00:31:28,974
+bodies drifted down the river.
+
+728
+00:31:29,584 --> 00:31:32,023
+Even as they fought Qing armies at Beicang
+
+729
+00:31:32,023 --> 00:31:35,144
+and Yangcun, the allied generals were racing each
+
+730
+00:31:35,144 --> 00:31:35,624
+other.
+
+731
+00:31:36,118 --> 00:31:38,317
+Nobody wanted a rival empire to claim the
+
+732
+00:31:38,317 --> 00:31:40,318
+glory of reaching Beijing first.
+
+733
+00:31:41,164 --> 00:31:44,484
+On the night of August 13, the Russians broke
+
+734
+00:31:44,484 --> 00:31:47,604
+the agreed plan and moved early, pushing at
+
+735
+00:31:47,604 --> 00:31:49,204
+Beijing's eastern Dongbian Gate before dawn.
+
+736
+00:31:49,738 --> 00:31:51,258
+The surprise backfired.
+
+737
+00:31:51,458 --> 00:31:53,858
+Qing defenders on the walls pinned them down.
+
+738
+00:31:54,178 --> 00:31:58,137
+Hearing the gunfire on August 14, the Japanese, Americans,
+
+739
+00:31:58,137 --> 00:32:01,058
+and British scrambled forward toward their own sectors.
+
+740
+00:32:01,608 --> 00:32:04,088
+Near the southeastern corner of the city, American
+
+741
+00:32:04,088 --> 00:32:06,368
+troops of the 14th Infantry stalled beneath a
+
+742
+00:32:06,368 --> 00:32:08,248
+sheer wall with no ladders.
+
+743
+00:32:08,857 --> 00:32:11,137
+Their officers needed a volunteer to climb it.
+
+744
+00:32:11,757 --> 00:32:14,757
+A twenty-year-old bugler named Calvin Titus stepped forward
+
+745
+00:32:14,757 --> 00:32:16,477
+with words that earned him the Medal of
+
+746
+00:32:16,477 --> 00:32:18,197
+Honor: I'll try, sir.
+
+747
+00:32:18,773 --> 00:32:21,373
+Climbing hand over hand up the rough brick,
+
+748
+00:32:21,453 --> 00:32:24,373
+Titus reached the top, and his comrades followed.
+
+749
+00:32:24,947 --> 00:32:27,466
+Soon the American flag flew on the wall—
+
+750
+00:32:27,546 --> 00:32:29,867
+yet the Americans still had streets to fight
+
+751
+00:32:29,867 --> 00:32:31,787
+through before reaching the legations.
+
+752
+00:32:32,715 --> 00:32:34,632
+The British found a smarter shortcut.
+
+753
+00:32:35,441 --> 00:32:38,241
+From inside the Legation Quarter, defenders had smuggled
+
+754
+00:32:38,241 --> 00:32:40,401
+out word of a weak point: the Water
+
+755
+00:32:40,401 --> 00:32:42,841
+Gate— the barred drainage channel where the Jade
+
+756
+00:32:42,841 --> 00:32:45,041
+Canal passed under the Tartar Wall into the
+
+757
+00:32:45,041 --> 00:32:46,001
+quarter itself.
+
+758
+00:32:46,511 --> 00:32:49,031
+On the afternoon of August 14, men of the
+
+759
+00:32:49,031 --> 00:32:51,911
+1st Sikh Infantry and the 7th Rajputs, with
+
+760
+00:32:51,911 --> 00:32:55,431
+General Sir Alfred Gaselee close behind, reached the
+
+761
+00:32:55,431 --> 00:32:57,190
+dark arch of the Water Gate.
+
+762
+00:32:57,705 --> 00:32:59,145
+The bars were forced open.
+
+763
+00:32:59,755 --> 00:33:02,595
+Wading through mud and sewage, Sikh and Rajput
+
+764
+00:33:02,595 --> 00:33:04,795
+soldiers emerged onto the lawn of the British
+
+765
+00:33:04,795 --> 00:33:07,674
+Legation— the very first rescuers to break the
+
+766
+00:33:07,674 --> 00:33:09,035
+fifty-five-day siege.
+
+767
+00:33:10,003 --> 00:33:12,585
+By some accounts, the welcome was absurd.
+
+768
+00:33:12,921 --> 00:33:15,001
+The defenders, who had heard the guns since
+
+769
+00:33:15,001 --> 00:33:17,481
+dawn, had put on their cleanest clothes.
+
+770
+00:33:18,201 --> 00:33:21,041
+Women in summer dresses cheered and cried, and
+
+771
+00:33:21,041 --> 00:33:23,641
+Indian soldiers caked in mud were hugged by
+
+772
+00:33:23,641 --> 00:33:25,121
+people they had never met.
+
+773
+00:33:25,957 --> 00:33:27,557
+Fifty-five days were over.
+
+774
+00:33:28,377 --> 00:33:31,056
+Yet two miles away, inside the ruins of
+
+775
+00:33:31,056 --> 00:33:34,817
+Beitang, Bishop Favier and his starving flock could
+
+776
+00:33:34,817 --> 00:33:37,696
+hear the distant guns, wondering if the allies
+
+777
+00:33:37,696 --> 00:33:39,337
+even knew they were alive.
+
+778
+00:33:39,621 --> 00:33:41,861
+It took two more days— until the morning
+
+779
+00:33:41,861 --> 00:33:45,381
+of August 16— before Japanese and French troops broke
+
+780
+00:33:45,381 --> 00:33:47,900
+through and opened the gates of Beitang.
+
+781
+00:33:48,626 --> 00:33:52,754
+The rescuers found gaunt, hollow-eyed families among bomb-cratered
+
+782
+00:33:52,754 --> 00:33:54,328
+walls and fresh graves.
+
+783
+00:33:55,197 --> 00:33:56,517
+The siege was broken.
+
+784
+00:33:57,037 --> 00:33:58,756
+Now Beijing would pay.
+
+785
+00:33:59,497 --> 00:34:03,697
+Before sunrise on August 15, 1900— less than a day
+
+786
+00:34:03,697 --> 00:34:06,456
+after the relief force reached the legations— the
+
+787
+00:34:06,456 --> 00:34:08,017
+court quietly slipped away.
+
+788
+00:34:08,567 --> 00:34:10,687
+Cixi was not going to stay and face
+
+789
+00:34:10,687 --> 00:34:11,687
+foreign generals.
+
+790
+00:34:12,306 --> 00:34:15,026
+By later accounts, she traded imperial silk for
+
+791
+00:34:15,026 --> 00:34:17,266
+a plain blue cotton jacket, and with the
+
+792
+00:34:17,266 --> 00:34:20,185
+Guangxu Emperor, a handful of princes, and an
+
+793
+00:34:20,185 --> 00:34:23,106
+escort of troops, she left Beijing in ordinary
+
+794
+00:34:23,106 --> 00:34:23,705
+carts.
+
+795
+00:34:24,366 --> 00:34:26,766
+The court called it, politely, a western tour of
+
+796
+00:34:26,766 --> 00:34:27,565
+inspection.
+
+797
+00:34:27,826 --> 00:34:30,665
+In reality, it was a hard, dusty flight
+
+798
+00:34:30,745 --> 00:34:33,266
+hundreds of miles inland to the ancient city
+
+799
+00:34:33,266 --> 00:34:35,346
+of Xi'an, where the court would stay for
+
+800
+00:34:35,346 --> 00:34:36,425
+more than a year.
+
+801
+00:34:37,212 --> 00:34:39,691
+Behind them, they left a defenseless city of
+
+802
+00:34:39,691 --> 00:34:42,692
+perhaps a million people— and what happened next
+
+803
+00:34:42,732 --> 00:34:45,971
+stripped away the Eight-Nation Alliance's moral pretenses.
+
+804
+00:34:46,962 --> 00:34:49,961
+The allies divided Beijing into occupation zones.
+
+805
+00:34:50,656 --> 00:34:52,655
+What followed was not just looting in the
+
+806
+00:34:52,655 --> 00:34:53,536
+heat of battle.
+
+807
+00:34:53,926 --> 00:34:56,446
+It was organized, months-long plunder.
+
+808
+00:34:57,262 --> 00:35:02,022
+Soldiers broke into princes' mansions, imperial storehouses, pawnshops,
+
+809
+00:35:02,142 --> 00:35:03,342
+and ordinary homes.
+
+810
+00:35:03,966 --> 00:35:09,446
+Silks, jades, furs, porcelain, bronze Buddhas, and silver
+
+811
+00:35:09,446 --> 00:35:10,966
+vanished into army packs.
+
+812
+00:35:11,616 --> 00:35:14,576
+At the British Legation, looting became a regulated
+
+813
+00:35:14,576 --> 00:35:17,296
+business: plunder was handed over to a prize
+
+814
+00:35:17,296 --> 00:35:20,176
+committee, sold at auction, and the proceeds shared
+
+815
+00:35:20,176 --> 00:35:21,735
+out among the officers and men.
+
+816
+00:35:22,176 --> 00:35:25,095
+Even some missionaries joined in, seizing property and
+
+817
+00:35:25,095 --> 00:35:28,016
+collecting heavy fines from villages to compensate their
+
+818
+00:35:28,016 --> 00:35:30,976
+converts— a scandal that Mark Twain savaged in
+
+819
+00:35:30,976 --> 00:35:32,496
+print back in America.
+
+820
+00:35:33,362 --> 00:35:36,841
+French and German troops took bronze astronomical instruments
+
+821
+00:35:36,841 --> 00:35:39,602
+from the old Beijing Observatory— some of them
+
+822
+00:35:39,602 --> 00:35:41,042
+more than two centuries old.
+
+823
+00:35:41,626 --> 00:35:43,626
+The Germans shipped theirs to Potsdam.
+
+824
+00:35:44,462 --> 00:35:47,101
+Weeks later, the German Field Marshal Alfred von
+
+825
+00:35:47,101 --> 00:35:50,902
+Waldersee arrived as allied commander— after the fighting
+
+826
+00:35:50,902 --> 00:35:51,502
+was over.
+
+827
+00:35:51,916 --> 00:35:54,195
+Kaiser Wilhelm had already sent his troops off
+
+828
+00:35:54,195 --> 00:35:56,756
+with the notorious Hun speech, telling them to
+
+829
+00:35:56,756 --> 00:35:59,156
+give no quarter, so that no Chinese would
+
+830
+00:35:59,196 --> 00:36:01,395
+ever again dare look askance at a German.
+
+831
+00:36:02,106 --> 00:36:05,946
+Under Waldersee, dozens of punitive expeditions marched into
+
+832
+00:36:05,946 --> 00:36:07,026
+the towns of Zhili.
+
+833
+00:36:07,775 --> 00:36:10,965
+Villages suspected of sheltering Boxers were fined and
+
+834
+00:36:10,966 --> 00:36:13,775
+burned, and many of their people were executed.
+
+835
+00:36:14,325 --> 00:36:16,885
+Far to the northeast, Russia used the chaos
+
+836
+00:36:16,885 --> 00:36:19,205
+to pour well over a hundred thousand troops
+
+837
+00:36:19,205 --> 00:36:22,684
+into Manchuria— the Qing dynasty's ancestral homeland.
+
+838
+00:36:23,324 --> 00:36:25,604
+Across the Amur River, in the Russian town
+
+839
+00:36:25,604 --> 00:36:29,524
+of Blagoveshchensk, thousands of Chinese residents were driven
+
+840
+00:36:29,524 --> 00:36:30,964
+into the river and drowned.
+
+841
+00:36:31,714 --> 00:36:34,034
+Russia's grip on Manchuria helped set the stage
+
+842
+00:36:34,034 --> 00:36:36,754
+for the Russo-Japanese War four years later.
+
+843
+00:36:37,291 --> 00:36:39,801
+By the end of 1900, the Boxer movement
+
+844
+00:36:39,801 --> 00:36:40,483
+was dead.
+
+845
+00:36:41,105 --> 00:36:44,551
+Its young fighters were scattered, executed, or back
+
+846
+00:36:44,551 --> 00:36:45,615
+in dry fields.
+
+847
+00:36:46,215 --> 00:36:48,575
+The capital was occupied by foreign flags.
+
+848
+00:36:49,255 --> 00:36:51,495
+The court sat humiliated in Xi'an.
+
+849
+00:36:51,775 --> 00:36:54,255
+And in Beijing, the diplomats of eleven nations
+
+850
+00:36:54,255 --> 00:36:55,534
+were drawing up the bill.
+
+851
+00:36:56,131 --> 00:37:00,930
+On September 7, 1901, the old statesman Li Hongzhang— who
+
+852
+00:37:00,930 --> 00:37:03,331
+would die two months later— signed the Boxer
+
+853
+00:37:03,331 --> 00:37:06,290
+Protocol with the representatives of eleven foreign nations.
+
+854
+00:37:07,201 --> 00:37:09,760
+Its clauses cut deep into Qing sovereignty.
+
+855
+00:37:10,445 --> 00:37:12,685
+The Dagu Forts were to be razed.
+
+856
+00:37:12,965 --> 00:37:14,645
+Foreign troops won the right to guard the
+
+857
+00:37:14,645 --> 00:37:17,005
+Legation Quarter and posts along the railway to
+
+858
+00:37:17,005 --> 00:37:17,725
+the sea.
+
+859
+00:37:18,264 --> 00:37:21,200
+Pro-Boxer officials were sentenced to death, ordered to
+
+860
+00:37:21,200 --> 00:37:25,371
+kill themselves, or banished— Yuxian among the executed.
+
+861
+00:37:25,936 --> 00:37:28,415
+Even the civil service examinations were suspended for
+
+862
+00:37:28,415 --> 00:37:32,096
+five years in forty-five towns where foreigners had
+
+863
+00:37:32,376 --> 00:37:34,576
+been attacked, punishing the educated local elite.
+
+864
+00:37:35,292 --> 00:37:37,851
+And then came Article Six: the indemnity.
+
+865
+00:37:38,512 --> 00:37:40,911
+The powers demanded four hundred and fifty million
+
+866
+00:37:40,911 --> 00:37:41,992
+taels of silver.
+
+867
+00:37:42,812 --> 00:37:44,492
+Look closely at that number.
+
+868
+00:37:45,036 --> 00:37:47,876
+China's population was then estimated at around four
+
+869
+00:37:47,876 --> 00:37:49,796
+hundred and fifty million people.
+
+870
+00:37:50,286 --> 00:37:52,285
+The fine came to about one tael of
+
+871
+00:37:52,285 --> 00:37:54,886
+silver for every man, woman, and child in
+
+872
+00:37:54,886 --> 00:37:55,726
+the empire.
+
+873
+00:37:56,262 --> 00:37:58,382
+China did not have that silver sitting in
+
+874
+00:37:58,382 --> 00:37:58,942
+a vault.
+
+875
+00:37:59,556 --> 00:38:02,396
+It was several times the government's yearly revenue.
+
+876
+00:38:02,986 --> 00:38:05,505
+So the payments were spread over thirty-nine years,
+
+877
+00:38:05,545 --> 00:38:08,826
+to 1940, at four percent interest, secured on
+
+878
+00:38:08,826 --> 00:38:10,865
+China's customs and salt revenues.
+
+879
+00:38:11,752 --> 00:38:13,992
+With the interest added, the total bill came
+
+880
+00:38:13,992 --> 00:38:16,392
+to more than nine hundred and eighty-two million
+
+881
+00:38:16,392 --> 00:38:19,791
+taels— roughly thirty-seven thousand tonnes of silver.
+
+882
+00:38:20,341 --> 00:38:22,941
+To keep paying, the Qing raised taxes across
+
+883
+00:38:22,941 --> 00:38:25,621
+the provinces— including the very provinces that had
+
+884
+00:38:25,621 --> 00:38:26,541
+refused to fight.
+
+885
+00:38:27,150 --> 00:38:30,309
+The burden squeezed the dynasty's last reforms and
+
+886
+00:38:30,309 --> 00:38:32,910
+drained whatever legitimacy it had left.
+
+887
+00:38:33,530 --> 00:38:35,370
+Ten years and one month after the Protocol
+
+888
+00:38:35,370 --> 00:38:38,650
+was signed, the Wuchang Uprising broke out— and
+
+889
+00:38:38,650 --> 00:38:42,160
+within months the Qing dynasty, after 268 years, was
+
+890
+00:38:42,160 --> 00:38:42,480
+gone.
+
+891
+00:38:43,049 --> 00:38:46,089
+And yet, buried inside that brutal ledger was
+
+892
+00:38:46,089 --> 00:38:48,969
+a quiet accounting problem that changed the twentieth
+
+893
+00:38:48,969 --> 00:38:49,729
+century.
+
+894
+00:38:50,479 --> 00:38:52,319
+Each of the powers had submitted its own
+
+895
+00:38:52,319 --> 00:38:52,799
+bill.
+
+896
+00:38:53,423 --> 00:38:56,663
+Russia took the biggest share— nearly 29 percent.
+
+897
+00:38:57,323 --> 00:38:58,963
+Germany took about 20.
+
+898
+00:38:59,123 --> 00:39:00,723
+France nearly 16.
+
+899
+00:39:00,993 --> 00:39:01,953
+Britain about 11.
+
+900
+00:39:02,233 --> 00:39:05,353
+The United States claimed just over 7 percent— some
+
+901
+00:39:05,353 --> 00:39:07,433
+twenty-four million American dollars.
+
+902
+00:39:08,289 --> 00:39:10,689
+There was only one problem: the American claim
+
+903
+00:39:10,689 --> 00:39:12,809
+turned out to be far larger than America's
+
+904
+00:39:12,809 --> 00:39:14,209
+real costs and losses.
+
+905
+00:39:14,873 --> 00:39:17,472
+Once the genuine claims were counted, Washington was
+
+906
+00:39:17,472 --> 00:39:19,873
+holding roughly eleven million dollars more than it
+
+907
+00:39:19,873 --> 00:39:20,313
+needed.
+
+908
+00:39:21,229 --> 00:39:23,228
+Enter two lobbyists from opposite sides of the
+
+909
+00:39:23,228 --> 00:39:23,788
+Pacific.
+
+910
+00:39:24,193 --> 00:39:27,592
+In Washington, the Chinese minister Liang Cheng pressed
+
+911
+00:39:27,592 --> 00:39:30,633
+Secretary of State John Hay, and later Elihu
+
+912
+00:39:30,633 --> 00:39:32,472
+Root, to return the excess.
+
+913
+00:39:33,213 --> 00:39:35,852
+At the same time, Edmund James, the president
+
+914
+00:39:35,852 --> 00:39:38,693
+of the University of Illinois, sent President Theodore
+
+915
+00:39:38,693 --> 00:39:41,172
+Roosevelt a remarkably blunt memorandum.
+
+916
+00:39:42,029 --> 00:39:44,028
+James wasn't speaking from charity alone.
+
+917
+00:39:44,643 --> 00:39:46,163
+He was thinking about influence.
+
+918
+00:39:46,593 --> 00:39:48,912
+The nation which succeeds in educating the young
+
+919
+00:39:48,912 --> 00:39:51,833
+Chinese of the present generation, he wrote, will
+
+920
+00:39:51,833 --> 00:39:54,073
+be the nation which for a given expenditure
+
+921
+00:39:54,073 --> 00:39:56,872
+of effort will reap the largest possible returns
+
+922
+00:39:56,872 --> 00:39:59,833
+in moral, intellectual, and commercial influence.
+
+923
+00:40:00,549 --> 00:40:04,449
+In May 1908, Congress authorized the remission.
+
+924
+00:40:04,713 --> 00:40:08,594
+And on December 28, 1908, Roosevelt signed the order that
+
+925
+00:40:08,594 --> 00:40:09,713
+put it into effect.
+
+926
+00:40:10,355 --> 00:40:11,875
+The United States cut its claim to about
+
+927
+00:40:11,875 --> 00:40:14,435
+thirteen point seven million dollars and returned the
+
+928
+00:40:14,435 --> 00:40:16,755
+rest— about ten point eight million dollars at
+
+929
+00:40:16,755 --> 00:40:20,195
+first, with a second remission following in 1924.
+
+930
+00:40:21,301 --> 00:40:23,061
+The two governments agreed that the money would
+
+931
+00:40:23,061 --> 00:40:25,941
+fund scholarships to send Chinese students to American
+
+932
+00:40:25,941 --> 00:40:28,861
+universities— and a preparatory school in Beijing to
+
+933
+00:40:28,861 --> 00:40:29,900
+train them first.
+
+934
+00:40:30,450 --> 00:40:32,290
+The first scholars didn't wait for the school
+
+935
+00:40:32,290 --> 00:40:32,930
+to be built.
+
+936
+00:40:33,309 --> 00:40:38,568
+In 1909, forty-seven students chosen by national examination sailed
+
+937
+00:40:38,568 --> 00:40:39,489
+for America.
+
+938
+00:40:40,069 --> 00:40:42,029
+Seventy more followed in 1910.
+
+939
+00:40:42,429 --> 00:40:45,149
+By April 1910, there were enough Chinese students at
+
+940
+00:40:45,149 --> 00:40:47,669
+the Massachusetts Institute of Technology to found a
+
+941
+00:40:47,669 --> 00:40:48,949
+Chinese Students' Club.
+
+942
+00:40:49,815 --> 00:40:52,494
+Among those early indemnity scholars were names that
+
+943
+00:40:52,494 --> 00:40:55,655
+would reshape modern China: Hu Shih, a leader
+
+944
+00:40:55,655 --> 00:40:57,775
+of the movement to write Chinese in everyday
+
+945
+00:40:57,775 --> 00:41:02,535
+language; Zhao Yuanren, the pioneering linguist; Zhu Kezhen,
+
+946
+00:41:02,615 --> 00:41:05,835
+the founder of modern Chinese meteorology; and Mei
+
+947
+00:41:05,835 --> 00:41:08,815
+Yiqi, the engineer who would lead Tsinghua through
+
+948
+00:41:08,815 --> 00:41:09,335
+war.
+
+949
+00:41:10,095 --> 00:41:12,254
+And back in Beijing, in the spring of
+
+950
+00:41:12,254 --> 00:41:15,855
+1911, the preparatory school itself opened its doors
+
+951
+00:41:15,855 --> 00:41:19,015
+in an old imperial garden called Qinghua Yuan—
+
+952
+00:41:19,214 --> 00:41:21,214
+a garden the court had confiscated after the
+
+953
+00:41:21,214 --> 00:41:24,374
+war, because Prince Duan, the Boxers' great patron
+
+954
+00:41:24,374 --> 00:41:26,455
+at court, had reportedly used it to meet
+
+955
+00:41:26,455 --> 00:41:27,095
+with them.
+
+956
+00:41:27,865 --> 00:41:29,584
+Pause for a second and take in the
+
+957
+00:41:29,584 --> 00:41:30,745
+arc of that irony.
+
+958
+00:41:31,337 --> 00:41:35,250
+In 1900, desperate young men from Shandong tore up
+
+959
+00:41:35,250 --> 00:41:37,988
+railway tracks because they believed foreign things had
+
+960
+00:41:37,989 --> 00:41:40,205
+angered the sky and stolen their rain.
+
+961
+00:41:40,952 --> 00:41:44,082
+Then eight armies marched into Beijing and punished
+
+962
+00:41:44,083 --> 00:41:46,256
+China with an indemnity meant to keep it
+
+963
+00:41:46,257 --> 00:41:48,213
+on its knees for forty years.
+
+964
+00:41:49,137 --> 00:41:52,048
+Yet out of that humiliation, China did not
+
+965
+00:41:52,048 --> 00:41:53,701
+reject the modern world.
+
+966
+00:41:54,144 --> 00:41:55,144
+It absorbed it.
+
+967
+00:41:55,537 --> 00:41:57,493
+Part of the silver taken from a dying
+
+968
+00:41:57,494 --> 00:42:00,884
+dynasty ended up paying for the laboratories, engineers,
+
+969
+00:42:00,885 --> 00:42:03,407
+and classrooms that helped build a new nation—
+
+970
+00:42:03,537 --> 00:42:07,276
+and turned a confiscated garden into Tsinghua University.
+
+971
+00:42:08,078 --> 00:42:10,643
+History rarely moves in straight lines.
+
+972
+00:42:11,271 --> 00:42:13,879
+Sometimes the fire meant to burn a civilization
+
+973
+00:42:13,879 --> 00:42:16,835
+down becomes the kiln that hardens what rises
+
+974
+00:42:16,836 --> 00:42:17,575
+next.

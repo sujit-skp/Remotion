@@ -34,7 +34,13 @@ export type BeanHat =
   | "scarf" // woman's head scarf tied at the side (hair still shows)
   | "surgcap" // white cloth cap (lab / hospital)
   // ---- Qing court (12 Cixi) ----
-  | "manchu"; // Manchu court lady's winged headdress (liangbatou): black flared board, flowers (hatColor), side tassel; hair shows below
+  | "manchu" // Manchu court lady's winged headdress (liangbatou): black flared board, flowers (hatColor), side tassel; hair shows below
+  // ---- 1900 (13 Boxer Rebellion) ----
+  | "turban" // Sikh / Indian army pagri (hatColor), wrapped folds, small fan at the top
+  | "campaign" // US Army campaign hat: broad brim, pinched "Montana peak" (hatColor)
+  | "pickel" // German Pickelhaube: black leather dome, gold spike + front plate
+  | "bachi" // French / Italian sailor's round cap with a pompon (hatBand = pompon colour)
+  | "veil"; // nun's veil: dark cloth (hatColor) over a white band
 
 export type BeanHair = "queue" | "long" | "bun" | "western" | "curly" | "bob" | "parted" | "none";
 export type BeanOutfit =
@@ -600,6 +606,49 @@ const Hat: React.FC<{ hat: BeanHat; c?: string; band?: string; star?: string }> 
           <path d={`M -88 ${top + 44} Q -94 ${top - 28} 0 ${top - 32} Q 94 ${top - 28} 88 ${top + 44} Q 0 ${top + 22} -88 ${top + 44} Z`} fill={c ?? "#d65a4a"} />
           {[-50, -10, 30, 64].map((xx, i) => <circle key={xx} cx={xx} cy={top + (i % 2 ? 2 : 18)} r={5} fill="#fbfaf6" stroke="none" />)}
           <path d={`M 82 ${top + 30} L 124 ${top + 8} L 118 ${top + 44} Z M 82 ${top + 30} L 116 ${top + 62} L 96 ${top + 66} Z`} fill={shade(c ?? "#d65a4a", -0.15)} />
+        </g>
+      );
+    case "turban": {
+      const tc = c ?? "#e9e2cc";
+      return (
+        <g {...s}>
+          <path d={`M -86 ${top + 44} Q -96 ${top - 30} 0 ${top - 40} Q 96 ${top - 30} 86 ${top + 44} Q 0 ${top + 24} -86 ${top + 44} Z`} fill={tc} />
+          {[0, 1, 2].map((k) => <path key={k} d={`M -84 ${top + 30 - k * 22} Q -10 ${top + 2 - k * 26} 70 ${top - 22 - k * 8}`} fill="none" stroke={shade(tc, -0.25)} strokeWidth={4} />)}
+          <path d={`M -8 ${top - 38} Q -20 ${top - 70} 6 ${top - 78} Q 24 ${top - 64} 12 ${top - 38} Z`} fill={shade(tc, -0.1)} />
+        </g>
+      );
+    }
+    case "campaign":
+      return (
+        <g {...s}>
+          <ellipse cx={0} cy={top + 24} rx={132} ry={22} fill={c ?? "#8a7448"} />
+          <path d={`M -62 ${top + 22} L -40 ${top - 50} L 0 ${top - 30} L 40 ${top - 50} L 62 ${top + 22} Z`} fill={c ?? "#8a7448"} />
+          <path d={`M -64 ${top + 6} L 64 ${top + 6} L 63 ${top + 20} L -63 ${top + 20} Z`} fill={band ?? "#3a2e1e"} />
+        </g>
+      );
+    case "pickel":
+      return (
+        <g {...s}>
+          <path d={`M -6 ${top - 52} L 0 ${top - 104} L 6 ${top - 52} Z`} fill={P.gold} />
+          <rect x={-16} y={top - 56} width={32} height={12} rx={4} fill={P.gold} />
+          <path d={`M -82 ${top + 40} Q -86 ${top - 46} 0 ${top - 50} Q 86 ${top - 46} 82 ${top + 40} Q 0 ${top + 22} -82 ${top + 40} Z`} fill={c ?? "#1c1a1a"} />
+          <path d={`M -20 ${top + 20} L 0 ${top - 18} L 20 ${top + 20} Q 0 ${top + 12} -20 ${top + 20} Z`} fill={P.gold} strokeWidth={3} />
+          <path d={`M -74 ${top + 38} Q 0 ${top + 70} 74 ${top + 38} Q 0 ${top + 46} -74 ${top + 38} Z`} fill="#141414" />
+        </g>
+      );
+    case "bachi":
+      return (
+        <g {...s}>
+          <path d={`M -76 ${top + 34} Q -84 ${top - 22} 0 ${top - 26} Q 84 ${top - 22} 76 ${top + 34} Q 0 ${top + 22} -76 ${top + 34} Z`} fill={c ?? "#1f2a4a"} />
+          <rect x={-78} y={top + 14} width={156} height={18} fill="#141414" strokeWidth={4} />
+          <circle cx={0} cy={top - 30} r={17} fill={band ?? P.crimson} />
+        </g>
+      );
+    case "veil":
+      return (
+        <g {...s}>
+          <path d={`M -96 ${top + 150} Q -112 ${top - 34} 0 ${top - 40} Q 112 ${top - 34} 96 ${top + 150} L 74 ${top + 150} Q 84 ${top + 30} 0 ${top + 22} Q -84 ${top + 30} -74 ${top + 150} Z`} fill={c ?? "#2a2a3a"} />
+          <path d={`M -78 ${top + 40} Q 0 ${top + 4} 78 ${top + 40} L 74 ${top + 54} Q 0 ${top + 20} -74 ${top + 54} Z`} fill="#fbfaf6" />
         </g>
       );
     case "surgcap":

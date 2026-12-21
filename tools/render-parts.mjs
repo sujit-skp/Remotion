@@ -60,7 +60,7 @@ const run = (cmdArgs) => {
 };
 
 // ---------- composition length
-const listing = execFileSync(npx, ["remotion", "compositions", ...SERVE], { encoding: "utf8", shell: process.platform === "win32" });
+const listing = execFileSync(npx, ["remotion", "compositions", ...SERVE.map(q)], { encoding: "utf8", shell: process.platform === "win32" });
 const row = listing.split(/\r?\n/).find((l) => l.trim().split(/\s+/)[0] === comp);
 if (!row) throw new Error(`composition ${comp} not found:\n${listing}`);
 const [, fpsStr, , framesStr] = row.trim().split(/\s+/);

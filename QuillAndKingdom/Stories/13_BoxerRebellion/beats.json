@@ -1,0 +1,3431 @@
+[
+{
+"i": 0,
+"ch": 0,
+"par": 0,
+"w0": 0,
+"start": 0.03,
+"end": 8.069,
+"text": "In the spring of 1911, on the northwestern edge of Beijing, a brand-new school opened its gates inside an old imperial garden."
+},
+{
+"i": 1,
+"ch": 0,
+"par": 0,
+"w0": 22,
+"start": 8.679,
+"end": 11.278,
+"text": "Many of its teachers had been recruited from America."
+},
+{
+"i": 2,
+"ch": 0,
+"par": 0,
+"w0": 31,
+"start": 11.879,
+"end": 27.479,
+"text": "And the young Chinese men walking through its white archway were there for one purpose: to master physics, engineering, chemistry, and English before boarding steamships across the Pacific to places like Cornell, Columbia, and the Massachusetts Institute of Technology."
+},
+{
+"i": 3,
+"ch": 0,
+"par": 1,
+"w0": 70,
+"start": 28.045,
+"end": 34.965,
+"text": "That preparatory school would grow into Tsinghua University—today one of the most formidable scientific institutions on Earth."
+},
+{
+"i": 4,
+"ch": 0,
+"par": 2,
+"w0": 88,
+"start": 36.015,
+"end": 41.608,
+"text": "Now ask yourself a question that almost nobody thinks to ask when they walk past that gate: who paid for it?"
+},
+{
+"i": 5,
+"ch": 0,
+"par": 3,
+"w0": 109,
+"start": 42.501,
+"end": 45.501,
+"text": "Not a billionaire. Not a charitable foundation."
+},
+{
+"i": 6,
+"ch": 0,
+"par": 3,
+"w0": 116,
+"start": 46.168,
+"end": 61.848,
+"text": "That campus was paid for by a war fine—a crushing silver indemnity squeezed out of a defeated empire after eight foreign armies marched into Beijing, looted its palaces, and made the Chinese government pay one tael of silver for every single person alive in the country."
+},
+{
+"i": 7,
+"ch": 0,
+"par": 4,
+"w0": 163,
+"start": 62.394,
+"end": 70.314,
+"text": "Eleven years before Tsinghua's first bell rang, northern China erupted into a summer of violence that the West called the Boxer Rebellion."
+},
+{
+"i": 8,
+"ch": 0,
+"par": 4,
+"w0": 185,
+"start": 70.918,
+"end": 83.234,
+"text": "You have probably heard the Hollywood version: a handful of brave European diplomats trapped inside Beijing's Legation Quarter for fifty-five days, holding off waves of fanatics until the cavalry arrives."
+},
+{
+"i": 9,
+"ch": 0,
+"par": 5,
+"w0": 215,
+"start": 83.234,
+"end": 86.353,
+"text": "That version leaves out almost everything that actually mattered."
+},
+{
+"i": 10,
+"ch": 0,
+"par": 5,
+"w0": 224,
+"start": 86.918,
+"end": 93.198,
+"text": "It leaves out the floods and drought in Shandong that drove starving teenagers to believe rituals could stop rifle bullets."
+},
+{
+"i": 11,
+"ch": 0,
+"par": 5,
+"w0": 244,
+"start": 93.582,
+"end": 104.347,
+"text": "It leaves out the forgotten siege two miles away at a Catholic cathedral that lasted longer, killed far more of the people inside, and was shaken by giant underground explosions."
+},
+{
+"i": 12,
+"ch": 0,
+"par": 5,
+"w0": 274,
+"start": 104.983,
+"end": 112.862,
+"text": "It leaves out the startling fact that when Beijing declared war on the foreign powers, most of China's richest provinces simply refused to fight."
+},
+{
+"i": 13,
+"ch": 0,
+"par": 6,
+"w0": 298,
+"start": 113.779,
+"end": 116.298,
+"text": "This is not a story of heroes and fanatics."
+},
+{
+"i": 14,
+"ch": 0,
+"par": 6,
+"w0": 307,
+"start": 117.023,
+"end": 132.383,
+"text": "It is the story of how mud, drought, railway steel, and imperial arrogance collided in the summer of 1900—and how one of the most humiliating financial punishments in modern Chinese history accidentally helped train the minds that would remake China."
+},
+{
+"i": 15,
+"ch": 1,
+"par": 7,
+"w0": 348,
+"start": 132.933,
+"end": 140.573,
+"text": "To understand why thousands of teenage farmhands stood in front of repeating rifles in the summer of 1900, you cannot start in Beijing."
+},
+{
+"i": 16,
+"ch": 1,
+"par": 7,
+"w0": 371,
+"start": 141.182,
+"end": 149.822,
+"text": "You have to start in the mud of western Shandong Province, a flat, crowded farming plain that by 1898 looked like the end of the world."
+},
+{
+"i": 17,
+"ch": 1,
+"par": 8,
+"w0": 397,
+"start": 150.668,
+"end": 155.548,
+"text": "For centuries, the Yellow River had emptied into the sea south of the Shandong peninsula."
+},
+{
+"i": 18,
+"ch": 1,
+"par": 8,
+"w0": 412,
+"start": 155.962,
+"end": 164.462,
+"text": "Then, in 1855, its dikes burst, and the entire river swung north—carving a new, unstable path across Shandong."
+},
+{
+"i": 19,
+"ch": 1,
+"par": 8,
+"w0": 431,
+"start": 165.031,
+"end": 176.605,
+"text": "Stretches of the old Grand Canal, the artery that had fed boatmen, porters, and market towns for generations, silted up and died, and thousands of transport workers lost their living."
+},
+{
+"i": 20,
+"ch": 1,
+"par": 8,
+"w0": 461,
+"start": 177.077,
+"end": 179.957,
+"text": "And the new river refused to stay inside its banks."
+},
+{
+"i": 21,
+"ch": 1,
+"par": 8,
+"w0": 471,
+"start": 180.617,
+"end": 185.043,
+"text": "Through the 1880s and 1890s, it broke out again and again."
+},
+{
+"i": 22,
+"ch": 1,
+"par": 9,
+"w0": 482,
+"start": 185.043,
+"end": 188.743,
+"text": "In August 1898, the dikes gave way once more."
+},
+{
+"i": 23,
+"ch": 1,
+"par": 9,
+"w0": 491,
+"start": 189.287,
+"end": 199.927,
+"text": "Floodwaters swallowed dozens of counties, drowning villages, washing away the autumn harvest, and turning, by some estimates, a million or more peasants into wandering refugees."
+},
+{
+"i": 24,
+"ch": 1,
+"par": 9,
+"w0": 516,
+"start": 200.557,
+"end": 204.677,
+"text": "People stripped bark from elm trees and ground dry grass into flour."
+},
+{
+"i": 25,
+"ch": 1,
+"par": 10,
+"w0": 528,
+"start": 205.413,
+"end": 208.853,
+"text": "And then, as if Heaven itself were mocking them, the rain stopped."
+},
+{
+"i": 26,
+"ch": 1,
+"par": 11,
+"w0": 540,
+"start": 209.463,
+"end": 217.143,
+"text": "Through 1899 and into the spring of 1900, a blistering drought settled over the North China Plain."
+},
+{
+"i": 27,
+"ch": 1,
+"par": 11,
+"w0": 557,
+"start": 216.037,
+"end": 219.516,
+"text": "Wells dried to cracks. The winter wheat never sprouted."
+},
+{
+"i": 28,
+"ch": 1,
+"par": 11,
+"w0": 566,
+"start": 220.156,
+"end": 224.582,
+"text": "In village belief, a catastrophe of that scale was never just bad weather."
+},
+{
+"i": 29,
+"ch": 1,
+"par": 11,
+"w0": 579,
+"start": 225.168,
+"end": 231.208,
+"text": "It was a sign that the world was out of balance—that something alien was offending the spirits who governed the rain."
+},
+{
+"i": 30,
+"ch": 1,
+"par": 12,
+"w0": 601,
+"start": 231.844,
+"end": 236.804,
+"text": "And in Shandong in the late 1890s, you did not have to look far to find something alien."
+},
+{
+"i": 31,
+"ch": 1,
+"par": 13,
+"w0": 619,
+"start": 237.354,
+"end": 245.094,
+"text": "In 1895, Japan—a neighbor China had long looked down on—had shattered the Qing dynasty's modern fleet and army."
+},
+{
+"i": 32,
+"ch": 1,
+"par": 13,
+"w0": 639,
+"start": 245.663,
+"end": 251.343,
+"text": "Watching China bleed, the European powers moved in like creditors circling a bankrupt estate."
+},
+{
+"i": 33,
+"ch": 1,
+"par": 13,
+"w0": 653,
+"start": 251.584,
+"end": 259.945,
+"text": "In November 1897, two German Catholic missionaries were murdered by armed men in southern Shandong—the Juye Incident."
+},
+{
+"i": 34,
+"ch": 1,
+"par": 13,
+"w0": 671,
+"start": 260.399,
+"end": 263.599,
+"text": "Kaiser Wilhelm the Second did not wait for a local trial."
+},
+{
+"i": 35,
+"ch": 1,
+"par": 13,
+"w0": 682,
+"start": 264.289,
+"end": 269.329,
+"text": "Within two weeks, German warships steamed into Jiaozhou Bay and seized it."
+},
+{
+"i": 36,
+"ch": 1,
+"par": 13,
+"w0": 694,
+"start": 270.039,
+"end": 277.399,
+"text": "Beijing was soon forced to grant Germany a ninety-nine-year lease, plus the right to build railways and dig mines across Shandong."
+},
+{
+"i": 37,
+"ch": 1,
+"par": 14,
+"w0": 715,
+"start": 278.165,
+"end": 281.685,
+"text": "Within months, the scramble for concessions tore open the coast."
+},
+{
+"i": 38,
+"ch": 1,
+"par": 14,
+"w0": 725,
+"start": 282.059,
+"end": 285.539,
+"text": "Russia grabbed Port Arthur. Britain took Weihaiwei."
+},
+{
+"i": 39,
+"ch": 1,
+"par": 14,
+"w0": 732,
+"start": 286.189,
+"end": 288.109,
+"text": "France claimed a port in the far south."
+},
+{
+"i": 40,
+"ch": 1,
+"par": 14,
+"w0": 740,
+"start": 288.839,
+"end": 295.359,
+"text": "In a famous French cartoon, emperors and queens sat around a giant cake labeled China, knives in hand."
+},
+{
+"i": 41,
+"ch": 1,
+"par": 15,
+"w0": 758,
+"start": 296.255,
+"end": 301.735,
+"text": "To diplomats in London or Berlin, railways and telegraph lines were symbols of progress."
+},
+{
+"i": 42,
+"ch": 1,
+"par": 15,
+"w0": 772,
+"start": 302.159,
+"end": 305.639,
+"text": "To a hungry villager in Shandong, they were open wounds."
+},
+{
+"i": 43,
+"ch": 1,
+"par": 15,
+"w0": 782,
+"start": 306.299,
+"end": 313.379,
+"text": "Survey lines and tracks cut through farmland and ancestral graves, disturbing the feng shui—the harmony of the soil."
+},
+{
+"i": 44,
+"ch": 1,
+"par": 15,
+"w0": 801,
+"start": 313.989,
+"end": 320.429,
+"text": "Telegraph wires hummed in the wind, and rumors raced through teahouses that the wires were blocking the rain clouds."
+},
+{
+"i": 45,
+"ch": 1,
+"par": 16,
+"w0": 820,
+"start": 321.305,
+"end": 324.745,
+"text": "Worse still, there was the daily friction of the mission stations."
+},
+{
+"i": 46,
+"ch": 1,
+"par": 17,
+"w0": 831,
+"start": 325.415,
+"end": 334.295,
+"text": "Under the unequal treaties signed after the Opium Wars, Western missionaries had the legal right to travel into the Chinese interior, acquire land, and build churches."
+},
+{
+"i": 47,
+"ch": 1,
+"par": 17,
+"w0": 857,
+"start": 334.909,
+"end": 338.229,
+"text": "They answered to their own consuls, not to Chinese magistrates."
+},
+{
+"i": 48,
+"ch": 1,
+"par": 17,
+"w0": 867,
+"start": 338.849,
+"end": 344.529,
+"text": "And over time, many missionaries began stretching that umbrella of protection over their Chinese converts."
+},
+{
+"i": 49,
+"ch": 1,
+"par": 18,
+"w0": 882,
+"start": 345.495,
+"end": 348.895,
+"text": "Imagine how that played out in a dusty Shandong market town."
+},
+{
+"i": 50,
+"ch": 1,
+"par": 18,
+"w0": 893,
+"start": 349.209,
+"end": 353.809,
+"text": "A dispute breaks out over water rights, an unpaid debt, or a temple festival."
+},
+{
+"i": 51,
+"ch": 1,
+"par": 18,
+"w0": 907,
+"start": 354.389,
+"end": 362.029,
+"text": "Chinese Christians, following their faith, refused to pay the village levy that funded opera performances and rain ceremonies for the local gods."
+},
+{
+"i": 52,
+"ch": 1,
+"par": 18,
+"w0": 929,
+"start": 362.649,
+"end": 371.649,
+"text": "When a neighbor took a convert to the county magistrate, a European priest might step into the case, demand a ruling for his parishioner, and threaten to complain to his consul."
+},
+{
+"i": 53,
+"ch": 1,
+"par": 18,
+"w0": 960,
+"start": 372.209,
+"end": 377.089,
+"text": "Terrified of another international incident like Juye, local officials often caved."
+},
+{
+"i": 54,
+"ch": 1,
+"par": 19,
+"w0": 971,
+"start": 377.639,
+"end": 379.998,
+"text": "Local toughs and outlaws noticed the loophole."
+},
+{
+"i": 55,
+"ch": 1,
+"par": 19,
+"w0": 978,
+"start": 380.528,
+"end": 384.688,
+"text": "As historians have documented, some of them joined churches just to gain that protection."
+},
+{
+"i": 56,
+"ch": 1,
+"par": 19,
+"w0": 992,
+"start": 385.278,
+"end": 400.437,
+"text": "To many peasants, Christianity looked less like a religion of peace than a foreign protection racket operating inside their own villages—and Chinese converts earned a bitter nickname: ermaozi, the secondary hairy ones, trailing behind the foreign devils themselves."
+},
+{
+"i": 57,
+"ch": 1,
+"par": 20,
+"w0": 1031,
+"start": 401.104,
+"end": 407.044,
+"text": "By 1899, northwestern Shandong was a dry timber yard waiting for a spark."
+},
+{
+"i": 58,
+"ch": 1,
+"par": 20,
+"w0": 1044,
+"start": 407.468,
+"end": 409.348,
+"text": "The river had drowned the fields."
+},
+{
+"i": 59,
+"ch": 1,
+"par": 20,
+"w0": 1050,
+"start": 409.858,
+"end": 411.578,
+"text": "The sky had withheld the rain."
+},
+{
+"i": 60,
+"ch": 1,
+"par": 20,
+"w0": 1056,
+"start": 412.298,
+"end": 414.138,
+"text": "Foreign steel was cutting the land."
+},
+{
+"i": 61,
+"ch": 1,
+"par": 20,
+"w0": 1062,
+"start": 414.518,
+"end": 419.198,
+"text": "The courts seemed rigged. And the imperial government in Beijing seemed paralyzed."
+},
+{
+"i": 62,
+"ch": 1,
+"par": 21,
+"w0": 1074,
+"start": 420.164,
+"end": 428.484,
+"text": "When the state fails to protect you, and the gods stop answering your prayers, someone always steps into the courtyard with a new ritual and a promise."
+},
+{
+"i": 63,
+"ch": 2,
+"par": 22,
+"w0": 1101,
+"start": 429.414,
+"end": 431.334,
+"text": "They never called themselves Boxers."
+},
+{
+"i": 64,
+"ch": 2,
+"par": 22,
+"w0": 1106,
+"start": 431.908,
+"end": 438.708,
+"text": "That was a foreign nickname, coined by Westerners watching village boys perform martial arts routines in dusty courtyards."
+},
+{
+"i": 65,
+"ch": 2,
+"par": 22,
+"w0": 1124,
+"start": 439.118,
+"end": 449.557,
+"text": "Their own name was the Yihequan—the Fists of Righteous Harmony—and later the Yihetuan, the Militia United in Righteousness."
+},
+{
+"i": 66,
+"ch": 2,
+"par": 23,
+"w0": 1144,
+"start": 450.404,
+"end": 455.084,
+"text": "Look closely at the few surviving photographs of them, and one detail jumps out."
+},
+{
+"i": 67,
+"ch": 2,
+"par": 23,
+"w0": 1158,
+"start": 455.648,
+"end": 457.568,
+"text": "Many of them are shockingly young."
+},
+{
+"i": 68,
+"ch": 2,
+"par": 23,
+"w0": 1164,
+"start": 458.248,
+"end": 460.327,
+"text": "They were not hardened rebel veterans."
+},
+{
+"i": 69,
+"ch": 2,
+"par": 23,
+"w0": 1170,
+"start": 460.718,
+"end": 469.198,
+"text": "Many were teenage peasant boys—unemployed farmhands, canal laborers, and apprentices with nothing left to harvest and nothing left to lose."
+},
+{
+"i": 70,
+"ch": 2,
+"par": 23,
+"w0": 1191,
+"start": 469.898,
+"end": 480.817,
+"text": "Alongside them came teenage girls dressed in red—the Red Lanterns—who, village stories claimed, could fly through the night air and set foreign buildings ablaze with a wave of a fan."
+},
+{
+"i": 71,
+"ch": 2,
+"par": 24,
+"w0": 1223,
+"start": 481.754,
+"end": 494.194,
+"text": "And unlike the great rebellions of Chinese history—like the Taiping Rebellion forty years earlier—the Boxers had no emperor, no headquarters, no supreme general, and no single manifesto."
+},
+{
+"i": 72,
+"ch": 2,
+"par": 24,
+"w0": 1252,
+"start": 494.868,
+"end": 499.748,
+"text": "They spread the way a rumor spreads: from village to village, altar to altar."
+},
+{
+"i": 73,
+"ch": 2,
+"par": 25,
+"w0": 1266,
+"start": 500.298,
+"end": 502.178,
+"text": "Here is how a Boxer altar worked."
+},
+{
+"i": 74,
+"ch": 2,
+"par": 25,
+"w0": 1273,
+"start": 502.737,
+"end": 508.137,
+"text": "A wandering master would arrive in a drought-stricken village and set up an altar on a patch of swept earth."
+},
+{
+"i": 75,
+"ch": 2,
+"par": 25,
+"w0": 1293,
+"start": 508.787,
+"end": 512.947,
+"text": "Boys would gather before incense and paper slips bearing the names of gods."
+},
+{
+"i": 76,
+"ch": 2,
+"par": 25,
+"w0": 1306,
+"start": 513.357,
+"end": 529.317,
+"text": "Not the lofty deities of court ritual, but the heroes of village opera and storytellers: Guan Yu, the red-faced god of war; Zhang Fei, the fierce general of the Three Kingdoms; Sun Wukong, the Monkey King who defied Heaven itself."
+},
+{
+"i": 77,
+"ch": 2,
+"par": 26,
+"w0": 1346,
+"start": 530.155,
+"end": 540.664,
+"text": "The initiate kowtowed toward the southeast, swallowed the ashes of a burned paper charm, and repeated a simple incantation over and over, breathing hard."
+},
+{
+"i": 78,
+"ch": 2,
+"par": 26,
+"w0": 1370,
+"start": 541.341,
+"end": 545.061,
+"text": "Before long, his eyes rolled back and his limbs stiffened."
+},
+{
+"i": 79,
+"ch": 2,
+"par": 26,
+"w0": 1380,
+"start": 545.711,
+"end": 547.191,
+"text": "Some foamed at the mouth."
+},
+{
+"i": 80,
+"ch": 2,
+"par": 26,
+"w0": 1385,
+"start": 547.511,
+"end": 553.471,
+"text": "He collapsed—and then leaped up, swinging a staff or a broadsword in wild, jerky strokes."
+},
+{
+"i": 81,
+"ch": 2,
+"par": 27,
+"w0": 1401,
+"start": 554.307,
+"end": 559.147,
+"text": "To the boy, and to the crowd watching him, the god had descended into his body."
+},
+{
+"i": 82,
+"ch": 2,
+"par": 27,
+"w0": 1417,
+"start": 559.791,
+"end": 563.911,
+"text": "He was no longer a hungry seventeen-year-old whose family couldn't afford millet."
+},
+{
+"i": 83,
+"ch": 2,
+"par": 27,
+"w0": 1429,
+"start": 564.521,
+"end": 567.2,
+"text": "He was Guan Yu. He was the Monkey King."
+},
+{
+"i": 84,
+"ch": 2,
+"par": 27,
+"w0": 1438,
+"start": 567.611,
+"end": 570.811,
+"text": "And while the spirit held him, his skin was iron."
+},
+{
+"i": 85,
+"ch": 2,
+"par": 28,
+"w0": 1448,
+"start": 571.747,
+"end": 584.627,
+"text": "This was spirit boxing. Its central promise was electrifying: keep the discipline—no looting, no lust, no greed, strict obedience to the altar—and foreign bullets would not pierce you."
+},
+{
+"i": 86,
+"ch": 2,
+"par": 29,
+"w0": 1478,
+"start": 585.597,
+"end": 590.517,
+"text": "Now, from the comfort of the twenty-first century, it is easy to sneer at that belief."
+},
+{
+"i": 87,
+"ch": 2,
+"par": 29,
+"w0": 1494,
+"start": 591.141,
+"end": 593.7,
+"text": "Don't. Think about the world of 1900."
+},
+{
+"i": 88,
+"ch": 2,
+"par": 29,
+"w0": 1501,
+"start": 594.111,
+"end": 598.631,
+"text": "First, spirit possession was already a familiar part of North Chinese folk religion."
+},
+{
+"i": 89,
+"ch": 2,
+"par": 29,
+"w0": 1514,
+"start": 599.341,
+"end": 604.141,
+"text": "Second, few of these village boys had ever seen a modern rifle fired in anger."
+},
+{
+"i": 90,
+"ch": 2,
+"par": 29,
+"w0": 1529,
+"start": 604.71,
+"end": 611.135,
+"text": "Third, some masters reportedly staged demonstrations with guns loaded with powder and no real shot."
+},
+{
+"i": 91,
+"ch": 2,
+"par": 30,
+"w0": 1544,
+"start": 611.977,
+"end": 622.296,
+"text": "And most importantly, when your whole world is collapsing—when the drought won't break and foreign gunboats seem to dictate your laws—you desperately want a force bigger than steel on your side."
+},
+{
+"i": 92,
+"ch": 2,
+"par": 31,
+"w0": 1577,
+"start": 622.846,
+"end": 626.765,
+"text": "Everywhere the Boxers went, they pasted placards onto town walls."
+},
+{
+"i": 93,
+"ch": 2,
+"par": 31,
+"w0": 1587,
+"start": 627.395,
+"end": 637.075,
+"text": "One widely copied placard said, in effect: no rain falls from the sky, the earth is parched and dry, because the churches have stopped up Heaven."
+},
+{
+"i": 94,
+"ch": 2,
+"par": 31,
+"w0": 1613,
+"start": 637.735,
+"end": 640.734,
+"text": "Tear up the railways. Pull down the telegraph lines."
+},
+{
+"i": 95,
+"ch": 2,
+"par": 31,
+"w0": 1622,
+"start": 641.155,
+"end": 642.395,
+"text": "Smash the steamships."
+},
+{
+"i": 96,
+"ch": 2,
+"par": 32,
+"w0": 1625,
+"start": 643.301,
+"end": 649.581,
+"text": "And notice the slogan on their banners: Fu Qing, mie yang—support the Qing, destroy the foreigners."
+},
+{
+"i": 97,
+"ch": 2,
+"par": 33,
+"w0": 1642,
+"start": 650.491,
+"end": 653.691,
+"text": "That slogan created a nightmare dilemma for the Qing dynasty."
+},
+{
+"i": 98,
+"ch": 2,
+"par": 33,
+"w0": 1652,
+"start": 654.335,
+"end": 658.495,
+"text": "Traditionally, imperial officials crushed armed peasant sects without blinking."
+},
+{
+"i": 99,
+"ch": 2,
+"par": 33,
+"w0": 1661,
+"start": 658.855,
+"end": 663.135,
+"text": "For months, Shandong's Manchu governor, Yuxian, did the opposite."
+},
+{
+"i": 100,
+"ch": 2,
+"par": 33,
+"w0": 1670,
+"start": 663.785,
+"end": 667.745,
+"text": "He tolerated the Boxers, sympathizing with their anti-foreign fury."
+},
+{
+"i": 101,
+"ch": 2,
+"par": 33,
+"w0": 1679,
+"start": 668.385,
+"end": 670.625,
+"text": "Foreign diplomats in Beijing raged."
+},
+{
+"i": 102,
+"ch": 2,
+"par": 33,
+"w0": 1684,
+"start": 671.285,
+"end": 683.205,
+"text": "Under Western pressure, the court pulled Yuxian out of Shandong in December 1899—and within months made him governor of Shanxi province, a decision that would soon cost many lives."
+},
+{
+"i": 103,
+"ch": 2,
+"par": 34,
+"w0": 1714,
+"start": 683.881,
+"end": 693.4,
+"text": "To replace him, Beijing sent a ruthless, pragmatic military modernizer named Yuan Shikai, at the head of one of China's best-drilled, foreign-trained armies."
+},
+{
+"i": 104,
+"ch": 2,
+"par": 35,
+"w0": 1737,
+"start": 694.331,
+"end": 696.97,
+"text": "Yuan Shikai had no patience for magic."
+},
+{
+"i": 105,
+"ch": 2,
+"par": 35,
+"w0": 1744,
+"start": 697.605,
+"end": 703.725,
+"text": "The story goes that when Boxers insisted they were bulletproof, Yuan invited them to prove it in front of his riflemen."
+},
+{
+"i": 106,
+"ch": 2,
+"par": 35,
+"w0": 1765,
+"start": 704.505,
+"end": 713.465,
+"text": "Whether or not that tale is literal, the outcome is not in doubt: Yuan hunted Boxer bands across Shandong and broke them with disciplined firepower."
+},
+{
+"i": 107,
+"ch": 2,
+"par": 36,
+"w0": 1790,
+"start": 714.131,
+"end": 718.09,
+"text": "It was effective provincial policing—with a catastrophic side effect."
+},
+{
+"i": 108,
+"ch": 2,
+"par": 36,
+"w0": 1800,
+"start": 718.655,
+"end": 722.334,
+"text": "Like water squeezed in a fist, the Boxers didn't disappear."
+},
+{
+"i": 109,
+"ch": 2,
+"par": 36,
+"w0": 1810,
+"start": 722.825,
+"end": 730.025,
+"text": "They spread north across the border into Zhili—the metropolitan province surrounding Tianjin and the imperial capital itself."
+},
+{
+"i": 110,
+"ch": 2,
+"par": 37,
+"w0": 1828,
+"start": 730.911,
+"end": 734.151,
+"text": "By May 1900, the drought had gripped Zhili too."
+},
+{
+"i": 111,
+"ch": 2,
+"par": 37,
+"w0": 1837,
+"start": 734.525,
+"end": 738.165,
+"text": "Red turbans began appearing in the markets outside Beijing's walls."
+},
+{
+"i": 112,
+"ch": 2,
+"par": 37,
+"w0": 1847,
+"start": 738.775,
+"end": 742.975,
+"text": "And suddenly, the village revolt was knocking on the gates of the Forbidden City."
+},
+{
+"i": 113,
+"ch": 3,
+"par": 38,
+"w0": 1861,
+"start": 743.911,
+"end": 749.991,
+"text": "In late May 1900, the modern world around Beijing began shutting off, one wire at a time."
+},
+{
+"i": 114,
+"ch": 3,
+"par": 39,
+"w0": 1878,
+"start": 750.541,
+"end": 761.701,
+"text": "In the last days of May, Boxers attacked stations along the Belgian-built railway south of Beijing, ripping up sleepers, burning bridges, and torching the Fengtai junction just outside the capital."
+},
+{
+"i": 115,
+"ch": 3,
+"par": 39,
+"w0": 1908,
+"start": 762.149,
+"end": 769.17,
+"text": "In early June, two British missionaries were killed at Yongqing, and the telegraph lines to the coast were soon hacked down."
+},
+{
+"i": 116,
+"ch": 3,
+"par": 39,
+"w0": 1929,
+"start": 769.829,
+"end": 780.389,
+"text": "News raced into the foreign legations like smoke under a door: Christian villages attacked near Baoding, and red-sashed fighters pouring into Beijing while Qing police stood aside."
+},
+{
+"i": 117,
+"ch": 3,
+"par": 40,
+"w0": 1956,
+"start": 780.955,
+"end": 786.675,
+"text": "Inside the Legation Quarter, the foreign ministers called for guards from the warships off the coast at Dagu."
+},
+{
+"i": 118,
+"ch": 3,
+"par": 40,
+"w0": 1974,
+"start": 787.329,
+"end": 793.369,
+"text": "Just before the trains stopped running, roughly four hundred marines and sailors from eight nations made it into Beijing."
+},
+{
+"i": 119,
+"ch": 3,
+"par": 40,
+"w0": 1993,
+"start": 793.889,
+"end": 804.609,
+"text": "On June 10, British Vice Admiral Edward Seymour set out from Tianjin by train with a relief column of about two thousand sailors and marines, expecting to reach Beijing within days."
+},
+{
+"i": 120,
+"ch": 3,
+"par": 41,
+"w0": 2024,
+"start": 805.556,
+"end": 806.93,
+"text": "He never got close."
+},
+{
+"i": 121,
+"ch": 3,
+"par": 42,
+"w0": 2028,
+"start": 807.468,
+"end": 813.188,
+"text": "Near the town of Langfang, Seymour's trains ground to a halt before miles of missing rails."
+},
+{
+"i": 122,
+"ch": 3,
+"par": 42,
+"w0": 2044,
+"start": 813.852,
+"end": 817.292,
+"text": "Behind him, Boxers tore up the tracks he had just crossed."
+},
+{
+"i": 123,
+"ch": 3,
+"par": 42,
+"w0": 2055,
+"start": 817.992,
+"end": 820.872,
+"text": "Then came the shock that changed the nature of the conflict."
+},
+{
+"i": 124,
+"ch": 3,
+"par": 42,
+"w0": 2066,
+"start": 821.542,
+"end": 830.861,
+"text": "On June 18, regular Qing troops—the fiercely anti-foreign Gansu soldiers of General Dong Fuxiang—attacked with modern rifles."
+},
+{
+"i": 125,
+"ch": 3,
+"par": 42,
+"w0": 2085,
+"start": 831.263,
+"end": 839.348,
+"text": "Seymour was forced into a grueling fighting retreat toward Tianjin, his column losing sixty-two killed and more than two hundred wounded."
+},
+{
+"i": 126,
+"ch": 3,
+"par": 43,
+"w0": 2106,
+"start": 840.297,
+"end": 843.697,
+"text": "Back in Beijing, things had already crossed the point of no return."
+},
+{
+"i": 127,
+"ch": 3,
+"par": 43,
+"w0": 2118,
+"start": 844.275,
+"end": 854.573,
+"text": "On June 11, Dong Fuxiang's soldiers pulled Sugiyama Akira, the chancellor of the Japanese legation, from his cart near the Yongding Gate and killed him."
+},
+{
+"i": 128,
+"ch": 3,
+"par": 43,
+"w0": 2143,
+"start": 855.01,
+"end": 866.889,
+"text": "Two nights later, Boxers swept through the city with torches, burning churches and the homes of Chinese Christians and killing many of them, while the night sky glowed orange above the palace roofs."
+},
+{
+"i": 129,
+"ch": 3,
+"par": 44,
+"w0": 2176,
+"start": 865.736,
+"end": 869.216,
+"text": "Inside the Forbidden City, the court was tearing itself apart."
+},
+{
+"i": 130,
+"ch": 3,
+"par": 45,
+"w0": 2186,
+"start": 870.116,
+"end": 874.036,
+"text": "Empress Dowager Cixi's own story belongs to our previous film."
+},
+{
+"i": 131,
+"ch": 3,
+"par": 45,
+"w0": 2196,
+"start": 874.81,
+"end": 877.57,
+"text": "Here, look only at the decision on her desk."
+},
+{
+"i": 132,
+"ch": 3,
+"par": 45,
+"w0": 2205,
+"start": 877.95,
+"end": 886.92,
+"text": "Between June 16 and June 19, 1900, she presided over four imperial councils crowded with princes and high ministers."
+},
+{
+"i": 133,
+"ch": 3,
+"par": 45,
+"w0": 2224,
+"start": 887.3,
+"end": 888.82,
+"text": "The room split down the middle."
+},
+{
+"i": 134,
+"ch": 3,
+"par": 46,
+"w0": 2230,
+"start": 889.37,
+"end": 893.45,
+"text": "On one side stood moderates like Yuan Chang and Xu Jingcheng."
+},
+{
+"i": 135,
+"ch": 3,
+"par": 46,
+"w0": 2241,
+"start": 893.929,
+"end": 896.568,
+"text": "They begged the throne not to commit suicide."
+},
+{
+"i": 136,
+"ch": 3,
+"par": 46,
+"w0": 2249,
+"start": 897.169,
+"end": 903.449,
+"text": "China had lost to Japan alone five years earlier; fighting all the powers at once was madness."
+},
+{
+"i": 137,
+"ch": 3,
+"par": 46,
+"w0": 2266,
+"start": 903.779,
+"end": 907.499,
+"text": "And the Boxers' invulnerability, they warned, could not be trusted."
+},
+{
+"i": 138,
+"ch": 3,
+"par": 47,
+"w0": 2276,
+"start": 908.515,
+"end": 919.115,
+"text": "On the other side stood hardline Manchu princes led by Zaiyi, Prince Duan—an intensely anti-foreign aristocrat whose son had recently been named heir to the throne."
+},
+{
+"i": 139,
+"ch": 3,
+"par": 47,
+"w0": 2303,
+"start": 919.859,
+"end": 925.299,
+"text": "Prince Duan argued that the foreign powers meant to carve up China and push Cixi aside."
+},
+{
+"i": 140,
+"ch": 3,
+"par": 47,
+"w0": 2319,
+"start": 925.729,
+"end": 931.089,
+"text": "Turn the army on the Boxers, and the court would lose millions of angry subjects and still be carved up."
+},
+{
+"i": 141,
+"ch": 3,
+"par": 47,
+"w0": 2339,
+"start": 931.379,
+"end": 934.099,
+"text": "Better to ride the tiger of popular rage."
+},
+{
+"i": 142,
+"ch": 3,
+"par": 48,
+"w0": 2347,
+"start": 934.915,
+"end": 939.035,
+"text": "Then two pieces of news blew away the last shred of moderation."
+},
+{
+"i": 143,
+"ch": 3,
+"par": 49,
+"w0": 2359,
+"start": 939.765,
+"end": 949.125,
+"text": "At the coast, allied naval commanders—fearing for Seymour's column—demanded that the Qing hand over the Dagu Forts guarding the river mouth to Tianjin."
+},
+{
+"i": 144,
+"ch": 3,
+"par": 49,
+"w0": 2384,
+"start": 949.719,
+"end": 955.479,
+"text": "When the garrison refused, allied gunboats bombarded and stormed the forts on June 17."
+},
+{
+"i": 145,
+"ch": 3,
+"par": 49,
+"w0": 2398,
+"start": 955.679,
+"end": 959.159,
+"text": "To the court, that was an act of war on Chinese soil."
+},
+{
+"i": 146,
+"ch": 3,
+"par": 50,
+"w0": 2410,
+"start": 959.865,
+"end": 974.184,
+"text": "Around the same time, a diplomatic note reached Cixi—most likely forged, many historians believe, inside Prince Duan's circle—claiming the powers demanded that she hand power back to the emperor and give up control of China's revenues and armies."
+},
+{
+"i": 147,
+"ch": 3,
+"par": 51,
+"w0": 2450,
+"start": 975.125,
+"end": 980.285,
+"text": "Whether she believed in the Boxers or simply saw no exit left, Cixi made her gamble."
+},
+{
+"i": 148,
+"ch": 3,
+"par": 52,
+"w0": 2466,
+"start": 981.015,
+"end": 993.135,
+"text": "On June 19, the Qing Foreign Office sent the eleven foreign legations a chilling message: because of the attack on the Dagu Forts, the ministers had twenty-four hours to leave Beijing for Tianjin under escort."
+},
+{
+"i": 149,
+"ch": 3,
+"par": 53,
+"w0": 2501,
+"start": 993.736,
+"end": 996.374,
+"text": "The ministers stared at that message in terror."
+},
+{
+"i": 150,
+"ch": 3,
+"par": 53,
+"w0": 2509,
+"start": 996.955,
+"end": 1002.486,
+"text": "A journey of eighty miles through countryside swarming with Boxers looked like a death march."
+},
+{
+"i": 151,
+"ch": 3,
+"par": 53,
+"w0": 2524,
+"start": 1003.132,
+"end": 1009.412,
+"text": "The next morning, June 20, the German minister, Baron Clemens von Ketteler, refused to wait."
+},
+{
+"i": 152,
+"ch": 3,
+"par": 53,
+"w0": 2539,
+"start": 1010.082,
+"end": 1015.442,
+"text": "Ignoring warnings, he set out in his sedan chair with his interpreter to protest at the Foreign Office in person."
+},
+{
+"i": 153,
+"ch": 3,
+"par": 54,
+"w0": 2559,
+"start": 1016.049,
+"end": 1023.836,
+"text": "On Hatamen Street, a Manchu bannerman of the Tiger and Divine Corps stepped up to the sedan chair and shot Baron von Ketteler dead."
+},
+{
+"i": 154,
+"ch": 3,
+"par": 55,
+"w0": 2583,
+"start": 1024.386,
+"end": 1031.306,
+"text": "At four o'clock that afternoon—the hour the deadline expired—the first rifle fire cracked against the walls of the foreign legations."
+},
+{
+"i": 155,
+"ch": 3,
+"par": 56,
+"w0": 2605,
+"start": 1032.841,
+"end": 1034.721,
+"text": "The fifty-five-day siege had begun."
+},
+{
+"i": 156,
+"ch": 3,
+"par": 57,
+"w0": 2610,
+"start": 1035.681,
+"end": 1044.366,
+"text": "The next day, June 21, 1900, the throne issued an edict declaring war on the foreign powers—effectively against all of them at once."
+},
+{
+"i": 157,
+"ch": 3,
+"par": 57,
+"w0": 2634,
+"start": 1044.719,
+"end": 1053.918,
+"text": "The edict said the throne had announced the war in tears at its ancestral shrines, and that rather than cling to life in disgrace, it was better to fight."
+},
+{
+"i": 158,
+"ch": 3,
+"par": 58,
+"w0": 2663,
+"start": 1054.855,
+"end": 1058.374,
+"text": "And now comes the twist that most popular histories skip."
+},
+{
+"i": 159,
+"ch": 3,
+"par": 59,
+"w0": 2673,
+"start": 1059.195,
+"end": 1077.355,
+"text": "The orders from the court reached the great regional viceroys who actually controlled China's richest provinces, their taxes, their arsenals, and many of their best troops: Liu Kunyi in Nanjing, Zhang Zhidong in Wuchang, Li Hongzhang in Guangzhou, and Yuan Shikai in Shandong."
+},
+{
+"i": 160,
+"ch": 3,
+"par": 60,
+"w0": 2716,
+"start": 1079.255,
+"end": 1080.815,
+"text": "They read the call to war."
+},
+{
+"i": 161,
+"ch": 3,
+"par": 60,
+"w0": 2722,
+"start": 1081.069,
+"end": 1083.908,
+"text": "And, in effect, they decided it did not apply to them."
+},
+{
+"i": 162,
+"ch": 3,
+"par": 61,
+"w0": 2733,
+"start": 1084.855,
+"end": 1094.135,
+"text": "Quietly and audaciously, the southern governors and their agents worked out an understanding with foreign consuls in Shanghai, known as the Mutual Protection of the Southeast."
+},
+{
+"i": 163,
+"ch": 3,
+"par": 61,
+"w0": 2759,
+"start": 1094.799,
+"end": 1100.759,
+"text": "Li Hongzhang called the war edict an illegitimate order, issued while rebels held sway over the court."
+},
+{
+"i": 164,
+"ch": 3,
+"par": 61,
+"w0": 2776,
+"start": 1101.299,
+"end": 1110.099,
+"text": "If foreign navies stayed out of the Yangtze and the southern ports, the viceroys would suppress the Boxers in their provinces, protect foreigners, and keep trade flowing."
+},
+{
+"i": 165,
+"ch": 3,
+"par": 62,
+"w0": 2803,
+"start": 1110.725,
+"end": 1112.605,
+"text": "Stop and appreciate what just happened."
+},
+{
+"i": 166,
+"ch": 3,
+"par": 62,
+"w0": 2809,
+"start": 1113.219,
+"end": 1120.859,
+"text": "At the very moment the Qing Empire went to war with the world, many of its most capable officials and richest provinces quietly opted out."
+},
+{
+"i": 167,
+"ch": 3,
+"par": 62,
+"w0": 2834,
+"start": 1121.499,
+"end": 1125.659,
+"text": "The war would not be fought by a united empire of four hundred million people."
+},
+{
+"i": 168,
+"ch": 3,
+"par": 62,
+"w0": 2849,
+"start": 1126.149,
+"end": 1134.589,
+"text": "It would be fought almost entirely in the north, in one scorched corridor between Beijing and the sea—while much of China watched in tense silence."
+},
+{
+"i": 169,
+"ch": 4,
+"par": 63,
+"w0": 2875,
+"start": 1135.275,
+"end": 1140.995,
+"text": "Picture a neighborhood barely three-quarters of a mile across, dropped right next to the heart of an enemy capital."
+},
+{
+"i": 170,
+"ch": 4,
+"par": 64,
+"w0": 2894,
+"start": 1141.545,
+"end": 1150.945,
+"text": "On its southern edge rose the Tartar Wall, a colossal rampart of earth and grey brick around forty feet high, so wide on top that carriages could drive along it."
+},
+{
+"i": 171,
+"ch": 4,
+"par": 64,
+"w0": 2924,
+"start": 1151.584,
+"end": 1154.424,
+"text": "Just to the north lay the walls of the Imperial City."
+},
+{
+"i": 172,
+"ch": 4,
+"par": 64,
+"w0": 2935,
+"start": 1155.084,
+"end": 1160.164,
+"text": "And running down the middle of the quarter was a foul, half-dry drainage channel called the Jade Canal."
+},
+{
+"i": 173,
+"ch": 4,
+"par": 65,
+"w0": 2953,
+"start": 1160.81,
+"end": 1178.61,
+"text": "Crowded inside those compounds were nearly four thousand people: around four hundred and seventy foreign civilians—diplomats, wives, children, journalists, customs men, and missionaries—about four hundred guards from eight countries, and some three thousand Chinese Christians who had fled behind the barricades."
+},
+{
+"i": 174,
+"ch": 4,
+"par": 66,
+"w0": 2996,
+"start": 1179.51,
+"end": 1181.309,
+"text": "At first, it was chaos."
+},
+{
+"i": 175,
+"ch": 4,
+"par": 66,
+"w0": 3001,
+"start": 1181.944,
+"end": 1185.744,
+"text": "Eleven nations, each with its own officers and its own pride."
+},
+{
+"i": 176,
+"ch": 4,
+"par": 66,
+"w0": 3012,
+"start": 1186.344,
+"end": 1194.864,
+"text": "Within days, necessity won. The ministers handed overall command to Sir Claude MacDonald, the British minister—a former army officer."
+},
+{
+"i": 177,
+"ch": 4,
+"par": 66,
+"w0": 3032,
+"start": 1195.154,
+"end": 1200.754,
+"text": "The marines and sailors stopped acting like rivals and started fighting like a single desperate garrison."
+},
+{
+"i": 178,
+"ch": 4,
+"par": 67,
+"w0": 3048,
+"start": 1201.69,
+"end": 1213.37,
+"text": "And almost immediately, they faced a terrible problem: the British Legation, where most of the women and children had sheltered, shared a wall with one of the most revered institutions in China—the Hanlin Academy."
+},
+{
+"i": 179,
+"ch": 4,
+"par": 68,
+"w0": 3083,
+"start": 1214.19,
+"end": 1219.63,
+"text": "On June 23, with a strong wind blowing from the north, smoke billowed over the British wall."
+},
+{
+"i": 180,
+"ch": 4,
+"par": 68,
+"w0": 3100,
+"start": 1220.284,
+"end": 1227.01,
+"text": "The Hanlin Academy had been set on fire, and the wind threatened to carry the flames straight into the British compound."
+},
+{
+"i": 181,
+"ch": 4,
+"par": 69,
+"w0": 3121,
+"start": 1227.01,
+"end": 1231.61,
+"text": "Defenders rushed into the burning halls—and into a scene that broke scholars' hearts."
+},
+{
+"i": 182,
+"ch": 4,
+"par": 69,
+"w0": 3135,
+"start": 1232.204,
+"end": 1245.283,
+"text": "The Hanlin held irreplaceable books, including much of what survived of the Yongle Encyclopedia, the vast handwritten encyclopedia of the Ming dynasty that had once filled more than eleven thousand volumes."
+},
+{
+"i": 183,
+"ch": 4,
+"par": 69,
+"w0": 3166,
+"start": 1245.953,
+"end": 1253.995,
+"text": "In the chaos, volumes were tossed into ponds, stuffed into barricades, or carried off as souvenirs, while others burned."
+},
+{
+"i": 184,
+"ch": 4,
+"par": 69,
+"w0": 3185,
+"start": 1254.688,
+"end": 1257.247,
+"text": "By evening, the British Legation had survived."
+},
+{
+"i": 185,
+"ch": 4,
+"par": 69,
+"w0": 3192,
+"start": 1257.658,
+"end": 1259.858,
+"text": "Much of the Hanlin's library had not."
+},
+{
+"i": 186,
+"ch": 4,
+"par": 70,
+"w0": 3199,
+"start": 1260.794,
+"end": 1266.994,
+"text": "Inside the perimeter, life settled into a surreal blend of Victorian etiquette and trench warfare."
+},
+{
+"i": 187,
+"ch": 4,
+"par": 71,
+"w0": 3214,
+"start": 1267.544,
+"end": 1270.463,
+"text": "Every able-bodied man took shifts on the barricades."
+},
+{
+"i": 188,
+"ch": 4,
+"par": 71,
+"w0": 3222,
+"start": 1271.083,
+"end": 1280.723,
+"text": "Women and Chinese Christian refugees sewed thousands of sandbags from whatever cloth they could find—curtains, carpets, and silks from abandoned shops and houses."
+},
+{
+"i": 189,
+"ch": 4,
+"par": 71,
+"w0": 3246,
+"start": 1281.395,
+"end": 1285.06,
+"text": "Few fortresses in history have been defended behind finer fabric."
+},
+{
+"i": 190,
+"ch": 4,
+"par": 72,
+"w0": 3256,
+"start": 1285.615,
+"end": 1291.215,
+"text": "Soon the fresh meat was gone, and the besieged began eating the diplomats' racing ponies and mules."
+},
+{
+"i": 191,
+"ch": 4,
+"par": 72,
+"w0": 3273,
+"start": 1291.901,
+"end": 1294.234,
+"text": "Pony for breakfast, pony for dinner."
+},
+{
+"i": 192,
+"ch": 4,
+"par": 72,
+"w0": 3279,
+"start": 1294.741,
+"end": 1299.581,
+"text": "Water came from wells inside the compounds, while the summer heat climbed and climbed."
+},
+{
+"i": 193,
+"ch": 4,
+"par": 73,
+"w0": 3293,
+"start": 1300.497,
+"end": 1302.311,
+"text": "And then there was the weapons problem."
+},
+{
+"i": 194,
+"ch": 4,
+"par": 73,
+"w0": 3300,
+"start": 1302.311,
+"end": 1313.43,
+"text": "The defenders had only a handful of machine guns—an American Colt, an Austrian Maxim, and a British Nordenfelt that reportedly jammed every few rounds—plus one tiny Italian one-pounder cannon."
+},
+{
+"i": 195,
+"ch": 4,
+"par": 73,
+"w0": 3331,
+"start": 1314.091,
+"end": 1319.971,
+"text": "The Russians had brought a supply of artillery shells, only to discover they had left the gun itself behind in Tianjin."
+},
+{
+"i": 196,
+"ch": 4,
+"par": 74,
+"w0": 3352,
+"start": 1320.947,
+"end": 1322.747,
+"text": "So the defenders improvised a legend."
+},
+{
+"i": 197,
+"ch": 4,
+"par": 74,
+"w0": 3358,
+"start": 1323.441,
+"end": 1329.761,
+"text": "Chinese Christians dug up an old cannon barrel—dated 1860, possibly left over from the Second Opium War."
+},
+{
+"i": 198,
+"ch": 4,
+"par": 74,
+"w0": 3376,
+"start": 1330.161,
+"end": 1338.959,
+"text": "The defenders mounted it on an Italian gun carriage, loaded it with the Russian shells, and an American gunner's mate named Joseph Mitchell fired it."
+},
+{
+"i": 199,
+"ch": 4,
+"par": 75,
+"w0": 3401,
+"start": 1338.959,
+"end": 1342.417,
+"text": "They nicknamed it Old Betsy, or the International Gun."
+},
+{
+"i": 200,
+"ch": 4,
+"par": 76,
+"w0": 3410,
+"start": 1343.303,
+"end": 1347.663,
+"text": "When Betsy fired, she kicked like a mule and roared across the quarter."
+},
+{
+"i": 201,
+"ch": 4,
+"par": 76,
+"w0": 3423,
+"start": 1348.197,
+"end": 1354.277,
+"text": "She couldn't hit much with precision, but her booming voice told the attackers outside that the foreigners had artillery."
+},
+{
+"i": 202,
+"ch": 4,
+"par": 77,
+"w0": 3442,
+"start": 1354.773,
+"end": 1357.293,
+"text": "Even so, the perimeter was shrinking."
+},
+{
+"i": 203,
+"ch": 4,
+"par": 77,
+"w0": 3448,
+"start": 1357.797,
+"end": 1374.157,
+"text": "Across the Jade Canal, the Japanese officer Lieutenant Colonel Shiba Goro, with a small band of Japanese and Italian marines and Chinese Christian volunteers, held the burning ruins of Prince Su's palace, where most of the Chinese refugees sheltered, courtyard by courtyard."
+},
+{
+"i": 204,
+"ch": 4,
+"par": 78,
+"w0": 3490,
+"start": 1375.153,
+"end": 1379.953,
+"text": "But the real knife at the defenders' throat sat forty feet above their heads, on the Tartar Wall."
+},
+{
+"i": 205,
+"ch": 4,
+"par": 79,
+"w0": 3508,
+"start": 1380.853,
+"end": 1387.253,
+"text": "If Qing troops cleared the American and German marines off that wall, they could fire straight down into the legation courtyards."
+},
+{
+"i": 206,
+"ch": 4,
+"par": 79,
+"w0": 3529,
+"start": 1387.617,
+"end": 1395.167,
+"text": "By the start of July, Chinese soldiers had pushed their barricades along the top of the wall until they stood right against the American position."
+},
+{
+"i": 207,
+"ch": 4,
+"par": 80,
+"w0": 3554,
+"start": 1395.167,
+"end": 1405.606,
+"text": "In the early hours of July 3, in pouring rain, American Marine Captain John Twiggs Myers led a mixed force of about fifty-five American, British, and Russian men over the barricade."
+},
+{
+"i": 208,
+"ch": 4,
+"par": 80,
+"w0": 3585,
+"start": 1406.106,
+"end": 1410.066,
+"text": "The message was simple: if the wall fell, the legations fell with it."
+},
+{
+"i": 209,
+"ch": 4,
+"par": 81,
+"w0": 3598,
+"start": 1410.972,
+"end": 1412.612,
+"text": "They charged in the darkness."
+},
+{
+"i": 210,
+"ch": 4,
+"par": 81,
+"w0": 3603,
+"start": 1412.926,
+"end": 1414.646,
+"text": "The fighting was hand to hand."
+},
+{
+"i": 211,
+"ch": 4,
+"par": 81,
+"w0": 3609,
+"start": 1415.325,
+"end": 1420.091,
+"text": "Two American marines were killed, and Myers was wounded in the leg by a spear."
+},
+{
+"i": 212,
+"ch": 4,
+"par": 81,
+"w0": 3624,
+"start": 1420.722,
+"end": 1427.568,
+"text": "But the Chinese barricade was taken, and Qing forces never seriously threatened that stretch of the wall again."
+},
+{
+"i": 213,
+"ch": 4,
+"par": 82,
+"w0": 3642,
+"start": 1427.568,
+"end": 1431.768,
+"text": "And yet, right here, history drops one of its strangest mysteries."
+},
+{
+"i": 214,
+"ch": 4,
+"par": 83,
+"w0": 3653,
+"start": 1432.438,
+"end": 1439.118,
+"text": "Outside those walls sat thousands of Boxers and thousands of regular Qing troops, some with modern artillery."
+},
+{
+"i": 215,
+"ch": 4,
+"par": 83,
+"w0": 3670,
+"start": 1439.662,
+"end": 1444.102,
+"text": "Inside sat a few hundred exhausted fighting men with dwindling ammunition."
+},
+{
+"i": 216,
+"ch": 4,
+"par": 83,
+"w0": 3681,
+"start": 1444.812,
+"end": 1448.932,
+"text": "A full, coordinated assault could very likely have overwhelmed them."
+},
+{
+"i": 217,
+"ch": 4,
+"par": 84,
+"w0": 3691,
+"start": 1449.62,
+"end": 1450.551,
+"text": "So why didn't it come?"
+},
+{
+"i": 218,
+"ch": 4,
+"par": 85,
+"w0": 3696,
+"start": 1451.24,
+"end": 1455.84,
+"text": "Many historians point to a second war inside Beijing—one between factions."
+},
+{
+"i": 219,
+"ch": 4,
+"par": 85,
+"w0": 3708,
+"start": 1456.394,
+"end": 1467.634,
+"text": "The commander of the main Qing forces in the capital was Ronglu, one of Cixi's closest confidants, and a man who understood that slaughtering foreign ministers would invite the destruction of the dynasty."
+},
+{
+"i": 220,
+"ch": 4,
+"par": 85,
+"w0": 3741,
+"start": 1468.214,
+"end": 1470.733,
+"text": "By many accounts, Ronglu held back."
+},
+{
+"i": 221,
+"ch": 4,
+"par": 85,
+"w0": 3747,
+"start": 1471.214,
+"end": 1475.814,
+"text": "Heavy guns were used sparingly, and attacks came in uncoordinated bursts."
+},
+{
+"i": 222,
+"ch": 4,
+"par": 86,
+"w0": 3758,
+"start": 1476.49,
+"end": 1484.05,
+"text": "In mid-July, after allied forces captured the walled city of Tianjin—proof that a larger army would follow—the court blinked."
+},
+{
+"i": 223,
+"ch": 4,
+"par": 86,
+"w0": 3779,
+"start": 1484.824,
+"end": 1488.383,
+"text": "On July 17, a truce settled over the Legation Quarter."
+},
+{
+"i": 224,
+"ch": 4,
+"par": 86,
+"w0": 3789,
+"start": 1489.064,
+"end": 1500.584,
+"text": "Even more surreal, messengers from the palace arrived with gifts from the throne: watermelons and other fruit, vegetables, and flour—sent to the very foreigners whose walls had been under fire the week before."
+},
+{
+"i": 225,
+"ch": 4,
+"par": 87,
+"w0": 3823,
+"start": 1501.48,
+"end": 1510.04,
+"text": "The besieged laughed in disbelief, wondering whether the court was trying to poison them—or buying an insurance policy before the allied armies arrived."
+},
+{
+"i": 226,
+"ch": 4,
+"par": 88,
+"w0": 3847,
+"start": 1510.641,
+"end": 1513.766,
+"text": "Two miles away, nobody was sending watermelons."
+},
+{
+"i": 227,
+"ch": 5,
+"par": 89,
+"w0": 3854,
+"start": 1514.659,
+"end": 1527.299,
+"text": "If you want to know why the Hollywood version is half a story, go about two miles northwest of the Legation Quarter, beside the lakes of the Imperial City, to the Gothic spires of Beitang—the North Cathedral, the Church of the Saviour."
+},
+{
+"i": 228,
+"ch": 5,
+"par": 90,
+"w0": 3897,
+"start": 1527.849,
+"end": 1533.249,
+"text": "When the legations threw up their barricades, the ministers had no soldiers to spare for Beitang."
+},
+{
+"i": 229,
+"ch": 5,
+"par": 90,
+"w0": 3913,
+"start": 1533.738,
+"end": 1535.618,
+"text": "The cathedral was largely on its own."
+},
+{
+"i": 230,
+"ch": 5,
+"par": 91,
+"w0": 3920,
+"start": 1536.594,
+"end": 1544.114,
+"text": "Its master was a towering French Lazarist missionary who had designed the building himself: Bishop Alphonse Favier."
+},
+{
+"i": 231,
+"ch": 5,
+"par": 91,
+"w0": 3937,
+"start": 1544.608,
+"end": 1553.647,
+"text": "Weeks before the diplomats grasped the danger, Favier read the mood in the alleys, laid in stores of grain, and took in Catholic families from across the city."
+},
+{
+"i": 232,
+"ch": 5,
+"par": 92,
+"w0": 3965,
+"start": 1554.544,
+"end": 1566.424,
+"text": "By mid-June—days before the Legation siege began—more than three thousand Chinese Catholics, men, women, and children, along with priests and nuns, were crammed inside the cathedral compound."
+},
+{
+"i": 233,
+"ch": 5,
+"par": 93,
+"w0": 3994,
+"start": 1567.384,
+"end": 1571.113,
+"text": "And who stood between those civilians and the Boxers and Qing troops outside?"
+},
+{
+"i": 234,
+"ch": 5,
+"par": 94,
+"w0": 4007,
+"start": 1571.876,
+"end": 1581.916,
+"text": "About forty foreign sailors. Thirty French marines led by a young naval officer named Paul Henry, and eleven Italian sailors under Lieutenant Angelo Olivieri."
+},
+{
+"i": 235,
+"ch": 5,
+"par": 94,
+"w0": 4031,
+"start": 1582.34,
+"end": 1588.7,
+"text": "That was it—plus hundreds of Chinese Catholic men with spears, swords, and whatever else they could find."
+},
+{
+"i": 236,
+"ch": 5,
+"par": 95,
+"w0": 4049,
+"start": 1589.526,
+"end": 1591.126,
+"text": "There was no foreign minister here."
+},
+{
+"i": 237,
+"ch": 5,
+"par": 95,
+"w0": 4055,
+"start": 1591.72,
+"end": 1600.16,
+"text": "No press corps. To the attackers outside, Beitang was a nest of secondary devils right beside the palace—and they threw a great deal at it."
+},
+{
+"i": 238,
+"ch": 5,
+"par": 96,
+"w0": 4081,
+"start": 1601.026,
+"end": 1604.226,
+"text": "For two months, shells slammed into the cathedral."
+},
+{
+"i": 239,
+"ch": 5,
+"par": 96,
+"w0": 4089,
+"start": 1604.49,
+"end": 1609.73,
+"text": "Fire was a constant danger, and defenders scrambled onto roofs to beat out the flames."
+},
+{
+"i": 240,
+"ch": 5,
+"par": 97,
+"w0": 4104,
+"start": 1610.676,
+"end": 1622.075,
+"text": "Then came hunger. As the weeks passed, rations were cut again and again, until, by survivors' accounts, people were eating leaves, roots, and whatever grew between the stones."
+},
+{
+"i": 241,
+"ch": 5,
+"par": 97,
+"w0": 4132,
+"start": 1622.747,
+"end": 1627.47,
+"text": "The weakest went first. In the orphanage, children died in large numbers."
+},
+{
+"i": 242,
+"ch": 5,
+"par": 98,
+"w0": 4144,
+"start": 1628.411,
+"end": 1634.24,
+"text": "On July 30, Paul Henry, still in his early twenties, was shot while directing the defense."
+},
+{
+"i": 243,
+"ch": 5,
+"par": 98,
+"w0": 4160,
+"start": 1634.511,
+"end": 1637.631,
+"text": "He became one of the most mourned men of the whole siege."
+},
+{
+"i": 244,
+"ch": 5,
+"par": 99,
+"w0": 4172,
+"start": 1638.467,
+"end": 1640.347,
+"text": "Then the attackers went underground."
+},
+{
+"i": 245,
+"ch": 5,
+"par": 100,
+"w0": 4177,
+"start": 1641.127,
+"end": 1644.487,
+"text": "Defenders heard the faint scrape of digging beneath the walls."
+},
+{
+"i": 246,
+"ch": 5,
+"par": 100,
+"w0": 4187,
+"start": 1645.141,
+"end": 1649.941,
+"text": "Qing sappers were tunneling under the compound and packing the tunnels with black powder."
+},
+{
+"i": 247,
+"ch": 5,
+"par": 100,
+"w0": 4201,
+"start": 1650.211,
+"end": 1653.691,
+"text": "In August, mines began to explode under Beitang."
+},
+{
+"i": 248,
+"ch": 5,
+"par": 101,
+"w0": 4209,
+"start": 1654.241,
+"end": 1660.561,
+"text": "The worst blast tore open an enormous crater beneath part of the compound, near the Italian post and the orphanage."
+},
+{
+"i": 249,
+"ch": 5,
+"par": 101,
+"w0": 4229,
+"start": 1661.199,
+"end": 1667.327,
+"text": "Dozens of Chinese refugees—many of them children—and several Italian sailors were killed in an instant."
+},
+{
+"i": 250,
+"ch": 5,
+"par": 101,
+"w0": 4246,
+"start": 1668.022,
+"end": 1672.182,
+"text": "Lieutenant Olivieri himself was buried in the rubble and dug out alive."
+},
+{
+"i": 251,
+"ch": 5,
+"par": 102,
+"w0": 4258,
+"start": 1672.749,
+"end": 1680.834,
+"text": "By the time help came, hundreds of people inside Beitang were dead—Chinese Catholics above all, along with several of the foreign sailors."
+},
+{
+"i": 252,
+"ch": 5,
+"par": 102,
+"w0": 4281,
+"start": 1681.391,
+"end": 1686.673,
+"text": "That is several times as many as the foreigners who died in the entire Legation Quarter."
+},
+{
+"i": 253,
+"ch": 5,
+"par": 103,
+"w0": 4297,
+"start": 1686.673,
+"end": 1689.832,
+"text": "And Beitang was only one island in a much larger storm."
+},
+{
+"i": 254,
+"ch": 5,
+"par": 104,
+"w0": 4308,
+"start": 1690.803,
+"end": 1701.363,
+"text": "Outside Beijing, across the plains of Zhili, Inner Mongolia, and especially Shanxi—where Yuxian was now governor—there were no fortresses and no marines at all."
+},
+{
+"i": 255,
+"ch": 5,
+"par": 104,
+"w0": 4334,
+"start": 1701.568,
+"end": 1711.473,
+"text": "On July 9, 1900, in the provincial capital, Taiyuan, more than forty foreign missionaries and family members, including children, were executed."
+},
+{
+"i": 256,
+"ch": 5,
+"par": 104,
+"w0": 4355,
+"start": 1711.473,
+"end": 1715.833,
+"text": "By most accounts, Yuxian had brought them to the city with a promise of protection."
+},
+{
+"i": 257,
+"ch": 5,
+"par": 104,
+"w0": 4370,
+"start": 1716.373,
+"end": 1719.813,
+"text": "Across the countryside, Christian villages were put to the torch."
+},
+{
+"i": 258,
+"ch": 5,
+"par": 105,
+"w0": 4380,
+"start": 1720.598,
+"end": 1726.044,
+"text": "When historians count the dead of that summer, the numbers overturn the Eurocentric story."
+},
+{
+"i": 259,
+"ch": 5,
+"par": 105,
+"w0": 4394,
+"start": 1726.34,
+"end": 1729.998,
+"text": "More than two hundred foreign missionaries and their family members were killed."
+},
+{
+"i": 260,
+"ch": 5,
+"par": 105,
+"w0": 4406,
+"start": 1730.561,
+"end": 1743.071,
+"text": "Alongside them died an estimated thirty-two thousand Chinese Christians—roughly thirty thousand Catholics and two thousand Protestants—killed by neighbors, Boxers, and troops simply for the faith they practiced."
+},
+{
+"i": 261,
+"ch": 5,
+"par": 106,
+"w0": 4435,
+"start": 1744.025,
+"end": 1747.905,
+"text": "The Boxer summer was never merely a siege of European embassies."
+},
+{
+"i": 262,
+"ch": 5,
+"par": 106,
+"w0": 4446,
+"start": 1748.553,
+"end": 1759.36,
+"text": "Its heaviest cost was borne by Chinese people—the Chinese Christians killed by the Boxers, and the Chinese villagers and townspeople about to be crushed by the armies marching up from the coast."
+},
+{
+"i": 263,
+"ch": 6,
+"par": 107,
+"w0": 4479,
+"start": 1759.904,
+"end": 1768.423,
+"text": "While the sieges dragged on, the world's empires did something they rarely managed at home: they set aside their rivalries long enough to form a single coalition."
+},
+{
+"i": 264,
+"ch": 6,
+"par": 108,
+"w0": 4506,
+"start": 1769.284,
+"end": 1779.844,
+"text": "Eight flags flew at Tianjin: Japan, Russia, Britain, France, the United States, Germany, Italy, and Austria-Hungary—the Eight-Nation Alliance."
+},
+{
+"i": 265,
+"ch": 6,
+"par": 108,
+"w0": 4525,
+"start": 1780.388,
+"end": 1788.667,
+"text": "They were rivals who distrusted each other's plans for China, united by outrage over the sieges and the hope of leverage in whatever came next."
+},
+{
+"i": 266,
+"ch": 6,
+"par": 109,
+"w0": 4550,
+"start": 1789.434,
+"end": 1792.953,
+"text": "First, they had to take Tianjin, the gateway to the capital."
+},
+{
+"i": 267,
+"ch": 6,
+"par": 110,
+"w0": 4561,
+"start": 1793.503,
+"end": 1796.302,
+"text": "For weeks, Tianjin was a slaughterhouse."
+},
+{
+"i": 268,
+"ch": 6,
+"par": 110,
+"w0": 4567,
+"start": 1796.852,
+"end": 1804.532,
+"text": "And there fell one of the most tragic figures of the war: General Nie Shicheng, commander of one of China's modern armies."
+},
+{
+"i": 269,
+"ch": 6,
+"par": 110,
+"w0": 4589,
+"start": 1805.242,
+"end": 1812.922,
+"text": "Earlier, Nie had obeyed orders to stop Boxers from wrecking the railways—and the Boxers branded him a traitor and attacked his family."
+},
+{
+"i": 270,
+"ch": 6,
+"par": 110,
+"w0": 4612,
+"start": 1813.262,
+"end": 1817.502,
+"text": "When the war came, Nie fought the allies anyway, hard and well."
+},
+{
+"i": 271,
+"ch": 6,
+"par": 110,
+"w0": 4624,
+"start": 1818.076,
+"end": 1822.586,
+"text": "On July 9, outside Tianjin, he was killed by allied fire."
+},
+{
+"i": 272,
+"ch": 6,
+"par": 110,
+"w0": 4635,
+"start": 1823.066,
+"end": 1832.026,
+"text": "Five days later, the allies stormed the walled city, Japanese troops blowing open its South Gate, and Tianjin fell into chaos and looting."
+},
+{
+"i": 273,
+"ch": 6,
+"par": 111,
+"w0": 4658,
+"start": 1833.062,
+"end": 1848.502,
+"text": "Three weeks later, on August 4, 1900, a relief force of roughly twenty thousand men—Japanese and Russian troops in the largest numbers, alongside British, Indian, American, and French contingents—marched out of Tianjin for the eighty-mile push to Beijing."
+},
+{
+"i": 274,
+"ch": 6,
+"par": 112,
+"w0": 4698,
+"start": 1849.012,
+"end": 1850.732,
+"text": "It was a march through a furnace."
+},
+{
+"i": 275,
+"ch": 6,
+"par": 113,
+"w0": 4705,
+"start": 1851.692,
+"end": 1855.532,
+"text": "August on the North China Plain brought suffocating heat and humidity."
+},
+{
+"i": 276,
+"ch": 6,
+"par": 113,
+"w0": 4716,
+"start": 1856.146,
+"end": 1862.306,
+"text": "Stalks of sorghum, taller than a man, smothered every breeze along the road and hid snipers."
+},
+{
+"i": 277,
+"ch": 6,
+"par": 113,
+"w0": 4732,
+"start": 1862.946,
+"end": 1866.386,
+"text": "Men collapsed by the hundreds from heatstroke and exhaustion."
+},
+{
+"i": 278,
+"ch": 6,
+"par": 114,
+"w0": 4741,
+"start": 1867.013,
+"end": 1871.054,
+"text": "And along the line of march, any illusion of chivalry died in the dust."
+},
+{
+"i": 279,
+"ch": 6,
+"par": 114,
+"w0": 4755,
+"start": 1871.692,
+"end": 1877.492,
+"text": "Weeks earlier, London newspapers had falsely reported that everyone in the legations had been massacred."
+},
+{
+"i": 280,
+"ch": 6,
+"par": 114,
+"w0": 4770,
+"start": 1877.982,
+"end": 1882.462,
+"text": "Now, allied troops swept through towns like Tongzhou with terrible brutality."
+},
+{
+"i": 281,
+"ch": 6,
+"par": 114,
+"w0": 4781,
+"start": 1883.101,
+"end": 1888.974,
+"text": "Civilians were killed, homes burned, women assaulted, and bodies drifted down the river."
+},
+{
+"i": 282,
+"ch": 6,
+"par": 115,
+"w0": 4794,
+"start": 1889.584,
+"end": 1895.624,
+"text": "Even as they fought Qing armies at Beicang and Yangcun, the allied generals were racing each other."
+},
+{
+"i": 283,
+"ch": 6,
+"par": 115,
+"w0": 4811,
+"start": 1896.118,
+"end": 1900.318,
+"text": "Nobody wanted a rival empire to claim the glory of reaching Beijing first."
+},
+{
+"i": 284,
+"ch": 6,
+"par": 116,
+"w0": 4824,
+"start": 1901.164,
+"end": 1909.738,
+"text": "On the night of August 13, the Russians broke the agreed plan and moved early, pushing at Beijing's eastern Dongbian Gate before dawn."
+},
+{
+"i": 285,
+"ch": 6,
+"par": 116,
+"w0": 4847,
+"start": 1909.738,
+"end": 1913.858,
+"text": "The surprise backfired. Qing defenders on the walls pinned them down."
+},
+{
+"i": 286,
+"ch": 6,
+"par": 116,
+"w0": 4858,
+"start": 1914.178,
+"end": 1921.058,
+"text": "Hearing the gunfire on August 14, the Japanese, Americans, and British scrambled forward toward their own sectors."
+},
+{
+"i": 287,
+"ch": 6,
+"par": 117,
+"w0": 4875,
+"start": 1921.608,
+"end": 1928.248,
+"text": "Near the southeastern corner of the city, American troops of the 14th Infantry stalled beneath a sheer wall with no ladders."
+},
+{
+"i": 288,
+"ch": 6,
+"par": 117,
+"w0": 4896,
+"start": 1928.857,
+"end": 1931.137,
+"text": "Their officers needed a volunteer to climb it."
+},
+{
+"i": 289,
+"ch": 6,
+"par": 117,
+"w0": 4904,
+"start": 1931.757,
+"end": 1938.197,
+"text": "A twenty-year-old bugler named Calvin Titus stepped forward with words that earned him the Medal of Honor: I'll try, sir."
+},
+{
+"i": 290,
+"ch": 6,
+"par": 118,
+"w0": 4924,
+"start": 1938.773,
+"end": 1944.373,
+"text": "Climbing hand over hand up the rough brick, Titus reached the top, and his comrades followed."
+},
+{
+"i": 291,
+"ch": 6,
+"par": 118,
+"w0": 4940,
+"start": 1944.947,
+"end": 1951.787,
+"text": "Soon the American flag flew on the wall—yet the Americans still had streets to fight through before reaching the legations."
+},
+{
+"i": 292,
+"ch": 6,
+"par": 119,
+"w0": 4961,
+"start": 1952.715,
+"end": 1954.632,
+"text": "The British found a smarter shortcut."
+},
+{
+"i": 293,
+"ch": 6,
+"par": 120,
+"w0": 4967,
+"start": 1955.441,
+"end": 1966.001,
+"text": "From inside the Legation Quarter, defenders had smuggled out word of a weak point: the Water Gate—the barred drainage channel where the Jade Canal passed under the Tartar Wall into the quarter itself."
+},
+{
+"i": 294,
+"ch": 6,
+"par": 121,
+"w0": 5001,
+"start": 1966.511,
+"end": 1977.19,
+"text": "On the afternoon of August 14, men of the 1st Sikh Infantry and the 7th Rajputs, with General Sir Alfred Gaselee close behind, reached the dark arch of the Water Gate."
+},
+{
+"i": 295,
+"ch": 6,
+"par": 121,
+"w0": 5032,
+"start": 1977.705,
+"end": 1979.145,
+"text": "The bars were forced open."
+},
+{
+"i": 296,
+"ch": 6,
+"par": 121,
+"w0": 5037,
+"start": 1979.755,
+"end": 1989.035,
+"text": "Wading through mud and sewage, Sikh and Rajput soldiers emerged onto the lawn of the British Legation—the very first rescuers to break the fifty-five-day siege."
+},
+{
+"i": 297,
+"ch": 6,
+"par": 122,
+"w0": 5063,
+"start": 1990.003,
+"end": 1992.585,
+"text": "By some accounts, the welcome was absurd."
+},
+{
+"i": 298,
+"ch": 6,
+"par": 122,
+"w0": 5070,
+"start": 1992.921,
+"end": 1997.481,
+"text": "The defenders, who had heard the guns since dawn, had put on their cleanest clothes."
+},
+{
+"i": 299,
+"ch": 6,
+"par": 122,
+"w0": 5085,
+"start": 1998.201,
+"end": 2005.121,
+"text": "Women in summer dresses cheered and cried, and Indian soldiers caked in mud were hugged by people they had never met."
+},
+{
+"i": 300,
+"ch": 6,
+"par": 123,
+"w0": 5106,
+"start": 2005.957,
+"end": 2007.557,
+"text": "Fifty-five days were over."
+},
+{
+"i": 301,
+"ch": 6,
+"par": 124,
+"w0": 5110,
+"start": 2008.377,
+"end": 2019.337,
+"text": "Yet two miles away, inside the ruins of Beitang, Bishop Favier and his starving flock could hear the distant guns, wondering if the allies even knew they were alive."
+},
+{
+"i": 302,
+"ch": 6,
+"par": 124,
+"w0": 5139,
+"start": 2019.621,
+"end": 2027.9,
+"text": "It took two more days—until the morning of August 16—before Japanese and French troops broke through and opened the gates of Beitang."
+},
+{
+"i": 303,
+"ch": 6,
+"par": 125,
+"w0": 5163,
+"start": 2028.626,
+"end": 2034.328,
+"text": "The rescuers found gaunt, hollow-eyed families among bomb-cratered walls and fresh graves."
+},
+{
+"i": 304,
+"ch": 6,
+"par": 126,
+"w0": 5175,
+"start": 2035.197,
+"end": 2038.756,
+"text": "The siege was broken. Now Beijing would pay."
+},
+{
+"i": 305,
+"ch": 7,
+"par": 127,
+"w0": 5183,
+"start": 2039.497,
+"end": 2048.017,
+"text": "Before sunrise on August 15, 1900—less than a day after the relief force reached the legations—the court quietly slipped away."
+},
+{
+"i": 306,
+"ch": 7,
+"par": 128,
+"w0": 5205,
+"start": 2048.567,
+"end": 2051.687,
+"text": "Cixi was not going to stay and face foreign generals."
+},
+{
+"i": 307,
+"ch": 7,
+"par": 128,
+"w0": 5215,
+"start": 2052.306,
+"end": 2063.705,
+"text": "By later accounts, she traded imperial silk for a plain blue cotton jacket, and with the Guangxu Emperor, a handful of princes, and an escort of troops, she left Beijing in ordinary carts."
+},
+{
+"i": 308,
+"ch": 7,
+"par": 128,
+"w0": 5248,
+"start": 2064.366,
+"end": 2067.565,
+"text": "The court called it, politely, a western tour of inspection."
+},
+{
+"i": 309,
+"ch": 7,
+"par": 128,
+"w0": 5258,
+"start": 2067.826,
+"end": 2076.425,
+"text": "In reality, it was a hard, dusty flight hundreds of miles inland to the ancient city of Xi'an, where the court would stay for more than a year."
+},
+{
+"i": 310,
+"ch": 7,
+"par": 129,
+"w0": 5286,
+"start": 2077.212,
+"end": 2085.971,
+"text": "Behind them, they left a defenseless city of perhaps a million people—and what happened next stripped away the Eight-Nation Alliance's moral pretenses."
+},
+{
+"i": 311,
+"ch": 7,
+"par": 130,
+"w0": 5309,
+"start": 2086.962,
+"end": 2089.961,
+"text": "The allies divided Beijing into occupation zones."
+},
+{
+"i": 312,
+"ch": 7,
+"par": 130,
+"w0": 5316,
+"start": 2090.656,
+"end": 2093.536,
+"text": "What followed was not just looting in the heat of battle."
+},
+{
+"i": 313,
+"ch": 7,
+"par": 130,
+"w0": 5327,
+"start": 2093.926,
+"end": 2096.446,
+"text": "It was organized, months-long plunder."
+},
+{
+"i": 314,
+"ch": 7,
+"par": 131,
+"w0": 5332,
+"start": 2097.262,
+"end": 2103.342,
+"text": "Soldiers broke into princes' mansions, imperial storehouses, pawnshops, and ordinary homes."
+},
+{
+"i": 315,
+"ch": 7,
+"par": 131,
+"w0": 5343,
+"start": 2103.966,
+"end": 2110.966,
+"text": "Silks, jades, furs, porcelain, bronze Buddhas, and silver vanished into army packs."
+},
+{
+"i": 316,
+"ch": 7,
+"par": 131,
+"w0": 5355,
+"start": 2111.616,
+"end": 2121.735,
+"text": "At the British Legation, looting became a regulated business: plunder was handed over to a prize committee, sold at auction, and the proceeds shared out among the officers and men."
+},
+{
+"i": 317,
+"ch": 7,
+"par": 131,
+"w0": 5385,
+"start": 2122.176,
+"end": 2132.496,
+"text": "Even some missionaries joined in, seizing property and collecting heavy fines from villages to compensate their converts—a scandal that Mark Twain savaged in print back in America."
+},
+{
+"i": 318,
+"ch": 7,
+"par": 132,
+"w0": 5413,
+"start": 2133.362,
+"end": 2141.042,
+"text": "French and German troops took bronze astronomical instruments from the old Beijing Observatory—some of them more than two centuries old."
+},
+{
+"i": 319,
+"ch": 7,
+"par": 132,
+"w0": 5434,
+"start": 2141.626,
+"end": 2143.626,
+"text": "The Germans shipped theirs to Potsdam."
+},
+{
+"i": 320,
+"ch": 7,
+"par": 133,
+"w0": 5440,
+"start": 2144.462,
+"end": 2151.502,
+"text": "Weeks later, the German Field Marshal Alfred von Waldersee arrived as allied commander—after the fighting was over."
+},
+{
+"i": 321,
+"ch": 7,
+"par": 133,
+"w0": 5458,
+"start": 2151.916,
+"end": 2161.395,
+"text": "Kaiser Wilhelm had already sent his troops off with the notorious Hun speech, telling them to give no quarter, so that no Chinese would ever again dare look askance at a German."
+},
+{
+"i": 322,
+"ch": 7,
+"par": 133,
+"w0": 5490,
+"start": 2162.106,
+"end": 2167.026,
+"text": "Under Waldersee, dozens of punitive expeditions marched into the towns of Zhili."
+},
+{
+"i": 323,
+"ch": 7,
+"par": 133,
+"w0": 5502,
+"start": 2167.775,
+"end": 2173.775,
+"text": "Villages suspected of sheltering Boxers were fined and burned, and many of their people were executed."
+},
+{
+"i": 324,
+"ch": 7,
+"par": 134,
+"w0": 5518,
+"start": 2174.325,
+"end": 2182.684,
+"text": "Far to the northeast, Russia used the chaos to pour well over a hundred thousand troops into Manchuria—the Qing dynasty's ancestral homeland."
+},
+{
+"i": 325,
+"ch": 7,
+"par": 134,
+"w0": 5541,
+"start": 2183.324,
+"end": 2190.964,
+"text": "Across the Amur River, in the Russian town of Blagoveshchensk, thousands of Chinese residents were driven into the river and drowned."
+},
+{
+"i": 326,
+"ch": 7,
+"par": 134,
+"w0": 5562,
+"start": 2191.714,
+"end": 2196.754,
+"text": "Russia's grip on Manchuria helped set the stage for the Russo-Japanese War four years later."
+},
+{
+"i": 327,
+"ch": 7,
+"par": 135,
+"w0": 5577,
+"start": 2197.291,
+"end": 2200.483,
+"text": "By the end of 1900, the Boxer movement was dead."
+},
+{
+"i": 328,
+"ch": 7,
+"par": 135,
+"w0": 5587,
+"start": 2201.105,
+"end": 2205.615,
+"text": "Its young fighters were scattered, executed, or back in dry fields."
+},
+{
+"i": 329,
+"ch": 7,
+"par": 135,
+"w0": 5598,
+"start": 2206.215,
+"end": 2208.575,
+"text": "The capital was occupied by foreign flags."
+},
+{
+"i": 330,
+"ch": 7,
+"par": 135,
+"w0": 5605,
+"start": 2209.255,
+"end": 2211.495,
+"text": "The court sat humiliated in Xi'an."
+},
+{
+"i": 331,
+"ch": 7,
+"par": 135,
+"w0": 5611,
+"start": 2211.775,
+"end": 2215.534,
+"text": "And in Beijing, the diplomats of eleven nations were drawing up the bill."
+},
+{
+"i": 332,
+"ch": 8,
+"par": 136,
+"w0": 5624,
+"start": 2216.131,
+"end": 2226.29,
+"text": "On September 7, 1901, the old statesman Li Hongzhang—who would die two months later—signed the Boxer Protocol with the representatives of eleven foreign nations."
+},
+{
+"i": 333,
+"ch": 8,
+"par": 137,
+"w0": 5650,
+"start": 2227.201,
+"end": 2229.76,
+"text": "Its clauses cut deep into Qing sovereignty."
+},
+{
+"i": 334,
+"ch": 8,
+"par": 137,
+"w0": 5657,
+"start": 2230.445,
+"end": 2232.685,
+"text": "The Dagu Forts were to be razed."
+},
+{
+"i": 335,
+"ch": 8,
+"par": 137,
+"w0": 5664,
+"start": 2232.965,
+"end": 2238.264,
+"text": "Foreign troops won the right to guard the Legation Quarter and posts along the railway to the sea."
+},
+{
+"i": 336,
+"ch": 8,
+"par": 137,
+"w0": 5682,
+"start": 2238.264,
+"end": 2245.371,
+"text": "Pro-Boxer officials were sentenced to death, ordered to kill themselves, or banished—Yuxian among the executed."
+},
+{
+"i": 337,
+"ch": 8,
+"par": 137,
+"w0": 5698,
+"start": 2245.936,
+"end": 2255.292,
+"text": "Even the civil service examinations were suspended for five years in forty-five towns where foreigners had been attacked, punishing the educated local elite."
+},
+{
+"i": 338,
+"ch": 8,
+"par": 138,
+"w0": 5721,
+"start": 2255.292,
+"end": 2257.851,
+"text": "And then came Article Six: the indemnity."
+},
+{
+"i": 339,
+"ch": 8,
+"par": 139,
+"w0": 5728,
+"start": 2258.512,
+"end": 2261.992,
+"text": "The powers demanded four hundred and fifty million taels of silver."
+},
+{
+"i": 340,
+"ch": 8,
+"par": 140,
+"w0": 5739,
+"start": 2262.812,
+"end": 2264.492,
+"text": "Look closely at that number."
+},
+{
+"i": 341,
+"ch": 8,
+"par": 140,
+"w0": 5744,
+"start": 2265.036,
+"end": 2269.796,
+"text": "China's population was then estimated at around four hundred and fifty million people."
+},
+{
+"i": 342,
+"ch": 8,
+"par": 140,
+"w0": 5757,
+"start": 2270.286,
+"end": 2275.726,
+"text": "The fine came to about one tael of silver for every man, woman, and child in the empire."
+},
+{
+"i": 343,
+"ch": 8,
+"par": 141,
+"w0": 5775,
+"start": 2276.262,
+"end": 2278.942,
+"text": "China did not have that silver sitting in a vault."
+},
+{
+"i": 344,
+"ch": 8,
+"par": 141,
+"w0": 5785,
+"start": 2279.556,
+"end": 2282.396,
+"text": "It was several times the government's yearly revenue."
+},
+{
+"i": 345,
+"ch": 8,
+"par": 141,
+"w0": 5793,
+"start": 2282.986,
+"end": 2290.865,
+"text": "So the payments were spread over thirty-nine years, to 1940, at four percent interest, secured on China's customs and salt revenues."
+},
+{
+"i": 346,
+"ch": 8,
+"par": 142,
+"w0": 5814,
+"start": 2291.752,
+"end": 2299.791,
+"text": "With the interest added, the total bill came to more than nine hundred and eighty-two million taels—roughly thirty-seven thousand tonnes of silver."
+},
+{
+"i": 347,
+"ch": 8,
+"par": 143,
+"w0": 5837,
+"start": 2300.341,
+"end": 2306.541,
+"text": "To keep paying, the Qing raised taxes across the provinces—including the very provinces that had refused to fight."
+},
+{
+"i": 348,
+"ch": 8,
+"par": 143,
+"w0": 5856,
+"start": 2307.15,
+"end": 2312.91,
+"text": "The burden squeezed the dynasty's last reforms and drained whatever legitimacy it had left."
+},
+{
+"i": 349,
+"ch": 8,
+"par": 143,
+"w0": 5870,
+"start": 2313.53,
+"end": 2322.48,
+"text": "Ten years and one month after the Protocol was signed, the Wuchang Uprising broke out—and within months the Qing dynasty, after 268 years, was gone."
+},
+{
+"i": 350,
+"ch": 8,
+"par": 144,
+"w0": 5896,
+"start": 2323.049,
+"end": 2329.729,
+"text": "And yet, buried inside that brutal ledger was a quiet accounting problem that changed the twentieth century."
+},
+{
+"i": 351,
+"ch": 8,
+"par": 145,
+"w0": 5913,
+"start": 2330.479,
+"end": 2332.799,
+"text": "Each of the powers had submitted its own bill."
+},
+{
+"i": 352,
+"ch": 8,
+"par": 145,
+"w0": 5922,
+"start": 2333.423,
+"end": 2336.663,
+"text": "Russia took the biggest share—nearly 29 percent."
+},
+{
+"i": 353,
+"ch": 8,
+"par": 145,
+"w0": 5930,
+"start": 2337.323,
+"end": 2340.723,
+"text": "Germany took about 20. France nearly 16."
+},
+{
+"i": 354,
+"ch": 8,
+"par": 145,
+"w0": 5937,
+"start": 2340.993,
+"end": 2347.433,
+"text": "Britain about 11. The United States claimed just over 7 percent—some twenty-four million American dollars."
+},
+{
+"i": 355,
+"ch": 8,
+"par": 146,
+"w0": 5953,
+"start": 2348.289,
+"end": 2354.209,
+"text": "There was only one problem: the American claim turned out to be far larger than America's real costs and losses."
+},
+{
+"i": 356,
+"ch": 8,
+"par": 146,
+"w0": 5973,
+"start": 2354.873,
+"end": 2360.313,
+"text": "Once the genuine claims were counted, Washington was holding roughly eleven million dollars more than it needed."
+},
+{
+"i": 357,
+"ch": 8,
+"par": 147,
+"w0": 5990,
+"start": 2361.229,
+"end": 2363.788,
+"text": "Enter two lobbyists from opposite sides of the Pacific."
+},
+{
+"i": 358,
+"ch": 8,
+"par": 147,
+"w0": 5999,
+"start": 2364.193,
+"end": 2372.472,
+"text": "In Washington, the Chinese minister Liang Cheng pressed Secretary of State John Hay, and later Elihu Root, to return the excess."
+},
+{
+"i": 359,
+"ch": 8,
+"par": 147,
+"w0": 6020,
+"start": 2373.213,
+"end": 2381.172,
+"text": "At the same time, Edmund James, the president of the University of Illinois, sent President Theodore Roosevelt a remarkably blunt memorandum."
+},
+{
+"i": 360,
+"ch": 8,
+"par": 148,
+"w0": 6041,
+"start": 2382.029,
+"end": 2384.028,
+"text": "James wasn't speaking from charity alone."
+},
+{
+"i": 361,
+"ch": 8,
+"par": 148,
+"w0": 6047,
+"start": 2384.643,
+"end": 2386.163,
+"text": "He was thinking about influence."
+},
+{
+"i": 362,
+"ch": 8,
+"par": 148,
+"w0": 6052,
+"start": 2386.593,
+"end": 2399.833,
+"text": "The nation which succeeds in educating the young Chinese of the present generation, he wrote, will be the nation which for a given expenditure of effort will reap the largest possible returns in moral, intellectual, and commercial influence."
+},
+{
+"i": 363,
+"ch": 8,
+"par": 149,
+"w0": 6090,
+"start": 2400.549,
+"end": 2404.449,
+"text": "In May 1908, Congress authorized the remission."
+},
+{
+"i": 364,
+"ch": 8,
+"par": 149,
+"w0": 6097,
+"start": 2404.713,
+"end": 2409.713,
+"text": "And on December 28, 1908, Roosevelt signed the order that put it into effect."
+},
+{
+"i": 365,
+"ch": 8,
+"par": 149,
+"w0": 6111,
+"start": 2410.355,
+"end": 2420.195,
+"text": "The United States cut its claim to about thirteen point seven million dollars and returned the rest—about ten point eight million dollars at first, with a second remission following in 1924."
+},
+{
+"i": 366,
+"ch": 8,
+"par": 150,
+"w0": 6143,
+"start": 2421.301,
+"end": 2429.9,
+"text": "The two governments agreed that the money would fund scholarships to send Chinese students to American universities—and a preparatory school in Beijing to train them first."
+},
+{
+"i": 367,
+"ch": 8,
+"par": 151,
+"w0": 6170,
+"start": 2430.45,
+"end": 2432.93,
+"text": "The first scholars didn't wait for the school to be built."
+},
+{
+"i": 368,
+"ch": 8,
+"par": 151,
+"w0": 6181,
+"start": 2433.309,
+"end": 2439.489,
+"text": "In 1909, forty-seven students chosen by national examination sailed for America."
+},
+{
+"i": 369,
+"ch": 8,
+"par": 151,
+"w0": 6192,
+"start": 2440.069,
+"end": 2442.029,
+"text": "Seventy more followed in 1910."
+},
+{
+"i": 370,
+"ch": 8,
+"par": 151,
+"w0": 6197,
+"start": 2442.429,
+"end": 2448.949,
+"text": "By April 1910, there were enough Chinese students at the Massachusetts Institute of Technology to found a Chinese Students' Club."
+},
+{
+"i": 371,
+"ch": 8,
+"par": 152,
+"w0": 6217,
+"start": 2449.815,
+"end": 2469.335,
+"text": "Among those early indemnity scholars were names that would reshape modern China: Hu Shih, a leader of the movement to write Chinese in everyday language; Zhao Yuanren, the pioneering linguist; Zhu Kezhen, the founder of modern Chinese meteorology; and Mei Yiqi, the engineer who would lead Tsinghua through war."
+},
+{
+"i": 372,
+"ch": 8,
+"par": 153,
+"w0": 6266,
+"start": 2470.095,
+"end": 2487.095,
+"text": "And back in Beijing, in the spring of 1911, the preparatory school itself opened its doors in an old imperial garden called Qinghua Yuan—a garden the court had confiscated after the war, because Prince Duan, the Boxers' great patron at court, had reportedly used it to meet with them."
+},
+{
+"i": 373,
+"ch": 8,
+"par": 154,
+"w0": 6316,
+"start": 2487.865,
+"end": 2490.745,
+"text": "Pause for a second and take in the arc of that irony."
+},
+{
+"i": 374,
+"ch": 8,
+"par": 155,
+"w0": 6328,
+"start": 2491.337,
+"end": 2500.205,
+"text": "In 1900, desperate young men from Shandong tore up railway tracks because they believed foreign things had angered the sky and stolen their rain."
+},
+{
+"i": 375,
+"ch": 8,
+"par": 155,
+"w0": 6352,
+"start": 2500.952,
+"end": 2508.213,
+"text": "Then eight armies marched into Beijing and punished China with an indemnity meant to keep it on its knees for forty years."
+},
+{
+"i": 376,
+"ch": 8,
+"par": 156,
+"w0": 6374,
+"start": 2509.137,
+"end": 2513.701,
+"text": "Yet out of that humiliation, China did not reject the modern world."
+},
+{
+"i": 377,
+"ch": 8,
+"par": 156,
+"w0": 6386,
+"start": 2514.144,
+"end": 2515.144,
+"text": "It absorbed it."
+},
+{
+"i": 378,
+"ch": 8,
+"par": 156,
+"w0": 6389,
+"start": 2515.537,
+"end": 2527.276,
+"text": "Part of the silver taken from a dying dynasty ended up paying for the laboratories, engineers, and classrooms that helped build a new nation—and turned a confiscated garden into Tsinghua University."
+},
+{
+"i": 379,
+"ch": 8,
+"par": 157,
+"w0": 6421,
+"start": 2528.078,
+"end": 2530.643,
+"text": "History rarely moves in straight lines."
+},
+{
+"i": 380,
+"ch": 8,
+"par": 157,
+"w0": 6427,
+"start": 2531.271,
+"end": 2537.575,
+"text": "Sometimes the fire meant to burn a civilization down becomes the kiln that hardens what rises next."
+}
+]

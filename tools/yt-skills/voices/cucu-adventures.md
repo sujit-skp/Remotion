@@ -1,8 +1,8 @@
 # Voice — Cucu Adventures (`CucuAdventures/`)
 
-Kids' story films (made for kids), mostly English, ages 3–10, ~10–23 minutes, bright 2D vector
-art, a narrator plus one Azure voice per character (`cast.json`). Also Hindi mythology stories for
-the same young audience.
+Kids' story films (made for kids), English, ages 3–10. Since 2026-12-20: ONE long 40–45 min BEDTIME story per video
+(calm chapters, ends asleep), one narrator (Andrew HD); older films were ~5–23 min, bright 2D vector
+art, a narrator plus one Azure voice per character (`cast.json`). No Hindi here (DevKathaHQ only).
 
 ## Who I am talking to
 A 5-year-old watching with a parent nearby. The parent decides whether the next video plays, so
@@ -25,3 +25,5 @@ asking kids to comment (made-for-kids videos have comments off).
 
 ## Format
 Cold-open hook (≤ 15 s), the story, the moral said simply once near the end, a cheerful goodbye.
+Bedtime films (2026-12-20 on): same cold open, then the story calms chapter by chapter and ends with the
+characters falling asleep and a soft goodnight instead of a cheerful goodbye.

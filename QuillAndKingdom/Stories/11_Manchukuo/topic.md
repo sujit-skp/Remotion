@@ -13,3 +13,15 @@ Taken — don't use: "Manchukuo: The Puppet Empire", "Japan Built a Fake Country
 
 **Verify**: League of Nations Lytton Report dates; Puyi titles and dates; settler numbers; Unit 731 figures from
 academic sources only.
+
+
+do deep analysis and find a way to have unique representation of above topic to avoid youtube inauthentic content and repititve content
+and
+Based on your findings, recreate a stronger, more engaging version with:
+A powerful opening hook that instantly grabs attention.
+Better storytelling, pacing, and audience retention.
+Strong curiosity gaps and smooth transitions.
+More engaging visuals and narration.
+No unnecessary filler or repetitive content.
+
+Keep everything relevant, impactful, and to the point. The goal is to outperform the original video in engagement, retention, and overall viewer experience while maintaining originality. Make sure story runs 40-45 minutes only 40 45 minutes - 6,000–6,700 spoken words.

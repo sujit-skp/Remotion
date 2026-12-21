@@ -1,0 +1,477 @@
+# SEG 0
+
+[quiet intensity] Right now, without moving from where you are sitting, your brain is going to lie to you.
+
+[quiet intensity] Not in a dramatic, movie-plot way.
+[quiet intensity] In a quiet, confident, completely convincing way, so convincing that even after I show you the proof, part of you is going to swear you saw or remembered something that never actually happened.
+
+# SEG 1
+
+[calm wonder] Over the next twenty minutes, we are going to run five real, peer-reviewed psychology and neuroscience laboratory tests directly on your brain.
+[calm wonder] No medical claims, no personality horoscopes, no trick riddles.
+[calm wonder] Every single one of these five tests comes from a real university lab, has been repeated in labs around the world, and exposes a specific hidden shortcut wired into the human skull.
+
+# SEG 2
+
+[wry humor] Keep track of your score as we go.
+[wry humor] You start with zero out of five.
+[wry humor] Plenty of people who think they are sharp, logical, and observant score a one or a two.
+[wry humor] If you actually pass four or five out of five on your first try without pausing, you are genuinely beating some of the strongest cognitive illusions ever documented in psychology.
+
+[wry humor] Let us bring in Ethan to take the tests alongside you.
+[wry humor] Ethan is feeling very confident today.
+[wry humor] Inside his head, his pink brain is polishing a little trophy labeled "Definitely Above Average."
+[wry humor] Let us see how long that trophy survives.
+
+[confident] Test Number One: The Conflict Trap.
+
+# SEG 3
+
+[calm wonder] This test was first published in nineteen thirty-five by psychologist John Ridley Stroop in the Journal of Experimental Psychology, and nearly a century later, neuroscientists still use it inside brain scanners to watch the human frontal lobe struggle in real time.
+
+[tense curiosity] Here is how it works.
+[tense curiosity] Imagine a list of color words appearing in front of you, words like red, blue, green, and yellow.
+[tense curiosity] Your job is extraordinarily simple.
+[tense curiosity] Do not read the word.
+[tense curiosity] Just say out loud the color of the ink the word is printed in, as fast as you can.
+
+# SEG 4
+
+[wry humor] Easy, right?
+[wry humor] If the word red is printed in red ink, your brain says "red" in a fraction of a second.
+
+[tense curiosity] Now, switch it.
+[tense curiosity] Imagine the word blue printed in bright red ink.
+[tense curiosity] The word green printed in yellow ink.
+[tense curiosity] The word red printed in blue ink.
+[tense curiosity] The word yellow printed in green ink.
+
+[tense curiosity] Try it right now in your head.
+[tense curiosity] Picture the word blue written in red letters, what color is the ink?
+[tense curiosity] Red.
+[tense curiosity] Picture the word yellow written in green letters, what color is the ink?
+[tense curiosity] Green.
+[tense curiosity] Picture the word red written in blue letters, what color is the ink?
+[tense curiosity] Blue.
+
+# SEG 5
+
+[calm wonder] Even just imagining it, and especially if you try it at full speed, you feel a tiny, unmistakable stutter in your brain.
+[calm wonder] A microsecond of friction.
+[calm wonder] Ethan tries to breeze through it and immediately blurts out "Blue, no, red!
+[calm wonder] Yellow, wait, green!"
+
+[thoughtful reflection] Why does a grown adult who knows their colors stumble over something a four-year-old who cannot read yet can do effortlessly?
+
+[dramatic] Because of a phenomenon called automaticity.
+
+[calm wonder] Reading is not something you choose to do anymore.
+[calm wonder] Once your brain spent years practicing literacy, it moved word-recognition into a fast, automatic highway.
+[calm wonder] Naming a color, on the other hand, requires deliberate, conscious attention.
+
+# SEG 6
+
+[calm wonder] When the word blue appears in red ink, two neural signals race toward your mouth at the exact same time.
+[calm wonder] The automatic reading highway screams "blue!" milliseconds before your conscious attention system can finish shouting "red!"
+
+[calm wonder] Inside your skull, a specific region called the anterior cingulate cortex, your brain's conflict detector, lights up like a fire alarm.
+[calm wonder] It has to slam the brakes on your automatic reading impulse so your prefrontal cortex can step in and force the right word out.
+[calm wonder] That tiny pause you felt is the exact millisecond it takes your conscious mind to wrestle control away from your autopilot.
+
+# SEG 7
+
+[calm wonder] Now, be honest: if you hesitated, stumbled, or heard the wrong word pop into your head first, you just experienced the Stroop interference effect.
+[calm wonder] Give yourself a point only if you felt zero friction, which almost nobody does.
+[calm wonder] Most of us are sitting at zero out of one, and we have only just warmed up.
+
+[confident] Let us move immediately to Test Number Two: The Nine-Out-Of-Ten Failure.
+
+# SEG 8
+
+[calm wonder] This is one of the most humbling logic puzzles ever invented.
+[calm wonder] It was created in nineteen sixty-six by cognitive psychologist Peter Wason, and it is called the Wason Selection Task.
+[calm wonder] Even bright university students fall for it: in study after study, roughly ninety percent of people get it wrong on their first try.
+
+[tense curiosity] Listen carefully.
+[tense curiosity] Picture four cards lying flat on a table in front of you.
+
+[tense curiosity] Every card has a letter on one side and a number on the other side.
+
+[tense curiosity] Right now, looking at the top faces of the four cards, you see:
+
+[tense curiosity] Card one: the letter E.
+
+[tense curiosity] Card two: the letter K.
+
+[tense curiosity] Card three: the number 4.
+
+# SEG 9
+
+[tense curiosity] Card four: the number 7.
+
+[tense curiosity] So your four cards are: E, K, 4, and 7.
+
+[tense curiosity] Now, here is the rule I want you to test:
+
+[calm wonder] "If a card has a vowel on one side, then it must have an even number on the other side."
+
+[tense curiosity] Here is your question.
+[tense curiosity] Which two cards, and only two cards, must you flip over to prove with one hundred percent certainty whether that rule is being broken?
+
+[tense curiosity] Take five full seconds.
+[tense curiosity] Look at the four cards in your mind: E, K, 4, 7.
+
+[tense curiosity] Rule: If there is a vowel on one side, there must be an even number on the other.
+
+# SEG 10
+
+[tense curiosity] Which two cards do you flip?
+
+[tense curiosity] Lock in your answer right now.
+
+# SEG 11 gap=3.0
+
+[wry humor] Ethan slams his hand on the table.
+[wry humor] "Easy!
+[wry humor] I flip E to make sure there's an even number on the back, and I flip 4 to make sure there's a vowel on the back!"
+
+[dramatic] If you picked E and 4, just like Ethan, and just like the most popular answer in Peter Wason's studies, you just failed Test Number Two.
+
+[calm wonder] Here is why.
+
+[calm wonder] Flipping E is correct.
+[calm wonder] E is a vowel.
+[calm wonder] If you flip it over and find an odd number like 3, the rule is broken.
+[calm wonder] So you must flip E.
+
+# SEG 12
+
+[calm wonder] Now look at the 4.
+[calm wonder] Why is flipping 4 completely useless?
+[calm wonder] Read the rule again carefully: "If a card has a vowel on one side, then it has an even number on the other."
+[calm wonder] Notice what the rule does not say.
+[calm wonder] It does not say that only vowels can have even numbers.
+[calm wonder] If you flip the 4 over and find a consonant like B, the rule is not broken.
+[calm wonder] If you find a vowel like A, the rule is not broken.
+[calm wonder] Either way, flipping the 4 tells you nothing.
+
+[calm wonder] The second card you actually needed to flip is the 7.
+
+# SEG 13
+
+[calm wonder] Why?
+[calm wonder] Because 7 is an odd number.
+[calm wonder] If you flip the 7 over and find a vowel, like A or U, then you have a card with a vowel on one side and an odd number on the other.
+[calm wonder] The rule is shattered.
+
+[dramatic] The correct answer is E and 7.
+
+[thoughtful reflection] Now pause and ask yourself why so many smart, educated humans pick E and 4.
+
+[dramatic] Because your brain is not wired to search for truth.
+[dramatic] It is wired for confirmation bias.
+
+# SEG 14
+
+[calm wonder] When your brain hears "vowel" and "even number," it automatically looks for cards that match those words, E and 4, trying to confirm the rule.
+[calm wonder] It almost never instinctively looks for the card that could disprove the rule, which is the 7.
+
+[calm wonder] In everyday life, this exact glitch explains why you can scroll through ten pieces of evidence that prove you wrong and barely notice them, while locking onto the one headline that confirms what you already believed.
+[calm wonder] Your brain does not want to flip the 7.
+[calm wonder] It wants to flip the 4 and feel right.
+
+# SEG 15
+
+[calm wonder] If you got E and 7 on the first try without guessing, give yourself a massive point.
+[calm wonder] You just beat nine out of ten people.
+
+[wry humor] Now, shake it off, because Test Number Three is where your brain's confidence really starts to crack.
+
+[confident] Test Number Three: The Quick-Math Trap.
+
+[calm wonder] In two thousand and five, MIT researcher Shane Frederick published a famous paper in the Journal of Economic Perspectives introducing the Cognitive Reflection Test, a three-question test designed to measure whether you actually check your brain's first instinct, or whether you blindly trust it.
+
+# SEG 16
+
+[tense curiosity] We are going to run the most famous question from that test right now.
+[tense curiosity] Do not use a calculator.
+[tense curiosity] Do not write anything down.
+[tense curiosity] Just listen and notice the very first number that jumps into your head.
+
+[tense curiosity] Here is the problem:
+
+[tense curiosity] A baseball bat and a ball cost one dollar and ten cents in total.
+
+[tense curiosity] The bat costs one dollar more than the ball.
+
+[tense curiosity] How much does the ball cost?
+
+[tense curiosity] Take three seconds.
+[tense curiosity] Lock in your answer.
+
+# SEG 17 gap=3.0
+
+[calm wonder] If the number ten cents immediately screamed into your head, you are in very good company.
+[calm wonder] When Shane Frederick gave this exact question to students at Harvard, Princeton, and MIT, over fifty percent of them wrote down ten cents.
+[calm wonder] At less selective universities, the failure rate climbed past eighty percent.
+
+[dramatic] And ten cents is completely wrong.
+
+[calm wonder] Do the math slowly.
+[calm wonder] If the ball costs ten cents, and the bat costs one dollar more than the ball, then the bat must cost one dollar and ten cents.
+[calm wonder] Add them together, one dollar and ten cents plus ten cents, and the total is one dollar and twenty cents.
+[calm wonder] Too high.
+
+# SEG 18
+
+[dramatic] The correct answer is five cents.
+
+[calm wonder] If the ball costs five cents, and the bat costs one dollar more than the ball, the bat costs one dollar and five cents.
+[calm wonder] One dollar and five cents plus five cents equals one dollar and ten cents.
+
+[thoughtful reflection] Now, why did half of Harvard and MIT get basic elementary-school subtraction wrong?
+
+[calm wonder] Nobel Prize-winning psychologist Daniel Kahneman explained this through what he called System One and System Two.
+
+# SEG 19
+
+[calm wonder] System One is your fast, lazy, intuitive autopilot.
+[calm wonder] It hears "one dollar and ten cents" and "one dollar more," immediately chops the number cleanly into one dollar and ten cents, and hands you the answer with total confidence.
+
+[calm wonder] System Two is your slow, analytical, effortful calculator.
+[calm wonder] Checking the math takes a little mental effort.
+[calm wonder] And because System One delivered "ten cents" so fast and so smoothly, System Two, which is notoriously lazy, just shrugged and rubber-stamped it without checking.
+
+# SEG 20
+
+[wry humor] Inside Ethan's head, the pink brain is currently sweating, insisting that the wording of the question was unfair.
+[wry humor] It was not unfair.
+[wry humor] It was a mirror.
+[wry humor] Every single day, System One hands you fast, effortless, wrong conclusions about people, money, and risks, and unless you deliberately pause to wake up System Two, you sign off on them without ever noticing the error.
+
+[wry humor] Check your score.
+[wry humor] We are three tests in.
+[wry humor] How many have you actually passed so far?
+
+# SEG 21 gap=1.0
+
+[confident] Now get ready for Test Number Four: The Blind Spot You Swear You Don't Have.
+
+[calm wonder] For this one, I am not going to give you a math problem.
+[calm wonder] I am going to tell you about an experiment that almost nobody believes until they experience it themselves, and then show you how it is happening to you right this second.
+
+[calm wonder] In nineteen ninety-nine, psychologists Daniel Simons and Christopher Chabris at Harvard University filmed a short video, just over a minute long, of six people, three wearing white shirts, three wearing black shirts, walking in a circle and passing two basketballs back and forth.
+
+# SEG 22
+
+[calm wonder] They asked test subjects to do one simple thing: count the exact number of passes made by the team in the white shirts, and ignore the team in the black shirts.
+
+[calm wonder] Halfway through the video, a person wearing a full-body black gorilla suit walks right into the middle of the frame, stops in the middle, turns to face the camera, thumps their chest, and casually walks off the other side of the screen.
+[calm wonder] The gorilla is in plain sight for nine full seconds.
+
+[calm wonder] When the video ended, Simons and Chabris asked the subjects how many passes they counted.
+[calm wonder] Most got the count right.
+
+# SEG 23
+
+[calm wonder] Then they asked: "Did you notice anything unusual?"
+
+[dramatic] Roughly half of the people watching the video looked completely bewildered.
+[dramatic] They had not seen the gorilla.
+[dramatic] Even when asked directly, "Did you see a gorilla walk across the screen?" many were sure there had been no gorilla, until they watched the tape again without counting.
+
+[calm wonder] Simons and Chabris called this Inattentional Blindness.
+
+[dramatic] Here is the terrifying part about what this means for your everyday reality.
+[dramatic] You walk through the world feeling like your eyes are high-definition video cameras recording everything in front of you.
+[dramatic] They are not.
+
+# SEG 24
+
+[calm wonder] Your brain receives millions of bits of visual information every second, and it simply does not have the bandwidth to process all of it.
+[calm wonder] So it uses a ruthless spotlight of attention.
+[calm wonder] Whatever you are actively looking for gets rendered in high definition.
+[calm wonder] Everything else, even a six-foot-tall gorilla thumping its chest in the middle of the room, gets quietly deleted before it ever reaches your conscious awareness.
+
+# SEG 25
+
+[tense curiosity] Now, here is the live test for you right now.
+[tense curiosity] Without looking away from wherever you are, answer this: what color are the socks or shoes you are wearing?
+[tense curiosity] Easy, you probably know.
+[tense curiosity] Now, without glancing down or checking, what is the exact shape of the handle on the nearest door to you?
+[tense curiosity] Or what is the exact battery percentage on your phone or laptop right now?
+
+# SEG 26 gap=1.6
+
+[calm wonder] Most people have to pause and guess, even though you have looked right past that door handle a thousand times, and your eyes have swept past that battery icon dozens of times today.
+
+[dramatic] Even more shocking, in a follow-up study in twenty thirteen, researchers embedded a small image of a gorilla, forty-eight times larger than a typical lung nodule, directly inside real lung CT scans, and asked twenty-four expert radiologists to scan them for nodules.
+[dramatic] Eighty-three percent of the trained radiologists missed the gorilla completely, and eye-tracking showed that most of the ones who missed it had looked right at it.
+
+# SEG 27
+
+[dramatic] Looking is not the same as seeing.
+[dramatic] When Ethan is hyper-focused on one problem, or one worry, or one screen, his brain literally edits out massive, obvious realities happening right in front of his face.
+
+[confident] That brings us to Test Number Five, the grand finale.
+[confident] And I am warning you right now: this is the most unsettling test of all five, because it is going to plant a false memory inside your head in the next thirty seconds.
+
+# SEG 28
+
+[calm wonder] This test is called the DRM Paradigm, named after psychologist James Deese, who introduced it in nineteen fifty-nine, and Henry Roediger and Kathleen McDermott, who perfected it in a landmark nineteen ninety-five study at Washington University in Saint Louis.
+
+[tense curiosity] Do not write anything down.
+[tense curiosity] Just listen carefully to the list of fifteen words I am about to read to you.
+[tense curiosity] Try to remember as many of them as you can.
+
+[tense curiosity] Here is the list:
+
+[calm wonder] Bed.
+
+[calm wonder] Rest.
+
+[calm wonder] Awake.
+
+[calm wonder] Tired.
+
+[calm wonder] Dream.
+
+[calm wonder] Wake.
+
+[calm wonder] Snooze.
+
+[calm wonder] Blanket.
+
+[calm wonder] Doze.
+
+[calm wonder] Slumber.
+
+[calm wonder] Snore.
+
+[calm wonder] Nap.
+
+[calm wonder] Peace.
+
+[calm wonder] Yawn.
+
+[calm wonder] Drowsy.
+
+# SEG 29 gap=1.0
+
+[tense curiosity] Okay.
+[tense curiosity] Hold those words in your mind.
+[tense curiosity] Let us clear your short-term echo for five seconds: think about what you ate for breakfast yesterday, and picture the color of your front door.
+
+# SEG 30 gap=2.5
+
+[tense curiosity] Now, I am going to read you five words.
+[tense curiosity] For each word, tell me immediately, yes if it was on the list I just read you, or no if it was not.
+
+[tense curiosity] Word one: Bed.
+
+[tense curiosity] Yes or no?
+
+# SEG 31 gap=1.2
+
+[playful] Yes, "bed" was the very first word.
+
+[tense curiosity] Word two: Table.
+
+[tense curiosity] Yes or no?
+
+# SEG 32 gap=1.2
+
+[playful] No, "table" was not on the list.
+
+[tense curiosity] Word three: Blanket.
+
+[tense curiosity] Yes or no?
+
+# SEG 33 gap=1.2
+
+[playful] Yes, "blanket" was on the list.
+
+[tense curiosity] Word four: Sleep.
+
+[tense curiosity] Yes or no?
+
+# SEG 34 gap=1.2
+
+[tense curiosity] Be completely honest with yourself right now.
+[tense curiosity] Did you hear the word sleep on that list?
+
+[tense curiosity] Word five: Yawn.
+
+[tense curiosity] Yes or no?
+
+# SEG 35 gap=1.2
+
+[playful] Yes, "yawn" was near the end.
+
+[tense curiosity] Now, rewind your memory back to word four: Sleep.
+
+[dramatic] If you said yes, or even if you hesitated because you felt a strong, warm flash of familiarity telling you that you definitely heard the word "sleep", you just experienced a live, lab-induced false memory.
+
+[dramatic] I never said the word "sleep."
+[dramatic] Not once.
+
+[calm wonder] Go back and check the fifteen words: bed, rest, awake, tired, dream, wake, snooze, blanket, doze, slumber, snore, nap, peace, yawn, drowsy.
+[calm wonder] Every single word orbited around the concept of sleep, without ever speaking the word itself.
+
+# SEG 36
+
+[calm wonder] In Roediger and McDermott's nineteen ninety-five lab study, roughly forty to fifty-five percent of participants falsely recalled the missing word on a blank sheet of paper, and on recognition tests like the one you just took, false recognition rates climbed as high as seventy to eighty percent, and many people said they clearly remembered hearing it.
+
+[thoughtful reflection] Why did your brain just invent a word that was never spoken?
+
+# SEG 37
+
+[thoughtful reflection] Because human memory is not a video recorder.
+[thoughtful reflection] It is a web of associations.
+[thoughtful reflection] When you heard "bed,"
+[thoughtful reflection] "dream,"
+[thoughtful reflection] "snooze," and "snore," electrical activation spread outward across your semantic network, and all fifteen of those pathways converged directly onto the central hub node: sleep.
+
+[thoughtful reflection] That hub node fired so strongly inside your brain that when I asked you ten seconds later if you had heard it, your brain checked the strength of the signal, saw it glowing bright red, and stamped it as a real memory.
+
+[warm encouragement] Now tally up your final score out of five.
+
+[warm encouragement] Test One: The Stroop conflict stutter.
+
+# SEG 38
+
+[warm encouragement] Test Two: The Wason four-card logic trap, E and 7.
+
+[warm encouragement] Test Three: The bat-and-ball quick-math trap, five cents.
+
+[warm encouragement] Test Four: Inattentional blindness.
+
+[warm encouragement] Test Five: The DRM false memory, the word "sleep."
+
+[warm encouragement] If you scored zero, one, or two out of five, do not feel bad, you just scored right alongside Harvard and MIT students, and expert radiologists.
+[warm encouragement] Ethan scored a solid zero out of five, and his pink brain has quietly put the "Above Average" trophy back in the closet.
+
+[warm encouragement] And here is the real takeaway from all five of these experiments.
+
+# SEG 39
+
+[warm encouragement] None of these failures mean your brain is weak.
+[warm encouragement] Every single one of them is a side effect of a brain that evolved to be fast rather than accurate.
+
+[warm encouragement] Automaticity lets you read without thinking.
+[warm encouragement] Confirmation bias lets you make quick decisions without drowning in doubt.
+[warm encouragement] System One saves energy.
+[warm encouragement] Selective attention keeps you from being paralyzed by sensory overload.
+[warm encouragement] Associative memory lets you connect ideas in milliseconds.
+
+[warm encouragement] In a prehistoric forest, fast and mostly right kept you alive.
+
+[warm encouragement] In the modern world, full of complex decisions, misleading headlines, and high-stakes arguments, those exact same shortcuts will quietly steer you off a cliff if you never question them.
+
+# SEG 40
+
+[warm encouragement] So the next time you feel one hundred percent certain that you saw something clearly, or remembered a conversation word for word, or solved a problem in two seconds flat, remember the five-cent ball, remember the number seven card, and remember the word "sleep" that was never spoken.
+
+[warm encouragement] Pause for two seconds.
+[warm encouragement] Wake up System Two.
+[warm encouragement] Because the smartest thing a human brain can ever do is realize how easily it can be fooled.
