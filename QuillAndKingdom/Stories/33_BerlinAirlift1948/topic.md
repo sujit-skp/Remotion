@@ -26,3 +26,4 @@ More engaging visuals and narration.
 No unnecessary filler or repetitive content.
 
 Keep everything relevant, impactful, and to the point. The goal is to outperform the original video in engagement, retention, and overall viewer experience while maintaining originality. Make sure story runs 40-45 minutes only 40 45 minutes - 6,000–6,700 spoken words.
+output the ENTIRE final response inside ONE single raw Markdown code block
