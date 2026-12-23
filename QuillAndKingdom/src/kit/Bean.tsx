@@ -49,7 +49,16 @@ export type BeanHat =
   | "kalim" // Orthodox priest's black cylinder (kalimavkion)
   | "keffiyeh" // Arab head-cloth (hatColor) with a black agal ring
   | "kabalak" // WWI Ottoman wrapped cloth helmet (hatColor, khaki)
-  | "byzcrown"; // Byzantine closed crown: gold dome, small cross, pearl pendants
+  | "byzcrown" // Byzantine closed crown: gold dome, small cross, pearl pendants
+  // 15 Persia (2026-12-23)
+  | "achcrown" // Achaemenid crenellated crown: gold cylinder with battlements (hatColor)
+  | "tiara" // Median / Parthian soft felt cap with neck flaps (hatColor)
+  | "sascrown" // Sasanian crown: gold crenellated band, wings, a big silk globe on top (hatBand = globe colour)
+  | "taj" // Safavid Qizilbash taj: white turban wound round a tall red twelve-gored baton (hatColor)
+  | "kolah" // Qajar tall black lambskin cap (hatColor)
+  | "amameh" // cleric's flat round turban (hatColor: black for a sayyid, white otherwise)
+  | "crested" // Greek / Roman bronze helmet (hatColor) with a crest (hatBand)
+  | "chador"; // woman's long black chador over the head (hatColor)
 
 export type BeanHair = "queue" | "long" | "bun" | "western" | "curly" | "bob" | "parted" | "none";
 export type BeanOutfit =
@@ -750,6 +759,86 @@ const Hat: React.FC<{ hat: BeanHat; c?: string; band?: string; star?: string }> 
           {/* side tassel */}
           <line x1={140} y1={top - 44} x2={144} y2={top + 40} stroke={fl} strokeWidth={5} />
           <path d={`M 134 ${top + 36} L 154 ${top + 36} L 150 ${top + 70} L 138 ${top + 70} Z`} fill={fl} />
+        </g>
+      );
+    }
+    case "achcrown": {
+      const g = c ?? P.gold;
+      return (
+        <g {...s}>
+          <path d={`M -70 ${top + 40} L -70 ${top - 60} L -50 ${top - 60} L -50 ${top - 84} L -24 ${top - 84} L -24 ${top - 60} L 0 ${top - 60} L 0 ${top - 84} L 24 ${top - 84} L 24 ${top - 60} L 50 ${top - 60} L 50 ${top - 84} L 70 ${top - 84} L 70 ${top + 40} Q 0 ${top + 26} -70 ${top + 40} Z`} fill={g} />
+          <path d={`M -70 ${top + 40} Q 0 ${top + 26} 70 ${top + 40} L 70 ${top + 18} Q 0 ${top + 4} -70 ${top + 18} Z`} fill={shade(g, -0.25)} />
+          {[-36, 0, 36].map((xx) => <circle key={xx} cx={xx} cy={top - 22} r={8} fill={xx ? "#3a7ae0" : P.crimson} strokeWidth={2.5} />)}
+        </g>
+      );
+    }
+    case "tiara": {
+      const f = c ?? "#c9a24a";
+      return (
+        <g {...s}>
+          <path d={`M -88 ${top + 150} Q -104 ${top - 10} -40 ${top - 50} Q 10 ${top - 110} 40 ${top - 96} Q 20 ${top - 60} 70 ${top - 30} Q 104 ${top + 10} 88 ${top + 150} L 70 ${top + 150} Q 80 ${top + 40} 0 ${top + 30} Q -80 ${top + 40} -70 ${top + 150} Z`} fill={f} />
+          <path d={`M -80 ${top + 34} Q 0 ${top + 14} 80 ${top + 34}`} fill="none" stroke={shade(f, -0.3)} strokeWidth={6} />
+        </g>
+      );
+    }
+    case "sascrown": {
+      const globe = band ?? "#3a5ab8";
+      return (
+        <g {...s}>
+          <circle cx={0} cy={top - 128} r={52} fill={globe} />
+          <path d={`M -36 ${top - 160} Q 0 ${top - 140} 36 ${top - 160}`} fill="none" stroke={shade(globe, 0.3)} strokeWidth={5} />
+          <path d={`M -62 ${top - 90} Q -120 ${top - 150} -150 ${top - 116} Q -110 ${top - 110} -70 ${top - 70} Z`} fill={P.gold} />
+          <path d={`M 62 ${top - 90} Q 120 ${top - 150} 150 ${top - 116} Q 110 ${top - 110} 70 ${top - 70} Z`} fill={P.gold} />
+          <path d={`M -76 ${top + 38} L -72 ${top - 66} L -46 ${top - 66} L -46 ${top - 86} L -18 ${top - 86} L -18 ${top - 66} L 18 ${top - 66} L 18 ${top - 86} L 46 ${top - 86} L 46 ${top - 66} L 72 ${top - 66} L 76 ${top + 38} Q 0 ${top + 24} -76 ${top + 38} Z`} fill={P.gold} />
+          <path d={`M -14 ${top - 30} a 14 14 0 1 0 28 0 a 18 18 0 1 1 -28 0 Z`} fill={P.goldDeep} strokeWidth={2.5} />
+          {[-48, 48].map((xx) => <circle key={xx} cx={xx} cy={top + 14} r={7} fill="#fbfaf6" strokeWidth={2.5} />)}
+        </g>
+      );
+    }
+    case "taj": {
+      const r = c ?? "#c8202a";
+      return (
+        <g {...s}>
+          <path d={`M -30 ${top - 30} L -22 ${top - 150} Q 0 ${top - 170} 22 ${top - 150} L 30 ${top - 30} Z`} fill={r} />
+          {[-12, 0, 12].map((xx) => <line key={xx} x1={xx * 1.6} y1={top - 34} x2={xx} y2={top - 152} stroke={shade(r, -0.3)} strokeWidth={3} />)}
+          <path d={`M -96 ${top + 44} Q -118 ${top - 50} 0 ${top - 62} Q 118 ${top - 50} 96 ${top + 44} Q 0 ${top + 24} -96 ${top + 44} Z`} fill="#f6f2e6" />
+          {[0, 1, 2].map((k) => <path key={k} d={`M -88 ${top + 22 - k * 24} Q 0 ${top - 2 - k * 26} 88 ${top + 22 - k * 24}`} fill="none" stroke="#cfc6ae" strokeWidth={4} />)}
+        </g>
+      );
+    }
+    case "kolah": {
+      const k = c ?? "#1f1d22";
+      return (
+        <g {...s}>
+          <path d={`M -70 ${top + 40} L -44 ${top - 150} Q 0 ${top - 166} 44 ${top - 150} L 70 ${top + 40} Q 0 ${top + 26} -70 ${top + 40} Z`} fill={k} />
+          {[-30, 0, 30].flatMap((xx) => [-110, -60, -10].map((yy) => <path key={`${xx}${yy}`} d={`M ${xx * (1 - yy / 400)} ${top + yy} q 7 -8 14 0`} fill="none" stroke={shade(k, 0.35)} strokeWidth={3} />))}
+        </g>
+      );
+    }
+    case "amameh": {
+      const a = c ?? "#f6f2e6";
+      return (
+        <g {...s}>
+          <path d={`M -100 ${top + 42} Q -112 ${top - 54} 0 ${top - 60} Q 112 ${top - 54} 100 ${top + 42} Q 0 ${top + 24} -100 ${top + 42} Z`} fill={a} />
+          {[0, 1, 2].map((k) => <path key={k} d={`M -94 ${top + 20 - k * 22} Q 0 ${top - 4 - k * 22} 94 ${top + 20 - k * 22}`} fill="none" stroke={shade(a, a === "#f6f2e6" ? -0.2 : 0.3)} strokeWidth={4} />)}
+        </g>
+      );
+    }
+    case "crested": {
+      const b = c ?? "#c08a3a";
+      return (
+        <g {...s}>
+          <path d={`M -150 ${top - 70} Q 0 ${top - 190} 150 ${top - 70} Q 0 ${top - 120} -150 ${top - 70} Z`} fill={band ?? P.crimson} />
+          <path d={`M -86 ${top + 90} L -88 ${top - 10} Q -80 ${top - 86} 0 ${top - 90} Q 80 ${top - 86} 88 ${top - 10} L 86 ${top + 90} L 66 ${top + 90} L 64 ${top + 36} Q 0 ${top + 22} -64 ${top + 36} L -66 ${top + 90} Z`} fill={b} />
+          <path d={`M -84 ${top + 14} Q 0 ${top - 4} 84 ${top + 14}`} fill="none" stroke={shade(b, -0.3)} strokeWidth={5} />
+        </g>
+      );
+    }
+    case "chador": {
+      const ch = c ?? "#1f1d22";
+      return (
+        <g {...s}>
+          <path d={`M -104 ${top + 330} Q -124 ${top - 40} 0 ${top - 46} Q 124 ${top - 40} 104 ${top + 330} L 80 ${top + 330} Q 90 ${top + 40} 0 ${top + 30} Q -90 ${top + 40} -80 ${top + 330} Z`} fill={ch} />
         </g>
       );
     }

@@ -66,6 +66,11 @@ import { OttomanFilm, OttomanCheck } from "./stories/ottoman/film";
 import { FILM_SECONDS as OT_SECONDS } from "./stories/ottoman/kit";
 import { OtTh1, OtTh2, OtTh3, OtTh4 } from "./stories/ottoman/thumbs";
 import { OtPost1, OtPost2, OtPost3, OtPost4 } from "./stories/ottoman/community";
+import { PeCastA, PeCastB, PeCastC, PeCastClose } from "./stories/persia/cast";
+import { PersiaFilm, PersiaCheck } from "./stories/persia/film";
+import { FILM_SECONDS as PE_SECONDS } from "./stories/persia/kit";
+import { PeTh1, PeTh2, PeTh3, PeTh4 } from "./stories/persia/thumbs";
+import { PePost1, PePost2, PePost3, PePost4 } from "./stories/persia/community";
 import { FILM_SECONDS as BX_SECONDS } from "./stories/boxer/kit";
 import { UsTh1, UsTh2, UsTh3, UsTh4, UsTh5 } from "./stories/america/thumbs";
 import { DrainSea, DS_FPS, DS_SECONDS } from "./stories/drainsea/DrainSea";
@@ -191,6 +196,19 @@ export const RemotionRoot: React.FC = () => (
       <Composition key={`tpp${i}`} id={`TP-Post${i + 1}`} component={T} durationInFrames={1} fps={30} width={1080} height={1080} />
     ))}
     {/* 10 Taiping — Bean-style cast sheets */}
+    {/* 15 Persia */}
+    <Composition id="PE-Film" component={PersiaFilm} durationInFrames={Math.round(PE_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="PE-Check" component={PersiaCheck} durationInFrames={Math.round(PE_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="PE-CastA" component={PeCastA} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="PE-CastB" component={PeCastB} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="PE-CastC" component={PeCastC} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="PE-CastClose" component={PeCastClose} durationInFrames={1} fps={30} width={1920} height={1080} />
+    {[PeTh1, PeTh2, PeTh3, PeTh4].map((T, i) => (
+      <Composition key={`peth${i}`} id={`PE-Th${i + 1}`} component={T} durationInFrames={1} fps={30} width={1920} height={1080} />
+    ))}
+    {[PePost1, PePost2, PePost3, PePost4].map((T, i) => (
+      <Composition key={`pep${i}`} id={`PE-Post${i + 1}`} component={T} durationInFrames={1} fps={30} width={1080} height={1080} />
+    ))}
     {/* 14 Ottoman Empire */}
     <Composition id="OT-Film" component={OttomanFilm} durationInFrames={Math.round(OT_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
     <Composition id="OT-Check" component={OttomanCheck} durationInFrames={Math.round(OT_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
