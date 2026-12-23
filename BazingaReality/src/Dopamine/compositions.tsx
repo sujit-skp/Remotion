@@ -15,18 +15,22 @@ import { ACT6_END, ACT6_SCENES, ACT6_SFX } from "./act6";
 import { ACT7_END, ACT7_SCENES, ACT7_SFX } from "./act7";
 import { ACT8_END, ACT8_SCENES, ACT8_SFX } from "./act8";
 import { ACT9_END, ACT9_SCENES, ACT9_SFX } from "./act9";
+import { ACT10_END, ACT10_SCENES, ACT10_SFX } from "./act10";
+import { ACT11_END, ACT11_SCENES, ACT11_SFX } from "./act11";
+import { ACT12_END, ACT12_SCENES, ACT12_SFX } from "./act12";
+import { ACT13_END, ACT13_SCENES, ACT13_SFX } from "./act13";
 import { WORDS } from "./lib/words";
 import { rotateW } from "./sfx";
 import { VOICE } from "./voice";
 
 /** Part boundaries in voice seconds. Grows as parts are built. */
-export const PART_EDGES: readonly number[] = [0, ACT1_END, ACT2_END, ACT3_END, ACT4_END, ACT5_END, ACT6_END, ACT7_END, ACT8_END, ACT9_END];
+export const PART_EDGES: readonly number[] = [0, ACT1_END, ACT2_END, ACT3_END, ACT4_END, ACT5_END, ACT6_END, ACT7_END, ACT8_END, ACT9_END, ACT10_END, ACT11_END, ACT12_END, ACT13_END];
 export const FILM_END = PART_EDGES[PART_EDGES.length - 1];
 /** true once the LAST act is registered: only then does the last part get the 2 s fade to black. */
-const FILM_COMPLETE = false; // set true when the LAST act is registered
+const FILM_COMPLETE = true; // set true when the LAST act is registered
 
-export const SCENES: SceneDef[] = [...ACT1_SCENES, ...ACT2_SCENES, ...ACT3_SCENES, ...ACT4_SCENES, ...ACT5_SCENES, ...ACT6_SCENES, ...ACT7_SCENES, ...ACT8_SCENES, ...ACT9_SCENES];
-const STORY_SFX: SfxCue[] = [...ACT1_SFX, ...ACT2_SFX, ...ACT3_SFX, ...ACT4_SFX, ...ACT5_SFX, ...ACT6_SFX, ...ACT7_SFX, ...ACT8_SFX, ...ACT9_SFX];
+export const SCENES: SceneDef[] = [...ACT1_SCENES, ...ACT2_SCENES, ...ACT3_SCENES, ...ACT4_SCENES, ...ACT5_SCENES, ...ACT6_SCENES, ...ACT7_SCENES, ...ACT8_SCENES, ...ACT9_SCENES, ...ACT10_SCENES, ...ACT11_SCENES, ...ACT12_SCENES, ...ACT13_SCENES];
+const STORY_SFX: SfxCue[] = [...ACT1_SFX, ...ACT2_SFX, ...ACT3_SFX, ...ACT4_SFX, ...ACT5_SFX, ...ACT6_SFX, ...ACT7_SFX, ...ACT8_SFX, ...ACT9_SFX, ...ACT10_SFX, ...ACT11_SFX, ...ACT12_SFX, ...ACT13_SFX];
 
 // Density helper (channel: a light cue every ~1.5–2 s, each on an on-screen event): a sentence start with no cue within
 // ±1.1 s gets a light pop-small / click (both 8–9-file families, rotated story-wide).

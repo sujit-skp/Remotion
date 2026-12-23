@@ -1,4 +1,4 @@
-// Flow photo thumbnails for Stories 14 (Self-Control), 15 (Teeth) and 16 (Bed) — Story 07/10 style (user, 2026-12-03).
+// Flow photo thumbnails for Stories 14 (Self-Control), 15 (Teeth), 16 (Bed), 17.1 (Dopamine), 17.2 (Lab Tests) and 17.3 (Dark Levels) — Story 07/10 style (user, 2026-12-03).
 // Flow stills (watermark removed) are hard-linked from Stories/<story>/media/images/flow-thumbs/sceneN.png to
 // public/flowthumbs/<14|15|16>/sceneN.png. Black label boxes on the empty left 40 %, an optional fact chip, the logo
 // (branded()). Every label/chip states only what that film says; pairs linted with title.py (see each Package.md).
@@ -23,10 +23,12 @@ type Spec = {
   readonly filter?: string;
   readonly shade?: "dark" | "light" | "none";
   readonly top?: number;
+  readonly flip?: boolean; // mirror the photo so the subject sits right of the label column
+  readonly left?: number; // label column x (default 70); e.g. right of the logo for a one-line label at the top
 };
 
-const Label: React.FC<{ readonly y: number; readonly t: string; readonly size: number; readonly color: string }> = ({ y, t, size, color }) => (
-  <div style={{ position: "absolute", left: 70, top: y, background: "#000", padding: `${size * 0.06}px ${size * 0.22}px ${size * 0.1}px`, lineHeight: 1 }}>
+const Label: React.FC<{ readonly x?: number; readonly y: number; readonly t: string; readonly size: number; readonly color: string }> = ({ x = 70, y, t, size, color }) => (
+  <div style={{ position: "absolute", left: x, top: y, background: "#000", padding: `${size * 0.06}px ${size * 0.22}px ${size * 0.1}px`, lineHeight: 1 }}>
     <span style={{ fontFamily: HEAVY, fontSize: size, color, letterSpacing: -1, whiteSpace: "nowrap" }}>{t}</span>
   </div>
 );
@@ -48,10 +50,10 @@ const makeThumb = (s: Spec): React.FC => {
   const step = s.size * 1.32;
   const C: React.FC = () => (
     <AbsoluteFill style={{ background: "#0b0d14" }}>
-      <Img src={staticFile(s.src)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: s.filter ?? "brightness(1.2) saturate(1.25) contrast(1.08)" }} />
+      <Img src={staticFile(s.src)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: s.filter ?? "brightness(1.2) saturate(1.25) contrast(1.08)", transform: s.flip ? "scaleX(-1)" : undefined }} />
       <AbsoluteFill style={{ background: SHADES[s.shade ?? "dark"] }} />
       {s.lines.map((l, k) => (
-        <Label key={l.t} y={top + k * step} t={l.t} size={s.size} color={l.color ?? "#fff"} />
+        <Label key={l.t} x={s.left} y={top + k * step} t={l.t} size={s.size} color={l.color ?? "#fff"} />
       ))}
       {s.chip ? <Chip y={top + s.lines.length * step + 18} t={s.chip} /> : null}
     </AbsoluteFill>
@@ -83,6 +85,24 @@ export const SPECS: readonly Spec[] = [
   { id: "FT16-3", file: "flow3-too-hot", src: "flowthumbs/16/scene3.png", lines: [{ t: "TOO" }, { t: "HOT", color: RED }], size: 170 },
   { id: "FT16-4", file: "flow4-hips-sink", src: "flowthumbs/16/scene4.png", lines: [{ t: "HIPS" }, { t: "SINK", color: RED }], size: 120, top: 210 },
   { id: "FT16-5", file: "flow5-1-year-later", src: "flowthumbs/16/scene5.png", lines: [{ t: "1 YEAR" }, { t: "LATER?", color: YELLOW }], size: 140, filter: BRIGHT, shade: "light" },
+  // Story 17.1 — How to Actually Reset Your Dopamine in 2027 (the film's own Flow stills in public/flow/rd/)
+  { id: "FT171-1", file: "flow1-one-more", src: "flow/rd/scene001.png", lines: [{ t: "ONE" }, { t: "MORE?", color: YELLOW }], size: 170, chip: "11:45 PM", flip: true, filter: "brightness(1.35) saturate(1.25) contrast(1.08)" },
+  { id: "FT171-2", file: "flow2-tilted-to-pain", src: "flow/rd/scene020.png", lines: [{ t: "TILTED" }, { t: "TO PAIN", color: RED }], size: 130, top: 175, filter: BRIGHT },
+  { id: "FT171-3", file: "flow3-fog-lifts", src: "flow/rd/scene043.png", lines: [{ t: "FOG" }, { t: "LIFTS", color: YELLOW }], size: 170, filter: BRIGHT },
+  { id: "FT171-4", file: "flow4-next-one-jackpot", src: "flow/rd/scene015.png", lines: [{ t: "NEXT ONE" }, { t: "JACKPOT?", color: YELLOW }], size: 130, flip: true },
+  { id: "FT171-5", file: "flow5-not-broken", src: "flow/rd/scene023.png", lines: [{ t: "NOT" }, { t: "BROKEN", color: BLUE }], size: 160, flip: true, filter: BRIGHT, shade: "light" },
+  // Story 17.2 — 5 Real Lab Tests Your Brain Fails Right Now (the film's own Flow stills in public/flow/lt/)
+  { id: "FT172-1", file: "flow1-blue-or-red", src: "flow/lt/scene005.png", lines: [{ t: "BLUE", color: RED }, { t: "OR RED?", color: BLUE }], size: 150, filter: BRIGHT },
+  { id: "FT172-2", file: "flow2-see-the-gorilla", src: "flow/lt/scene021.png", lines: [{ t: "SEE THE GORILLA?", color: YELLOW }], size: 92, top: 40, left: 260, filter: BRIGHT },
+  { id: "FT172-3", file: "flow3-10-cents-wrong", src: "flow/lt/scene014.png", lines: [{ t: "10" }, { t: "CENTS?", color: YELLOW }], size: 170, chip: "WRONG", filter: BRIGHT },
+  { id: "FT172-4", file: "flow4-above-average", src: "flow/lt/scene002.png", lines: [{ t: "ABOVE" }, { t: "AVERAGE?", color: YELLOW }], size: 100, top: 170, filter: BRIGHT },
+  { id: "FT172-5", file: "flow5-heard-sleep", src: "flow/lt/scene028.png", lines: [{ t: "HEARD" }, { t: "\"SLEEP\"?", color: YELLOW }], size: 150, filter: "brightness(1.35) saturate(1.25) contrast(1.08)" },
+  // Story 17.3 — Every Level of Dark Manipulation Used on You Daily (the film's own Flow stills in public/flow/dl/)
+  { id: "FT173-1", file: "flow1-pulling-your-strings", src: "flow/dl/scene002.png", lines: [{ t: "PULLING" }, { t: "YOUR" }, { t: "STRINGS?", color: RED }], size: 130, top: 190, filter: BRIGHT },
+  { id: "FT173-2", file: "flow2-just-a-uniform", src: "flow/dl/scene025.png", lines: [{ t: "JUST A" }, { t: "UNIFORM", color: YELLOW }], size: 150, flip: true, filter: BRIGHT },
+  { id: "FT173-3", file: "flow3-fake-crowd", src: "flow/dl/scene031.png", lines: [{ t: "FAKE" }, { t: "CROWD?", color: YELLOW }], size: 140, top: 300, filter: "brightness(1.35) saturate(1.25) contrast(1.08)" },
+  { id: "FT173-4", file: "flow4-its-a-hook", src: "flow/dl/scene036.png", lines: [{ t: "IT'S A" }, { t: "HOOK", color: RED }], size: 170, filter: BRIGHT },
+  { id: "FT173-5", file: "flow5-how-far-down", src: "flow/dl/scene004.png", lines: [{ t: "HOW FAR" }, { t: "DOWN?", color: YELLOW }], size: 150, filter: "brightness(1.4) saturate(1.25) contrast(1.08)" },
 ];
 
 export const THUMBS: readonly { readonly id: string; readonly file: string; readonly C: React.FC }[] = SPECS.map((s) => ({ id: s.id, file: s.file, C: makeThumb(s) }));

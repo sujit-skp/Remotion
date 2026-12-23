@@ -1,0 +1,4637 @@
+[
+{
+"i": 0,
+"ch": 0,
+"par": 0,
+"w0": 0,
+"start": 0.03,
+"end": 6.27,
+"text": "On the twenty-fourth of July, 2020, thousands of people knelt on prayer rugs in the streets around one building in Istanbul."
+},
+{
+"i": 1,
+"ch": 0,
+"par": 0,
+"w0": 21,
+"start": 6.969,
+"end": 15.009,
+"text": "Inside, for the first time in eighty-six years, the call to prayer rose under a dome that had been standing for almost fifteen centuries."
+},
+{
+"i": 2,
+"ch": 0,
+"par": 1,
+"w0": 45,
+"start": 15.895,
+"end": 18.175,
+"text": "For many Turks, it was a homecoming."
+},
+{
+"i": 3,
+"ch": 0,
+"par": 1,
+"w0": 52,
+"start": 18.539,
+"end": 26.738,
+"text": "The building had been a mosque for nearly five hundred years, they said, won fairly in war, and now it was simply returning to what it had been."
+},
+{
+"i": 4,
+"ch": 0,
+"par": 2,
+"w0": 80,
+"start": 27.675,
+"end": 31.354,
+"text": "That same day, church bells tolled in mourning across Greece."
+},
+{
+"i": 5,
+"ch": 0,
+"par": 2,
+"w0": 90,
+"start": 32.019,
+"end": 39.579,
+"text": "For Orthodox Christians, this was the greatest church of their faith, built by a Roman emperor, and it had just been taken a second time."
+},
+{
+"i": 6,
+"ch": 0,
+"par": 3,
+"w0": 115,
+"start": 40.375,
+"end": 49.214,
+"text": "And for many secular Turks, the founder of their own republic had turned it into a museum for all of humanity, and that promise had just been undone."
+},
+{
+"i": 7,
+"ch": 0,
+"par": 4,
+"w0": 143,
+"start": 49.794,
+"end": 51.113,
+"text": "So whose building is it?"
+},
+{
+"i": 8,
+"ch": 0,
+"par": 5,
+"w0": 148,
+"start": 51.945,
+"end": 54.345,
+"text": "Built as a church in the year 537."
+},
+{
+"i": 9,
+"ch": 0,
+"par": 5,
+"w0": 156,
+"start": 54.979,
+"end": 57.419,
+"text": "A mosque for 481 years."
+},
+{
+"i": 10,
+"ch": 0,
+"par": 5,
+"w0": 161,
+"start": 58.229,
+"end": 60.428,
+"text": "A museum for 86 years."
+},
+{
+"i": 11,
+"ch": 0,
+"par": 5,
+"w0": 166,
+"start": 60.819,
+"end": 61.779,
+"text": "And a mosque again."
+},
+{
+"i": 12,
+"ch": 0,
+"par": 6,
+"w0": 170,
+"start": 62.755,
+"end": 65.635,
+"text": "To answer that question, you have to follow one family."
+},
+{
+"i": 13,
+"ch": 0,
+"par": 6,
+"w0": 180,
+"start": 66.299,
+"end": 81.098,
+"text": "A family of frontier horsemen who took this building in 1453, ruled from it over three continents for more than four and a half centuries, lost everything in a few short years, and ended up, in one case, in a small walk-up apartment in New York."
+},
+{
+"i": 14,
+"ch": 0,
+"par": 7,
+"w0": 226,
+"start": 81.925,
+"end": 93.565,
+"text": "This is the story of the Ottoman Empire: how it rose, why it fell, and why, as 2027 begins, its borders, its buildings, and its arguments are still in the news."
+},
+{
+"i": 15,
+"ch": 1,
+"par": 8,
+"w0": 257,
+"start": 94.195,
+"end": 106.275,
+"text": "The story begins far from Istanbul, on the open grasslands of Central Asia, with Turkic-speaking horsemen who moved west over centuries, as herders, as soldiers for hire, and finally as conquerors."
+},
+{
+"i": 16,
+"ch": 1,
+"par": 9,
+"w0": 288,
+"start": 106.985,
+"end": 118.325,
+"text": "In 1071, one of those Turkic dynasties, the Seljuks, crushed a Byzantine army at Manzikert, in what is now eastern Turkey, and captured the Roman emperor himself."
+},
+{
+"i": 17,
+"ch": 1,
+"par": 9,
+"w0": 315,
+"start": 118.789,
+"end": 125.389,
+"text": "Over the next generations, Turkish settlers poured into Anatolia, the great peninsula between the Black Sea and the Mediterranean."
+},
+{
+"i": 18,
+"ch": 1,
+"par": 10,
+"w0": 334,
+"start": 125.979,
+"end": 128.959,
+"text": "Then, in 1243, the Mongols arrived."
+},
+{
+"i": 19,
+"ch": 1,
+"par": 10,
+"w0": 340,
+"start": 129.498,
+"end": 142.257,
+"text": "At the battle of Kose Dag, they broke the Seljuk state, and Anatolia shattered into a patchwork of small Turkish lordships, each ruled by a bey, each looking for land, loot, and followers."
+},
+{
+"i": 20,
+"ch": 1,
+"par": 11,
+"w0": 373,
+"start": 143.204,
+"end": 150.564,
+"text": "One of the smallest sat in the far northwest, around the town of Sogut, right on the border with what was left of the Byzantine Empire."
+},
+{
+"i": 21,
+"ch": 1,
+"par": 11,
+"w0": 399,
+"start": 150.868,
+"end": 152.748,
+"text": "Its leader was a man named Osman."
+},
+{
+"i": 22,
+"ch": 1,
+"par": 12,
+"w0": 406,
+"start": 153.664,
+"end": 155.624,
+"text": "We know frustratingly little about him."
+},
+{
+"i": 23,
+"ch": 1,
+"par": 12,
+"w0": 412,
+"start": 156.267,
+"end": 160.352,
+"text": "The chronicles that tell his story were written more than a century after his death."
+},
+{
+"i": 24,
+"ch": 1,
+"par": 12,
+"w0": 427,
+"start": 160.962,
+"end": 173.041,
+"text": "The most famous of them tells of a dream: a moon rising from a holy man's chest and sinking into Osman's, and a great tree growing out of his body, its branches shading mountains and rivers across the world."
+},
+{
+"i": 25,
+"ch": 1,
+"par": 12,
+"w0": 466,
+"start": 173.382,
+"end": 176.382,
+"text": "Historians treat it as a legend written with hindsight."
+},
+{
+"i": 26,
+"ch": 1,
+"par": 12,
+"w0": 475,
+"start": 177.072,
+"end": 179.832,
+"text": "But it tells you how his descendants wanted to be remembered."
+},
+{
+"i": 27,
+"ch": 1,
+"par": 13,
+"w0": 486,
+"start": 180.768,
+"end": 182.368,
+"text": "What we do know is this."
+},
+{
+"i": 28,
+"ch": 1,
+"par": 13,
+"w0": 492,
+"start": 182.962,
+"end": 185.722,
+"text": "Osman's position on the frontier was a gift."
+},
+{
+"i": 29,
+"ch": 1,
+"par": 13,
+"w0": 500,
+"start": 186.032,
+"end": 190.032,
+"text": "Behind him lay a crowded Muslim world full of restless fighters."
+},
+{
+"i": 30,
+"ch": 1,
+"par": 13,
+"w0": 511,
+"start": 190.712,
+"end": 197.012,
+"text": "In front of him lay a weak Christian empire with rich farmland and no army left to defend it."
+},
+{
+"i": 31,
+"ch": 1,
+"par": 13,
+"w0": 530,
+"start": 197.012,
+"end": 201.692,
+"text": "Warriors who came to fight for the faith and for plunder found work with Osman."
+},
+{
+"i": 32,
+"ch": 1,
+"par": 13,
+"w0": 545,
+"start": 202.362,
+"end": 206.722,
+"text": "So did Byzantine farmers and local Christian lords who simply wanted protection."
+},
+{
+"i": 33,
+"ch": 1,
+"par": 14,
+"w0": 557,
+"start": 207.338,
+"end": 213.798,
+"text": "In 1302, near a place called Bapheus, Osman's men defeated a Byzantine force."
+},
+{
+"i": 34,
+"ch": 1,
+"par": 14,
+"w0": 570,
+"start": 214.432,
+"end": 215.712,
+"text": "It was a small battle."
+},
+{
+"i": 35,
+"ch": 1,
+"par": 14,
+"w0": 575,
+"start": 216.182,
+"end": 217.142,
+"text": "But it made his name."
+},
+{
+"i": 36,
+"ch": 1,
+"par": 15,
+"w0": 580,
+"start": 218.15,
+"end": 227.979,
+"text": "Osman died around 1324. Two years later, his son Orhan took the rich city of Bursa after a long blockade and made it his capital."
+},
+{
+"i": 37,
+"ch": 1,
+"par": 15,
+"w0": 605,
+"start": 228.205,
+"end": 231.964,
+"text": "His people would be called, after the founder, the Osmanli."
+},
+{
+"i": 38,
+"ch": 1,
+"par": 15,
+"w0": 615,
+"start": 232.695,
+"end": 235.015,
+"text": "In Europe, that became the Ottomans."
+},
+{
+"i": 39,
+"ch": 1,
+"par": 16,
+"w0": 621,
+"start": 235.941,
+"end": 238.741,
+"text": "But a frontier state only grows while it keeps moving."
+},
+{
+"i": 40,
+"ch": 1,
+"par": 16,
+"w0": 631,
+"start": 239.435,
+"end": 244.475,
+"text": "And by the middle of the 1300s, the next frontier lay across a narrow strip of water."
+},
+{
+"i": 41,
+"ch": 2,
+"par": 17,
+"w0": 648,
+"start": 244.961,
+"end": 251.221,
+"text": "In March 1354, an earthquake shook the Gallipoli peninsula, on the European side of the Dardanelles."
+},
+{
+"i": 42,
+"ch": 2,
+"par": 17,
+"w0": 664,
+"start": 251.955,
+"end": 254.835,
+"text": "Walls collapsed. Byzantine towns emptied."
+},
+{
+"i": 43,
+"ch": 2,
+"par": 17,
+"w0": 669,
+"start": 255.415,
+"end": 259.895,
+"text": "And Orhan's son, already camped nearby with his troops, simply moved in."
+},
+{
+"i": 44,
+"ch": 2,
+"par": 18,
+"w0": 681,
+"start": 260.445,
+"end": 262.645,
+"text": "The Byzantines asked for the town back."
+},
+{
+"i": 45,
+"ch": 2,
+"par": 18,
+"w0": 688,
+"start": 263.196,
+"end": 265.862,
+"text": "The Ottomans called the earthquake an act of God."
+},
+{
+"i": 46,
+"ch": 2,
+"par": 19,
+"w0": 697,
+"start": 266.81,
+"end": 269.369,
+"text": "From that foothold, they pushed into the Balkans."
+},
+{
+"i": 47,
+"ch": 2,
+"par": 19,
+"w0": 705,
+"start": 269.774,
+"end": 275.494,
+"text": "Around 1369, they took the old Roman city of Adrianople and renamed it Edirne."
+},
+{
+"i": 48,
+"ch": 2,
+"par": 19,
+"w0": 719,
+"start": 276.314,
+"end": 282.074,
+"text": "It became the new capital, firmly in Europe, more than eighty years before they would take Constantinople."
+},
+{
+"i": 49,
+"ch": 2,
+"par": 20,
+"w0": 736,
+"start": 282.81,
+"end": 287.49,
+"text": "To hold these lands, the Ottomans built two institutions that would define them for centuries."
+},
+{
+"i": 50,
+"ch": 2,
+"par": 21,
+"w0": 751,
+"start": 288.29,
+"end": 291.17,
+"text": "The first was the devshirme, the collection."
+},
+{
+"i": 51,
+"ch": 2,
+"par": 21,
+"w0": 758,
+"start": 291.424,
+"end": 296.104,
+"text": "Every few years, officials visited Christian villages in the Balkans and took a share of the boys."
+},
+{
+"i": 52,
+"ch": 2,
+"par": 21,
+"w0": 775,
+"start": 296.774,
+"end": 300.464,
+"text": "They were converted to Islam, taught Turkish, and trained."
+},
+{
+"i": 53,
+"ch": 2,
+"par": 21,
+"w0": 784,
+"start": 300.464,
+"end": 303.744,
+"text": "The most promising went to the palace school to become administrators."
+},
+{
+"i": 54,
+"ch": 2,
+"par": 21,
+"w0": 795,
+"start": 304.404,
+"end": 309.484,
+"text": "Others became soldiers in a new standing infantry: the Janissaries, the new troops."
+},
+{
+"i": 55,
+"ch": 2,
+"par": 22,
+"w0": 808,
+"start": 310.18,
+"end": 312.3,
+"text": "For families, it was a terrible loss."
+},
+{
+"i": 56,
+"ch": 2,
+"par": 22,
+"w0": 815,
+"start": 313.004,
+"end": 316.003,
+"text": "But for some of the boys, it was a ladder with no ceiling."
+},
+{
+"i": 57,
+"ch": 2,
+"par": 22,
+"w0": 828,
+"start": 316.604,
+"end": 325.044,
+"text": "A shepherd's son from Bosnia or Albania could end up a general, a governor, even the grand vizier, the most powerful man in the empire after the sultan."
+},
+{
+"i": 58,
+"ch": 2,
+"par": 23,
+"w0": 856,
+"start": 326.01,
+"end": 329.85,
+"text": "The second was a habit of ruling through local people rather than replacing them."
+},
+{
+"i": 59,
+"ch": 2,
+"par": 23,
+"w0": 870,
+"start": 330.224,
+"end": 335.864,
+"text": "Christian lords who submitted could keep their lands and their faith, as long as they paid and fought for the sultan."
+},
+{
+"i": 60,
+"ch": 2,
+"par": 24,
+"w0": 891,
+"start": 336.53,
+"end": 343.43,
+"text": "In 1389, at Kosovo field, the Ottomans met a coalition led by the Serbian Prince Lazar."
+},
+{
+"i": 61,
+"ch": 2,
+"par": 24,
+"w0": 907,
+"start": 343.993,
+"end": 346.253,
+"text": "Both rulers died that day."
+},
+{
+"i": 62,
+"ch": 2,
+"par": 24,
+"w0": 912,
+"start": 346.253,
+"end": 351.573,
+"text": "Sultan Murad, according to Serbian tradition, was stabbed by a knight who pretended to surrender."
+},
+{
+"i": 63,
+"ch": 2,
+"par": 24,
+"w0": 927,
+"start": 351.863,
+"end": 357.223,
+"text": "For Serbs, Kosovo became a sacred story of sacrifice that is still told today."
+},
+{
+"i": 64,
+"ch": 2,
+"par": 24,
+"w0": 941,
+"start": 357.743,
+"end": 360.543,
+"text": "For the Ottomans, it opened the road to the Danube."
+},
+{
+"i": 65,
+"ch": 2,
+"par": 25,
+"w0": 951,
+"start": 361.399,
+"end": 363.639,
+"text": "Murad's son took over on the battlefield."
+},
+{
+"i": 66,
+"ch": 2,
+"par": 25,
+"w0": 958,
+"start": 364.103,
+"end": 367.903,
+"text": "He was called Bayezid. His nickname was the Thunderbolt."
+},
+{
+"i": 67,
+"ch": 2,
+"par": 25,
+"w0": 967,
+"start": 368.363,
+"end": 371.883,
+"text": "And he was about to learn what happens when one conqueror meets a bigger one."
+},
+{
+"i": 68,
+"ch": 3,
+"par": 26,
+"w0": 982,
+"start": 372.433,
+"end": 374.193,
+"text": "Bayezid lived up to his name."
+},
+{
+"i": 69,
+"ch": 3,
+"par": 26,
+"w0": 988,
+"start": 374.692,
+"end": 378.932,
+"text": "He moved armies between Europe and Asia faster than anyone thought possible."
+},
+{
+"i": 70,
+"ch": 3,
+"par": 26,
+"w0": 1000,
+"start": 379.243,
+"end": 387.86,
+"text": "In 1396, at Nicopolis on the Danube, he destroyed a great crusading army of French, Hungarian, and German knights."
+},
+{
+"i": 71,
+"ch": 3,
+"par": 26,
+"w0": 1019,
+"start": 388.284,
+"end": 390.836,
+"text": "Thousands of prisoners were killed after the battle."
+},
+{
+"i": 72,
+"ch": 3,
+"par": 26,
+"w0": 1027,
+"start": 391.348,
+"end": 396.868,
+"text": "The richest nobles, including the son of the Duke of Burgundy, were held for enormous ransoms."
+},
+{
+"i": 73,
+"ch": 3,
+"par": 26,
+"w0": 1043,
+"start": 397.528,
+"end": 400.448,
+"text": "Then he turned his siege engines on Constantinople itself."
+},
+{
+"i": 74,
+"ch": 3,
+"par": 27,
+"w0": 1052,
+"start": 401.244,
+"end": 405.164,
+"text": "The city was down to its walls, a few villages, and a famous name."
+},
+{
+"i": 75,
+"ch": 3,
+"par": 27,
+"w0": 1066,
+"start": 405.538,
+"end": 407.418,
+"text": "It seemed only a matter of time."
+},
+{
+"i": 76,
+"ch": 3,
+"par": 28,
+"w0": 1073,
+"start": 408.104,
+"end": 411.104,
+"text": "But far to the east, another conqueror was watching."
+},
+{
+"i": 77,
+"ch": 3,
+"par": 28,
+"w0": 1082,
+"start": 411.768,
+"end": 417.488,
+"text": "Timur, known in Europe as Tamerlane, had already built an empire from Central Asia to Iran."
+},
+{
+"i": 78,
+"ch": 3,
+"par": 28,
+"w0": 1098,
+"start": 418.128,
+"end": 420.568,
+"text": "The two men traded letters full of insults."
+},
+{
+"i": 79,
+"ch": 3,
+"par": 28,
+"w0": 1106,
+"start": 420.938,
+"end": 423.418,
+"text": "Each claimed the other was a mere upstart."
+},
+{
+"i": 80,
+"ch": 3,
+"par": 28,
+"w0": 1114,
+"start": 424.018,
+"end": 424.938,
+"text": "Neither would bend."
+},
+{
+"i": 81,
+"ch": 3,
+"par": 29,
+"w0": 1117,
+"start": 425.974,
+"end": 429.814,
+"text": "On the twenty-eighth of July, 1402, near Ankara, they met."
+},
+{
+"i": 82,
+"ch": 3,
+"par": 29,
+"w0": 1127,
+"start": 430.468,
+"end": 435.908,
+"text": "Part of Bayezid's army, recently conquered Anatolian Turks, changed sides in the middle of the battle."
+},
+{
+"i": 83,
+"ch": 3,
+"par": 29,
+"w0": 1143,
+"start": 436.288,
+"end": 437.808,
+"text": "The Thunderbolt was captured."
+},
+{
+"i": 84,
+"ch": 3,
+"par": 30,
+"w0": 1147,
+"start": 438.644,
+"end": 442.243,
+"text": "Later stories said Timur carried him around in an iron cage."
+},
+{
+"i": 85,
+"ch": 3,
+"par": 30,
+"w0": 1158,
+"start": 442.838,
+"end": 444.798,
+"text": "That detail is probably a legend."
+},
+{
+"i": 86,
+"ch": 3,
+"par": 30,
+"w0": 1164,
+"start": 445.537,
+"end": 452.388,
+"text": "What is certain is that Bayezid died in captivity the next year, and that the empire he left behind fell apart."
+},
+{
+"i": 87,
+"ch": 3,
+"par": 31,
+"w0": 1185,
+"start": 453.032,
+"end": 455.791,
+"text": "Four of his sons fought each other for eleven years."
+},
+{
+"i": 88,
+"ch": 3,
+"par": 31,
+"w0": 1195,
+"start": 456.416,
+"end": 460.095,
+"text": "Historians call it the Interregnum, the time between reigns."
+},
+{
+"i": 89,
+"ch": 3,
+"par": 31,
+"w0": 1204,
+"start": 460.806,
+"end": 462.086,
+"text": "Every brother had an army."
+},
+{
+"i": 90,
+"ch": 3,
+"par": 31,
+"w0": 1209,
+"start": 462.756,
+"end": 464.475,
+"text": "Every brother had foreign friends."
+},
+{
+"i": 91,
+"ch": 3,
+"par": 31,
+"w0": 1214,
+"start": 464.876,
+"end": 469.316,
+"text": "Byzantium, saved at the last moment, played them off against each other."
+},
+{
+"i": 92,
+"ch": 3,
+"par": 32,
+"w0": 1226,
+"start": 470.212,
+"end": 472.771,
+"text": "It almost ended the Ottoman story right there."
+},
+{
+"i": 93,
+"ch": 3,
+"par": 32,
+"w0": 1234,
+"start": 473.336,
+"end": 482.416,
+"text": "The empire survived only because one brother, Mehmed, outlasted and outfought all the others, and put the state back together by 1413."
+},
+{
+"i": 94,
+"ch": 3,
+"par": 33,
+"w0": 1256,
+"start": 483.262,
+"end": 485.142,
+"text": "The family never forgot the lesson."
+},
+{
+"i": 95,
+"ch": 3,
+"par": 33,
+"w0": 1262,
+"start": 485.576,
+"end": 489.015,
+"text": "A dynasty with too many princes could tear itself to pieces."
+},
+{
+"i": 96,
+"ch": 3,
+"par": 33,
+"w0": 1273,
+"start": 489.756,
+"end": 494.596,
+"text": "Their answer to that problem would one day become one of the most brutal laws in royal history."
+},
+{
+"i": 97,
+"ch": 3,
+"par": 34,
+"w0": 1291,
+"start": 495.512,
+"end": 497.752,
+"text": "But first, there was a city to take."
+},
+{
+"i": 98,
+"ch": 4,
+"par": 35,
+"w0": 1299,
+"start": 498.182,
+"end": 503.522,
+"text": "In 1444, Sultan Murad the Second did something almost unheard of."
+},
+{
+"i": 99,
+"ch": 4,
+"par": 35,
+"w0": 1310,
+"start": 503.896,
+"end": 508.976,
+"text": "He stepped down. He gave the throne to his son Mehmed, who was twelve years old, and retired."
+},
+{
+"i": 100,
+"ch": 4,
+"par": 36,
+"w0": 1328,
+"start": 509.566,
+"end": 514.486,
+"text": "Europe saw its chance. A crusading army marched toward the Black Sea coast."
+},
+{
+"i": 101,
+"ch": 4,
+"par": 36,
+"w0": 1341,
+"start": 514.975,
+"end": 519.135,
+"text": "The young sultan's advisers panicked and begged his father to come back."
+},
+{
+"i": 102,
+"ch": 4,
+"par": 37,
+"w0": 1353,
+"start": 519.871,
+"end": 525.911,
+"text": "A famous story says that Mehmed wrote to his father: \"If you are the sultan, come and lead your armies."
+},
+{
+"i": 103,
+"ch": 4,
+"par": 37,
+"w0": 1373,
+"start": 526.385,
+"end": 533.345,
+"text": "If I am the sultan, I order you to come and lead my armies.\" It is the kind of line that may have been polished over the centuries."
+},
+{
+"i": 104,
+"ch": 4,
+"par": 37,
+"w0": 1401,
+"start": 534.025,
+"end": 539.815,
+"text": "But Murad did return, and at Varna, in November 1444, he crushed the crusade."
+},
+{
+"i": 105,
+"ch": 4,
+"par": 38,
+"w0": 1415,
+"start": 540.641,
+"end": 541.841,
+"text": "Mehmed had to wait."
+},
+{
+"i": 106,
+"ch": 4,
+"par": 38,
+"w0": 1419,
+"start": 542.512,
+"end": 552.245,
+"text": "When his father died in 1451, he took the throne again, now nineteen years old, and many in Europe dismissed him as an inexperienced boy."
+},
+{
+"i": 107,
+"ch": 4,
+"par": 39,
+"w0": 1444,
+"start": 552.78,
+"end": 553.62,
+"text": "They were wrong."
+},
+{
+"i": 108,
+"ch": 4,
+"par": 40,
+"w0": 1447,
+"start": 554.46,
+"end": 557.34,
+"text": "Mehmed had one obsession: Constantinople."
+},
+{
+"i": 109,
+"ch": 4,
+"par": 40,
+"w0": 1452,
+"start": 557.954,
+"end": 566.873,
+"text": "For more than a thousand years, the city had been protected by the Theodosian Walls, a triple line of defenses on land and the sea on every other side."
+},
+{
+"i": 110,
+"ch": 4,
+"par": 40,
+"w0": 1481,
+"start": 567.354,
+"end": 569.913,
+"text": "Arabs, Bulgars, and Rus had all tried."
+},
+{
+"i": 111,
+"ch": 4,
+"par": 40,
+"w0": 1488,
+"start": 570.274,
+"end": 574.434,
+"text": "Only the crusaders of 1204 had broken in, and they had come by sea."
+},
+{
+"i": 112,
+"ch": 4,
+"par": 41,
+"w0": 1502,
+"start": 575.51,
+"end": 577.71,
+"text": "Mehmed's first move was a fortress."
+},
+{
+"i": 113,
+"ch": 4,
+"par": 41,
+"w0": 1508,
+"start": 578.074,
+"end": 586.054,
+"text": "In 1452, on the European shore of the Bosphorus, his workers built Rumeli Hisari in a matter of months."
+},
+{
+"i": 114,
+"ch": 4,
+"par": 41,
+"w0": 1527,
+"start": 586.724,
+"end": 590.684,
+"text": "Cannons on its walls could stop any ship trying to reach the city from the Black Sea."
+},
+{
+"i": 115,
+"ch": 4,
+"par": 41,
+"w0": 1544,
+"start": 591.245,
+"end": 594.536,
+"text": "Its Turkish nickname was blunt: the throat cutter."
+},
+{
+"i": 116,
+"ch": 4,
+"par": 42,
+"w0": 1552,
+"start": 595.318,
+"end": 597.037,
+"text": "His second move was a man."
+},
+{
+"i": 117,
+"ch": 4,
+"par": 42,
+"w0": 1558,
+"start": 597.762,
+"end": 604.482,
+"text": "A cannon founder named Urban, from Hungary, had first offered his services to the Byzantine emperor, who could not afford him."
+},
+{
+"i": 118,
+"ch": 4,
+"par": 42,
+"w0": 1579,
+"start": 605.062,
+"end": 612.382,
+"text": "Mehmed could. Urban cast for him a bronze gun so large that, by contemporary accounts, it took dozens of oxen to pull it."
+},
+{
+"i": 119,
+"ch": 4,
+"par": 43,
+"w0": 1602,
+"start": 612.988,
+"end": 617.428,
+"text": "In the spring of 1453, the sultan's army arrived outside the walls."
+},
+{
+"i": 120,
+"ch": 4,
+"par": 43,
+"w0": 1614,
+"start": 618.032,
+"end": 622.112,
+"text": "Most modern historians put it somewhere between fifty and eighty thousand men."
+},
+{
+"i": 121,
+"ch": 4,
+"par": 43,
+"w0": 1626,
+"start": 622.812,
+"end": 632.012,
+"text": "Inside, the last Byzantine emperor, Constantine the Eleventh, had perhaps seven or eight thousand defenders, Greeks and a few hundred Italian volunteers."
+},
+{
+"i": 122,
+"ch": 4,
+"par": 44,
+"w0": 1648,
+"start": 632.788,
+"end": 634.508,
+"text": "The great guns began to fire."
+},
+{
+"i": 123,
+"ch": 4,
+"par": 44,
+"w0": 1654,
+"start": 634.882,
+"end": 636.362,
+"text": "And the walls began to break."
+},
+{
+"i": 124,
+"ch": 5,
+"par": 45,
+"w0": 1660,
+"start": 636.912,
+"end": 638.911,
+"text": "The siege began on the sixth of April."
+},
+{
+"i": 125,
+"ch": 5,
+"par": 45,
+"w0": 1668,
+"start": 639.551,
+"end": 642.991,
+"text": "Day after day, the cannons smashed holes in the walls."
+},
+{
+"i": 126,
+"ch": 5,
+"par": 45,
+"w0": 1678,
+"start": 643.601,
+"end": 648.161,
+"text": "Night after night, the defenders filled them with earth, timber, and barrels."
+},
+{
+"i": 127,
+"ch": 5,
+"par": 46,
+"w0": 1690,
+"start": 648.827,
+"end": 653.907,
+"text": "The sea side was protected by a great chain across the mouth of the Golden Horn, the city's harbor."
+},
+{
+"i": 128,
+"ch": 5,
+"par": 46,
+"w0": 1709,
+"start": 654.501,
+"end": 656.301,
+"text": "Mehmed's fleet could not get past it."
+},
+{
+"i": 129,
+"ch": 5,
+"par": 47,
+"w0": 1716,
+"start": 657.207,
+"end": 664.727,
+"text": "On the twentieth of April, four Christian ships carrying soldiers and grain fought their way through the entire Ottoman fleet in front of both armies."
+},
+{
+"i": 130,
+"ch": 5,
+"par": 47,
+"w0": 1741,
+"start": 665.361,
+"end": 670.401,
+"text": "According to an eyewitness account, Mehmed rode his horse into the sea, shouting at his admirals."
+},
+{
+"i": 131,
+"ch": 5,
+"par": 47,
+"w0": 1757,
+"start": 670.771,
+"end": 672.331,
+"text": "The ships reached the harbor."
+},
+{
+"i": 132,
+"ch": 5,
+"par": 47,
+"w0": 1762,
+"start": 672.851,
+"end": 676.091,
+"text": "The city cheered. And the sultan needed a new idea."
+},
+{
+"i": 133,
+"ch": 5,
+"par": 48,
+"w0": 1772,
+"start": 676.978,
+"end": 678.019,
+"text": "So he went around it."
+},
+{
+"i": 134,
+"ch": 5,
+"par": 49,
+"w0": 1777,
+"start": 679.074,
+"end": 690.233,
+"text": "On the twenty-second of April, the Ottomans dragged some seventy ships out of the water, hauled them on greased timber rails over the hill behind the Genoese town of Galata, and slid them down into the Golden Horn."
+},
+{
+"i": 135,
+"ch": 5,
+"par": 49,
+"w0": 1815,
+"start": 690.628,
+"end": 694.108,
+"text": "The defenders woke up to find enemy ships inside their own harbor."
+},
+{
+"i": 136,
+"ch": 5,
+"par": 50,
+"w0": 1827,
+"start": 694.874,
+"end": 700.034,
+"text": "Before dawn on the twenty-ninth of May, 1453, the final assault came in waves."
+},
+{
+"i": 137,
+"ch": 5,
+"par": 50,
+"w0": 1841,
+"start": 700.708,
+"end": 705.468,
+"text": "First irregular troops, then Anatolian regiments, then the Janissaries."
+},
+{
+"i": 138,
+"ch": 5,
+"par": 50,
+"w0": 1850,
+"start": 706.158,
+"end": 710.878,
+"text": "A Genoese commander was badly wounded and carried away, and his men lost heart."
+},
+{
+"i": 139,
+"ch": 5,
+"par": 50,
+"w0": 1864,
+"start": 711.178,
+"end": 713.098,
+"text": "Ottoman soldiers got onto the walls."
+},
+{
+"i": 140,
+"ch": 5,
+"par": 50,
+"w0": 1870,
+"start": 713.678,
+"end": 714.878,
+"text": "The defense collapsed."
+},
+{
+"i": 141,
+"ch": 5,
+"par": 51,
+"w0": 1873,
+"start": 715.841,
+"end": 718.605,
+"text": "Constantine the Eleventh died fighting in the streets."
+},
+{
+"i": 142,
+"ch": 5,
+"par": 51,
+"w0": 1881,
+"start": 719.259,
+"end": 722.019,
+"text": "His body was never identified with certainty."
+},
+{
+"i": 143,
+"ch": 5,
+"par": 52,
+"w0": 1888,
+"start": 722.575,
+"end": 725.575,
+"text": "The city was sacked, as custom of war allowed."
+},
+{
+"i": 144,
+"ch": 5,
+"par": 52,
+"w0": 1897,
+"start": 726.249,
+"end": 733.449,
+"text": "Then Mehmed rode to the great church of Hagia Sophia, where terrified people had gathered to pray for a miracle."
+},
+{
+"i": 145,
+"ch": 5,
+"par": 52,
+"w0": 1917,
+"start": 734.019,
+"end": 735.979,
+"text": "He ordered it turned into a mosque."
+},
+{
+"i": 146,
+"ch": 5,
+"par": 52,
+"w0": 1924,
+"start": 736.699,
+"end": 741.139,
+"text": "Its mosaics were plastered over in later years, and minarets would rise beside it."
+},
+{
+"i": 147,
+"ch": 5,
+"par": 53,
+"w0": 1938,
+"start": 741.815,
+"end": 743.335,
+"text": "He was twenty-one years old."
+},
+{
+"i": 148,
+"ch": 5,
+"par": 53,
+"w0": 1943,
+"start": 743.819,
+"end": 747.418,
+"text": "From now on, he was called Fatih, the Conqueror."
+},
+{
+"i": 149,
+"ch": 5,
+"par": 54,
+"w0": 1952,
+"start": 748.305,
+"end": 750.225,
+"text": "Mehmed did not want a ruined city."
+},
+{
+"i": 150,
+"ch": 5,
+"par": 54,
+"w0": 1959,
+"start": 750.799,
+"end": 757.159,
+"text": "He wanted a capital. He brought in Muslims, Christians, and Jews from across his lands to repopulate it."
+},
+{
+"i": 151,
+"ch": 5,
+"par": 54,
+"w0": 1977,
+"start": 757.619,
+"end": 760.139,
+"text": "He named a new Greek Orthodox patriarch."
+},
+{
+"i": 152,
+"ch": 5,
+"par": 54,
+"w0": 1984,
+"start": 760.849,
+"end": 768.969,
+"text": "Over time, each faith community would run its own religious courts, schools, and charities, under the sultan's authority and paying his taxes."
+},
+{
+"i": 153,
+"ch": 5,
+"par": 55,
+"w0": 2006,
+"start": 769.519,
+"end": 772.239,
+"text": "And Mehmed wrote down the dynasty's hardest rule."
+},
+{
+"i": 154,
+"ch": 5,
+"par": 55,
+"w0": 2014,
+"start": 772.927,
+"end": 779.736,
+"text": "His law code said that whichever of his sons came to the throne could put his brothers to death, for the order of the world."
+},
+{
+"i": 155,
+"ch": 5,
+"par": 56,
+"w0": 2039,
+"start": 780.65,
+"end": 785.45,
+"text": "The empire would never again suffer eleven years of civil war between brothers."
+},
+{
+"i": 156,
+"ch": 5,
+"par": 56,
+"w0": 2052,
+"start": 785.814,
+"end": 789.773,
+"text": "But the price would be paid, for generations, by boys in the palace."
+},
+{
+"i": 157,
+"ch": 6,
+"par": 57,
+"w0": 2065,
+"start": 790.75,
+"end": 796.71,
+"text": "Mehmed's grandson Selim earned his nickname, Yavuz, often translated as the Grim."
+},
+{
+"i": 158,
+"ch": 6,
+"par": 57,
+"w0": 2077,
+"start": 797.244,
+"end": 801.404,
+"text": "He took the throne in 1512 by forcing his own father to abdicate."
+},
+{
+"i": 159,
+"ch": 6,
+"par": 57,
+"w0": 2090,
+"start": 801.944,
+"end": 803.224,
+"text": "Then he turned east."
+},
+{
+"i": 160,
+"ch": 6,
+"par": 58,
+"w0": 2094,
+"start": 803.77,
+"end": 810.13,
+"text": "In Iran, a young ruler named Shah Ismail had founded the Safavid dynasty and made Shia Islam its state faith."
+},
+{
+"i": 161,
+"ch": 6,
+"par": 58,
+"w0": 2114,
+"start": 810.794,
+"end": 816.554,
+"text": "His followers, the Kizilbash, wore red caps and were spreading through Ottoman Anatolia itself."
+},
+{
+"i": 162,
+"ch": 6,
+"par": 58,
+"w0": 2128,
+"start": 817.054,
+"end": 821.694,
+"text": "To Selim, it was both a religious challenge and a rebellion waiting to happen."
+},
+{
+"i": 163,
+"ch": 6,
+"par": 59,
+"w0": 2142,
+"start": 822.6,
+"end": 826.4,
+"text": "In August 1514, at Chaldiran, the two armies met."
+},
+{
+"i": 164,
+"ch": 6,
+"par": 59,
+"w0": 2151,
+"start": 826.764,
+"end": 829.764,
+"text": "The Safavid cavalry was brave and fast."
+},
+{
+"i": 165,
+"ch": 6,
+"par": 59,
+"w0": 2158,
+"start": 830.314,
+"end": 835.434,
+"text": "The Ottomans had cannons and Janissaries with firearms, behind a wall of chained carts."
+},
+{
+"i": 166,
+"ch": 6,
+"par": 59,
+"w0": 2172,
+"start": 836.014,
+"end": 837.614,
+"text": "The Shah's army was shattered."
+},
+{
+"i": 167,
+"ch": 6,
+"par": 60,
+"w0": 2177,
+"start": 838.51,
+"end": 845.87,
+"text": "Then Selim turned south, toward the greatest Muslim power of the Middle East: the Mamluk Sultanate of Egypt and Syria."
+},
+{
+"i": 168,
+"ch": 6,
+"par": 61,
+"w0": 2197,
+"start": 846.421,
+"end": 852.165,
+"text": "In 1516, at Marj Dabiq near Aleppo, the Mamluk sultan died on the battlefield."
+},
+{
+"i": 169,
+"ch": 6,
+"par": 61,
+"w0": 2211,
+"start": 852.735,
+"end": 857.455,
+"text": "In January 1517, the Ottomans defeated the Mamluks again outside Cairo."
+},
+{
+"i": 170,
+"ch": 6,
+"par": 61,
+"w0": 2222,
+"start": 858.085,
+"end": 861.005,
+"text": "The last Mamluk sultan was hanged at one of the city's gates."
+},
+{
+"i": 171,
+"ch": 6,
+"par": 62,
+"w0": 2234,
+"start": 861.861,
+"end": 868.981,
+"text": "In just a few years, Selim had taken Syria, Egypt, and the protection of Islam's holiest cities, Mecca and Medina."
+},
+{
+"i": 172,
+"ch": 6,
+"par": 62,
+"w0": 2254,
+"start": 869.355,
+"end": 872.634,
+"text": "He took the title Servant of the Two Holy Sanctuaries."
+},
+{
+"i": 173,
+"ch": 6,
+"par": 62,
+"w0": 2264,
+"start": 873.335,
+"end": 884.215,
+"text": "Later Ottoman tradition would also claim that the last caliph in Cairo had handed his title to Selim, though historians think that story was mostly told much later, when the claim became useful."
+},
+{
+"i": 174,
+"ch": 6,
+"par": 63,
+"w0": 2297,
+"start": 885.091,
+"end": 889.451,
+"text": "By some measures, the empire nearly doubled in size in his eight-year reign."
+},
+{
+"i": 175,
+"ch": 6,
+"par": 63,
+"w0": 2310,
+"start": 889.995,
+"end": 897.395,
+"text": "The frontier camp of Osman now controlled the trade routes of the eastern Mediterranean, the grain of the Nile, and the pilgrim roads of Arabia."
+},
+{
+"i": 176,
+"ch": 6,
+"par": 64,
+"w0": 2335,
+"start": 897.946,
+"end": 899.904,
+"text": "Selim died in 1520."
+},
+{
+"i": 177,
+"ch": 6,
+"par": 64,
+"w0": 2339,
+"start": 900.449,
+"end": 909.288,
+"text": "He left his only surviving son a treasury full of gold, an army that had not lost, and an empire stretching from the Danube to the Nile."
+},
+{
+"i": 178,
+"ch": 6,
+"par": 65,
+"w0": 2366,
+"start": 910.255,
+"end": 913.135,
+"text": "That son would take the Ottomans to their highest point."
+},
+{
+"i": 179,
+"ch": 7,
+"par": 66,
+"w0": 2376,
+"start": 913.775,
+"end": 916.895,
+"text": "In Europe, they called him Suleiman the Magnificent."
+},
+{
+"i": 180,
+"ch": 7,
+"par": 66,
+"w0": 2384,
+"start": 917.549,
+"end": 921.389,
+"text": "At home, his people called him Kanuni, the Lawgiver."
+},
+{
+"i": 181,
+"ch": 7,
+"par": 66,
+"w0": 2393,
+"start": 921.999,
+"end": 925.678,
+"text": "He ruled for forty-six years, longer than any other sultan."
+},
+{
+"i": 182,
+"ch": 7,
+"par": 67,
+"w0": 2403,
+"start": 926.555,
+"end": 927.955,
+"text": "He began with a march north."
+},
+{
+"i": 183,
+"ch": 7,
+"par": 67,
+"w0": 2409,
+"start": 928.269,
+"end": 932.809,
+"text": "In 1521, he took Belgrade, the key fortress on the Danube."
+},
+{
+"i": 184,
+"ch": 7,
+"par": 67,
+"w0": 2420,
+"start": 933.239,
+"end": 942.059,
+"text": "In 1522, he besieged the island of Rhodes and let its crusader knights, the Knights of Saint John, sail away with honor."
+},
+{
+"i": 185,
+"ch": 7,
+"par": 68,
+"w0": 2442,
+"start": 942.864,
+"end": 952.692,
+"text": "Then came Hungary. On the twenty-ninth of August, 1526, at Mohacs, the Ottoman army destroyed the Hungarian army in a few hours."
+},
+{
+"i": 186,
+"ch": 7,
+"par": 68,
+"w0": 2464,
+"start": 953.355,
+"end": 957.034,
+"text": "The young King Louis the Second drowned in a stream as he fled."
+},
+{
+"i": 187,
+"ch": 7,
+"par": 68,
+"w0": 2477,
+"start": 957.325,
+"end": 964.205,
+"text": "The medieval kingdom of Hungary fell apart, and the Ottomans and the Habsburgs would fight over its pieces for the next hundred and fifty years."
+},
+{
+"i": 188,
+"ch": 7,
+"par": 69,
+"w0": 2502,
+"start": 964.881,
+"end": 968.821,
+"text": "In 1529, Suleiman reached Vienna itself."
+},
+{
+"i": 189,
+"ch": 7,
+"par": 69,
+"w0": 2508,
+"start": 969.245,
+"end": 974.445,
+"text": "But heavy rain had bogged down his heavy guns, the season was late, and the walls held."
+},
+{
+"i": 190,
+"ch": 7,
+"par": 69,
+"w0": 2525,
+"start": 974.925,
+"end": 976.845,
+"text": "In October, he turned back."
+},
+{
+"i": 191,
+"ch": 7,
+"par": 69,
+"w0": 2530,
+"start": 977.045,
+"end": 985.805,
+"text": "It was the first sign that even this empire had a range limit: an army that marched from Istanbul every spring could only fight for a few months before winter."
+},
+{
+"i": 192,
+"ch": 7,
+"par": 70,
+"w0": 2560,
+"start": 986.681,
+"end": 992.761,
+"text": "He was also a poet, who wrote love poems under a pen name, Muhibbi, meaning the affectionate one."
+},
+{
+"i": 193,
+"ch": 7,
+"par": 70,
+"w0": 2578,
+"start": 993.295,
+"end": 1000.095,
+"text": "At home, Suleiman's laws regulated everything from taxes to market prices, working alongside Islamic law."
+},
+{
+"i": 194,
+"ch": 7,
+"par": 70,
+"w0": 2593,
+"start": 1000.725,
+"end": 1010.804,
+"text": "His chief architect, Sinan, would raise hundreds of buildings over a career of about fifty years, including the Suleymaniye Mosque, which still crowns one of Istanbul's hills."
+},
+{
+"i": 195,
+"ch": 7,
+"par": 71,
+"w0": 2620,
+"start": 1011.451,
+"end": 1013.85,
+"text": "And in the palace, something new happened."
+},
+{
+"i": 196,
+"ch": 7,
+"par": 71,
+"w0": 2627,
+"start": 1014.535,
+"end": 1020.815,
+"text": "Suleiman fell in love with a woman from Ruthenia, in what is now Ukraine, who had been captured and enslaved."
+},
+{
+"i": 197,
+"ch": 7,
+"par": 71,
+"w0": 2647,
+"start": 1021.575,
+"end": 1024.775,
+"text": "Her name was Hurrem. Europe knew her as Roxelana."
+},
+{
+"i": 198,
+"ch": 7,
+"par": 71,
+"w0": 2656,
+"start": 1025.345,
+"end": 1030.425,
+"text": "Suleiman freed her and married her, something no sultan had done for generations."
+},
+{
+"i": 199,
+"ch": 7,
+"par": 72,
+"w0": 2669,
+"start": 1030.975,
+"end": 1033.055,
+"text": "But a palace is not a love story."
+},
+{
+"i": 200,
+"ch": 7,
+"par": 72,
+"w0": 2677,
+"start": 1033.335,
+"end": 1040.718,
+"text": "In 1536, Suleiman's closest friend and grand vizier, Ibrahim Pasha, was executed."
+},
+{
+"i": 201,
+"ch": 7,
+"par": 72,
+"w0": 2689,
+"start": 1041.105,
+"end": 1050.205,
+"text": "In 1553, Suleiman had his own eldest son, Mustafa, a popular prince who was not Hurrem's son, strangled in the royal tent."
+},
+{
+"i": 202,
+"ch": 7,
+"par": 72,
+"w0": 2711,
+"start": 1050.525,
+"end": 1052.844,
+"text": "Many at court blamed Hurrem's influence."
+},
+{
+"i": 203,
+"ch": 7,
+"par": 72,
+"w0": 2717,
+"start": 1053.475,
+"end": 1056.395,
+"text": "Historians still argue about how much of that is true."
+},
+{
+"i": 204,
+"ch": 7,
+"par": 73,
+"w0": 2727,
+"start": 1057.082,
+"end": 1062.676,
+"text": "In 1566, the old sultan died in his tent during a siege in Hungary."
+},
+{
+"i": 205,
+"ch": 7,
+"par": 73,
+"w0": 2741,
+"start": 1063.176,
+"end": 1069.644,
+"text": "His ministers hid his death from the army for weeks, so the soldiers would not riot before the new sultan was ready."
+},
+{
+"i": 206,
+"ch": 7,
+"par": 74,
+"w0": 2763,
+"start": 1070.291,
+"end": 1075.651,
+"text": "The empire looked unstoppable. But its greatest battles were about to move to the water."
+},
+{
+"i": 207,
+"ch": 8,
+"par": 75,
+"w0": 2778,
+"start": 1076.481,
+"end": 1082.081,
+"text": "At sea, the Ottomans had a secret weapon: corsairs who became admirals."
+},
+{
+"i": 208,
+"ch": 8,
+"par": 76,
+"w0": 2790,
+"start": 1083.031,
+"end": 1087.111,
+"text": "The most famous was Hayreddin, known in Europe as Barbarossa."
+},
+{
+"i": 209,
+"ch": 8,
+"par": 76,
+"w0": 2800,
+"start": 1087.735,
+"end": 1093.055,
+"text": "He began as a privateer raiding along the North African coast, and he offered Algiers to the sultan."
+},
+{
+"i": 210,
+"ch": 8,
+"par": 76,
+"w0": 2818,
+"start": 1093.485,
+"end": 1095.844,
+"text": "Suleiman made him grand admiral."
+},
+{
+"i": 211,
+"ch": 8,
+"par": 76,
+"w0": 2823,
+"start": 1096.135,
+"end": 1103.788,
+"text": "In 1538, at Preveza, off the coast of Greece, he defeated a fleet assembled by the pope, Venice, and the Habsburgs."
+},
+{
+"i": 212,
+"ch": 8,
+"par": 76,
+"w0": 2844,
+"start": 1104.479,
+"end": 1108.319,
+"text": "For a generation, the eastern Mediterranean was an Ottoman lake."
+},
+{
+"i": 213,
+"ch": 8,
+"par": 77,
+"w0": 2854,
+"start": 1108.965,
+"end": 1111.325,
+"text": "And Ottoman ships went much further."
+},
+{
+"i": 214,
+"ch": 8,
+"par": 77,
+"w0": 2860,
+"start": 1111.549,
+"end": 1116.679,
+"text": "In the Red Sea and the Indian Ocean, they fought the Portuguese for control of the spice trade."
+},
+{
+"i": 215,
+"ch": 8,
+"par": 77,
+"w0": 2878,
+"start": 1116.679,
+"end": 1126.479,
+"text": "In the 1560s, the sultan sent gunners and cannon founders all the way to Aceh, on the island of Sumatra, to help a Muslim sultanate there resist the Portuguese."
+},
+{
+"i": 216,
+"ch": 8,
+"par": 78,
+"w0": 2907,
+"start": 1127.485,
+"end": 1130.004,
+"text": "Ottoman sailors also studied the wider world."
+},
+{
+"i": 217,
+"ch": 8,
+"par": 78,
+"w0": 2914,
+"start": 1130.679,
+"end": 1138.959,
+"text": "In 1513, an admiral named Piri Reis drew a world map using many sources, including, he wrote, a map made by Columbus."
+},
+{
+"i": 218,
+"ch": 8,
+"par": 78,
+"w0": 2936,
+"start": 1139.399,
+"end": 1142.559,
+"text": "A surviving fragment shows the coast of South America."
+},
+{
+"i": 219,
+"ch": 8,
+"par": 78,
+"w0": 2945,
+"start": 1143.189,
+"end": 1146.109,
+"text": "It is still kept in Istanbul's Topkapi Palace."
+},
+{
+"i": 220,
+"ch": 8,
+"par": 79,
+"w0": 2953,
+"start": 1147.085,
+"end": 1151.165,
+"text": "But the sea also produced the empire's first famous failures."
+},
+{
+"i": 221,
+"ch": 8,
+"par": 80,
+"w0": 2963,
+"start": 1151.755,
+"end": 1158.695,
+"text": "In 1565, a huge Ottoman fleet attacked Malta, the new home of the Knights of Saint John."
+},
+{
+"i": 222,
+"ch": 8,
+"par": 80,
+"w0": 2980,
+"start": 1159.069,
+"end": 1161.229,
+"text": "The siege lasted almost four months."
+},
+{
+"i": 223,
+"ch": 8,
+"par": 80,
+"w0": 2986,
+"start": 1161.949,
+"end": 1165.149,
+"text": "The knights held on, and the Ottomans sailed away."
+},
+{
+"i": 224,
+"ch": 8,
+"par": 81,
+"w0": 2995,
+"start": 1165.699,
+"end": 1169.618,
+"text": "Then, in 1570, the Ottomans invaded Venetian Cyprus."
+},
+{
+"i": 225,
+"ch": 8,
+"par": 81,
+"w0": 3003,
+"start": 1170.288,
+"end": 1174.768,
+"text": "In response, a Holy League of Spain, Venice, and the pope sent its fleet east."
+},
+{
+"i": 226,
+"ch": 8,
+"par": 81,
+"w0": 3018,
+"start": 1175.457,
+"end": 1183.201,
+"text": "On the seventh of October, 1571, near Lepanto, in the largest galley battle in history, the Ottoman fleet was destroyed."
+},
+{
+"i": 227,
+"ch": 8,
+"par": 82,
+"w0": 3038,
+"start": 1183.889,
+"end": 1185.169,
+"text": "Europe celebrated."
+},
+{
+"i": 228,
+"ch": 8,
+"par": 82,
+"w0": 3040,
+"start": 1185.823,
+"end": 1199.173,
+"text": "But according to Venetian reports, the grand vizier Sokollu Mehmed Pasha, himself a boy taken by the devshirme from Bosnia, told the Venetian envoy something like this: by taking Cyprus, we cut off your arm."
+},
+{
+"i": 229,
+"ch": 8,
+"par": 82,
+"w0": 3075,
+"start": 1199.173,
+"end": 1201.812,
+"text": "By beating our fleet, you only shaved our beard."
+},
+{
+"i": 230,
+"ch": 8,
+"par": 82,
+"w0": 3084,
+"start": 1202.535,
+"end": 1203.869,
+"text": "A beard grows back."
+},
+{
+"i": 231,
+"ch": 8,
+"par": 83,
+"w0": 3088,
+"start": 1204.473,
+"end": 1208.432,
+"text": "He was right. Within about a year, a new Ottoman fleet put to sea."
+},
+{
+"i": 232,
+"ch": 8,
+"par": 83,
+"w0": 3102,
+"start": 1209.107,
+"end": 1211.507,
+"text": "And Cyprus stayed Ottoman for three centuries."
+},
+{
+"i": 233,
+"ch": 8,
+"par": 84,
+"w0": 3109,
+"start": 1212.453,
+"end": 1215.972,
+"text": "Back on land, something else was spreading through Istanbul: coffee."
+},
+{
+"i": 234,
+"ch": 8,
+"par": 84,
+"w0": 3119,
+"start": 1217.297,
+"end": 1221.457,
+"text": "Coffee houses opened in the mid-1500s, and soon they were everywhere."
+},
+{
+"i": 235,
+"ch": 8,
+"par": 84,
+"w0": 3130,
+"start": 1221.767,
+"end": 1223.647,
+"text": "Religious scholars worried about them."
+},
+{
+"i": 236,
+"ch": 8,
+"par": 84,
+"w0": 3135,
+"start": 1224.107,
+"end": 1231.946,
+"text": "Sultans sometimes closed them. Men kept going anyway, to talk, play games, listen to storytellers, and complain about the government."
+},
+{
+"i": 237,
+"ch": 8,
+"par": 85,
+"w0": 3155,
+"start": 1232.815,
+"end": 1237.481,
+"text": "Which was a problem. Because the government was about to give them a great deal to complain about."
+},
+{
+"i": 238,
+"ch": 9,
+"par": 86,
+"w0": 3173,
+"start": 1238.123,
+"end": 1243.222,
+"text": "In 1595, a new sultan, Mehmed the Third, came to the throne."
+},
+{
+"i": 239,
+"ch": 9,
+"par": 86,
+"w0": 3185,
+"start": 1243.638,
+"end": 1247.85,
+"text": "Following the law of his ancestor, he had nineteen of his brothers put to death."
+},
+{
+"i": 240,
+"ch": 9,
+"par": 86,
+"w0": 3200,
+"start": 1248.337,
+"end": 1249.577,
+"text": "Some of them were children."
+},
+{
+"i": 241,
+"ch": 9,
+"par": 86,
+"w0": 3205,
+"start": 1250.227,
+"end": 1255.787,
+"text": "Their small coffins were carried out of the palace in front of the people of Istanbul, and the city was horrified."
+},
+{
+"i": 242,
+"ch": 9,
+"par": 87,
+"w0": 3226,
+"start": 1256.673,
+"end": 1258.313,
+"text": "That was the end of the old system."
+},
+{
+"i": 243,
+"ch": 9,
+"par": 87,
+"w0": 3234,
+"start": 1258.687,
+"end": 1264.227,
+"text": "In 1603, the next sultan, Ahmed the First, spared his brother."
+},
+{
+"i": 244,
+"ch": 9,
+"par": 87,
+"w0": 3245,
+"start": 1264.837,
+"end": 1269.477,
+"text": "Over time, princes were no longer sent out to govern provinces and learn the job."
+},
+{
+"i": 245,
+"ch": 9,
+"par": 87,
+"w0": 3260,
+"start": 1270.087,
+"end": 1274.007,
+"text": "Instead, they were kept inside a secluded part of the palace harem."
+},
+{
+"i": 246,
+"ch": 9,
+"par": 87,
+"w0": 3272,
+"start": 1274.637,
+"end": 1277.116,
+"text": "Europeans would later call it the Cage."
+},
+{
+"i": 247,
+"ch": 9,
+"par": 88,
+"w0": 3279,
+"start": 1277.613,
+"end": 1284.933,
+"text": "A prince could spend decades there, cut off from the world, never knowing whether the next visitor brought his crown or his executioner."
+},
+{
+"i": 248,
+"ch": 9,
+"par": 88,
+"w0": 3302,
+"start": 1285.547,
+"end": 1287.267,
+"text": "Some came out unprepared to rule."
+},
+{
+"i": 249,
+"ch": 9,
+"par": 88,
+"w0": 3308,
+"start": 1287.827,
+"end": 1292.267,
+"text": "And the throne now passed to the oldest male of the family, not to the sultan's son."
+},
+{
+"i": 250,
+"ch": 9,
+"par": 89,
+"w0": 3325,
+"start": 1292.817,
+"end": 1296.776,
+"text": "As the sultans grew more remote, power moved to the people around them."
+},
+{
+"i": 251,
+"ch": 9,
+"par": 89,
+"w0": 3338,
+"start": 1297.306,
+"end": 1303.066,
+"text": "The mothers of sultans, the Valide Sultans, became some of the most powerful figures in the empire."
+},
+{
+"i": 252,
+"ch": 9,
+"par": 89,
+"w0": 3355,
+"start": 1303.706,
+"end": 1305.745,
+"text": "Later writers called it the Sultanate of Women."
+},
+{
+"i": 253,
+"ch": 9,
+"par": 89,
+"w0": 3363,
+"start": 1306.127,
+"end": 1315.329,
+"text": "The most famous was Kosem Sultan, the mother of two sultans, who ruled as regent for years before she was murdered in the palace in 1651."
+},
+{
+"i": 254,
+"ch": 9,
+"par": 90,
+"w0": 3389,
+"start": 1316.421,
+"end": 1320.461,
+"text": "The Janissaries changed too. Once they had been unmarried slave soldiers."
+},
+{
+"i": 255,
+"ch": 9,
+"par": 90,
+"w0": 3400,
+"start": 1321.055,
+"end": 1326.055,
+"text": "Now many were married, worked side jobs as shopkeepers, and passed their positions on."
+},
+{
+"i": 256,
+"ch": 9,
+"par": 90,
+"w0": 3414,
+"start": 1326.755,
+"end": 1330.234,
+"text": "When their pay was late or the coins were debased, they rioted."
+},
+{
+"i": 257,
+"ch": 9,
+"par": 90,
+"w0": 3426,
+"start": 1330.475,
+"end": 1333.855,
+"text": "In 1622, they did the unthinkable."
+},
+{
+"i": 258,
+"ch": 9,
+"par": 90,
+"w0": 3432,
+"start": 1334.394,
+"end": 1339.841,
+"text": "They rose against the young Sultan Osman the Second, who wanted to reform them, and killed him."
+},
+{
+"i": 259,
+"ch": 9,
+"par": 90,
+"w0": 3449,
+"start": 1340.385,
+"end": 1344.128,
+"text": "It was the first time Ottoman subjects had killed their own sultan."
+},
+{
+"i": 260,
+"ch": 9,
+"par": 91,
+"w0": 3461,
+"start": 1344.976,
+"end": 1346.936,
+"text": "Some sultans fought back hard."
+},
+{
+"i": 261,
+"ch": 9,
+"par": 91,
+"w0": 3466,
+"start": 1347.231,
+"end": 1362.125,
+"text": "Murad the Fourth, who took real control in the 1630s, banned coffee houses and tobacco, and by contemporary accounts, he walked the streets of Istanbul at night in disguise to catch anyone breaking his rules, and had some of them executed on the spot."
+},
+{
+"i": 262,
+"ch": 9,
+"par": 91,
+"w0": 3510,
+"start": 1362.813,
+"end": 1368.143,
+"text": "He also led his armies east and took Baghdad back from the Safavids in 1638."
+},
+{
+"i": 263,
+"ch": 9,
+"par": 92,
+"w0": 3525,
+"start": 1369.489,
+"end": 1371.289,
+"text": "It sounds like an empire in collapse."
+},
+{
+"i": 264,
+"ch": 9,
+"par": 92,
+"w0": 3532,
+"start": 1372.043,
+"end": 1375.883,
+"text": "It was not. Historians today stress that the Ottomans adapted."
+},
+{
+"i": 265,
+"ch": 9,
+"par": 92,
+"w0": 3542,
+"start": 1376.253,
+"end": 1385.193,
+"text": "In 1656, a tough old official named Koprulu Mehmed Pasha was made grand vizier, demanded real power, and got it."
+},
+{
+"i": 266,
+"ch": 9,
+"par": 92,
+"w0": 3562,
+"start": 1385.803,
+"end": 1392.083,
+"text": "He and his family restored order, refilled the treasury, and took Crete after a war that lasted decades."
+},
+{
+"i": 267,
+"ch": 9,
+"par": 93,
+"w0": 3580,
+"start": 1393.059,
+"end": 1397.859,
+"text": "By the 1680s, the Koprulu revival had the empire feeling strong again."
+},
+{
+"i": 268,
+"ch": 9,
+"par": 93,
+"w0": 3592,
+"start": 1398.553,
+"end": 1402.072,
+"text": "Strong enough to go back to the city that Suleiman could not take."
+},
+{
+"i": 269,
+"ch": 10,
+"par": 94,
+"w0": 3605,
+"start": 1402.579,
+"end": 1410.858,
+"text": "In the summer of 1683, Grand Vizier Kara Mustafa Pasha marched on Vienna with one of the largest armies the Ottomans had ever sent into Europe."
+},
+{
+"i": 270,
+"ch": 10,
+"par": 95,
+"w0": 3631,
+"start": 1411.408,
+"end": 1413.968,
+"text": "On the fourteenth of July, the siege began."
+},
+{
+"i": 271,
+"ch": 10,
+"par": 95,
+"w0": 3639,
+"start": 1414.647,
+"end": 1419.447,
+"text": "The Ottoman engineers dug trenches and tunnels toward the walls and blew mines under them."
+},
+{
+"i": 272,
+"ch": 10,
+"par": 95,
+"w0": 3654,
+"start": 1419.947,
+"end": 1427.826,
+"text": "Inside, Count Ernst Rudiger von Starhemberg held the walls with a garrison of perhaps fifteen thousand soldiers, plus armed citizens."
+},
+{
+"i": 273,
+"ch": 10,
+"par": 95,
+"w0": 3674,
+"start": 1428.267,
+"end": 1434.307,
+"text": "Week after week, the mines exploded, the walls cracked, and the defenders threw up new barricades behind them."
+},
+{
+"i": 274,
+"ch": 10,
+"par": 95,
+"w0": 3692,
+"start": 1434.947,
+"end": 1439.107,
+"text": "Disease spread. By September, the city was running out of men and food."
+},
+{
+"i": 275,
+"ch": 10,
+"par": 95,
+"w0": 3705,
+"start": 1439.747,
+"end": 1444.003,
+"text": "Many historians think one more big assault might have finished it."
+},
+{
+"i": 276,
+"ch": 10,
+"par": 96,
+"w0": 3716,
+"start": 1444.003,
+"end": 1445.403,
+"text": "But Vienna was not alone."
+},
+{
+"i": 277,
+"ch": 10,
+"par": 96,
+"w0": 3721,
+"start": 1445.767,
+"end": 1451.927,
+"text": "A relief army of Germans, Austrians, and Poles was gathering, led by the king of Poland, Jan Sobieski."
+},
+{
+"i": 278,
+"ch": 10,
+"par": 97,
+"w0": 3739,
+"start": 1452.903,
+"end": 1458.343,
+"text": "On the twelfth of September, 1683, they came down from the hills of the Kahlenberg, above the city."
+},
+{
+"i": 279,
+"ch": 10,
+"par": 97,
+"w0": 3757,
+"start": 1458.947,
+"end": 1465.667,
+"text": "In the late afternoon, the Polish winged hussars led one of the largest cavalry charges in history straight into the Ottoman camp."
+},
+{
+"i": 280,
+"ch": 10,
+"par": 97,
+"w0": 3779,
+"start": 1466.447,
+"end": 1468.807,
+"text": "Kara Mustafa's army broke and ran."
+},
+{
+"i": 281,
+"ch": 10,
+"par": 98,
+"w0": 3785,
+"start": 1469.424,
+"end": 1474.105,
+"text": "On Christmas Day that year, in Belgrade, he was executed by order of the sultan."
+},
+{
+"i": 282,
+"ch": 10,
+"par": 98,
+"w0": 3800,
+"start": 1474.758,
+"end": 1478.998,
+"text": "He was strangled with a silk cord, as tradition demanded for high officials."
+},
+{
+"i": 283,
+"ch": 10,
+"par": 99,
+"w0": 3813,
+"start": 1479.944,
+"end": 1486.624,
+"text": "You may have heard that Viennese bakers celebrated the victory by inventing the croissant, shaped like the crescent on Ottoman flags."
+},
+{
+"i": 284,
+"ch": 10,
+"par": 99,
+"w0": 3834,
+"start": 1487.267,
+"end": 1488.684,
+"text": "It is a lovely story."
+},
+{
+"i": 285,
+"ch": 10,
+"par": 99,
+"w0": 3839,
+"start": 1489.035,
+"end": 1490.785,
+"text": "It is almost certainly made up."
+},
+{
+"i": 286,
+"ch": 10,
+"par": 100,
+"w0": 3845,
+"start": 1491.64,
+"end": 1493.88,
+"text": "What is real is what came next."
+},
+{
+"i": 287,
+"ch": 10,
+"par": 100,
+"w0": 3852,
+"start": 1494.334,
+"end": 1498.814,
+"text": "The Habsburgs and their allies formed a new Holy League and pushed down the Danube."
+},
+{
+"i": 288,
+"ch": 10,
+"par": 100,
+"w0": 3867,
+"start": 1499.244,
+"end": 1509.751,
+"text": "Buda fell in 1686. In 1699, at Karlowitz, the Ottomans signed their first great peace of defeat, giving up most of Hungary and Transylvania."
+},
+{
+"i": 289,
+"ch": 10,
+"par": 101,
+"w0": 3891,
+"start": 1510.317,
+"end": 1513.517,
+"text": "For three hundred years, Ottoman armies had marched into Europe."
+},
+{
+"i": 290,
+"ch": 10,
+"par": 101,
+"w0": 3901,
+"start": 1514.291,
+"end": 1517.531,
+"text": "Now, for the first time, the border was moving the other way."
+},
+{
+"i": 291,
+"ch": 10,
+"par": 102,
+"w0": 3913,
+"start": 1518.437,
+"end": 1524.34,
+"text": "The question for the next century was simple: could the empire learn from its enemies fast enough to survive?"
+},
+{
+"i": 292,
+"ch": 11,
+"par": 103,
+"w0": 3932,
+"start": 1525.055,
+"end": 1527.295,
+"text": "At first, the answer looked like yes."
+},
+{
+"i": 293,
+"ch": 11,
+"par": 104,
+"w0": 3939,
+"start": 1527.875,
+"end": 1534.555,
+"text": "In the early 1700s, under Sultan Ahmed the Third, the empire enjoyed a period later called the Tulip Era."
+},
+{
+"i": 294,
+"ch": 11,
+"par": 104,
+"w0": 3958,
+"start": 1535.149,
+"end": 1539.509,
+"text": "Gardens, palaces, poetry, and a craze for rare tulip bulbs."
+},
+{
+"i": 295,
+"ch": 11,
+"par": 104,
+"w0": 3968,
+"start": 1540.199,
+"end": 1544.959,
+"text": "Ottoman envoys went to Paris and came back describing French palaces and gardens."
+},
+{
+"i": 296,
+"ch": 11,
+"par": 105,
+"w0": 3981,
+"start": 1545.549,
+"end": 1554.569,
+"text": "In 1727, a Hungarian-born convert named Ibrahim Muteferrika won permission to open the first Ottoman-Turkish printing press."
+},
+{
+"i": 297,
+"ch": 11,
+"par": 105,
+"w0": 3998,
+"start": 1555.218,
+"end": 1567.398,
+"text": "Jewish, Armenian, and Greek printers in the empire had been printing books for more than two centuries, but now books in Ottoman Turkish rolled off the press, beginning in 1729 with a dictionary."
+},
+{
+"i": 298,
+"ch": 11,
+"par": 106,
+"w0": 4031,
+"start": 1568.194,
+"end": 1571.353,
+"text": "And around the same time, the fashion traveled the other way."
+},
+{
+"i": 299,
+"ch": 11,
+"par": 106,
+"w0": 4042,
+"start": 1571.558,
+"end": 1574.997,
+"text": "In France, an upholstered seat named after the Ottomans appeared."
+},
+{
+"i": 300,
+"ch": 11,
+"par": 106,
+"w0": 4052,
+"start": 1575.638,
+"end": 1578.637,
+"text": "In English, it became the ottoman: a footstool."
+},
+{
+"i": 301,
+"ch": 11,
+"par": 106,
+"w0": 4060,
+"start": 1579.3,
+"end": 1583.383,
+"text": "The empire that once terrified Europe was now a place to rest your feet."
+},
+{
+"i": 302,
+"ch": 11,
+"par": 107,
+"w0": 4074,
+"start": 1584.272,
+"end": 1587.271,
+"text": "Ottoman officials also watched another warning from the south."
+},
+{
+"i": 303,
+"ch": 11,
+"par": 107,
+"w0": 4083,
+"start": 1587.586,
+"end": 1595.646,
+"text": "In 1798, Napoleon Bonaparte landed in Egypt, still an Ottoman province, and beat its Mamluk defenders in weeks."
+},
+{
+"i": 304,
+"ch": 11,
+"par": 107,
+"w0": 4101,
+"start": 1596.296,
+"end": 1599.536,
+"text": "A European army had walked into the heart of the Muslim world."
+},
+{
+"i": 305,
+"ch": 11,
+"par": 107,
+"w0": 4113,
+"start": 1600.186,
+"end": 1605.626,
+"text": "The French were driven out within three years, with British and Ottoman forces, but the lesson was clear."
+},
+{
+"i": 306,
+"ch": 11,
+"par": 108,
+"w0": 4131,
+"start": 1606.412,
+"end": 1608.412,
+"text": "But the elegance at home hid danger."
+},
+{
+"i": 307,
+"ch": 11,
+"par": 108,
+"w0": 4138,
+"start": 1608.807,
+"end": 1618.593,
+"text": "In 1730, a Janissary-led revolt, started by a former sailor named Patrona Halil, overthrew the sultan and executed the grand vizier."
+},
+{
+"i": 308,
+"ch": 11,
+"par": 109,
+"w0": 4159,
+"start": 1619.408,
+"end": 1621.928,
+"text": "And to the north, a new giant was rising."
+},
+{
+"i": 309,
+"ch": 11,
+"par": 109,
+"w0": 4168,
+"start": 1622.582,
+"end": 1627.742,
+"text": "Peter the Great had built Russia a modern army and navy, and his successors wanted the Black Sea."
+},
+{
+"i": 310,
+"ch": 11,
+"par": 110,
+"w0": 4186,
+"start": 1628.498,
+"end": 1635.158,
+"text": "In 1774, after a disastrous war, the Ottomans signed the treaty of Kucuk Kaynarca."
+},
+{
+"i": 311,
+"ch": 11,
+"par": 110,
+"w0": 4200,
+"start": 1635.672,
+"end": 1641.432,
+"text": "Russia gained a foothold on the Black Sea and a claim to speak for the sultan's Orthodox Christian subjects."
+},
+{
+"i": 312,
+"ch": 11,
+"par": 110,
+"w0": 4219,
+"start": 1642.102,
+"end": 1647.142,
+"text": "The Crimean Khanate, an ally of the Ottomans for three centuries, became independent."
+},
+{
+"i": 313,
+"ch": 11,
+"par": 110,
+"w0": 4232,
+"start": 1647.572,
+"end": 1652.198,
+"text": "In 1783, Russia simply annexed it."
+},
+{
+"i": 314,
+"ch": 11,
+"par": 111,
+"w0": 4238,
+"start": 1652.198,
+"end": 1655.158,
+"text": "Sultan Selim the Third understood the danger."
+},
+{
+"i": 315,
+"ch": 11,
+"par": 111,
+"w0": 4245,
+"start": 1655.542,
+"end": 1660.902,
+"text": "He built a new European-style army, the Nizam-i Cedid, the New Order."
+},
+{
+"i": 316,
+"ch": 11,
+"par": 111,
+"w0": 4257,
+"start": 1661.342,
+"end": 1664.662,
+"text": "The Janissaries saw it as a threat to their very existence."
+},
+{
+"i": 317,
+"ch": 11,
+"par": 111,
+"w0": 4268,
+"start": 1665.082,
+"end": 1668.422,
+"text": "In 1807, they helped overthrow him."
+},
+{
+"i": 318,
+"ch": 11,
+"par": 111,
+"w0": 4274,
+"start": 1668.656,
+"end": 1672.294,
+"text": "In 1808, he was killed in the palace."
+},
+{
+"i": 319,
+"ch": 11,
+"par": 112,
+"w0": 4282,
+"start": 1672.918,
+"end": 1677.318,
+"text": "His cousin, Mahmud the Second, survived and waited eighteen years."
+},
+{
+"i": 320,
+"ch": 11,
+"par": 112,
+"w0": 4292,
+"start": 1677.752,
+"end": 1683.367,
+"text": "Then, in June 1826, when the Janissaries revolted once more, he was ready."
+},
+{
+"i": 321,
+"ch": 11,
+"par": 112,
+"w0": 4305,
+"start": 1684.016,
+"end": 1686.695,
+"text": "Loyal troops shelled their barracks in Istanbul."
+},
+{
+"i": 322,
+"ch": 11,
+"par": 112,
+"w0": 4312,
+"start": 1687.3,
+"end": 1692.534,
+"text": "Thousands were killed. The Janissary corps, after more than four centuries, was abolished."
+},
+{
+"i": 323,
+"ch": 11,
+"par": 112,
+"w0": 4325,
+"start": 1692.915,
+"end": 1695.075,
+"text": "Ottomans called it the Auspicious Incident."
+},
+{
+"i": 324,
+"ch": 11,
+"par": 113,
+"w0": 4331,
+"start": 1695.626,
+"end": 1697.542,
+"text": "Out went the turban for officials."
+},
+{
+"i": 325,
+"ch": 11,
+"par": 113,
+"w0": 4337,
+"start": 1698.099,
+"end": 1699.059,
+"text": "In came the fez."
+},
+{
+"i": 326,
+"ch": 11,
+"par": 114,
+"w0": 4341,
+"start": 1700.025,
+"end": 1701.345,
+"text": "The old army was gone."
+},
+{
+"i": 327,
+"ch": 11,
+"par": 114,
+"w0": 4346,
+"start": 1701.719,
+"end": 1703.919,
+"text": "Now the empire had to build a new state."
+},
+{
+"i": 328,
+"ch": 11,
+"par": 114,
+"w0": 4355,
+"start": 1704.399,
+"end": 1705.679,
+"text": "And it had to pay for it."
+},
+{
+"i": 329,
+"ch": 12,
+"par": 115,
+"w0": 4362,
+"start": 1706.555,
+"end": 1712.235,
+"text": "The nineteenth century hit the Ottomans with an idea more dangerous than any army: nationalism."
+},
+{
+"i": 330,
+"ch": 12,
+"par": 116,
+"w0": 4377,
+"start": 1712.875,
+"end": 1716.495,
+"text": "In 1821, Greeks rose in revolt."
+},
+{
+"i": 331,
+"ch": 12,
+"par": 116,
+"w0": 4383,
+"start": 1716.94,
+"end": 1726.053,
+"text": "Both sides massacred civilians. In 1827, a British, French, and Russian fleet destroyed the Ottoman and Egyptian navy at Navarino."
+},
+{
+"i": 332,
+"ch": 12,
+"par": 116,
+"w0": 4403,
+"start": 1726.792,
+"end": 1728.791,
+"text": "By 1830, Greece was independent."
+},
+{
+"i": 333,
+"ch": 12,
+"par": 116,
+"w0": 4408,
+"start": 1729.412,
+"end": 1731.252,
+"text": "Serbia was already self-governing."
+},
+{
+"i": 334,
+"ch": 12,
+"par": 117,
+"w0": 4412,
+"start": 1732.168,
+"end": 1734.088,
+"text": "Then the threat came from inside."
+},
+{
+"i": 335,
+"ch": 12,
+"par": 117,
+"w0": 4418,
+"start": 1734.312,
+"end": 1739.632,
+"text": "Muhammad Ali, the ambitious governor of Egypt, built his own modern army and sent it north."
+},
+{
+"i": 336,
+"ch": 12,
+"par": 117,
+"w0": 4434,
+"start": 1740.142,
+"end": 1742.301,
+"text": "Twice it beat the sultan's forces."
+},
+{
+"i": 337,
+"ch": 12,
+"par": 117,
+"w0": 4440,
+"start": 1742.942,
+"end": 1744.782,
+"text": "Only European pressure stopped him."
+},
+{
+"i": 338,
+"ch": 12,
+"par": 118,
+"w0": 4445,
+"start": 1745.548,
+"end": 1747.788,
+"text": "The empire's answer was reform."
+},
+{
+"i": 339,
+"ch": 12,
+"par": 118,
+"w0": 4450,
+"start": 1748.052,
+"end": 1756.072,
+"text": "In 1839, in the rose garden of Topkapi Palace, the government proclaimed the Tanzimat, the Reorganization."
+},
+{
+"i": 340,
+"ch": 12,
+"par": 118,
+"w0": 4466,
+"start": 1756.662,
+"end": 1765.302,
+"text": "It promised security of life and property, fair taxes, and, over the following decades, equality for Muslim and non-Muslim subjects alike."
+},
+{
+"i": 341,
+"ch": 12,
+"par": 118,
+"w0": 4487,
+"start": 1765.812,
+"end": 1768.371,
+"text": "It was a genuine attempt to build a modern state."
+},
+{
+"i": 342,
+"ch": 12,
+"par": 118,
+"w0": 4497,
+"start": 1768.862,
+"end": 1774.582,
+"text": "It also angered many Muslims who lost old privileges, and it did not stop the nationalist movements."
+},
+{
+"i": 343,
+"ch": 12,
+"par": 119,
+"w0": 4514,
+"start": 1775.282,
+"end": 1784.962,
+"text": "In 1853, Tsar Nicholas the First reportedly told the British ambassador that Russia had \"a sick man\" on its hands, and that Europe should plan for his death."
+},
+{
+"i": 344,
+"ch": 12,
+"par": 119,
+"w0": 4542,
+"start": 1785.524,
+"end": 1787.964,
+"text": "The label stuck: the Sick Man of Europe."
+},
+{
+"i": 345,
+"ch": 12,
+"par": 120,
+"w0": 4550,
+"start": 1788.93,
+"end": 1792.049,
+"text": "Britain and France disagreed with the tsar for their own reasons."
+},
+{
+"i": 346,
+"ch": 12,
+"par": 120,
+"w0": 4561,
+"start": 1792.724,
+"end": 1795.124,
+"text": "They did not want Russia controlling Istanbul."
+},
+{
+"i": 347,
+"ch": 12,
+"par": 120,
+"w0": 4568,
+"start": 1795.494,
+"end": 1800.982,
+"text": "In the Crimean War, from 1853 to 1856, they fought beside the Ottomans."
+},
+{
+"i": 348,
+"ch": 12,
+"par": 120,
+"w0": 4581,
+"start": 1801.661,
+"end": 1808.317,
+"text": "Florence Nightingale nursed British soldiers in a barracks hospital in Uskudar, across the water from the old city."
+},
+{
+"i": 349,
+"ch": 12,
+"par": 121,
+"w0": 4599,
+"start": 1808.317,
+"end": 1813.547,
+"text": "But winning cost money. In 1854, the empire took its first foreign loan."
+},
+{
+"i": 350,
+"ch": 12,
+"par": 121,
+"w0": 4612,
+"start": 1814.191,
+"end": 1822.55,
+"text": "Then another. And another. Railways, telegraphs, warships, palaces, all paid with borrowed money at high interest."
+},
+{
+"i": 351,
+"ch": 12,
+"par": 121,
+"w0": 4628,
+"start": 1822.941,
+"end": 1836.08,
+"text": "In 1856, the sultan moved into Dolmabahce, a glittering new palace on the Bosphorus built in a European style, with chandeliers and gold leaf, at a time when the treasury was already borrowing heavily."
+},
+{
+"i": 352,
+"ch": 12,
+"par": 122,
+"w0": 4662,
+"start": 1836.627,
+"end": 1841.167,
+"text": "In 1875, the Ottoman Empire defaulted on its debts."
+},
+{
+"i": 353,
+"ch": 12,
+"par": 123,
+"w0": 4671,
+"start": 1841.717,
+"end": 1848.957,
+"text": "Six years later, European creditors were given control of key tax revenues through a new body, the Ottoman Public Debt Administration."
+},
+{
+"i": 354,
+"ch": 12,
+"par": 123,
+"w0": 4692,
+"start": 1849.506,
+"end": 1854.266,
+"text": "By some accounts, it eventually employed more people than the empire's own finance ministry."
+},
+{
+"i": 355,
+"ch": 12,
+"par": 123,
+"w0": 4706,
+"start": 1854.756,
+"end": 1860.396,
+"text": "Foreign bondholders were now collecting taxes on salt, silk, and tobacco inside the sultan's lands."
+},
+{
+"i": 356,
+"ch": 12,
+"par": 124,
+"w0": 4721,
+"start": 1861.122,
+"end": 1869.262,
+"text": "In 1876, a new sultan took the throne, and with him, the empire's first constitution and first elected parliament."
+},
+{
+"i": 357,
+"ch": 12,
+"par": 125,
+"w0": 4740,
+"start": 1870.182,
+"end": 1872.622,
+"text": "He would shut that parliament down within two years."
+},
+{
+"i": 358,
+"ch": 12,
+"par": 125,
+"w0": 4749,
+"start": 1873.236,
+"end": 1875.516,
+"text": "His name was Abdul Hamid the Second."
+},
+{
+"i": 359,
+"ch": 13,
+"par": 126,
+"w0": 4756,
+"start": 1876.492,
+"end": 1879.932,
+"text": "Abdul Hamid started his reign with a war he could not win."
+},
+{
+"i": 360,
+"ch": 13,
+"par": 126,
+"w0": 4768,
+"start": 1880.346,
+"end": 1883.366,
+"text": "In 1877, Russia attacked again."
+},
+{
+"i": 361,
+"ch": 13,
+"par": 126,
+"w0": 4773,
+"start": 1884.056,
+"end": 1886.655,
+"text": "Russian troops reached the outskirts of Istanbul."
+},
+{
+"i": 362,
+"ch": 13,
+"par": 126,
+"w0": 4780,
+"start": 1887.216,
+"end": 1902.935,
+"text": "At the Congress of Berlin in 1878, the great powers redrew the Balkans: Serbia, Montenegro, and Romania became fully independent, Bulgaria became self-governing, Austria took over Bosnia, and Britain took Cyprus to run."
+},
+{
+"i": 363,
+"ch": 13,
+"par": 127,
+"w0": 4813,
+"start": 1903.872,
+"end": 1905.792,
+"text": "The sultan drew his own conclusion."
+},
+{
+"i": 364,
+"ch": 13,
+"par": 127,
+"w0": 4819,
+"start": 1906.086,
+"end": 1908.606,
+"text": "Liberal reform had not saved the empire."
+},
+{
+"i": 365,
+"ch": 13,
+"par": 127,
+"w0": 4826,
+"start": 1909.266,
+"end": 1914.626,
+"text": "So he suspended the constitution, closed the parliament, and ruled personally for thirty years."
+},
+{
+"i": 366,
+"ch": 13,
+"par": 128,
+"w0": 4840,
+"start": 1915.572,
+"end": 1922.492,
+"text": "He was not lazy. By many accounts, he was also a skilled carpenter, who made furniture in a workshop inside his palace."
+},
+{
+"i": 367,
+"ch": 13,
+"par": 128,
+"w0": 4862,
+"start": 1923.176,
+"end": 1932.455,
+"text": "He built schools, telegraph lines, and railways, including the Hejaz Railway from Damascus to Medina, paid for in part by donations from Muslims across the world."
+},
+{
+"i": 368,
+"ch": 13,
+"par": 128,
+"w0": 4888,
+"start": 1932.876,
+"end": 1939.516,
+"text": "He leaned on his title as caliph, the leader of the world's Muslims, to win loyalty at home and influence abroad."
+},
+{
+"i": 369,
+"ch": 13,
+"par": 129,
+"w0": 4909,
+"start": 1940.422,
+"end": 1942.541,
+"text": "But he was also deeply suspicious."
+},
+{
+"i": 370,
+"ch": 13,
+"par": 129,
+"w0": 4915,
+"start": 1943.166,
+"end": 1948.286,
+"text": "He ran a network of informers, censored the press, and rarely left his palace at Yildiz."
+},
+{
+"i": 371,
+"ch": 13,
+"par": 130,
+"w0": 4931,
+"start": 1949.432,
+"end": 1954.072,
+"text": "And his reign had a dark side that many Armenians remember above everything else."
+},
+{
+"i": 372,
+"ch": 13,
+"par": 130,
+"w0": 4945,
+"start": 1954.436,
+"end": 1963.676,
+"text": "In the mid-1890s, as Armenians in eastern Anatolia demanded reforms and protection, waves of massacres swept through Armenian towns and villages."
+},
+{
+"i": 373,
+"ch": 13,
+"par": 130,
+"w0": 4966,
+"start": 1964.385,
+"end": 1968.725,
+"text": "Estimates of the dead range from about one hundred thousand to three hundred thousand."
+},
+{
+"i": 374,
+"ch": 13,
+"par": 130,
+"w0": 4980,
+"start": 1969.292,
+"end": 1971.612,
+"text": "Europe protested. Little was done."
+},
+{
+"i": 375,
+"ch": 13,
+"par": 131,
+"w0": 4985,
+"start": 1972.162,
+"end": 1980.122,
+"text": "Meanwhile, a new generation of Ottoman officers and officials, many trained in the sultan's own modern schools, began to plot against him."
+},
+{
+"i": 376,
+"ch": 13,
+"par": 131,
+"w0": 5007,
+"start": 1980.601,
+"end": 1986.681,
+"text": "They met in secret societies, in exile in Paris and Geneva, and in the army garrisons of Macedonia."
+},
+{
+"i": 377,
+"ch": 13,
+"par": 131,
+"w0": 5025,
+"start": 1987.301,
+"end": 1989.261,
+"text": "Europe called them the Young Turks."
+},
+{
+"i": 378,
+"ch": 13,
+"par": 132,
+"w0": 5031,
+"start": 1989.927,
+"end": 1994.186,
+"text": "In July 1908, army units in Macedonia rebelled."
+},
+{
+"i": 379,
+"ch": 13,
+"par": 132,
+"w0": 5039,
+"start": 1994.731,
+"end": 1997.611,
+"text": "Abdul Hamid gave in and restored the constitution."
+},
+{
+"i": 380,
+"ch": 13,
+"par": 132,
+"w0": 5047,
+"start": 1998.171,
+"end": 2004.531,
+"text": "The streets of the empire celebrated: Turks, Armenians, Greeks, Arabs, and Jews embraced in public."
+},
+{
+"i": 381,
+"ch": 13,
+"par": 132,
+"w0": 5062,
+"start": 2005.121,
+"end": 2008.8,
+"text": "For a few months, it seemed the empire might become a shared homeland."
+},
+{
+"i": 382,
+"ch": 13,
+"par": 133,
+"w0": 5075,
+"start": 2009.397,
+"end": 2013.747,
+"text": "It did not last. In 1909, Abdul Hamid was deposed."
+},
+{
+"i": 383,
+"ch": 13,
+"par": 133,
+"w0": 5085,
+"start": 2014.441,
+"end": 2020.801,
+"text": "In 1911, Italy invaded Libya, in a war that saw one of the first bombs ever dropped from an airplane."
+},
+{
+"i": 384,
+"ch": 13,
+"par": 133,
+"w0": 5105,
+"start": 2021.261,
+"end": 2029.051,
+"text": "In 1912 and 1913, the Balkan states attacked together, and the empire lost almost all its remaining land in Europe."
+},
+{
+"i": 385,
+"ch": 13,
+"par": 133,
+"w0": 5125,
+"start": 2029.74,
+"end": 2033.54,
+"text": "Hundreds of thousands of Muslim refugees fled toward Istanbul."
+},
+{
+"i": 386,
+"ch": 13,
+"par": 134,
+"w0": 5134,
+"start": 2034.216,
+"end": 2039.75,
+"text": "In January 1913, a group of officers stormed the government and seized power."
+},
+{
+"i": 387,
+"ch": 13,
+"par": 134,
+"w0": 5147,
+"start": 2039.75,
+"end": 2044.75,
+"text": "Soon, three men dominated the empire: Enver, Talat, and Cemal."
+},
+{
+"i": 388,
+"ch": 13,
+"par": 135,
+"w0": 5157,
+"start": 2045.706,
+"end": 2048.745,
+"text": "They were about to make the biggest decision in the empire's history."
+},
+{
+"i": 389,
+"ch": 14,
+"par": 136,
+"w0": 5169,
+"start": 2049.596,
+"end": 2056.196,
+"text": "In August 1914, as the First World War began, Enver and Talat signed a secret alliance with Germany."
+},
+{
+"i": 390,
+"ch": 14,
+"par": 136,
+"w0": 5187,
+"start": 2056.46,
+"end": 2063.86,
+"text": "In late October, Ottoman warships, led by two German cruisers that had escaped the British navy, attacked Russian ports on the Black Sea."
+},
+{
+"i": 391,
+"ch": 14,
+"par": 136,
+"w0": 5210,
+"start": 2064.69,
+"end": 2066.21,
+"text": "The empire was at war."
+},
+{
+"i": 392,
+"ch": 14,
+"par": 137,
+"w0": 5215,
+"start": 2066.888,
+"end": 2069.015,
+"text": "The first disaster came that winter."
+},
+{
+"i": 393,
+"ch": 14,
+"par": 137,
+"w0": 5221,
+"start": 2069.59,
+"end": 2074.43,
+"text": "Enver led an army into the mountains of the Caucasus to attack the Russians at Sarikamis."
+},
+{
+"i": 394,
+"ch": 14,
+"par": 137,
+"w0": 5237,
+"start": 2074.99,
+"end": 2076.83,
+"text": "His soldiers had little winter gear."
+},
+{
+"i": 395,
+"ch": 14,
+"par": 137,
+"w0": 5243,
+"start": 2077.449,
+"end": 2080.853,
+"text": "Tens of thousands died, many of them frozen to death."
+},
+{
+"i": 396,
+"ch": 14,
+"par": 138,
+"w0": 5253,
+"start": 2081.403,
+"end": 2082.363,
+"text": "Then came Gallipoli."
+},
+{
+"i": 397,
+"ch": 14,
+"par": 138,
+"w0": 5256,
+"start": 2083.092,
+"end": 2093.132,
+"text": "In April 1915, British, French, Australian, New Zealand, and other troops landed on the peninsula, aiming to force the straits and knock the Ottomans out of the war."
+},
+{
+"i": 398,
+"ch": 14,
+"par": 138,
+"w0": 5284,
+"start": 2093.662,
+"end": 2097.782,
+"text": "They were held on the beaches and the cliffs for eight months, and finally withdrew."
+},
+{
+"i": 399,
+"ch": 14,
+"par": 138,
+"w0": 5299,
+"start": 2098.263,
+"end": 2101.071,
+"text": "Over a hundred thousand men died on both sides."
+},
+{
+"i": 400,
+"ch": 14,
+"par": 138,
+"w0": 5308,
+"start": 2101.728,
+"end": 2105.208,
+"text": "An Ottoman officer named Mustafa Kemal made his name there."
+},
+{
+"i": 401,
+"ch": 14,
+"par": 138,
+"w0": 5318,
+"start": 2105.718,
+"end": 2112.118,
+"text": "On the first morning of the landings, by his own later account, he told his men: I am not ordering you to attack."
+},
+{
+"i": 402,
+"ch": 14,
+"par": 138,
+"w0": 5341,
+"start": 2112.538,
+"end": 2114.098,
+"text": "I am ordering you to die."
+},
+{
+"i": 403,
+"ch": 14,
+"par": 138,
+"w0": 5347,
+"start": 2114.488,
+"end": 2119.128,
+"text": "In the time it takes us to die, other troops and commanders can come and take our places."
+},
+{
+"i": 404,
+"ch": 14,
+"par": 139,
+"w0": 5365,
+"start": 2120.024,
+"end": 2124.344,
+"text": "And in the same months, in the east, came the darkest chapter of this story."
+},
+{
+"i": 405,
+"ch": 14,
+"par": 140,
+"w0": 5380,
+"start": 2125.174,
+"end": 2131.374,
+"text": "Starting on the twenty-fourth of April, 1915, the government arrested Armenian community leaders in Istanbul."
+},
+{
+"i": 406,
+"ch": 14,
+"par": 140,
+"w0": 5395,
+"start": 2132.002,
+"end": 2139.747,
+"text": "Across Anatolia, Armenian men were killed, and women, children, and old people were deported on foot toward the Syrian desert."
+},
+{
+"i": 407,
+"ch": 14,
+"par": 140,
+"w0": 5415,
+"start": 2140.126,
+"end": 2144.083,
+"text": "Many died of massacre, hunger, and disease along the way."
+},
+{
+"i": 408,
+"ch": 14,
+"par": 140,
+"w0": 5425,
+"start": 2144.586,
+"end": 2148.706,
+"text": "Assyrian and Greek Christians also suffered mass killings and deportations."
+},
+{
+"i": 409,
+"ch": 14,
+"par": 141,
+"w0": 5435,
+"start": 2149.711,
+"end": 2154.434,
+"text": "Estimates of the Armenian dead range from about six hundred thousand to one and a half million."
+},
+{
+"i": 410,
+"ch": 14,
+"par": 141,
+"w0": 5452,
+"start": 2155.089,
+"end": 2158.608,
+"text": "Armenians call it the Medz Yeghern, the Great Crime."
+},
+{
+"i": 411,
+"ch": 14,
+"par": 141,
+"w0": 5461,
+"start": 2158.86,
+"end": 2166.381,
+"text": "Most historians of the period, and many countries, including the United States since 2021, call it genocide."
+},
+{
+"i": 412,
+"ch": 14,
+"par": 142,
+"w0": 5478,
+"start": 2167.287,
+"end": 2182.605,
+"text": "The Turkish state accepts that very large numbers of Armenians died, but says those deaths happened during a wartime relocation, amid fighting, famine, and epidemics in which huge numbers of Muslims also died, and it rejects the word genocide."
+},
+{
+"i": 413,
+"ch": 14,
+"par": 142,
+"w0": 5517,
+"start": 2183.251,
+"end": 2187.851,
+"text": "More than a century later, this is still one of the most painful arguments between two peoples."
+},
+{
+"i": 414,
+"ch": 14,
+"par": 143,
+"w0": 5534,
+"start": 2188.807,
+"end": 2191.446,
+"text": "In the south, the British fought up the rivers of Iraq."
+},
+{
+"i": 415,
+"ch": 14,
+"par": 143,
+"w0": 5545,
+"start": 2191.871,
+"end": 2198.311,
+"text": "In 1916, at Kut, a British and Indian army of about thirteen thousand men surrendered to the Ottomans."
+},
+{
+"i": 416,
+"ch": 14,
+"par": 143,
+"w0": 5563,
+"start": 2198.961,
+"end": 2205.041,
+"text": "But that same year, Sharif Hussein of Mecca launched the Arab Revolt, with British support, against the empire."
+},
+{
+"i": 417,
+"ch": 14,
+"par": 144,
+"w0": 5581,
+"start": 2205.591,
+"end": 2210.344,
+"text": "In 1915 and 1916, Britain promised Hussein an Arab kingdom."
+},
+{
+"i": 418,
+"ch": 14,
+"par": 144,
+"w0": 5591,
+"start": 2210.962,
+"end": 2218.881,
+"text": "In secret, in May 1916, Britain and France signed the Sykes-Picot agreement, dividing much of the same land between themselves."
+},
+{
+"i": 419,
+"ch": 14,
+"par": 144,
+"w0": 5611,
+"start": 2219.482,
+"end": 2225.642,
+"text": "And in 1917, the Balfour Declaration promised support for a Jewish national home in Palestine."
+},
+{
+"i": 420,
+"ch": 14,
+"par": 145,
+"w0": 5626,
+"start": 2226.088,
+"end": 2228.487,
+"text": "Three promises. One piece of land."
+},
+{
+"i": 421,
+"ch": 14,
+"par": 145,
+"w0": 5632,
+"start": 2229.062,
+"end": 2236.861,
+"text": "In late 1918, Damascus fell, and on the thirtieth of October, on a British warship at Mudros, the Ottomans signed an armistice."
+},
+{
+"i": 422,
+"ch": 14,
+"par": 146,
+"w0": 5654,
+"start": 2237.828,
+"end": 2239.708,
+"text": "The empire had lost the war."
+},
+{
+"i": 423,
+"ch": 14,
+"par": 146,
+"w0": 5660,
+"start": 2240.212,
+"end": 2242.288,
+"text": "Now it would lose its throne."
+},
+{
+"i": 424,
+"ch": 15,
+"par": 147,
+"w0": 5666,
+"start": 2242.288,
+"end": 2246.247,
+"text": "In November 1918, Allied warships anchored off Istanbul."
+},
+{
+"i": 425,
+"ch": 15,
+"par": 147,
+"w0": 5674,
+"start": 2246.962,
+"end": 2250.481,
+"text": "Enver, Talat, and Cemal fled on a German ship."
+},
+{
+"i": 426,
+"ch": 15,
+"par": 147,
+"w0": 5683,
+"start": 2251.012,
+"end": 2256.972,
+"text": "The new sultan, Mehmed the Sixth, hoped that if he cooperated, the empire could survive in some form."
+},
+{
+"i": 427,
+"ch": 15,
+"par": 148,
+"w0": 5701,
+"start": 2257.968,
+"end": 2264.688,
+"text": "In May 1919, Greek troops landed in Izmir, which the Greeks called Smyrna, with Allied approval."
+},
+{
+"i": 428,
+"ch": 15,
+"par": 148,
+"w0": 5717,
+"start": 2265.032,
+"end": 2269.352,
+"text": "That same week, Mustafa Kemal landed at Samsun on the Black Sea coast."
+},
+{
+"i": 429,
+"ch": 15,
+"par": 148,
+"w0": 5730,
+"start": 2269.922,
+"end": 2272.521,
+"text": "Officially, he had been sent to restore order."
+},
+{
+"i": 430,
+"ch": 15,
+"par": 148,
+"w0": 5738,
+"start": 2273.022,
+"end": 2276.181,
+"text": "In fact, he began organizing a national resistance."
+},
+{
+"i": 431,
+"ch": 15,
+"par": 149,
+"w0": 5746,
+"start": 2277.068,
+"end": 2280.988,
+"text": "In August 1920, the sultan's government signed the Treaty of Sevres."
+},
+{
+"i": 432,
+"ch": 15,
+"par": 149,
+"w0": 5757,
+"start": 2281.532,
+"end": 2292.852,
+"text": "It would have left the Ottomans only a part of Anatolia, with zones for Greece, Italy, and France, an Armenian state in the east, the possibility of Kurdish autonomy, and the straits under international control."
+},
+{
+"i": 433,
+"ch": 15,
+"par": 149,
+"w0": 5792,
+"start": 2293.396,
+"end": 2296.203,
+"text": "For many Turks, it read like a death sentence."
+},
+{
+"i": 434,
+"ch": 15,
+"par": 150,
+"w0": 5801,
+"start": 2296.822,
+"end": 2299.306,
+"text": "The nationalists in Ankara rejected it."
+},
+{
+"i": 435,
+"ch": 15,
+"par": 150,
+"w0": 5807,
+"start": 2299.306,
+"end": 2305.045,
+"text": "In 1921, at the Sakarya River, they stopped the Greek army's march on Ankara."
+},
+{
+"i": 436,
+"ch": 15,
+"par": 150,
+"w0": 5821,
+"start": 2305.476,
+"end": 2309.976,
+"text": "In August 1922, they broke the Greek lines and drove all the way to the sea."
+},
+{
+"i": 437,
+"ch": 15,
+"par": 150,
+"w0": 5837,
+"start": 2310.745,
+"end": 2316.873,
+"text": "In September, a great fire destroyed much of Izmir, especially its Greek and Armenian quarters."
+},
+{
+"i": 438,
+"ch": 15,
+"par": 150,
+"w0": 5852,
+"start": 2317.526,
+"end": 2319.446,
+"text": "Who started it is still disputed."
+},
+{
+"i": 439,
+"ch": 15,
+"par": 150,
+"w0": 5858,
+"start": 2320.036,
+"end": 2322.436,
+"text": "Tens of thousands of Christians fled by sea."
+},
+{
+"i": 440,
+"ch": 15,
+"par": 151,
+"w0": 5866,
+"start": 2323.192,
+"end": 2326.991,
+"text": "Now Ankara, not Istanbul, was the real government."
+},
+{
+"i": 441,
+"ch": 15,
+"par": 151,
+"w0": 5874,
+"start": 2327.616,
+"end": 2332.256,
+"text": "On the first of November, 1922, the national assembly abolished the sultanate."
+},
+{
+"i": 442,
+"ch": 15,
+"par": 152,
+"w0": 5886,
+"start": 2333.272,
+"end": 2345.431,
+"text": "On the seventeenth of November, 1922, Mehmed the Sixth, the thirty-sixth sultan of the House of Osman, left the palace in secret, boarded a British warship, HMS Malaya, and sailed into exile."
+},
+{
+"i": 443,
+"ch": 15,
+"par": 152,
+"w0": 5918,
+"start": 2345.943,
+"end": 2348.484,
+"text": "He died in Italy in 1926."
+},
+{
+"i": 444,
+"ch": 15,
+"par": 153,
+"w0": 5924,
+"start": 2349.034,
+"end": 2355.574,
+"text": "In July 1923, the Treaty of Lausanne replaced Sevres and recognized the borders of a new Turkey."
+},
+{
+"i": 445,
+"ch": 15,
+"par": 153,
+"w0": 5941,
+"start": 2356.093,
+"end": 2359.853,
+"text": "Alongside it, Greece and Turkey agreed to exchange populations."
+},
+{
+"i": 446,
+"ch": 15,
+"par": 153,
+"w0": 5950,
+"start": 2360.453,
+"end": 2368.812,
+"text": "Over a million Orthodox Christians left Anatolia, and around four hundred thousand Muslims left Greece, most of them to places they had never lived."
+},
+{
+"i": 447,
+"ch": 15,
+"par": 154,
+"w0": 5974,
+"start": 2369.419,
+"end": 2374.179,
+"text": "Earlier that month, the small Anatolian town of Ankara had been made the new capital."
+},
+{
+"i": 448,
+"ch": 15,
+"par": 154,
+"w0": 5989,
+"start": 2374.643,
+"end": 2381.283,
+"text": "On the twenty-ninth of October, 1923, the Republic of Turkey was proclaimed, with Mustafa Kemal as president."
+},
+{
+"i": 449,
+"ch": 15,
+"par": 154,
+"w0": 6006,
+"start": 2381.943,
+"end": 2386.103,
+"text": "On the third of March, 1924, the caliphate was abolished too."
+},
+{
+"i": 450,
+"ch": 15,
+"par": 154,
+"w0": 6017,
+"start": 2386.693,
+"end": 2390.413,
+"text": "Members of the House of Osman were ordered to leave the country within days."
+},
+{
+"i": 451,
+"ch": 15,
+"par": 155,
+"w0": 6031,
+"start": 2391.119,
+"end": 2397.159,
+"text": "After more than six hundred years, the family that began on a frontier hillside was banned from the land it had ruled."
+},
+{
+"i": 452,
+"ch": 15,
+"par": 156,
+"w0": 6053,
+"start": 2397.999,
+"end": 2400.518,
+"text": "But the empire left behind more than a family."
+},
+{
+"i": 453,
+"ch": 15,
+"par": 156,
+"w0": 6062,
+"start": 2401.043,
+"end": 2402.003,
+"text": "It left a map."
+},
+{
+"i": 454,
+"ch": 16,
+"par": 157,
+"w0": 6066,
+"start": 2402.949,
+"end": 2408.949,
+"text": "Look at a map of the Middle East and the Balkans today, and you are looking at the Ottoman Empire, cut into pieces."
+},
+{
+"i": 455,
+"ch": 16,
+"par": 158,
+"w0": 6089,
+"start": 2409.609,
+"end": 2425.849,
+"text": "Iraq, Syria, Lebanon, Jordan, Israel and the Palestinian territories, Saudi Arabia's western coast, Egypt, Libya, Greece, Bulgaria, Serbia, Bosnia, Albania, Cyprus, and more."
+},
+{
+"i": 456,
+"ch": 16,
+"par": 158,
+"w0": 6112,
+"start": 2426.343,
+"end": 2428.543,
+"text": "All of them were once ruled from Istanbul."
+},
+{
+"i": 457,
+"ch": 16,
+"par": 158,
+"w0": 6120,
+"start": 2429.293,
+"end": 2435.693,
+"text": "Many of their borders were drawn by Britain and France after the war, often with little regard for who actually lived where."
+},
+{
+"i": 458,
+"ch": 16,
+"par": 159,
+"w0": 6142,
+"start": 2436.459,
+"end": 2443.179,
+"text": "The Kurds, promised a possible state at Sevres, were left divided at Lausanne between Turkey, Iraq, Syria, and Iran."
+},
+{
+"i": 459,
+"ch": 16,
+"par": 159,
+"w0": 6161,
+"start": 2443.613,
+"end": 2448.872,
+"text": "In 1926, the oil-rich province of Mosul went to British-run Iraq."
+},
+{
+"i": 460,
+"ch": 16,
+"par": 159,
+"w0": 6172,
+"start": 2449.563,
+"end": 2453.643,
+"text": "Arguments over those decisions have fed wars and rebellions ever since."
+},
+{
+"i": 461,
+"ch": 16,
+"par": 160,
+"w0": 6183,
+"start": 2454.519,
+"end": 2462.518,
+"text": "Inside Turkey, Mustafa Kemal, who later took the surname Ataturk, set out to build a new nation almost from scratch."
+},
+{
+"i": 462,
+"ch": 16,
+"par": 160,
+"w0": 6203,
+"start": 2462.933,
+"end": 2470.263,
+"text": "The fez was banned. In 1928, the Arabic script was replaced by a Latin alphabet in a matter of months."
+},
+{
+"i": 463,
+"ch": 16,
+"par": 160,
+"w0": 6223,
+"start": 2470.703,
+"end": 2473.743,
+"text": "Religious law was replaced by European-style codes."
+},
+{
+"i": 464,
+"ch": 16,
+"par": 160,
+"w0": 6230,
+"start": 2474.153,
+"end": 2482.013,
+"text": "And in 1934, his government decreed that Hagia Sophia would no longer be a mosque, but a museum."
+},
+{
+"i": 465,
+"ch": 16,
+"par": 161,
+"w0": 6248,
+"start": 2482.563,
+"end": 2486.362,
+"text": "For decades, the new republic kept the Ottoman past at a distance."
+},
+{
+"i": 466,
+"ch": 16,
+"par": 161,
+"w0": 6260,
+"start": 2486.872,
+"end": 2492.592,
+"text": "Schoolbooks presented the late empire as backward, a story of decline that the republic had ended."
+},
+{
+"i": 467,
+"ch": 16,
+"par": 162,
+"w0": 6276,
+"start": 2493.222,
+"end": 2502.541,
+"text": "Ataturk died in 1938. He died in Istanbul, in Dolmabahce Palace, the grand nineteenth-century home of the last sultans."
+},
+{
+"i": 468,
+"ch": 16,
+"par": 162,
+"w0": 6295,
+"start": 2502.982,
+"end": 2507.232,
+"text": "Even the man who ended the empire spent his final days under an Ottoman roof."
+},
+{
+"i": 469,
+"ch": 16,
+"par": 163,
+"w0": 6310,
+"start": 2508.057,
+"end": 2514.777,
+"text": "And the family? They scattered to France, Egypt, Lebanon, Syria, Britain, and the United States."
+},
+{
+"i": 470,
+"ch": 16,
+"par": 163,
+"w0": 6325,
+"start": 2515.411,
+"end": 2518.841,
+"text": "Princesses were allowed to return to Turkey in 1952."
+},
+{
+"i": 471,
+"ch": 16,
+"par": 163,
+"w0": 6334,
+"start": 2519.731,
+"end": 2522.741,
+"text": "Male members had to wait until 1974."
+},
+{
+"i": 472,
+"ch": 16,
+"par": 164,
+"w0": 6341,
+"start": 2523.407,
+"end": 2530.887,
+"text": "One of them was Ertugrul Osman, a grandson of Sultan Abdul Hamid, born in an Istanbul palace in 1912."
+},
+{
+"i": 473,
+"ch": 16,
+"par": 164,
+"w0": 6360,
+"start": 2531.591,
+"end": 2533.551,
+"text": "He spent most of his life in New York."
+},
+{
+"i": 474,
+"ch": 16,
+"par": 164,
+"w0": 6369,
+"start": 2534.031,
+"end": 2541.391,
+"text": "For over six decades, according to his obituary in The New York Times, he and his wife lived in a rent-controlled apartment on Lexington Avenue."
+},
+{
+"i": 475,
+"ch": 16,
+"par": 165,
+"w0": 6394,
+"start": 2542.057,
+"end": 2546.997,
+"text": "In 1992, he visited Turkey for the first time since he was a boy."
+},
+{
+"i": 476,
+"ch": 16,
+"par": 165,
+"w0": 6408,
+"start": 2547.311,
+"end": 2550.971,
+"text": "In 2004, he accepted Turkish citizenship."
+},
+{
+"i": 477,
+"ch": 16,
+"par": 165,
+"w0": 6414,
+"start": 2551.555,
+"end": 2558.161,
+"text": "When he died in Istanbul in 2009, at ninety-seven, Turkish newspapers called him the last Ottoman."
+},
+{
+"i": 478,
+"ch": 16,
+"par": 165,
+"w0": 6430,
+"start": 2558.543,
+"end": 2566.753,
+"text": "In 2021, the headship of the family passed to Harun Osman, born in exile in Damascus in 1932."
+},
+{
+"i": 479,
+"ch": 16,
+"par": 166,
+"w0": 6448,
+"start": 2567.739,
+"end": 2572.379,
+"text": "For most of the twentieth century, it seemed the empire belonged only to history books."
+},
+{
+"i": 480,
+"ch": 16,
+"par": 167,
+"w0": 6463,
+"start": 2573.039,
+"end": 2575.239,
+"text": "Then the twenty-first century brought it back."
+},
+{
+"i": 481,
+"ch": 17,
+"par": 168,
+"w0": 6470,
+"start": 2575.789,
+"end": 2585.569,
+"text": "In 2014, Turkish state television began airing a historical drama called Resurrection: Ertugrul, about the father of Osman, the founder."
+},
+{
+"i": 482,
+"ch": 17,
+"par": 168,
+"w0": 6490,
+"start": 2586.233,
+"end": 2587.713,
+"text": "It was a huge success."
+},
+{
+"i": 483,
+"ch": 17,
+"par": 168,
+"w0": 6495,
+"start": 2588.343,
+"end": 2590.422,
+"text": "It was dubbed into dozens of languages."
+},
+{
+"i": 484,
+"ch": 17,
+"par": 168,
+"w0": 6502,
+"start": 2590.803,
+"end": 2600.643,
+"text": "In April 2020, Pakistan's state broadcaster began showing it in Urdu at the urging of the prime minister, and it reported more than one hundred thirty million viewers in its first weeks."
+},
+{
+"i": 485,
+"ch": 17,
+"par": 168,
+"w0": 6534,
+"start": 2601.303,
+"end": 2603.783,
+"text": "A sequel about Osman himself followed."
+},
+{
+"i": 486,
+"ch": 17,
+"par": 168,
+"w0": 6540,
+"start": 2604.433,
+"end": 2610.273,
+"text": "By several estimates, Turkey is now second only to the United States as an exporter of television series."
+},
+{
+"i": 487,
+"ch": 17,
+"par": 169,
+"w0": 6558,
+"start": 2611.239,
+"end": 2615.039,
+"text": "For millions of people, the Ottomans were no longer a dusty empire."
+},
+{
+"i": 488,
+"ch": 17,
+"par": 169,
+"w0": 6570,
+"start": 2615.353,
+"end": 2616.873,
+"text": "They were heroes on screen."
+},
+{
+"i": 489,
+"ch": 17,
+"par": 170,
+"w0": 6575,
+"start": 2617.423,
+"end": 2620.023,
+"text": "In Turkish politics, the past came back too."
+},
+{
+"i": 490,
+"ch": 17,
+"par": 170,
+"w0": 6583,
+"start": 2620.612,
+"end": 2631.222,
+"text": "President Recep Tayyip Erdogan, who has led Turkey since 2003, first as prime minister and then as president, often speaks of the Ottoman centuries with pride."
+},
+{
+"i": 491,
+"ch": 17,
+"par": 170,
+"w0": 6609,
+"start": 2631.882,
+"end": 2640.121,
+"text": "His critics, in Turkey and abroad, call his foreign policy neo-Ottoman, an attempt to rebuild influence in lands the empire once ruled."
+},
+{
+"i": 492,
+"ch": 17,
+"par": 170,
+"w0": 6631,
+"start": 2640.352,
+"end": 2644.072,
+"text": "His supporters say Turkey is simply acting like the regional power it is."
+},
+{
+"i": 493,
+"ch": 17,
+"par": 171,
+"w0": 6644,
+"start": 2645.038,
+"end": 2652.358,
+"text": "In July 2020, a Turkish court annulled the 1934 decree, and Hagia Sophia became a mosque once more."
+},
+{
+"i": 494,
+"ch": 17,
+"par": 171,
+"w0": 6662,
+"start": 2652.552,
+"end": 2658.331,
+"text": "In 2022, the country asked the United Nations to use its Turkish name, Turkiye."
+},
+{
+"i": 495,
+"ch": 17,
+"par": 172,
+"w0": 6676,
+"start": 2659.078,
+"end": 2667.458,
+"text": "In February 2023, two huge earthquakes struck southern Turkey and northern Syria, killing more than fifty thousand people in Turkey alone."
+},
+{
+"i": 496,
+"ch": 17,
+"par": 172,
+"w0": 6697,
+"start": 2667.892,
+"end": 2671.372,
+"text": "That October, the republic marked its hundredth birthday."
+},
+{
+"i": 497,
+"ch": 17,
+"par": 173,
+"w0": 6705,
+"start": 2672.098,
+"end": 2675.018,
+"text": "And the old Ottoman lands kept making headlines."
+},
+{
+"i": 498,
+"ch": 17,
+"par": 173,
+"w0": 6713,
+"start": 2675.442,
+"end": 2686.262,
+"text": "In December 2024, the Assad government in Syria fell, and Turkey, which had backed the rebels in the north, emerged as one of the most influential foreign powers in Damascus."
+},
+{
+"i": 499,
+"ch": 17,
+"par": 173,
+"w0": 6743,
+"start": 2686.662,
+"end": 2700.001,
+"text": "In 2025, the Kurdish militant group, the PKK, announced that it would disband and began handing over weapons, after a four-decade conflict that grew, in part, from the borders drawn after 1918."
+},
+{
+"i": 500,
+"ch": 17,
+"par": 174,
+"w0": 6775,
+"start": 2700.638,
+"end": 2709.198,
+"text": "That same year, Istanbul's mayor, Ekrem Imamoglu, the president's most prominent rival, was arrested on corruption charges he denies."
+},
+{
+"i": 501,
+"ch": 17,
+"par": 174,
+"w0": 6794,
+"start": 2709.962,
+"end": 2718.082,
+"text": "As this film is made, at the turn of 2027, his trial is still going on, and the argument over Turkey's future is far from settled."
+},
+{
+"i": 502,
+"ch": 17,
+"par": 175,
+"w0": 6820,
+"start": 2719.028,
+"end": 2720.628,
+"text": "Which brings us back to the building."
+},
+{
+"i": 503,
+"ch": 17,
+"par": 176,
+"w0": 6827,
+"start": 2721.438,
+"end": 2725.358,
+"text": "Stand under the dome of Hagia Sophia today and look up."
+},
+{
+"i": 504,
+"ch": 17,
+"par": 176,
+"w0": 6838,
+"start": 2725.632,
+"end": 2730.752,
+"text": "Byzantine angels, uncovered again in the last century, look down from the corners."
+},
+{
+"i": 505,
+"ch": 17,
+"par": 176,
+"w0": 6851,
+"start": 2731.412,
+"end": 2737.172,
+"text": "Huge round shields painted with the names of God, the Prophet, and the first caliphs hang below them."
+},
+{
+"i": 506,
+"ch": 17,
+"par": 176,
+"w0": 6869,
+"start": 2737.762,
+"end": 2742.882,
+"text": "A church, a mosque, a museum, and a mosque again, all in the same space."
+},
+{
+"i": 507,
+"ch": 17,
+"par": 177,
+"w0": 6884,
+"start": 2743.808,
+"end": 2745.051,
+"text": "So whose building is it?"
+},
+{
+"i": 508,
+"ch": 17,
+"par": 178,
+"w0": 6889,
+"start": 2745.603,
+"end": 2746.82,
+"text": "The Greeks who built it."
+},
+{
+"i": 509,
+"ch": 17,
+"par": 178,
+"w0": 6894,
+"start": 2747.363,
+"end": 2751.842,
+"text": "The Ottomans who conquered it and kept it standing for nearly five centuries."
+},
+{
+"i": 510,
+"ch": 17,
+"par": 178,
+"w0": 6907,
+"start": 2752.467,
+"end": 2754.597,
+"text": "The republic that opened it to the world."
+},
+{
+"i": 511,
+"ch": 17,
+"par": 178,
+"w0": 6915,
+"start": 2754.991,
+"end": 2757.73,
+"text": "The worshippers who returned to it in 2020."
+},
+{
+"i": 512,
+"ch": 17,
+"par": 178,
+"w0": 6923,
+"start": 2758.309,
+"end": 2762.396,
+"text": "Every one of them has a claim, and every one of them has a story."
+},
+{
+"i": 513,
+"ch": 17,
+"par": 179,
+"w0": 6938,
+"start": 2763.125,
+"end": 2766.255,
+"text": "The Ottoman Empire ended in 1922."
+},
+{
+"i": 514,
+"ch": 17,
+"par": 179,
+"w0": 6944,
+"start": 2767.234,
+"end": 2781.015,
+"text": "But walk through Istanbul, Cairo, Sarajevo, Baghdad, or Jerusalem, and you will still find its mosques, its fountains, its laws, and its arguments, waiting for the next generation to decide what they mean."
+}
+]

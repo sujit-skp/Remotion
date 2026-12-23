@@ -41,6 +41,9 @@ export interface ToonProps {
   /** Stud earrings colour. */
   readonly earrings?: string;
   readonly beard?: boolean;
+  /** "chin" (default, unchanged) or "full" (Story 17.2, user 2026-12-21 "fix ethan beard"): sideburns that join the hair,
+   *  a jaw-hugging short beard with skin left round the mouth, and a small moustache. */
+  readonly beardStyle?: "chin" | "full";
   readonly glasses?: boolean;
   readonly cap?: string;
   readonly expression?: Expression;
@@ -132,6 +135,18 @@ const beardPath = (shape: "round" | "oval" | "wide" | "square") => {
   const x0 = ox * Math.sqrt(Math.max(0, 1 - ((y0 - cy) / oy) ** 2));
   return `M ${-x0} ${y0} A ${ox} ${oy} 0 0 0 ${x0} ${y0} Q ${x0 * 0.6} ${inner} 0 ${inner + 1} Q ${-x0 * 0.6} ${inner} ${-x0} ${y0} Z`;
 };
+// Short full beard (beardStyle "full"): outer edge just outside the jaw, sideburns from ear level, inner edge leaves the
+// cheeks and the mouth in skin. Ellipse heads only (square falls back to the chin beard).
+const fullBeardPath = (shape: "round" | "oval" | "wide" | "square") => {
+  const [cy, rx, ry] = shape === "oval" ? [HEAD_Y + 2, HEAD_R - 5, HEAD_R + 4] : shape === "wide" ? [HEAD_Y + 1, HEAD_R + 5, HEAD_R - 3] : [HEAD_Y, HEAD_R, HEAD_R];
+  const ox = rx + 1;
+  const oy = ry + 2;
+  const ys = cy - 6; // sideburn top, level with the eyes' bottom, under the hair
+  const xs = ox * Math.sqrt(1 - ((ys - cy) / oy) ** 2);
+  const sb = 10; // sideburn width
+  const ib = cy + ry * 0.8; // inner edge under the mouth
+  return `M ${-xs} ${ys} A ${ox} ${oy} 0 1 0 ${xs} ${ys} L ${xs - sb} ${ys} L ${xs - sb - 1} ${cy + 12} Q ${xs - sb - 4} ${ib} 0 ${ib} Q ${-(xs - sb - 4)} ${ib} ${-(xs - sb - 1)} ${cy + 12} L ${-(xs - sb)} ${ys} Z`;
+};
 const SKIN = WHITE;
 
 // Mouths around the head centre (small, adult).
@@ -174,6 +189,7 @@ export const Toon: React.FC<ToonProps> = ({
   clip,
   earrings,
   beard = false,
+  beardStyle = "chin",
   glasses = false,
   cap,
   expression = "neutral",
@@ -465,7 +481,14 @@ export const Toon: React.FC<ToonProps> = ({
         )}
         {fitHair(hairFront)}
         {/* short chin beard: stays on the jaw so the neck shows */}
-        {beard && <path d={beardPath(headShape)} fill={hairColor} />}
+        {beard && beardStyle === "full" && headShape !== "square" ? (
+          <>
+            <path d={fullBeardPath(headShape)} fill={hairColor} />
+            <path d={`M ${es - 15} ${HEAD_Y + 18} Q ${es - 9} ${HEAD_Y + 10} ${es} ${HEAD_Y + 14} Q ${es + 9} ${HEAD_Y + 10} ${es + 15} ${HEAD_Y + 18} Q ${es} ${HEAD_Y + 15} ${es - 15} ${HEAD_Y + 18} Z`} fill={hairColor} />
+          </>
+        ) : (
+          beard && <path d={beardPath(headShape)} fill={hairColor} />
+        )}
         {clip && <rect x={20 * facing - 7} y={HEAD_Y - 40} width={14} height={6} rx={3} fill={clip} strokeWidth={thin} transform={`rotate(${-20 * facing} ${20 * facing} ${HEAD_Y - 37})`} />}
         {cap && (
           <>

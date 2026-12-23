@@ -80,6 +80,7 @@ DevKathaHQ/extension/flow_target.json
 **/Stories/**/pixabay-*.tsv
 **/Stories/**/hooks*.txt
 **/Stories/**/vo-zero-check.json
+**/Stories/**/vo-*-check.json
 **/Stories/**/vo-spot-*.json
 **/Stories/**/voiceover.raw.json
 **/Stories/**/mix-report.txt

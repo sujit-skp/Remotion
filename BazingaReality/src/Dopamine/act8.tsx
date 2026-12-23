@@ -396,7 +396,7 @@ const CULPRITS = [
 const HEAD9 = { x: HALL.ethanX, y: FEET + CAST_S * -270 } as const;
 const HAND9 = { x: HALL.ethanX, y: FEET + CAST_S * (70 - 218) - 40 } as const;
 const TABLE_PHONE = { x: HALL.table.x + 150, y: HALL.table.top - 8 } as const;
-const BOARD_PIC = { kind: "rect" as const, x: HB.x + 250, y: HB.y + 230, w: 420, h: 236, rx: 10 };
+const BOARD_PIC = { kind: "rect" as const, x: HB.x + HB.w / 2, y: HB.y + 220, w: 560, h: 315, rx: 10 };
 const BRAIN9 = { x: 975, s: 1.3 } as const;
 /** A stopwatch (centre x, y) that sweeps 60 s from `t0`. */
 const Stopwatch: React.FC<{ readonly x: number; readonly y: number; readonly now: number; readonly t0: number; readonly p: number }> = ({ x, y, now, t0, p }) => {
@@ -426,14 +426,14 @@ export const Hall: React.FC<{ readonly now: number }> = ({ now }) => {
   const appsGone = ease(now, T9A.deletes + 1.0, T9A.deletes + 1.45);
   const laptopO = box(now, T9A.logs, T9A.importantly - 0.3);
   const note = ease(now, T9A.another, T9A.another + 0.9);
-  const s25 = box(now, T9A.importantly, T9A.inside - 0.3);
+  const s25 = box(now, T9A.importantly, T9A.wait - 0.3);
   const s26 = ease(now, T9A.clock, T9A.clock + 0.4);
   const pinkO = ease(now, T9A.inside, T9A.inside + 0.4) * (1 - ease(now, T9A.ignores + 0.9, T9A.ignores + 1.4));
   const s27 = box(now, T9A.goal, T9A.sixty2 - 0.3);
   const pfc2 = box(now, T9A.sixty2, D9A.from);
   return (
     <>
-      <SafeShot now={now} keys={HALL_KEYS} worldW={1920} shot="rd-hall">
+      <SafeShot now={now} keys={HALL_KEYS} worldW={1920} shot={now < T9A.inside ? "rd-hall" : "rd-hall-b"}>
         <HallBack />
         {/* DAY 0 (after the dive, before "willpower") */}
         {now < T8.willpower + 0.2 && (
@@ -513,7 +513,22 @@ export const Hall: React.FC<{ readonly now: number }> = ({ now }) => {
           <L kind="overlay">
             <g opacity={clamp01(slotsO * 1.6)}>
               <T x={HB.x + HB.w / 2} y={HB.y + 78} t="HIS SLOT MACHINES" size={48} c={PAL.navy} />
-              <Pill x={HB.x + HB.w / 2} y={HB.y + 146} t="NOT \u201cTHE INTERNET\u201d" p={box(now, T9A.internet)} size={30} strike={now > T9A.internet + 0.8} />
+              {now < T9A.infinite + 0.2 && (
+                <g opacity={1 - ease(now, T9A.infinite - 0.3, T9A.infinite)} transform={`translate(${HB.x + HB.w / 2} ${HB.y + 300})`} {...O} strokeWidth={2.6}>
+                  <rect x={-170} y={-110} width={340} height={210} rx={24} fill={PAL.coral} />
+                  {[-100, 0, 100].map((x, k) => (
+                    <g key={x}>
+                      <rect x={x - 42} y={-72} width={84} height={110} rx={10} fill="#ffffff" />
+                      <g transform={`translate(${x} ${-17 + Math.sin(now * 14 + k) * (now < T9A.internet ? 14 : 0)})`}>
+                        <Phone x={0} y={0} s={1.1} glow={1} />
+                      </g>
+                    </g>
+                  ))}
+                  <path d="M 170 -60 L 210 -60 L 210 -110" fill="none" strokeWidth={8} />
+                  <circle cx={210} cy={-122} r={16} fill="#ffd23f" />
+                </g>
+              )}
+              <Pill x={HB.x + HB.w / 2} y={HB.y + 146} t="NOT “THE INTERNET”" p={box(now, T9A.internet)} size={30} strike={now > T9A.internet + 0.8} />
               {CULPRITS.map((c, i) => {
                 const p = box(now, c.at);
                 if (p <= 0.01) return null;
@@ -553,7 +568,7 @@ export const Hall: React.FC<{ readonly now: number }> = ({ now }) => {
                 <g transform={`translate(${x} ${y}) rotate(${-8 + note * 30}) scale(${1 - 0.4 * note})`} {...O} strokeWidth={2}>
                   <rect x={-60} y={-44} width={120} height={88} rx={6} fill="#fff2a8" />
                   <T x={0} y={-6} t="PASSWORD" size={22} c={PAL.navy} />
-                  <T x={0} y={24} t="Q7#v\u2026" size={22} c={PAL.navy} />
+                  <T x={0} y={24} t="Q7#v…" size={22} c={PAL.navy} />
                 </g>
               );
             })()}
@@ -572,10 +587,11 @@ export const Hall: React.FC<{ readonly now: number }> = ({ now }) => {
         )}
         {s27 > 0.01 && (
           <g opacity={clamp01(s27 * 1.6)}>
-            <FlowPic n={27} now={now} at={T9A.goal} shape={{ ...BOARD_PIC, x: HB.x + 230 }} capScale={1.1} />
+            <FlowPic n={27} now={now} at={T9A.goal} shape={{ ...BOARD_PIC, x: HB.x + 230, w: 420, h: 236 }} capScale={1.1} />
             <Stopwatch x={HB.x + 560} y={HB.y + 230} now={now} t0={T9A.sixty} p={box(now, T9A.sixty - 0.2)} />
           </g>
         )}
+        <Stamp now={now} at={T9A.ignores + 0.2} x={HB.x + HB.w / 2} y={HB.y + 240} t="IGNORED" out={T9A.goal - 0.2} size={80} />
         {pfc2 > 0.01 && (
           <L kind="overlay">
             <g opacity={clamp01(pfc2 * 1.6)}>
@@ -595,7 +611,6 @@ export const Hall: React.FC<{ readonly now: number }> = ({ now }) => {
           scale={CAST_S}
           facing={-1}
           expression={now > T9A.ignores ? "smug" : now > T9A.inside ? "neutral" : now > T8.instead ? "smug" : now > T8.tired ? "worried" : "neutral"}
-          leftArm={holdPhone ? undefined : now > T8.instead + 0.5 && now < T9A.river - 0.2 ? 100 : undefined}
           hold={holdPhone ? <Phone x={0} y={0} s={1} glow={1} /> : undefined}
         />
         {/* the phone goes onto the hallway table to charge */}
@@ -617,10 +632,10 @@ export const Hall: React.FC<{ readonly now: number }> = ({ now }) => {
           </L>
         )}
         {/* "not in a river" */}
-        <Cloud x={1640} y={210} w={360} h={200} p={box(now, T9A.river, T9A.deletes - 0.2)} from={{ x: HEAD9.x + 40, y: HEAD9.y - 60 }}>
-          <path d="M 1500 250 Q 1540 230 1580 250 Q 1620 270 1660 250 Q 1700 230 1740 250 Q 1760 260 1780 250 L 1780 290 L 1500 290 Z" fill="#7cc6f2" stroke={INK} strokeWidth={2} />
-          <Phone x={1620} y={205} s={1.4} rot={-30} glow={0} />
-          <Mark x={1720} y={170} kind="cross" r={26} />
+        <Cloud x={1720} y={180} w={360} h={200} p={box(now, T9A.river, T9A.deletes - 0.2)} from={{ x: HEAD9.x + 40, y: HEAD9.y - 60 }}>
+          <path d="M 1580 220 Q 1620 200 1660 220 Q 1700 240 1740 220 Q 1780 200 1820 220 Q 1840 230 1860 220 L 1860 260 L 1580 260 Z" fill="#7cc6f2" stroke={INK} strokeWidth={2} />
+          <Phone x={1700} y={175} s={1.4} rot={-30} glow={0} />
+          <Mark x={1800} y={140} kind="cross" r={26} />
         </Cloud>
         {/* apps deleted */}
         {([0, 1] as const).map((k) => (
@@ -646,7 +661,6 @@ export const Hall: React.FC<{ readonly now: number }> = ({ now }) => {
         {hostO > 0.01 && <HostLive now={now} x={HALL.hostX} y={FEET} scale={HOST_S} facing={1} pose="free" rightArm={112} leftArm={22} pointer="point" mood={now > T8.tired && now < T8.instead ? "thinking" : "happy"} opacity={hostO} />}
       </SafeShot>
       <Screen>
-        <ActCard now={now} at={T8.phase1} out={T8.willpower - 0.6} n="PHASE 1 · DAY 0" title="THE AUDIT & THE FRICTION WALL" />
         <Pill x={960} y={1005} t="NOT WILLPOWER" p={box(now, T8.willpower + 0.3, T8.lives - 0.1)} size={40} />
         <Pill x={960} y={1005} t="WILLPOWER = PREFRONTAL CORTEX" p={box(now, T8.lives + 0.5, T8.tired - 0.1)} size={38} />
         <Pill x={960} y={1005} t="IT GETS TIRED BY 2 PM" p={box(now, T8.tired, T8.instead - 0.1)} size={40} fill="#fff2a8" />

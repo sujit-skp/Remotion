@@ -308,14 +308,26 @@ const smoothLL = (pts: LL[], per = 10): LL[] => {
 
 // ---------- the shot ----------
 export const TerrainView: React.FC<{ s: TerrainSpec; c: TCtx; regions: Record<string, Rings>; hostScale: number }> = ({ s, c, regions, hostScale }) => {
-  const [data, setData] = useState<Data | null>(null);
-  const [handle] = useState(() => delayRender(`terrain ${s.map}`));
+  // keyed by map: when one TerrainView instance switches maps (e.g. ot-straits → ot-med on the next shot) it must not draw
+  // the old map's data, and the frame must wait for the new map (14 Ottoman, Part 2 stills: a stale straits tile).
+  const [loaded, setLoaded] = useState<{ map: string; d: Data } | null>(null);
+  const [handles] = useState(() => new Map<string, number>());
+  if (loaded?.map !== s.map && !handles.has(s.map)) handles.set(s.map, delayRender(`terrain ${s.map}`));
   React.useEffect(() => {
+    let live = true;
     load(s.map).then((d) => {
-      setData(d);
-      continueRender(handle);
+      if (live) setLoaded({ map: s.map, d });
+      const h = handles.get(s.map);
+      if (h !== undefined) {
+        continueRender(h);
+        handles.delete(s.map);
+      }
     });
-  }, [handle, s.map]);
+    return () => {
+      live = false;
+    };
+  }, [handles, s.map]);
+  const data = loaded?.map === s.map ? loaded.d : null;
   if (!data) return <AbsoluteFill style={{ background: "linear-gradient(#9fcbe0, #d7e8ec 55%, #cfe1e6)" }} />;
 
   const g = geom(data.meta);

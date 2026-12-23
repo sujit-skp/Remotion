@@ -36,6 +36,7 @@ import { JpPost1, JpPost2, JpPost3, JpPost4 } from "./stories/japan/community";
 import { CnPost1, CnPost2, CnPost3, CnPost4 } from "./stories/china/community";
 import { UsPost1, UsPost2, UsPost3, UsPost4 } from "./stories/america/community";
 import { RoverCast, RoverTest, RT_FPS, RT_SECONDS } from "./stories/rovertest/film";
+import { GeoAtlasTest, GA_FPS, GA_SECONDS } from "./stories/geoatlas/GeoAtlas";
 import { MongolFilm, MN_FPS, MN_SECONDS } from "./stories/mongol/film";
 import { MongolCast } from "./stories/mongol/preview";
 import { TaipingCastA, TaipingCastB, TaipingCastClose } from "./stories/taiping/cast";
@@ -60,6 +61,11 @@ import { CxPost1, CxPost2, CxPost3, CxPost4 } from "./stories/cixi/community";
 import { BxCastA, BxCastB, BxCastClose } from "./stories/boxer/cast";
 import { BxScene1, BxScene2, BxScene3, BxScene4 } from "./stories/boxer/scenes";
 import { BoxerFilm, BoxerCheck } from "./stories/boxer/film";
+import { OtCastA, OtCastB, OtCastC, OtCastClose } from "./stories/ottoman/cast";
+import { OttomanFilm, OttomanCheck } from "./stories/ottoman/film";
+import { FILM_SECONDS as OT_SECONDS } from "./stories/ottoman/kit";
+import { OtTh1, OtTh2, OtTh3, OtTh4 } from "./stories/ottoman/thumbs";
+import { OtPost1, OtPost2, OtPost3, OtPost4 } from "./stories/ottoman/community";
 import { FILM_SECONDS as BX_SECONDS } from "./stories/boxer/kit";
 import { UsTh1, UsTh2, UsTh3, UsTh4, UsTh5 } from "./stories/america/thumbs";
 import { DrainSea, DS_FPS, DS_SECONDS } from "./stories/drainsea/DrainSea";
@@ -185,6 +191,19 @@ export const RemotionRoot: React.FC = () => (
       <Composition key={`tpp${i}`} id={`TP-Post${i + 1}`} component={T} durationInFrames={1} fps={30} width={1080} height={1080} />
     ))}
     {/* 10 Taiping — Bean-style cast sheets */}
+    {/* 14 Ottoman Empire */}
+    <Composition id="OT-Film" component={OttomanFilm} durationInFrames={Math.round(OT_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="OT-Check" component={OttomanCheck} durationInFrames={Math.round(OT_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="OT-CastA" component={OtCastA} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="OT-CastB" component={OtCastB} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="OT-CastC" component={OtCastC} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="OT-CastClose" component={OtCastClose} durationInFrames={1} fps={30} width={1920} height={1080} />
+    {[OtTh1, OtTh2, OtTh3, OtTh4].map((T, i) => (
+      <Composition key={`otth${i}`} id={`OT-Th${i + 1}`} component={T} durationInFrames={1} fps={30} width={1920} height={1080} />
+    ))}
+    {[OtPost1, OtPost2, OtPost3, OtPost4].map((T, i) => (
+      <Composition key={`otp${i}`} id={`OT-Post${i + 1}`} component={T} durationInFrames={1} fps={30} width={1080} height={1080} />
+    ))}
     {/* 13 Boxer Rebellion */}
     <Composition id="BX-Film" component={BoxerFilm} durationInFrames={Math.round(BX_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
     <Composition id="BX-Check" component={BoxerCheck} durationInFrames={Math.round(BX_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
@@ -233,5 +252,6 @@ export const RemotionRoot: React.FC = () => (
       <Composition key={`tps${i}`} id={`TP-Scene${i + 1}`} component={T} durationInFrames={1} fps={30} width={1920} height={1080} />
     ))}
     <Composition id="MN-Cast" component={MongolCast} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="GA-Test" component={GeoAtlasTest} durationInFrames={Math.round(GA_SECONDS * GA_FPS)} fps={GA_FPS} width={1920} height={1080} />
   </>
 );

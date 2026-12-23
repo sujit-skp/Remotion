@@ -23,7 +23,7 @@ done
 ffmpeg -v error -y -i "concat:$LIST" -c copy "$T/video.mp4"
 D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$A/full-audio.wav")
 FS=$(python -c "print(round($D-2.0,3))")
-ffmpeg -v error -y -i "$T/video.mp4" -i "$A/full-audio.wav" -map 0:v -map 1:a -c:v copy -af "afade=t=out:st=$FS:d=2" -c:a aac -b:a 320k -shortest -movflags +faststart "$OUT"
+ffmpeg -v error -y -i "$T/video.mp4" -i "$A/full-audio.wav" -map 0:v -map 1:a -c:v copy -af "afade=t=out:st=$FS:d=2" -c:a aac -b:a 320k -movflags +faststart "$OUT"
 rm -rf "$T"
 GOT=$(ffprobe -v error -select_streams v:0 -count_packets -show_entries stream=nb_read_packets -of csv=p=0 "$OUT" | tr -dc 0-9)
 echo "video frames: $GOT (want $WANT, the sum of the parts)"

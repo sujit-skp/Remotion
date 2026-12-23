@@ -41,6 +41,20 @@ saying "done". A failed check is fixed, then the check is re-run. Log each part'
 - Nothing cropped at the frame edge after the camera move; text never over faces or other text; name tags clear.
 - Real people: real photo first when a free one exists (`PersonIntro`); no likeness drawing pretending to be a photo.
 - Re-check every shot touched by a fix (a moved character can break the next shot).
+- **Story 17.2 Part 1 misses (user upset, 2026-12-21: "omg too many mistakes") — check these EVERY part:**
+  - Host Trump never uses the `wink` mood (one eye shut for seconds looks broken); only the 4-frame blink. The LabTests
+    `HostLive` maps wink → happy; copy that guard into every new story lib.
+  - Name tags go ABOVE the hair or BESIDE the head, never at forehead height (head top ≈ FEET − 362 × scale); check
+    them against the top-left EraBadge/DayChip too.
+  - Beards: use `beardStyle="full"` (sideburns joined to the hair, moustache, skin round the mouth); the old chin beard
+    reads as a black bowl on big close-ups. Look at a full-size head crop of every new character.
+  - Colour words / labels about a colour are drawn IN that colour unless the script says otherwise.
+  - Gateway dives: render every dive frame by frame (every 2nd frame, 0.25 scale) and look at the whole strip. The
+    gateway must be centred by the camera before the dive (widen the world if needed), no character in front of it,
+    tall doors get `openAt: 0.6` + `flash: null` (else the doorway pops open and washes the cast white), and the last dive
+    frame must equal the next scene's first.
+  - Run `node ../tools/layout-qa.mjs <bundle> <XX-QA> <qa dir> --from a --to b` on the whole part BEFORE the render and
+    clear every real R1/R4/R5 (the AI photo frames read as "heads" and the neon light as overlay: those are known false alarms).
 
 **4. Sound — measured, not guessed**
 - Every SFX cue: variant family if used twice (`scripts/check-sfx.tsx` must pass), heavy cues ≤ one per 30–45 s.

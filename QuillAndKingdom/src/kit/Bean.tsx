@@ -40,7 +40,16 @@ export type BeanHat =
   | "campaign" // US Army campaign hat: broad brim, pinched "Montana peak" (hatColor)
   | "pickel" // German Pickelhaube: black leather dome, gold spike + front plate
   | "bachi" // French / Italian sailor's round cap with a pompon (hatBand = pompon colour)
-  | "veil"; // nun's veil: dark cloth (hatColor) over a white band
+  | "veil" // nun's veil: dark cloth (hatColor) over a white band
+  // ---- Ottoman (14 Ottoman Empire) ----
+  | "sultan" // big white onion turban round a red cap (hatColor), gold jewel + plume (hatBand)
+  | "bork" // Janissary börk: tall white felt cap folding down behind, gold band + spoon-holder front
+  | "fez" // red fez (hatColor) with a black tassel
+  | "kalpak" // fur kalpak (hatColor), 1920s
+  | "kalim" // Orthodox priest's black cylinder (kalimavkion)
+  | "keffiyeh" // Arab head-cloth (hatColor) with a black agal ring
+  | "kabalak" // WWI Ottoman wrapped cloth helmet (hatColor, khaki)
+  | "byzcrown"; // Byzantine closed crown: gold dome, small cross, pearl pendants
 
 export type BeanHair = "queue" | "long" | "bun" | "western" | "curly" | "bob" | "parted" | "none";
 export type BeanOutfit =
@@ -649,6 +658,72 @@ const Hat: React.FC<{ hat: BeanHat; c?: string; band?: string; star?: string }> 
         <g {...s}>
           <path d={`M -96 ${top + 150} Q -112 ${top - 34} 0 ${top - 40} Q 112 ${top - 34} 96 ${top + 150} L 74 ${top + 150} Q 84 ${top + 30} 0 ${top + 22} Q -84 ${top + 30} -74 ${top + 150} Z`} fill={c ?? "#2a2a3a"} />
           <path d={`M -78 ${top + 40} Q 0 ${top + 4} 78 ${top + 40} L 74 ${top + 54} Q 0 ${top + 20} -74 ${top + 54} Z`} fill="#fbfaf6" />
+        </g>
+      );
+    case "sultan": {
+      const tc = "#f6f2e6";
+      return (
+        <g {...s}>
+          <path d={`M -98 ${top + 46} Q -134 ${top - 62} 0 ${top - 98} Q 134 ${top - 62} 98 ${top + 46} Q 0 ${top + 26} -98 ${top + 46} Z`} fill={tc} />
+          {[0, 1, 2, 3].map((k) => <path key={k} d={`M ${-84 + k * 12} ${top + 14 - k * 28} Q 0 ${top - 12 - k * 32} ${84 - k * 12} ${top + 14 - k * 28}`} fill="none" stroke={shade(tc, -0.22)} strokeWidth={4} />)}
+          <path d={`M -30 ${top - 84} Q 0 ${top - 128} 30 ${top - 84} Z`} fill={c ?? P.crimson} />
+          <path d={`M 6 ${top - 40} Q 34 ${top - 112} 70 ${top - 150} Q 46 ${top - 92} 18 ${top - 36} Z`} fill={band ?? "#fbfaf6"} />
+          <circle cx={4} cy={top - 30} r={15} fill={P.gold} />
+          <circle cx={4} cy={top - 30} r={7} fill={P.crimson} />
+        </g>
+      );
+    }
+    case "bork":
+      return (
+        <g {...s}>
+          <path d={`M 64 ${top + 40} L 54 ${top - 112} Q 0 ${top - 150} -40 ${top - 122} Q -112 ${top - 72} -122 ${top + 150} L -94 ${top + 150} Q -82 ${top - 20} -44 ${top - 42} L -64 ${top + 40} Z`} fill={c ?? "#f4f1e6"} />
+          <rect x={-72} y={top + 12} width={144} height={30} rx={8} fill={P.gold} />
+          <path d={`M -10 ${top + 14} L -14 ${top - 62} Q 0 ${top - 84} 14 ${top - 62} L 10 ${top + 14} Z`} fill={P.goldDeep} />
+        </g>
+      );
+    case "fez":
+      return (
+        <g {...s}>
+          <path d={`M -64 ${top + 38} L -50 ${top - 54} Q 0 ${top - 62} 50 ${top - 54} L 64 ${top + 38} Q 0 ${top + 24} -64 ${top + 38} Z`} fill={c ?? "#c8202a"} />
+          <path d={`M 0 ${top - 58} Q -44 ${top - 42} -62 ${top + 14}`} fill="none" stroke="#1a1a1a" strokeWidth={7} />
+        </g>
+      );
+    case "kalpak":
+      return (
+        <g {...s}>
+          <path d={`M -74 ${top + 40} L -80 ${top - 58} Q 0 ${top - 78} 80 ${top - 58} L 74 ${top + 40} Q 0 ${top + 26} -74 ${top + 40} Z`} fill={c ?? "#3a3430"} />
+          {[-50, -20, 10, 40].flatMap((xx) => [-30, 0].map((yy) => <path key={`${xx}${yy}`} d={`M ${xx} ${top + yy} q 8 -10 16 0`} fill="none" stroke={shade(c ?? "#3a3430", 0.25)} strokeWidth={3} />))}
+        </g>
+      );
+    case "kalim":
+      return (
+        <g {...s}>
+          <path d={`M -68 ${top + 40} L -64 ${top - 66} L 64 ${top - 66} L 68 ${top + 40} Q 0 ${top + 28} -68 ${top + 40} Z`} fill="#1f1d22" />
+          <rect x={-80} y={top - 78} width={160} height={16} rx={4} fill="#1f1d22" />
+        </g>
+      );
+    case "keffiyeh":
+      return (
+        <g {...s}>
+          <path d={`M -100 ${top + 170} Q -120 ${top - 32} 0 ${top - 38} Q 120 ${top - 32} 100 ${top + 170} L 80 ${top + 170} Q 88 ${top + 34} 0 ${top + 26} Q -88 ${top + 34} -80 ${top + 170} Z`} fill={c ?? "#f4f1e6"} />
+          <ellipse cx={0} cy={top} rx={86} ry={16} fill="none" stroke="#1a1a1a" strokeWidth={11} />
+        </g>
+      );
+    case "kabalak":
+      return (
+        <g {...s}>
+          <path d={`M -80 ${top + 40} Q -88 ${top - 52} 0 ${top - 60} Q 88 ${top - 52} 80 ${top + 40} Q 0 ${top + 24} -80 ${top + 40} Z`} fill={c ?? "#a8955f"} />
+          {[0, 1, 2].map((k) => <path key={k} d={`M -80 ${top + 22 - k * 24} Q 0 ${top - 6 - k * 26} 80 ${top + 22 - k * 24}`} fill="none" stroke={shade(c ?? "#a8955f", -0.25)} strokeWidth={4} />)}
+        </g>
+      );
+    case "byzcrown":
+      return (
+        <g {...s}>
+          <path d={`M -76 ${top + 36} L -76 ${top - 10} Q 0 ${top - 92} 76 ${top - 10} L 76 ${top + 36} Q 0 ${top + 22} -76 ${top + 36} Z`} fill={P.gold} />
+          <path d={`M -76 ${top + 36} Q 0 ${top + 22} 76 ${top + 36} L 76 ${top + 12} Q 0 ${top - 2} -76 ${top + 12} Z`} fill={P.goldDeep} />
+          {[-46, 0, 46].map((xx) => <circle key={xx} cx={xx} cy={top + 22} r={8} fill={xx ? "#3a7ae0" : P.crimson} />)}
+          <path d={`M 0 ${top - 70} L 0 ${top - 110} M -14 ${top - 96} L 14 ${top - 96}`} stroke={P.goldDeep} strokeWidth={8} />
+          {[-1, 1].map((d) => <g key={d}><line x1={d * 72} y1={top + 36} x2={d * 80} y2={top + 110} stroke={P.goldDeep} strokeWidth={4} />{[60, 84, 108].map((yy) => <circle key={yy} cx={d * (74 + yy * 0.05)} cy={top + yy} r={6} fill="#fbfaf6" />)}</g>)}
         </g>
       );
     case "surgcap":

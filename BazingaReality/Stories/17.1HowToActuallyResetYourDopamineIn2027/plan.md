@@ -168,3 +168,91 @@ FINISH: set FILM_COMPLETE = true in compositions.tsx when the last act is regist
 - Part 8 (937.76 → 1059.60, act8.tsx + lib/sets8.tsx): desk (Desk7) → phone dive → PLAN wall (Lembke photo, 30-day
   calendar, seesaw board, Flow s24, needs, CUT/KEEP, road map) → DAY 0 dot dive → HALL (willpower/PFC/battery, self-binding).
   Hall also carries Part 9's hallway beats; act9.tsx (bedroom day 2 morning, friction strip) written; act9 registered.
+- Part 8: neon laps 938.6 desk-frame, 954.1 plan-cal, 982.5 plan-board, 1036.1 hall-board (pass 2 first failed on a
+  font-fetch timeout during a network drop; re-run OK). Fixes from stills: calendar ticks smaller/offset (no longer on
+  the day numbers); the right-room board never blank (BEFORE YOU PANIC… → BE REALISTIC · 2027 + the 4 needs on it;
+  big ZERO TECH / A BLANK WALL); road-map title fades under the PHASE 1 banner; DAY 0 on the hall board after the dive;
+  brick-wall picture before the 3 barrier cards; bigger barrier cards; host x 560; Ethan no longer points (his hand
+  covered the board); the hall copy of the PHASE 1 banner removed (touched his hair). Join 7→8 checked (same frame).
+  Render started 11:2x.
+
+## RESUME HERE — (written 2026-12-21, session 3)
+User OK'd rendering (session 3) and said KEEP the rat-pups line (out of the package). Part loop as before.
+- Parts 1–7 4K done + QC PASS. Part 8 rendering (renders/part.sh 8 <bundle>; check renders/part-loop.status, then
+  qc-part08.jpg; bells in P8: sparkle-twinkle at "massive relief hit", ding at "baseline to reset", ding at
+  "effort-based" — measure with a bells.py like session 3's: mix − voice, 400 ms, ≥ 18 dB under speech).
+- Part 9 (1059.60 → 1178.04): code written — hallway beats inside act8 `Hall` (T9A, D9A), act9.tsx (bedroom day 2
+  morning via BedroomBack `morning`, friction strip with Flow s29 + dopamine graph). Registered. NOT yet neon-scanned
+  or stills-checked: `bash …/scripts/neon-scan.sh 1059.6 1178.04`, bundle, stills every 2.5 s, fix, join 8→9, render.
+- Part 10+ (1178.04 → 1639.8): not built. Plan: P10 → ~1325 (restless, cross-addiction, urge surf, wave, cold water
+  study), P11 → ~1457 (phase 3–4), P12–13 → end (day 31 trap, 3 rules, ending; FILM_COMPLETE = true on the last act).
+  Flow s30–s43 per flow-plan.md. Then full-audio.sh, join-full.sh, film QC, package.
+- Part 8 DONE: rendered 11:15→11:25 (10 min), QC PASS (3655/3655, −23.5 LUFS, −6.0 dBTP; "SFX 21 dB under" is the
+  0.31 ms voice-lag subtraction residue, same as Part 2 — gaps −85.9 dBFS). Bells (bells.py now searches the lag):
+  31.7 / 22.5 / 33.9 dB under speech. Sheet looked at: clean.
+- Part 10 (1178.04 → 1324.82, act10.tsx) and Part 11 (→ 1457.20, act11.tsx) code written + registered (tsc clean, SFX OK);
+  not yet stills-checked.
+- Part 9: fixes from stills (curly quotes rendered as "\u201c" in JSX attributes → real characters; slot machine on the
+  board until the culprits; cloud clear of his hair; Flow photos centred/bigger; IGNORED stamp; bright opaque morning
+  bedroom (BedroomBack `morning` only); s28 from arrival; strip panels filled from arrival, graph bumps inside the card,
+  strip 20 px lower; strip neon; hall shot split → 4 laps). Join 8→9 checked. Render started 11:36.
+- ALL ACTS WRITTEN (session 3): act12.tsx (café → desk day 25 → living room day 31, Flow s38–s40), act13.tsx (rule 1
+  bedroom 7:05, rules 2–3 park + dog, ending inside the brain with the fog lifting, Flow s41–s43; ACT13_END = last word
+  + 2.6 s = 1642.38). FILM_COMPLETE = true (2 s fade on the last part). Parts 10–13 still need neon-scan + stills + fixes.
+- Part 9 DONE: rendered 11:36→11:46 (9 min), QC PASS (3553/3553, −23.1 LUFS, −5.3 dBTP, SFX 43.7 dB under); bell 27.7 dB under; sheet clean.
+- Part 10: fixes from stills (RESTLESS/ANNOYED pills apart; s30/s31/s33 shown from arrival — frames were empty with
+  neon; substitute icons moved left off the gremlin pile; surf: smaller narrower wave, Ethan 0.75, tilt capped, labels in
+  the sea band, sun moved, window/walk pills off his head, host after the crest; study: 14 °C · 1 HOUR card before the
+  number, cold-water line from "fourteen", chart card widened over the frame neon; surf neon added → 4 laps). Join 9→10
+  checked. Render started ~12:2x.
+- Part 10 DONE: rendered 11:55→12:06 (11 min), QC PASS (4404/4404, −24.0 LUFS, −5.4 dBTP; SFX 20.7 = lag artefact, bells.py lag 6.7 ms); bells/sea 39.2 / 35.3 / 27.1 dB under; sheet clean.
+- Part 11: fixes from stills (study cards cleared at 'ice bath', stamp in the sky; EFFORT→DOPAMINE card top centre, gone before the PHASE 3 banner; banner title shortened; NO REACH tick + CHEAP SPIKES stamp off Ethan/gauge; park walk ends at x 1020 (was in front of the photo board), bulb lifted, DMN card left, DAY 15 chip hides; s34/s36/s37 from arrival; café frames smaller + higher). Join 10→11 checked. Render started ~12:4x.
+- Part 11 DONE: rendered 12:15→12:25 (10 min), QC PASS (3971/3971, −24.0 LUFS, −5.4 dBTP; SFX 20.7 = lag artefact); bells 30.8/27.5/30.2/34.4 dB under; sheet clean. Acts 12–13: Flow photos shown from arrival (pre-fix).
+- Part 12: fixes from stills (laptop moved off the photo caption, push arrow dropped; HIGH PERFORMERS card lines staged early; both baseline panels from the start; DAY 31 board from arrival; pink brain off the sofa; Ethan's face relaxes; 2027 board line early; day31 shot split → 4 laps). Join 11→12 checked.
+- Part 12 DONE: rendered 12:31→12:39 (8 min), QC PASS (3604/3604, −23.6 LUFS, −6.2 dBTP, SFX 43.3 dB under); bells 32.4/27.9/36.3/27.6 dB under; sheet clean.
+- Part 13: neon 1578.6 bed-frame, 1593.6 park-board, 1618.6 saw-frame (first scan failed: end 1642.4 > last frame). Fixes: 7:05 card smaller/higher off his hair; park walk 470→1000 (was into the tree / the photo board); lunch card centre; rule-3 card stacked, top-left below the chip. Join 12→13 checked.
+
+## RESUME HERE — NEXT SESSION (written 2026-12-21 ~12:55, end of session 3)
+User OK'd rendering (session 3) and decided to KEEP the rat-pups line in the film (stay out of the package).
+Run everything from BazingaReality/. GPU only, one render at a time; check `Get-Process chrome-headless-shell,ffmpeg` first.
+- DONE: Parts 1–12 in 4K, each QC PASS, joins checked, bells ≥ 18 dB under (media/videos/parts/part01…part12-4K.mp4).
+- PART 13 (1577.34 → 1642.38, last part, 2 s fade; act13.tsx): built, neon-scanned, stills-checked and fixed. NEXT:
+   1. `npx remotion bundle src/Dopamine/entry.tsx --out-dir=<scratch>/b13` (the session-3 bundle was in a scratch dir)
+   2. `bash Stories/17.1HowToActuallyResetYourDopamineIn2027/renders/part.sh 13 <scratch>/b13 1`   (the `1` = last part:
+      QC allows the 2 s black end) → read renders/qc-part13.txt/.jpg; bells: `python -X utf8 scripts/bells.py
+      <part13.mp4> public/audio/dopamine-voice.wav 1577.34 <cue times>` (cue times: copy scripts/cuetimes.tsx to
+      src/Dopamine/_cuetimes.tsx with the import path `./compositions`, run with npx tsx <from> <to> ding,sparkle,heavenly).
+      Check the last frame is black.
+- THEN FINISH: `bash …/renders/full-audio.sh <bundle> 13` → `bash …/renders/join-full.sh 13` → film QC
+  `bash ../tools/qc-video.sh "<FULL-4K.mp4>" public/audio/dopamine-voice.wav 0 <frames> renders/qc-film.txt renders/qc-film.jpg
+  --label film --lufs -23.5 --end-ok 2.5` (see qc-video.sh usage) → stills both sides of every join on the final file →
+  package (Package.md, 8K thumbnails, 4 community cards; ai-content: yes; credits Skinner + Lembke CC BY 3.0 from
+  media/images/archival-credits.json; Šrámek et al. 2000 Eur J Appl Physiol for the cold-water figure; keep the rat-pups
+  claim out). After the film passes QC: delete media/videos/parts/ + part QC files (user rule).
+- Helper scripts saved in scripts/: bells.py (lag-searching bell meter), tile.py (contact sheets), cuetimes.tsx.
+
+## Session 4 (2026-12-21, from ~12:45)
+- Part 13: bundle scratchpad/b13 (tsc: 0 Dopamine errors); RENDERED 5 min (12:51–12:57), QC PASS (1951/1951, -22.9 LUFS,
+  peak -5.1 dBTP). mixcheck said median 21.8 dB / one spot 9.9 dB at 0:55.6, but a direct 400 ms scan (mix − voice, lag
+  16 samples, gain 0.999) finds no window above -35.6 dBFS (speech -22.9) → a mixcheck quirk on the short last part
+  (voice ends 2.5 s before the video). Bells 1603.10 / 1633.74 / 1635.86: 32.1 / 33.7 / 31.6 dB under. Last frame black
+  (max luma 0). Join 12→13 checked on the files (same frame, Ethan mid-blink). bells.py now pads the voice to the mix.
+- Package prep while it rendered: Package.md drafted (5 pairs linted 94–100, 9 sources checked on Crossref, rat-pups line
+  left out); thumbnails FT171-1…5 added to src/FlowThumbs/thumbs.tsx (new optional `flip`); community cards
+  src/Dopamine/community.tsx + stills-entry.tsx (RD-Post1–4). NOT rendered yet (GPU one job at a time).
+- 13:13 full audio (5 chunks, 78,833,600 samples = exact). Join: 49,268/49,271 frames on the first try — `-shortest`
+  cut the last 3 black frames (the AAC track ends a hair early); the TS concat itself kept all 49,271. Removed
+  `-shortest` from renders/join-full.sh (the WAV is already exact) and re-muxed: 49,271/49,271.
+- FILM QC PASS (13:27): 3840×2160, 30 fps, 1642.37 s, -23.7 LUFS, peak -5.0 dBTP, no black/freeze, SFX median 43.0 dB
+  under the voice, 0 spots under 10 dB (so Part 13's 9.9 dB flag was the tool). 34 bell cues measured on the film:
+  lowest 20.0 dB under (758.9 s). Both sides of all 12 joins checked on the final file; 3 s sheet renders/qc-film.jpg looked at.
+- PACKAGE DONE: Package.md (5 pairs, description 3,922 chars, 7 chapters, 9 sources on Crossref, tags 316, 20 comments
+  + replies, community caption + poll); 8K thumbnails flow1–5 (media/images/thumbnails/, 7680×4320); community cards
+  post1–4 (2160×2160). Fixes after the first look: thumb 2 labels moved down off the logo; card 2 → sky background
+  (PAIN label was red on coral), bigger seesaw, 5 gremlins, navy 2/4.
+- CLEANUP: parts/, part logs, qc-partNN, neon-scan frames, full-audio.wav deleted. KEPT until the user confirms the film
+  is final: media/audio/voiceover.wav + vo-parts/ (needed for any audio re-render).
+- STORY DELIVERED 2026-12-21 ~13:45. Not committed (commit when the user asks).
+
+
+**FINAL 2026-12-23 (user):** cleaned — parts, per-part QC/logs, voiceover WAVs, vo-parts, full-audio.wav and qa frames deleted. Kept: film, qc-film.*, BGM, Flow media, thumbnails, voiceover.json/SRT, scripts. Any change now needs a new voiceover and a re-render from code.

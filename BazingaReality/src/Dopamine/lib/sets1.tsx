@@ -48,7 +48,8 @@ export const BedroomBack: React.FC<{ readonly clock: string; readonly morning?: 
       </g>
       {morning && (
         <g>
-          <rect x={-100} y={-100} width={2120} height={FEET + 100} fill="#ffd9a8" opacity={0.55} stroke="none" />
+          <rect x={-100} y={-100} width={2120} height={FEET + 100} fill="#ffe0b8" stroke="none" />
+          <rect x={-100} y={FEET} width={2120} height={300} fill="#d9a877" stroke={INK} strokeWidth={2.4} />
           <rect x={BED.win.x} y={BED.win.y} width={BED.win.w} height={BED.win.h} rx={10} fill="#bfe6ff" stroke={INK} strokeWidth={2.4} />
           <circle cx={BED.win.x + 300} cy={BED.win.y + 110} r={46} fill="#ffe27a" stroke={INK} strokeWidth={2.4} />
           <path d={`M ${BED.win.x} ${BED.win.y + 290} Q ${BED.win.x + 210} ${BED.win.y + 240} ${BED.win.x + BED.win.w} ${BED.win.y + 280} L ${BED.win.x + BED.win.w} ${BED.win.y + BED.win.h} L ${BED.win.x} ${BED.win.y + BED.win.h} Z`} fill="#8fd18b" stroke={INK} strokeWidth={2.4} />
