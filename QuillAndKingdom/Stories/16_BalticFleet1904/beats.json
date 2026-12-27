@@ -1,0 +1,3764 @@
+[
+{
+"i": 0,
+"ch": 0,
+"par": 0,
+"w0": 0,
+"start": 0.034,
+"end": 7.756,
+"text": "You would never guess what doomed thirty-eight Russian ships in 1905, seven months before Japan fired a shot at them."
+},
+{
+"i": 1,
+"ch": 0,
+"par": 1,
+"w0": 20,
+"start": 8.741,
+"end": 19.851,
+"text": "Just before dawn on May 27, 1905, a Japanese captain peering through the sea mist between Korea and Japan saw something that should not have been there: a ship burning its lights."
+},
+{
+"i": 2,
+"ch": 0,
+"par": 1,
+"w0": 52,
+"start": 20.584,
+"end": 23.714,
+"text": "White, red, white, gliding through the fog."
+},
+{
+"i": 3,
+"ch": 0,
+"par": 2,
+"w0": 59,
+"start": 24.38,
+"end": 31.18,
+"text": "Captain Narukawa Hakaru of the armed merchant cruiser Shinano Maru crept closer."
+},
+{
+"i": 4,
+"ch": 0,
+"par": 2,
+"w0": 71,
+"start": 31.964,
+"end": 43.284,
+"text": "As the light grew, he could read her for what she was: a Russian hospital ship, lit up as the rules of war required, trailing behind a fleet that was trying to slip past Japan in total darkness."
+},
+{
+"i": 5,
+"ch": 0,
+"par": 3,
+"w0": 109,
+"start": 44.31,
+"end": 47.73,
+"text": "Then, beyond her, iron shapes came out of the mist."
+},
+{
+"i": 6,
+"ch": 0,
+"par": 3,
+"w0": 119,
+"start": 48.394,
+"end": 57.418,
+"text": "Battleships. Cruisers. Destroyers. Transports. Thirty-eight Russian ships, steaming in two columns toward the narrow throat of the Tsushima Strait."
+},
+{
+"i": 7,
+"ch": 0,
+"par": 4,
+"w0": 138,
+"start": 58.54,
+"end": 60.1,
+"text": "Narukawa didn't fire a gun."
+},
+{
+"i": 8,
+"ch": 0,
+"par": 4,
+"w0": 143,
+"start": 60.874,
+"end": 61.964,
+"text": "He didn't race for home."
+},
+{
+"i": 9,
+"ch": 0,
+"par": 4,
+"w0": 148,
+"start": 62.504,
+"end": 67.284,
+"text": "He turned to something no navy had yet fought a great battle with: a wireless set."
+},
+{
+"i": 10,
+"ch": 0,
+"par": 4,
+"w0": 164,
+"start": 68.034,
+"end": 77.354,
+"text": "His operator tapped out a short message in Morse code, and it leapt across the water toward Admiral Togo Heihachiro's battle fleet, waiting at anchor on the Korean coast."
+},
+{
+"i": 11,
+"ch": 0,
+"par": 5,
+"w0": 193,
+"start": 78.36,
+"end": 80.86,
+"text": "\"Enemy fleet sighted in square 203.\""
+},
+{
+"i": 12,
+"ch": 0,
+"par": 6,
+"w0": 199,
+"start": 81.82,
+"end": 85.4,
+"text": "The fleet behind those lights had left the Baltic Sea seven months earlier."
+},
+{
+"i": 13,
+"ch": 0,
+"par": 6,
+"w0": 212,
+"start": 85.914,
+"end": 94.514,
+"text": "It had sailed around Europe, down the whole coast of Africa, across the Indian Ocean and up past Vietnam: roughly eighteen thousand nautical miles."
+},
+{
+"i": 14,
+"ch": 0,
+"par": 6,
+"w0": 236,
+"start": 95.284,
+"end": 99.354,
+"text": "No battle fleet of coal-burning steel ships had ever tried a voyage like it."
+},
+{
+"i": 15,
+"ch": 0,
+"par": 7,
+"w0": 250,
+"start": 100.37,
+"end": 103.34,
+"text": "Within about a day and a half of that message, the fleet was gone."
+},
+{
+"i": 16,
+"ch": 0,
+"par": 7,
+"w0": 264,
+"start": 104.094,
+"end": 110.164,
+"text": "By the usual count, twenty-one Russian ships were sunk, seven captured, and six disarmed in neutral ports."
+},
+{
+"i": 17,
+"ch": 0,
+"par": 7,
+"w0": 281,
+"start": 110.705,
+"end": 116.034,
+"text": "Somewhere between four and five thousand Russian sailors were dead, depending on whose figures you trust."
+},
+{
+"i": 18,
+"ch": 0,
+"par": 7,
+"w0": 297,
+"start": 116.764,
+"end": 120.704,
+"text": "Japan lost three small torpedo boats and one hundred and seventeen men."
+},
+{
+"i": 19,
+"ch": 0,
+"par": 8,
+"w0": 309,
+"start": 121.69,
+"end": 123.62,
+"text": "This voyage is usually told as a comedy."
+},
+{
+"i": 20,
+"ch": 0,
+"par": 8,
+"w0": 317,
+"start": 124.364,
+"end": 125.964,
+"text": "Jumpy gunners shooting at fishermen."
+},
+{
+"i": 21,
+"ch": 0,
+"par": 8,
+"w0": 322,
+"start": 126.444,
+"end": 128.234,
+"text": "An admiral raging on his bridge."
+},
+{
+"i": 22,
+"ch": 0,
+"par": 8,
+"w0": 328,
+"start": 128.994,
+"end": 130.454,
+"text": "Monkeys loose on the decks."
+},
+{
+"i": 23,
+"ch": 0,
+"par": 9,
+"w0": 333,
+"start": 131.46,
+"end": 134.72,
+"text": "But strip away the jokes, and something darker appears."
+},
+{
+"i": 24,
+"ch": 0,
+"par": 10,
+"w0": 342,
+"start": 135.272,
+"end": 143.882,
+"text": "One of the men on that voyage was Eugene Politovsky, a thirty-year-old naval engineer aboard the flagship, who wrote to his wife almost every day."
+},
+{
+"i": 25,
+"ch": 0,
+"par": 10,
+"w0": 367,
+"start": 144.641,
+"end": 146.481,
+"text": "\"Take care of my letters,\" he told her."
+},
+{
+"i": 26,
+"ch": 0,
+"par": 10,
+"w0": 375,
+"start": 147.301,
+"end": 151.191,
+"text": "\"They are better than any diary.\" His letters will travel with us."
+},
+{
+"i": 27,
+"ch": 0,
+"par": 11,
+"w0": 387,
+"start": 151.927,
+"end": 156.237,
+"text": "Because the Second Pacific Squadron did not lose because its sailors were cowards."
+},
+{
+"i": 28,
+"ch": 0,
+"par": 11,
+"w0": 400,
+"start": 157.07,
+"end": 174.229,
+"text": "It was beaten months before it saw a Japanese warship: by coal it could never own, by hulls so overloaded that their own armour slid under the sea, by a gap in radio and gunnery, and by orders from a capital that kept sending it forward after its mission had died."
+},
+{
+"i": 29,
+"ch": 0,
+"par": 12,
+"w0": 451,
+"start": 175.243,
+"end": 178.553,
+"text": "So in this film, we're going to follow it like an engineer's logbook."
+},
+{
+"i": 30,
+"ch": 0,
+"par": 12,
+"w0": 464,
+"start": 179.267,
+"end": 187.657,
+"text": "Four numbers, all the way: the miles still to go, the speed the fleet can really make, the coal it can get, and how ready it is to fight."
+},
+{
+"i": 31,
+"ch": 0,
+"par": 12,
+"w0": 493,
+"start": 188.197,
+"end": 193.907,
+"text": "And we start on a winter night in Manchuria, fifteen months earlier, when Russia lost the fleet it already had in the Pacific."
+},
+{
+"i": 32,
+"ch": 1,
+"par": 13,
+"w0": 516,
+"start": 194.873,
+"end": 201.863,
+"text": "To understand why Russia sent battleships built for the Baltic halfway around the planet, start with one obsession: ice."
+},
+{
+"i": 33,
+"ch": 1,
+"par": 14,
+"w0": 535,
+"start": 202.863,
+"end": 209.433,
+"text": "Russia was the largest country on Earth, but most of its ports froze for part of the year, or sat behind someone else's straits."
+},
+{
+"i": 34,
+"ch": 1,
+"par": 14,
+"w0": 559,
+"start": 210.157,
+"end": 213.207,
+"text": "Its Pacific base at Vladivostok was iced in every winter."
+},
+{
+"i": 35,
+"ch": 1,
+"par": 14,
+"w0": 569,
+"start": 213.727,
+"end": 222.367,
+"text": "So in 1898, Russia pressed a weakened Qing China into leasing it a warm-water harbour at the tip of the Liaodong Peninsula: Port Arthur."
+},
+{
+"i": 36,
+"ch": 1,
+"par": 15,
+"w0": 593,
+"start": 223.383,
+"end": 228.143,
+"text": "To St. Petersburg, Manchuria and Korea looked like open land for railways and timber."
+},
+{
+"i": 37,
+"ch": 1,
+"par": 15,
+"w0": 607,
+"start": 228.907,
+"end": 238.387,
+"text": "To Japan, which had turned itself into an industrial power in a single generation, a Russian army in Manchuria, eyeing Korea, was a pistol pointed at Tokyo."
+},
+{
+"i": 38,
+"ch": 1,
+"par": 16,
+"w0": 634,
+"start": 239.423,
+"end": 244.573,
+"text": "Japan offered a deal: a free hand for Japan in Korea, and for Russia in Manchuria."
+},
+{
+"i": 39,
+"ch": 1,
+"par": 16,
+"w0": 650,
+"start": 245.057,
+"end": 245.947,
+"text": "Russia stalled."
+},
+{
+"i": 40,
+"ch": 1,
+"par": 16,
+"w0": 652,
+"start": 246.687,
+"end": 254.007,
+"text": "Tsar Nicholas the Second is reported to have called the Japanese \"monkeys\" in private, and his court did not believe they would dare attack a European empire."
+},
+{
+"i": 41,
+"ch": 1,
+"par": 17,
+"w0": 679,
+"start": 255.056,
+"end": 255.691,
+"text": "They were wrong."
+},
+{
+"i": 42,
+"ch": 1,
+"par": 18,
+"w0": 682,
+"start": 256.243,
+"end": 260.119,
+"text": "On February 6, 1904, Japan broke off relations."
+},
+{
+"i": 43,
+"ch": 1,
+"par": 18,
+"w0": 690,
+"start": 260.847,
+"end": 267.357,
+"text": "Two nights later, before war had been formally declared, ten Japanese destroyers slipped toward the outer anchorage of Port Arthur."
+},
+{
+"i": 44,
+"ch": 1,
+"par": 19,
+"w0": 710,
+"start": 268.413,
+"end": 273.433,
+"text": "Russia's Pacific Squadron lay anchored outside the harbour entrance, several ships with their lights burning."
+},
+{
+"i": 45,
+"ch": 1,
+"par": 19,
+"w0": 725,
+"start": 273.937,
+"end": 277.287,
+"text": "Just before midnight, the destroyers fired sixteen torpedoes."
+},
+{
+"i": 46,
+"ch": 1,
+"par": 19,
+"w0": 733,
+"start": 278.047,
+"end": 284.837,
+"text": "Only three hit. But they hit the two newest battleships, Tsesarevich and Retvizan, and the cruiser Pallada."
+},
+{
+"i": 47,
+"ch": 1,
+"par": 19,
+"w0": 750,
+"start": 285.617,
+"end": 294.747,
+"text": "Port Arthur had no dry dock big enough for a battleship, so repairs dragged on for weeks, while Japan's Combined Fleet watched and mined the harbour mouth."
+},
+{
+"i": 48,
+"ch": 1,
+"par": 20,
+"w0": 777,
+"start": 295.653,
+"end": 297.953,
+"text": "For a few weeks, Russia found a fighter."
+},
+{
+"i": 49,
+"ch": 1,
+"par": 20,
+"w0": 785,
+"start": 298.427,
+"end": 303.777,
+"text": "In March, Vice Admiral Stepan Makarov arrived: a modern tactician his sailors loved."
+},
+{
+"i": 50,
+"ch": 1,
+"par": 20,
+"w0": 798,
+"start": 304.547,
+"end": 308.957,
+"text": "He drilled the crews, swept the mines, and took the squadron out to challenge Togo."
+},
+{
+"i": 51,
+"ch": 1,
+"par": 21,
+"w0": 813,
+"start": 309.693,
+"end": 318.771,
+"text": "On April 13, 1904, as he led the squadron back in, his flagship, the battleship Petropavlovsk, struck a Japanese mine."
+},
+{
+"i": 52,
+"ch": 1,
+"par": 21,
+"w0": 833,
+"start": 319.574,
+"end": 321.604,
+"text": "The blast set off her own magazines."
+},
+{
+"i": 53,
+"ch": 1,
+"par": 21,
+"w0": 840,
+"start": 322.124,
+"end": 326.374,
+"text": "She sank in about two minutes, taking Makarov and more than six hundred men with her."
+},
+{
+"i": 54,
+"ch": 1,
+"par": 22,
+"w0": 856,
+"start": 327.458,
+"end": 330.616,
+"text": "With Makarov dead, Russian initiative died too."
+},
+{
+"i": 55,
+"ch": 1,
+"par": 22,
+"w0": 863,
+"start": 331.422,
+"end": 344.192,
+"text": "His successor, Rear Admiral Wilgelm Vitgeft, stayed behind the forts, while Japanese troops landed on the peninsula, cut the railway north, and began hauling huge eleven-inch siege howitzers toward the hills above the harbour."
+},
+{
+"i": 56,
+"ch": 1,
+"par": 23,
+"w0": 897,
+"start": 345.238,
+"end": 350.178,
+"text": "On August 10, under orders from the Tsar, Vitgeft finally ran for Vladivostok."
+},
+{
+"i": 57,
+"ch": 1,
+"par": 23,
+"w0": 910,
+"start": 350.702,
+"end": 352.422,
+"text": "Togo met him in the Yellow Sea."
+},
+{
+"i": 58,
+"ch": 1,
+"par": 23,
+"w0": 917,
+"start": 353.142,
+"end": 361.702,
+"text": "After hours of firing, a Japanese twelve-inch shell burst on the bridge of the flagship Tsesarevich, killing Vitgeft and jamming her helm."
+},
+{
+"i": 59,
+"ch": 1,
+"par": 23,
+"w0": 939,
+"start": 362.482,
+"end": 367.862,
+"text": "She swung out of line, the line fell apart, and most of the squadron crawled back into Port Arthur."
+},
+{
+"i": 60,
+"ch": 1,
+"par": 23,
+"w0": 958,
+"start": 368.612,
+"end": 371.542,
+"text": "A few ships fled to neutral ports and were disarmed."
+},
+{
+"i": 61,
+"ch": 1,
+"par": 24,
+"w0": 968,
+"start": 372.258,
+"end": 375.248,
+"text": "By autumn 1904, the arithmetic in St."
+},
+{
+"i": 62,
+"ch": 1,
+"par": 24,
+"w0": 975,
+"start": 375.982,
+"end": 379.072,
+"text": "Petersburg was grim. The Pacific Squadron was trapped."
+},
+{
+"i": 63,
+"ch": 1,
+"par": 24,
+"w0": 983,
+"start": 379.852,
+"end": 384.192,
+"text": "Japanese armies were pushing through Manchuria, supplied by sea without interference."
+},
+{
+"i": 64,
+"ch": 1,
+"par": 24,
+"w0": 994,
+"start": 384.962,
+"end": 388.492,
+"text": "Unless Russia took the sea back, it could not cut those supply lines."
+},
+{
+"i": 65,
+"ch": 1,
+"par": 25,
+"w0": 1007,
+"start": 389.044,
+"end": 394.674,
+"text": "Russia's own supply line was a single railway, thousands of miles long, the Trans-Siberian."
+},
+{
+"i": 66,
+"ch": 1,
+"par": 25,
+"w0": 1021,
+"start": 395.433,
+"end": 406.013,
+"text": "It wasn't even finished: around Lake Baikal there was a gap, and that first winter of the war, Russian engineers laid rails straight across the frozen lake to move troops and engines over the ice."
+},
+{
+"i": 67,
+"ch": 1,
+"par": 25,
+"w0": 1056,
+"start": 406.763,
+"end": 409.973,
+"text": "Japan could ship an army across a narrow sea in days."
+},
+{
+"i": 68,
+"ch": 1,
+"par": 25,
+"w0": 1067,
+"start": 410.453,
+"end": 412.983,
+"text": "Russia had to drag its army across a continent."
+},
+{
+"i": 69,
+"ch": 1,
+"par": 26,
+"w0": 1076,
+"start": 413.969,
+"end": 417.169,
+"text": "The Black Sea Fleet was locked in by treaty behind the Turkish Straits."
+},
+{
+"i": 70,
+"ch": 1,
+"par": 26,
+"w0": 1089,
+"start": 417.903,
+"end": 424.383,
+"text": "That left one force: the Baltic Fleet, moored half a world away at Kronstadt, Reval and Libau."
+},
+{
+"i": 71,
+"ch": 1,
+"par": 27,
+"w0": 1106,
+"start": 425.369,
+"end": 427.709,
+"text": "It was renamed the Second Pacific Squadron."
+},
+{
+"i": 72,
+"ch": 1,
+"par": 27,
+"w0": 1113,
+"start": 428.203,
+"end": 438.123,
+"text": "Its orders: sail around Europe and Africa, cross the Indian Ocean, relieve Port Arthur, join whatever was left inside, and take the sea back from Admiral Togo."
+},
+{
+"i": 73,
+"ch": 1,
+"par": 28,
+"w0": 1140,
+"start": 439.179,
+"end": 440.689,
+"text": "The trouble was the route."
+},
+{
+"i": 74,
+"ch": 1,
+"par": 28,
+"w0": 1145,
+"start": 441.473,
+"end": 450.793,
+"text": "A coal-burning battleship could steam only a few thousand miles before it had to refuel, and Russia owned not one coaling base between the Baltic and the Pacific."
+},
+{
+"i": 75,
+"ch": 1,
+"par": 29,
+"w0": 1173,
+"start": 451.809,
+"end": 463.319,
+"text": "The man given this mission was Admiral Zinovy Rozhestvensky: fifty-six years old, tall, gaunt, a gunnery expert, chief of the naval staff, and a favourite of the Tsar."
+},
+{
+"i": 76,
+"ch": 1,
+"par": 29,
+"w0": 1201,
+"start": 463.863,
+"end": 467.893,
+"text": "He was clever, honest about his ships' faults, and feared for his temper."
+},
+{
+"i": 77,
+"ch": 1,
+"par": 29,
+"w0": 1214,
+"start": 468.693,
+"end": 472.813,
+"text": "He obeyed, and set out to drag the fleet east by force of will."
+},
+{
+"i": 78,
+"ch": 1,
+"par": 30,
+"w0": 1228,
+"start": 473.849,
+"end": 478.399,
+"text": "What he could not yet see was that the fleet was in trouble before its anchors left the mud."
+},
+{
+"i": 79,
+"ch": 2,
+"par": 31,
+"w0": 1247,
+"start": 479.099,
+"end": 483.795,
+"text": "Logbook, October 1904. Miles to go: about eighteen thousand."
+},
+{
+"i": 80,
+"ch": 2,
+"par": 31,
+"w0": 1256,
+"start": 484.198,
+"end": 487.658,
+"text": "Speed: eighteen knots, on paper, for the new battleships."
+},
+{
+"i": 81,
+"ch": 2,
+"par": 31,
+"w0": 1265,
+"start": 488.438,
+"end": 492.098,
+"text": "Coal: promised by contract. Readiness: untested."
+},
+{
+"i": 82,
+"ch": 2,
+"par": 32,
+"w0": 1271,
+"start": 493.064,
+"end": 498.744,
+"text": "On paper, the fleet that gathered at Reval and Libau in October 1904 looked formidable."
+},
+{
+"i": 83,
+"ch": 2,
+"par": 33,
+"w0": 1286,
+"start": 499.646,
+"end": 512.496,
+"text": "At its head stood four brand-new battleships of the Borodino class: Knyaz Suvorov, Rozhestvensky's flagship; Imperator Aleksandr the Third; Borodino; and Oryol."
+},
+{
+"i": 84,
+"ch": 2,
+"par": 33,
+"w0": 1308,
+"start": 512.98,
+"end": 516.24,
+"text": "Each carried four twelve-inch guns and twelve six-inch guns."
+},
+{
+"i": 85,
+"ch": 2,
+"par": 33,
+"w0": 1317,
+"start": 517.05,
+"end": 533.72,
+"text": "Behind them came older battleships, Oslyabya, Sissoi Veliky and Navarin; an armoured cruiser, Admiral Nakhimov; cruisers such as Aurora and Oleg; destroyers; and a long tail of transports and support ships."
+},
+{
+"i": 86,
+"ch": 2,
+"par": 33,
+"w0": 1348,
+"start": 534.51,
+"end": 536.01,
+"text": "More than forty ships in all."
+},
+{
+"i": 87,
+"ch": 2,
+"par": 34,
+"w0": 1354,
+"start": 536.572,
+"end": 539.412,
+"text": "Look inside, and the paper fleet starts to come apart."
+},
+{
+"i": 88,
+"ch": 2,
+"par": 35,
+"w0": 1364,
+"start": 540.397,
+"end": 542.457,
+"text": "First, the new battleships were heavy."
+},
+{
+"i": 89,
+"ch": 2,
+"par": 35,
+"w0": 1370,
+"start": 543.241,
+"end": 547.981,
+"text": "They followed a French design called tumblehome, with sides that curved inward above the waterline."
+},
+{
+"i": 90,
+"ch": 2,
+"par": 35,
+"w0": 1385,
+"start": 548.471,
+"end": 553.221,
+"text": "That saved weight up high, but it made the ships sensitive to any weight added there."
+},
+{
+"i": 91,
+"ch": 2,
+"par": 35,
+"w0": 1401,
+"start": 553.991,
+"end": 560.551,
+"text": "And weight had been added: extra fittings, a taller superstructure, changes made while they were being built."
+},
+{
+"i": 92,
+"ch": 2,
+"par": 35,
+"w0": 1418,
+"start": 561.271,
+"end": 564.001,
+"text": "They already floated lower than their designers intended."
+},
+{
+"i": 93,
+"ch": 2,
+"par": 35,
+"w0": 1426,
+"start": 564.761,
+"end": 567.461,
+"text": "Oryol had been rushed out with work still unfinished."
+},
+{
+"i": 94,
+"ch": 2,
+"par": 36,
+"w0": 1435,
+"start": 568.247,
+"end": 571.197,
+"text": "Politovsky knew these ships better than anyone aboard."
+},
+{
+"i": 95,
+"ch": 2,
+"par": 36,
+"w0": 1443,
+"start": 571.921,
+"end": 574.761,
+"text": "He had spent months working on the Borodino in the shipyard."
+},
+{
+"i": 96,
+"ch": 2,
+"par": 36,
+"w0": 1454,
+"start": 575.541,
+"end": 582.001,
+"text": "When the fleet anchored at Reval that summer, he wrote to his wife that he could have been at home with her by now, instead of at sea."
+},
+{
+"i": 97,
+"ch": 2,
+"par": 36,
+"w0": 1482,
+"start": 582.851,
+"end": 585.781,
+"text": "\"It seems to me,\" he added, \"that I shall not return."
+},
+{
+"i": 98,
+"ch": 2,
+"par": 37,
+"w0": 1493,
+"start": 586.527,
+"end": 588.437,
+"text": "Second, the crews were raw."
+},
+{
+"i": 99,
+"ch": 2,
+"par": 37,
+"w0": 1498,
+"start": 589.217,
+"end": 593.28,
+"text": "Russia's experienced Pacific sailors were dead or trapped at Port Arthur."
+},
+{
+"i": 100,
+"ch": 2,
+"par": 37,
+"w0": 1509,
+"start": 594.084,
+"end": 605.444,
+"text": "To man the Baltic ships, some twelve thousand men in all, the navy took reservists, conscripted farm boys who had never seen the sea, and factory workers, some of them carrying revolutionary leaflets."
+},
+{
+"i": 101,
+"ch": 2,
+"par": 37,
+"w0": 1542,
+"start": 606.194,
+"end": 608.944,
+"text": "Many gunners had never fired their big guns in earnest."
+},
+{
+"i": 102,
+"ch": 2,
+"par": 37,
+"w0": 1552,
+"start": 609.384,
+"end": 614.104,
+"text": "One of the men aboard Oryol was a young steward named Alexei Novikov-Priboy."
+},
+{
+"i": 103,
+"ch": 2,
+"par": 37,
+"w0": 1565,
+"start": 614.964,
+"end": 622.024,
+"text": "He would survive, and decades later he wrote the most famous Russian account of the voyage, a book simply called Tsushima."
+},
+{
+"i": 104,
+"ch": 2,
+"par": 38,
+"w0": 1586,
+"start": 623.06,
+"end": 625.51,
+"text": "Third, the fleet was frightened before it sailed."
+},
+{
+"i": 105,
+"ch": 2,
+"par": 38,
+"w0": 1594,
+"start": 626.254,
+"end": 636.414,
+"text": "Russian agents in Denmark sent report after report that Japanese torpedo boats were hiding in Scandinavian waters, waiting to ambush the fleet the way Port Arthur had been ambushed."
+},
+{
+"i": 106,
+"ch": 2,
+"par": 38,
+"w0": 1623,
+"start": 636.944,
+"end": 637.904,
+"text": "None of it was true."
+},
+{
+"i": 107,
+"ch": 2,
+"par": 38,
+"w0": 1628,
+"start": 638.684,
+"end": 642.194,
+"text": "But Rozhestvensky had seen what a surprise night attack could do."
+},
+{
+"i": 108,
+"ch": 2,
+"par": 38,
+"w0": 1639,
+"start": 643.044,
+"end": 650.694,
+"text": "He ordered the guns kept loaded, the lookouts doubled, and any unknown vessel that tried to push into the formation at night to be fired on."
+},
+{
+"i": 109,
+"ch": 2,
+"par": 39,
+"w0": 1665,
+"start": 651.246,
+"end": 657.901,
+"text": "On October 15, 1904, after the Tsar had inspected the ships and blessed them, the squadron left Libau."
+},
+{
+"i": 110,
+"ch": 2,
+"par": 39,
+"w0": 1683,
+"start": 658.639,
+"end": 666.699,
+"text": "The first days set the tone: ships ran aground, steering gear failed, and nervous gunners fired at small boats near the Danish coast."
+},
+{
+"i": 111,
+"ch": 2,
+"par": 39,
+"w0": 1706,
+"start": 667.469,
+"end": 672.189,
+"text": "Politovsky wrote that the whole fleet was in \"a state of nervous tension and panic.\""
+},
+{
+"i": 112,
+"ch": 2,
+"par": 40,
+"w0": 1721,
+"start": 672.975,
+"end": 680.455,
+"text": "And trailing behind came the ship that would become the symbol of the voyage: the repair ship Kamchatka, a floating workshop."
+},
+{
+"i": 113,
+"ch": 3,
+"par": 41,
+"w0": 1742,
+"start": 681.405,
+"end": 688.645,
+"text": "On the evening of October 21, Kamchatka had engine trouble and fell far behind the battleships in the North Sea mist."
+},
+{
+"i": 114,
+"ch": 3,
+"par": 41,
+"w0": 1763,
+"start": 689.439,
+"end": 696.259,
+"text": "Around nine o'clock, her lookouts saw ships near her in the dark: neutral merchant ships, among them a Swedish freighter."
+},
+{
+"i": 115,
+"ch": 3,
+"par": 41,
+"w0": 1783,
+"start": 697.049,
+"end": 704.379,
+"text": "Kamchatka opened fire, by one account sending some three hundred shells into the night, and radioed the flagship that she was under attack."
+},
+{
+"i": 116,
+"ch": 3,
+"par": 42,
+"w0": 1806,
+"start": 705.125,
+"end": 712.475,
+"text": "Politovsky, aboard Suvorov, wrote down the signal as it came in: \"attacked on all sides by eight torpedo-boats.\""
+},
+{
+"i": 117,
+"ch": 3,
+"par": 43,
+"w0": 1824,
+"start": 713.505,
+"end": 720.325,
+"text": "Now put yourself on the bridge of Knyaz Suvorov a few hours later, just before one in the morning on October 22."
+},
+{
+"i": 118,
+"ch": 3,
+"par": 43,
+"w0": 1846,
+"start": 721.149,
+"end": 723.309,
+"text": "It's dark, cold and foggy."
+},
+{
+"i": 119,
+"ch": 3,
+"par": 43,
+"w0": 1851,
+"start": 724.049,
+"end": 725.649,
+"text": "Your officers have barely slept."
+},
+{
+"i": 120,
+"ch": 3,
+"par": 43,
+"w0": 1856,
+"start": 726.059,
+"end": 728.799,
+"text": "Your rear ship says torpedo boats are hunting the fleet."
+},
+{
+"i": 121,
+"ch": 3,
+"par": 43,
+"w0": 1866,
+"start": 729.569,
+"end": 734.129,
+"text": "You are crossing the Dogger Bank, the great shallow fishing ground in the middle of the North Sea."
+},
+{
+"i": 122,
+"ch": 3,
+"par": 44,
+"w0": 1884,
+"start": 735.115,
+"end": 740.815,
+"text": "Ahead, green and white rockets rise through the mist, and small dark vessels appear across your path."
+},
+{
+"i": 123,
+"ch": 3,
+"par": 45,
+"w0": 1901,
+"start": 741.755,
+"end": 748.135,
+"text": "They were trawlers of the Gamecock fleet from Hull: some thirty to forty unarmed British fishing boats working their nets."
+},
+{
+"i": 124,
+"ch": 3,
+"par": 45,
+"w0": 1921,
+"start": 748.679,
+"end": 752.249,
+"text": "The rockets were their leader's signals, telling them which way to haul."
+},
+{
+"i": 125,
+"ch": 3,
+"par": 46,
+"w0": 1933,
+"start": 753.295,
+"end": 755.075,
+"text": "The Russian searchlights snapped on."
+},
+{
+"i": 126,
+"ch": 3,
+"par": 46,
+"w0": 1938,
+"start": 755.839,
+"end": 760.589,
+"text": "In the fog, a low steam trawler with a tall funnel looked enough like a torpedo boat."
+},
+{
+"i": 127,
+"ch": 3,
+"par": 46,
+"w0": 1955,
+"start": 761.379,
+"end": 764.469,
+"text": "Bugles sounded. The battle line opened fire."
+},
+{
+"i": 128,
+"ch": 3,
+"par": 47,
+"w0": 1962,
+"start": 765.215,
+"end": 769.895,
+"text": "\"What it was, words fail to describe!\" Politovsky wrote."
+},
+{
+"i": 129,
+"ch": 3,
+"par": 47,
+"w0": 1971,
+"start": 770.679,
+"end": 780.639,
+"text": "\"All the ships of our division were ablaze.\" He watched one small steamer rolling helplessly, with no one on her deck, as shell after shell struck her."
+},
+{
+"i": 130,
+"ch": 3,
+"par": 47,
+"w0": 1998,
+"start": 781.449,
+"end": 785.069,
+"text": "\"Imagine the feelings of the people in these ships!\" he wrote."
+},
+{
+"i": 131,
+"ch": 3,
+"par": 47,
+"w0": 2009,
+"start": 785.829,
+"end": 787.549,
+"text": "\"They were, no doubt, fishermen.\""
+},
+{
+"i": 132,
+"ch": 3,
+"par": 48,
+"w0": 2014,
+"start": 788.111,
+"end": 794.451,
+"text": "For about twenty minutes, Russian battleships fired on fishing boats that could not run, because their nets held them in place."
+},
+{
+"i": 133,
+"ch": 3,
+"par": 48,
+"w0": 2035,
+"start": 795.18,
+"end": 797.79,
+"text": "In the glare and smoke, the firing was wild."
+},
+{
+"i": 134,
+"ch": 3,
+"par": 48,
+"w0": 2044,
+"start": 798.55,
+"end": 802.71,
+"text": "By one account, the battleship Oryol alone fired some five hundred shells."
+},
+{
+"i": 135,
+"ch": 3,
+"par": 48,
+"w0": 2056,
+"start": 803.22,
+"end": 810.19,
+"text": "Two Russian cruisers, Aurora and Dmitrii Donskoi, were caught in the searchlights, taken for the enemy, and hit by their own fleet."
+},
+{
+"i": 136,
+"ch": 3,
+"par": 48,
+"w0": 2078,
+"start": 811,
+"end": 812.91,
+"text": "Aurora was struck several times."
+},
+{
+"i": 137,
+"ch": 3,
+"par": 48,
+"w0": 2083,
+"start": 813.759,
+"end": 815.6,
+"text": "Her chaplain and a sailor died."
+},
+{
+"i": 138,
+"ch": 3,
+"par": 49,
+"w0": 2089,
+"start": 816.58,
+"end": 824.19,
+"text": "When Rozhestvensky realised no one was firing back, he signalled cease fire, and steamed on into the night without stopping to help."
+},
+{
+"i": 139,
+"ch": 3,
+"par": 50,
+"w0": 2111,
+"start": 824.89,
+"end": 827.16,
+"text": "Behind him, the trawler Crane was sinking."
+},
+{
+"i": 140,
+"ch": 3,
+"par": 50,
+"w0": 2118,
+"start": 827.954,
+"end": 832.858,
+"text": "Her skipper, George Henry Smith, and her third hand, William Leggett, were dead."
+},
+{
+"i": 141,
+"ch": 3,
+"par": 50,
+"w0": 2131,
+"start": 833.672,
+"end": 838.288,
+"text": "Other trawlers were damaged and several men wounded; a third fisherman died later."
+},
+{
+"i": 142,
+"ch": 3,
+"par": 51,
+"w0": 2144,
+"start": 839.289,
+"end": 844.969,
+"text": "When the trawlers limped back into Hull with the dead and with Russian shell fragments, Britain erupted."
+},
+{
+"i": 143,
+"ch": 3,
+"par": 51,
+"w0": 2161,
+"start": 845.498,
+"end": 847.988,
+"text": "Newspapers called the Russian ships pirates."
+},
+{
+"i": 144,
+"ch": 3,
+"par": 51,
+"w0": 2167,
+"start": 848.748,
+"end": 853.658,
+"text": "And Britain was Japan's ally: the two had signed a formal alliance in 1902."
+},
+{
+"i": 145,
+"ch": 3,
+"par": 51,
+"w0": 2181,
+"start": 855.058,
+"end": 861.008,
+"text": "The Royal Navy readied its fleets, and British cruisers shadowed the Russian ships down the Channel and toward Spain."
+},
+{
+"i": 146,
+"ch": 3,
+"par": 52,
+"w0": 2200,
+"start": 862.064,
+"end": 866.564,
+"text": "France, allied to Russia and newly friendly with Britain, helped calm it down."
+},
+{
+"i": 147,
+"ch": 3,
+"par": 52,
+"w0": 2213,
+"start": 867.068,
+"end": 874.918,
+"text": "Russia agreed to an international commission of inquiry, which sat in Paris, and later paid sixty-six thousand pounds to the fishermen and their families."
+},
+{
+"i": 148,
+"ch": 3,
+"par": 52,
+"w0": 2237,
+"start": 875.688,
+"end": 879.998,
+"text": "Rozhestvensky left officers behind at Vigo, in Spain, to give evidence."
+},
+{
+"i": 149,
+"ch": 3,
+"par": 53,
+"w0": 2248,
+"start": 881.064,
+"end": 888.604,
+"text": "The commission's verdict, months later, was clear: there had been no torpedo boats on the Dogger Bank that night, and the firing had not been justified."
+},
+{
+"i": 150,
+"ch": 3,
+"par": 53,
+"w0": 2274,
+"start": 889.398,
+"end": 896.148,
+"text": "In Hull, public donations paid for a memorial: a statue of the Crane's skipper, George Smith, standing in his oilskins."
+},
+{
+"i": 151,
+"ch": 3,
+"par": 53,
+"w0": 2294,
+"start": 896.668,
+"end": 898.448,
+"text": "It still stands on Hessle Road today."
+},
+{
+"i": 152,
+"ch": 3,
+"par": 54,
+"w0": 2301,
+"start": 899.485,
+"end": 901.776,
+"text": "Britain never fired a shot at the Russian fleet."
+},
+{
+"i": 153,
+"ch": 3,
+"par": 55,
+"w0": 2310,
+"start": 902.809,
+"end": 905.517,
+"text": "It didn't need to. Britain had a quieter weapon."
+},
+{
+"i": 154,
+"ch": 3,
+"par": 55,
+"w0": 2319,
+"start": 906.284,
+"end": 908.804,
+"text": "It controlled almost all the coal in the world's harbours."
+},
+{
+"i": 155,
+"ch": 4,
+"par": 56,
+"w0": 2329,
+"start": 909.61,
+"end": 914.079,
+"text": "Logbook, November 1904. Miles to go: about sixteen thousand."
+},
+{
+"i": 156,
+"ch": 4,
+"par": 56,
+"w0": 2338,
+"start": 914.822,
+"end": 917.842,
+"text": "Speed: only as fast as the slowest transport."
+},
+{
+"i": 157,
+"ch": 4,
+"par": 56,
+"w0": 2346,
+"start": 918.662,
+"end": 920.712,
+"text": "Coal: no British port will sell it."
+},
+{
+"i": 158,
+"ch": 4,
+"par": 56,
+"w0": 2353,
+"start": 921.372,
+"end": 922.902,
+"text": "Readiness: shaken."
+},
+{
+"i": 159,
+"ch": 4,
+"par": 57,
+"w0": 2355,
+"start": 923.474,
+"end": 927.964,
+"text": "To understand what came next, stop thinking about guns, and think about coal."
+},
+{
+"i": 160,
+"ch": 4,
+"par": 58,
+"w0": 2368,
+"start": 928.659,
+"end": 932.779,
+"text": "In 1904, coal was the fuel of sea power."
+},
+{
+"i": 161,
+"ch": 4,
+"par": 58,
+"w0": 2377,
+"start": 933.533,
+"end": 937.593,
+"text": "A battleship's bunkers held enough for a few thousand miles at cruising speed."
+},
+{
+"i": 162,
+"ch": 4,
+"par": 58,
+"w0": 2390,
+"start": 938.083,
+"end": 944.203,
+"text": "A voyage of eighteen thousand miles meant refuelling again and again, hundreds of thousands of tons in all."
+},
+{
+"i": 163,
+"ch": 4,
+"par": 59,
+"w0": 2408,
+"start": 945.189,
+"end": 951.249,
+"text": "The best fuel was Welsh steam coal from South Wales: hard, hot, and nearly smokeless."
+},
+{
+"i": 164,
+"ch": 4,
+"par": 59,
+"w0": 2423,
+"start": 951.963,
+"end": 955.253,
+"text": "And look at the map of coaling stations in 1904."
+},
+{
+"i": 165,
+"ch": 4,
+"par": 59,
+"w0": 2433,
+"start": 956.673,
+"end": 960.503,
+"text": "Gibraltar. Malta. Port Said. Aden."
+},
+{
+"i": 166,
+"ch": 4,
+"par": 59,
+"w0": 2438,
+"start": 961.013,
+"end": 965.503,
+"text": "Cape Town. Colombo. Singapore. Hong Kong."
+},
+{
+"i": 167,
+"ch": 4,
+"par": 59,
+"w0": 2444,
+"start": 966.253,
+"end": 970.983,
+"text": "Almost every good harbour with coal and cranes along the route flew the British flag."
+},
+{
+"i": 168,
+"ch": 4,
+"par": 60,
+"w0": 2459,
+"start": 971.979,
+"end": 976.439,
+"text": "As a neutral in the war, Britain would not let Russian warships coal in its ports."
+},
+{
+"i": 169,
+"ch": 4,
+"par": 60,
+"w0": 2475,
+"start": 977.183,
+"end": 980.633,
+"text": "Other neutral governments let the fleet stay only briefly, if at all."
+},
+{
+"i": 170,
+"ch": 4,
+"par": 60,
+"w0": 2487,
+"start": 981.103,
+"end": 986.023,
+"text": "At Vigo, the Spanish first refused, then allowed each ship four hundred tons."
+},
+{
+"i": 171,
+"ch": 4,
+"par": 60,
+"w0": 2500,
+"start": 986.793,
+"end": 990.213,
+"text": "\"It is positively insulting!\" Politovsky wrote."
+},
+{
+"i": 172,
+"ch": 4,
+"par": 60,
+"w0": 2506,
+"start": 990.943,
+"end": 996.353,
+"text": "\"Coal, bought by Russia, is in steamers close alongside and is not allowed to be put on board.\""
+},
+{
+"i": 173,
+"ch": 4,
+"par": 61,
+"w0": 2524,
+"start": 997.379,
+"end": 1000.539,
+"text": "Without coal, more than forty ships would simply drift."
+},
+{
+"i": 174,
+"ch": 4,
+"par": 62,
+"w0": 2533,
+"start": 1001.209,
+"end": 1004.269,
+"text": "So Russia made one of the strangest business deals of the age."
+},
+{
+"i": 175,
+"ch": 4,
+"par": 62,
+"w0": 2545,
+"start": 1005.013,
+"end": 1017.113,
+"text": "The German shipping line Hamburg-America, run by Albert Ballin, contracted to deliver the fleet's coal along the whole route, with the blessing of Kaiser Wilhelm the Second, who was happy to see Russia busy in Asia."
+},
+{
+"i": 176,
+"ch": 4,
+"par": 62,
+"w0": 2581,
+"start": 1017.833,
+"end": 1021.163,
+"text": "By one count, Ballin's company lined up some sixty colliers."
+},
+{
+"i": 177,
+"ch": 4,
+"par": 62,
+"w0": 2591,
+"start": 1021.923,
+"end": 1027.293,
+"text": "They carried coal, much of it Welsh, to meet the warships in remote bays and open anchorages."
+},
+{
+"i": 178,
+"ch": 4,
+"par": 63,
+"w0": 2608,
+"start": 1028.059,
+"end": 1032.449,
+"text": "At Tangier, in early November, Rozhestvensky split the fleet."
+},
+{
+"i": 179,
+"ch": 4,
+"par": 63,
+"w0": 2617,
+"start": 1033.223,
+"end": 1038.113,
+"text": "He feared his heavy new battleships drew too much water to pass safely through the Suez Canal."
+},
+{
+"i": 180,
+"ch": 4,
+"par": 63,
+"w0": 2634,
+"start": 1038.883,
+"end": 1046.093,
+"text": "So the older, lighter ships, under Rear Admiral Dmitry von Fölkersahm, went through the Mediterranean and Suez."
+},
+{
+"i": 181,
+"ch": 4,
+"par": 63,
+"w0": 2651,
+"start": 1046.873,
+"end": 1053.223,
+"text": "Rozhestvensky took the big battleships the long way, around the whole of Africa and the Cape of Good Hope."
+},
+{
+"i": 182,
+"ch": 4,
+"par": 63,
+"w0": 2670,
+"start": 1053.643,
+"end": 1055.703,
+"text": "The two halves would meet again at Madagascar."
+},
+{
+"i": 183,
+"ch": 4,
+"par": 64,
+"w0": 2678,
+"start": 1056.729,
+"end": 1065.489,
+"text": "As they left Tangier, one Russian ship dragged its anchor across the undersea telegraph cable and cut it, leaving Tangier without its line to Europe for days."
+},
+{
+"i": 184,
+"ch": 4,
+"par": 65,
+"w0": 2705,
+"start": 1066.031,
+"end": 1070.331,
+"text": "Then the main fleet turned south into the tropics, and coaling became the voyage."
+},
+{
+"i": 185,
+"ch": 4,
+"par": 66,
+"w0": 2719,
+"start": 1071.316,
+"end": 1079.076,
+"text": "Watch what happened at Dakar in French West Africa, off Gabon, in Portuguese Angola, and at Lüderitz Bay in German South-West Africa."
+},
+{
+"i": 186,
+"ch": 4,
+"par": 66,
+"w0": 2741,
+"start": 1079.84,
+"end": 1081.32,
+"text": "There were no dockside cranes."
+},
+{
+"i": 187,
+"ch": 4,
+"par": 66,
+"w0": 2746,
+"start": 1081.85,
+"end": 1095.7,
+"text": "The coal had to be shovelled by hand into sacks in the holds of the German colliers, swung across in nets, dumped on deck, and carried below by men working in tropical heat, with every door and porthole shut to keep the dust out of the ship."
+},
+{
+"i": 188,
+"ch": 4,
+"par": 67,
+"w0": 2793,
+"start": 1096.716,
+"end": 1100.686,
+"text": "\"Everything is black with coal-dust,\" Politovsky wrote."
+},
+{
+"i": 189,
+"ch": 4,
+"par": 67,
+"w0": 2800,
+"start": 1101.39,
+"end": 1109.6,
+"text": "\"Faces are black as soot, and only teeth gleam white.\" Coal dust got into lungs, eyes, food and gun mechanisms."
+},
+{
+"i": 190,
+"ch": 4,
+"par": 68,
+"w0": 2820,
+"start": 1110.676,
+"end": 1117.986,
+"text": "Then came the heat. Before the equator, Politovsky had predicted that it would \"positively be hell.\" He was right."
+},
+{
+"i": 191,
+"ch": 4,
+"par": 68,
+"w0": 2839,
+"start": 1118.49,
+"end": 1121.37,
+"text": "Men on watch collapsed and had to be carried below."
+},
+{
+"i": 192,
+"ch": 4,
+"par": 68,
+"w0": 2849,
+"start": 1122.15,
+"end": 1127.11,
+"text": "At the top of the engine room, his thermometer read nearly one hundred and seventy degrees Fahrenheit."
+},
+{
+"i": 193,
+"ch": 4,
+"par": 68,
+"w0": 2866,
+"start": 1127.87,
+"end": 1132.36,
+"text": "The crews drank far more than they ate, and slept on the open deck to escape the cabins."
+},
+{
+"i": 194,
+"ch": 4,
+"par": 69,
+"w0": 2884,
+"start": 1133.366,
+"end": 1142.406,
+"text": "And because Rozhestvensky never knew when the next coal would come, he gave an order that changed his ships: take on as much as possible, far more than the bunkers could hold."
+},
+{
+"i": 195,
+"ch": 4,
+"par": 70,
+"w0": 2916,
+"start": 1143.096,
+"end": 1148.366,
+"text": "Coal was piled in passageways, in mess decks, in cabins and on the open deck."
+},
+{
+"i": 196,
+"ch": 4,
+"par": 70,
+"w0": 2931,
+"start": 1149.15,
+"end": 1162.1,
+"text": "On the Borodino, Politovsky found the officers sleeping on deck \"among the coal, like the crew.\" The new battleships, by one estimate, carried about twenty-two hundred tons each: roughly double their normal load."
+},
+{
+"i": 197,
+"ch": 4,
+"par": 71,
+"w0": 2964,
+"start": 1163.116,
+"end": 1164.746,
+"text": "Now look at what that did to the ship."
+},
+{
+"i": 198,
+"ch": 4,
+"par": 72,
+"w0": 2973,
+"start": 1165.696,
+"end": 1175.366,
+"text": "Each Borodino had a belt of thick armour along her waterline, up to about seven and a half inches of hardened steel, there to stop heavy shells where a hole would let in the sea."
+},
+{
+"i": 199,
+"ch": 4,
+"par": 72,
+"w0": 3008,
+"start": 1175.85,
+"end": 1177.13,
+"text": "But that belt was narrow."
+},
+{
+"i": 200,
+"ch": 4,
+"par": 72,
+"w0": 3013,
+"start": 1177.94,
+"end": 1187.35,
+"text": "As the ships sat lower and lower under coal and stores, the belt sank with them, until most of it was under water, where it protected almost nothing."
+},
+{
+"i": 201,
+"ch": 4,
+"par": 72,
+"w0": 3041,
+"start": 1188.13,
+"end": 1191.87,
+"text": "Above the sea, shells would meet thinner armour and bare hull."
+},
+{
+"i": 202,
+"ch": 4,
+"par": 73,
+"w0": 3052,
+"start": 1192.432,
+"end": 1197.112,
+"text": "And all that weight, stacked high in the ship, raised her centre of gravity."
+},
+{
+"i": 203,
+"ch": 4,
+"par": 73,
+"w0": 3066,
+"start": 1197.851,
+"end": 1203.051,
+"text": "If the upper decks took on water in battle, a top-heavy Borodino could roll over."
+},
+{
+"i": 204,
+"ch": 4,
+"par": 74,
+"w0": 3081,
+"start": 1204.097,
+"end": 1207.857,
+"text": "Every mile the fleet won toward Asia, it paid for in safety."
+},
+{
+"i": 205,
+"ch": 4,
+"par": 75,
+"w0": 3093,
+"start": 1208.577,
+"end": 1213.007,
+"text": "Around the Cape of Good Hope, storms made the heavy battleships roll alarmingly."
+},
+{
+"i": 206,
+"ch": 4,
+"par": 75,
+"w0": 3106,
+"start": 1213.841,
+"end": 1218.111,
+"text": "By the end of December, the fleet was in the Indian Ocean, heading for Madagascar."
+},
+{
+"i": 207,
+"ch": 4,
+"par": 75,
+"w0": 3121,
+"start": 1218.881,
+"end": 1221.681,
+"text": "Rozhestvensky believed the worst part was behind him."
+},
+{
+"i": 208,
+"ch": 4,
+"par": 76,
+"w0": 3129,
+"start": 1222.717,
+"end": 1226.067,
+"text": "The news waiting for him there was about to make the whole voyage pointless."
+},
+{
+"i": 209,
+"ch": 5,
+"par": 77,
+"w0": 3143,
+"start": 1226.827,
+"end": 1231.381,
+"text": "Logbook, January 1905. Miles to go: about seven thousand."
+},
+{
+"i": 210,
+"ch": 5,
+"par": 77,
+"w0": 3152,
+"start": 1232.104,
+"end": 1235.504,
+"text": "Speed: falling. Coal: in German hands."
+},
+{
+"i": 211,
+"ch": 5,
+"par": 77,
+"w0": 3158,
+"start": 1236.284,
+"end": 1238.834,
+"text": "Readiness: about to lose its purpose."
+},
+{
+"i": 212,
+"ch": 5,
+"par": 78,
+"w0": 3164,
+"start": 1239.57,
+"end": 1246.39,
+"text": "In January 1905, Rozhestvensky's battleships reached Madagascar and met Fölkersahm's ships again."
+},
+{
+"i": 213,
+"ch": 5,
+"par": 78,
+"w0": 3176,
+"start": 1246.894,
+"end": 1247.834,
+"text": "And the news arrived:"
+},
+{
+"i": 214,
+"ch": 5,
+"par": 79,
+"w0": 3180,
+"start": 1248.83,
+"end": 1251.16,
+"text": "Port Arthur had surrendered on January 2."
+},
+{
+"i": 215,
+"ch": 5,
+"par": 80,
+"w0": 3187,
+"start": 1252.118,
+"end": 1260.756,
+"text": "The siege had cost Japan dearly: General Nogi Maresuke's assaults on the forts left tens of thousands of Japanese soldiers dead or wounded."
+},
+{
+"i": 216,
+"ch": 5,
+"par": 80,
+"w0": 3210,
+"start": 1261.537,
+"end": 1267.117,
+"text": "In December, his troops finally took 203-Metre Hill above the harbour."
+},
+{
+"i": 217,
+"ch": 5,
+"par": 80,
+"w0": 3221,
+"start": 1267.657,
+"end": 1274.227,
+"text": "From there, Japanese gunners could see the ships trapped below, and their howitzers sank or wrecked them one by one."
+},
+{
+"i": 218,
+"ch": 5,
+"par": 80,
+"w0": 3241,
+"start": 1274.997,
+"end": 1279.397,
+"text": "The fleet Rozhestvensky had sailed so far to rescue no longer existed."
+},
+{
+"i": 219,
+"ch": 5,
+"par": 81,
+"w0": 3253,
+"start": 1280.383,
+"end": 1283.243,
+"text": "\"Port Arthur has surrendered,\" Politovsky wrote."
+},
+{
+"i": 220,
+"ch": 5,
+"par": 81,
+"w0": 3259,
+"start": 1283.927,
+"end": 1284.947,
+"text": "\"What more can be said?\""
+},
+{
+"i": 221,
+"ch": 5,
+"par": 82,
+"w0": 3264,
+"start": 1285.683,
+"end": 1286.793,
+"text": "Think about what that meant."
+},
+{
+"i": 222,
+"ch": 5,
+"par": 82,
+"w0": 3269,
+"start": 1287.547,
+"end": 1291.697,
+"text": "There was no Russian fleet left to join, and no harbour left to relieve."
+},
+{
+"i": 223,
+"ch": 5,
+"par": 82,
+"w0": 3283,
+"start": 1292.447,
+"end": 1299.837,
+"text": "Only Vladivostok remained, far to the north, reachable only through straits that Togo's fleet now guarded with nothing else to do."
+},
+{
+"i": 224,
+"ch": 5,
+"par": 82,
+"w0": 3304,
+"start": 1300.617,
+"end": 1306.457,
+"text": "And Togo's ships had time to go into dock, repair their guns, clean their hulls, and rest their crews."
+},
+{
+"i": 225,
+"ch": 5,
+"par": 83,
+"w0": 3323,
+"start": 1307.213,
+"end": 1313.423,
+"text": "Rozhestvensky asked for a decision: bring the fleet home, or let him go on at once, before Togo was ready."
+},
+{
+"i": 226,
+"ch": 5,
+"par": 84,
+"w0": 3343,
+"start": 1314.385,
+"end": 1315.801,
+"text": "St. Petersburg did neither."
+},
+{
+"i": 227,
+"ch": 5,
+"par": 85,
+"w0": 3347,
+"start": 1316.353,
+"end": 1319.751,
+"text": "On January 22, 1905, troops in St."
+},
+{
+"i": 228,
+"ch": 5,
+"par": 85,
+"w0": 3354,
+"start": 1320.549,
+"end": 1324.729,
+"text": "Petersburg fired on a peaceful march of workers bringing a petition to the Tsar."
+},
+{
+"i": 229,
+"ch": 5,
+"par": 85,
+"w0": 3368,
+"start": 1325.509,
+"end": 1329.019,
+"text": "Bloody Sunday set off strikes and unrest across the empire."
+},
+{
+"i": 230,
+"ch": 5,
+"par": 85,
+"w0": 3378,
+"start": 1329.439,
+"end": 1331.359,
+"text": "The government badly needed a victory."
+},
+{
+"i": 231,
+"ch": 5,
+"par": 85,
+"w0": 3384,
+"start": 1332.079,
+"end": 1339.659,
+"text": "So the fleet was ordered to wait in Madagascar for reinforcements: a Third Pacific Squadron, scraped together from the old ships left in the Baltic."
+},
+{
+"i": 232,
+"ch": 5,
+"par": 86,
+"w0": 3409,
+"start": 1340.665,
+"end": 1348.305,
+"text": "For about two months, the fleet lay at anchor off the island of Nosy Be, near a little colonial town named after a French admiral, de Hell."
+},
+{
+"i": 233,
+"ch": 5,
+"par": 86,
+"w0": 3436,
+"start": 1349.071,
+"end": 1352.612,
+"text": "The town was called Hell-Ville, and the sailors found the name fitted."
+},
+{
+"i": 234,
+"ch": 5,
+"par": 87,
+"w0": 3448,
+"start": 1353.298,
+"end": 1355.768,
+"text": "Watch how a fleet decays while it waits."
+},
+{
+"i": 235,
+"ch": 5,
+"par": 88,
+"w0": 3456,
+"start": 1356.768,
+"end": 1357.918,
+"text": "The coal stopped again."
+},
+{
+"i": 236,
+"ch": 5,
+"par": 88,
+"w0": 3460,
+"start": 1358.662,
+"end": 1366.782,
+"text": "The Hamburg-America Line, worried about Japanese attacks east of Madagascar, refused to go on under the old terms, and new deals had to be struck."
+},
+{
+"i": 237,
+"ch": 5,
+"par": 89,
+"w0": 3485,
+"start": 1367.758,
+"end": 1369.128,
+"text": "The sea attacked the hulls."
+},
+{
+"i": 238,
+"ch": 5,
+"par": 89,
+"w0": 3490,
+"start": 1369.602,
+"end": 1373.162,
+"text": "Weeks in warm water covered the ships' bottoms with weed and barnacles."
+},
+{
+"i": 239,
+"ch": 5,
+"par": 89,
+"w0": 3502,
+"start": 1373.982,
+"end": 1387.432,
+"text": "Politovsky saw exactly what it meant: the ships would \"steam considerably slower and require a greater expenditure of coal,\" and the growth could only be cleaned off in a dry dock, \"and there are none available in this part of the world.\""
+},
+{
+"i": 240,
+"ch": 5,
+"par": 90,
+"w0": 3544,
+"start": 1388.458,
+"end": 1392.068,
+"text": "The men suffered. Fever and heat spread through the crews."
+},
+{
+"i": 241,
+"ch": 5,
+"par": 90,
+"w0": 3554,
+"start": 1392.772,
+"end": 1405.032,
+"text": "\"Heat, stuffiness, damp, dirt,\" Politovsky wrote, \"everywhere beastliness, deadly gloom, uncertainty.\" Sailors went ashore, drank and fought."
+},
+{
+"i": 242,
+"ch": 5,
+"par": 90,
+"w0": 3571,
+"start": 1405.552,
+"end": 1411.082,
+"text": "They brought animals aboard, monkeys and birds among them, as a distraction from life in a steel oven."
+},
+{
+"i": 243,
+"ch": 5,
+"par": 90,
+"w0": 3589,
+"start": 1411.842,
+"end": 1416.992,
+"text": "Discipline cracked, and Rozhestvensky had to put down at least one mutiny before the fleet sailed."
+},
+{
+"i": 244,
+"ch": 5,
+"par": 91,
+"w0": 3605,
+"start": 1417.998,
+"end": 1419.248,
+"text": "And the gunnery was no better."
+},
+{
+"i": 245,
+"ch": 5,
+"par": 91,
+"w0": 3611,
+"start": 1419.992,
+"end": 1424.732,
+"text": "When the fleet went out for some of its very few practice shoots of the voyage, the results were dismal."
+},
+{
+"i": 246,
+"ch": 5,
+"par": 91,
+"w0": 3631,
+"start": 1425.242,
+"end": 1428.722,
+"text": "Shells fell far from the targets, and torpedoes ran off course."
+},
+{
+"i": 247,
+"ch": 5,
+"par": 91,
+"w0": 3642,
+"start": 1429.512,
+"end": 1432.392,
+"text": "Ammunition was short, so practice stayed short too."
+},
+{
+"i": 248,
+"ch": 5,
+"par": 92,
+"w0": 3650,
+"start": 1432.934,
+"end": 1435.124,
+"text": "Then came worse news from the land war."
+},
+{
+"i": 249,
+"ch": 5,
+"par": 92,
+"w0": 3658,
+"start": 1435.843,
+"end": 1444.843,
+"text": "In late February and early March, the Russian army in Manchuria fought the Japanese at Mukden, one of the largest battles the world had yet seen, and was driven back."
+},
+{
+"i": 250,
+"ch": 5,
+"par": 92,
+"w0": 3688,
+"start": 1445.583,
+"end": 1447.753,
+"text": "The war on land was slipping away too."
+},
+{
+"i": 251,
+"ch": 5,
+"par": 92,
+"w0": 3696,
+"start": 1448.243,
+"end": 1451.263,
+"text": "Now the fleet was the Tsar's last real card."
+},
+{
+"i": 252,
+"ch": 5,
+"par": 93,
+"w0": 3705,
+"start": 1452.219,
+"end": 1460.869,
+"text": "On March 16, without waiting any longer, Rozhestvensky led the fleet out across the Indian Ocean, coaling at sea from the colliers."
+},
+{
+"i": 253,
+"ch": 5,
+"par": 93,
+"w0": 3727,
+"start": 1461.643,
+"end": 1468.043,
+"text": "About four weeks later, he anchored at Cam Ranh Bay, in French Indochina, in what is now Vietnam."
+},
+{
+"i": 254,
+"ch": 5,
+"par": 94,
+"w0": 3745,
+"start": 1469.069,
+"end": 1476.239,
+"text": "There, on May 9, the reinforcements caught up: the Third Pacific Squadron, under Rear Admiral Nikolai Nebogatov."
+},
+{
+"i": 255,
+"ch": 5,
+"par": 95,
+"w0": 3762,
+"start": 1476.91,
+"end": 1480.774,
+"text": "Russian sailors had a nickname for ships like these: the self-sinkers."
+},
+{
+"i": 256,
+"ch": 5,
+"par": 95,
+"w0": 3773,
+"start": 1481.556,
+"end": 1484.606,
+"text": "One old battleship, Imperator Nikolai the First."
+},
+{
+"i": 257,
+"ch": 5,
+"par": 95,
+"w0": 3780,
+"start": 1485.356,
+"end": 1493.526,
+"text": "An old armoured cruiser. And three small coastal defence ships, built to guard Baltic harbours, not to cross oceans or face a battle line."
+},
+{
+"i": 258,
+"ch": 5,
+"par": 96,
+"w0": 3804,
+"start": 1494.522,
+"end": 1498.432,
+"text": "A fleet in line of battle can only go as fast as its slowest ship."
+},
+{
+"i": 259,
+"ch": 5,
+"par": 96,
+"w0": 3819,
+"start": 1498.826,
+"end": 1506.196,
+"text": "With Nebogatov's ships added, and the hulls fouled, the new battleships designed for eighteen knots would fight at about nine."
+},
+{
+"i": 260,
+"ch": 5,
+"par": 96,
+"w0": 3839,
+"start": 1506.976,
+"end": 1509.296,
+"text": "Togo's battle line could make about fifteen."
+},
+{
+"i": 261,
+"ch": 5,
+"par": 97,
+"w0": 3846,
+"start": 1510.252,
+"end": 1516.202,
+"text": "On May 14, pushed out of French waters by Japanese protests, the fleet sailed for the last time."
+},
+{
+"i": 262,
+"ch": 5,
+"par": 98,
+"w0": 3864,
+"start": 1517.21,
+"end": 1527.348,
+"text": "Ten days later, on May 24, Admiral Fölkersahm, Rozhestvensky's second in command, died aboard the battleship Oslyabya after a long illness."
+},
+{
+"i": 263,
+"ch": 5,
+"par": 99,
+"w0": 3885,
+"start": 1528.124,
+"end": 1532.379,
+"text": "Rozhestvensky ordered his death kept secret, to protect morale."
+},
+{
+"i": 264,
+"ch": 5,
+"par": 99,
+"w0": 3894,
+"start": 1533.101,
+"end": 1539.061,
+"text": "The body was kept in the ship's cold store, and Fölkersahm's flag kept flying over Oslyabya."
+},
+{
+"i": 265,
+"ch": 5,
+"par": 99,
+"w0": 3910,
+"start": 1539.871,
+"end": 1544.561,
+"text": "Nebogatov, who was now next in command of the entire fleet, was not told."
+},
+{
+"i": 266,
+"ch": 5,
+"par": 100,
+"w0": 3924,
+"start": 1545.567,
+"end": 1555.417,
+"text": "So pause here, and put yourself in Rozhestvensky's place, back at Madagascar in January: Port Arthur gone, hulls fouling, orders to keep going."
+},
+{
+"i": 267,
+"ch": 5,
+"par": 100,
+"w0": 3947,
+"start": 1555.88,
+"end": 1559.753,
+"text": "Should he have obeyed? Or should he have refused, and turned back to save his men?"
+},
+{
+"i": 268,
+"ch": 5,
+"par": 100,
+"w0": 3963,
+"start": 1560.5,
+"end": 1562.17,
+"text": "Tell us in the comments what you would have done."
+},
+{
+"i": 269,
+"ch": 5,
+"par": 101,
+"w0": 3973,
+"start": 1563.246,
+"end": 1568.606,
+"text": "He obeyed. And ahead of him, in the mist, waited a navy that was fighting in a different century."
+},
+{
+"i": 270,
+"ch": 6,
+"par": 102,
+"w0": 3992,
+"start": 1569.158,
+"end": 1573.048,
+"text": "Logbook, May 1905. Miles to go: under two thousand."
+},
+{
+"i": 271,
+"ch": 6,
+"par": 102,
+"w0": 4001,
+"start": 1573.717,
+"end": 1578.687,
+"text": "Speed: about nine knots. Coal: the last loads, taken at sea."
+},
+{
+"i": 272,
+"ch": 6,
+"par": 102,
+"w0": 4012,
+"start": 1579.407,
+"end": 1582.957,
+"text": "Readiness: a handful of practice shoots in seven months."
+},
+{
+"i": 273,
+"ch": 6,
+"par": 103,
+"w0": 4021,
+"start": 1583.733,
+"end": 1589.933,
+"text": "Before the guns fire, let's put the two fleets side by side, because four gaps decided this battle before it began."
+},
+{
+"i": 274,
+"ch": 6,
+"par": 104,
+"w0": 4042,
+"start": 1590.963,
+"end": 1592.983,
+"text": "First, meet the man waiting for them."
+},
+{
+"i": 275,
+"ch": 6,
+"par": 104,
+"w0": 4049,
+"start": 1593.707,
+"end": 1597.597,
+"text": "Togo Heihachiro was fifty-seven, quiet and patient."
+},
+{
+"i": 276,
+"ch": 6,
+"par": 104,
+"w0": 4056,
+"start": 1598.307,
+"end": 1604.947,
+"text": "As a young officer, he had spent seven years in Britain, training on a British school ship and studying navigation and the sea."
+},
+{
+"i": 277,
+"ch": 6,
+"par": 104,
+"w0": 4079,
+"start": 1605.437,
+"end": 1610.297,
+"text": "His flagship, Mikasa, had been built in a British shipyard at Barrow-in-Furness."
+},
+{
+"i": 278,
+"ch": 6,
+"par": 104,
+"w0": 4091,
+"start": 1611.067,
+"end": 1616.977,
+"text": "Japan's navy had learned from the best navy in the world, and then spent a year and a half fighting a real war at sea."
+},
+{
+"i": 279,
+"ch": 6,
+"par": 105,
+"w0": 4116,
+"start": 1618.013,
+"end": 1628.823,
+"text": "Gap one: radio. Japan's navy had built its own wireless set, the Type 36, developed under the engineer Kimura Shunkichi, and fitted it right across the fleet."
+},
+{
+"i": 280,
+"ch": 6,
+"par": 105,
+"w0": 4143,
+"start": 1629.537,
+"end": 1638.647,
+"text": "Togo divided the sea south of the strait into numbered squares and spread a screen of scouts across them: converted liners like Shinano Maru, and fast cruisers."
+},
+{
+"i": 281,
+"ch": 6,
+"par": 105,
+"w0": 4170,
+"start": 1639.177,
+"end": 1648.387,
+"text": "Meanwhile his battleships, Mikasa, Shikishima, Fuji and Asahi, and his armoured cruisers, waited at anchor with clean boilers and rested crews."
+},
+{
+"i": 282,
+"ch": 6,
+"par": 106,
+"w0": 4191,
+"start": 1649.423,
+"end": 1652.123,
+"text": "The Russians had wireless sets too, of German make."
+},
+{
+"i": 283,
+"ch": 6,
+"par": 106,
+"w0": 4200,
+"start": 1652.807,
+"end": 1653.907,
+"text": "But they used them badly."
+},
+{
+"i": 284,
+"ch": 6,
+"par": 106,
+"w0": 4205,
+"start": 1654.637,
+"end": 1662.587,
+"text": "On the morning of the battle, according to Russian accounts, the auxiliary cruiser Ural picked up Japanese signals close by and asked permission to jam them."
+},
+{
+"i": 285,
+"ch": 6,
+"par": 106,
+"w0": 4231,
+"start": 1663.087,
+"end": 1668.707,
+"text": "Rozhestvensky refused. For hours, the Japanese scouts kept reporting his course and speed."
+},
+{
+"i": 286,
+"ch": 6,
+"par": 107,
+"w0": 4244,
+"start": 1669.783,
+"end": 1671.693,
+"text": "Gap two: finding the range."
+},
+{
+"i": 287,
+"ch": 6,
+"par": 107,
+"w0": 4249,
+"start": 1672.227,
+"end": 1679.047,
+"text": "By 1905, battleships were opening fire at five or six thousand yards, three miles and more."
+},
+{
+"i": 288,
+"ch": 6,
+"par": 107,
+"w0": 4265,
+"start": 1679.887,
+"end": 1683.857,
+"text": "At that distance, guessing the range by eye throws shells into the sea."
+},
+{
+"i": 289,
+"ch": 6,
+"par": 107,
+"w0": 4278,
+"start": 1684.307,
+"end": 1693.187,
+"text": "Japan's ships had British-made Barr and Stroud rangefinders, and crews who had spent more than a year firing in real battle off Port Arthur, then practising through the winter."
+},
+{
+"i": 290,
+"ch": 6,
+"par": 107,
+"w0": 4307,
+"start": 1693.987,
+"end": 1699.677,
+"text": "The Russian ships had rangefinders too, but crews with little practice, and no experience of a fleet action."
+},
+{
+"i": 291,
+"ch": 6,
+"par": 108,
+"w0": 4325,
+"start": 1700.229,
+"end": 1702.089,
+"text": "Gap three: the shells."
+},
+{
+"i": 292,
+"ch": 6,
+"par": 108,
+"w0": 4329,
+"start": 1702.848,
+"end": 1713.298,
+"text": "Japanese shells were packed with Shimose, a powerful explosive based on picric acid and named after the Japanese chemist who developed it, with sensitive fuses that burst on contact."
+},
+{
+"i": 293,
+"ch": 6,
+"par": 108,
+"w0": 4358,
+"start": 1713.998,
+"end": 1715.608,
+"text": "They didn't need to pierce thick armour."
+},
+{
+"i": 294,
+"ch": 6,
+"par": 108,
+"w0": 4365,
+"start": 1716.138,
+"end": 1724.648,
+"text": "They tore apart everything above it: they started fires, smashed funnels, rangefinders and signal halyards, and filled the ships with smoke."
+},
+{
+"i": 295,
+"ch": 6,
+"par": 108,
+"w0": 4386,
+"start": 1725.408,
+"end": 1727.078,
+"text": "They were dangerous to their owners too."
+},
+{
+"i": 296,
+"ch": 6,
+"par": 108,
+"w0": 4393,
+"start": 1727.758,
+"end": 1732.198,
+"text": "Several Japanese guns burst at Tsushima when shells went off inside the barrel."
+},
+{
+"i": 297,
+"ch": 6,
+"par": 109,
+"w0": 4406,
+"start": 1733.194,
+"end": 1737.644,
+"text": "Russian armour-piercing shells were built to punch through steel and then burst inside."
+},
+{
+"i": 298,
+"ch": 6,
+"par": 109,
+"w0": 4419,
+"start": 1738.088,
+"end": 1743.628,
+"text": "But their bursting charges were small, the explosive was kept damp for safety, and many fuses failed."
+},
+{
+"i": 299,
+"ch": 6,
+"par": 109,
+"w0": 4436,
+"start": 1744.378,
+"end": 1748.038,
+"text": "Some Russian shells hit Japanese ships and never exploded at all."
+},
+{
+"i": 300,
+"ch": 6,
+"par": 110,
+"w0": 4447,
+"start": 1749.054,
+"end": 1751.144,
+"text": "Gap four: the ships themselves."
+},
+{
+"i": 301,
+"ch": 6,
+"par": 110,
+"w0": 4452,
+"start": 1751.848,
+"end": 1752.668,
+"text": "Put it all together."
+},
+{
+"i": 302,
+"ch": 6,
+"par": 110,
+"w0": 4456,
+"start": 1753.188,
+"end": 1763.868,
+"text": "A Russian battle line at about nine knots, hulls fouled, decks still heaped with coal, armour belts sunk low, upper works full of paint, wood and coal dust."
+},
+{
+"i": 303,
+"ch": 6,
+"par": 110,
+"w0": 4484,
+"start": 1764.638,
+"end": 1772.828,
+"text": "Against it, a Japanese line at about fifteen knots, fresh from the dockyard, with radio, rangefinders and high-explosive shells."
+},
+{
+"i": 304,
+"ch": 6,
+"par": 111,
+"w0": 4503,
+"start": 1773.854,
+"end": 1778.234,
+"text": "With that speed gap, Togo could choose where the battle would be fought, and when."
+},
+{
+"i": 305,
+"ch": 6,
+"par": 112,
+"w0": 4518,
+"start": 1779.214,
+"end": 1783.684,
+"text": "Politovsky's last letter, sent from the South China Sea, ends with one number."
+},
+{
+"i": 306,
+"ch": 6,
+"par": 112,
+"w0": 4531,
+"start": 1784.138,
+"end": 1786.678,
+"text": "\"There are twelve hundred miles left to Vladivostok."
+},
+{
+"i": 307,
+"ch": 6,
+"par": 112,
+"w0": 4539,
+"start": 1787.448,
+"end": 1791.958,
+"text": "Under favourable circumstances, we shall make this passage in six or seven days.\""
+},
+{
+"i": 308,
+"ch": 7,
+"par": 113,
+"w0": 4552,
+"start": 1792.964,
+"end": 1799.694,
+"text": "At about half past one in the afternoon of May 27, the two main fleets sighted each other in the strait between Korea and Japan."
+},
+{
+"i": 309,
+"ch": 7,
+"par": 113,
+"w0": 4577,
+"start": 1800.448,
+"end": 1808.238,
+"text": "Aboard his flagship Mikasa, Togo raised a signal: the fate of the empire depends on this battle; let every man do his utmost."
+},
+{
+"i": 310,
+"ch": 7,
+"par": 114,
+"w0": 4600,
+"start": 1808.934,
+"end": 1810.834,
+"text": "The Russians were caught at a bad moment."
+},
+{
+"i": 311,
+"ch": 7,
+"par": 114,
+"w0": 4608,
+"start": 1811.608,
+"end": 1819.058,
+"text": "Rozhestvensky had been shuffling his ships between formations, and his two columns were bunched together, partly masking each other's guns."
+},
+{
+"i": 312,
+"ch": 7,
+"par": 114,
+"w0": 4628,
+"start": 1819.818,
+"end": 1824.668,
+"text": "At about ten to two, Suvorov fired first, at a range of some seven thousand yards."
+},
+{
+"i": 313,
+"ch": 7,
+"par": 115,
+"w0": 4644,
+"start": 1825.21,
+"end": 1826.66,
+"text": "Then Togo took a risk."
+},
+{
+"i": 314,
+"ch": 7,
+"par": 115,
+"w0": 4649,
+"start": 1827.409,
+"end": 1835.139,
+"text": "To get across the head of the Russian line, he turned his ships around one after another, each one swinging at the same spot in the sea."
+},
+{
+"i": 315,
+"ch": 7,
+"par": 115,
+"w0": 4676,
+"start": 1835.839,
+"end": 1841.759,
+"text": "For about fifteen minutes, every Japanese ship had to pass that turning point, and the Russians could aim at it."
+},
+{
+"i": 316,
+"ch": 7,
+"par": 115,
+"w0": 4696,
+"start": 1842.229,
+"end": 1844.389,
+"text": "Mikasa was hit again and again."
+},
+{
+"i": 317,
+"ch": 7,
+"par": 116,
+"w0": 4702,
+"start": 1845.405,
+"end": 1848.035,
+"text": "But Russian gunnery wasn't good enough to punish the turn."
+},
+{
+"i": 318,
+"ch": 7,
+"par": 116,
+"w0": 4712,
+"start": 1848.849,
+"end": 1853.999,
+"text": "When it was done, Togo's faster line was steaming across the head of the Russian formation."
+},
+{
+"i": 319,
+"ch": 7,
+"par": 116,
+"w0": 4728,
+"start": 1854.739,
+"end": 1863.849,
+"text": "It's called crossing the T: Togo's ships could fire full broadsides, while most of the Russian ships, strung out behind their leaders, could barely fire back."
+},
+{
+"i": 320,
+"ch": 7,
+"par": 117,
+"w0": 4754,
+"start": 1864.585,
+"end": 1872.095,
+"text": "The Japanese picked their targets: the ships at the head of the two Russian columns, Knyaz Suvorov and Oslyabya."
+},
+{
+"i": 321,
+"ch": 7,
+"par": 118,
+"w0": 4773,
+"start": 1873.184,
+"end": 1880.461,
+"text": "Oslyabya first. An older battleship, lightly armoured at the ends, still flying the dead admiral's flag."
+},
+{
+"i": 322,
+"ch": 7,
+"par": 118,
+"w0": 4789,
+"start": 1881.155,
+"end": 1884.175,
+"text": "Japanese shells tore open her bow near the waterline."
+},
+{
+"i": 323,
+"ch": 7,
+"par": 118,
+"w0": 4798,
+"start": 1884.845,
+"end": 1887.975,
+"text": "Water poured in. She listed, then rolled over."
+},
+{
+"i": 324,
+"ch": 7,
+"par": 118,
+"w0": 4806,
+"start": 1888.485,
+"end": 1897.745,
+"text": "At about ten past three, little more than an hour after the first shots, she was gone: by many accounts, the first modern battleship ever sunk by gunfire alone."
+},
+{
+"i": 325,
+"ch": 7,
+"par": 119,
+"w0": 4835,
+"start": 1898.758,
+"end": 1903.97,
+"text": "Knyaz Suvorov next. Hit again and again, she burned from end to end."
+},
+{
+"i": 326,
+"ch": 7,
+"par": 119,
+"w0": 4848,
+"start": 1904.719,
+"end": 1911.888,
+"text": "Her masts and funnels were shot away, her steering was wrecked, and Rozhestvensky was badly wounded in the head."
+},
+{
+"i": 327,
+"ch": 7,
+"par": 119,
+"w0": 4867,
+"start": 1912.697,
+"end": 1918.307,
+"text": "In the late afternoon, a destroyer came alongside the burning flagship and took him and some of his staff off."
+},
+{
+"i": 328,
+"ch": 7,
+"par": 119,
+"w0": 4887,
+"start": 1918.737,
+"end": 1924.697,
+"text": "Suvorov, still firing with whatever gun was left, was finished by Japanese torpedo boats that evening."
+},
+{
+"i": 329,
+"ch": 7,
+"par": 119,
+"w0": 4903,
+"start": 1925.467,
+"end": 1927.265,
+"text": "Nobody left aboard her survived."
+},
+{
+"i": 330,
+"ch": 7,
+"par": 119,
+"w0": 4908,
+"start": 1927.897,
+"end": 1934.347,
+"text": "Politovsky was among them. His wife later learned that the flag-captain had last seen him in the sick bay, below decks."
+},
+{
+"i": 331,
+"ch": 7,
+"par": 119,
+"w0": 4929,
+"start": 1935.147,
+"end": 1937.947,
+"text": "\"How are things going?\" Politovsky asked him."
+},
+{
+"i": 332,
+"ch": 7,
+"par": 119,
+"w0": 4936,
+"start": 1938.447,
+"end": 1940.947,
+"text": "\"Very badly,\" the flag-captain answered."
+},
+{
+"i": 333,
+"ch": 7,
+"par": 120,
+"w0": 4941,
+"start": 1941.983,
+"end": 1951.403,
+"text": "Close by, the repair ship Kamchatka, the ship whose false alarm had started the Dogger Bank shooting, was caught in the same storm of fire and sunk."
+},
+{
+"i": 334,
+"ch": 7,
+"par": 121,
+"w0": 4968,
+"start": 1951.955,
+"end": 1959.235,
+"text": "Imperator Aleksandr the Third took the lead of the battered line and kept trying to turn it north, toward Vladivostok."
+},
+{
+"i": 335,
+"ch": 7,
+"par": 121,
+"w0": 4988,
+"start": 1959.914,
+"end": 1966.574,
+"text": "Hit over and over, flooding high up in a top-heavy hull, she swung out of line and capsized at about seven in the evening."
+},
+{
+"i": 336,
+"ch": 7,
+"par": 121,
+"w0": 5012,
+"start": 1967.304,
+"end": 1968.864,
+"text": "Not one man aboard survived."
+},
+{
+"i": 337,
+"ch": 7,
+"par": 122,
+"w0": 5017,
+"start": 1969.52,
+"end": 1977.29,
+"text": "Borodino led next. Around half past seven, as the light faded, Japanese shells started fires that reached her ammunition."
+},
+{
+"i": 338,
+"ch": 7,
+"par": 122,
+"w0": 5036,
+"start": 1977.994,
+"end": 1979.384,
+"text": "She blew up and sank."
+},
+{
+"i": 339,
+"ch": 7,
+"par": 122,
+"w0": 5041,
+"start": 1980.084,
+"end": 1983.224,
+"text": "Out of a crew of more than eight hundred, one man survived."
+},
+{
+"i": 340,
+"ch": 7,
+"par": 123,
+"w0": 5053,
+"start": 1984.18,
+"end": 1994.191,
+"text": "Oryol, the battleship that left the Baltic unfinished, survived the day: battered, burned, her sides holed, she staggered on into the night."
+},
+{
+"i": 341,
+"ch": 7,
+"par": 124,
+"w0": 5075,
+"start": 1994.939,
+"end": 1999.439,
+"text": "Then darkness fell, and Togo sent in his destroyers and torpedo boats."
+},
+{
+"i": 342,
+"ch": 7,
+"par": 124,
+"w0": 5087,
+"start": 2000.213,
+"end": 2003.153,
+"text": "In the dark, they hunted the scattered Russian ships."
+},
+{
+"i": 343,
+"ch": 7,
+"par": 124,
+"w0": 5096,
+"start": 2003.893,
+"end": 2012.543,
+"text": "Survivors later said that the ships which switched on their searchlights drew the torpedo boats straight to themselves, while some that stayed dark slipped away."
+},
+{
+"i": 344,
+"ch": 7,
+"par": 124,
+"w0": 5121,
+"start": 2013.313,
+"end": 2021.463,
+"text": "Navarin, Sissoi Veliky, Admiral Nakhimov and Vladimir Monomakh were torpedoed, and sank or were scuttled."
+},
+{
+"i": 345,
+"ch": 7,
+"par": 124,
+"w0": 5136,
+"start": 2021.893,
+"end": 2025.493,
+"text": "In those night attacks, Japan lost its three torpedo boats."
+},
+{
+"i": 346,
+"ch": 7,
+"par": 125,
+"w0": 5146,
+"start": 2026.499,
+"end": 2042.109,
+"text": "At dawn on May 28, what remained of the main force, Nebogatov's flagship Imperator Nikolai, the battered Oryol, and two coastal defence ships, found itself surrounded by the whole Japanese fleet, which could hit them from beyond the reach of their own guns."
+},
+{
+"i": 347,
+"ch": 7,
+"par": 125,
+"w0": 5189,
+"start": 2042.853,
+"end": 2048.923,
+"text": "Nebogatov, who had learned only during the battle that he now commanded the fleet, raised the signal to surrender."
+},
+{
+"i": 348,
+"ch": 7,
+"par": 125,
+"w0": 5208,
+"start": 2049.673,
+"end": 2053.763,
+"text": "He later said he would not throw away the lives of his men in a fight they could not win."
+},
+{
+"i": 349,
+"ch": 7,
+"par": 126,
+"w0": 5228,
+"start": 2054.539,
+"end": 2059.529,
+"text": "The coastal defence ship Admiral Ushakov refused to surrender, and was sunk."
+},
+{
+"i": 350,
+"ch": 7,
+"par": 126,
+"w0": 5240,
+"start": 2060.363,
+"end": 2064.803,
+"text": "The old cruiser Dmitrii Donskoi fought on through the night, and was scuttled."
+},
+{
+"i": 351,
+"ch": 7,
+"par": 126,
+"w0": 5253,
+"start": 2065.583,
+"end": 2074.723,
+"text": "Only the fast cruiser Izumrud broke away from the surrender at full speed, and escaped north, until she ran aground on the Russian coast and her own crew blew her up."
+},
+{
+"i": 352,
+"ch": 7,
+"par": 126,
+"w0": 5284,
+"start": 2075.453,
+"end": 2080.983,
+"text": "The destroyer carrying Rozhestvensky, wounded and barely conscious, was captured too."
+},
+{
+"i": 353,
+"ch": 7,
+"par": 126,
+"w0": 5295,
+"start": 2081.493,
+"end": 2086.943,
+"text": "And the hospital ship whose lights had given the fleet away was taken by the Japanese the day the battle began."
+},
+{
+"i": 354,
+"ch": 7,
+"par": 127,
+"w0": 5316,
+"start": 2087.495,
+"end": 2092.995,
+"text": "Of the thirty-eight ships that entered the strait, only a small cruiser and two destroyers reached Vladivostok."
+},
+{
+"i": 355,
+"ch": 7,
+"par": 127,
+"w0": 5333,
+"start": 2093.724,
+"end": 2098.584,
+"text": "Three cruisers, Aurora among them, escaped south to Manila, where the Americans interned them."
+},
+{
+"i": 356,
+"ch": 7,
+"par": 128,
+"w0": 5347,
+"start": 2099.59,
+"end": 2103.18,
+"text": "Japan lost three torpedo boats and one hundred and seventeen men."
+},
+{
+"i": 357,
+"ch": 7,
+"par": 128,
+"w0": 5358,
+"start": 2103.664,
+"end": 2104.894,
+"text": "Russia lost a navy."
+},
+{
+"i": 358,
+"ch": 8,
+"par": 129,
+"w0": 5362,
+"start": 2105.88,
+"end": 2111.06,
+"text": "The news reached St. Petersburg within days, and landed on an empire already shaking."
+},
+{
+"i": 359,
+"ch": 8,
+"par": 130,
+"w0": 5376,
+"start": 2111.801,
+"end": 2122.173,
+"text": "In June 1905, sailors of the Black Sea Fleet battleship Potemkin mutinied, killed several of their officers, and took the ship to sea under a red flag."
+},
+{
+"i": 360,
+"ch": 8,
+"par": 130,
+"w0": 5403,
+"start": 2122.934,
+"end": 2128.524,
+"text": "For eleven days, the battleship wandered the Black Sea, until her crew gave her up in a Romanian port."
+},
+{
+"i": 361,
+"ch": 8,
+"par": 130,
+"w0": 5422,
+"start": 2128.994,
+"end": 2130.604,
+"text": "Strikes spread through the cities."
+},
+{
+"i": 362,
+"ch": 8,
+"par": 131,
+"w0": 5427,
+"start": 2131.66,
+"end": 2140.84,
+"text": "Togo, meanwhile, visited the wounded Rozhestvensky in a naval hospital at Sasebo, and by the accounts of both sides treated him with courtesy and respect."
+},
+{
+"i": 363,
+"ch": 8,
+"par": 132,
+"w0": 5452,
+"start": 2141.99,
+"end": 2146.22,
+"text": "In Japan, the victory was celebrated as the greatest sea battle since Trafalgar."
+},
+{
+"i": 364,
+"ch": 8,
+"par": 132,
+"w0": 5465,
+"start": 2146.974,
+"end": 2152.424,
+"text": "But Japan's money and men were close to exhausted after a year and a half of war on land and at sea."
+},
+{
+"i": 365,
+"ch": 8,
+"par": 132,
+"w0": 5487,
+"start": 2152.894,
+"end": 2154.274,
+"text": "Both sides were ready to talk."
+},
+{
+"i": 366,
+"ch": 8,
+"par": 133,
+"w0": 5493,
+"start": 2155.26,
+"end": 2158.53,
+"text": "President Theodore Roosevelt invited them to Portsmouth, New Hampshire."
+},
+{
+"i": 367,
+"ch": 8,
+"par": 133,
+"w0": 5502,
+"start": 2159.254,
+"end": 2162.294,
+"text": "Russia sent Sergei Witte, its sharpest statesman."
+},
+{
+"i": 368,
+"ch": 8,
+"par": 133,
+"w0": 5509,
+"start": 2163.034,
+"end": 2166.254,
+"text": "Japan sent its foreign minister, Komura Jutaro."
+},
+{
+"i": 369,
+"ch": 8,
+"par": 133,
+"w0": 5516,
+"start": 2166.744,
+"end": 2173.914,
+"text": "Witte played the American press brilliantly, and held firm on one point: Russia would not pay Japan a single rouble."
+},
+{
+"i": 370,
+"ch": 8,
+"par": 133,
+"w0": 5536,
+"start": 2174.394,
+"end": 2178.395,
+"text": "On September 5, 1905, they signed the Treaty of Portsmouth."
+},
+{
+"i": 371,
+"ch": 8,
+"par": 133,
+"w0": 5546,
+"start": 2178.985,
+"end": 2184.505,
+"text": "Japan gained Russia's lease on Port Arthur, the southern half of Sakhalin island, and a free hand in Korea."
+},
+{
+"i": 372,
+"ch": 8,
+"par": 133,
+"w0": 5565,
+"start": 2185.295,
+"end": 2191.185,
+"text": "But Russia paid no money, and in Tokyo, angry crowds rioted against a peace they thought far too cheap."
+},
+{
+"i": 373,
+"ch": 8,
+"par": 133,
+"w0": 5584,
+"start": 2191.685,
+"end": 2193.725,
+"text": "Martial law was declared in the capital."
+},
+{
+"i": 374,
+"ch": 8,
+"par": 133,
+"w0": 5591,
+"start": 2194.475,
+"end": 2196.935,
+"text": "Roosevelt won the Nobel Peace Prize for the deal."
+},
+{
+"i": 375,
+"ch": 8,
+"par": 134,
+"w0": 5600,
+"start": 2197.961,
+"end": 2200.151,
+"text": "For Korea, the treaty was a sentence."
+},
+{
+"i": 376,
+"ch": 8,
+"par": 134,
+"w0": 5607,
+"start": 2200.935,
+"end": 2207.555,
+"text": "Within weeks, Japan made Korea a protectorate, and five years later, in 1910, annexed it outright."
+},
+{
+"i": 377,
+"ch": 8,
+"par": 135,
+"w0": 5623,
+"start": 2208.097,
+"end": 2210.907,
+"text": "In October, a general strike froze Russia."
+},
+{
+"i": 378,
+"ch": 8,
+"par": 135,
+"w0": 5630,
+"start": 2211.636,
+"end": 2218.476,
+"text": "Nicholas the Second gave way and issued the October Manifesto, promising civil rights and an elected parliament, the Duma."
+},
+{
+"i": 379,
+"ch": 8,
+"par": 135,
+"w0": 5649,
+"start": 2219.236,
+"end": 2221.986,
+"text": "It was the first great crack in Russian autocracy."
+},
+{
+"i": 380,
+"ch": 8,
+"par": 135,
+"w0": 5658,
+"start": 2222.506,
+"end": 2226.416,
+"text": "What came through that crack twelve years later is a story we tell in another film."
+},
+{
+"i": 381,
+"ch": 8,
+"par": 136,
+"w0": 5674,
+"start": 2227.492,
+"end": 2229.702,
+"text": "At home, the admirals were put on trial."
+},
+{
+"i": 382,
+"ch": 8,
+"par": 136,
+"w0": 5682,
+"start": 2230.416,
+"end": 2235.556,
+"text": "Rozhestvensky, who had been wounded and unconscious when his ship was captured, was acquitted."
+},
+{
+"i": 383,
+"ch": 8,
+"par": 136,
+"w0": 5696,
+"start": 2236.337,
+"end": 2241.464,
+"text": "Nebogatov was sentenced to death for surrendering, and the sentence was commuted to prison."
+},
+{
+"i": 384,
+"ch": 8,
+"par": 136,
+"w0": 5710,
+"start": 2242.012,
+"end": 2248.309,
+"text": "Rozhestvensky retired, broken in health, and died in 1909, at the age of sixty."
+},
+{
+"i": 385,
+"ch": 8,
+"par": 137,
+"w0": 5724,
+"start": 2249.322,
+"end": 2252.082,
+"text": "Outside Russia, the world drew its own lessons."
+},
+{
+"i": 386,
+"ch": 8,
+"par": 137,
+"w0": 5732,
+"start": 2252.872,
+"end": 2264.403,
+"text": "For the first time in the modern age, an Asian power had destroyed a European battle fleet, and nationalists across Asia, among them a teenage Jawaharlal Nehru in India, took heart."
+},
+{
+"i": 387,
+"ch": 8,
+"par": 137,
+"w0": 5763,
+"start": 2265.142,
+"end": 2269.362,
+"text": "Navies everywhere studied what speed and long-range gunfire had done."
+},
+{
+"i": 388,
+"ch": 8,
+"par": 137,
+"w0": 5773,
+"start": 2269.842,
+"end": 2279.672,
+"text": "Tsushima seemed to prove the case for fast battleships carrying only big guns, and in February 1906, Britain launched the Dreadnought, built on exactly that idea."
+},
+{
+"i": 389,
+"ch": 8,
+"par": 137,
+"w0": 5799,
+"start": 2280.462,
+"end": 2284.362,
+"text": "Overnight, every battleship that had fought at Tsushima looked old."
+},
+{
+"i": 390,
+"ch": 9,
+"par": 138,
+"w0": 5809,
+"start": 2285.378,
+"end": 2294.258,
+"text": "Go back to that hospital ship in the fog, burning its lights because the rules said it must, and to Captain Narukawa, reaching not for a gun but for a wireless key."
+},
+{
+"i": 391,
+"ch": 9,
+"par": 139,
+"w0": 5841,
+"start": 2295.208,
+"end": 2297.358,
+"text": "That one moment holds the whole story."
+},
+{
+"i": 392,
+"ch": 9,
+"par": 139,
+"w0": 5848,
+"start": 2297.862,
+"end": 2301.292,
+"text": "One side was still fighting with eyes, flags and searchlights."
+},
+{
+"i": 393,
+"ch": 9,
+"par": 139,
+"w0": 5858,
+"start": 2302.072,
+"end": 2305.532,
+"text": "The other was already fighting with radio, grids and timetables."
+},
+{
+"i": 394,
+"ch": 9,
+"par": 140,
+"w0": 5868,
+"start": 2306.598,
+"end": 2308.888,
+"text": "It's tempting to say that one light lost the battle."
+},
+{
+"i": 395,
+"ch": 9,
+"par": 140,
+"w0": 5878,
+"start": 2309.592,
+"end": 2316.462,
+"text": "It didn't. Togo's scouts were spread across the strait, and his radio net would very likely have found the fleet that morning anyway."
+},
+{
+"i": 396,
+"ch": 9,
+"par": 141,
+"w0": 5901,
+"start": 2317.014,
+"end": 2319.314,
+"text": "The battle had been lost long before."
+},
+{
+"i": 397,
+"ch": 9,
+"par": 141,
+"w0": 5908,
+"start": 2320.043,
+"end": 2322.683,
+"text": "At Port Arthur, where the Pacific fleet was trapped."
+},
+{
+"i": 398,
+"ch": 9,
+"par": 141,
+"w0": 5917,
+"start": 2323.463,
+"end": 2329.543,
+"text": "On the Dogger Bank, where a frightened fleet fired on fishermen and gave Britain every reason to keep its ports shut."
+},
+{
+"i": 399,
+"ch": 9,
+"par": 141,
+"w0": 5938,
+"start": 2330.013,
+"end": 2334.093,
+"text": "In the coal-filled ships off Africa, where the armour slid under the sea."
+},
+{
+"i": 400,
+"ch": 9,
+"par": 141,
+"w0": 5951,
+"start": 2334.83,
+"end": 2339.776,
+"text": "At Hell-Ville, where the barnacles grew and the mission died while the orders stayed the same."
+},
+{
+"i": 401,
+"ch": 9,
+"par": 141,
+"w0": 5967,
+"start": 2340.565,
+"end": 2343.945,
+"text": "And in a capital that needed a victory more than it needed the truth."
+},
+{
+"i": 402,
+"ch": 9,
+"par": 142,
+"w0": 5981,
+"start": 2344.901,
+"end": 2346.381,
+"text": "Four numbers told the story."
+},
+{
+"i": 403,
+"ch": 9,
+"par": 142,
+"w0": 5986,
+"start": 2346.885,
+"end": 2352.555,
+"text": "Miles: about eighteen thousand. Speed: eighteen knots on paper, nine in the battle line."
+},
+{
+"i": 404,
+"ch": 9,
+"par": 142,
+"w0": 6000,
+"start": 2353.345,
+"end": 2356.085,
+"text": "Coal: always borrowed, never owned."
+},
+{
+"i": 405,
+"ch": 9,
+"par": 142,
+"w0": 6005,
+"start": 2356.855,
+"end": 2362.305,
+"text": "Readiness: crews who had barely fired their guns, in ships carrying their armour underwater."
+},
+{
+"i": 406,
+"ch": 9,
+"par": 143,
+"w0": 6019,
+"start": 2363.411,
+"end": 2365.651,
+"text": "Two ships from that story still float."
+},
+{
+"i": 407,
+"ch": 9,
+"par": 143,
+"w0": 6026,
+"start": 2366.145,
+"end": 2370.445,
+"text": "Togo's flagship Mikasa is a museum ship at Yokosuka, in Japan."
+},
+{
+"i": 408,
+"ch": 9,
+"par": 143,
+"w0": 6037,
+"start": 2371.225,
+"end": 2379.295,
+"text": "And the cruiser Aurora, shelled by her own fleet on the Dogger Bank, survived Tsushima, and is moored today as a museum ship in St."
+},
+{
+"i": 409,
+"ch": 9,
+"par": 143,
+"w0": 6062,
+"start": 2379.955,
+"end": 2380.545,
+"text": "Petersburg."
+},
+{
+"i": 410,
+"ch": 9,
+"par": 144,
+"w0": 6063,
+"start": 2381.608,
+"end": 2384.172,
+"text": "The voyage itself was an astonishing feat."
+},
+{
+"i": 411,
+"ch": 9,
+"par": 144,
+"w0": 6070,
+"start": 2384.631,
+"end": 2391.631,
+"text": "Without a single friendly base, a fleet of coal-burning ships crossed three oceans, and arrived where it was sent."
+},
+{
+"i": 412,
+"ch": 9,
+"par": 144,
+"w0": 6089,
+"start": 2392.441,
+"end": 2395.028,
+"text": "It was the destination that had been chosen badly."
+},
+{
+"i": 413,
+"ch": 9,
+"par": 145,
+"w0": 6098,
+"start": 2396.069,
+"end": 2401.383,
+"text": "Eugene Politovsky's letters reached his wife in June, weeks after his ship had gone down."
+},
+{
+"i": 414,
+"ch": 9,
+"par": 145,
+"w0": 6113,
+"start": 2402.215,
+"end": 2406.279,
+"text": "They were published the next year, so that anyone could read what he had asked her to keep."
+},
+{
+"i": 415,
+"ch": 9,
+"par": 146,
+"w0": 6131,
+"start": 2407.003,
+"end": 2408.786,
+"text": "So here's the question we'll leave you with."
+},
+{
+"i": 416,
+"ch": 9,
+"par": 146,
+"w0": 6139,
+"start": 2409.427,
+"end": 2412.037,
+"text": "Was the Second Pacific Squadron beaten by Togo?"
+},
+{
+"i": 417,
+"ch": 9,
+"par": 146,
+"w0": 6147,
+"start": 2412.755,
+"end": 2415.444,
+"text": "Or by its own empire, long before it ever reached him?"
+}
+]

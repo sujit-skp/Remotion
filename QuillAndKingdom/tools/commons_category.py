@@ -1,7 +1,7 @@
 """Harvest candidate archive images from Wikimedia Commons categories (free licences only) for a story, plus
 contact sheets to pick from by eye.
 
-Usage: python -I -X utf8 commons_category.py <out_dir> "<Category A>" ["<Category B>" ...] [--depth 1] [--max 400]
+Usage: python -I -X utf8 commons_category.py <out_dir> "<Category A>" ["<Category B>" ...] [--depth 1] [--max 400] [--per-cat N]
 Writes <out_dir>/cand/<nnn>.jpg (640 px thumbs), <out_dir>/cand.tsv (nnn, file, licence, artist, width, height, page)
 and <out_dir>/sheet-<k>.jpg (5×4 numbered thumbnails per sheet). Then fetch the picks at full size with
 commons_fetch.py ("key<TAB>File:Exact name.jpg").
@@ -43,6 +43,7 @@ def members(cat, depth, seen):
     seen.add(cat)
     files, cont = [], {}
     while True:
+        time.sleep(1.5)  # Commons throttles bursts (HTTP 429)
         d = api({"action": "query", "list": "categorymembers", "cmtitle": cat, "cmlimit": 500, "cmtype": "file|subcat", **cont})
         for m in d["query"]["categorymembers"]:
             if m["ns"] == 6:
@@ -57,8 +58,19 @@ def members(cat, depth, seen):
 
 def info(titles):
     out = {}
-    for i in range(0, len(titles), 40):
-        d = api({"action": "query", "titles": "|".join(titles[i:i + 40]), "prop": "imageinfo", "iiprop": "url|size|extmetadata|mime", "iiurlwidth": 640})
+    # batches by encoded length (≤ 40 titles, ≤ 4,000 characters): Japanese / Cyrillic names made the URL too long (HTTP 414)
+    batches, cur, size = [], [], 0
+    for t in titles:
+        n = len(urllib.parse.quote_plus(t + "|"))
+        if cur and (len(cur) >= 40 or size + n > 4000):
+            batches.append(cur)
+            cur, size = [], 0
+        cur.append(t)
+        size += n
+    if cur:
+        batches.append(cur)
+    for batch in batches:
+        d = api({"action": "query", "titles": "|".join(batch), "prop": "imageinfo", "iiprop": "url|size|extmetadata|mime", "iiurlwidth": 640})
         for p in d["query"]["pages"].values():
             ii = (p.get("imageinfo") or [{}])[0]
             md = ii.get("extmetadata", {})
@@ -73,16 +85,18 @@ def main():
     a = sys.argv[1:]
     depth = int(a[a.index("--depth") + 1]) if "--depth" in a else 1
     mx = int(a[a.index("--max") + 1]) if "--max" in a else 400
-    a = [x for i, x in enumerate(a) if not (x.startswith("--") or (i and a[i - 1] in ("--depth", "--max")))]
+    per_cat = int(a[a.index("--per-cat") + 1]) if "--per-cat" in a else 10**6  # so one huge category can't crowd out the rest
+    a = [x for i, x in enumerate(a) if not (x.startswith("--") or (i and a[i - 1] in ("--depth", "--max", "--per-cat")))]
     out, cats = a[0], a[1:]
     os.makedirs(os.path.join(out, "cand"), exist_ok=True)
-    for old in os.listdir(os.path.join(out, "cand")):  # stale thumbs from an earlier run
-        os.remove(os.path.join(out, "cand", old))
     seen, files = set(), []
     for c in cats:
+        got = 0
         for f in members(c if c.startswith("Category:") else "Category:" + c, depth, seen):
-            if f not in files:
+            if f not in files and got < per_cat and re.search(r"\.(jpe?g|png|tif?f|gif)$", f, re.I):
                 files.append(f)
+                got += 1
+        print(f"  {got:4d}  {c}", flush=True)
     files = [f for f in files if re.search(r"\.(jpe?g|png|tif?f|gif)$", f, re.I)][:mx]
     print(f"{len(files)} files in {len(seen)} categories", flush=True)
     meta = info(files)
@@ -94,6 +108,8 @@ def main():
     if "--names-only" in sys.argv:
         print("names written: cand-names.tsv", flush=True)
         return
+    for old in os.listdir(os.path.join(out, "cand")):  # stale thumbs from an earlier run (only once the new list is ready)
+        os.remove(os.path.join(out, "cand", old))
     rows = []
     tsv = open(os.path.join(out, "cand.tsv"), "w", encoding="utf-8")  # written row by row, so picks can start early
     for f in files:

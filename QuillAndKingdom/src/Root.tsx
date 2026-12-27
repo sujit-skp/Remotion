@@ -71,6 +71,7 @@ import { PersiaFilm, PersiaCheck } from "./stories/persia/film";
 import { FILM_SECONDS as PE_SECONDS } from "./stories/persia/kit";
 import { PeTh1, PeTh2, PeTh3, PeTh4 } from "./stories/persia/thumbs";
 import { PePost1, PePost2, PePost3, PePost4 } from "./stories/persia/community";
+import { BfCast, BfCastB, BfCastClose, BfShips, BfSetsA, BfSetsB } from "./stories/baltic/look";
 import { FILM_SECONDS as BX_SECONDS } from "./stories/boxer/kit";
 import { UsTh1, UsTh2, UsTh3, UsTh4, UsTh5 } from "./stories/america/thumbs";
 import { DrainSea, DS_FPS, DS_SECONDS } from "./stories/drainsea/DrainSea";
@@ -196,6 +197,13 @@ export const RemotionRoot: React.FC = () => (
       <Composition key={`tpp${i}`} id={`TP-Post${i + 1}`} component={T} durationInFrames={1} fps={30} width={1080} height={1080} />
     ))}
     {/* 10 Taiping — Bean-style cast sheets */}
+    {/* 16 Baltic Fleet — look sheets */}
+    <Composition id="BF-Cast" component={BfCast} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="BF-CastB" component={BfCastB} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="BF-CastClose" component={BfCastClose} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="BF-Ships" component={BfShips} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="BF-SetsA" component={BfSetsA} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="BF-SetsB" component={BfSetsB} durationInFrames={1} fps={30} width={1920} height={1080} />
     {/* 15 Persia */}
     <Composition id="PE-Film" component={PersiaFilm} durationInFrames={Math.round(PE_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
     <Composition id="PE-Check" component={PersiaCheck} durationInFrames={Math.round(PE_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />

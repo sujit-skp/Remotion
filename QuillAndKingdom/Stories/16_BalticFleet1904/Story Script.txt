@@ -1,0 +1,313 @@
+## 1. Square 203
+
+You would never guess what doomed thirty-eight Russian ships in 1905, seven months before Japan fired a shot at them.
+
+Just before dawn on May 27, 1905, a Japanese captain peering through the sea mist between Korea and Japan saw something that should not have been there: a ship burning its lights. White, red, white, gliding through the fog.
+
+Captain Narukawa Hakaru of the armed merchant cruiser Shinano Maru crept closer. As the light grew, he could read her for what she was: a Russian hospital ship, lit up as the rules of war required, trailing behind a fleet that was trying to slip past Japan in total darkness.
+
+Then, beyond her, iron shapes came out of the mist. Battleships. Cruisers. Destroyers. Transports. Thirty-eight Russian ships, steaming in two columns toward the narrow throat of the Tsushima Strait.
+
+Narukawa didn't fire a gun. He didn't race for home. He turned to something no navy had yet fought a great battle with: a wireless set. His operator tapped out a short message in Morse code, and it leapt across the water toward Admiral Togo Heihachiro's battle fleet, waiting at anchor on the Korean coast.
+
+"Enemy fleet sighted in square 203."
+
+The fleet behind those lights had left the Baltic Sea seven months earlier. It had sailed around Europe, down the whole coast of Africa, across the Indian Ocean and up past Vietnam: roughly eighteen thousand nautical miles. No battle fleet of coal-burning steel ships had ever tried a voyage like it.
+
+Within about a day and a half of that message, the fleet was gone. By the usual count, twenty-one Russian ships were sunk, seven captured, and six disarmed in neutral ports. Somewhere between four and five thousand Russian sailors were dead, depending on whose figures you trust. Japan lost three small torpedo boats and one hundred and seventeen men.
+
+This voyage is usually told as a comedy. Jumpy gunners shooting at fishermen. An admiral raging on his bridge. Monkeys loose on the decks.
+
+But strip away the jokes, and something darker appears.
+
+One of the men on that voyage was Eugene Politovsky, a thirty-year-old naval engineer aboard the flagship, who wrote to his wife almost every day. "Take care of my letters," he told her. "They are better than any diary." His letters will travel with us.
+
+Because the Second Pacific Squadron did not lose because its sailors were cowards. It was beaten months before it saw a Japanese warship: by coal it could never own, by hulls so overloaded that their own armour slid under the sea, by a gap in radio and gunnery, and by orders from a capital that kept sending it forward after its mission had died.
+
+So in this film, we're going to follow it like an engineer's logbook. Four numbers, all the way: the miles still to go, the speed the fleet can really make, the coal it can get, and how ready it is to fight. And we start on a winter night in Manchuria, fifteen months earlier, when Russia lost the fleet it already had in the Pacific.
+
+## 2. The Trap at Port Arthur
+
+To understand why Russia sent battleships built for the Baltic halfway around the planet, start with one obsession: ice.
+
+Russia was the largest country on Earth, but most of its ports froze for part of the year, or sat behind someone else's straits. Its Pacific base at Vladivostok was iced in every winter. So in 1898, Russia pressed a weakened Qing China into leasing it a warm-water harbour at the tip of the Liaodong Peninsula: Port Arthur.
+
+To St. Petersburg, Manchuria and Korea looked like open land for railways and timber. To Japan, which had turned itself into an industrial power in a single generation, a Russian army in Manchuria, eyeing Korea, was a pistol pointed at Tokyo.
+
+Japan offered a deal: a free hand for Japan in Korea, and for Russia in Manchuria. Russia stalled. Tsar Nicholas the Second is reported to have called the Japanese "monkeys" in private, and his court did not believe they would dare attack a European empire.
+
+They were wrong.
+
+On February 6, 1904, Japan broke off relations. Two nights later, before war had been formally declared, ten Japanese destroyers slipped toward the outer anchorage of Port Arthur.
+
+Russia's Pacific Squadron lay anchored outside the harbour entrance, several ships with their lights burning. Just before midnight, the destroyers fired sixteen torpedoes. Only three hit. But they hit the two newest battleships, Tsesarevich and Retvizan, and the cruiser Pallada. Port Arthur had no dry dock big enough for a battleship, so repairs dragged on for weeks, while Japan's Combined Fleet watched and mined the harbour mouth.
+
+For a few weeks, Russia found a fighter. In March, Vice Admiral Stepan Makarov arrived: a modern tactician his sailors loved. He drilled the crews, swept the mines, and took the squadron out to challenge Togo.
+
+On April 13, 1904, as he led the squadron back in, his flagship, the battleship Petropavlovsk, struck a Japanese mine. The blast set off her own magazines. She sank in about two minutes, taking Makarov and more than six hundred men with her.
+
+With Makarov dead, Russian initiative died too. His successor, Rear Admiral Wilgelm Vitgeft, stayed behind the forts, while Japanese troops landed on the peninsula, cut the railway north, and began hauling huge eleven-inch siege howitzers toward the hills above the harbour.
+
+On August 10, under orders from the Tsar, Vitgeft finally ran for Vladivostok. Togo met him in the Yellow Sea. After hours of firing, a Japanese twelve-inch shell burst on the bridge of the flagship Tsesarevich, killing Vitgeft and jamming her helm. She swung out of line, the line fell apart, and most of the squadron crawled back into Port Arthur. A few ships fled to neutral ports and were disarmed.
+
+By autumn 1904, the arithmetic in St. Petersburg was grim. The Pacific Squadron was trapped. Japanese armies were pushing through Manchuria, supplied by sea without interference. Unless Russia took the sea back, it could not cut those supply lines.
+
+Russia's own supply line was a single railway, thousands of miles long, the Trans-Siberian. It wasn't even finished: around Lake Baikal there was a gap, and that first winter of the war, Russian engineers laid rails straight across the frozen lake to move troops and engines over the ice. Japan could ship an army across a narrow sea in days. Russia had to drag its army across a continent.
+
+The Black Sea Fleet was locked in by treaty behind the Turkish Straits. That left one force: the Baltic Fleet, moored half a world away at Kronstadt, Reval and Libau.
+
+It was renamed the Second Pacific Squadron. Its orders: sail around Europe and Africa, cross the Indian Ocean, relieve Port Arthur, join whatever was left inside, and take the sea back from Admiral Togo.
+
+The trouble was the route. A coal-burning battleship could steam only a few thousand miles before it had to refuel, and Russia owned not one coaling base between the Baltic and the Pacific.
+
+The man given this mission was Admiral Zinovy Rozhestvensky: fifty-six years old, tall, gaunt, a gunnery expert, chief of the naval staff, and a favourite of the Tsar. He was clever, honest about his ships' faults, and feared for his temper. He obeyed, and set out to drag the fleet east by force of will.
+
+What he could not yet see was that the fleet was in trouble before its anchors left the mud.
+
+## 3. A Fleet Built on Paper
+
+Logbook, October 1904. Miles to go: about eighteen thousand. Speed: eighteen knots, on paper, for the new battleships. Coal: promised by contract. Readiness: untested.
+
+On paper, the fleet that gathered at Reval and Libau in October 1904 looked formidable.
+
+At its head stood four brand-new battleships of the Borodino class: Knyaz Suvorov, Rozhestvensky's flagship; Imperator Aleksandr the Third; Borodino; and Oryol. Each carried four twelve-inch guns and twelve six-inch guns. Behind them came older battleships, Oslyabya, Sissoi Veliky and Navarin; an armoured cruiser, Admiral Nakhimov; cruisers such as Aurora and Oleg; destroyers; and a long tail of transports and support ships. More than forty ships in all.
+
+Look inside, and the paper fleet starts to come apart.
+
+First, the new battleships were heavy. They followed a French design called tumblehome, with sides that curved inward above the waterline. That saved weight up high, but it made the ships sensitive to any weight added there. And weight had been added: extra fittings, a taller superstructure, changes made while they were being built. They already floated lower than their designers intended. Oryol had been rushed out with work still unfinished.
+
+Politovsky knew these ships better than anyone aboard. He had spent months working on the Borodino in the shipyard. When the fleet anchored at Reval that summer, he wrote to his wife that he could have been at home with her by now, instead of at sea. "It seems to me," he added, "that I shall not return.
+
+Second, the crews were raw. Russia's experienced Pacific sailors were dead or trapped at Port Arthur. To man the Baltic ships, some twelve thousand men in all, the navy took reservists, conscripted farm boys who had never seen the sea, and factory workers, some of them carrying revolutionary leaflets. Many gunners had never fired their big guns in earnest. One of the men aboard Oryol was a young steward named Alexei Novikov-Priboy. He would survive, and decades later he wrote the most famous Russian account of the voyage, a book simply called Tsushima.
+
+Third, the fleet was frightened before it sailed. Russian agents in Denmark sent report after report that Japanese torpedo boats were hiding in Scandinavian waters, waiting to ambush the fleet the way Port Arthur had been ambushed. None of it was true. But Rozhestvensky had seen what a surprise night attack could do. He ordered the guns kept loaded, the lookouts doubled, and any unknown vessel that tried to push into the formation at night to be fired on.
+
+On October 15, 1904, after the Tsar had inspected the ships and blessed them, the squadron left Libau. The first days set the tone: ships ran aground, steering gear failed, and nervous gunners fired at small boats near the Danish coast. Politovsky wrote that the whole fleet was in "a state of nervous tension and panic."
+
+And trailing behind came the ship that would become the symbol of the voyage: the repair ship Kamchatka, a floating workshop.
+
+## 4. The Night of the Trawlers
+
+On the evening of October 21, Kamchatka had engine trouble and fell far behind the battleships in the North Sea mist. Around nine o'clock, her lookouts saw ships near her in the dark: neutral merchant ships, among them a Swedish freighter. Kamchatka opened fire, by one account sending some three hundred shells into the night, and radioed the flagship that she was under attack.
+
+Politovsky, aboard Suvorov, wrote down the signal as it came in: "attacked on all sides by eight torpedo-boats."
+
+Now put yourself on the bridge of Knyaz Suvorov a few hours later, just before one in the morning on October 22. It's dark, cold and foggy. Your officers have barely slept. Your rear ship says torpedo boats are hunting the fleet. You are crossing the Dogger Bank, the great shallow fishing ground in the middle of the North Sea.
+
+Ahead, green and white rockets rise through the mist, and small dark vessels appear across your path.
+
+They were trawlers of the Gamecock fleet from Hull: some thirty to forty unarmed British fishing boats working their nets. The rockets were their leader's signals, telling them which way to haul.
+
+The Russian searchlights snapped on. In the fog, a low steam trawler with a tall funnel looked enough like a torpedo boat. Bugles sounded. The battle line opened fire.
+
+"What it was, words fail to describe!" Politovsky wrote. "All the ships of our division were ablaze." He watched one small steamer rolling helplessly, with no one on her deck, as shell after shell struck her. "Imagine the feelings of the people in these ships!" he wrote. "They were, no doubt, fishermen."
+
+For about twenty minutes, Russian battleships fired on fishing boats that could not run, because their nets held them in place. In the glare and smoke, the firing was wild. By one account, the battleship Oryol alone fired some five hundred shells. Two Russian cruisers, Aurora and Dmitrii Donskoi, were caught in the searchlights, taken for the enemy, and hit by their own fleet. Aurora was struck several times. Her chaplain and a sailor died.
+
+When Rozhestvensky realised no one was firing back, he signalled cease fire, and steamed on into the night without stopping to help.
+
+Behind him, the trawler Crane was sinking. Her skipper, George Henry Smith, and her third hand, William Leggett, were dead. Other trawlers were damaged and several men wounded; a third fisherman died later.
+
+When the trawlers limped back into Hull with the dead and with Russian shell fragments, Britain erupted. Newspapers called the Russian ships pirates. And Britain was Japan's ally: the two had signed a formal alliance in 1902. The Royal Navy readied its fleets, and British cruisers shadowed the Russian ships down the Channel and toward Spain.
+
+France, allied to Russia and newly friendly with Britain, helped calm it down. Russia agreed to an international commission of inquiry, which sat in Paris, and later paid sixty-six thousand pounds to the fishermen and their families. Rozhestvensky left officers behind at Vigo, in Spain, to give evidence.
+
+The commission's verdict, months later, was clear: there had been no torpedo boats on the Dogger Bank that night, and the firing had not been justified. In Hull, public donations paid for a memorial: a statue of the Crane's skipper, George Smith, standing in his oilskins. It still stands on Hessle Road today.
+
+Britain never fired a shot at the Russian fleet.
+
+It didn't need to. Britain had a quieter weapon. It controlled almost all the coal in the world's harbours.
+
+## 5. The Coal Chain
+
+Logbook, November 1904. Miles to go: about sixteen thousand. Speed: only as fast as the slowest transport. Coal: no British port will sell it. Readiness: shaken.
+
+To understand what came next, stop thinking about guns, and think about coal.
+
+In 1904, coal was the fuel of sea power. A battleship's bunkers held enough for a few thousand miles at cruising speed. A voyage of eighteen thousand miles meant refuelling again and again, hundreds of thousands of tons in all.
+
+The best fuel was Welsh steam coal from South Wales: hard, hot, and nearly smokeless. And look at the map of coaling stations in 1904. Gibraltar. Malta. Port Said. Aden. Cape Town. Colombo. Singapore. Hong Kong. Almost every good harbour with coal and cranes along the route flew the British flag.
+
+As a neutral in the war, Britain would not let Russian warships coal in its ports. Other neutral governments let the fleet stay only briefly, if at all. At Vigo, the Spanish first refused, then allowed each ship four hundred tons. "It is positively insulting!" Politovsky wrote. "Coal, bought by Russia, is in steamers close alongside and is not allowed to be put on board."
+
+Without coal, more than forty ships would simply drift.
+
+So Russia made one of the strangest business deals of the age. The German shipping line Hamburg-America, run by Albert Ballin, contracted to deliver the fleet's coal along the whole route, with the blessing of Kaiser Wilhelm the Second, who was happy to see Russia busy in Asia. By one count, Ballin's company lined up some sixty colliers. They carried coal, much of it Welsh, to meet the warships in remote bays and open anchorages.
+
+At Tangier, in early November, Rozhestvensky split the fleet. He feared his heavy new battleships drew too much water to pass safely through the Suez Canal. So the older, lighter ships, under Rear Admiral Dmitry von Fölkersahm, went through the Mediterranean and Suez. Rozhestvensky took the big battleships the long way, around the whole of Africa and the Cape of Good Hope. The two halves would meet again at Madagascar.
+
+As they left Tangier, one Russian ship dragged its anchor across the undersea telegraph cable and cut it, leaving Tangier without its line to Europe for days.
+
+Then the main fleet turned south into the tropics, and coaling became the voyage.
+
+Watch what happened at Dakar in French West Africa, off Gabon, in Portuguese Angola, and at Lüderitz Bay in German South-West Africa. There were no dockside cranes. The coal had to be shovelled by hand into sacks in the holds of the German colliers, swung across in nets, dumped on deck, and carried below by men working in tropical heat, with every door and porthole shut to keep the dust out of the ship.
+
+"Everything is black with coal-dust," Politovsky wrote. "Faces are black as soot, and only teeth gleam white." Coal dust got into lungs, eyes, food and gun mechanisms.
+
+Then came the heat. Before the equator, Politovsky had predicted that it would "positively be hell." He was right. Men on watch collapsed and had to be carried below. At the top of the engine room, his thermometer read nearly one hundred and seventy degrees Fahrenheit. The crews drank far more than they ate, and slept on the open deck to escape the cabins.
+
+And because Rozhestvensky never knew when the next coal would come, he gave an order that changed his ships: take on as much as possible, far more than the bunkers could hold.
+
+Coal was piled in passageways, in mess decks, in cabins and on the open deck. On the Borodino, Politovsky found the officers sleeping on deck "among the coal, like the crew." The new battleships, by one estimate, carried about twenty-two hundred tons each: roughly double their normal load.
+
+Now look at what that did to the ship.
+
+Each Borodino had a belt of thick armour along her waterline, up to about seven and a half inches of hardened steel, there to stop heavy shells where a hole would let in the sea. But that belt was narrow. As the ships sat lower and lower under coal and stores, the belt sank with them, until most of it was under water, where it protected almost nothing. Above the sea, shells would meet thinner armour and bare hull.
+
+And all that weight, stacked high in the ship, raised her centre of gravity. If the upper decks took on water in battle, a top-heavy Borodino could roll over.
+
+Every mile the fleet won toward Asia, it paid for in safety.
+
+Around the Cape of Good Hope, storms made the heavy battleships roll alarmingly. By the end of December, the fleet was in the Indian Ocean, heading for Madagascar. Rozhestvensky believed the worst part was behind him.
+
+The news waiting for him there was about to make the whole voyage pointless.
+
+## 6. Hell-Ville
+
+Logbook, January 1905. Miles to go: about seven thousand. Speed: falling. Coal: in German hands. Readiness: about to lose its purpose.
+
+In January 1905, Rozhestvensky's battleships reached Madagascar and met Fölkersahm's ships again. And the news arrived:
+
+Port Arthur had surrendered on January 2.
+
+The siege had cost Japan dearly: General Nogi Maresuke's assaults on the forts left tens of thousands of Japanese soldiers dead or wounded. In December, his troops finally took 203-Metre Hill above the harbour. From there, Japanese gunners could see the ships trapped below, and their howitzers sank or wrecked them one by one. The fleet Rozhestvensky had sailed so far to rescue no longer existed.
+
+"Port Arthur has surrendered," Politovsky wrote. "What more can be said?"
+
+Think about what that meant. There was no Russian fleet left to join, and no harbour left to relieve. Only Vladivostok remained, far to the north, reachable only through straits that Togo's fleet now guarded with nothing else to do. And Togo's ships had time to go into dock, repair their guns, clean their hulls, and rest their crews.
+
+Rozhestvensky asked for a decision: bring the fleet home, or let him go on at once, before Togo was ready.
+
+St. Petersburg did neither.
+
+On January 22, 1905, troops in St. Petersburg fired on a peaceful march of workers bringing a petition to the Tsar. Bloody Sunday set off strikes and unrest across the empire. The government badly needed a victory. So the fleet was ordered to wait in Madagascar for reinforcements: a Third Pacific Squadron, scraped together from the old ships left in the Baltic.
+
+For about two months, the fleet lay at anchor off the island of Nosy Be, near a little colonial town named after a French admiral, de Hell. The town was called Hell-Ville, and the sailors found the name fitted.
+
+Watch how a fleet decays while it waits.
+
+The coal stopped again. The Hamburg-America Line, worried about Japanese attacks east of Madagascar, refused to go on under the old terms, and new deals had to be struck.
+
+The sea attacked the hulls. Weeks in warm water covered the ships' bottoms with weed and barnacles. Politovsky saw exactly what it meant: the ships would "steam considerably slower and require a greater expenditure of coal," and the growth could only be cleaned off in a dry dock, "and there are none available in this part of the world."
+
+The men suffered. Fever and heat spread through the crews. "Heat, stuffiness, damp, dirt," Politovsky wrote, "everywhere beastliness, deadly gloom, uncertainty." Sailors went ashore, drank and fought. They brought animals aboard, monkeys and birds among them, as a distraction from life in a steel oven. Discipline cracked, and Rozhestvensky had to put down at least one mutiny before the fleet sailed.
+
+And the gunnery was no better. When the fleet went out for some of its very few practice shoots of the voyage, the results were dismal. Shells fell far from the targets, and torpedoes ran off course. Ammunition was short, so practice stayed short too.
+
+Then came worse news from the land war. In late February and early March, the Russian army in Manchuria fought the Japanese at Mukden, one of the largest battles the world had yet seen, and was driven back. The war on land was slipping away too. Now the fleet was the Tsar's last real card.
+
+On March 16, without waiting any longer, Rozhestvensky led the fleet out across the Indian Ocean, coaling at sea from the colliers. About four weeks later, he anchored at Cam Ranh Bay, in French Indochina, in what is now Vietnam.
+
+There, on May 9, the reinforcements caught up: the Third Pacific Squadron, under Rear Admiral Nikolai Nebogatov.
+
+Russian sailors had a nickname for ships like these: the self-sinkers. One old battleship, Imperator Nikolai the First. An old armoured cruiser. And three small coastal defence ships, built to guard Baltic harbours, not to cross oceans or face a battle line.
+
+A fleet in line of battle can only go as fast as its slowest ship. With Nebogatov's ships added, and the hulls fouled, the new battleships designed for eighteen knots would fight at about nine. Togo's battle line could make about fifteen.
+
+On May 14, pushed out of French waters by Japanese protests, the fleet sailed for the last time.
+
+Ten days later, on May 24, Admiral Fölkersahm, Rozhestvensky's second in command, died aboard the battleship Oslyabya after a long illness.
+
+Rozhestvensky ordered his death kept secret, to protect morale. The body was kept in the ship's cold store, and Fölkersahm's flag kept flying over Oslyabya. Nebogatov, who was now next in command of the entire fleet, was not told.
+
+So pause here, and put yourself in Rozhestvensky's place, back at Madagascar in January: Port Arthur gone, hulls fouling, orders to keep going. Should he have obeyed? Or should he have refused, and turned back to save his men? Tell us in the comments what you would have done.
+
+He obeyed. And ahead of him, in the mist, waited a navy that was fighting in a different century.
+
+## 7. A Different Century
+
+Logbook, May 1905. Miles to go: under two thousand. Speed: about nine knots. Coal: the last loads, taken at sea. Readiness: a handful of practice shoots in seven months.
+
+Before the guns fire, let's put the two fleets side by side, because four gaps decided this battle before it began.
+
+First, meet the man waiting for them. Togo Heihachiro was fifty-seven, quiet and patient. As a young officer, he had spent seven years in Britain, training on a British school ship and studying navigation and the sea. His flagship, Mikasa, had been built in a British shipyard at Barrow-in-Furness. Japan's navy had learned from the best navy in the world, and then spent a year and a half fighting a real war at sea.
+
+Gap one: radio. Japan's navy had built its own wireless set, the Type 36, developed under the engineer Kimura Shunkichi, and fitted it right across the fleet. Togo divided the sea south of the strait into numbered squares and spread a screen of scouts across them: converted liners like Shinano Maru, and fast cruisers. Meanwhile his battleships, Mikasa, Shikishima, Fuji and Asahi, and his armoured cruisers, waited at anchor with clean boilers and rested crews.
+
+The Russians had wireless sets too, of German make. But they used them badly. On the morning of the battle, according to Russian accounts, the auxiliary cruiser Ural picked up Japanese signals close by and asked permission to jam them. Rozhestvensky refused. For hours, the Japanese scouts kept reporting his course and speed.
+
+Gap two: finding the range. By 1905, battleships were opening fire at five or six thousand yards, three miles and more. At that distance, guessing the range by eye throws shells into the sea. Japan's ships had British-made Barr and Stroud rangefinders, and crews who had spent more than a year firing in real battle off Port Arthur, then practising through the winter. The Russian ships had rangefinders too, but crews with little practice, and no experience of a fleet action.
+
+Gap three: the shells. Japanese shells were packed with Shimose, a powerful explosive based on picric acid and named after the Japanese chemist who developed it, with sensitive fuses that burst on contact. They didn't need to pierce thick armour. They tore apart everything above it: they started fires, smashed funnels, rangefinders and signal halyards, and filled the ships with smoke. They were dangerous to their owners too. Several Japanese guns burst at Tsushima when shells went off inside the barrel.
+
+Russian armour-piercing shells were built to punch through steel and then burst inside. But their bursting charges were small, the explosive was kept damp for safety, and many fuses failed. Some Russian shells hit Japanese ships and never exploded at all.
+
+Gap four: the ships themselves. Put it all together. A Russian battle line at about nine knots, hulls fouled, decks still heaped with coal, armour belts sunk low, upper works full of paint, wood and coal dust. Against it, a Japanese line at about fifteen knots, fresh from the dockyard, with radio, rangefinders and high-explosive shells.
+
+With that speed gap, Togo could choose where the battle would be fought, and when.
+
+Politovsky's last letter, sent from the South China Sea, ends with one number. "There are twelve hundred miles left to Vladivostok. Under favourable circumstances, we shall make this passage in six or seven days."
+
+## 8. Twenty-Four Hours at Tsushima
+
+At about half past one in the afternoon of May 27, the two main fleets sighted each other in the strait between Korea and Japan. Aboard his flagship Mikasa, Togo raised a signal: the fate of the empire depends on this battle; let every man do his utmost.
+
+The Russians were caught at a bad moment. Rozhestvensky had been shuffling his ships between formations, and his two columns were bunched together, partly masking each other's guns. At about ten to two, Suvorov fired first, at a range of some seven thousand yards.
+
+Then Togo took a risk. To get across the head of the Russian line, he turned his ships around one after another, each one swinging at the same spot in the sea. For about fifteen minutes, every Japanese ship had to pass that turning point, and the Russians could aim at it. Mikasa was hit again and again.
+
+But Russian gunnery wasn't good enough to punish the turn. When it was done, Togo's faster line was steaming across the head of the Russian formation. It's called crossing the T: Togo's ships could fire full broadsides, while most of the Russian ships, strung out behind their leaders, could barely fire back.
+
+The Japanese picked their targets: the ships at the head of the two Russian columns, Knyaz Suvorov and Oslyabya.
+
+Oslyabya first. An older battleship, lightly armoured at the ends, still flying the dead admiral's flag. Japanese shells tore open her bow near the waterline. Water poured in. She listed, then rolled over. At about ten past three, little more than an hour after the first shots, she was gone: by many accounts, the first modern battleship ever sunk by gunfire alone.
+
+Knyaz Suvorov next. Hit again and again, she burned from end to end. Her masts and funnels were shot away, her steering was wrecked, and Rozhestvensky was badly wounded in the head. In the late afternoon, a destroyer came alongside the burning flagship and took him and some of his staff off. Suvorov, still firing with whatever gun was left, was finished by Japanese torpedo boats that evening. Nobody left aboard her survived. Politovsky was among them. His wife later learned that the flag-captain had last seen him in the sick bay, below decks. "How are things going?" Politovsky asked him. "Very badly," the flag-captain answered.
+
+Close by, the repair ship Kamchatka, the ship whose false alarm had started the Dogger Bank shooting, was caught in the same storm of fire and sunk.
+
+Imperator Aleksandr the Third took the lead of the battered line and kept trying to turn it north, toward Vladivostok. Hit over and over, flooding high up in a top-heavy hull, she swung out of line and capsized at about seven in the evening. Not one man aboard survived.
+
+Borodino led next. Around half past seven, as the light faded, Japanese shells started fires that reached her ammunition. She blew up and sank. Out of a crew of more than eight hundred, one man survived.
+
+Oryol, the battleship that left the Baltic unfinished, survived the day: battered, burned, her sides holed, she staggered on into the night.
+
+Then darkness fell, and Togo sent in his destroyers and torpedo boats. In the dark, they hunted the scattered Russian ships. Survivors later said that the ships which switched on their searchlights drew the torpedo boats straight to themselves, while some that stayed dark slipped away. Navarin, Sissoi Veliky, Admiral Nakhimov and Vladimir Monomakh were torpedoed, and sank or were scuttled. In those night attacks, Japan lost its three torpedo boats.
+
+At dawn on May 28, what remained of the main force, Nebogatov's flagship Imperator Nikolai, the battered Oryol, and two coastal defence ships, found itself surrounded by the whole Japanese fleet, which could hit them from beyond the reach of their own guns. Nebogatov, who had learned only during the battle that he now commanded the fleet, raised the signal to surrender. He later said he would not throw away the lives of his men in a fight they could not win.
+
+The coastal defence ship Admiral Ushakov refused to surrender, and was sunk. The old cruiser Dmitrii Donskoi fought on through the night, and was scuttled. Only the fast cruiser Izumrud broke away from the surrender at full speed, and escaped north, until she ran aground on the Russian coast and her own crew blew her up. The destroyer carrying Rozhestvensky, wounded and barely conscious, was captured too. And the hospital ship whose lights had given the fleet away was taken by the Japanese the day the battle began.
+
+Of the thirty-eight ships that entered the strait, only a small cruiser and two destroyers reached Vladivostok. Three cruisers, Aurora among them, escaped south to Manila, where the Americans interned them.
+
+Japan lost three torpedo boats and one hundred and seventeen men. Russia lost a navy.
+
+## 9. The Shockwave
+
+The news reached St. Petersburg within days, and landed on an empire already shaking.
+
+In June 1905, sailors of the Black Sea Fleet battleship Potemkin mutinied, killed several of their officers, and took the ship to sea under a red flag. For eleven days, the battleship wandered the Black Sea, until her crew gave her up in a Romanian port. Strikes spread through the cities.
+
+Togo, meanwhile, visited the wounded Rozhestvensky in a naval hospital at Sasebo, and by the accounts of both sides treated him with courtesy and respect.
+
+In Japan, the victory was celebrated as the greatest sea battle since Trafalgar. But Japan's money and men were close to exhausted after a year and a half of war on land and at sea. Both sides were ready to talk.
+
+President Theodore Roosevelt invited them to Portsmouth, New Hampshire. Russia sent Sergei Witte, its sharpest statesman. Japan sent its foreign minister, Komura Jutaro. Witte played the American press brilliantly, and held firm on one point: Russia would not pay Japan a single rouble. On September 5, 1905, they signed the Treaty of Portsmouth. Japan gained Russia's lease on Port Arthur, the southern half of Sakhalin island, and a free hand in Korea. But Russia paid no money, and in Tokyo, angry crowds rioted against a peace they thought far too cheap. Martial law was declared in the capital. Roosevelt won the Nobel Peace Prize for the deal.
+
+For Korea, the treaty was a sentence. Within weeks, Japan made Korea a protectorate, and five years later, in 1910, annexed it outright.
+
+In October, a general strike froze Russia. Nicholas the Second gave way and issued the October Manifesto, promising civil rights and an elected parliament, the Duma. It was the first great crack in Russian autocracy. What came through that crack twelve years later is a story we tell in another film.
+
+At home, the admirals were put on trial. Rozhestvensky, who had been wounded and unconscious when his ship was captured, was acquitted. Nebogatov was sentenced to death for surrendering, and the sentence was commuted to prison. Rozhestvensky retired, broken in health, and died in 1909, at the age of sixty.
+
+Outside Russia, the world drew its own lessons. For the first time in the modern age, an Asian power had destroyed a European battle fleet, and nationalists across Asia, among them a teenage Jawaharlal Nehru in India, took heart. Navies everywhere studied what speed and long-range gunfire had done. Tsushima seemed to prove the case for fast battleships carrying only big guns, and in February 1906, Britain launched the Dreadnought, built on exactly that idea. Overnight, every battleship that had fought at Tsushima looked old.
+
+## 10. The Arithmetic of the Voyage
+
+Go back to that hospital ship in the fog, burning its lights because the rules said it must, and to Captain Narukawa, reaching not for a gun but for a wireless key.
+
+That one moment holds the whole story. One side was still fighting with eyes, flags and searchlights. The other was already fighting with radio, grids and timetables.
+
+It's tempting to say that one light lost the battle. It didn't. Togo's scouts were spread across the strait, and his radio net would very likely have found the fleet that morning anyway.
+
+The battle had been lost long before. At Port Arthur, where the Pacific fleet was trapped. On the Dogger Bank, where a frightened fleet fired on fishermen and gave Britain every reason to keep its ports shut. In the coal-filled ships off Africa, where the armour slid under the sea. At Hell-Ville, where the barnacles grew and the mission died while the orders stayed the same. And in a capital that needed a victory more than it needed the truth.
+
+Four numbers told the story. Miles: about eighteen thousand. Speed: eighteen knots on paper, nine in the battle line. Coal: always borrowed, never owned. Readiness: crews who had barely fired their guns, in ships carrying their armour underwater.
+
+Two ships from that story still float. Togo's flagship Mikasa is a museum ship at Yokosuka, in Japan. And the cruiser Aurora, shelled by her own fleet on the Dogger Bank, survived Tsushima, and is moored today as a museum ship in St. Petersburg.
+
+The voyage itself was an astonishing feat. Without a single friendly base, a fleet of coal-burning ships crossed three oceans, and arrived where it was sent. It was the destination that had been chosen badly.
+
+Eugene Politovsky's letters reached his wife in June, weeks after his ship had gone down. They were published the next year, so that anyone could read what he had asked her to keep.
+
+So here's the question we'll leave you with. Was the Second Pacific Squadron beaten by Togo? Or by its own empire, long before it ever reached him?
