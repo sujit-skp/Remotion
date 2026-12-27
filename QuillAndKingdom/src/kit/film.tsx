@@ -715,6 +715,29 @@ const CardContent: React.FC<{ body: CardBody; c: Ctx; x0: number; x1: number; ha
     const y0 = top + (compact ? 50 : 120);
     const gap = compact ? Math.min(124, 372 / n) : Math.min(150, 520 / n);
     const bw = W - 120;
+    // 5+ bars: the label sits left of its bar (stacked labels overlapped the bar above: Boxer b351)
+    if (n >= 5) {
+      const rh = Math.min(92, (body.caption ? 365 : 430) / n); // a caption needs its own line inside the card
+      const lw = 280;
+      return (
+        <>
+          {body.bars.map((b, i) => {
+            const f = ease(ramp(c.sec, 0.3 + i * 0.5, 0.9));
+            const y = top + 60 + i * rh;
+            const w = ((bw - lw) * 0.6 * b.v * f) / max;
+            const col = b.c ?? (i === n - 1 ? P.crimson : "#6b5f52");
+            return (
+              <React.Fragment key={i}>
+                <div style={{ position: "absolute", left: x0 + 60, top: y, height: rh, display: "flex", alignItems: "center", fontFamily: HAND, fontSize: 44, color: P.ink, opacity: ramp(c.sec, 0.1 + i * 0.5, 0.3), whiteSpace: "nowrap" }}>{b.label}</div>
+                <div style={{ position: "absolute", left: x0 + 60 + lw, top: y + rh * 0.2, width: w, height: rh * 0.6, background: col, borderRadius: 8 }} />
+                <div style={{ position: "absolute", left: x0 + 60 + lw + w + 16, top: y, height: rh, display: "flex", alignItems: "center", fontFamily: NUM, fontWeight: 700, fontSize: 48, color: b.c ?? P.ink, opacity: ramp(c.sec, 0.9 + i * 0.5, 0.3), whiteSpace: "nowrap" }}>{b.shown ?? b.v.toLocaleString("en-US")}</div>
+              </React.Fragment>
+            );
+          })}
+          {body.caption && <div style={{ position: "absolute", left: cx, top: top + 60 + n * rh + 14, transform: "translate(-50%, 0)", width: W, textAlign: "center", fontFamily: HAND, fontSize: 44, color: P.crimson, opacity: ramp(c.sec, 0.6 + n * 0.5) }}>{body.caption}</div>}
+        </>
+      );
+    }
     return (
       <>
         {body.bars.map((b, i) => {

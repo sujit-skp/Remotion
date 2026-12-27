@@ -21,6 +21,21 @@ renamed to this.
 - **Card text must fit** (user, 2026-12-11, after Cixi Part 15 shipped a cut-off 5th list line): before marking a part
   ready, render a full-size still at the END of every card/label shot (all items shown) and check that the last line of
   every card, list and label box sits inside it. The kit list card shrinks for 5+ items; check anything longer.
+- **Before every part render** (user, 2026-12-27, after 13 Boxer: "make sure you won't make the same mistake in future stories"):
+  1. **Wrap the story's `*-Check` comp in `<LayoutGuard>`** (`src/kit/LayoutGuard.tsx`, as in `boxer/film.tsx` and `persia/film.tsx`).
+     `tools/stills_sheet.sh` then lists every SPILL (text outside its card or label box) and EDGE (text on the frame edge) with its
+     time and marks it red on the sheet. Zero findings before the 4K render, or a stated reason for each one left.
+  2. **Never change a shot that starts in an already rendered part.** A shot often runs across the 150 s part border: zooming or
+     moving it while preparing part N makes the picture jump at the join (Boxer 30:00, and 7:30). Before editing part N's first
+     shot, check that it starts at or after (N−1)×150 s; if it starts earlier, leave it as it was rendered, or tell the user part N−1
+     needs a re-render. Before rendering N: `python -X utf8 tools/join-check.py <part N−1.mp4> <still of N's first frame>`. The QC
+     (`tools/qc-video.sh`) now fails a part on a JUMP.
+  3. **Flags are real flags.** Draw every flag of the story once, large, on the look sheet and compare each with a reference before
+     building scenes (Boxer's US flag had stripes but no blue corner in 6 finished parts, 8 shots). One flag component per story, also for flags on
+     roofs and ships: no second hand-made copy of stripes. A kit fix found late = list the finished parts that show it.
+  4. **Look at one full-size still per NEW set**, not only at the contact sheet: walls and buildings reach the ground (no strip of
+     sky under them), figures stand on the floor or deck, nothing hides a flag or a face, no set stays empty for seconds, lines and arrows start and
+     end on something.
 - Remotion workspace like the others (root `npm install` only). `npx remotion studio` from this folder.
 - Channel art lives in `Quill & Kingdom History/` (logo, banner, host, watermark), drawn in `src/branding/`
   (`art.tsx` palette + quill, `HostV4.tsx` the host, `Channel.tsx` the stills). Re-render with

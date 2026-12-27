@@ -3,7 +3,7 @@ channel: quill-and-kingdom
 
 ## YOUTUBE · Video
 file: media/videos/Boxer Rebellion 1900 - The Siege That Built a University.mp4
-thumbnail: media/images/Thumbnails/Boxer-Th1-SiegeToCampus.jpg
+thumbnail: media/images/thumbnails/Boxer-Th1-SiegeToCampus.jpg
 made-for-kids: no
 ai-content: no
 captions: voiceover.srt
@@ -24,11 +24,11 @@ recommended: 1
 Title + thumbnail pairs (use them together):
 | # | Title | Thumbnail | Thumbnail text | Score |
 |---|---|---|---|---|
-| 1 ⭐ | Boxer Rebellion 1900: The Siege That Built a University | media/images/Thumbnails/Boxer-Th1-SiegeToCampus.jpg (user art; drawn alt: Boxer-Th1.png) | SIEGE TO CAMPUS | 94 |
-| 2 | How a Siege in 1900 Paid for Tsinghua University | media/images/Thumbnails/Boxer-Th2.png | 1 TAEL EACH | 94 |
-| 3 | Boxer Rebellion: 55 Days, 8 Armies, 1 Tael Each | media/images/Thumbnails/Boxer-Th2-Bulletproof.jpg (user art; drawn alt: Boxer-Th3.png) | BULLETPROOF? | 94 |
-| 4 | The Boxer Rebellion and the 450-Million-Tael Bill | media/images/Thumbnails/Boxer-Th2.png | 1 TAEL EACH | 94 |
-| 5 | The Boxer Rebellion's Forgotten Siege at Beitang | media/images/Thumbnails/Boxer-Th4.png | THE OTHER SIEGE | 76 |
+| 1 ⭐ | Boxer Rebellion 1900: The Siege That Built a University | media/images/thumbnails/Boxer-Th1-SiegeToCampus.jpg (user art; drawn alt: Boxer-Th1.png) | SIEGE TO CAMPUS | 94 |
+| 2 | How a Siege in 1900 Paid for Tsinghua University | media/images/thumbnails/Boxer-Th2.png | 1 TAEL EACH | 94 |
+| 3 | Boxer Rebellion: 55 Days, 8 Armies, 1 Tael Each | media/images/thumbnails/Boxer-Th2-Bulletproof.jpg (user art; drawn alt: Boxer-Th3.png) | BULLETPROOF? | 94 |
+| 4 | The Boxer Rebellion and the 450-Million-Tael Bill | media/images/thumbnails/Boxer-Th2.png | 1 TAEL EACH | 94 |
+| 5 | The Boxer Rebellion's Forgotten Siege at Beitang | media/images/thumbnails/Boxer-Th4.png | THE OTHER SIEGE | 76 |
 
 Why #1: "Boxer Rebellion" first (what people search), 1900 anchors it, and "the siege that built a university" is the
 film's own payoff and on-screen title card. #2 drops the name for the Tsinghua angle (people searching the university's
@@ -97,7 +97,7 @@ Subscribe to Quill & Kingdom History for the whole story of a country in one sit
 #BoxerRebellion #QuillAndKingdom
 
 ## YOUTUBE · Tags (under 500 characters)
-Boxer Rebellion, Boxer Uprising, Yihetuan, Boxer War 1900, Siege of the Legations, Siege of Beitang, Eight-Nation Alliance, Boxer Protocol, Boxer Indemnity, Boxer Indemnity Scholarship, Tsinghua University history, Empress Dowager Cixi, Prince Duan, Yuan Shikai, Old Betsy, Calvin Titus, Qing dynasty, Chinese history, history documentary
+Boxer Rebellion, Boxer Uprising, Yihetuan, Boxer War 1900, Siege of the Legations, Siege of Beitang, Eight-Nation Alliance, Boxer Protocol, Boxer Indemnity, Boxer Indemnity Scholarship, Tsinghua University history, Empress Dowager Cixi, Prince Duan, Yuan Shikai, Old Betsy, Calvin Titus, Hanlin Academy, Yongle Encyclopedia, Qing dynasty, Boxer Rebellion explained, Chinese history, history documentary
 
 ## YOUTUBE · Pinned Comment
 Generosity, or the smartest influence deal of the century? What do you make of the Boxer Indemnity remission? 👇
@@ -229,7 +229,8 @@ Generosity, or the smartest influence deal of the century? Tell us below, kindly
 ## EXTRAS · Notes
 - Script: the user's BoxerRebellion.md measured 7,948 spoken words (not the ~6,280 it states) — fact-fixed and trimmed to
   6,352 (plan.md step 1 lists every fix); voiced at 152 wpm → 42:18 of voice (film 42:22).
-- Film check: FILL IN after the join (tools/qc-video.sh on the whole film).
+- Film check (2026-12-27, tools/qc-video.sh on the whole film): PASS — 3840×2160, 30 fps, 42:22, 76,260/76,260 frames,
+  −16.4 LUFS, true peak −3.7 dBTP, no black or frozen stretches.
 - Thumbnails: Boxer-Th1-SiegeToCampus.jpg and Boxer-Th2-Bulletproof.jpg are the user's own art (painted, AI-style images
   supplied by the user) — the user decides the ai-content flag if one of them is used; Boxer-Th1–Th4.png are drawn in
   code from the film's Bean scenes (src/stories/boxer/thumbs.tsx), 4K PNG. Community cards 2160×2160 (community.tsx).

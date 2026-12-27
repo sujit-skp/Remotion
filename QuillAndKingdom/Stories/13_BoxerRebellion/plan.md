@@ -5,6 +5,29 @@ Process: copied from 12 Cixi (Bean figures, draw shots, host in every part, part
 Code: `src/stories/boxer/` (BX-Film, BX-Check, BX-CastA/B/Close). Music: `tools/boxermusic.py` (9 beds).
 
 ## ▶ RESUME HERE (keep this block current)
+**DONE 2026-12-27 23:04 — DELIVERED. Nothing left to do; everything below is history.**
+Film: media/videos/Boxer Rebellion 1900 - The Siege That Built a University.mp4 (4K, 42:22, QC PASS, qc-film.txt). Package.md complete.
+User: "ignore all these fixes" → known small faults stay in the film (US flag without blue corner in Parts 1/6/7/8/10/12, picture jumps at
+7:30 and 30:00, sky strip at 23:41–23:48); fixed in code only. Prevention: LayoutGuard + join-check (QuillAndKingdom/CLAUDE.md → "Before every part render").
+Parts, per-part QC, logs and the voiceover deleted; re-rendering would need a new voiceover.
+
+**STATUS 2026-12-27 (newest; the 2026-12-11 text below is history, its loop commands still apply).** User: "let the
+current task finish and drop a text for new session". Parts 1–14 rendered, QC PASS. Part 15 4K render was RUNNING at handoff:
+check `media/videos/qc15.txt` (must say PASS) and look at `qc15.jpg`. Parts 16–17 not rendered; no final film yet.
+1. Check no render is running (`media/videos/render.lock` gone, no render.mjs/ffmpeg/chrome-headless process).
+2. Part 16: fixes CODED, tsc + check_shots green, but NOT yet seen in stills. Sheet `2248 2402`, look at: perPerson (ingots
+   at the hands, not on heads; villagers' own coat colours), WHO GOT WHAT card (new 5+ bar layout in src/kit/film.tsx, only this
+   card uses it), overClaim (scale stands on the floor, cream labels under the pans), JAMES'S MEMO quote card (credit line removed
+   because it was cut off). Already seen OK: vault, terms, maps, photos, Liang Cheng and James desks. Then render-part.sh 16.
+3. Part 17: two captions moved up in code (qinghuaYuan y=160, labs y=240), NO stills seen yet. Sheet `2398 2544`; check those
+   captions against the gate roof, then the rest. Then render-part.sh 17.
+4. `bash Stories/13_BoxerRebellion/join.sh` (written 2026-12-27, syntax-checked only, never run): joins 17 parts, audio in chunks,
+   whole-film QC → qc-film.txt/.jpg. Then rename the film "Boxer Rebellion 1900 - The Siege That Built a University.mp4" and fill
+   the film-check line in Package.md (line ~232).
+5. Tell the user: the drawn US flag had no blue corner in rendered Parts 1, 6, 7, 8, 10, 12 where a US flag is drawn (code fixed
+   2026-12-27, right from Part 13 on). List part · m:ss with a labelled picture. The user decides on re-renders.
+6. Parts, per-part copies and voiceover are deleted only after the film passes QC and is delivered (CLAUDE.md rules).
+
 User 2026-12-11: "start this story — directly start with VO, make character and scene preview, then prepare for part1
 and render it in 4k, follow previous stories … have the host and we need to have as many archivals as we can get, and
 use all of them."
@@ -105,3 +128,5 @@ Stills: `COMP=BX-Check bash tools/stills_sheet.sh <start-2> <end+2> <scratch>/bx
 - ~23:20 Part 12 stills fixes: KILLED IN THE BOXER SUMMER caption spilled below the card → kit bars card now compacts rows when 3+ bars AND a caption (other stories' cards of that shape change only if re-rendered); 8th flag cut at the right edge → flags respaced; empty chapter-7 opening → six allied soldiers march in under the flags; RIVALS caption up under the title. Part 12 4K render started.
 - 23:10 user: stop after Part 12, resume 16 Dec. Part 13 caption/figure fixes coded (tsc + check_shots green). RESUME block rewritten.
 - 23:20 Part 12 ✅ QC PASS (−16.7 LUFS, −3.9 dBTP, 0 black/freeze, 26.8 dB) — 12 min; sheet checked. STOPPED here (user); GPU idle. Resume 2026-12-16 at Part 13.
+- 2026-12-27 RESUMED (user: "resume from Part 13 and finish the final video"). Part 13 stills fixes: Nie shots zoomed, TONGZHOU off the BEIJING label, sun off the caption, headline inside the paper, FALSE stamp off the headline, runners spread, defenders off the gate roof, column labels spread, lower wall so the US flag is not cropped; kit `Flag` us now has its blue canton (Parts 1–12 were rendered with stripes only). Part 13 4K render started. Part 14: carts faced backwards, water-gate bars clipped to the arch, graves off the nun, ORGANIZED PLUNDER caption moved to the shot where it is said; Parts 14–17 captions moved off feet (stills still to check). `join.sh` written (17 parts, audio chunks, film QC).
+- 2026-12-27 20:59 Part 13 ✅ QC PASS (−16.6 LUFS, −3.6 dBTP, 25.3 dB), sheet checked. 21:15 Part 14 ✅ QC PASS (−16.3 LUFS, −3.9 dBTP, 26.8 dB), sheet checked. Part 15 stills fixes: desks on the floor with figures behind them, sphere carried on a beam, Protocol list shortened to fit, map camera off the terrain edge, long pin titles shrink (kit3d/TerrainView.tsx), VILLAGES BURNED caption moved to the temple photo; 4K render started. Part 16 fixes coded.

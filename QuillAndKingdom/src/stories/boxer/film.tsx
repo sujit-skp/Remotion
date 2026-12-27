@@ -126,10 +126,11 @@ export const BoxerFilm: React.FC = () => (
 );
 
 // ---------------------------------------------------------------- stills check (dense QA): one frame per check time
+import { LayoutGuard } from "../../kit/LayoutGuard";
 import { Freeze, getInputProps, useCurrentFrame } from "remotion";
-const CHECK = (getInputProps() as { from?: number; to?: number; step?: number });
+const CHECK = (getInputProps() as { from?: number; to?: number; step?: number; at?: number[] }); // at = extra exact seconds
 export const checkTimes = (from = CHECK.from ?? 0, to = CHECK.to ?? 150, step = CHECK.step ?? 2) => {
-  const ts: number[] = [];
+  const ts: number[] = [...(CHECK.at ?? [])];
   for (let t = from + 0.5; t < to; t += step) ts.push(t);
   for (const p of PLAN) if (p.to > from && p.to <= to) ts.push(p.to - 0.15);
   // the middle of every dissolve (kit.xfade): both shots on screen at half strength
@@ -142,7 +143,9 @@ export const BoxerCheck: React.FC = () => {
   const at = ts[Math.min(f, ts.length - 1)];
   return (
     <Freeze frame={at}>
-      <ShotTrack plan={PLAN} kit={kit} chapters={CHAPTERS} />
+      <LayoutGuard>
+        <ShotTrack plan={PLAN} kit={kit} chapters={CHAPTERS} />
+      </LayoutGuard>
       <div style={{ position: "absolute", right: 10, bottom: 6, background: "rgba(0,0,0,0.7)", color: "#ff0", fontSize: 34, fontFamily: "monospace", padding: "2px 10px" }}>
         {`${Math.floor(at / FPS / 60)}:${String(Math.floor((at / FPS) % 60)).padStart(2, "0")}.${String(Math.round(((at / FPS) % 1) * 10))}`}
       </div>

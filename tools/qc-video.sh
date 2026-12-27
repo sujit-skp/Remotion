@@ -12,7 +12,8 @@
 #   --every    contact-sheet step in seconds (6 columns; a frame every 3 s is the house dense check)
 #   --under    music+SFX must sit at least this many dB under the voice (median of speech windows, mixcheck.py)
 # Gates: --size (3840x2160) · frame count == expected · an audio stream · loudness in window · true peak < −1 dBTP ·
-#        no black ≥ 0.5 s / frozen ≥ 4 s outside the allowed end · music+SFX ≥ --under dB under the voice.
+#        no black ≥ 0.5 s / frozen ≥ 4 s outside the allowed end · music+SFX ≥ --under dB under the voice ·
+#        no picture JUMP against the neighbouring parts already rendered next to it (join-check.py; user, 2026-12-27).
 # Exit code 0 = PASS, 2 = FAIL. Look at the contact sheet yourself as well — the numbers can't see a cropped leaf.
 set -uo pipefail
 in="$1"; voice="$2"; start="$3"; want="$4"; out="$5"; sheet="$6"; shift 6
@@ -37,6 +38,8 @@ echo "== black (>= 0.5 s) / frozen (>= 4 s), on a 480p copy"
 ffmpeg -hide_banner -nostats "${DEC[@]}" -i "$in" -map 0:v -vf "$(SCALE 480),blackdetect=d=0.5:pix_th=0.06,freezedetect=n=0.001:d=4" -f null - 2>&1 | grep -oE "(black_start|black_end|freeze_start|freeze_duration):[0-9.]+" | paste -sd' ' - || true
 echo "== mixcheck (music + SFX against the voice, measured in the rendered file)"
 python -X utf8 "$HERE/mixcheck.py" "$in" "$voice" "$start"
+echo "== joins with the neighbouring parts (JUMP = the same scene moved or resized)"
+python -X utf8 "$HERE/join-check.py" "$in"
 } > "$out" 2>&1
 # enough rows for the WHOLE file (a fixed 6x6 tile kept only the first 36 frames = 108 s; fixed 2026-11-25)
 dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$in")
@@ -48,8 +51,10 @@ aud=$(grep -c 'codec_type=audio' "$out"); lufs=$(g 'I: -?[0-9.]+' 'I: '); peak=$
 dur=$(g 'duration=[0-9.]+' 'duration='); under=$(grep -oE 'under voice \(median\) -?[0-9.]+' "$out" | grep -oE '\-?[0-9.]+$')
 endt=$(awk -v d="$dur" -v e="$endok" 'BEGIN{print d-e}')
 bad=$(grep -oE "(black_start|freeze_start):[0-9.]+" "$out" | awk -F: -v e="$endt" -v ok="$endok" '{ if (!(ok > 0 && $2 >= e)) c++ } END{print c+0}')
-ok=$(awk -v w="$w" -v h="$h" -v f="$fr" -v want="$want" -v a="$aud" -v l="$lufs" -v t="$lufs_t" -v p="$peak" -v b="$bad" -v u="$under" -v mu="$minunder" -v sz="$size" \
-  'BEGIN{print (w "x" h == sz && f==want && a>=1 && l>=t-1.5 && l<=t+1.5 && p<-1.0 && b==0 && u>=mu) ? "PASS" : "FAIL"}')
-line="$(date +%H:%M) QC $label: $ok — ${w}x${h}, ${fr}/${want} frames, ${dur}s, ${lufs} LUFS, peak ${peak} dBTP, black/freeze outside the end: ${bad}, music+SFX ${under} dB under voice"
+jumps=$(grep -cE '^join [0-9]+\|[0-9]+: JUMP' "$out")
+grep -qE '^join( [0-9]+\|[0-9]+)?: ' "$out" && ! grep -q '^join-check: no frame' "$out" || jumps="unchecked"  # a crashed check must not pass
+ok=$(awk -v j="$jumps" -v w="$w" -v h="$h" -v f="$fr" -v want="$want" -v a="$aud" -v l="$lufs" -v t="$lufs_t" -v p="$peak" -v b="$bad" -v u="$under" -v mu="$minunder" -v sz="$size" \
+  'BEGIN{print (w "x" h == sz && f==want && a>=1 && l>=t-1.5 && l<=t+1.5 && p<-1.0 && b==0 && u>=mu && j=="0") ? "PASS" : "FAIL"}')
+line="$(date +%H:%M) QC $label: $ok — ${w}x${h}, ${fr}/${want} frames, ${dur}s, ${lufs} LUFS, peak ${peak} dBTP, black/freeze outside the end: ${bad}, music+SFX ${under} dB under voice, join jumps: ${jumps}"
 echo "$line" >> "$out"; echo "$line"
 [ "$ok" = PASS ] || exit 2

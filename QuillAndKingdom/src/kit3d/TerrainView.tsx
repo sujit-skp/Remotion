@@ -443,7 +443,7 @@ export const TerrainView: React.FC<{ s: TerrainSpec; c: TCtx; regions: Record<st
               transform: `scale(${sc})`,
             }}
           >
-            <div style={{ fontFamily: CINZEL, fontWeight: 900, fontSize: 46, color: CRIMSON, lineHeight: 1.05 }}>{L.title}</div>
+            <div style={{ fontFamily: CINZEL, fontWeight: 900, fontSize: Math.min(46, (46 * 11.8) / Math.max(...L.title.split(" ").map((w) => w.length))), color: CRIMSON, lineHeight: 1.05 }}>{L.title}</div>
             {L.sub && <div style={{ fontFamily: INTER, fontWeight: 800, fontSize: 26, color: INK, marginTop: 8, lineHeight: 1.2 }}>{L.sub}</div>}
           </div>,
         );

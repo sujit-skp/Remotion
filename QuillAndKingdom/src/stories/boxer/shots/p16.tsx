@@ -7,7 +7,7 @@ import { P } from "../../../branding/art";
 import { TITLE } from "../../../kit/ui";
 import { PL } from "../kit";
 import {
-  Desk, Edict, Fig, Ingot, IngotPile, Interior, Narrator, Paving, Photo, Sky, Stage, Tag, Vault,
+  Desk, Fig, Ingot, IngotPile, Interior, Narrator, Paving, Photo, Sky, Stage, Tag, Vault,
   INK, lerp, look, osc, popIn, ramp, wf,
 } from "../draw";
 
@@ -18,7 +18,7 @@ const perPerson = (c: Ctx) => {
     <Stage c={c} z0={1} z1={1.04} focus={[960, 600]} over={<>
       <Tag x={480} y={150} text="450,000,000 TAELS" o={ramp(c.abs, c.from + 0.3)} size={32} />
       <Tag x={1440} y={150} text="≈ 450,000,000 PEOPLE" o={ramp(c.abs, wf(341, "population") - 0.3)} size={32} dark={false} />
-      <Tag x={960} y={1035} text="ABOUT ONE TAEL FOR EVERY MAN, WOMAN AND CHILD" o={k} size={28} />
+      <Tag x={960} y={250} text="ABOUT ONE TAEL FOR EVERY MAN, WOMAN AND CHILD" o={k} size={28} />
       <Narrator c={c} mood="surprised" />
     </>}>
       <Sky id="cxDay" />
@@ -26,8 +26,8 @@ const perPerson = (c: Ctx) => {
       <IngotPile x={480} y={860} s={1} rows={5} />
       {(["farmer", "farmWife", "boatman", "convertW", "convert"] as const).map((kk, i) => (
         <g key={i}>
-          <Fig x={1080 + i * 130} y={1000 + (i % 2) * 18} scale={i === 4 ? 0.34 : 0.44} {...look(kk)} coat={i === 4 ? "#5a8ac8" : undefined} holdR="none" rightArm={lerp(20, 80, k)} mood="worried" />
-          {k > 0 && <Ingot x={1080 + i * 130 + 36} y={(i === 4 ? 920 : 880) + (i % 2) * 18 - 40 * k} s={0.35 * k} />}
+          <Fig x={1080 + i * 130} y={1000 + (i % 2) * 18} scale={i === 4 ? 0.34 : 0.44} {...look(kk)} {...(i === 4 ? { coat: "#5a8ac8" } : {})} holdR="none" rightArm={lerp(20, 80, k)} mood="worried" />
+          {k > 0 && <Ingot x={1080 + i * 130 + 36} y={(i === 4 ? 985 : 965) + (i % 2) * 18 - 25 * k} s={0.35 * k} />}
         </g>
       ))}
     </Stage>
@@ -40,9 +40,9 @@ const emptyVault = (c: Ctx) => {
   return (
     <Stage c={c} z0={1} z1={1.05} focus={[960, 600]} over={<>
       <Tag x={960} y={150} text="NOT SITTING IN A VAULT" o={ramp(c.abs, c.from + 0.3)} size={32} />
-      <Tag x={960} y={1035} text="SEVERAL TIMES THE GOVERNMENT'S YEARLY REVENUE" o={ramp(c.abs, wf(344, "several") - 0.3)} size={28} />
+      <Tag x={960} y={240} text="SEVERAL TIMES THE GOVERNMENT'S YEARLY REVENUE" o={ramp(c.abs, wf(344, "several") - 0.3)} size={28} />
     </>}>
-      <Vault blown={0} dark={0.25} />
+      <Vault blown={0.9} dark={0.25} />
       <Fig x={760} y={1010} scale={0.56} {...look("liHongzhang")} holdR="none" rightArm={osc(s, 1.2, 60, 100)} leftArm={osc(s, 1.6, 60, 100)} mood="worried" />
       <Fig x={1180} y={1010} scale={0.52} {...look("moderate")} facing={-1} holdR="none" rightArm={osc(s, 2, 140, 160)} mood="surprised" />
     </Stage>
@@ -79,7 +79,7 @@ const overClaim = (c: Ctx) => {
       <Tag x={960} y={1035} text="ROUGHLY $11 MILLION MORE THAN NEEDED" o={ramp(c.abs, wf(356, "eleven") - 0.3)} size={30} />
     </>}>
       <Interior lamp />
-      <g transform="translate(960 760)" stroke={INK} strokeWidth={6}>
+      <g transform="translate(960 940)" stroke={INK} strokeWidth={6}>
         <line x1={0} y1={0} x2={0} y2={-360} strokeWidth={12} />
         <g transform={`rotate(${-12 * tilt} 0 -340)`}>
           <line x1={-340} y1={-340} x2={340} y2={-340} strokeWidth={10} />
@@ -87,8 +87,8 @@ const overClaim = (c: Ctx) => {
           <line x1={-340} y1={-340} x2={-400} y2={-200} strokeWidth={3} /><line x1={-340} y1={-340} x2={-280} y2={-200} strokeWidth={3} />
           <path d="M 260 -200 L 420 -200 L 380 -150 L 300 -150 Z" fill="#c9a23a" />
           <line x1={340} y1={-340} x2={280} y2={-200} strokeWidth={3} /><line x1={340} y1={-340} x2={400} y2={-200} strokeWidth={3} />
-          <text x={-340} y={-230} textAnchor="middle" fontFamily={TITLE} fontWeight={900} fontSize={34} fill={INK} stroke="none">$24M CLAIM</text>
-          <text x={340} y={-230} textAnchor="middle" fontFamily={TITLE} fontWeight={900} fontSize={28} fill={INK} stroke="none">REAL COSTS</text>
+          <text x={-340} y={-105} textAnchor="middle" fontFamily={TITLE} fontWeight={900} fontSize={34} fill={P.cream} stroke="none">$24M CLAIM</text>
+          <text x={340} y={-105} textAnchor="middle" fontFamily={TITLE} fontWeight={900} fontSize={34} fill={P.cream} stroke="none">REAL COSTS</text>
         </g>
         <rect x={-120} y={-10} width={240} height={30} fill="#7a4a22" />
       </g>
@@ -105,12 +105,12 @@ const liangCheng = (c: Ctx) => {
     <Stage c={c} z0={1} z1={1.05} focus={[960, 620]} over={<>
       <Tag x={960} y={150} text="LIANG CHENG · CHINESE MINISTER IN WASHINGTON" o={ramp(c.abs, wf(358, "Liang") - 0.3)} size={28} />
       <Tag x={1380} y={1035} text={root ? "ELIHU ROOT" : "SECRETARY OF STATE JOHN HAY"} o={ramp(c.abs, wf(358, "Hay") - 0.3)} size={24} dark={false} />
-      <Tag x={520} y={1035} text="'RETURN THE EXCESS'" o={ramp(c.abs, wf(358, "excess") - 0.3)} size={26} />
+      <Tag x={620} y={250} text="'RETURN THE EXCESS'" o={ramp(c.abs, wf(358, "excess") - 0.3)} size={26} />
     </>}>
       <Interior lamp={false} />
-      <Desk x={1380} y={800} w={460} />
+      <Fig x={1380} y={835} scale={0.5} {...look("roosevelt")} glasses={false} beard={root ? "moustache" : "full"} hairColor={root ? "#9a948a" : "#cfc8bc"} beardColor={root ? "#9a948a" : "#cfc8bc"} facing={-1} holdR="none" rightArm={osc(s, 2, 30, 60)} mood="calm" />
+      <Desk x={1380} y={960} w={460} />
       <Fig x={620} y={1010} scale={0.56} {...look("liangCheng")} holdR="papers" rightArm={osc(s, 1, 70, 110)} lean={4} />
-      <Fig x={1380} y={760} scale={0.5} {...look("roosevelt")} glasses={false} beard={root ? "moustache" : "full"} hairColor={root ? "#9a948a" : "#cfc8bc"} beardColor={root ? "#9a948a" : "#cfc8bc"} facing={-1} holdR="none" rightArm={osc(s, 2, 30, 60)} mood="calm" />
     </Stage>
   );
 };
@@ -121,12 +121,15 @@ const jamesMemo = (c: Ctx) => {
   return (
     <Stage c={c} z0={1} z1={1.05} focus={[960, 620]} over={<>
       <Tag x={960} y={150} text="EDMUND JAMES · PRESIDENT, UNIVERSITY OF ILLINOIS" o={ramp(c.abs, wf(359, "Edmund") - 0.3)} size={26} />
-      <Tag x={960} y={1035} text="NOT CHARITY ALONE — INFLUENCE" o={ramp(c.abs, wf(361, "influence") - 0.3)} size={30} />
+      <Tag x={960} y={240} text="NOT CHARITY ALONE — INFLUENCE" o={ramp(c.abs, wf(361, "influence") - 0.3)} size={30} />
     </>}>
       <Interior lamp />
-      <Desk x={560} y={800} w={420} />
-      <Edict x={560} y={730} w={200} h={100} lines={3} title="MEMO" />
-      <Fig x={560} y={760} scale={0.5} {...look("james")} holdR="brush" rightArm={osc(s, 0.6, 70, 95)} />
+      <Fig x={560} y={835} scale={0.5} {...look("james")} holdR="brush" rightArm={osc(s, 0.6, 70, 95)} />
+      <Desk x={560} y={960} w={420} />
+      <g transform="translate(650 802)" stroke={INK} strokeWidth={4}>
+        <path d="M -70 0 L -50 -34 L 70 -34 L 90 0 Z" fill="#f7ecc8" />
+        {[0, 1].map((i) => <line key={i} x1={-46 - i * 7} y1={-24 + i * 11} x2={62 + i * 7} y2={-24 + i * 11} stroke="#a99a6a" strokeWidth={3} />)}
+      </g>
       <Fig x={lerp(1900, 1420, Math.min(1, s / 3))} y={1010} scale={0.56} {...look("roosevelt")} facing={-1} walk={s < 3 ? s * 5 : undefined} holdR="papers" rightArm={60} mood="smug" />
     </Stage>
   );
@@ -165,7 +168,7 @@ export const p16: Shot[] = [
   { b: 357, kind: "close", note: "Host: enter two lobbyists from opposite sides of the Pacific", heading: "ENTER TWO LOBBYISTS", mood: "smug" },
   { b: 358, kind: "draw", note: "Washington: Liang Cheng presses his case with papers at a desk — first John Hay, then Elihu Root; 'RETURN THE EXCESS'", draw: liangCheng },
   { b: 359, kind: "draw", note: "Edmund James writes a memo at his desk; Theodore Roosevelt walks in holding papers; EDMUND JAMES · PRESIDENT, UNIVERSITY OF ILLINOIS; NOT CHARITY ALONE — INFLUENCE", draw: jamesMemo },
-  { b: 362, kind: "card", note: "Host card: James's memorandum, as he wrote it", title: "EDMUND JAMES TO ROOSEVELT", host: "r", mood: "smug", body: { quote: "The nation which succeeds in educating the young Chinese of the present generation will be the nation which … will reap the largest possible returns in moral, intellectual, and commercial influence.", who: "Edmund J. James, memorandum to President Roosevelt" } },
+  { b: 362, kind: "card", note: "Host card: James's memorandum, as he wrote it", title: "JAMES'S MEMO TO ROOSEVELT", host: "r", mood: "smug", body: { quote: "The nation which succeeds in educating the young Chinese of the present generation will be the nation which … will reap the largest possible returns in moral, intellectual, and commercial influence." } },
 ];
 
 void popIn; void React;

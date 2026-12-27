@@ -126,6 +126,7 @@ export const PersiaFilm: React.FC = () => (
 );
 
 // ---------------------------------------------------------------- stills check (dense QA): one frame per check time
+import { LayoutGuard } from "../../kit/LayoutGuard";
 import { Freeze, getInputProps, useCurrentFrame } from "remotion";
 const CHECK = (getInputProps() as { from?: number; to?: number; step?: number });
 export const checkTimes = (from = CHECK.from ?? 0, to = CHECK.to ?? 150, step = CHECK.step ?? 2) => {
@@ -142,7 +143,9 @@ export const PersiaCheck: React.FC = () => {
   const at = ts[Math.min(f, ts.length - 1)];
   return (
     <Freeze frame={at}>
-      <ShotTrack plan={PLAN} kit={kit} chapters={CHAPTERS} />
+      <LayoutGuard>
+        <ShotTrack plan={PLAN} kit={kit} chapters={CHAPTERS} />
+      </LayoutGuard>
       <div style={{ position: "absolute", right: 10, bottom: 6, background: "rgba(0,0,0,0.7)", color: "#ff0", fontSize: 34, fontFamily: "monospace", padding: "2px 10px" }}>
         {`${Math.floor(at / FPS / 60)}:${String(Math.floor((at / FPS) % 60)).padStart(2, "0")}.${String(Math.round(((at / FPS) % 1) * 10))}`}
       </div>

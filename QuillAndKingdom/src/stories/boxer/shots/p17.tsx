@@ -42,7 +42,7 @@ const sailing = (c: Ctx) => {
         const k = popIn(c.abs, wf(368, "forty") - 0.2);
         return k > 0 ? (
           <g transform={`translate(1520 330) scale(${k})`}>
-            <rect x={-230} y={-90} width={460} height={190} rx={16} fill={P.cream} stroke={INK} strokeWidth={5} />
+            <rect x={-285} y={-90} width={570} height={190} rx={16} fill={P.cream} stroke={INK} strokeWidth={5} />
             <text x={0} y={-8} textAnchor="middle" fontFamily={TITLE} fontWeight={900} fontSize={60} fill={P.crimson}>{y10 ? "1910 · 70" : "1909 · 47"}</text>
             <text x={0} y={52} textAnchor="middle" fontFamily={TITLE} fontWeight={900} fontSize={24} fill={INK}>{y10 ? "MORE STUDENTS FOLLOW" : "CHOSEN BY NATIONAL EXAMINATION"}</text>
           </g>
@@ -53,7 +53,7 @@ const sailing = (c: Ctx) => {
       <rect x={-60} y={700} width={2040} height={420} fill="#5f9ac8" stroke={INK} strokeWidth={5} />
       {[0, 1, 2].map((i) => <path key={i} d={`M ${((s * 80 + i * 700) % 2200) - 200} ${780 + i * 90} q 50 -18 100 0 t 100 0`} fill="none" stroke="#cfe6f6" strokeWidth={5} />)}
       <Steamship x={lerp(700, 980, c.t)} y={760} s={0.9} sec={s} flag="us" />
-      {[0, 1, 2, 3].map((i) => <Fig key={i} x={lerp(700, 980, c.t) - 180 + i * 110} y={590} scale={0.3} {...look(i % 2 ? "student2" : "student")} holdR="none" rightArm={osc(s, 0.8, 100, 160, i)} mood="happy" />)}
+      {[0, 1, 2, 3].map((i) => <Fig key={i} x={lerp(700, 980, c.t) - 180 + i * 110} y={606} scale={0.3} {...look(i % 2 ? "student2" : "student")} holdR="none" rightArm={osc(s, 0.8, 100, 160, i)} mood="happy" />)}
     </Stage>
   );
 };
@@ -87,10 +87,10 @@ const names = (c: Ctx) => {
       {NAMES.map(([w, n, role], i) => {
         const k = ramp(c.abs, wf(371, w) - 0.3, 0.6);
         return (
-          <g key={w} opacity={k}>
-            <Fig x={620 + i * 680} y={980} scale={0.6} {...look(i ? "student2" : "student")} holdR={i ? "book" : "brush"} rightArm={osc(s, 1.2, 50, 90, i)} mood="happy" />
-            <Tag x={620 + i * 680} y={1040} text={n} size={28} dark={false} />
-            <Tag x={620 + i * 680} y={300} text={role} size={22} />
+          <g key={w}>
+            <Fig x={620 + i * 680} y={945} scale={0.6} {...look(i ? "student2" : "student")} holdR={i ? "book" : "brush"} rightArm={osc(s, 1.2, 50, 90, i)} mood="happy" />
+            <Tag x={620 + i * 680} y={1008} text={n} o={k} size={28} dark={false} />
+            <Tag x={620 + i * 680} y={300} text={role} o={k} size={22} />
           </g>
         );
       })}
@@ -110,7 +110,7 @@ const qinghuaYuan = (c: Ctx) => {
   return (
     <Stage c={c} z0={1} z1={1.05} focus={[960, 600]} over={<>
       <Tag x={960} y={70} text="QINGHUA YUAN · SPRING 1911" o={ramp(c.abs, wf(372, "Qinghua") - 0.3)} size={32} />
-      <Tag x={960} y={1040} text="CONFISCATED AFTER THE WAR — PRINCE DUAN REPORTEDLY MET THE BOXERS HERE" o={ramp(c.abs, wf(372, "confiscated") - 0.3)} size={22} />
+      <Tag x={960} y={160} text="CONFISCATED AFTER THE WAR — PRINCE DUAN REPORTEDLY MET THE BOXERS HERE" o={ramp(c.abs, wf(372, "confiscated") - 0.3)} size={22} />
     </>}>
       <Sky id="cxDay" />
       <rect x={-60} y={820} width={2040} height={300} fill="#8ac06a" stroke={INK} strokeWidth={5} />
@@ -127,7 +127,7 @@ const callback1900 = (c: Ctx) => {
   return (
     <Stage c={c} z0={1} z1={1.05} focus={[960, 620]} over={<Tag x={960} y={150} text="1900 · 'FOREIGN THINGS HAD ANGERED THE SKY'" o={ramp(c.abs, c.from + 0.3)} size={28} />}>
       <Sky id="cxDusk" />
-      <circle cx={1500} cy={240} r={90} fill="#fff2c0" />
+      <circle cx={1680} cy={330} r={90} fill="#fff2c0" />
       <Cracks y={860} />
       <Track y={900} torn={ramp(c.abs, c.from + 0.8, 2)} />
       <Fig x={620} y={1010} scale={0.54} {...look("boxerYoung")} holdR="pickaxe" rightArm={osc(s, 0.8, 100, 160)} lean={6} />
@@ -145,10 +145,10 @@ const eightArmies = (c: Ctx) => {
       <Paving y={880} />
       {["jp", "ru", "uk", "fr", "us", "de", "it", "at"].map((k, i) => (
         <g key={k}>
-          <Flag x={lerp(-200 + i * 140, 360 + i * 180, Math.min(1, s / 4))} y={960} k={k} s={0.5} sec={s + i} />
+          <Flag x={lerp(-400 + i * 140, 230 + i * 150, Math.min(1, s / 4))} y={960} k={k} s={0.5} sec={s + i} />
         </g>
       ))}
-      <IngotPile x={1660} y={880} s={0.8} rows={4} />
+      <IngotPile x={1630} y={880} s={0.72} rows={4} />
     </Stage>
   );
 };
@@ -160,12 +160,12 @@ const labs = (c: Ctx) => {
   return (
     <Stage c={c} z0={1} z1={1.05} focus={[960, 620]} over={<>
       <Tag x={960} y={150} text="LABORATORIES · ENGINEERS · CLASSROOMS" o={k} size={30} />
-      <Tag x={960} y={1035} text="A CONFISCATED GARDEN BECAME TSINGHUA UNIVERSITY" o={ramp(c.abs, wf(378, "Tsinghua") - 0.3)} size={28} />
+      <Tag x={960} y={240} text="A CONFISCATED GARDEN BECAME TSINGHUA UNIVERSITY" o={ramp(c.abs, wf(378, "Tsinghua") - 0.3)} size={28} />
     </>}>
       <Sky id="cxDay" />
       <rect x={-60} y={820} width={2040} height={300} fill="#8ac06a" stroke={INK} strokeWidth={5} />
       <IngotPile x={lerp(400, 300, k)} y={860} s={lerp(0.8, 0.4, k)} rows={3} />
-      <path d={`M 480 700 L ${lerp(480, 820, k)} 700`} stroke={P.gold} strokeWidth={10} strokeDasharray="20 12" />
+      <path d="M 390 800 Q 640 560 925 690" opacity={k} fill="none" stroke={P.gold} strokeWidth={10} strokeDasharray="20 12" />
       <g opacity={k}>
         <TsinghuaGate x={1240} y={840} s={0.8} />
       </g>

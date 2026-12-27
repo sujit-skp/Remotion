@@ -48,18 +48,18 @@ const auction = (c: Ctx) => {
   return (
     <Stage c={c} z0={1} z1={1.05} focus={[960, 620]} over={<>
       <Tag x={960} y={150} text="LOOTING AS A REGULATED BUSINESS" o={ramp(c.abs, wf(316, "regulated") - 0.3)} size={28} />
-      <Tag x={960} y={1035} text="PRIZE COMMITTEE → AUCTION → PROCEEDS SHARED OUT" o={ramp(c.abs, wf(316, "auction") - 0.3)} size={26} />
+      <Tag x={960} y={240} text="PRIZE COMMITTEE → AUCTION → PROCEEDS SHARED OUT" o={ramp(c.abs, wf(316, "auction") - 0.3)} size={26} />
     </>}>
       <Interior lamp />
-      <Desk x={960} y={760} w={420} />
-      <g stroke={INK} strokeWidth={4}>
-        <path d="M 860 700 q 20 -80 40 0 Z" fill="#5a8ac8" />
-        <rect x={960} y={660} width={60} height={40} fill="#c0392b" />
-        <ellipse cx={1080} cy={690} rx={36} ry={14} fill="#c8c8d0" />
+      <Fig x={960} y={810} scale={0.48} {...look("macdonald")} coat="#5a4a3a" holdR="hammer" rightArm={bang ? 150 : 110} mood="smug" />
+      <Desk x={960} y={930} w={420} />
+      <g stroke={INK} strokeWidth={4} transform="translate(0 68)">
+        <path d="M 800 700 q 20 -80 40 0 Z" fill="#5a8ac8" />
+        <rect x={1030} y={660} width={60} height={40} fill="#c0392b" />
+        <ellipse cx={1125} cy={690} rx={36} ry={14} fill="#c8c8d0" />
       </g>
-      <Fig x={960} y={720} scale={0.48} {...look("macdonald")} coat="#5a4a3a" holdR="hammer" rightArm={bang ? 150 : 110} mood="smug" />
       {(["brSailor", "gaselee", "diplomat", "lady"] as const).map((k, i) => (
-        <Fig key={k} x={360 + i * 400} y={1010} scale={0.48} {...look(k)} facing={i < 2 ? 1 : -1} holdR="none" rightArm={(s + i * 0.6) % 2.4 < 0.6 ? 150 : 30} mood="happy" />
+        <Fig key={k} x={[260, 520, 1400, 1660][i]} y={1010} scale={0.48} {...look(k)} facing={i < 2 ? 1 : -1} holdR="none" rightArm={(s + i * 0.6) % 2.4 < 0.6 ? 150 : 30} mood="happy" />
       ))}
     </Stage>
   );
@@ -77,12 +77,13 @@ const observatory = (c: Ctx) => {
   return (
     <Stage c={c} z0={1} z1={1.05} focus={[960, 620]} over={<>
       <Chip text="THE OLD BEIJING OBSERVATORY" o={ramp(c.abs, c.from + 0.3)} />
-      <Tag x={960} y={150} text="BRONZE INSTRUMENTS · SOME MORE THAN TWO CENTURIES OLD" o={ramp(c.abs, wf(318, "centuries") - 0.3)} size={24} />
-      <Tag x={960} y={1035} text="THE GERMANS SHIPPED THEIRS TO POTSDAM" o={ramp(c.abs, wf(319, "Potsdam") - 0.3)} size={28} />
+      <Tag x={960} y={180} text="BRONZE INSTRUMENTS · SOME MORE THAN TWO CENTURIES OLD" o={ramp(c.abs, wf(318, "centuries") - 0.3)} size={24} />
+      <Tag x={960} y={270} text="THE GERMANS SHIPPED THEIRS TO POTSDAM" o={ramp(c.abs, wf(319, "Potsdam") - 0.3)} size={28} />
     </>}>
       <Sky id="cxDay" />
       <rect x={-60} y={700} width={2040} height={420} fill="#8e8a84" stroke={INK} strokeWidth={5} />
-      <g transform={`translate(${lerp(760, 1360, carry)} 700)`} stroke="#5a3a14" strokeWidth={10} fill="none">
+      <g transform={`translate(${lerp(760, 1360, carry)} 868)`} stroke="#5a3a14" strokeWidth={10} fill="none">
+        <line x1={-158} y1={0} x2={158} y2={0} stroke="#6a4a22" strokeWidth={16} />
         <circle cx={0} cy={-170} r={130} stroke="#b8862a" />
         <ellipse cx={0} cy={-170} rx={130} ry={44} stroke="#b8862a" />
         <ellipse cx={0} cy={-170} rx={44} ry={130} stroke="#b8862a" />
@@ -100,14 +101,14 @@ const waldersee = (c: Ctx) => {
   return (
     <Stage c={c} z0={1} z1={1.05} focus={[860, 620]} over={<>
       <Tag x={860} y={150} text="FIELD MARSHAL ALFRED VON WALDERSEE · ALLIED COMMANDER" o={ramp(c.abs, wf(320, "Waldersee") - 0.3)} size={24} />
-      <Tag x={860} y={1035} text="ARRIVED AFTER THE FIGHTING WAS OVER" o={ramp(c.abs, wf(320, "after") - 0.3)} size={28} />
+      <Tag x={860} y={240} text="ARRIVED AFTER THE FIGHTING WAS OVER" o={ramp(c.abs, wf(320, "after") - 0.3)} size={28} />
       <Narrator c={c} mood="smug" />
     </>}>
       <Sky id="cxDay" />
       <Paving y={880} />
       <Flag x={1240} y={880} k="de" s={0.7} sec={s} />
       <Fig x={lerp(-100, 760, Math.min(1, s / 3.5))} y={1010} scale={0.58} {...look("waldersee")} walk={s < 3.5 ? s * 5 : undefined} holdR="papers" rightArm={s < 3.5 ? 30 : osc(s, 1.6, 60, 90)} mood="smug" />
-      <Fig x={420} y={1010} scale={0.46} {...look("deSoldier")} holdR="rifle" rightArm={12} />
+      <Fig x={1020} y={1010} scale={0.46} {...look("deSoldier")} facing={-1} holdR="rifle" rightArm={12} />
     </Stage>
   );
 };
@@ -119,7 +120,6 @@ const punitive = (c: Ctx) => {
   return (
     <Stage c={c} z0={1} z1={1.05} focus={[960, 620]} over={<>
       <Tag x={960} y={150} text="DOZENS OF PUNITIVE EXPEDITIONS INTO ZHILI" o={ramp(c.abs, wf(322, "punitive") - 0.3)} size={28} />
-      <Tag x={960} y={1035} text="VILLAGES FINED AND BURNED · MANY PEOPLE EXECUTED" o={ramp(c.abs, wf(323, "fined") - 0.3)} size={26} />
     </>}>
       <Sky id="cxSmoke" />
       {[1100, 1480].map((x, i) => (
@@ -143,8 +143,8 @@ const theBill = (c: Ctx) => {
   return (
     <Stage c={c} z0={1} z1={1.06} focus={[960, 620]} over={<Tag x={960} y={150} text="THE DIPLOMATS OF ELEVEN NATIONS DRAW UP THE BILL" o={ramp(c.abs, c.from + 0.3)} size={28} />}>
       <Interior lamp={false} />
-      <Desk x={960} y={820} w={760} />
-      <Ledger x={960} y={680} s={0.7} k={Math.min(1, c.t * 1.4)} rows={["Russia", "…", "Germany", "…", "France", "…", "Britain", "…"]} />
+      <Desk x={960} y={980} w={760} />
+      <Ledger x={960} y={712} s={0.7} k={Math.min(1, c.t * 1.4)} rows={["Russia", "…", "Germany", "…", "France", "…", "Britain", "…"]} />
       <Fig x={500} y={1010} scale={0.5} {...look("diplomat")} holdR="brush" rightArm={osc(s, 0.6, 70, 100)} mood="smug" />
       <Fig x={1420} y={1010} scale={0.5} {...look("macdonald")} facing={-1} holdR="papers" rightArm={osc(s, 1.2, 50, 80)} mood="smug" />
     </Stage>
@@ -157,12 +157,12 @@ const signing = (c: Ctx) => {
   return (
     <Stage c={c} z0={1} z1={1.04} focus={[1240, 560]} over={<Tag x={1240} y={90} text="7 SEPTEMBER 1901 · THE BOXER PROTOCOL" o={ramp(c.abs, c.from + 0.4)} size={30} />}>
       <Interior lamp />
-      <Desk x={1240} y={780} w={620} />
-      <g transform="translate(1240 700)" stroke={INK} strokeWidth={4}>
-        <rect x={-150} y={-60} width={300} height={80} fill="#f7ecc8" />
-        {[0, 1, 2].map((i) => <line key={i} x1={-130} y1={-40 + i * 20} x2={130} y2={-40 + i * 20} stroke="#c9b98a" strokeWidth={3} />)}
+      <Fig x={1240} y={825} scale={0.5} {...look("liHongzhang")} holdR="brush" rightArm={osc(s, 0.7, 70, 95)} mood="stern" />
+      <Desk x={1240} y={950} w={620} />
+      <g transform="translate(1330 792)" stroke={INK} strokeWidth={4}>
+        <path d="M -130 0 L -100 -34 L 120 -34 L 150 0 Z" fill="#f7ecc8" />
+        {[0, 1].map((i) => <line key={i} x1={-96 - i * 8} y1={-24 + i * 11} x2={112 + i * 10} y2={-24 + i * 11} stroke="#a99a6a" strokeWidth={3} />)}
       </g>
-      <Fig x={1240} y={740} scale={0.5} {...look("liHongzhang")} holdR="brush" rightArm={osc(s, 0.7, 70, 95)} mood="stern" />
       <Fig x={1680} y={1010} scale={0.48} {...look("diplomat")} facing={-1} holdR="papers" rightArm={40} />
     </Stage>
   );
@@ -188,7 +188,9 @@ const sacredGate = (c: Ctx) => (
   <Photo c={c} img="american_troops.jpg" cap="US 9TH INFANTRY AT THE SACRED GATE, FORBIDDEN CITY" sub="the capital occupied by foreign flags · Underwood & Underwood · Commons, public domain" w={760} h={760} x={760} focus={[0.5, 0.5]} mood="grumpy" />
 );
 const templePhoto = (c: Ctx) => (
-  <Photo c={c} img="temple_ruin.jpg" cap="PEKING · A DESTROYED TEMPLE" sub="Bundesarchiv Bild 137-000625 · CC BY-SA 3.0 de" w={900} h={720} x={760} focus={[0.5, 0.5]} mood="grumpy" />
+  <Photo c={c} img="temple_ruin.jpg" cap="PEKING · A DESTROYED TEMPLE" sub="Bundesarchiv Bild 137-000625 · CC BY-SA 3.0 de" w={900} h={720} x={760} focus={[0.5, 0.5]} mood="grumpy">
+    <Tag x={760} y={1010} text="VILLAGES FINED AND BURNED · MANY PEOPLE EXECUTED" o={ramp(c.abs, wf(323, "fined") - 0.3)} size={26} />
+  </Photo>
 );
 
 // ---------------------------------------------------------------- the shot list (Part 15)
@@ -207,8 +209,8 @@ export const p15: Shot[] = [
     note: "3D map: Russia pours 100,000+ troops into Manchuria (red routes from the north); Blagoveshchensk pin on the Amur — thousands of Chinese residents drowned; host",
     map: "cn-asia",
     cam: [
-      { at: 0, lon: 124.0, lat: 45.0, dist: 3400, pitch: 58 },
-      { at: 1, lon: 125.5, lat: 47.5, dist: 3000, pitch: 56 },
+      { at: 0, lon: 120.5, lat: 44.5, dist: 3000, pitch: 54 },
+      { at: 1, lon: 121.5, lat: 45.5, dist: 2800, pitch: 52 },
     ],
     host: "r",
     mood: "grumpy",
@@ -218,7 +220,7 @@ export const p15: Shot[] = [
       { route: [[131.0, 46.5], [127.6, 45.75]], color: P.crimson, dur: 1.5, w: 10, t: wf(324, "hundred") },
       { route: [PL.blagoveshchensk, [126.6, 47.2], [125.3, 43.9]], color: P.crimson, dur: 2, w: 10, t: wf(324, "troops") },
       { pin: PL.blagoveshchensk, title: "BLAGOVESHCHENSK", sub: "THOUSANDS OF CHINESE RESIDENTS DROWNED IN THE AMUR", t: wf(325, "Blagoveshchensk"), box: [118.5, 52.0] },
-      { label: [128.0, 40.0], text: "→ RUSSO-JAPANESE WAR, 1904", size: 36, t: wf(326, "Russo") },
+      { label: [120.0, 42.0], text: "NEXT: RUSSO-JAPANESE WAR, 1904", size: 36, t: wf(326, "Russo") },
     ],
   },
   { b: 327, kind: "draw", note: "Archive: J. S. Pughe's Puck cartoon 'A troublesome egg to hatch' (LoC, PD), framed; BY THE END OF 1900, THE BOXER MOVEMENT WAS DEAD; host", draw: eggPhoto, sfx: [[0.02, "archive"]] },
@@ -227,7 +229,7 @@ export const p15: Shot[] = [
   { b: 332, kind: "draw", note: "Chapter 9 opens: Li Hongzhang signs a document at a desk; a foreign envoy waits; 7 SEPTEMBER 1901 · THE BOXER PROTOCOL (bottom-left kept clear for the chapter label)", draw: signing },
   { b: 332, w: 9, kind: "draw", note: "Archive: Li Hongzhang in 1901 (Commons PD), framed — he would die two months after signing; host", draw: liSigningPhoto, sfx: [[0.02, "archive"]] },
   { b: 333, kind: "draw", note: "Archive: signing the Boxer Protocol, Peking 1901 — the Chinese side (Commons PD), framed; host", draw: protocolPhoto, sfx: [[0.02, "archive"]] },
-  { b: 334, kind: "card", note: "Host card: the Protocol's clauses — the Dagu Forts razed; foreign troops guard the Legation Quarter and the railway to the sea; pro-Boxer officials executed, ordered to kill themselves or banished (Yuxian executed); examinations suspended five years in 45 towns", title: "THE BOXER PROTOCOL", host: "r", mood: "grumpy", body: { list: ["the Dagu Forts razed", "foreign guards in the Legation Quarter and along the railway", "pro-Boxer officials executed or banished — Yuxian among the executed", "exams suspended 5 years in 45 towns"] } },
+  { b: 334, kind: "card", note: "Host card: the Protocol's clauses — the Dagu Forts razed; foreign troops guard the Legation Quarter and the railway to the sea; pro-Boxer officials executed, ordered to kill themselves or banished (Yuxian executed); examinations suspended five years in 45 towns", title: "THE BOXER PROTOCOL", host: "r", mood: "grumpy", body: { list: ["the Dagu Forts razed", "foreign guards at the legations and railway", "pro-Boxer officials executed or banished", "exams suspended 5 years in 45 towns"] } },
 ];
 
 void popIn; void TITLE; void React;

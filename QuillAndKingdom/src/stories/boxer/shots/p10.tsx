@@ -107,7 +107,7 @@ const wallHeld = (c: Ctx) => {
   return (
     <Stage c={c} z0={1} z1={1.05} focus={[960, 560]} over={<Tag x={960} y={1035} text="THAT STRETCH OF WALL WAS NEVER SERIOUSLY THREATENED AGAIN" o={ramp(c.abs, wf(212, "never") - 0.3)} size={24} />}>
       <Sky id="cxDay" />
-      <TartarWall y={760} h={420} />
+      <TartarWall y={900} h={560} />
       <Sandbags x0={700} x1={1260} y={340} rows={2} />
       <Flag x={980} y={300} k="us" s={0.6} sec={s} />
       <Fig x={620} y={340} scale={0.4} {...look("usMarine")} holdR="rifle" rightArm={85} />

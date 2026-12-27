@@ -249,6 +249,7 @@ export const Legation: React.FC<{ x: number; y: number; s?: number; c?: string; 
       <g>
         <line x1={0} y1={-400} x2={0} y2={-540} strokeWidth={6} />
         {flag.map((fc, i) => <rect key={i} x={0} y={-540 + (i * 60) / flag.length} width={100} height={60 / flag.length} fill={fc} strokeWidth={3} />)}
+        {flag.length === 5 && <rect x={0} y={-540} width={44} height={36} fill="#2a3a7a" strokeWidth={3} />}
       </g>
     )}
   </g>
@@ -294,6 +295,12 @@ export const Flag: React.FC<{ x: number; y: number; k: keyof typeof FLAGS | stri
       <g transform={`skewY(${wave * 0.3})`}>
         {c.map((col, i) =>
           vert ? <rect key={i} x={(i * 150) / c.length} y={-300} width={150 / c.length} height={100} fill={col} /> : <rect key={i} x={0} y={-300 + (i * 100) / c.length} width={150} height={100 / c.length} fill={col} />,
+        )}
+        {k === "us" && (
+          <g>
+            <rect x={0} y={-300} width={64} height={57} fill="#2a3a7a" />
+            {[0, 1, 2, 3, 4, 5].map((i) => <circle key={i} cx={12 + (i % 3) * 20} cy={-286 + Math.floor(i / 3) * 28} r={4.5} fill="#fbfaf6" stroke="none" />)}
+          </g>
         )}
         {k === "jp" && <circle cx={75} cy={-250} r={26} fill="#c0392b" />}
         {k === "uk" && <path d="M 0 -300 L 150 -200 M 150 -300 L 0 -200 M 75 -300 L 75 -200 M 0 -250 L 150 -250" stroke="#fbfaf6" strokeWidth={10} />}

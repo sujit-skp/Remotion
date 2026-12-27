@@ -16,7 +16,7 @@ const nie = (c: Ctx) => {
   const s = c.sec;
   const traitor = ramp(c.abs, wf(269, "traitor") - 0.3, 0.5);
   return (
-    <Stage c={c} z0={1} z1={1.05} focus={[960, 640]} over={<>
+    <Stage c={c} z0={1.2} z1={1.27} focus={[930, 990]} over={<>
       <Tag x={760} y={150} text="GENERAL NIE SHICHENG · COMMANDER OF A MODERN ARMY" o={ramp(c.abs, wf(268, "Nie") - 0.3)} size={26} />
       <Tag x={760} y={240} text="HE HAD STOPPED BOXERS WRECKING THE RAILWAYS" o={ramp(c.abs, wf(269, "obeyed") - 0.3)} size={24} />
     </>}>
@@ -37,7 +37,7 @@ const nieFalls = (c: Ctx) => {
   const s = c.sec;
   const gone = ramp(c.abs, wf(271, "killed") - 0.1, 1.2);
   return (
-    <Stage c={c} z0={1} z1={1.05} focus={[860, 620]} over={<>
+    <Stage c={c} z0={1.18} z1={1.24} focus={[760, 990]} over={<>
       <Tag x={860} y={150} text="HE FOUGHT THE ALLIES ANYWAY — HARD AND WELL" o={ramp(c.abs, wf(270, "fought") - 0.3)} size={28} />
       <Tag x={860} y={240} text="9 JULY · KILLED BY ALLIED FIRE OUTSIDE TIANJIN" o={ramp(c.abs, wf(271, "killed") - 0.2)} size={26} />
       <Narrator c={c} mood="grumpy" />
@@ -65,7 +65,7 @@ const southGate = (c: Ctx) => {
   return (
     <Stage c={c} z0={1} z1={1.05} focus={[960, 560]} over={<>
       <Chip text="TIANJIN · 14 JULY 1900" o={ramp(c.abs, c.from + 0.3)} />
-      <Tag x={1100} y={180} text="THE SOUTH GATE BLOWN OPEN — CHAOS AND LOOTING" o={ramp(c.abs, wf(272, "chaos") - 0.3)} size={26} />
+      <Tag x={1100} y={180} text="THE SOUTH GATE BLOWN OPEN — CHAOS AND LOOTING" o={ramp(c.abs, wf(272, "blowing") + 0.3)} size={26} />
     </>}>
       <Sky id="cxSmoke" />
       <Paving y={880} />
@@ -91,15 +91,15 @@ const furnace = (c: Ctx) => {
   return (
     <Stage c={c} z0={1} z1={1.05} focus={[960, 640]} over={<>
       <Tag x={960} y={70} text="A MARCH THROUGH A FURNACE" o={ramp(c.abs, c.from + 0.3)} size={32} />
-      <Tag x={860} y={150} text="SORGHUM TALLER THAN A MAN · SNIPERS · HEATSTROKE" o={ramp(c.abs, wf(276, "sorghum") - 0.3)} size={24} />
-      <g transform="translate(1700 200)" stroke={INK} strokeWidth={5}>
+      <Tag x={960} y={150} text="SORGHUM TALLER THAN A MAN · SNIPERS · HEATSTROKE" o={ramp(c.abs, wf(276, "sorghum") - 0.3)} size={24} />
+      <g transform="translate(1700 50)" stroke={INK} strokeWidth={5}>
         <rect x={-24} y={0} width={48} height={260} rx={24} fill={P.cream} />
         <rect x={-11} y={240 - 220 * k} width={22} height={220 * k + 20} fill={P.crimson} stroke="none" />
         <circle cx={0} cy={290} r={40} fill={P.crimson} />
       </g>
     </>}>
       <Sky id="cxDusk" />
-      <circle cx={420} cy={220} r={100} fill="#fff6c0" />
+      <circle cx={230} cy={240} r={100} fill="#fff6c0" />
       <rect x={-60} y={800} width={2040} height={320} fill="#c9a86a" stroke={INK} strokeWidth={5} />
       {Array.from({ length: 22 }, (_, i) => {
         const x = -40 + i * 92;
@@ -131,14 +131,14 @@ const falseReport = (c: Ctx) => {
         <rect x={-460} y={-330} width={920} height={620} fill="#f2ecd8" />
         <text x={0} y={-240} textAnchor="middle" fontFamily="Georgia, serif" fontWeight={900} fontSize={56} fill={INK} stroke="none">LONDON · JULY 1900</text>
         <line x1={-420} y1={-200} x2={420} y2={-200} strokeWidth={4} />
-        <text x={0} y={-100} textAnchor="middle" fontFamily="Georgia, serif" fontWeight={900} fontSize={66} fill={INK} stroke="none">"THE PEKING MASSACRE"</text>
+        <text x={0} y={-100} textAnchor="middle" fontFamily="Georgia, serif" fontWeight={900} fontSize={56} fill={INK} stroke="none">"THE PEKING MASSACRE"</text>
         <text x={0} y={-30} textAnchor="middle" fontFamily="Georgia, serif" fontStyle="italic" fontSize={34} fill={INK} stroke="none">reports said everyone in the legations was dead</text>
         {Array.from({ length: 6 }, (_, i) => <line key={i} x1={-400} y1={40 + i * 36} x2={i % 2 ? 380 : 300} y2={40 + i * 36} stroke="#8a8478" strokeWidth={8} />)}
       </g>
       {(() => {
         const k = popIn(c.abs, wf(279, "falsely") - 0.1);
         return k > 0 ? (
-          <g transform={`translate(1380 300) rotate(-14) scale(${k})`}>
+          <g transform={`translate(1190 660) rotate(-14) scale(${k})`}>
             <rect x={-190} y={-60} width={380} height={120} rx={10} fill="none" stroke={P.crimson} strokeWidth={10} />
             <text x={0} y={24} textAnchor="middle" fontFamily={TITLE} fontWeight={900} fontSize={66} fill={P.crimson}>FALSE</text>
           </g>
@@ -178,17 +178,17 @@ const race = (c: Ctx) => {
   return (
     <Stage c={c} z0={1} z1={1.04} focus={[960, 600]} over={<>
       <Chip text="BEICANG · YANGCUN · AUGUST 1900" o={ramp(c.abs, c.from + 0.3)} />
-      <Tag x={960} y={150} text="NOBODY WANTED A RIVAL TO REACH BEIJING FIRST" o={ramp(c.abs, wf(283, "Nobody") - 0.3)} size={28} />
+      <Tag x={960} y={180} text="NOBODY WANTED A RIVAL TO REACH BEIJING FIRST" o={ramp(c.abs, wf(283, "Nobody") - 0.3)} size={28} />
     </>}>
       <Sky id="cxDay" />
       <rect x={-60} y={700} width={2040} height={420} fill="#c9b88a" stroke={INK} strokeWidth={5} />
-      <g transform="translate(1720 700)" stroke={INK} strokeWidth={5}>
+      <g transform="translate(1660 700)" stroke={INK} strokeWidth={5}>
         <rect x={-10} y={-260} width={20} height={420} fill="#6a4a2a" />
         <rect x={-150} y={-260} width={300} height={80} rx={10} fill={P.cream} />
         <text x={0} y={-206} textAnchor="middle" fontFamily={TITLE} fontWeight={900} fontSize={38} fill={P.crimson} stroke="none">BEIJING</text>
       </g>
       {runners.map(([k, f], i) => {
-        const x = lerp(120, 1320 + (i % 2) * 60 - i * 40, Math.min(1, s / 7 + i * 0.03));
+        const x = lerp(700 - i * 250, 1430 - i * 250, Math.min(1, s / 9));
         return (
           <g key={k}>
             <Fig x={x} y={820 + i * 70} scale={0.42} {...look(k as "gaselee")} walk={s * 9} holdR="none" rightArm={osc(s, 0.4, 30, 120, i)} leftArm={osc(s, 0.4, 120, 30, i)} lean={10} mood="angry" />
@@ -212,8 +212,8 @@ const dongbian = (c: Ctx) => {
       <rect x={-60} y={-60} width={2040} height={1200} fill="#1f2438" />
       <TartarWall y={780} h={420} />
       <Gate x={1240} y={780} s={0.8} open={0} label="東便門" />
-      {[0, 1, 2].map((i) => ((s * 1.6 + i * 0.33) % 1 < 0.14 ? <circle key={i} cx={1000 + i * 260} cy={330} r={24} fill="#ffe08a" /> : null))}
-      {[0, 1, 2].map((i) => <Fig key={`q${i}`} x={1000 + i * 260} y={360} scale={0.34} {...look("banner")} facing={-1} holdR="rifle" rightArm={85} />)}
+      {[0, 1, 2].map((i) => ((s * 1.6 + i * 0.33) % 1 < 0.14 ? <circle key={i} cx={[620, 800, 1720][i] - 80} cy={305} r={20} fill="#ffe08a" /> : null))}
+      {[0, 1, 2].map((i) => <Fig key={`q${i}`} x={[620, 800, 1720][i]} y={372} scale={0.4} {...look("banner")} facing={-1} holdR="rifle" rightArm={85} />)}
       <rect x={-60} y={780} width={2040} height={340} fill="#3a3a44" stroke={INK} strokeWidth={5} />
       {[0, 1, 2].map((i) => (
         <Fig key={i} x={lerp(-100 + i * 160, 420 + i * 170, Math.min(1, s / 3))} y={940 + (i % 2) * 20} scale={0.5} {...look("ruSailor")} coat="#e8e4d8" walk={!pinned && s < 3 ? s * 6 : undefined} pose={pinned ? "kneel" : undefined} holdR="rifle" rightArm={pinned ? 60 : 12} mood={pinned ? "worried" : "angry"} />
@@ -229,10 +229,10 @@ const sheerWall = (c: Ctx) => {
     <Stage c={c} z0={1} z1={1.05} focus={[960, 600]} over={<>
       <Chip text="14 AUGUST · SOUTHEAST CORNER OF THE CITY" o={ramp(c.abs, c.from + 0.3)} />
       <Tag x={760} y={1035} text="THE US 14TH INFANTRY · A SHEER WALL · NO LADDERS" o={ramp(c.abs, wf(287, "sheer") - 0.3)} size={24} />
-      <Tag x={1400} y={150} text="'A VOLUNTEER?'" o={ramp(c.abs, wf(288, "volunteer") - 0.3)} size={34} dark={false} />
+      <Tag x={440} y={610} text="'A VOLUNTEER?'" o={ramp(c.abs, wf(288, "volunteer") - 0.3)} size={34} dark={false} />
     </>}>
       <Sky id="cxDay" />
-      <TartarWall y={880} h={640} x0={900} />
+      <TartarWall y={880} h={540} x0={900} />
       <Paving y={880} />
       <Fig x={420} y={960} scale={0.52} {...look("usSoldier")} beard="moustache" hat="campaign" holdR="sword" rightArm={osc(s, 1.2, 120, 150)} mood="stern" />
       {[0, 1, 2].map((i) => <Fig key={i} x={600 + i * 120} y={956 + (i % 2) * 14} scale={0.48} {...look("usSoldier")} holdR="rifle" rightArm={12} nod={-8} mood="worried" />)}
@@ -258,13 +258,13 @@ const climb = (c: Ctx) => {
   return (
     <Stage c={c} z0={1} z1={1.05} focus={[1200, 560]} over={<Tag x={760} y={1035} text="THE AMERICANS STILL HAD STREETS TO FIGHT THROUGH" o={ramp(c.abs, wf(291, "streets") - 0.3)} size={24} />}>
       <Sky id="cxDay" />
-      <TartarWall y={880} h={640} x0={900} />
+      <TartarWall y={880} h={540} x0={900} />
       <Paving y={880} />
-      <Fig x={1000} y={lerp(960, 270, up)} scale={0.46} {...look("titus")} holdR="none" leftArm={osc(s, 0.5, 140, 175)} rightArm={osc(s, 0.5, 175, 140)} />
-      <Fig x={940} y={lerp(960, 520, Math.max(0, up - 0.35) / 0.65)} scale={0.44} {...look("usSoldier")} holdR="none" leftArm={osc(s, 0.6, 140, 175)} rightArm={osc(s, 0.6, 175, 140)} />
+      <Fig x={1070} y={lerp(960, 352, up)} scale={0.46} {...look("titus")} holdR="none" leftArm={osc(s, 0.5, 140, 175)} rightArm={osc(s, 0.5, 175, 140)} />
+      <Fig x={970} y={lerp(960, 610, Math.max(0, up - 0.35) / 0.65)} scale={0.44} {...look("usSoldier")} holdR="none" leftArm={osc(s, 0.6, 140, 175)} rightArm={osc(s, 0.6, 175, 140)} />
       {[0, 1].map((i) => <Fig key={i} x={600 + i * 150} y={960} scale={0.48} {...look("usSoldier")} holdR="rifle" rightArm={12} nod={-10} mood="surprised" />)}
       <g opacity={flag}>
-        <Flag x={1160} y={240} k="us" s={0.7} sec={s} />
+        <Flag x={1260} y={345} k="us" s={0.62} sec={s} />
       </g>
     </Stage>
   );
@@ -292,7 +292,7 @@ export const p13: Shot[] = [
       { city: PL.beijing, text: "BEIJING", capital: true, at: 0.02 },
       { pin: PL.tianjin, title: "4 AUGUST 1900", sub: "~20,000 MEN · ~80 MILES TO BEIJING", t: wf(273, "August"), box: [118.2, 38.6] },
       { route: [PL.tianjin, [117.0, 39.45], PL.tongzhou, PL.beijing], color: P.crimson, dur: 4, w: 12, t: wf(273, "marched") },
-      { city: PL.tongzhou, text: "TONGZHOU", t: wf(273, "marched") + 3 },
+      { label: [117.65, 39.98], text: "TONGZHOU", size: 30, t: wf(273, "marched") + 3 },
     ],
   },
   { b: 274, kind: "draw", note: "A blazing sun, a field of sorghum taller than a man swaying; Sikh, US, Japanese and British soldiers trudge; the US soldier kneels, exhausted; a thermometer climbs; A MARCH THROUGH A FURNACE; SORGHUM TALLER THAN A MAN · SNIPERS · HEATSTROKE", draw: furnace },
@@ -314,12 +314,12 @@ export const p13: Shot[] = [
     mood: "surprised",
     layers: [
       { city: PL.beijing, text: "BEIJING", capital: true, at: 0.02 },
-      { route: [[116.62, 39.98], [116.5, 39.94], [116.44, 39.93]], color: P.crimson, dur: 1.6, w: 8, t: wf(286, "Japanese") },
-      { label: [116.66, 40.0], text: "JAPAN", size: 34, t: wf(286, "Japanese") },
-      { route: [[116.64, 39.86], [116.52, 39.88], [116.44, 39.9]], color: P.royal, dur: 1.6, w: 8, t: wf(286, "Americans") },
-      { label: [116.7, 39.85], text: "USA", size: 34, t: wf(286, "Americans") },
-      { route: [[116.6, 39.8], [116.5, 39.84], [116.42, 39.89]], color: P.gold, dur: 1.6, w: 8, t: wf(286, "British") },
-      { label: [116.64, 39.77], text: "BRITAIN", size: 34, t: wf(286, "British") },
+      { route: [[116.85, 40.03], [116.62, 39.97], [116.44, 39.93]], color: P.crimson, dur: 1.6, w: 8, t: wf(286, "Japanese") },
+      { label: [117.0, 40.07], text: "JAPAN", size: 34, t: wf(286, "Japanese") },
+      { route: [[116.9, 39.85], [116.64, 39.87], [116.44, 39.9]], color: P.royal, dur: 1.6, w: 8, t: wf(286, "Americans") },
+      { label: [117.04, 39.85], text: "USA", size: 34, t: wf(286, "Americans") },
+      { route: [[116.84, 39.7], [116.6, 39.79], [116.42, 39.89]], color: P.gold, dur: 1.6, w: 8, t: wf(286, "British") },
+      { label: [117.02, 39.66], text: "BRITAIN", size: 34, t: wf(286, "British") },
     ],
   },
   { b: 287, kind: "draw", note: "14 August, the southeast corner: a sheer brick wall; a US officer looks up, his men stand below with rifles; THE US 14TH INFANTRY · A SHEER WALL · NO LADDERS; 'A VOLUNTEER?'", draw: sheerWall },

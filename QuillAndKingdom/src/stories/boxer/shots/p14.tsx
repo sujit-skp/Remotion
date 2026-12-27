@@ -16,7 +16,10 @@ const WaterGate: React.FC<{ open: number }> = ({ open }) => (
   <g>
     <TartarWall y={860} h={560} />
     <path d="M 760 860 L 760 640 Q 960 520 1160 640 L 1160 860 Z" fill="#1a1612" stroke={INK} strokeWidth={6} />
-    {Array.from({ length: 7 }, (_, i) => <rect key={i} x={790 + i * 52} y={600 - open * 300} width={14} height={260} fill="#5a5e66" stroke={INK} strokeWidth={3} />)}
+    <clipPath id="bxArch"><path d="M 760 860 L 760 640 Q 960 520 1160 640 L 1160 860 Z" /></clipPath>
+    <g clipPath="url(#bxArch)">
+      {Array.from({ length: 7 }, (_, i) => <rect key={i} x={790 + i * 52} y={560 - open * 230} width={14} height={300} fill="#5a5e66" stroke={INK} strokeWidth={3} />)}
+    </g>
     <rect x={760} y={820} width={400} height={40} fill="#5a6a4a" />
   </g>
 );
@@ -42,11 +45,12 @@ const forceBars = (c: Ctx) => {
   return (
     <Stage c={c} z0={1} z1={1.05} focus={[960, 620]} over={<>
       <Chip text="14 AUGUST 1900 · AFTERNOON" o={ramp(c.abs, c.from + 0.3)} />
-      <Tag x={960} y={1035} text="1ST SIKH INFANTRY · 7TH RAJPUTS · GEN. GASELEE CLOSE BEHIND" o={ramp(c.abs, wf(294, "Sikh") - 0.3)} size={24} />
+      <Tag x={960} y={180} text="1ST SIKH INFANTRY · 7TH RAJPUTS · GEN. GASELEE CLOSE BEHIND" o={ramp(c.abs, wf(294, "Sikh") - 0.3)} size={24} />
     </>}>
       <Sky id="cxDay" />
       <WaterGate open={open} />
       <rect x={-60} y={860} width={2040} height={260} fill="#c9b88a" stroke={INK} strokeWidth={5} />
+      <path d="M 760 860 L 1160 860 L 1260 1120 L 660 1120 Z" fill="#6a7a5a" stroke={INK} strokeWidth={4} />
       <Fig x={lerp(300, 820, Math.min(1, s / 4))} y={990} scale={0.5} {...look("sikh")} walk={s < 4 ? s * 6 : undefined} holdR="rifle" rightArm={open > 0 ? 140 : 40} />
       <Fig x={lerp(160, 1000, Math.min(1, s / 4.5))} y={1000} scale={0.5} {...look("rajput")} walk={s < 4.5 ? s * 6 : undefined} holdR="rifle" rightArm={open > 0 ? 140 : 40} />
       <Fig x={lerp(-100, 480, Math.min(1, s / 5))} y={1010} scale={0.52} {...look("gaselee")} walk={s < 5 ? s * 5 : undefined} holdR="sword" rightArm={60} />
@@ -65,8 +69,8 @@ const emerge = (c: Ctx) => {
       <ellipse cx={360} cy={900} rx={300} ry={50} fill="#5a4a32" stroke={INK} strokeWidth={4} />
       {(["sikh", "rajput", "sikh"] as const).map((k, i) => (
         <g key={i}>
-          <Fig x={lerp(200 + i * 120, 620 + i * 170, Math.min(1, Math.max(0, s - i * 0.6) / 4))} y={1000 + (i % 2) * 18} scale={0.5} {...look(k)} walk={s * 5} holdR="rifle" rightArm={12} />
-          <rect x={lerp(200 + i * 120, 620 + i * 170, Math.min(1, Math.max(0, s - i * 0.6) / 4)) - 34} y={950 + (i % 2) * 18} width={68} height={50} fill="#5a4a32" opacity={0.75} />
+          <Fig x={lerp(200 + i * 120, 620 + i * 170, Math.min(1, Math.max(0, s - (2 - i) * 0.6) / 4))} y={1000 + (i % 2) * 18} scale={0.5} {...look(k)} walk={s - (2 - i) * 0.6 < 4 ? s * 5 : undefined} holdR="rifle" rightArm={12} />
+          <rect x={lerp(200 + i * 120, 620 + i * 170, Math.min(1, Math.max(0, s - (2 - i) * 0.6) / 4)) - 34} y={950 + (i % 2) * 18} width={68} height={50} fill="#5a4a32" opacity={0.75} />
         </g>
       ))}
     </Stage>
@@ -79,7 +83,7 @@ const welcome = (c: Ctx) => {
   return (
     <Stage c={c} z0={1} z1={1.05} focus={[960, 640]} over={<>
       <Tag x={960} y={150} text="BY SOME ACCOUNTS: THEIR CLEANEST CLOTHES" o={ramp(c.abs, wf(298, "cleanest") - 0.3)} size={28} />
-      <Tag x={960} y={1040} text="FIFTY-FIVE DAYS WERE OVER" o={ramp(c.abs, wf(300, "Fifty") - 0.3)} size={30} />
+      <Tag x={960} y={240} text="FIFTY-FIVE DAYS WERE OVER" o={ramp(c.abs, wf(300, "Fifty") - 0.3)} size={30} />
     </>}>
       <Sky id="cxDay" />
       <rect x={-60} y={820} width={2040} height={300} fill="#8ac06a" stroke={INK} strokeWidth={5} />
@@ -97,7 +101,7 @@ const welcome = (c: Ctx) => {
 const beitangWaits = (c: Ctx) => {
   const s = c.sec;
   return (
-    <Stage c={c} z0={1} z1={1.06} focus={[960, 600]} over={<Tag x={960} y={1035} text="DID THE ALLIES EVEN KNOW THEY WERE ALIVE?" o={ramp(c.abs, wf(301, "wondering") - 0.3)} size={28} />}>
+    <Stage c={c} z0={1} z1={1.06} focus={[960, 600]} over={<Tag x={520} y={120} text="DID THE ALLIES EVEN KNOW THEY WERE ALIVE?" o={ramp(c.abs, wf(301, "wondering") - 0.3)} size={28} />}>
       <Sky id="cxSmoke" />
       <rect x={-60} y={860} width={2040} height={300} fill="#7a6a5a" stroke={INK} strokeWidth={5} />
       <Cathedral x={1300} y={860} s={0.7} hit={1} />
@@ -117,7 +121,7 @@ const beitangOpened = (c: Ctx) => {
   return (
     <Stage c={c} z0={1} z1={1.05} focus={[960, 620]} over={<>
       <Chip text="MORNING OF 16 AUGUST 1900" o={ramp(c.abs, c.from + 0.3)} />
-      <Tag x={960} y={1035} text="GAUNT, HOLLOW-EYED FAMILIES · CRATERED WALLS · FRESH GRAVES" o={ramp(c.abs, wf(303, "gaunt") - 0.3)} size={24} />
+      <Tag x={960} y={175} text="GAUNT, HOLLOW-EYED FAMILIES · CRATERED WALLS · FRESH GRAVES" o={ramp(c.abs, wf(303, "gaunt") - 0.3)} size={24} />
     </>}>
       <Sky id="cxDay" />
       <Paving y={880} c="#9a8a7a" />
@@ -129,7 +133,7 @@ const beitangOpened = (c: Ctx) => {
         <Fig x={460} y={1010} scale={0.34} {...look("convert")} coat="#7a6ab0" mood="worried" />
         <Fig x={300} y={1000} scale={0.46} {...look("nun")} leftArm={osc(s, 1.6, 50, 90)} mood="worried" />
       </g>
-      {[200, 320].map((x) => <path key={x} d={`M ${x - 50} 900 Q ${x} 860 ${x + 50} 900 Z`} fill="#6a5a4a" stroke={INK} strokeWidth={3} />)}
+      {[1660, 1780].map((x) => <path key={x} d={`M ${x - 50} 900 Q ${x} 860 ${x + 50} 900 Z`} fill="#6a5a4a" stroke={INK} strokeWidth={3} />)}
     </Stage>
   );
 };
@@ -148,8 +152,8 @@ const slipAway = (c: Ctx) => {
       <rect x={-60} y={500} width={2040} height={300} fill="#5a4a6a" opacity={0.35} />
       <Gate x={1500} y={860} s={0.9} open={1} />
       <rect x={-60} y={860} width={2040} height={260} fill="#4a4a54" stroke={INK} strokeWidth={5} />
-      {[0, 1].map((i) => <MuleCart key={i} x={lerp(1500 - i * 300, 1100 - i * 320, Math.min(1, s / 8))} y={980} s={0.62} sec={s} facing={-1} />)}
-      <Fig x={lerp(1700, 1350, Math.min(1, s / 8))} y={1010} scale={0.46} {...look("banner")} facing={-1} walk={s * 4} holdR="rifle" rightArm={12} />
+      {[0, 1].map((i) => <MuleCart key={i} x={lerp(1330 + i * 460, 960 + i * 460, Math.min(1, s / 12))} y={980} s={0.62} sec={s} facing={1} />)}
+      <Fig x={lerp(2060, 1690, Math.min(1, s / 12))} y={1010} scale={0.46} {...look("banner")} facing={-1} walk={s * 4} holdR="rifle" rightArm={12} />
     </Stage>
   );
 };
@@ -160,7 +164,7 @@ const disguise = (c: Ctx) => {
   return (
     <Stage c={c} z0={1} z1={1.05} focus={[960, 620]} over={<>
       <Tag x={760} y={150} text="BY LATER ACCOUNTS: A PLAIN BLUE COTTON JACKET" o={ramp(c.abs, wf(307, "blue") - 0.3)} size={26} />
-      <Tag x={760} y={1035} text="THE GUANGXU EMPEROR · A FEW PRINCES · AN ESCORT · ORDINARY CARTS" o={ramp(c.abs, wf(307, "Guangxu") - 0.3)} size={22} />
+      <Tag x={760} y={235} text="THE GUANGXU EMPEROR · A FEW PRINCES · AN ESCORT · ORDINARY CARTS" o={ramp(c.abs, wf(307, "Guangxu") - 0.3)} size={22} />
     </>}>
       <Sky id="cxDusk" />
       <Paving y={880} c="#b8a888" />
@@ -178,7 +182,7 @@ const defenceless = (c: Ctx) => {
   return (
     <Stage c={c} z0={1.02} z1={1.08} focus={[960, 600]} over={<Tag x={960} y={150} text="A DEFENSELESS CITY OF PERHAPS A MILLION PEOPLE" o={ramp(c.abs, wf(310, "defenseless") - 0.3)} size={28} />}>
       <Sky id="cxSmoke" />
-      <TartarWall y={800} h={300} />
+      <TartarWall y={860} h={360} />
       {[0, 1, 2].map((i) => <Smoke key={i} x={400 + i * 560} y={420} s={0.8} sec={s + i} c="#5a5250" />)}
       <Paving y={860} />
       {[0, 1, 2, 3].map((i) => <Fig key={i} x={360 + i * 380} y={1000 + (i % 2) * 18} scale={0.46} {...look((["farmer", "farmWife", "boatman", "convertW"] as const)[i])} facing={i % 2 ? -1 : 1} holdR="none" leftArm={osc(s, 2, 20, 50, i)} mood="worried" />)}
@@ -197,7 +201,6 @@ const plunder = (c: Ctx) => {
   return (
     <Stage c={c} z0={1} z1={1.05} focus={[960, 620]} over={<>
       <Tag x={960} y={150} text="NOT JUST LOOTING IN THE HEAT OF BATTLE" o={ramp(c.abs, wf(312, "looting") - 0.3)} size={28} />
-      <Tag x={960} y={1035} text="ORGANIZED, MONTHS-LONG PLUNDER" o={ramp(c.abs, wf(313, "organized") - 0.3)} size={30} />
     </>}>
       <Sky id="cxDusk" />
       <Paving y={880} />
@@ -214,10 +217,12 @@ const plunder = (c: Ctx) => {
 };
 
 const gaseleePhoto = (c: Ctx) => (
-  <Photo c={c} img="gaselee.png" cap="GENERAL SIR ALFRED GASELEE" sub="British commander · 'Black & White Budget', 1900 · Commons, public domain" w={620} h={820} x={760} focus={[0.5, 0.35]} mood="smug" />
+  <Photo c={c} img="gaselee.png" cap="GENERAL SIR ALFRED GASELEE" sub="British commander · 'Black & White Budget', 1900 · Commons, public domain" w={620} h={820} x={760} focus={[0.5, 0.35]} zoom={1.02} mood="smug" />
 );
 const sikhsPhoto = (c: Ctx) => (
-  <Photo c={c} img="sikhs_summer.jpg" cap="SIKH TROOPS ON GUARD AT THE SUMMER PALACE" sub="the occupation lasted for months · H. C. White Co. · Commons, public domain" w={640} h={820} x={760} focus={[0.5, 0.55]} mood="grumpy" />
+  <Photo c={c} img="sikhs_summer.jpg" cap="SIKH TROOPS ON GUARD AT THE SUMMER PALACE" sub="the occupation lasted for months · H. C. White Co. · Commons, public domain" w={640} h={820} x={760} focus={[0.5, 0.55]} mood="grumpy">
+    <Tag x={1480} y={300} text="ORGANIZED, MONTHS-LONG PLUNDER" o={ramp(c.abs, wf(313, "organized") - 0.3)} size={26} />
+  </Photo>
 );
 
 // ---------------------------------------------------------------- the shot list (Part 14)
