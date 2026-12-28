@@ -51,12 +51,12 @@ export const Bridge: React.FC<{ night?: boolean; y?: number }> = ({ night = true
 
 /** Politovsky's cabin: panelled wall, a porthole (sea outside), a bunk, his wife's portrait. Draw <Cabin/>, then the
  *  figure, then <CabinDesk/> in front so he really sits at the desk. */
-export const Cabin: React.FC<{ sec?: number; heat?: number; night?: boolean }> = ({ sec = 0, heat = 0, night = false }) => (
+export const Cabin: React.FC<{ sec?: number; heat?: number; night?: boolean; port?: [number, number] }> = ({ sec = 0, heat = 0, night = false, port = [1230, 420] }) => (
   <g {...S}>
     <rect x={-60} y={-60} width={2040} height={1200} fill={heat > 0 ? "#d9b07c" : "#c99a66"} />
     {Array.from({ length: 9 }, (_, i) => <rect key={i} x={40 + i * 220} y={170} width={180} height={560} rx={8} fill="none" stroke="#9a6c3e" strokeWidth={4} />)}
     {/* porthole */}
-    <g transform="translate(1230 420)">
+    <g transform={`translate(${port[0]} ${port[1]})`}>
       <circle r={140} fill="#d8ad48" />
       <circle r={112} fill={night ? "#14234a" : "#7cc6f4"} />
       <path d={`M -111 ${14 + 6 * Math.sin(sec * 2)} Q 0 ${-6 + 8 * Math.sin(sec * 2 + 1)} 111 ${14 + 6 * Math.sin(sec * 2 + 2)} A 112 112 0 0 1 -111 14 Z`} fill={night ? "#0a1430" : "#2f7fc1"} stroke="#cfeefd" strokeWidth={5} />

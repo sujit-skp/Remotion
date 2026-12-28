@@ -3,6 +3,8 @@ import { Composition } from "remotion";
 import { Banner, HostFace, HostSheet, HostSolo, Logo, Watermark } from "./branding/Channel";
 import * as RuPrev from "./stories/russia/preview";
 import { FPS, RussiaCheck, RussiaFilm } from "./stories/russia/film";
+import { BfTh1, BfTh2, BfTh3, BfTh4 } from "./stories/baltic/thumbs";
+import { BfPost1, BfPost2, BfPost3, BfPost4 } from "./stories/baltic/community";
 import { FILM_SECONDS } from "./stories/russia/kit";
 import { Thumb1, Thumb2, Thumb3, Thumb4, Thumb5, Thumb6 } from "./stories/russia/thumbs";
 import { Post1, Post2, Post3, Post4 } from "./stories/russia/community";
@@ -71,6 +73,8 @@ import { PersiaFilm, PersiaCheck } from "./stories/persia/film";
 import { FILM_SECONDS as PE_SECONDS } from "./stories/persia/kit";
 import { PeTh1, PeTh2, PeTh3, PeTh4 } from "./stories/persia/thumbs";
 import { PePost1, PePost2, PePost3, PePost4 } from "./stories/persia/community";
+import { BalticFilm, BalticCheck, checkTimes as bfCheckTimes } from "./stories/baltic/film";
+import { FILM_SECONDS as BF_SECONDS } from "./stories/baltic/kit";
 import { BfCast, BfCastB, BfCastClose, BfShips, BfSetsA, BfSetsB } from "./stories/baltic/look";
 import { FILM_SECONDS as BX_SECONDS } from "./stories/boxer/kit";
 import { UsTh1, UsTh2, UsTh3, UsTh4, UsTh5 } from "./stories/america/thumbs";
@@ -198,12 +202,16 @@ export const RemotionRoot: React.FC = () => (
     ))}
     {/* 10 Taiping — Bean-style cast sheets */}
     {/* 16 Baltic Fleet — look sheets */}
+    <Composition id="BF-Film" component={BalticFilm} durationInFrames={Math.round(BF_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="BF-Check" component={BalticCheck} defaultProps={{ n: bfCheckTimes().length }} durationInFrames={Math.round(BF_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
     <Composition id="BF-Cast" component={BfCast} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="BF-CastB" component={BfCastB} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="BF-CastClose" component={BfCastClose} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="BF-Ships" component={BfShips} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="BF-SetsA" component={BfSetsA} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="BF-SetsB" component={BfSetsB} durationInFrames={1} fps={30} width={1920} height={1080} />
+    {[BfTh1, BfTh2, BfTh3, BfTh4].map((T, i) => <Composition key={`bfth${i}`} id={`BF-Th${i + 1}`} component={T} durationInFrames={1} fps={30} width={1920} height={1080} />)}
+    {[BfPost1, BfPost2, BfPost3, BfPost4].map((T, i) => <Composition key={`bfpost${i}`} id={`BF-Post${i + 1}`} component={T} durationInFrames={1} fps={30} width={1080} height={1080} />)}
     {/* 15 Persia */}
     <Composition id="PE-Film" component={PersiaFilm} durationInFrames={Math.round(PE_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
     <Composition id="PE-Check" component={PersiaCheck} durationInFrames={Math.round(PE_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />

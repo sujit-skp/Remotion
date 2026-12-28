@@ -360,7 +360,7 @@ const MapLayer: React.FC<{ L: Layer; p: Proj; k: number; c: Ctx; mapName: string
     const [x, y] = p(L.pin[0], L.pin[1]);
     const s = pop(c.sec, start);
     const w = Math.max(L.title.length * 27, (L.sub?.length ?? 0) * 15) + 40;
-    const h = L.sub ? 96 : 66;
+    const h = L.sub ? 112 : 66;
     const dy = L.dy ?? -26;
     return (
       <g transform={`translate(${x} ${y}) scale(${s / k})`} opacity={o}>

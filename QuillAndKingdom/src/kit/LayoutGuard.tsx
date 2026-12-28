@@ -33,7 +33,12 @@ const scan = (root: HTMLElement, W: number): Mark[] => {
   root.querySelectorAll("*").forEach((el) => {
     const tag = el.tagName.toLowerCase();
     if (tag === "text") {
-      if (el.textContent?.trim() && seen(el, root) > 0.9) texts.push({ el, b: rel(el.getBoundingClientRect()), s: el.textContent.trim() });
+      if (el.textContent?.trim() && seen(el, root) > 0.9) {
+        // like the HTML text below: the line box is taller than the letters (Oswald: about 15 % empty above and below)
+        const b = rel(el.getBoundingClientRect());
+        const e = (b.b - b.t) * 0.14;
+        texts.push({ el, b: { ...b, t: b.t + e, b: b.b - e }, s: el.textContent.trim() });
+      }
     } else if (tag === "rect") {
       // label boxes and cards have rounded corners; scenery rects don't
       if (Number(el.getAttribute("rx") ?? 0) >= 6 && opaque(getComputedStyle(el).fill) && seen(el, root) > 0.9) boxes.push({ el, b: rel(el.getBoundingClientRect()) });

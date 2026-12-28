@@ -9,45 +9,21 @@ PD translation "From Libau to Tsushima", Godfrey 1906, Gutenberg #49735) as the 
 ship + Narukawa's wireless.
 
 ## ▶ RESUME HERE (keep this block current)
-STATUS 2026-12-27 23:06 (user went to sleep, laptop goes to sleep too, so nothing runs overnight):
-**LOOK APPROVED ("look approved, build the scenes but do not render").** NO video renders of any part until the user says so;
-check stills only. No scene code written yet: kit.ts / draw.tsx / film.tsx / shots are the next step.
-- DONE: voiceover (take 2, 40:15, film copy in public/), beats.json/words.json, six look sheets (approved).
-- DONE: MUSIC, own score: tools/balticmusic.py -> media/audio/bgm/*.wav (hard-linked into public/stories/16_BalticFleet1904/bgm), all
-  -24.0 LUFS. One bed per chapter: 0 fog, 1 winter, 2 shipyard, 3 dogger, 4 coal, 5 hellville, 6 signal, 7 tsushima, 8 aftershock, 9 letters.
-- DONE: MAPS in public/maps (not in git; NASA Blue Marble, public domain; heights AWS Terrain Tiles; not yet looked at):
-  bf-voyage (flat, lon -28..152, lat -42..66: whole route), bf-east (lon 112..146, lat 28..50, 3D terrain: Port Arthur, Korea, Japan,
-  Vladivostok), bf-strait (lon 126..133, lat 31.8..37, 3D terrain: square 203, the battle). Reuse: northsea (3D, Dogger Bank),
-  us-europe (flat), ot-med (3D, Suez). To cut maps run with `python -P -X utf8` (with -I it can't find PIL).
-- ARCHIVE: NOT downloaded yet, only small previews. media/images/cand/cand-names.tsv = the free (PD/CC) candidates; previews in
-  cand/cand/, cand.tsv says which number is which file. If the harvest was cut off, do NOT restart it (it deletes the previews): pick
-  from cand-names.tsv. Missing people/places: `python -I -X utf8 tools/commons_search.py Stories/16_BalticFleet1904/archive-queries.txt`
-  (one job at a time: Commons throttles). Both download jobs were stopped at 23:06; answers so far = archive-found.txt, archive-queries.txt
-  holds only the searches still to do. An EMPTY answer in archive-found.txt may be a throttled request, not "nothing exists": retry those
-  with shorter words (Dogger Bank, Hull memorial, Shinano Maru, Politovsky, Folkersahm, 203 Meter Hill, Ballin). Then: picks list "key<TAB>File:Exact name" -> tools/commons_fetch.py -> look at every
-  picture -> credits.tsv -> hard-link into public/stories/16_BalticFleet1904/img.
-
-NEXT, in order:
-1. Archive picks (above).
-2. src/stories/baltic/: kit.ts, regions, draw.tsx, film.tsx (copy 15 Persia's structure; BF-Check wrapped in LayoutGuard), Root BF-Film/BF-Check.
-3. shots/p1 ... p17 (2.5 min each, 418 beats), Stories/16_BalticFleet1904/check_shots.py; tsc + check_shots + stills per part.
-   CLAUDE.md "Before every part render" (added 2026-12-27) applies: LayoutGuard zero findings, one full-size still per new set, flags real.
-4. render-part.sh + join.sh prepared but NOT run. Then wait for the user's go for renders. Package, thumbnails, cards after that.
-
-CODE SO FAR (tsc clean):
-- src/kit/Bean.tsx: ADDED hat "beskoz" (sailor cap + ribbons), "souwester"; outfit "sailor"; props "binoculars", "sack"
-  (additive only; older films unchanged).
-- src/stories/baltic/ships.tsx: Warship (kinds borodino/oslyabya/oldbb/coastal/aurora/mikasa/jcruiser/repair; navy
-  ru/jp; flag; damage; roll; fire; elev; night; belt), Destroyer (tb), Trawler (hit, lit), Merchant
-  (collier/liner/hospital, lights), Flag (ru/jp/uk/de/white/redcross), FunnelSmoke, SeaSky/SeaFront (day/tropic/night/
-  fog/battle/dusk/north), Fog, Searchlight, Splash, Flare, BattleSmoke, HullSection (armour belt diagram: load, flood).
-- src/stories/baltic/sets.tsx: Deck, Rail, Bridge, Cabin, RadioRoom, Island, HarbourHills, WinterPalace, PeaceTable,
-  HullDock (plinth left blank: real inscription unverified).
-- src/stories/baltic/cast.tsx: 29 characters (rozh, politovsky, folk, nebogatov, makarov, vitgeft, ruSailor, stoker,
-  gunner, priboy, togo, narukawa, operator, jpSailor, kimura, jpSoldier, nogi, nicholas, kaiser, ballin, witte,
-  komura, roosevelt, fisher, fisher2, wife, worker, guard, mutineer).
-- src/stories/baltic/look.tsx: BF-Cast, BF-CastClose, BF-Ships, BF-SetsA (9 sea scenes), BF-SetsB (9 rooms/land);
-  registered in src/Root.tsx.
+STATUS: FILM FINAL 2026-12-28. media/videos/Tsushima 1905 - Russia's 18,000-Mile Naval Disaster.mp4 (4K, 40:19, 72570 frames, -16.7 LUFS, film QC PASS, 16 joins looked at). Thumbnails (8K x4), cards (x4), Package.md done. Parts, per-part QC and logs deleted.
+KNOWN, LEFT BY USER'S CHOICE (2026-12-28): at 7:36 the voice says Rozhestvensky was "fifty-six"; he was 55 (born 11 Nov 1848). Voiceover WAVs deleted.
+TIME LOG: part loop 10:31-15:12 (17 parts, 14-17 min each, part 17 2 min), join + film QC 15:15-15:54. No part re-rendered.
+Steps below are history.
+- All 335 shots written (src/stories/baltic/shots/p1…p17, 418 beats), tsc + check_shots clean. Archive picked + credited.
+- Per part N (17 parts of 150 s, last 19 s; TOTAL 72570 frames): in the gap after part N-1's QC run
+  `node tools/check_stills.mjs BF-Check <out> <from> <to> 2` (0 LAYOUT findings), look at the sheets, fix, then
+  `bash Stories/16_BalticFleet1904/render-part.sh N` (background; ends with QC line in media/videos/chain.log).
+  Before rendering N: `python -X utf8 ../tools/join-check.py <part N-1 mp4> <still of N's first frame>`.
+  Never edit a shot that starts in a finished part. While a part renders: code edits only, no stills.
+- p1–p13 stills looked at before; p14–p17 NOT yet looked at (new sets7.tsx: Ward, Bed, TokyoStreet, PoliceBox, Court, RailYard, Medal, Book).
+- DONE early: Package.md (titles linted, limits measured), src/stories/baltic/thumbs.tsx (BF-Th1..4, render --scale=4) and community.tsx (BF-Post1..4, --scale=2): stills still to render + check.
+- After part 17: join.sh (film audio + film QC), then package, 8K thumbnails, community cards; then delete parts + VO.
+- Tell the user at the end: shared kit edits (src/kit/film.tsx map pin sub-line box 96→112; LayoutGuard SVG trim 14 %), the voice says
+  Rozhestvensky was "fifty-six" (born Nov 1848 → about 55), photos not found (Hull memorial, Witte, Cam Ranh, Barr & Stroud).
 
 ## User decisions / rules applied
 - No story-review rewrite (Quill 13–15 precedent: user goes straight to VO). Opening line checked with hookscore: 70
@@ -85,10 +61,10 @@ CODE SO FAR (tsc clean):
    public/stories/16_BalticFleet1904/voiceover.wav.
    Chapters (take 2): 0:00 · 3:14 · 7:59 · 11:21 · 15:09 · 20:26 · 26:09 · 29:52 · 35:05 · 38:05 (10 script chapters; the
    description needs one every ~3 min → split the long ones at package time).
-3. [ ] Archive (Commons PD/CC + credits.tsv): Rozhestvensky, Togo, Makarov, Nebogatov, Politovsky?, Suvorov, Mikasa,
+3. [x] Archive (Commons PD/CC + credits.tsv): Rozhestvensky, Togo, Makarov, Nebogatov, Politovsky?, Suvorov, Mikasa,
    Oslyabya, Aurora, Hull Crane memorial, Dogger Bank press, Port Arthur 1904–05, Shinano Maru, Portsmouth treaty,
    Witte/Komura, Potemkin, Kimura Type 36, Barr & Stroud rangefinder.
-4. [ ] Music, maps, look sheet (WAIT for OK), parts loop, join, film QC, package, thumbs, community cards.
+4. [x] Music, maps, look sheet, scenes · [ ] parts loop, join, film QC, package, thumbs, community cards.
 
 ## Time log
 | Step | From → to | Min |
@@ -96,6 +72,7 @@ CODE SO FAR (tsc clean):
 | Research + script (fact-check, write Acts 5–7, Politovsky) | 2026-12-23 23:30 → 2026-12-24 00:10 | ~40 |
 | VO take 1 + post | 00:12 → 00:35 | 23 |
 | Look-sheet code (Bean additions, ships, sets, cast) | 00:40 → 01:30 | ~50 |
+| Scenes p1–p17 (335 shots) | 2026-12-27 → 2026-12-28 | — |
 | VO take 2 (12 min) + post, look sheets reworked | 2026-12-27 22:30 → 23:00 | ~30 |
 
 ## Log

@@ -12,7 +12,24 @@ export const RU = { hull: "#26262c", upper: "#e9e2cf", funnel: "#e3b54a", cap: "
 export const JP = { hull: "#5c6470", upper: "#7a838f", funnel: "#5c6470", cap: "#2a2e36", boot: "#8a3a30" };
 
 // ---------------------------------------------------------------- flags
-export type FlagKind = "ru" | "jp" | "uk" | "de" | "white" | "redcross" | "z" | "none";
+/** the Union Jack in a w×h box at (x, y): blue, white + red saltires, white + red crosses */
+const UnionJack: React.FC<{ x: number; y: number; w: number; h: number }> = ({ x, y, w, h }) => {
+  const id = `uj${React.useId().replace(/:/g, "")}`;
+  return (
+    <g stroke="none">
+      <clipPath id={id}><rect x={x} y={y} width={w} height={h} /></clipPath>
+      <g clipPath={`url(#${id})`}>
+        <rect x={x - 6} y={y - 6} width={w + 12} height={h + 12} fill="#1f3a7a" />
+        <path d={`M ${x} ${y} L ${x + w} ${y + h} M ${x} ${y + h} L ${x + w} ${y}`} stroke="#fbfaf6" strokeWidth={h * 0.22} />
+        <path d={`M ${x} ${y} L ${x + w} ${y + h} M ${x} ${y + h} L ${x + w} ${y}`} stroke="#c8202a" strokeWidth={h * 0.08} />
+        <path d={`M ${x + w / 2} ${y - 6} L ${x + w / 2} ${y + h + 6} M ${x - 6} ${y + h / 2} L ${x + w + 6} ${y + h / 2}`} stroke="#fbfaf6" strokeWidth={h * 0.34} />
+        <path d={`M ${x + w / 2} ${y - 6} L ${x + w / 2} ${y + h + 6} M ${x - 6} ${y + h / 2} L ${x + w + 6} ${y + h / 2}`} stroke="#c8202a" strokeWidth={h * 0.2} />
+      </g>
+    </g>
+  );
+};
+/** uk = the merchant Red Ensign (ships); uj = the Union Jack (ashore) */
+export type FlagKind = "ru" | "jp" | "uk" | "uj" | "de" | "white" | "redcross" | "z" | "red" | "none";
 /** clips a ship at its waterline (ship units, y = 7) and draws the foam line; `hw` = half length */
 const Wet: React.FC<{ hw: number; children: React.ReactNode }> = ({ hw, children }) => {
   const id = `wet${React.useId().replace(/:/g, "")}`;
@@ -40,7 +57,7 @@ export const Flag: React.FC<{ x: number; y: number; kind: FlagKind; w?: number; 
       <clipPath id={id}>
         <path d={d} />
       </clipPath>
-      <path d={d} fill={kind === "de" ? "#1a1a1a" : kind === "uk" ? "#c8202a" : "#fbfaf6"} />
+      <path d={d} fill={kind === "de" ? "#1a1a1a" : kind === "uk" || kind === "red" ? "#c8202a" : "#fbfaf6"} />
       <g clipPath={`url(#${id})`} stroke="none">
         {kind === "z" && (
           <g>
@@ -72,7 +89,8 @@ export const Flag: React.FC<{ x: number; y: number; kind: FlagKind; w?: number; 
             <rect x={Math.min(x, fx(1))} y={y + (2 * h) / 3} width={w} height={h / 3 + 4} fill="#c8202a" />
           </g>
         )}
-        {kind === "uk" && <rect x={dir < 0 ? fx(0.45) : x} y={y} width={w * 0.45} height={h * 0.5} fill="#1f3a7a" />}
+        {kind === "uk" && <UnionJack x={dir < 0 ? fx(0.48) : x} y={y - wave * 0.4} w={w * 0.48} h={h * 0.5} />}
+        {kind === "uj" && <UnionJack x={Math.min(x, fx(1))} y={y - w * 0.04} w={w} h={h + w * 0.08} />}
         {kind === "redcross" && (
           <g fill="#c8202a">
             <rect x={fx(0.5) - w * 0.08} y={y + h * 0.18} width={w * 0.16} height={h * 0.64} />
@@ -140,6 +158,8 @@ export type WarshipProps = {
   damage?: number;
   /** roll in degrees (+ = heeling to port/away), for capsizing */
   roll?: number;
+  /** how far she has settled (ship px at s=1): sinks behind the waterline clip */
+  sink?: number;
   /** guns firing flashes 0..1 */
   fire?: number;
   /** main gun elevation (deg) */
@@ -152,7 +172,7 @@ export type WarshipProps = {
 };
 
 export const Warship: React.FC<WarshipProps> = ({
-  x, y, s = 1, kind = "borodino", facing = 1, navy = "ru", flag, sec = 0, smoke = 1, damage = 0, roll = 0, fire = 0, elev = 6, night = false, belt = false,
+  x, y, s = 1, kind = "borodino", facing = 1, navy = "ru", flag, sec = 0, smoke = 1, damage = 0, roll = 0, sink = 0, fire = 0, elev = 6, night = false, belt = false,
 }) => {
   const sp = SPEC[kind];
   const C = navy === "ru" ? RU : JP;
@@ -175,7 +195,7 @@ export const Warship: React.FC<WarshipProps> = ({
   return (
     <g transform={`translate(${x} ${y + bob * s}) scale(${s * facing} ${s})`} {...S}>
       <Wet hw={L}>
-      <g transform={`rotate(${roll})`}>
+      <g transform={`translate(0 ${sink}) rotate(${roll})`}>
       {/* smoke (drawn first: behind) */}
       {fx.map((f, i) => (
         <FunnelSmoke key={i} x={f} y={deckY - 70 - sp.fh} sec={sec + i * 0.3} k={smoke * (fallen && i === 0 ? 0 : 1)} c={damage > 0.3 ? "#2a2628" : "#4a4650"} />
@@ -317,12 +337,12 @@ export const Destroyer: React.FC<{ x: number; y: number; s?: number; facing?: 1 
 };
 
 /** a Hull steam trawler (wood + iron, tall thin funnel, a mizzen sail, the net over the side) */
-export const Trawler: React.FC<{ x: number; y: number; s?: number; facing?: 1 | -1; sec?: number; hit?: number; num?: string; lit?: boolean }> = ({
-  x, y, s = 1, facing = 1, sec = 0, hit = 0, num = "", lit = false,
+export const Trawler: React.FC<{ x: number; y: number; s?: number; facing?: 1 | -1; sec?: number; hit?: number; num?: string; lit?: boolean; sink?: number }> = ({
+  x, y, s = 1, facing = 1, sec = 0, hit = 0, sink = 0, num = "", lit = false,
 }) => (
   <g transform={`translate(${x} ${y + Math.sin(sec * 1.8 + x) * 5 * s}) scale(${s * facing} ${s})`} {...S}>
     <Wet hw={200}>
-    <g transform={`rotate(${Math.sin(sec * 1.1 + x) * 3 + hit * 8})`}>
+    <g transform={`translate(0 ${sink}) rotate(${Math.sin(sec * 1.1 + x) * 3 + hit * 8})`}>
     <FunnelSmoke x={-10} y={-210} sec={sec} k={0.7} s={0.5} c="#5a5250" />
     <line x1={-130} y1={-40} x2={-130} y2={-300} strokeWidth={6} />
     <path d="M -134 -290 L -134 -110 L -230 -110 Z" fill="#c9a26a" />
@@ -578,7 +598,7 @@ export const CoalHeap: React.FC<{ x: number; y: number; w?: number }> = ({ x, y,
 // ---------------------------------------------------------------- the armour-belt diagram (cross-section)
 /** Borodino-class midship cross-section: tumblehome sides, the narrow belt, coal piled high; `load` 0..1 lowers the ship
  *  (the sea rises over the belt); `flood` 0..1 tilts it (capsizing). Origin = design waterline centre. */
-export const HullSection: React.FC<{ x: number; y: number; s?: number; load?: number; flood?: number; sec?: number; labels?: boolean }> = ({ x, y, s = 1, load = 0, flood = 0, sec = 0 }) => {
+export const HullSection: React.FC<{ x: number; y: number; s?: number; load?: number; flood?: number; sec?: number; labels?: boolean; water?: boolean }> = ({ x, y, s = 1, load = 0, flood = 0, sec = 0, water = true }) => {
   const sink = load * 70; // ~ the belt height
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
@@ -603,8 +623,8 @@ export const HullSection: React.FC<{ x: number; y: number; s?: number; load?: nu
         <line x1={-250} y1={-40} x2={250} y2={-40} stroke="#4a4a52" strokeWidth={4} />
       </g>
       {/* the sea (in front, translucent) */}
-      <rect x={-420} y={0} width={840} height={290} fill="#2f7fc1" opacity={0.5} />
-      <path d={`M -420 0 ${Array.from({ length: 12 }, (_, i) => `Q ${-385 + i * 70} ${-10 * Math.sin(sec * 2 + i)} ${-350 + i * 70} 0`).join(" ")}`} fill="none" stroke="#cfeefd" strokeWidth={5} />
+      {water && <rect x={-420} y={0} width={840} height={290} fill="#2f7fc1" opacity={0.5} />}
+      {water && <path d={`M -420 0 ${Array.from({ length: 12 }, (_, i) => `Q ${-385 + i * 70} ${-10 * Math.sin(sec * 2 + i)} ${-350 + i * 70} 0`).join(" ")}`} fill="none" stroke="#cfeefd" strokeWidth={5} />}
     </g>
   );
 };
