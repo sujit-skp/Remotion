@@ -10,7 +10,7 @@ Follow BazingaReality/CLAUDE.md -> "The story pipeline" (the Story 04 process):
 3. Design this story's own characters and sets and show me the look sheet. Wait for my OK.
 4. Build the hook and show me a 720p sample.
 5. Then build all parts, do the dense stills check, render 4K, join with the fade-out.
-6. Make the YouTube package: thumbnails, Package.md, community post.
+6. Make the YouTube package: thumbnails and Package.md (no community cards).
 Keep plan.md updated after every step.
 
 -----------------------------------------------------------------------------------------------------------

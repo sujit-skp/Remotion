@@ -31,7 +31,7 @@ src/<Story>/
                        (part(id, start, end, i === PART_EDGES.length - 2))
   act1.tsx … actN.tsx  one file per part
   check-sfx.tsx        variant/density check (must print "SFX variety OK")
-  thumbs.tsx + thumbs-entry.tsx   thumbnails (branded) + community cards
+  thumbs.tsx + thumbs-entry.tsx   thumbnails (branded)
   lib/
     words.ts           at(phrase, after) / endOf(...) on the voiceover JSON — every beat anchors to words
     view.tsx           SafeShot (camera keys [t, zoom, fx, fy], clamped inside the world), screenPos, walk()
@@ -147,7 +147,7 @@ and the user has no open re-render decisions: delete `media/videos/parts/`, per-
   subscribe line; sources = only what the film uses.
 - Thumbnails: `thumbs.tsx` (branded), render `npx remotion still <bundle> <Id> <out>-8K.png --scale=4 --frame=15`,
   look at each full-size (Story 15: the red ring first landed on the neck; the gum pack touched a face) → delete old copies.
-- Community cards: 4 × 1080² → `--scale=2`, check they match the final film.
+- No community cards (user, 2026-12-29); only the text caption + poll in `Package.md`.
 
 ## 7. Session hygiene
 

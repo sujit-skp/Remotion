@@ -5,7 +5,7 @@ Finished stories: `src/WhenYouDie/` (02) and `src/ExtremeWealthV2/` (01, rebuilt
 Start a new story with the prompt in `../START-PROMPT-2D.txt`.
 
 ## ⏸ PAUSED: Shorts (user, 2026-11-21)
-**Long-form films only for now.** Don't make Shorts, Short thumbnails or `## SHORT n` sections in `Package.md` for new stories. A story is delivered as: film + thumbnails + `Package.md` + community-post cards. The Shorts rules below are kept for when the user turns them back on. Don't restart them until the user says so.
+**Long-form films only for now.** Don't make Shorts, Short thumbnails or `## SHORT n` sections in `Package.md` for new stories. A story is delivered as: film + thumbnails + `Package.md` (**no community cards**, user 2026-12-29). The Shorts rules below are kept for when the user turns them back on. Don't restart them until the user says so.
 
 ## Inputs for a story (one folder per story)
 New stories live in `Stories/<NN> <Story Name>/` and **all of that story's media stays in that folder** (script, voiceover WAV + JSON/SRT, timing tables, plan, renders). When Remotion needs a file under `public/` (e.g. the voice for `staticFile`), hard-link it there (`New-Item -ItemType HardLink`) instead of copying. Older stories used `out/<NN><StoryName>/`, which contains:
@@ -94,7 +94,7 @@ directs"; `gemini` skill); one Gemini task at a time, no parallel builder agents
    `renders/join-full.sh` (writes to `media/`; full audio rendered once, parts joined `-c:v copy`, **last 2 s fade to black** with the
    audio). Verify: ffprobe (3840×2160, 30 fps, audio, length), frames at the joins, black last frame.
 8. **YouTube package**: 4+ thumbnails (8K PNG, logo only, no 4K badge; score the user's ideas with `yt-package`
-   rules), `Package.md` (rules below), 4 community-post cards.
+   rules), `Package.md` (rules below). No community cards (user, 2026-12-29).
 9. ⏸ *PAUSED 2026-11-21 (long-form only, see top).* **3 Shorts** (when the user asks): new scripts with scored hooks, own voiceovers (0.15 s pauses), own vertical
    scenes (1080×1920, action in y 180–1250, 2–4 word captions ≤ 20 characters at y 1380, end-tag arrow), rendered
    4K 2160×3840, one 8K vertical thumbnail each, `## SHORT n` sections (YouTube + Instagram). Pattern:
@@ -304,7 +304,7 @@ Animated explainers, stories and Shorts at friendly, affordable rates.
 ━━━━━━━━━━━━━━
 ```
 YouTube refuses descriptions over 5,000 characters (count emoji as 2): trim elsewhere to fit, never drop this block or the closing subscribe line. **Platforms for Bazinga Reality: YouTube (video + community post; Shorts paused since 2026-11-21) and Instagram only — no TikTok captions or sections** (user, 2026-10-15). If the story has Shorts, each `## SHORT n` section's Instagram caption is **1,900–2,100 characters** (structure in `publisher/PACKAGE-FORMAT.md`).
-3. **Community post**: 4 images at 1:1 in the story's `community-post/` folder, designed at 1080x1080 and rendered with `--scale=2 --frame=15` to 2160x2160 PNG. They are a swipeable carousel: card 1 is the hook, cards 2–3 are key takeaways, card 4 is a takeaway plus "Full video on the channel now ▶". Each card has a big title, the story's characters, a one-line caption strip, a "BAZINGA REALITY" tag and an n/4 marker (pattern: `src/TrickBrain/community.tsx`, comps `TB-Post1–4`). At the end of the package file, add a "YouTube Community Post" section with the image order, a ready-to-paste caption (hook, the tricks/points with emojis, a question for the comments, a pointer to the full video, hashtags) and an optional follow-up poll.
+3. **Community post: NO CARDS** (user, 2026-12-29: "we dont need community card in Bazinga Reality"): don't design or render them. Only the short text caption and poll go in `Package.md`. *Old card format, kept only in case the user turns it back on:* 4 images at 1:1 in the story's `community-post/` folder, designed at 1080x1080 and rendered with `--scale=2 --frame=15` to 2160x2160 PNG. They are a swipeable carousel: card 1 is the hook, cards 2–3 are key takeaways, card 4 is a takeaway plus "Full video on the channel now ▶". Each card has a big title, the story's characters, a one-line caption strip, a "BAZINGA REALITY" tag and an n/4 marker (pattern: `src/TrickBrain/community.tsx`, comps `TB-Post1–4`). At the end of the package file, add a "YouTube Community Post" section with the image order, a ready-to-paste caption (hook, the tricks/points with emojis, a question for the comments, a pointer to the full video, hashtags) and an optional follow-up poll.
 
 ## Story status
 - 01 Extreme Wealth (`src/ExtremeWealthV2/`), 02 When You Die (`src/WhenYouDie/`), 03 How To Trick Your Brain (`src/TrickBrain*`): finished.

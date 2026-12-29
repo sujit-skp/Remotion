@@ -109,6 +109,11 @@ export const SPECS: readonly Spec[] = [
   { id: "FT181-3", file: "flow3-level-one", src: "flow/dream/scene007.png", lines: [{ t: "LEVEL" }, { t: "ONE", color: YELLOW }], size: 160, filter: "brightness(1.4) saturate(1.25) contrast(1.08)" },
   { id: "FT181-4", file: "flow4-take-control", src: "flow/dream/scene039.png", lines: [{ t: "TAKE" }, { t: "CONTROL", color: YELLOW }], size: 130, filter: BRIGHT },
   { id: "FT181-5", file: "flow5-seems-normal", src: "flow/dream/scene021.png", lines: [{ t: "SEEMS" }, { t: "NORMAL", color: YELLOW }], size: 110, filter: BRIGHT },
+  // Story 18.2 — How Different IQ Levels Experience Reality (the film's own Flow stills in public/flow/iq/)
+  { id: "FT182-1", file: "flow1-too-many-tabs", src: "flow/iq/scene002.png", lines: [{ t: "TOO MANY" }, { t: "TABS", color: RED }], size: 116, filter: "brightness(1.35) saturate(1.25) contrast(1.08)" },
+  { id: "FT182-2", file: "flow2-just-knocking", src: "flow/iq/scene032.png", lines: [{ t: "THEY HEAR" }, { t: "KNOCKING", color: YELLOW }], size: 104, top: 795, filter: "brightness(1.4) saturate(1.25) contrast(1.08)" },
+  { id: "FT182-3", file: "flow3-fooled-in-hd", src: "flow/iq/scene043.png", lines: [{ t: "FOOLED" }, { t: "IN HD", color: YELLOW }], size: 130, top: 725, filter: "brightness(1.3) saturate(1.25) contrast(1.08)" },
+  { id: "FT182-4", file: "flow4-four-worlds", src: "flow/iq/scene010.png", lines: [{ t: "FOUR WORLDS", color: YELLOW }], size: 140, top: 885, filter: "brightness(1.5) saturate(1.2)" },
 ];
 
 export const THUMBS: readonly { readonly id: string; readonly file: string; readonly C: React.FC }[] = SPECS.map((s) => ({ id: s.id, file: s.file, C: makeThumb(s) }));
