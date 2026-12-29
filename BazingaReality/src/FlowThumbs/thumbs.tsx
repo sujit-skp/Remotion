@@ -103,6 +103,12 @@ export const SPECS: readonly Spec[] = [
   { id: "FT173-3", file: "flow3-fake-crowd", src: "flow/dl/scene031.png", lines: [{ t: "FAKE" }, { t: "CROWD?", color: YELLOW }], size: 140, top: 300, filter: "brightness(1.35) saturate(1.25) contrast(1.08)" },
   { id: "FT173-4", file: "flow4-its-a-hook", src: "flow/dl/scene036.png", lines: [{ t: "IT'S A" }, { t: "HOOK", color: RED }], size: 170, filter: BRIGHT },
   { id: "FT173-5", file: "flow5-how-far-down", src: "flow/dl/scene004.png", lines: [{ t: "HOW FAR" }, { t: "DOWN?", color: YELLOW }], size: 150, filter: "brightness(1.4) saturate(1.25) contrast(1.08)" },
+  // Story 18.1 — Seven Levels of Dreaming Most People Never Reach (the film's own Flow stills in public/flow/dream/)
+  { id: "FT181-1", file: "flow1-still-asleep", src: "flow/dream/scene001.png", lines: [{ t: "STILL" }, { t: "ASLEEP", color: YELLOW }], size: 128, chip: "8 − 6 = 2", filter: "brightness(1.35) saturate(1.25) contrast(1.08)" },
+  { id: "FT181-2", file: "flow2-cant-run", src: "flow/dream/scene025.png", lines: [{ t: "CAN'T" }, { t: "RUN?", color: RED }], size: 160, filter: BRIGHT },
+  { id: "FT181-3", file: "flow3-level-one", src: "flow/dream/scene007.png", lines: [{ t: "LEVEL" }, { t: "ONE", color: YELLOW }], size: 160, filter: "brightness(1.4) saturate(1.25) contrast(1.08)" },
+  { id: "FT181-4", file: "flow4-take-control", src: "flow/dream/scene039.png", lines: [{ t: "TAKE" }, { t: "CONTROL", color: YELLOW }], size: 130, filter: BRIGHT },
+  { id: "FT181-5", file: "flow5-seems-normal", src: "flow/dream/scene021.png", lines: [{ t: "SEEMS" }, { t: "NORMAL", color: YELLOW }], size: 110, filter: BRIGHT },
 ];
 
 export const THUMBS: readonly { readonly id: string; readonly file: string; readonly C: React.FC }[] = SPECS.map((s) => ({ id: s.id, file: s.file, C: makeThumb(s) }));

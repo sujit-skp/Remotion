@@ -143,7 +143,7 @@ for (let c0 = f0; c0 <= f1; c0 += CHUNK) {
   for (const L of LAYERS) {
     const dir = path.join(tmp, `${L}-${c0}`);
     console.log(`  render ${L} ${r0}–${r1}`);
-    run(["remotion", "render", serve, comp, dir, "--sequence", "--image-format=png", `--scale=${SCALE}`, `--frames=${r0}-${r1}`, "--gl=angle", "--log=error", `--props=${JSON.stringify({ qaLayer: L })}`]);
+    run(["remotion", "render", serve, comp, dir, "--sequence", "--image-format=png", `--scale=${SCALE}`, `--frames=${r0}-${r1}`, "--gl=angle", "--log=error", `--props=${JSON.stringify({ qaLayer: L, start: 0, step: STEP })}`]);
     data[L] = readRgb(dir);
     fs.rmSync(dir, { recursive: true, force: true });
   }

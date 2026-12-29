@@ -57,6 +57,9 @@ def neighbours(path):
     name = lambda k: os.path.join(d, f[:m.start(2)] + str(k).zfill(w if m[2][0] == '0' else 1) + f[m.end(2):])
     if m[1] == '-':
         name = lambda k: os.path.join(d, f[:m.start(2)] + str(k).zfill(w) + f[m.end(2):])
+    if m[1] != '-' and w > 1 and not os.path.exists(name(n - 1)):
+        plain = name  # part10 next to part09: "10" has no leading zero, its neighbour does
+        name = lambda k: plain(k) if len(str(k)) >= w else os.path.join(d, f[:m.start(2)] + str(k).zfill(w) + f[m.end(2):])
     out = []
     if os.path.exists(name(n - 1)):
         out.append((name(n - 1), path, f'{n - 1}|{n}'))

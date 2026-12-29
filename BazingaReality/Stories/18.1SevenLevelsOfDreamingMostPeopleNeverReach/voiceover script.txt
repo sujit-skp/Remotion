@@ -1,0 +1,374 @@
+# SEG 0
+
+[quiet intensity] In a quiet sleep laboratory, a man lies completely motionless on a narrow bed.
+[quiet intensity] His eyelids are closed.
+[quiet intensity] His jaw is slack.
+[quiet intensity] Electrodes taped to his scalp confirm that his brain is deep inside rapid eye movement sleep, the stage where the body is paralyzed and the mind is sealed off from the outside world.
+[quiet intensity] Then, a researcher sitting in the next room speaks into a microphone.
+
+# SEG 1 gap=0.35
+
+[quiet intensity] "What is eight minus six?" the voice asks.
+[quiet intensity] The man does not wake up.
+[quiet intensity] His mouth does not move.
+[quiet intensity] His breathing stays slow and steady.
+[quiet intensity] Yet beneath his closed eyelids, his eyes suddenly flick left, right, left, right.
+[quiet intensity] Two distinct signals.
+[quiet intensity] Two.
+[quiet intensity] Eight minus six is two.
+
+# SEG 2
+
+[quiet intensity] That was not a scene from a science fiction thriller.
+[quiet intensity] That was a real, peer-reviewed experiment published in the journal Current Biology in 2021 by Karen Konkoly and an international team of researchers working across four independent laboratories in the United States, France, Germany, and the Netherlands.
+[quiet intensity] They had just achieved live, two-way communication with people who were sound asleep and actively dreaming.
+[quiet intensity] When the dreamers woke up afterward, some of them remembered hearing the questions woven right into their dreams.
+[quiet intensity] One heard a voice from outside, like the narrator of a movie.
+[quiet intensity] Another heard math problems coming through a car radio.
+
+# SEG 3
+
+[wry humor] Most of us treat sleep as a nightly power-down, a blank black screen between Tuesday night and Wednesday morning.
+[wry humor] Even Ethan, sitting on the edge of his bed at seven in the morning, rubs his eyes and mutters, "I didn't dream at all last night."
+[wry humor] Inside his skull, his Pink Brain doesn't even look up from its clipboard and replies, "Oh, we dreamed for two solid hours, Ethan.
+[wry humor] You just failed to save the file before closing the program."
+
+# SEG 4
+
+[confident] Your brain does not simply switch off when your head hits the pillow.
+[confident] Instead, it descends through distinct, measurable states of consciousness, levels of dreaming that range from the fragile fragments you lose before your feet touch the floor, all the way to states where the sleeping mind edits trauma, helps solve a Nobel Prize-winning puzzle, and even talks back to the waking world.
+
+# SEG 5 gap=0.35
+
+[confident] The seven levels are our own map, not an official scale, but each one rests on real research.
+[confident] To understand how a sleeping person can solve a math problem in real time, we have to start at the bottom of the ladder, at Level One: the dream you already forgot this morning.
+
+[calm wonder] For most of human history, scientists assumed sleep was a passive, uniform shutdown of the brain.
+[calm wonder] That assumption shattered in 1953 at the University of Chicago.
+[calm wonder] A graduate student named Eugene Aserinsky and his advisor, Nathaniel Kleitman, were watching sleeping infants and adults wired to early electroencephalograph machines.
+
+# SEG 6 gap=0.35
+
+[calm wonder] To their surprise, they noticed recurring periods during the night when the sleepers' eyes darted rapidly back and forth beneath their closed lids, while their brain waves suddenly sped up to look almost identical to an awake brain.
+[calm wonder] When Aserinsky and Kleitman woke volunteers during these periods of Rapid Eye Movement, or REM sleep, they got detailed dreams about three times out of four.
+
+# SEG 7
+
+[calm wonder] If you sleep a typical seven to eight hours, you cycle through REM sleep four or five times, spending roughly ninety minutes to two hours every single night immersed in rich, cinematic dreams.
+[calm wonder] Yet by the time you pour your morning coffee, most of that nightly cinema has vanished.
+[calm wonder] One popular estimate says ninety-five percent of it, and while nobody can measure that exactly, you know the feeling.
+[calm wonder] Why does your brain spend two hours writing, directing, and starring in an elaborate feature film, only to shred the script the second your alarm goes off?
+
+# SEG 8
+
+[calm wonder] A leading explanation lies in brain chemistry.
+[calm wonder] During waking life, your brain relies heavily on a neurotransmitter called norepinephrine, also known as noradrenaline, along with serotonin, to tag experiences as important and lock them into long-term memory through the hippocampus.
+[calm wonder] When you enter REM sleep, the brainstem regions that produce norepinephrine virtually shut down.
+
+# SEG 9 gap=0.35
+
+[calm wonder] Your brain is firing intensely, weaving together memories, emotions, and sensory imagery, but the chemical ink that helps write those experiences into permanent storage has nearly run dry.
+[calm wonder] Unless you wake up directly out of a REM cycle and immediately rehearse the dream while your waking chemistry floods back online, the memory evaporates like breath on cold glass.
+
+# SEG 10
+
+[wry humor] Picture Ethan bolting upright at six-thirty, eyes wide, whispering, "Wait, I just had the greatest movie idea of my entire life.
+[wry humor] There was a submarine, and my third-grade teacher was…"
+[wry humor] He reaches for his phone to type a note, gets distracted by a text about his car insurance, and three seconds later stares blankly at the screen.
+[wry humor] "What was the submarine doing?" he asks.
+[wry humor] His Pink Brain shrugs and tosses a crumpled script into a tiny trash can.
+[wry humor] "Gone forever, buddy.
+[wry humor] Should have paid for the cloud backup."
+
+# SEG 11
+
+[confident] That is Level One: the forgotten dream.
+[confident] Nearly everyone visits this level, almost every single night, unaware of how much mental life they are leaving behind in the dark.
+
+[confident] But you do not even have to reach deep REM sleep to encounter your brain's dream engine.
+[confident] Level Two happens much earlier, right on the razor-thin border between being awake and being asleep.
+[confident] Scientists call this the hypnagogic state, and if you have ever been drifting off on a couch and suddenly felt your entire body violently twitch as if you just tripped over a curb, you have already met it.
+
+# SEG 12
+
+[wry humor] That sudden jolt is called a hypnic jerk, or sleep start.
+[wry humor] Nobody has fully proven why it happens, but one popular idea is this.
+[wry humor] As your muscles relax and your heart rate slows, your brainstem may misread the drop in muscle tension as a literal physical fall.
+[wry humor] In a split second, it fires an emergency jolt down your spinal cord to catch you.
+
+# SEG 13 gap=0.35
+
+[wry humor] Ethan lies in bed, his leg kicks the mattress so hard the lamp rattles, and he gasps, "Why did I just fall off a roof?"
+[wry humor] His Pink Brain calmly sips tea and says, "Your heart rate dropped by four beats per minute.
+[wry humor] I assumed we were plummeting off a cliff.
+[wry humor] You're welcome."
+
+# SEG 14
+
+[calm wonder] Right alongside those physical jolts, the hypnagogic border produces brief, startlingly vivid flashes of imagery, phantom voices calling your name, or geometric patterns swirling behind your eyelids.
+[calm wonder] And in the year 2000, Harvard sleep researcher Robert Stickgold and his colleagues published a famous study in the journal Science that revealed just how strange this Level Two border really is.
+
+# SEG 15
+
+[calm wonder] Stickgold's team had volunteers play the video game Tetris for several hours over three days.
+[calm wonder] As the players drifted off to sleep at night, they were interrupted again and again at the edge of sleep, the hypnagogic phase, and asked what was going through their minds.
+[calm wonder] Over sixty percent of the participants reported seeing Tetris pieces falling and rotating behind their closed eyes.
+[calm wonder] That alone was fascinating, a phenomenon now famous as the Tetris Effect.
+
+# SEG 16
+
+[dramatic] But the truly mind-bending part of the study came when Stickgold invited five people with severe amnesia to play the exact same game.
+[dramatic] Because of damage to their hippocampi, these amnesiac patients could not form new conscious memories.
+[dramatic] They could not recall having played the game before.
+[dramatic] Yet when they drifted into Level Two, three of the five also reported seeing the game's falling, rotating shapes, even though they had no idea why those shapes were in their heads or where they had come from.
+
+# SEG 17
+
+[thoughtful reflection] Stickgold's study suggested that Level Two dreaming does not need your conscious memory system at all.
+[thoughtful reflection] At the edge of sleep, your brain is already replaying, sorting, and compressing the day's raw perceptual patterns automatically, beneath the surface of awareness.
+
+[confident] Once you cross that border and sink deeper into the night, you arrive at Level Three: the Believer.
+[confident] This is the classic, immersive REM dream, the level where you are walking through your childhood home, except the hallway opens into a grocery store, your dog is driving a forklift, and you accept every single second of it as completely, undeniably normal.
+
+# SEG 18
+
+[tense curiosity] Why do we fall for plots so absurd that we would laugh them off in half a second while awake?
+[tense curiosity] Brain imaging studies using PET scans and MRI have given us a strong clue.
+[tense curiosity] During REM sleep, the emotional and visual centers of your brain, especially the amygdala, the hippocampus, and the visual association cortex, light up with intense activity, sometimes even more active than when you are awake.
+[tense curiosity] At the exact same time, one critical region goes conspicuously quiet: the dorsolateral prefrontal cortex.
+
+# SEG 19
+
+[calm wonder] That region, tucked right behind your forehead, is your brain's chief fact-checker.
+[calm wonder] It handles logical reasoning, working memory, and reality testing.
+[calm wonder] When it powers down during REM sleep, the critical voice that normally says, "Wait a minute, dogs don't have commercial driver's licenses," is simply off duty.
+[calm wonder] Without your fact-checker, your brain accepts whatever sensory story it generates as one hundred percent real.
+
+# SEG 20
+
+[calm wonder] And notice what kind of stories Level Three loves to generate.
+[calm wonder] Surveys of thousands of dream reports show that bad feelings and bad situations, like fear, frustration, being chased, or failing an exam you forgot to study for, show up in dreams more often than pure bliss.
+[calm wonder] In 2000, Finnish cognitive neuroscientist Antti Revonsuo proposed an influential evolutionary explanation called the Threat Simulation Theory.
+
+# SEG 21 gap=0.35
+
+[calm wonder] Revonsuo argued that dreaming did not evolve as random mental static; it evolved as an ancient virtual reality simulator.
+[calm wonder] For our ancestors, practicing how to recognize a predator, escape an ambush, or navigate a social crisis while safely asleep carried almost no physical risk, and may have sharpened the skills they needed to survive the next day.
+
+# SEG 22
+
+[calm wonder] Of course, if your brain is running a full-body chase simulation, there is one obvious danger: you might actually leap out of bed and sprint into your bedroom wall.
+[calm wonder] To prevent that, your brainstem flips a safety switch during REM sleep called REM atonia.
+[calm wonder] Specialized neurons in the pons send inhibitory signals down your spinal cord, temporarily paralyzing almost all of your voluntary skeletal muscles.
+[calm wonder] Your heart keeps beating, your diaphragm keeps you breathing, and your eyes stay free to move.
+
+# SEG 23
+
+[calm wonder] That safety lock may also be why, in the middle of a Level Three chase dream, your legs so often feel like they are wading through wet cement.
+[calm wonder] Your motor cortex is screaming "Run!" but no feedback comes back from your paralyzed legs to say that they are moving.
+[calm wonder] Ethan is sprinting away from a giant stapler in his dream, his feet stuck in molasses, yelling, "Why can't I run faster?"
+[calm wonder] Inside his skull, his Pink Brain holds down a big red switch labeled paralysis and deadpans, "Because if I let go of this button, you're going to kick a hole through the drywall again."
+
+# SEG 24
+
+[thoughtful reflection] Threat Simulation Theory is still actively debated.
+[thoughtful reflection] Many researchers point out that dreams also process mundane memories and social relationships, not just mortal threats.
+[thoughtful reflection] But Level Three does reveal something profound.
+[thoughtful reflection] Your sleeping brain is not just passively replaying the past.
+[thoughtful reflection] It seems to be actively running simulations.
+
+[confident] Which brings us to Level Four: the Night Therapist.
+[confident] If you have ever gone to bed furious, heartbroken, or humiliated over something that happened during the day, and woken up the next morning feeling strangely calmer, like the sharp edges of the memory had been sanded down overnight, you have experienced Level Four.
+
+# SEG 25
+
+[calm wonder] We have a common saying that "time heals all wounds."
+[calm wonder] According to neuroscientist Matthew Walker at the University of California, Berkeley, it may not be just time.
+[calm wonder] It may be time spent in REM sleep.
+[calm wonder] In a 2011 study published in Current Biology, Walker and Els van der Helm showed healthy adults a series of emotionally provocative images while scanning their brains in an MRI machine.
+[calm wonder] Twelve hours later, the participants viewed the same images again.
+[calm wonder] Half of them had stayed awake during those twelve hours; the other half had slept a full night in the lab.
+
+# SEG 26
+
+[dramatic] The results were striking.
+[dramatic] The people who stayed awake showed just as much, or even slightly more, emotional reactivity in their amygdala the second time they saw the disturbing images.
+[dramatic] The people who slept, however, showed a clear drop in amygdala reactivity, paired with a stronger connection to their prefrontal cortex.
+[dramatic] Even more revealing, the brain wave recordings showed that the biggest emotional relief happened in the sleepers who had the lowest levels of stress-related brain activity during REM sleep.
+
+# SEG 27
+
+[thoughtful reflection] Remember that missing neurotransmitter from Level One, norepinephrine?
+[thoughtful reflection] The very same chemical shutdown that makes you forget your dreams may be the secret ingredient of Level Four.
+[thoughtful reflection] REM sleep is the one time in the day when norepinephrine, a key chemical of stress and alertness, drops to almost nothing.
+[thoughtful reflection] Walker's idea is that inside this chemically calm sanctuary, your brain can pull up painful, embarrassing, or frightening memories from the day and replay them without triggering a full-blown panic response.
+[thoughtful reflection] Bit by bit, it strips the bitter emotional sting away from the factual memory.
+[thoughtful reflection] You keep the lesson, without having to relive the wound.
+
+# SEG 28
+
+[thoughtful reflection] Walker calls this "overnight therapy."
+[thoughtful reflection] The idea is still being tested, but it may help explain why severe trauma can be so stubborn and exhausting.
+[thoughtful reflection] In people experiencing post-traumatic stress, norepinephrine can stay unusually high at night.
+[thoughtful reflection] If the stress chemical never fully switches off, the brain tries to run its Level Four emotional processing, fails to strip the fear away, and jolts the sleeper awake in a cold sweat, only to try again the next night in a repeating nightmare loop.
+[thoughtful reflection] It is one reason researchers have tested medications that block some of adrenaline's effects at night, and for some patients, though not all, the nightmares eased.
+
+# SEG 29
+
+[wry humor] Ethan lies awake staring at the ceiling after an awkward dinner where he accidentally called his boss "Mom."
+[wry humor] He groans, "I'm never going to recover from this.
+[wry humor] I have to move to another country."
+[wry humor] His Pink Brain pats a tiny therapist's notepad and says, "Just go to sleep, Ethan.
+[wry humor] Give me ninety minutes of zero adrenaline and I'll downgrade it from 'life-ruining catastrophe' to 'mildly funny story by Friday.'"
+
+[confident] Once your brain has cleared the emotional static at Level Four, it can reach an even rarer gear: Level Five, the Problem Solver.
+
+# SEG 30
+
+[tense curiosity] History is full of famous stories of breakthroughs arriving in dreams, and while some of them are romanticized legends, one of the most astonishing comes from a Nobel Prize winner's own account.
+[tense curiosity] Around 1920, a German-born pharmacologist named Otto Loewi was trying to settle one of the biggest debates in biology: do nerve cells communicate with each other purely through electrical sparks, or through chemical signals?
+[tense curiosity] He had no idea how to prove it.
+
+# SEG 31
+
+[dramatic] One night, Loewi woke from a dream with an experimental design crystal clear in his mind.
+[dramatic] He scribbled a few frantic notes on a scrap of paper and went back to sleep.
+[dramatic] The next morning, he couldn't read a single word of his own handwriting.
+[dramatic] That night, the dream returned.
+[dramatic] This time, Loewi didn't risk going back to bed.
+
+# SEG 32 gap=0.35
+
+[dramatic] At three in the morning, he walked straight to his laboratory and performed the experiment on two beating frog hearts, stimulating the vagus nerve of the first heart to slow it down, then transferring the fluid surrounding it to the second heart, which immediately slowed down too.
+[dramatic] That dream-born experiment helped prove that nerves speak in chemicals, and in 1936, Otto Loewi shared the Nobel Prize in Physiology or Medicine.
+
+# SEG 33
+
+[tense curiosity] For decades, scientists wondered if stories like Loewi's were just lucky flukes.
+[tense curiosity] Then, in 2010, Harvard researchers Erin Wamsley, Robert Stickgold, and their colleagues put Level Five to the test in a controlled study published in Current Biology.
+[tense curiosity] They asked ninety-nine volunteers to learn how to navigate a complex, three-dimensional virtual maze on a computer.
+[tense curiosity] Afterward, half of the participants stayed awake for ninety minutes, while the other half took a nap.
+
+# SEG 34
+
+[calm wonder] Five hours after the training, everyone was tested on the maze again.
+[calm wonder] The people who stayed awake, even those who actively thought about the maze during their break, showed almost no improvement.
+[calm wonder] The people who napped improved modestly.
+[calm wonder] But a tiny group of nappers, just four people, reported actually dreaming about the maze.
+[calm wonder] Their performance improved roughly ten times more than the nappers who didn't dream about it at all.
+[calm wonder] Four people is a small number, so treat it as a clue, not a law.
+
+# SEG 35
+
+[thoughtful reflection] Notice what they didn't do in their dreams.
+[thoughtful reflection] They weren't replaying the exact computer screen like a video recording.
+[thoughtful reflection] One dreamer dreamed of exploring bat caves; another dreamed of hearing the maze's background music while seeing people at checkpoints.
+[thoughtful reflection] In dreams, your brain seems to loosen the rigid, linear rules of waking logic and begin linking distant, seemingly unrelated memories together, a process called hyper-associativity.
+[thoughtful reflection] That may be why a problem that feels completely bricked at four in the afternoon can suddenly unlock after a night of sleep.
+
+# SEG 36
+
+[calm wonder] Harvard psychologist Deirdre Barrett has even studied whether you can intentionally nudge your brain into Level Five through a technique called dream incubation.
+[calm wonder] In her research with college students, she asked them to pick a specific personal or academic problem, and think about it for fifteen minutes right before falling asleep.
+[calm wonder] Within a week, roughly half of the students had dreamed about their chosen problem, and around half of those felt that a dream had given them an answer.
+
+# SEG 37
+
+[wry humor] Ethan tries this one night, staring intensely at his ceiling and whispering, "Okay, tonight I am going to dream about how to fix my budget."
+[wry humor] The next morning he wakes up and sighs, "I dreamed I was a raccoon trading shiny spoons for rent."
+[wry humor] His Pink Brain adjusts its glasses and says, "Hey, I gave you a barter economy.
+[wry humor] It's not my fault you don't appreciate lateral thinking."
+
+[wry humor] Still, at Level Five, you are just a passenger watching the show.
+[wry humor] You don't realize you are dreaming until you wake up.
+[wry humor] Level Six is where the passenger walks into the cockpit and grabs the controls: the Lucid Dreamer.
+
+# SEG 38
+
+[tense curiosity] For centuries, philosophers and psychologists argued that lucid dreaming, knowing you are dreaming while you are still inside the dream, was either a contradiction in terms or simply a brief micro-awakening.
+[tense curiosity] After all, how could anyone prove they were conscious while asleep?
+
+[dramatic] In 1975, a British doctoral researcher named Keith Hearne at the University of Hull devised a brilliant way to prove it objectively.
+[dramatic] He remembered one crucial quirk of REM atonia: while the rest of the body is paralyzed during REM sleep, the eye muscles are not.
+[dramatic] Hearne worked with a gifted lucid dreamer named Alan Worsley and agreed on a code beforehand.
+
+# SEG 39 gap=0.35
+
+[dramatic] Once Worsley realized he was dreaming inside the lab, he would deliberately move his eyes left and right, again and again, in a pattern no ordinary dream would make.
+[dramatic] On the morning of April 12, 1975, the electrooculogram needle on Hearne's machine recorded those deliberate left-right sweeps, while Worsley's brain waves confirmed he was deep in REM sleep.
+
+# SEG 40
+
+[calm wonder] A few years later, in the early 1980s, Stanford psychophysiologist Stephen LaBerge independently replicated and expanded this work, publishing studies that helped convince mainstream science that lucid dreaming is real and measurable.
+[calm wonder] Then in 2012, a small brain-scan case study caught a glimpse of what may make Level Six possible: during lucid dreaming, areas including that fact-checking dorsolateral prefrontal cortex, the very region that goes quiet at Level Three, became more active again, while the dreamer stayed in REM sleep.
+
+# SEG 41
+
+[dramatic] And that brings us right back to the astonishing 2021 Current Biology study we opened with.
+[dramatic] Karen Konkoly and her colleagues across four labs didn't just wait for lucid dreamers to send signals out; they sent questions in.
+[dramatic] While verified lucid dreamers were in REM sleep, researchers presented simple math problems through spoken audio, flashing lights, or gentle taps on the sleeper's hand.
+
+# SEG 42 gap=0.35
+
+[dramatic] Across 158 trials, the sleeping dreamers gave correct answers, with their eyes or tiny facial twitches, eighteen percent of the time, and clearly wrong answers only three percent of the time.
+[dramatic] The rest were unclear, or simply silent.
+[dramatic] Eighteen percent might sound modest, until you realize that a real, two-way conversation with a person inside a dream used to belong to science fiction.
+
+# SEG 43
+
+[wry humor] Ethan listens to this, wide-eyed, and says, "Wait, so if I become lucid, I can fly, visit Mars, and talk to scientists?"
+[wry humor] His Pink Brain deadpans, "Statistically, Ethan, the second you realize you're dreaming, you're going to get so excited your heart rate will spike and wake you up in four seconds.
+[wry humor] Try not to celebrate too hard."
+
+# SEG 44
+
+[thoughtful reflection] Indeed, surveys suggest that while roughly half of all people experience at least one spontaneous lucid dream in their lifetime, fewer than one in four reach Level Six even once a month.
+[thoughtful reflection] And staying there is a delicate balancing act.
+[thoughtful reflection] Lose focus, and you slip back into Level Three belief.
+[thoughtful reflection] Get too excited, and you wake up entirely.
+
+[confident] Which leaves us at the top of the ladder, the strangest realization of all: Level Seven, the Waking Dream.
+
+# SEG 45
+
+[tense curiosity] Wait, how can being awake be a level of dreaming?
+[tense curiosity] Ask Colombian-American neuroscientist Rodolfo Llinás, one of the pioneers of modern brain-wave research.
+[tense curiosity] In 1991, he and Denis Paré published an unsettling comparison of the dreaming brain and the waking brain.
+[tense curiosity] At the level of the thalamocortical loops, the rhythmic electrical circuits bouncing between the thalamus and the cerebral cortex that generate conscious experience, they argued, waking consciousness and REM dreaming are fundamentally the same kind of process.
+
+# SEG 46
+
+[calm wonder] Your brain does not passively record the outside world like a video camera.
+[calm wonder] Your skull is pitch black and completely silent.
+[calm wonder] All your brain ever receives are tiny electrical pulses traveling up nerves from your eyes, ears, and skin.
+[calm wonder] From those sparse signals, your brain constantly generates a full, three-dimensional, color-rendered simulation of reality from the inside out.
+
+# SEG 47
+
+[calm wonder] In other words, on this view, waking consciousness is essentially a dream, a dream that happens to be constrained and corrected in real time by incoming sensory data.
+[calm wonder] When you are awake, the outside world keeps your internal dream on a tight leash.
+[calm wonder] When you fall asleep and close the sensory gates, the leash comes off, and the exact same simulation engine keeps running on its own.
+
+# SEG 48
+
+[thoughtful reflection] That realization changes how you look at every single night of your life.
+[thoughtful reflection] Sleep is not an empty void where you lose a third of your existence.
+[thoughtful reflection] It is a nightly laboratory where your brain files memories, strips the sting off emotional pain, tests creative connections, and reminds you that the world you see with your eyes open is built by the very same storyteller that builds your dreams.
+
+# SEG 49
+
+[calm wonder] If you want to experience more of these deeper levels yourself, you do not need any gimmicks or expensive gadgets.
+[calm wonder] Two simple habits are a good place to start.
+[calm wonder] First, protect your final two hours of sleep.
+[calm wonder] Because REM periods get longer and richer in the second half of the night, cutting your sleep from eight hours to six doesn't just cost you a quarter of your sleep.
+
+# SEG 50 gap=0.35
+
+[calm wonder] It can cost you a much bigger share of your dreaming.
+[calm wonder] Second, keep a consistent wake time and spend thirty seconds lying still with your eyes closed before grabbing your phone.
+[calm wonder] Asking yourself, "What was I just thinking or seeing?" before the flood of waking notifications hits gives your memory a fighting chance to catch the dream before it dissolves.
+
+# SEG 51
+
+[calm wonder] And if the idea that your waking reality is just a dream guided by your senses sounds wild, wait until you see what happens when your brain starts generating those exact same vivid worlds while you are completely wide awake, without a single drop of drugs.
+[calm wonder] That is a story for another night, inside the eight levels of hallucination your own brain can create.
