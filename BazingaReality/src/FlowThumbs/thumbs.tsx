@@ -114,6 +114,10 @@ export const SPECS: readonly Spec[] = [
   { id: "FT182-2", file: "flow2-just-knocking", src: "flow/iq/scene032.png", lines: [{ t: "THEY HEAR" }, { t: "KNOCKING", color: YELLOW }], size: 104, top: 795, filter: "brightness(1.4) saturate(1.25) contrast(1.08)" },
   { id: "FT182-3", file: "flow3-fooled-in-hd", src: "flow/iq/scene043.png", lines: [{ t: "FOOLED" }, { t: "IN HD", color: YELLOW }], size: 130, top: 725, filter: "brightness(1.3) saturate(1.25) contrast(1.08)" },
   { id: "FT182-4", file: "flow4-four-worlds", src: "flow/iq/scene010.png", lines: [{ t: "FOUR WORLDS", color: YELLOW }], size: 140, top: 885, filter: "brightness(1.5) saturate(1.2)" },
+  // Story 18.3 — Eight Levels of Hallucination (the film's own Flow stills in public/flow/halluc/)
+  { id: "FT183-1", file: "flow1-whos-there", src: "flow/halluc/scene037.png", lines: [{ t: "WHO'S" }, { t: "THERE?", color: YELLOW }], size: 150, top: 200, filter: BRIGHT },
+  { id: "FT183-2", file: "flow2-not-there", src: "flow/halluc/scene029.png", lines: [{ t: "NOT THERE", color: RED }], size: 150, top: 850, filter: BRIGHT, shade: "light" },
+  { id: "FT183-3", file: "flow3-it-copies-her", src: "flow/halluc/scene036.png", lines: [{ t: "IT" }, { t: "COPIES" }, { t: "HER", color: RED }], size: 96, top: 200, filter: "brightness(1.4) saturate(1.25) contrast(1.08)" },
 ];
 
 export const THUMBS: readonly { readonly id: string; readonly file: string; readonly C: React.FC }[] = SPECS.map((s) => ({ id: s.id, file: s.file, C: makeThumb(s) }));
