@@ -13,13 +13,17 @@ choices or come from the repo-wide rules (root `CLAUDE.md`).
 
 | Rule | Value |
 |---|---|
-| Length | **40–45 min, never more** (user, 2026-11-27, after 06 Mongol ran 65 min). Check the script's word count BEFORE the voiceover: at our ~150 wpm that is **6,000–6,700 spoken words**; a longer script gets cut first, never voiced as is. (Reference 49:34; HistorySuitcase 47–60 min, Ziro History 35–70.) |
-| Resolution | 1920×1080 or above, 30 fps (reference: 1080p30) |
+| Length | **40+ min, always** (user, 2026-12-29; aim for 40–45. 002 Canada at 27 min is the only exception). Check the script's word count BEFORE the voiceover: at our measured pace (001 Cuba: 6,506 words = 40:04) that is **6,700–7,200 spoken words**; a longer script gets cut first, never voiced as is. 001 Cuba was already voiced at 40 min and stays as it is. |
+| Resolution | **1920×1080 master**, 30 fps (user, 2026-12-28, for the next six films; it was 4K). In a new story's `render-part.sh`: `render-parts.mjs` without `--4k`, `qc-video.sh --size 1920x1080`. Thumbnails: 3 JPGs of 3840×2160 (`tools/THUMBNAILS.md` in the repo root). |
 | Chapters | **one every ~3 min** (reference: 16 chapters in 49:34 (measured)); the first chapter is the hook, about 1 min |
 | Title shape | **Unique per film, from the film's own hook** (user, 2026-12-08). Do NOT lead with the niche template "The Entire History of X in N Minutes" — films 01–07 all did, and the same template on every upload risks YouTube's repetitive / inauthentic-content flag. Keep the searched phrases ("history of X", "N years of X history") in the description and tags instead. |
 | N in the title | only if a title uses a runtime; then the real runtime, rounded down |
 
 ### Topic choice
+**Big questions first** (user, 2026-12-28; evidence and film order: `GROWTH-PLAN.md`). Before any script, all three must be yes:
+(a) would someone who doesn't like history want the answer? (b) has a channel under 5K subs passed 10K views on this subject in the
+last two months? (c) is our question different from theirs? Then make the **title and thumbnail pair first**, check it at 168×94 px, and
+only then write the script. One question per film. Never two films on the same region in a row. The older list below ranks what is left.
 1. **A country, empire, war or revolution with a ready-made audience** (people from there and its diaspora search for their own history). Countries are the backbone.
 2. **Comparisons** ("why X rich, Y poor") are the strongest second type.
 3. **Topics in the news** get a boost (the reference hit 100K just after Israel's October 2026 election). Recent events stay "as of recording".
@@ -102,7 +106,8 @@ choices or come from the repo-wide rules (root `CLAUDE.md`).
 | Rule | Value |
 |---|---|
 | Narration speed | **our rule:** andrew-hd at 1× (no rate changes), aim 140–160 words/min. The reference runs ~168 wpm; we get its energy from short sentences, not speed. |
-| Length | **6,000–6,700 words max** (40–45 min at ~150 wpm). Count the words before voicing; trim or ask if over. |
+| Length | **6,700–7,200 words** (40–45 min; 6,506 words gave 40:04). Count the words before voicing; trim or ask if over. |
+| First 20 seconds | The film's one question and its stakes are spoken by 0:20; the rest of the hook row follows after that. |
 | Hook (first ~60 s) | (1) **open on the place** with one plain question ("Who does this land belong to?"); (2) **2–3 short human voices** with opposite answers; (3) **one striking number card** ("captured and recaptured 44 times, by one count"); (4) the **object or turning point** that starts the story; (5) the promise of what the film covers. Hook score 80–90 on `hookscore.py`. |
 | Structure | **Chain of cause and effect**: every chapter ends with the reason the next one happens. No "In year X… then in year Y…" lists. |
 | Fairness | On contested history, give **each side's experience side by side** (e.g. 1948 = War of Independence *and* Nakba). Attribute every disputed number to who reported it ("according to…", "by one count", "likely exaggerated"). |
@@ -119,7 +124,7 @@ do in Bazinga reality"). Headings exactly as in `publisher/PACKAGE-FORMAT.md`, `
 Reference: `Stories/01_Russia/Package.md`. Every line in it (bullets, cards, comments, replies) states only what the
 film says; check each against `Story Script.txt` / `research.md`.
 
-**`## YOUTUBE · Video`**: the joined 4K film, thumbnail, `made-for-kids: no`, `ai-content: no` (yes only when an
+**`## YOUTUBE · Video`**: the joined film (1080p, §1), thumbnail, `made-for-kids: no`, `ai-content: no` (yes only when an
 AI-looking image is used, in the film or the chosen thumbnail), `captions: voiceover.srt`, `language: en`,
 `category: Education`.
 
@@ -165,6 +170,8 @@ No AI disclaimer paragraph, and **never** "[NO AI]" anywhere (we use an AI voice
 
 **`## YOUTUBE · Pinned Comment`**: the comment question with 2–3 choices from the film + 👇.
 
+**Comments and Replies: skipped for the next six films** (2026-12-28). Never post invented viewer comments from our own or friends'
+accounts: YouTube treats that as fake engagement. Reply to real comments instead. The old spec, for reference only:
 **`## YOUTUBE · Comments`**: 20 in a casual viewer voice with emojis: 5 one-line, 10 two-line, 5 three-line. Mix
 favourite moments, the host's jokes, viewers from the countries on both sides thanking us for fairness, and a request
 for the next country (match the film's teaser).
@@ -240,4 +247,6 @@ The report that first described this video (`Downloads/forensic_video_analysis_r
 - **2026-11-24**: §4 — dated maps use period borders, not today's outlines (05 America fixes).
 - **2026-11-27**: §1/§5 — films are **40–45 min max** (user, after 06 Mongol came out at 65 min from a ~10,200-word script). Word-count gate before the voiceover.
 - **2026-12-08**: §1/§6 — titles must be unique per film (user: "we need unique title, to avoid inauthentic and repetitive content"). The "Entire History of X in N Minutes" template is dropped as title 1; 08 China leads with "The 4,000-Year Loop That Explains China".
+- **2026-12-28**: §1/§5/§6 — for the next six films: **25–30 min, 1080p, big questions first, title + thumbnail before the script**; no invented comments (user approved `GROWTH-PLAN.md`: 11 films had ~800 views). Checkpoint after six films: if none passed 1,000 views, stop and rethink.
+- **2026-12-29**: §1/§5 — films are **40+ minutes again** (user: "our rule is 40+ minutes"); 002 Canada (27:13) is the one exception. 1080p, big question first and title + thumbnail first stay.
 - **2026-12-31**: §1/§6 — thumbnails for every film are made the way 003 Finland's were (user: "strict and global rule"): YouTube research, painted Flow portraits, plain cutouts, 3 JPGs. Method: repo root `tools/THUMBNAILS.md`.

@@ -1,7 +1,9 @@
 # Quill & Kingdom History (YouTube @QuillAndKingdom)
 
-Fourth channel (started 2026-11-18): long illustrated history documentaries in the "The Entire History of X in N Minutes"
-format (**40–45 min max**, user 2026-11-27: check the script is ≤ ~6,700 words before voicing; trim, never voice a longer one), like HistorySuitcase / Ziro History. English. The user's old empty @HeavenWorshipSongs channel was
+Fourth channel (started 2026-11-18): illustrated history documentaries, one big question per film. For the next six films (user,
+2026-12-28): **40+ minutes, always** (user, 2026-12-29; 40–45 min, script 6,700–7,200 words counted before voicing; 002 Canada at 27 min is the only exception), 1080p master, big questions
+first, title + thumbnail settled before the script. Why, the film order and the stop-or-change checkpoint: `docs/GROWTH-PLAN.md`,
+read it before choosing a topic. (001 Cuba was already voiced at 40 min in 4K and stays so.) English. The user's old empty @HeavenWorshipSongs channel was
 renamed to this.
 
 - **Every video follows `docs/VIDEO-RULES.md`** (format, screen-time mix, pacing, shot types, script, description).
@@ -9,7 +11,7 @@ renamed to this.
   and its changelog (user, 2026-11-18: "we will follow the same and update in future").
 - **Every story ships a Bazinga-style package** (user, 2026-11-19): `Package.md` with 5 title + thumbnail pairs,
   the full description order (hashtags first, What you'll learn, Questions, all chapters, editing-service block,
-  sources, credits, subscribe line), tags, pinned comment, 20 comments + 20 replies, a community post (4 square
+  sources, credits, subscribe line), tags, pinned comment (no invented comments or replies, 2026-12-28), a community post (4 square
   cards + caption + poll), and a `## FACEBOOK · Post` section (title + description with hashtags, **≤ 2,200
   characters**, emoji counted as 2; user, 2026-11-21). Full rules: `docs/VIDEO-RULES.md` §6; reference `Stories/01_Russia/Package.md`.
 - **Package text is researched and unique per film** (user, 2026-12-08): search the topic first (competitor titles, real

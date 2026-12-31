@@ -96,3 +96,11 @@ DevKathaHQ/extension/flow_target.json
 prompts-*-done.txt
 *.status
 QuillAndKingdom/public/maps/*.bin
+
+# Never in git (user, 2026-12-29): voiceover pieces, lock files, and the logs/flag lists of test renders
+**/Stories/**/vo-parts/
+**/Stories/**/wry.txt
+**/Stories/**/*.lock
+**/Stories/**/renders/**/log.txt
+**/Stories/**/renders/**/flags.txt
+**/Stories/**/renders/**/flags.json
