@@ -1,0 +1,21 @@
+// 004 Kaliningrad — look sheet (KG-Look, one page per frame): every set with people in it, then the whole cast. For checking before building.
+import React from "react";
+import { AbsoluteFill, useCurrentFrame } from "remotion";
+import { CAST } from "./cast";
+import { F } from "./figure";
+import * as D from "./draw";
+const P: [string, React.ReactNode][] = [
+  ["OldTown day", <><D.OldTown /><F k="kant" x={420} y={1052} /><F k="lady" x={760} y={1052} /><F k="stroller" x={1500} y={1052} facing={-1} /></>],
+  ["OldTown fire", <><D.OldTown mode="fire" sec={1} /><F k="michael" x={960} y={1052} /></>], ["OldTown ruin", <><D.OldTown mode="ruin" sec={1} /><F k="frau" x={700} y={1052} /></>], ["OldTown snow", <D.OldTown mode="snow" sec={1} />], ["OldTown now", <><D.OldTown mode="now" /><F k="now" x={700} y={1052} /><F k="now2" x={1300} y={1052} /></>],
+  ["Street", <><D.Street /><F k="brown" x={700} y={1052} /></>], ["Street ruin", <><D.Street mode="ruin" sec={1} /><F k="red" x={700} y={1052} /></>], ["Street snow", <D.Street mode="snow" sec={1} soviet />], ["Street now", <D.Street mode="now" />],
+  ["Cellar", <><D.Cellar /><F k="lehndorff" x={960} y={1052} /><F k="nurse" x={1250} y={1052} /></>], ["Parlor", <><D.Parlor /><F k="mama" x={760} y={1052} /><F k="papa" x={1080} y={1052} violin sec={1} /></>], ["Parlor empty", <><D.Parlor empty /><D.Washer x={1300} y={1040} s={1.1} water /><F k="settlerw" x={800} y={1052} /></>],
+  ["Lagoon", <><D.Lagoon hole planes sec={1} /><D.Cart x={760} y={1000} s={1.2} sec={1} /></>], ["Port", <D.Port sec={1}><D.Steamer x={760} y={810} s={1.1} sec={1} /></D.Port>], ["Port big", <D.Port sec={1} night><D.Steamer x={760} y={810} s={1.1} big sec={1} /></D.Port>],
+  ["Rails", <><D.Rails sign="KALININGRAD" /><F k="elsa" x={900} y={1052} /><F k="agent" x={1300} y={1052} facing={-1} /></>], ["Rails snow", <D.Rails snow go={80} sec={1} open={0} />], ["Ward", <D.Ward />], ["Farmyard", <><D.Farmyard /><F k="farmer" x={760} y={1052} /><F k="farmwife" x={1050} y={1052} /><F k="girl" x={1300} y={1052} facing={-1} /></>], ["Farm snow", <D.Farmyard t="snow" sec={1} />], ["Woods", <><D.Woods night /><F k="girl" x={960} y={1052} /></>],
+  ["Tomb", <><D.Tomb mess words={["“A Russian Ivan stands over your ashes”"]} /><F k="red" x={440} y={1052} /></>], ["Cell", <D.Cell />], ["Court", <><D.CourtRoom /><F k="korkina" x={760} y={1052} /></>], ["Soviets build", <D.Soviets t="build" />], ["Soviets", <D.Soviets />], ["Soviets gone", <D.Soviets t="gone" />],
+  ["Potsdam", <D.Potsdam front={<D.Doc x={780} y={770} w={360} head="PROTOCOL" lines={["_"]} size={24} />}><F k="stalin" x={480} y={1000} /><F k="truman" x={960} y={980} /><F k="attlee" x={1440} y={1000} facing={-1} /></D.Potsdam>], ["Market", <D.Market sec={1} />],
+  ["Bridges", <><rect width={1920} height={1080} fill="#2f6d92" /><D.BridgeMap x={520} y={560} s={0.9} path={D.TRY} walk={1} /><D.BridgeMap x={1430} y={560} s={0.9} gone={[1, 3, 0, 2].slice(0, 2)} path={D.WALK} walk={1} end="END" /></>],
+  ["Props", <><rect width={1920} height={1080} fill="#8fb4a0" /><D.Dog x={200} y={300} /><D.Bowl x={420} y={300} /><D.Bread x={640} y={300} n={4} /><D.Loaf x={900} y={300} /><D.NameTag x={1240} y={240} t="GISELA" cross={1} /><D.Sledge x={1620} y={300} /><D.Sign x={300} y={700} t="TILSIT" sub="SOVETSK" /><D.Cross x={620} y={700} /><D.Accordion x={800} y={640} sec={1} /><D.Violin x={1040} y={640} s={1.6} bow={0} /><D.Washer x={1320} y={740} /><D.Doc x={1440} y={420} w={420} head="REPORT" lines={["1. 400 grams", "2. 600 grams", "*3. 200 grams"]} seal="SECRET" /></>],
+];
+const names = Object.keys(CAST), PAGES = P.length + Math.ceil(names.length / 14);
+export const LOOK_PAGES = PAGES;
+export const Look: React.FC = () => { const f = useCurrentFrame(); return <AbsoluteFill style={{ background: "#d9cdb4" }}><svg viewBox="0 0 1920 1080"><D.Defs />{f < P.length ? <>{P[f][1]}<text x={20} y={40} fontSize={34} fill="#fff" stroke="#000" strokeWidth={6} paintOrder="stroke">{P[f][0]}</text></> : names.slice((f - P.length) * 14, (f - P.length + 1) * 14).map((k, i) => <g key={k}><F k={k} x={150 + (i % 7) * 270} y={500 + Math.floor(i / 7) * 530} s={1.05} star={k === "michael"} /><text x={150 + (i % 7) * 270} y={535 + Math.floor(i / 7) * 530} textAnchor="middle" fontSize={26}>{k}</text></g>)}</svg></AbsoluteFill>; };

@@ -141,3 +141,11 @@ After each film, note at 48 hours and 7 days: impressions, click-through rate, a
 
 **Checkpoint after six films:** if none has passed 1,000 views, stop long films on this channel and rethink the format. Do not
 start topics 18–35 before then.
+
+## 8. Update 31 Dec 2026 (fresh public data)
+
+- 991 long history films from channels under 1,000 subs, last ~30 days: median 43 views, 4.8% passed 1,000. Titles starting "Why": 6.8%.
+  Titles with "history of / entire / complete / full": **0.4%** (1 of 263), so never again. (§2.4 said the formula doesn't matter; that sample
+  was made of videos found by title type.) Length makes no difference: 25-38 min 5.6%, 38-60 min 5.5%.
+- What works for channels with 200-1,000 subs: one odd, human question about Germany, Russia or WWII that nobody has asked yet.
+- Next film: **004 Kaliningrad** (`Stories/004_KaliningradWhereDidEveryoneGo/topic.md`). It replaces the order in §4 after Finland.

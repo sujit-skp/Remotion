@@ -1,0 +1,14 @@
+{
+ "lonW": 9.5,
+ "lonE": 30.5,
+ "latS": 51.5,
+ "latN": 60.5,
+ "parallel": 56.0,
+ "width": 3840,
+ "height": 2943,
+ "source": "NASA Blue Marble Next Generation (August 2004), via NASA GIBS, public domain",
+ "graded": [
+  0.5,
+  1.25
+ ]
+}

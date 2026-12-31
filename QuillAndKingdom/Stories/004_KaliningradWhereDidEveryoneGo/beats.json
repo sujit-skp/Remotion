@@ -1,0 +1,4421 @@
+[
+{
+"i": 0,
+"ch": 0,
+"par": 0,
+"w0": 0,
+"start": 0.052,
+"end": 6.022,
+"text": "How do you lose a hundred thousand people? In 1945, all it took was one line that nobody wrote."
+},
+{
+"i": 1,
+"ch": 0,
+"par": 0,
+"w0": 19,
+"start": 6.81,
+"end": 8.012,
+"text": "So where did everyone go?"
+},
+{
+"i": 2,
+"ch": 0,
+"par": 1,
+"w0": 24,
+"start": 9.046,
+"end": 13.186,
+"text": "That summer, the winners of World War Two handed a German city to Stalin."
+},
+{
+"i": 3,
+"ch": 0,
+"par": 1,
+"w0": 38,
+"start": 13.68,
+"end": 19.78,
+"text": "They described the new border very carefully. They did not write down one word about the people who were still living inside it."
+},
+{
+"i": 4,
+"ch": 0,
+"par": 2,
+"w0": 61,
+"start": 20.746,
+"end": 25.506,
+"text": "The city was called Königsberg. Germans had lived in it for almost seven hundred years."
+},
+{
+"i": 5,
+"ch": 0,
+"par": 2,
+"w0": 76,
+"start": 26.25,
+"end": 31.28,
+"text": "Today it is Kaliningrad. It belongs to Russia, and nearly half a million people live there."
+},
+{
+"i": 6,
+"ch": 0,
+"par": 2,
+"w0": 92,
+"start": 32.09,
+"end": 34.73,
+"text": "Hardly any of them have a grandmother who was born in it."
+},
+{
+"i": 7,
+"ch": 0,
+"par": 3,
+"w0": 104,
+"start": 35.476,
+"end": 44.476,
+"text": "This is not a small question. It's as if you came back to a city the size of Tampa after a few years, and the houses were still there, and the river, and the tram lines."
+},
+{
+"i": 8,
+"ch": 0,
+"par": 3,
+"w0": 140,
+"start": 45.28,
+"end": 48.13,
+"text": "But every single name on every door had changed."
+},
+{
+"i": 9,
+"ch": 0,
+"par": 4,
+"w0": 149,
+"start": 49.156,
+"end": 53.376,
+"text": "Before the war, this city had three hundred and seventy-two thousand people."
+},
+{
+"i": 10,
+"ch": 0,
+"par": 4,
+"w0": 161,
+"start": 54.15,
+"end": 57.4,
+"text": "Three years after the war, almost every German was gone."
+},
+{
+"i": 11,
+"ch": 0,
+"par": 4,
+"w0": 171,
+"start": 57.878,
+"end": 60.771,
+"text": "And for more than forty years, you were not supposed to ask."
+},
+{
+"i": 12,
+"ch": 0,
+"par": 5,
+"w0": 183,
+"start": 61.813,
+"end": 64.263,
+"text": "It turns out that there were four ways out of Königsberg."
+},
+{
+"i": 13,
+"ch": 0,
+"par": 5,
+"w0": 194,
+"start": 65.047,
+"end": 67.677,
+"text": "One went over the ice. One went into the ground."
+},
+{
+"i": 14,
+"ch": 0,
+"par": 5,
+"w0": 204,
+"start": 68.457,
+"end": 75.157,
+"text": "One went into another country, under another name. And the last one left from the main station, with a policeman checking the list."
+},
+{
+"i": 15,
+"ch": 0,
+"par": 6,
+"w0": 227,
+"start": 75.923,
+"end": 77.633,
+"text": "We are going to walk all four of them."
+},
+{
+"i": 16,
+"ch": 0,
+"par": 6,
+"w0": 236,
+"start": 78.417,
+"end": 80.277,
+"text": "And we will do it with people who were there."
+},
+{
+"i": 17,
+"ch": 0,
+"par": 6,
+"w0": 246,
+"start": 81.057,
+"end": 86.917,
+"text": "A boy with a violin, who was hated by one army for being Jewish, and locked up by the next one for being German."
+},
+{
+"i": 18,
+"ch": 0,
+"par": 6,
+"w0": 270,
+"start": 87.727,
+"end": 92.618,
+"text": "A Russian teacher who saw two children eating out of a dog's bowl, and wrote a letter about it."
+},
+{
+"i": 19,
+"ch": 0,
+"par": 6,
+"w0": 289,
+"start": 92.618,
+"end": 94.511,
+"text": "That letter cost her five years."
+},
+{
+"i": 20,
+"ch": 0,
+"par": 7,
+"w0": 295,
+"start": 95.542,
+"end": 102.642,
+"text": "And a philosopher who had been dead since 1804, and who turned out to be the only citizen that nobody could move."
+},
+{
+"i": 21,
+"ch": 0,
+"par": 8,
+"w0": 317,
+"start": 103.662,
+"end": 105.502,
+"text": "But first you need to know about the bridges."
+},
+{
+"i": 22,
+"ch": 0,
+"par": 8,
+"w0": 326,
+"start": 106.256,
+"end": 109.496,
+"text": "Because this city was famous for a walk that nobody could finish."
+},
+{
+"i": 23,
+"ch": 1,
+"par": 9,
+"w0": 338,
+"start": 110.068,
+"end": 114.628,
+"text": "Königsberg stood on a river with two islands in it, and seven bridges tied the pieces together."
+},
+{
+"i": 24,
+"ch": 1,
+"par": 9,
+"w0": 355,
+"start": 115.377,
+"end": 118.557,
+"text": "People liked to stroll there on Sundays, and somebody made up a game."
+},
+{
+"i": 25,
+"ch": 1,
+"par": 9,
+"w0": 368,
+"start": 119.327,
+"end": 122.847,
+"text": "Can you cross all seven bridges, and never use the same one twice?"
+},
+{
+"i": 26,
+"ch": 1,
+"par": 10,
+"w0": 381,
+"start": 123.623,
+"end": 129.953,
+"text": "Everybody tried. Nobody could do it. In the 1730s, the mathematician Leonhard Euler proved why."
+},
+{
+"i": 27,
+"ch": 1,
+"par": 10,
+"w0": 396,
+"start": 130.747,
+"end": 134.477,
+"text": "It wasn't bad luck, he said. The city itself made it impossible."
+},
+{
+"i": 28,
+"ch": 1,
+"par": 10,
+"w0": 408,
+"start": 135.218,
+"end": 140.437,
+"text": "That proof started a whole new branch of mathematics, and it must have ruined a lot of Sunday walks."
+},
+{
+"i": 29,
+"ch": 1,
+"par": 11,
+"w0": 427,
+"start": 141.437,
+"end": 145.187,
+"text": "Keep those bridges in mind. At the end of this story, we will count them again."
+},
+{
+"i": 30,
+"ch": 1,
+"par": 12,
+"w0": 443,
+"start": 145.937,
+"end": 155.367,
+"text": "The city began with an invasion. In 1255, German crusading knights built a castle here, on land that belonged to a Baltic people called the Prussians."
+},
+{
+"i": 31,
+"ch": 1,
+"par": 12,
+"w0": 469,
+"start": 156.181,
+"end": 159.571,
+"text": "The knights took the land, and over time they took the name as well."
+},
+{
+"i": 32,
+"ch": 1,
+"par": 12,
+"w0": 483,
+"start": 160.331,
+"end": 164.491,
+"text": "The first Prussians lost their language, and by the eighteenth century it was gone."
+},
+{
+"i": 33,
+"ch": 1,
+"par": 12,
+"w0": 497,
+"start": 165.235,
+"end": 169.778,
+"text": "So the first people who disappeared from this place were not Germans. Remember that."
+},
+{
+"i": 34,
+"ch": 1,
+"par": 13,
+"w0": 511,
+"start": 170.567,
+"end": 178.557,
+"text": "After that, it was never a simple town. Germans ran it, but Poles, Lithuanians, French Protestants and Jews lived there too."
+},
+{
+"i": 35,
+"ch": 1,
+"par": 13,
+"w0": 532,
+"start": 179.351,
+"end": 183.371,
+"text": "For about two hundred years, its dukes were vassals of the king of Poland."
+},
+{
+"i": 36,
+"ch": 1,
+"par": 13,
+"w0": 546,
+"start": 184.091,
+"end": 189.081,
+"text": "Later, the first king of Prussia crowned himself in its castle, in 1701."
+},
+{
+"i": 37,
+"ch": 1,
+"par": 13,
+"w0": 559,
+"start": 190.261,
+"end": 197.371,
+"text": "Even the Russians had a turn. They held the city for four years in the middle of the eighteenth century, and then they gave it back."
+},
+{
+"i": 38,
+"ch": 1,
+"par": 14,
+"w0": 585,
+"start": 198.087,
+"end": 200.427,
+"text": "One man watched them come and go from his window."
+},
+{
+"i": 39,
+"ch": 1,
+"par": 14,
+"w0": 595,
+"start": 201.191,
+"end": 207.201,
+"text": "Immanuel Kant was born here, taught here and died here, and he almost never left the area."
+},
+{
+"i": 40,
+"ch": 1,
+"par": 14,
+"w0": 612,
+"start": 208.034,
+"end": 214.117,
+"text": "He became one of the most famous thinkers in the world without, as far as anyone can tell, seeing much of it."
+},
+{
+"i": 41,
+"ch": 1,
+"par": 15,
+"w0": 634,
+"start": 214.669,
+"end": 219.809,
+"text": "There is a story that people set their clocks by him, because he took his walk at the same time every day."
+},
+{
+"i": 42,
+"ch": 1,
+"par": 15,
+"w0": 656,
+"start": 220.558,
+"end": 224.458,
+"text": "It may be too good to be true. But it tells you how the city saw itself."
+},
+{
+"i": 43,
+"ch": 1,
+"par": 15,
+"w0": 673,
+"start": 225.158,
+"end": 232.828,
+"text": "Tidy, educated, and a little proud of it. Two hundred years later, the philosopher Hannah Arendt grew up in the same streets."
+},
+{
+"i": 44,
+"ch": 1,
+"par": 16,
+"w0": 695,
+"start": 233.634,
+"end": 238.364,
+"text": "By 1939, Königsberg was the easternmost big city in Germany."
+},
+{
+"i": 45,
+"ch": 1,
+"par": 16,
+"w0": 705,
+"start": 239.128,
+"end": 244.028,
+"text": "It had trams, a zoo, a university, a port, and a castle in the middle."
+},
+{
+"i": 46,
+"ch": 1,
+"par": 16,
+"w0": 720,
+"start": 244.838,
+"end": 250.088,
+"text": "It was cut off from the rest of the country by a strip of Poland, and that made people nervous, and angry."
+},
+{
+"i": 47,
+"ch": 1,
+"par": 17,
+"w0": 742,
+"start": 250.893,
+"end": 256.349,
+"text": "In 1933, more than half of the city's voters chose a man who promised to fix that."
+},
+{
+"i": 48,
+"ch": 2,
+"par": 18,
+"w0": 759,
+"start": 257.093,
+"end": 264.863,
+"text": "Michael Wieck was born in Königsberg in 1928. His parents were both musicians, and they had started the city's string quartet."
+},
+{
+"i": 49,
+"ch": 2,
+"par": 18,
+"w0": 780,
+"start": 265.727,
+"end": 270.097,
+"text": "He was a relative of Clara Schumann, one of the great pianists of the century before."
+},
+{
+"i": 50,
+"ch": 2,
+"par": 18,
+"w0": 796,
+"start": 270.877,
+"end": 273.447,
+"text": "In another decade, he would have had an easy life."
+},
+{
+"i": 51,
+"ch": 2,
+"par": 19,
+"w0": 806,
+"start": 274.373,
+"end": 275.623,
+"text": "But his mother was Jewish."
+},
+{
+"i": 52,
+"ch": 2,
+"par": 20,
+"w0": 811,
+"start": 276.413,
+"end": 280.473,
+"text": "In 1933, there were about thirty-two hundred Jews in the city."
+},
+{
+"i": 53,
+"ch": 2,
+"par": 20,
+"w0": 822,
+"start": 281.237,
+"end": 284.577,
+"text": "They lost their jobs, their shops, and then their schools."
+},
+{
+"i": 54,
+"ch": 2,
+"par": 20,
+"w0": 832,
+"start": 285.027,
+"end": 289.775,
+"text": "In November 1938, the great synagogue was destroyed in one night."
+},
+{
+"i": 55,
+"ch": 2,
+"par": 20,
+"w0": 843,
+"start": 290.437,
+"end": 293.767,
+"text": "That same year, Michael's sister was sent to a boarding school in Scotland."
+},
+{
+"i": 56,
+"ch": 2,
+"par": 20,
+"w0": 856,
+"start": 294.257,
+"end": 297.407,
+"text": "She survived the war because another girl's place had come free."
+},
+{
+"i": 57,
+"ch": 2,
+"par": 21,
+"w0": 867,
+"start": 298.463,
+"end": 301.353,
+"text": "Michael stayed. He was made to work in factories."
+},
+{
+"i": 58,
+"ch": 2,
+"par": 21,
+"w0": 876,
+"start": 301.857,
+"end": 307.787,
+"text": "In 1941 he had his bar mitzvah in a small prayer hall, because the synagogue was rubble."
+},
+{
+"i": 59,
+"ch": 2,
+"par": 21,
+"w0": 893,
+"start": 308.537,
+"end": 310.887,
+"text": "And then he had to sew a yellow star on his coat."
+},
+{
+"i": 60,
+"ch": 2,
+"par": 22,
+"w0": 905,
+"start": 311.574,
+"end": 320.038,
+"text": "On June 24, 1942, a train took four hundred and sixty-five Jewish men, women and children away from this city and the land around it."
+},
+{
+"i": 61,
+"ch": 2,
+"par": 22,
+"w0": 930,
+"start": 320.886,
+"end": 326.428,
+"text": "They were taken to a killing site near Minsk, and almost all of them were murdered soon after they arrived."
+},
+{
+"i": 62,
+"ch": 2,
+"par": 23,
+"w0": 950,
+"start": 327.475,
+"end": 332.155,
+"text": "Michael's father was not Jewish, and that one fact kept the boy and his mother off the lists."
+},
+{
+"i": 63,
+"ch": 2,
+"par": 24,
+"w0": 968,
+"start": 332.697,
+"end": 335.527,
+"text": "So this is the first thing to say about who vanished from Königsberg."
+},
+{
+"i": 64,
+"ch": 2,
+"par": 24,
+"w0": 981,
+"start": 336.386,
+"end": 339.336,
+"text": "The first neighbors to be put on trains were put there by their own city."
+},
+{
+"i": 65,
+"ch": 2,
+"par": 25,
+"w0": 996,
+"start": 340.352,
+"end": 348.492,
+"text": "And there is a second thing. When Germany attacked the Soviet Union in 1941, one of its three great army groups started from right here."
+},
+{
+"i": 66,
+"ch": 2,
+"par": 25,
+"w0": 1021,
+"start": 348.986,
+"end": 351.856,
+"text": "It drove north, and it closed the ring around Leningrad."
+},
+{
+"i": 67,
+"ch": 2,
+"par": 25,
+"w0": 1031,
+"start": 352.666,
+"end": 356.296,
+"text": "In the siege that followed, hundreds of thousands of people starved."
+},
+{
+"i": 68,
+"ch": 2,
+"par": 25,
+"w0": 1042,
+"start": 357.116,
+"end": 360.826,
+"text": "In the whole war, about twenty-seven million Soviet citizens died."
+},
+{
+"i": 69,
+"ch": 2,
+"par": 26,
+"w0": 1052,
+"start": 361.492,
+"end": 369.972,
+"text": "By 1944, tens of thousands of forced laborers worked in and around the city, many of them taken from Poland and the Soviet Union."
+},
+{
+"i": 70,
+"ch": 2,
+"par": 26,
+"w0": 1076,
+"start": 370.496,
+"end": 374.026,
+"text": "They wore patches on their clothes, so that everyone could see where they came from."
+},
+{
+"i": 71,
+"ch": 2,
+"par": 27,
+"w0": 1091,
+"start": 375.058,
+"end": 379.427,
+"text": "None of that makes what comes next right. But you can't understand it if you leave it out."
+},
+{
+"i": 72,
+"ch": 2,
+"par": 27,
+"w0": 1109,
+"start": 380.253,
+"end": 383.708,
+"text": "The soldiers who were on their way to Königsberg had not left it out."
+},
+{
+"i": 73,
+"ch": 3,
+"par": 28,
+"w0": 1123,
+"start": 384.748,
+"end": 390.418,
+"text": "For most of the war, Königsberg was lucky. It was so far from England that bombers could hardly reach it."
+},
+{
+"i": 74,
+"ch": 3,
+"par": 29,
+"w0": 1143,
+"start": 391.158,
+"end": 398.563,
+"text": "In late August 1944, they did. A hundred and seventy-four British Lancasters flew about nineteen hundred miles, there and back."
+},
+{
+"i": 75,
+"ch": 3,
+"par": 29,
+"w0": 1163,
+"start": 399.347,
+"end": 400.887,
+"text": "Most of their bombs missed the center."
+},
+{
+"i": 76,
+"ch": 3,
+"par": 29,
+"w0": 1170,
+"start": 401.686,
+"end": 405.069,
+"text": "Three nights later, they came again, and they did not miss."
+},
+{
+"i": 77,
+"ch": 3,
+"par": 30,
+"w0": 1181,
+"start": 406.073,
+"end": 412.843,
+"text": "The old town burned for days. The three small medieval towns that had grown into Königsberg were almost wiped out in one night."
+},
+{
+"i": 78,
+"ch": 3,
+"par": 30,
+"w0": 1204,
+"start": 413.257,
+"end": 416.667,
+"text": "The cathedral was left as a shell. So was the castle."
+},
+{
+"i": 79,
+"ch": 3,
+"par": 30,
+"w0": 1215,
+"start": 417.437,
+"end": 424.437,
+"text": "The university where Kant had taught was gone. By the British count, four out of every ten homes in the city were destroyed."
+},
+{
+"i": 80,
+"ch": 3,
+"par": 31,
+"w0": 1238,
+"start": 425.393,
+"end": 430.933,
+"text": "\"The people of Königsberg will never erase those nights of terror from their memory,\" Michael Wieck wrote later."
+},
+{
+"i": 81,
+"ch": 3,
+"par": 31,
+"w0": 1256,
+"start": 431.677,
+"end": 433.327,
+"text": "He was sixteen when he lived through them."
+},
+{
+"i": 82,
+"ch": 3,
+"par": 32,
+"w0": 1264,
+"start": 433.879,
+"end": 437.299,
+"text": "About forty people lived through the second raid under the tower of the cathedral."
+},
+{
+"i": 83,
+"ch": 3,
+"par": 32,
+"w0": 1278,
+"start": 438.078,
+"end": 443.458,
+"text": "And on the outside of that same cathedral, on the northeast corner, there was a stone hall with a tomb in it."
+},
+{
+"i": 84,
+"ch": 3,
+"par": 32,
+"w0": 1300,
+"start": 444.268,
+"end": 446.238,
+"text": "Everything around it was on fire."
+},
+{
+"i": 85,
+"ch": 3,
+"par": 32,
+"w0": 1306,
+"start": 446.76,
+"end": 451.426,
+"text": "Kant's tomb was still standing in the morning. He was having a better war than his city."
+},
+{
+"i": 86,
+"ch": 3,
+"par": 33,
+"w0": 1323,
+"start": 452.447,
+"end": 456.355,
+"text": "Two of the seven bridges did not survive the bombing. That left five."
+},
+{
+"i": 87,
+"ch": 3,
+"par": 34,
+"w0": 1336,
+"start": 457.257,
+"end": 461.047,
+"text": "The front was now about a hundred miles away, and it was getting closer."
+},
+{
+"i": 88,
+"ch": 3,
+"par": 34,
+"w0": 1350,
+"start": 461.791,
+"end": 465.641,
+"text": "Everyone knew what was coming. There was still time to get the women and children out."
+},
+{
+"i": 89,
+"ch": 3,
+"par": 34,
+"w0": 1366,
+"start": 466.131,
+"end": 469.341,
+"text": "There were trains, there were roads, and there were months."
+},
+{
+"i": 90,
+"ch": 3,
+"par": 35,
+"w0": 1376,
+"start": 470.398,
+"end": 472.582,
+"text": "There was also a man with a phone who said no."
+},
+{
+"i": 91,
+"ch": 4,
+"par": 36,
+"w0": 1387,
+"start": 473.59,
+"end": 483.29,
+"text": "His name was Erich Koch. He was the Nazi boss of East Prussia, and he had also run occupied Ukraine, where his rule was so brutal that his name was a curse."
+},
+{
+"i": 92,
+"ch": 4,
+"par": 36,
+"w0": 1419,
+"start": 484.084,
+"end": 487.654,
+"text": "He knew better than most people what the Red Army had to be angry about."
+},
+{
+"i": 93,
+"ch": 4,
+"par": 37,
+"w0": 1434,
+"start": 488.3,
+"end": 493.56,
+"text": "In October 1944, Soviet troops broke into East Prussia for the first time."
+},
+{
+"i": 94,
+"ch": 4,
+"par": 37,
+"w0": 1447,
+"start": 494.284,
+"end": 498.494,
+"text": "When they were pushed out again, civilians were found murdered in a village called Nemmersdorf."
+},
+{
+"i": 95,
+"ch": 4,
+"par": 37,
+"w0": 1462,
+"start": 499.184,
+"end": 503.724,
+"text": "German propaganda put it in every cinema, and it added horrors of its own."
+},
+{
+"i": 96,
+"ch": 4,
+"par": 37,
+"w0": 1476,
+"start": 504.504,
+"end": 509.064,
+"text": "What exactly happened there is still argued over. But the message to the public was clear."
+},
+{
+"i": 97,
+"ch": 4,
+"par": 37,
+"w0": 1492,
+"start": 509.564,
+"end": 510.534,
+"text": "This is what is coming."
+},
+{
+"i": 98,
+"ch": 4,
+"par": 38,
+"w0": 1497,
+"start": 511.53,
+"end": 514.38,
+"text": "So people wanted to leave. And Koch would not let them."
+},
+{
+"i": 99,
+"ch": 4,
+"par": 39,
+"w0": 1508,
+"start": 515.45,
+"end": 521.52,
+"text": "Packing was called defeatism. Leaving without permission was a crime, and there were orders to shoot people for it."
+},
+{
+"i": 100,
+"ch": 4,
+"par": 39,
+"w0": 1527,
+"start": 522.284,
+"end": 525.944,
+"text": "The plans for the evacuation did exist. They were lying in drawers."
+},
+{
+"i": 101,
+"ch": 4,
+"par": 39,
+"w0": 1539,
+"start": 526.465,
+"end": 531.518,
+"text": "But a province that is winning doesn't need to run away, and officially, Germany was winning."
+},
+{
+"i": 102,
+"ch": 4,
+"par": 40,
+"w0": 1555,
+"start": 532.553,
+"end": 537.075,
+"text": "The great Soviet attack began on January 13, 1945."
+},
+{
+"i": 103,
+"ch": 4,
+"par": 40,
+"w0": 1564,
+"start": 537.831,
+"end": 542.491,
+"text": "For a week, Koch still said no. On January 20, he said yes."
+},
+{
+"i": 104,
+"ch": 4,
+"par": 40,
+"w0": 1577,
+"start": 543.291,
+"end": 546.511,
+"text": "Two days later, the last refugee train left Königsberg."
+},
+{
+"i": 105,
+"ch": 4,
+"par": 40,
+"w0": 1586,
+"start": 547.051,
+"end": 549.131,
+"text": "And after that, the tracks to the west were cut."
+},
+{
+"i": 106,
+"ch": 4,
+"par": 41,
+"w0": 1596,
+"start": 550.098,
+"end": 553.01,
+"text": "He had given more than two million people about two days."
+},
+{
+"i": 107,
+"ch": 4,
+"par": 42,
+"w0": 1607,
+"start": 553.562,
+"end": 556.522,
+"text": "It was the middle of winter, and it was far below freezing."
+},
+{
+"i": 108,
+"ch": 4,
+"par": 42,
+"w0": 1619,
+"start": 557.211,
+"end": 561.741,
+"text": "Everybody who could walk was suddenly on the road, with horse carts, prams and sledges."
+},
+{
+"i": 109,
+"ch": 4,
+"par": 42,
+"w0": 1634,
+"start": 562.541,
+"end": 566.401,
+"text": "They were mostly women, children and old people, because the men were in the army."
+},
+{
+"i": 110,
+"ch": 4,
+"par": 43,
+"w0": 1649,
+"start": 567.237,
+"end": 567.667,
+"text": "And Koch?"
+},
+{
+"i": 111,
+"ch": 4,
+"par": 43,
+"w0": 1651,
+"start": 568.464,
+"end": 572.901,
+"text": "He told everyone else to hold out to the end, and he moved to a safer town on the coast."
+},
+{
+"i": 112,
+"ch": 4,
+"par": 43,
+"w0": 1671,
+"start": 573.647,
+"end": 576.407,
+"text": "In April he left on an icebreaker, with his luggage."
+},
+{
+"i": 113,
+"ch": 4,
+"par": 43,
+"w0": 1681,
+"start": 577.227,
+"end": 580.977,
+"text": "He was found four years later in West Germany, living under a false name."
+},
+{
+"i": 114,
+"ch": 4,
+"par": 44,
+"w0": 1695,
+"start": 581.729,
+"end": 585.709,
+"text": "The people he had held back were still there, on the wrong side of the Russian army."
+},
+{
+"i": 115,
+"ch": 4,
+"par": 44,
+"w0": 1712,
+"start": 586.503,
+"end": 590.693,
+"text": "By land, there was no way west anymore. But there was the sea."
+},
+{
+"i": 116,
+"ch": 4,
+"par": 44,
+"w0": 1725,
+"start": 591.423,
+"end": 595.273,
+"text": "And in front of the sea, there was a lagoon, and the lagoon was frozen."
+},
+{
+"i": 117,
+"ch": 5,
+"par": 45,
+"w0": 1740,
+"start": 596.339,
+"end": 604.519,
+"text": "This is the first way out. It is a strip of sand, about forty miles long, with the open Baltic on one side and a shallow lagoon on the other."
+},
+{
+"i": 118,
+"ch": 5,
+"par": 45,
+"w0": 1770,
+"start": 605.033,
+"end": 608.193,
+"text": "If you could get across the ice to the sand, you could walk to a port."
+},
+{
+"i": 119,
+"ch": 5,
+"par": 45,
+"w0": 1786,
+"start": 608.963,
+"end": 611.143,
+"text": "And if you got to a port, there might be a ship."
+},
+{
+"i": 120,
+"ch": 5,
+"par": 46,
+"w0": 1798,
+"start": 612.079,
+"end": 617.709,
+"text": "So they drove onto the ice. Farm wagons with whole families in them, one behind the other, in the wind."
+},
+{
+"i": 121,
+"ch": 5,
+"par": 46,
+"w0": 1818,
+"start": 618.443,
+"end": 620.923,
+"text": "A path across the ice was marked with lamps."
+},
+{
+"i": 122,
+"ch": 5,
+"par": 46,
+"w0": 1827,
+"start": 621.435,
+"end": 626.551,
+"text": "Soviet planes bombed it. Many wagons broke through, with the horses still in harness."
+},
+{
+"i": 123,
+"ch": 5,
+"par": 46,
+"w0": 1841,
+"start": 627.344,
+"end": 629.333,
+"text": "The ones behind had to drive around the hole."
+},
+{
+"i": 124,
+"ch": 5,
+"par": 47,
+"w0": 1850,
+"start": 630.326,
+"end": 634.026,
+"text": "At the ports, the navy started one of the biggest sea rescues in history."
+},
+{
+"i": 125,
+"ch": 5,
+"par": 47,
+"w0": 1864,
+"start": 634.79,
+"end": 642.19,
+"text": "In about fifteen weeks, it carried something like eight or nine hundred thousand civilians across the Baltic, and hundreds of thousands of soldiers."
+},
+{
+"i": 126,
+"ch": 5,
+"par": 48,
+"w0": 1887,
+"start": 643.006,
+"end": 650.156,
+"text": "Not every ship arrived. On January 30, a Soviet submarine fired at a former cruise liner, the Wilhelm Gustloff."
+},
+{
+"i": 127,
+"ch": 5,
+"par": 48,
+"w0": 1906,
+"start": 650.84,
+"end": 654.32,
+"text": "More than ten thousand people were on board, by the best count we have."
+},
+{
+"i": 128,
+"ch": 5,
+"par": 48,
+"w0": 1920,
+"start": 655.05,
+"end": 657.9,
+"text": "She sank in under an hour, in icy water."
+},
+{
+"i": 129,
+"ch": 5,
+"par": 48,
+"w0": 1929,
+"start": 658.68,
+"end": 660.37,
+"text": "About nine thousand of them died."
+},
+{
+"i": 130,
+"ch": 5,
+"par": 48,
+"w0": 1935,
+"start": 660.802,
+"end": 664.46,
+"text": "No other single ship has ever taken so many people with it."
+},
+{
+"i": 131,
+"ch": 5,
+"par": 49,
+"w0": 1947,
+"start": 665.012,
+"end": 669.282,
+"text": "And on those same roads, in those same days, there was another march."
+},
+{
+"i": 132,
+"ch": 5,
+"par": 49,
+"w0": 1960,
+"start": 670.011,
+"end": 675.531,
+"text": "The SS was driving thousands of Jewish prisoners, most of them women, from Königsberg to the coast."
+},
+{
+"i": 133,
+"ch": 5,
+"par": 49,
+"w0": 1977,
+"start": 676.251,
+"end": 679.061,
+"text": "Refugees in wagons passed them, going the other way."
+},
+{
+"i": 134,
+"ch": 5,
+"par": 49,
+"w0": 1986,
+"start": 679.571,
+"end": 683.371,
+"text": "About three thousand were still alive when they reached a village called Palmnicken."
+},
+{
+"i": 135,
+"ch": 5,
+"par": 49,
+"w0": 1999,
+"start": 684.151,
+"end": 688.241,
+"text": "At the end of January, the guards took them down to the beach at night, and shot them."
+},
+{
+"i": 136,
+"ch": 5,
+"par": 49,
+"w0": 2017,
+"start": 688.999,
+"end": 691.169,
+"text": "Fewer than twenty are known to have survived."
+},
+{
+"i": 137,
+"ch": 5,
+"par": 50,
+"w0": 2025,
+"start": 692.196,
+"end": 694.859,
+"text": "Two columns of people walked through the same snow."
+},
+{
+"i": 138,
+"ch": 5,
+"par": 50,
+"w0": 2034,
+"start": 695.377,
+"end": 697.996,
+"text": "Only one of them got into the family stories."
+},
+{
+"i": 139,
+"ch": 5,
+"par": 51,
+"w0": 2043,
+"start": 699.032,
+"end": 701.382,
+"text": "Most of the people of East Prussia did get away."
+},
+{
+"i": 140,
+"ch": 5,
+"par": 51,
+"w0": 2053,
+"start": 702.146,
+"end": 706.346,
+"text": "Of about two and a half million, roughly two million had left before the war ended."
+},
+{
+"i": 141,
+"ch": 5,
+"par": 51,
+"w0": 2069,
+"start": 707.086,
+"end": 709.306,
+"text": "So this is the biggest part of the answer."
+},
+{
+"i": 142,
+"ch": 5,
+"par": 51,
+"w0": 2078,
+"start": 709.806,
+"end": 714.986,
+"text": "Most of the missing people went west, in the winter of 1945, with whatever they could carry."
+},
+{
+"i": 143,
+"ch": 5,
+"par": 52,
+"w0": 2095,
+"start": 716.032,
+"end": 719.462,
+"text": "One of them was a baby from Tilsit, a town in the north of the province."
+},
+{
+"i": 144,
+"ch": 5,
+"par": 52,
+"w0": 2111,
+"start": 720.296,
+"end": 726.116,
+"text": "His mother got him onto a train. He grew up in Germany, moved to Canada, and called himself John Kay."
+},
+{
+"i": 145,
+"ch": 5,
+"par": 52,
+"w0": 2131,
+"start": 726.888,
+"end": 730.158,
+"text": "Years later his band recorded a song called Born to Be Wild."
+},
+{
+"i": 146,
+"ch": 5,
+"par": 52,
+"w0": 2143,
+"start": 730.697,
+"end": 734.572,
+"text": "The band was called Steppenwolf. That is German for a wolf of the steppe."
+},
+{
+"i": 147,
+"ch": 5,
+"par": 52,
+"w0": 2157,
+"start": 735.37,
+"end": 738.922,
+"text": "The wolf is going to come back in this story, and it won't be a song."
+},
+{
+"i": 148,
+"ch": 5,
+"par": 53,
+"w0": 2173,
+"start": 739.967,
+"end": 744.467,
+"text": "Because not everyone made it to the ice. In Königsberg, the ring had closed."
+},
+{
+"i": 149,
+"ch": 6,
+"par": 54,
+"w0": 2187,
+"start": 745.467,
+"end": 749.747,
+"text": "Hitler had declared the city a fortress, and that meant that nobody was allowed to give it up."
+},
+{
+"i": 150,
+"ch": 6,
+"par": 54,
+"w0": 2205,
+"start": 750.231,
+"end": 752.731,
+"text": "General Otto Lasch had the job of holding it."
+},
+{
+"i": 151,
+"ch": 6,
+"par": 54,
+"w0": 2214,
+"start": 753.401,
+"end": 758.981,
+"text": "Michael Wieck was still inside, and so was a young doctor called Hans von Lehndorff, who ran a hospital."
+},
+{
+"i": 152,
+"ch": 6,
+"par": 54,
+"w0": 2233,
+"start": 759.751,
+"end": 762.701,
+"text": "He'd had a chance to leave, and he had stayed with his patients."
+},
+{
+"i": 153,
+"ch": 6,
+"par": 55,
+"w0": 2246,
+"start": 763.253,
+"end": 766.063,
+"text": "For more than two months, the city lived in its cellars."
+},
+{
+"i": 154,
+"ch": 6,
+"par": 55,
+"w0": 2257,
+"start": 766.802,
+"end": 771.262,
+"text": "Then, on April 6, the Red Army opened fire with thousands of guns."
+},
+{
+"i": 155,
+"ch": 6,
+"par": 55,
+"w0": 2270,
+"start": 772.082,
+"end": 780.592,
+"text": "In four days, it fought its way in, house by house, and some of the hardest fighting was at the main station, from one wagon to the next."
+},
+{
+"i": 156,
+"ch": 6,
+"par": 56,
+"w0": 2298,
+"start": 781.268,
+"end": 785.858,
+"text": "Lasch asked for permission to surrender. The answer was to fight to the last soldier."
+},
+{
+"i": 157,
+"ch": 6,
+"par": 56,
+"w0": 2313,
+"start": 786.632,
+"end": 789.472,
+"text": "On the evening of April 9, he surrendered anyway."
+},
+{
+"i": 158,
+"ch": 6,
+"par": 56,
+"w0": 2322,
+"start": 790.322,
+"end": 794.226,
+"text": "Hitler had him sentenced to death from far away, and his family was arrested."
+},
+{
+"i": 159,
+"ch": 6,
+"par": 56,
+"w0": 2336,
+"start": 795.034,
+"end": 798.342,
+"text": "Moscow fired a salute from three hundred and twenty-four guns."
+},
+{
+"i": 160,
+"ch": 6,
+"par": 57,
+"w0": 2346,
+"start": 799.164,
+"end": 804.184,
+"text": "For the people who came up from the cellars, the battle was over, and the worst days were just starting."
+},
+{
+"i": 161,
+"ch": 6,
+"par": 58,
+"w0": 2366,
+"start": 804.816,
+"end": 811.136,
+"text": "Soldiers looted, burned, killed, and raped women and girls, for days, and nobody stopped them."
+},
+{
+"i": 162,
+"ch": 6,
+"par": 58,
+"w0": 2381,
+"start": 811.845,
+"end": 814.815,
+"text": "The doctor wrote in his diary that he could not even pray anymore."
+},
+{
+"i": 163,
+"ch": 6,
+"par": 58,
+"w0": 2394,
+"start": 815.615,
+"end": 818.065,
+"text": "\"Can one write about these things at all?\" he asked."
+},
+{
+"i": 164,
+"ch": 6,
+"par": 58,
+"w0": 2404,
+"start": 818.465,
+"end": 821.635,
+"text": "He did, and it is one of the most important records that we have."
+},
+{
+"i": 165,
+"ch": 6,
+"par": 58,
+"w0": 2418,
+"start": 822.345,
+"end": 824.805,
+"text": "There were also Soviet officers who tried to stop it."
+},
+{
+"i": 166,
+"ch": 6,
+"par": 58,
+"w0": 2428,
+"start": 825.575,
+"end": 830.795,
+"text": "One of them, Lev Kopelev, was arrested, and he spent years in the camps for \"pity for the enemy.\""
+},
+{
+"i": 167,
+"ch": 6,
+"par": 59,
+"w0": 2447,
+"start": 831.821,
+"end": 839.061,
+"text": "Then many of the survivors were rounded up, and marched around the countryside for days in long columns, while the security police checked them."
+},
+{
+"i": 168,
+"ch": 6,
+"par": 59,
+"w0": 2471,
+"start": 839.515,
+"end": 844.245,
+"text": "The doctor walked with them. When they came back, a lot of their homes were burned out, or taken."
+},
+{
+"i": 169,
+"ch": 6,
+"par": 60,
+"w0": 2490,
+"start": 845.241,
+"end": 848.051,
+"text": "For Michael Wieck, this should have been the day that he was saved."
+},
+{
+"i": 170,
+"ch": 6,
+"par": 60,
+"w0": 2503,
+"start": 848.725,
+"end": 851.065,
+"text": "The people who had wanted to murder him were gone."
+},
+{
+"i": 171,
+"ch": 6,
+"par": 60,
+"w0": 2513,
+"start": 851.885,
+"end": 856.345,
+"text": "But the Soviet authorities did not treat the few surviving Jews of the city as victims."
+},
+{
+"i": 172,
+"ch": 6,
+"par": 60,
+"w0": 2529,
+"start": 856.875,
+"end": 859.815,
+"text": "To them, a boy who spoke German was a German."
+},
+{
+"i": 173,
+"ch": 6,
+"par": 60,
+"w0": 2539,
+"start": 860.595,
+"end": 862.655,
+"text": "They put him in a prison camp on the edge of the city."
+},
+{
+"i": 174,
+"ch": 6,
+"par": 61,
+"w0": 2552,
+"start": 863.661,
+"end": 868.831,
+"text": "He was sixteen years old. Hitler's state had marked him for death, because he was not German enough."
+},
+{
+"i": 175,
+"ch": 6,
+"par": 61,
+"w0": 2570,
+"start": 869.524,
+"end": 872.567,
+"text": "Now he was behind Soviet wire, because he was."
+},
+{
+"i": 176,
+"ch": 7,
+"par": 62,
+"w0": 2579,
+"start": 873.341,
+"end": 875.041,
+"text": "Now we come to the missing line."
+},
+{
+"i": 177,
+"ch": 7,
+"par": 63,
+"w0": 2586,
+"start": 875.781,
+"end": 880.969,
+"text": "In July 1945, Stalin, Truman and Churchill met at Potsdam, outside Berlin."
+},
+{
+"i": 178,
+"ch": 7,
+"par": 63,
+"w0": 2598,
+"start": 881.693,
+"end": 884.903,
+"text": "Stalin wanted Königsberg, and he had wanted it for years."
+},
+{
+"i": 179,
+"ch": 7,
+"par": 63,
+"w0": 2608,
+"start": 885.413,
+"end": 890.703,
+"text": "In 1943, he had told the others that Russia needed ports that didn't freeze."
+},
+{
+"i": 180,
+"ch": 7,
+"par": 63,
+"w0": 2622,
+"start": 891.243,
+"end": 894.893,
+"text": "And he added that, historically, this was ancient Slavic land."
+},
+{
+"i": 181,
+"ch": 7,
+"par": 63,
+"w0": 2632,
+"start": 895.675,
+"end": 900.925,
+"text": "That was news to the historians. The Prussians had been a Baltic people, and the Germans were Germans."
+},
+{
+"i": 182,
+"ch": 7,
+"par": 64,
+"w0": 2650,
+"start": 902.005,
+"end": 905.215,
+"text": "But what he really wanted was the port, and a piece of Germany."
+},
+{
+"i": 183,
+"ch": 7,
+"par": 64,
+"w0": 2663,
+"start": 905.999,
+"end": 910.759,
+"text": "He thought that his country had paid for it, with far more dead than America and Britain put together."
+},
+{
+"i": 184,
+"ch": 7,
+"par": 65,
+"w0": 2682,
+"start": 911.311,
+"end": 916.351,
+"text": "Nobody argued much. The paper they signed at the beginning of August has a short section on the city."
+},
+{
+"i": 185,
+"ch": 7,
+"par": 65,
+"w0": 2701,
+"start": 917.1,
+"end": 922.74,
+"text": "It describes the new border, and it says that America and Britain will support the transfer when there is a peace treaty."
+},
+{
+"i": 186,
+"ch": 7,
+"par": 66,
+"w0": 2723,
+"start": 923.796,
+"end": 927.666,
+"text": "The same paper has another section, about moving Germans out of eastern Europe."
+},
+{
+"i": 187,
+"ch": 7,
+"par": 66,
+"w0": 2736,
+"start": 928.07,
+"end": 931.43,
+"text": "It says that this should be done in \"an orderly and humane manner.\""
+},
+{
+"i": 188,
+"ch": 7,
+"par": 66,
+"w0": 2749,
+"start": 932.19,
+"end": 936.99,
+"text": "And it names the countries. Poland. Czechoslovakia. Hungary."
+},
+{
+"i": 189,
+"ch": 7,
+"par": 67,
+"w0": 2757,
+"start": 937.987,
+"end": 940.443,
+"text": "Not the Soviet Union. Not Königsberg."
+},
+{
+"i": 190,
+"ch": 7,
+"par": 68,
+"w0": 2763,
+"start": 941.373,
+"end": 946.553,
+"text": "A historian from Kaliningrad, Yury Kostyashov, has spent years in the archives on this."
+},
+{
+"i": 191,
+"ch": 7,
+"par": 68,
+"w0": 2777,
+"start": 947.087,
+"end": 949.987,
+"text": "His conclusion is that these people had simply been forgotten."
+},
+{
+"i": 192,
+"ch": 7,
+"par": 68,
+"w0": 2787,
+"start": 950.777,
+"end": 954.477,
+"text": "The Soviet side gave the impression that hardly any Germans were left there."
+},
+{
+"i": 193,
+"ch": 7,
+"par": 68,
+"w0": 2800,
+"start": 955.257,
+"end": 956.697,
+"text": "And the Allies did not ask."
+},
+{
+"i": 194,
+"ch": 7,
+"par": 69,
+"w0": 2806,
+"start": 957.693,
+"end": 964.733,
+"text": "But the Soviet army was counting. In that same summer, its own files show well over a hundred thousand Germans in the region."
+},
+{
+"i": 195,
+"ch": 7,
+"par": 69,
+"w0": 2829,
+"start": 965.267,
+"end": 967.567,
+"text": "One table says about a hundred and thirty thousand."
+},
+{
+"i": 196,
+"ch": 7,
+"par": 69,
+"w0": 2838,
+"start": 968.277,
+"end": 972.037,
+"text": "Another adds up to a hundred and forty. More than six out of ten were women."
+},
+{
+"i": 197,
+"ch": 7,
+"par": 70,
+"w0": 2854,
+"start": 973.111,
+"end": 978.383,
+"text": "So think about what that means. They were not prisoners of war, and they were not citizens."
+},
+{
+"i": 198,
+"ch": 7,
+"par": 70,
+"w0": 2871,
+"start": 979.239,
+"end": 982.401,
+"text": "They could not leave, because leaving needed a permit."
+},
+{
+"i": 199,
+"ch": 7,
+"par": 70,
+"w0": 2880,
+"start": 982.893,
+"end": 989.284,
+"text": "And they were not in the plan. Nobody had promised to feed them, and nobody had promised to let them go."
+},
+{
+"i": 200,
+"ch": 7,
+"par": 70,
+"w0": 2901,
+"start": 990.134,
+"end": 995.59,
+"text": "For the next two years, a hundred thousand people were living in a gap between two paragraphs."
+},
+{
+"i": 201,
+"ch": 7,
+"par": 71,
+"w0": 2918,
+"start": 996.626,
+"end": 998.576,
+"text": "And that is where the second way out begins."
+},
+{
+"i": 202,
+"ch": 7,
+"par": 71,
+"w0": 2927,
+"start": 999.34,
+"end": 1000.33,
+"text": "It is the shortest one."
+},
+{
+"i": 203,
+"ch": 8,
+"par": 72,
+"w0": 2932,
+"start": 1001.076,
+"end": 1005.526,
+"text": "In October 1945, a Soviet officer wrote a report about bread."
+},
+{
+"i": 204,
+"ch": 8,
+"par": 73,
+"w0": 2943,
+"start": 1006.486,
+"end": 1016.276,
+"text": "It is a plain document, with numbered points. Point one: about sixteen thousand Germans were doing unskilled work, and they got four hundred grams of bread a day."
+},
+{
+"i": 205,
+"ch": 8,
+"par": 73,
+"w0": 2971,
+"start": 1017.04,
+"end": 1021.02,
+"text": "Point two: about eleven hundred specialists, and they got six hundred."
+},
+{
+"i": 206,
+"ch": 8,
+"par": 73,
+"w0": 2982,
+"start": 1021.8,
+"end": 1025.16,
+"text": "Point three: forty-two thousand people who could not work."
+},
+{
+"i": 207,
+"ch": 8,
+"par": 73,
+"w0": 2991,
+"start": 1025.7,
+"end": 1030.37,
+"text": "They were children, old people and the sick. They could have two hundred grams."
+},
+{
+"i": 208,
+"ch": 8,
+"par": 74,
+"w0": 3005,
+"start": 1031.392,
+"end": 1032.349,
+"text": "If they paid for it."
+},
+{
+"i": 209,
+"ch": 8,
+"par": 75,
+"w0": 3010,
+"start": 1032.901,
+"end": 1036.481,
+"text": "Most of them had no money. Two hundred grams of bread is a few slices."
+},
+{
+"i": 210,
+"ch": 8,
+"par": 75,
+"w0": 3025,
+"start": 1037.19,
+"end": 1041.15,
+"text": "Two historians, one German and one Russian, worked it out from that report."
+},
+{
+"i": 211,
+"ch": 8,
+"par": 75,
+"w0": 3038,
+"start": 1041.94,
+"end": 1043.98,
+"text": "It was about a fifth of what a body needs."
+},
+{
+"i": 212,
+"ch": 8,
+"par": 76,
+"w0": 3048,
+"start": 1044.756,
+"end": 1047.936,
+"text": "The working day was twelve hours, and there were no free Sundays."
+},
+{
+"i": 213,
+"ch": 8,
+"par": 76,
+"w0": 3060,
+"start": 1048.71,
+"end": 1051.75,
+"text": "Drinking water came from the ponds that the fire brigade used."
+},
+{
+"i": 214,
+"ch": 8,
+"par": 76,
+"w0": 3071,
+"start": 1052.43,
+"end": 1056.32,
+"text": "In the hospital for infections, most of the patients were lying two to a bed."
+},
+{
+"i": 215,
+"ch": 8,
+"par": 77,
+"w0": 3086,
+"start": 1057.266,
+"end": 1067.558,
+"text": "Then typhus came, and typhoid. Between September 1945 and May 1946, a Soviet military file counts twenty-one thousand, one hundred and eleven dead."
+},
+{
+"i": 216,
+"ch": 8,
+"par": 77,
+"w0": 3109,
+"start": 1067.991,
+"end": 1070.951,
+"text": "That is nine months, and it is only the epidemics."
+},
+{
+"i": 217,
+"ch": 8,
+"par": 77,
+"w0": 3119,
+"start": 1071.761,
+"end": 1074.301,
+"text": "For the city, it was about one person in three."
+},
+{
+"i": 218,
+"ch": 8,
+"par": 78,
+"w0": 3129,
+"start": 1075.337,
+"end": 1079.967,
+"text": "Michael Wieck was let out of the camp, and that winter he had pneumonia on both sides."
+},
+{
+"i": 219,
+"ch": 8,
+"par": 78,
+"w0": 3146,
+"start": 1080.771,
+"end": 1083.671,
+"text": "He lay in a ward where people died of hunger every day."
+},
+{
+"i": 220,
+"ch": 8,
+"par": 78,
+"w0": 3158,
+"start": 1084.191,
+"end": 1086.551,
+"text": "In the next bed there was a boy of thirteen."
+},
+{
+"i": 221,
+"ch": 8,
+"par": 78,
+"w0": 3168,
+"start": 1087.291,
+"end": 1088.661,
+"text": "Nobody ever came to visit him."
+},
+{
+"i": 222,
+"ch": 8,
+"par": 78,
+"w0": 3174,
+"start": 1089.44,
+"end": 1097.248,
+"text": "\"He died almost without a sound,\" Wieck wrote. Michael lived because his mother came nearly every day with something from the black market."
+},
+{
+"i": 223,
+"ch": 8,
+"par": 78,
+"w0": 3197,
+"start": 1097.94,
+"end": 1100.248,
+"text": "A piece of bread. A little horse fat."
+},
+{
+"i": 224,
+"ch": 8,
+"par": 79,
+"w0": 3205,
+"start": 1101.006,
+"end": 1108.136,
+"text": "People ate grass, and they ate cats. A German doctor and the Soviet police both recorded cases of cannibalism."
+},
+{
+"i": 225,
+"ch": 8,
+"par": 79,
+"w0": 3224,
+"start": 1108.93,
+"end": 1111.41,
+"text": "We won't stay there, but it is in the files."
+},
+{
+"i": 226,
+"ch": 8,
+"par": 80,
+"w0": 3234,
+"start": 1112.496,
+"end": 1121.866,
+"text": "How many died? Nobody can say exactly. When the city fell, there were somewhere between sixty and a hundred and ten thousand Germans in it, depending on whom you ask."
+},
+{
+"i": 227,
+"ch": 8,
+"par": 80,
+"w0": 3264,
+"start": 1122.62,
+"end": 1126.16,
+"text": "By the summer of 1947, about twenty-five thousand were left."
+},
+{
+"i": 228,
+"ch": 8,
+"par": 80,
+"w0": 3274,
+"start": 1126.55,
+"end": 1128.03,
+"text": "Some of the others had got away."
+},
+{
+"i": 229,
+"ch": 8,
+"par": 80,
+"w0": 3281,
+"start": 1128.807,
+"end": 1130.157,
+"text": "A great many had not."
+},
+{
+"i": 230,
+"ch": 8,
+"par": 81,
+"w0": 3286,
+"start": 1130.699,
+"end": 1133.949,
+"text": "The Russians who came later saw it too, and they never forgot it."
+},
+{
+"i": 231,
+"ch": 8,
+"par": 81,
+"w0": 3299,
+"start": 1134.698,
+"end": 1139.458,
+"text": "A man called Vladimir Fomin saw a girl of about thirteen at the market, and she was selling a brush."
+},
+{
+"i": 232,
+"ch": 8,
+"par": 81,
+"w0": 3319,
+"start": 1140.258,
+"end": 1144.428,
+"text": "He wanted to give her ten rubles, but she wouldn't take a gift, so he had to buy the brush."
+},
+{
+"i": 233,
+"ch": 8,
+"par": 81,
+"w0": 3339,
+"start": 1144.97,
+"end": 1147.809,
+"text": "He watched her spend the money on one small piece of bread."
+},
+{
+"i": 234,
+"ch": 8,
+"par": 81,
+"w0": 3351,
+"start": 1148.575,
+"end": 1153.171,
+"text": "She wrapped it up very carefully, and she put it away, and she left."
+},
+{
+"i": 235,
+"ch": 8,
+"par": 82,
+"w0": 3365,
+"start": 1154.164,
+"end": 1156.954,
+"text": "One Russian woman remembered it from when she was a schoolgirl."
+},
+{
+"i": 236,
+"ch": 8,
+"par": 82,
+"w0": 3376,
+"start": 1157.738,
+"end": 1163.938,
+"text": "Every morning, she said, she met Germans in wooden shoes, pulling sledges with their dead sewn into sacks."
+},
+{
+"i": 237,
+"ch": 8,
+"par": 82,
+"w0": 3394,
+"start": 1164.468,
+"end": 1165.888,
+"text": "Her mother tried to comfort her."
+},
+{
+"i": 238,
+"ch": 8,
+"par": 82,
+"w0": 3400,
+"start": 1166.722,
+"end": 1171.058,
+"text": "\"In Leningrad, in the siege,\" she said, \"more of ours died.\""
+},
+{
+"i": 239,
+"ch": 8,
+"par": 83,
+"w0": 3411,
+"start": 1172.042,
+"end": 1176.712,
+"text": "Not everyone was willing to wait for that. And the first ones who worked out where to go were the children."
+},
+{
+"i": 240,
+"ch": 9,
+"par": 84,
+"w0": 3432,
+"start": 1177.742,
+"end": 1181.892,
+"text": "To the north and east of the city, across the river Neman, was Lithuania."
+},
+{
+"i": 241,
+"ch": 9,
+"par": 84,
+"w0": 3446,
+"start": 1182.376,
+"end": 1184.836,
+"text": "It had been occupied too, and it was poor."
+},
+{
+"i": 242,
+"ch": 9,
+"par": 84,
+"w0": 3455,
+"start": 1185.616,
+"end": 1187.936,
+"text": "But it had farms, and the farms had bread."
+},
+{
+"i": 243,
+"ch": 9,
+"par": 85,
+"w0": 3464,
+"start": 1188.992,
+"end": 1195.162,
+"text": "So children started to go there. At first they went for a day or two, to beg, and carried food back to their mothers."
+},
+{
+"i": 244,
+"ch": 9,
+"par": 85,
+"w0": 3488,
+"start": 1195.966,
+"end": 1203.096,
+"text": "They walked, or they climbed onto freight trains. And then one day, there was nobody left to carry it back to. So they stayed."
+},
+{
+"i": 245,
+"ch": 9,
+"par": 86,
+"w0": 3512,
+"start": 1203.832,
+"end": 1207.122,
+"text": "They slept in barns, in haystacks and in the woods."
+},
+{
+"i": 246,
+"ch": 9,
+"par": 86,
+"w0": 3522,
+"start": 1207.896,
+"end": 1211.906,
+"text": "Some were four or five years old, holding on to a bigger brother or sister."
+},
+{
+"i": 247,
+"ch": 9,
+"par": 86,
+"w0": 3537,
+"start": 1212.686,
+"end": 1219.576,
+"text": "The Lithuanians called them the little Germans. Much later, the Germans called them something else. Wolfskinder."
+},
+{
+"i": 248,
+"ch": 9,
+"par": 86,
+"w0": 3553,
+"start": 1220.375,
+"end": 1221.088,
+"text": "The wolf children."
+},
+{
+"i": 249,
+"ch": 9,
+"par": 87,
+"w0": 3556,
+"start": 1221.896,
+"end": 1228.456,
+"text": "Nobody knows how many there were. One careful estimate says about five thousand in Lithuania in 1948."
+},
+{
+"i": 250,
+"ch": 9,
+"par": 87,
+"w0": 3573,
+"start": 1229.62,
+"end": 1230.81,
+"text": "Others go a lot higher."
+},
+{
+"i": 251,
+"ch": 9,
+"par": 88,
+"w0": 3578,
+"start": 1231.352,
+"end": 1237.302,
+"text": "Many farmers took them in, and they took a real risk, because hiding Germans could get you into trouble with the police."
+},
+{
+"i": 252,
+"ch": 9,
+"par": 88,
+"w0": 3600,
+"start": 1238.061,
+"end": 1241.371,
+"text": "But there was a price. The child had to become somebody else."
+},
+{
+"i": 253,
+"ch": 9,
+"par": 88,
+"w0": 3612,
+"start": 1242.131,
+"end": 1246.961,
+"text": "A new first name, often a new family name, and not one word of German, ever."
+},
+{
+"i": 254,
+"ch": 9,
+"par": 88,
+"w0": 3628,
+"start": 1247.471,
+"end": 1249.921,
+"text": "If a stranger asks, you were always from here."
+},
+{
+"i": 255,
+"ch": 9,
+"par": 89,
+"w0": 3637,
+"start": 1251.105,
+"end": 1257.181,
+"text": "Imagine that you are seven. Your mother is dead, and the last thing that you still have from her is your name."
+},
+{
+"i": 256,
+"ch": 9,
+"par": 89,
+"w0": 3659,
+"start": 1257.982,
+"end": 1261.525,
+"text": "And the kindest person you have met in a year tells you to forget it."
+},
+{
+"i": 257,
+"ch": 9,
+"par": 90,
+"w0": 3674,
+"start": 1262.54,
+"end": 1266.48,
+"text": "Gisela Unterspann was fourteen when her grandmother starved to death next to her."
+},
+{
+"i": 258,
+"ch": 9,
+"par": 90,
+"w0": 3687,
+"start": 1266.954,
+"end": 1271.564,
+"text": "She walked to Lithuania, she learned the language, and she worked on a collective farm."
+},
+{
+"i": 259,
+"ch": 9,
+"par": 90,
+"w0": 3702,
+"start": 1272.334,
+"end": 1278.624,
+"text": "She told almost no one who she was. In 1961, through the Red Cross, a letter reached her."
+},
+{
+"i": 260,
+"ch": 9,
+"par": 90,
+"w0": 3720,
+"start": 1279.414,
+"end": 1283.894,
+"text": "\"Gislechen,\" her mother wrote, \"I am so happy to know that you are still alive.\""
+},
+{
+"i": 261,
+"ch": 9,
+"par": 91,
+"w0": 3735,
+"start": 1284.83,
+"end": 1288.73,
+"text": "Erna Schneider was put into a cattle wagon with other children, heading for Russia."
+},
+{
+"i": 262,
+"ch": 9,
+"par": 91,
+"w0": 3749,
+"start": 1289.224,
+"end": 1293.584,
+"text": "She got out, and ran into the forest. She made her life in Lithuania."
+},
+{
+"i": 263,
+"ch": 9,
+"par": 91,
+"w0": 3763,
+"start": 1294.364,
+"end": 1298.894,
+"text": "She did not talk openly about where she came from until the Soviet Union was gone."
+},
+{
+"i": 264,
+"ch": 9,
+"par": 92,
+"w0": 3779,
+"start": 1299.98,
+"end": 1302.08,
+"text": "Some of these children were too small to remember."
+},
+{
+"i": 265,
+"ch": 9,
+"par": 92,
+"w0": 3788,
+"start": 1302.824,
+"end": 1308.054,
+"text": "They grew up, they married, and they had grandchildren, and all they knew was that something was missing."
+},
+{
+"i": 266,
+"ch": 9,
+"par": 92,
+"w0": 3806,
+"start": 1308.536,
+"end": 1312.407,
+"text": "A song, perhaps. Or a word that nobody around them used."
+},
+{
+"i": 267,
+"ch": 9,
+"par": 93,
+"w0": 3817,
+"start": 1313.39,
+"end": 1317.01,
+"text": "So that is the third way out. You could leave Königsberg without leaving at all."
+},
+{
+"i": 268,
+"ch": 9,
+"par": 93,
+"w0": 3832,
+"start": 1317.744,
+"end": 1319.054,
+"text": "You just had to stop being from there."
+},
+{
+"i": 269,
+"ch": 9,
+"par": 94,
+"w0": 3840,
+"start": 1320.17,
+"end": 1323.63,
+"text": "Meanwhile, back in the empty houses, somebody new was unpacking."
+},
+{
+"i": 270,
+"ch": 10,
+"par": 95,
+"w0": 3850,
+"start": 1324.38,
+"end": 1327.78,
+"text": "In June 1946, an old man died in Moscow."
+},
+{
+"i": 271,
+"ch": 10,
+"par": 95,
+"w0": 3859,
+"start": 1328.544,
+"end": 1333.214,
+"text": "Mikhail Kalinin had been the official head of the Soviet state, which was a job without much power."
+},
+{
+"i": 272,
+"ch": 10,
+"par": 95,
+"w0": 3877,
+"start": 1333.974,
+"end": 1336.334,
+"text": "A month later, Königsberg was given his name."
+},
+{
+"i": 273,
+"ch": 10,
+"par": 95,
+"w0": 3885,
+"start": 1337.117,
+"end": 1338.596,
+"text": "He had several towns already."
+},
+{
+"i": 274,
+"ch": 10,
+"par": 96,
+"w0": 3890,
+"start": 1339.138,
+"end": 1342.578,
+"text": "Then the recruiters went out to the villages of Russia and Belarus."
+},
+{
+"i": 275,
+"ch": 10,
+"par": 96,
+"w0": 3902,
+"start": 1343.307,
+"end": 1349.037,
+"text": "The offer sounded wonderful. A free journey. A thousand rubles for the head of the family."
+},
+{
+"i": 276,
+"ch": 10,
+"par": 96,
+"w0": 3918,
+"start": 1349.817,
+"end": 1353.217,
+"text": "A house for nothing. A cow, or a loan to buy one."
+},
+{
+"i": 277,
+"ch": 10,
+"par": 96,
+"w0": 3930,
+"start": 1353.709,
+"end": 1358.58,
+"text": "Some of these people had been living in dugouts, because the German army had burned their villages down."
+},
+{
+"i": 278,
+"ch": 10,
+"par": 97,
+"w0": 3948,
+"start": 1359.65,
+"end": 1365.57,
+"text": "One of the state's own planners had warned that everybody should arrive before the middle of June, so that they could plant potatoes."
+},
+{
+"i": 279,
+"ch": 10,
+"par": 97,
+"w0": 3971,
+"start": 1366.344,
+"end": 1368.134,
+"text": "Moscow began at the end of August."
+},
+{
+"i": 280,
+"ch": 10,
+"par": 98,
+"w0": 3978,
+"start": 1369.12,
+"end": 1372.95,
+"text": "They came in freight wagons, for weeks, and they stepped out into another planet."
+},
+{
+"i": 281,
+"ch": 10,
+"par": 98,
+"w0": 3992,
+"start": 1373.404,
+"end": 1377.194,
+"text": "Red tiled roofs. Paved roads, with trees along them."
+},
+{
+"i": 282,
+"ch": 10,
+"par": 98,
+"w0": 4001,
+"start": 1377.924,
+"end": 1385.004,
+"text": "Cellars full of glass jars. \"It was obvious at once that this was not Russia anymore,\" one woman said."
+},
+{
+"i": 283,
+"ch": 10,
+"par": 98,
+"w0": 4020,
+"start": 1385.754,
+"end": 1388.364,
+"text": "\"It was western Europe. My heart was pounding.\""
+},
+{
+"i": 284,
+"ch": 10,
+"par": 99,
+"w0": 4028,
+"start": 1389.38,
+"end": 1396.37,
+"text": "Some of it was hard to understand. One family found a strange machine in their new home, and had no idea what it was for."
+},
+{
+"i": 285,
+"ch": 10,
+"par": 99,
+"w0": 4053,
+"start": 1396.854,
+"end": 1400.166,
+"text": "So they kept their drinking water in it. It was a washing machine."
+},
+{
+"i": 286,
+"ch": 10,
+"par": 100,
+"w0": 4066,
+"start": 1401.222,
+"end": 1403.642,
+"text": "And then they found out that the house was not quite empty."
+},
+{
+"i": 287,
+"ch": 10,
+"par": 100,
+"w0": 4078,
+"start": 1404.446,
+"end": 1409.386,
+"text": "A woman went down a ladder into a cellar to get water, and there was a family living there, speaking German."
+},
+{
+"i": 288,
+"ch": 10,
+"par": 100,
+"w0": 4099,
+"start": 1410.146,
+"end": 1414.336,
+"text": "She was terrified. Then an old man got up, and carried her bucket up the ladder."
+},
+{
+"i": 289,
+"ch": 10,
+"par": 101,
+"w0": 4115,
+"start": 1415.122,
+"end": 1417.292,
+"text": "All over the region, that is how they lived."
+},
+{
+"i": 290,
+"ch": 10,
+"par": 101,
+"w0": 4124,
+"start": 1418.116,
+"end": 1422.746,
+"text": "Russians upstairs, and Germans in the cellar or the attic of what used to be their own house."
+},
+{
+"i": 291,
+"ch": 10,
+"par": 101,
+"w0": 4142,
+"start": 1423.486,
+"end": 1427.396,
+"text": "The authorities tried to keep the two peoples apart, and it didn't work very well."
+},
+{
+"i": 292,
+"ch": 10,
+"par": 101,
+"w0": 4157,
+"start": 1428.176,
+"end": 1433.056,
+"text": "The Germans mended clothes, and looked after children, and showed the newcomers how the stove worked."
+},
+{
+"i": 293,
+"ch": 10,
+"par": 101,
+"w0": 4173,
+"start": 1433.616,
+"end": 1436.206,
+"text": "One German woman kept coming back to her old house."
+},
+{
+"i": 294,
+"ch": 10,
+"par": 101,
+"w0": 4183,
+"start": 1436.956,
+"end": 1440.676,
+"text": "She helped the new family to hang the curtains and put the furniture in the right place."
+},
+{
+"i": 295,
+"ch": 10,
+"par": 101,
+"w0": 4200,
+"start": 1441.494,
+"end": 1443.217,
+"text": "And every time, she cried."
+},
+{
+"i": 296,
+"ch": 10,
+"par": 102,
+"w0": 4205,
+"start": 1443.779,
+"end": 1449.719,
+"text": "And everybody went to see the philosopher. The lid of his tomb had been pushed aside, and the walls were covered with writing."
+},
+{
+"i": 297,
+"ch": 10,
+"par": 102,
+"w0": 4228,
+"start": 1450.468,
+"end": 1457.678,
+"text": "A Russian woman remembered two of the lines. One said, \"Did you ever think that a Russian Ivan would stand over your ashes?\""
+},
+{
+"i": 298,
+"ch": 10,
+"par": 102,
+"w0": 4251,
+"start": 1458.428,
+"end": 1463.238,
+"text": "And the other one was for a man who had spent his life asking whether we can ever know the real world."
+},
+{
+"i": 299,
+"ch": 10,
+"par": 102,
+"w0": 4273,
+"start": 1463.718,
+"end": 1466.697,
+"text": "\"Now do you understand that the world is material?\""
+},
+{
+"i": 300,
+"ch": 10,
+"par": 103,
+"w0": 4282,
+"start": 1467.72,
+"end": 1474.671,
+"text": "So by the autumn of 1946, two peoples were living on top of each other, in a ruined city, with one food supply."
+},
+{
+"i": 301,
+"ch": 10,
+"par": 103,
+"w0": 4305,
+"start": 1475.403,
+"end": 1477.383,
+"text": "And that autumn, the harvest failed."
+},
+{
+"i": 302,
+"ch": 11,
+"par": 104,
+"w0": 4311,
+"start": 1478.36,
+"end": 1485.443,
+"text": "This part was a secret for forty years. In 1946 and 1947, there was a famine in the Soviet Union."
+},
+{
+"i": 303,
+"ch": 11,
+"par": 104,
+"w0": 4331,
+"start": 1485.976,
+"end": 1490.386,
+"text": "There was a drought, but there was grain in the state stores as well, and the state did not open them."
+},
+{
+"i": 304,
+"ch": 11,
+"par": 104,
+"w0": 4352,
+"start": 1491.146,
+"end": 1496.056,
+"text": "Historians estimate that around two million people died of hunger, and of the diseases that came with it."
+},
+{
+"i": 305,
+"ch": 11,
+"par": 104,
+"w0": 4370,
+"start": 1496.846,
+"end": 1498.256,
+"text": "The newspapers never mentioned it."
+},
+{
+"i": 306,
+"ch": 11,
+"par": 105,
+"w0": 4375,
+"start": 1499.252,
+"end": 1504.472,
+"text": "In the Kaliningrad region, it hit everyone. Bread rations were cut by almost a third in September."
+},
+{
+"i": 307,
+"ch": 11,
+"par": 105,
+"w0": 4392,
+"start": 1504.966,
+"end": 1509.576,
+"text": "New families kept arriving, about ten thousand people a month, and the food for them did not."
+},
+{
+"i": 308,
+"ch": 11,
+"par": 105,
+"w0": 4409,
+"start": 1510.346,
+"end": 1516.426,
+"text": "In the town that used to be Tilsit, officials went from door to door, and found seventeen hundred people who were ill from hunger."
+},
+{
+"i": 309,
+"ch": 11,
+"par": 105,
+"w0": 4433,
+"start": 1517.216,
+"end": 1522.376,
+"text": "Two thirds of them were Russian. On one army farm, the commander gave guns to his German workers,"
+},
+{
+"i": 310,
+"ch": 11,
+"par": 105,
+"w0": 4451,
+"start": 1523.096,
+"end": 1526.21,
+"text": "so that they could guard the animal feed against hungry Russians."
+},
+{
+"i": 311,
+"ch": 11,
+"par": 106,
+"w0": 4462,
+"start": 1527.021,
+"end": 1530.041,
+"text": "\"They brought us to Prussia to starve,\" the settlers said."
+},
+{
+"i": 312,
+"ch": 11,
+"par": 106,
+"w0": 4472,
+"start": 1530.785,
+"end": 1533.475,
+"text": "We know that, because somebody reported them for saying it."
+},
+{
+"i": 313,
+"ch": 11,
+"par": 107,
+"w0": 4482,
+"start": 1534.037,
+"end": 1539.887,
+"text": "And still, people shared. Settlers who had a cow gave some of the milk to German children, for nothing."
+},
+{
+"i": 314,
+"ch": 11,
+"par": 107,
+"w0": 4501,
+"start": 1540.596,
+"end": 1546.196,
+"text": "Women who had almost nothing in the cupboard called a German mother in from the street, with her baby, and put a plate in front of her."
+},
+{
+"i": 315,
+"ch": 11,
+"par": 107,
+"w0": 4528,
+"start": 1547.026,
+"end": 1550.906,
+"text": "\"We were hungry ourselves,\" one of them said, \"but we helped as well as we could.\""
+},
+{
+"i": 316,
+"ch": 11,
+"par": 107,
+"w0": 4544,
+"start": 1551.386,
+"end": 1552.886,
+"text": "Nobody gave them a medal for it."
+},
+{
+"i": 317,
+"ch": 11,
+"par": 107,
+"w0": 4551,
+"start": 1553.675,
+"end": 1556.61,
+"text": "As we are about to see, it could be dangerous."
+},
+{
+"i": 318,
+"ch": 11,
+"par": 108,
+"w0": 4561,
+"start": 1557.626,
+"end": 1564.826,
+"text": "Now meet Yekaterina Korkina. She was a teacher from Siberia, with two daughters, and she had come to join her husband, an officer."
+},
+{
+"i": 319,
+"ch": 11,
+"par": 108,
+"w0": 4584,
+"start": 1565.62,
+"end": 1570.58,
+"text": "She had lost family in the war. She said later that she had been ready to tear the Germans to pieces."
+},
+{
+"i": 320,
+"ch": 11,
+"par": 109,
+"w0": 4605,
+"start": 1571.336,
+"end": 1575.126,
+"text": "In her yard there was a dog, and people fed it with whatever was left over."
+},
+{
+"i": 321,
+"ch": 11,
+"par": 109,
+"w0": 4621,
+"start": 1575.9,
+"end": 1579.26,
+"text": "One day she looked out, and saw two children at the dog's bowl."
+},
+{
+"i": 322,
+"ch": 11,
+"par": 109,
+"w0": 4634,
+"start": 1580.01,
+"end": 1585.28,
+"text": "They were German, and they were frightened, and they were eating as fast as they could, down to the last crumbs."
+},
+{
+"i": 323,
+"ch": 11,
+"par": 109,
+"w0": 4655,
+"start": 1586.079,
+"end": 1590.068,
+"text": "\"It was unbearable to see,\" she wrote. \"I burst into tears.\""
+},
+{
+"i": 324,
+"ch": 11,
+"par": 110,
+"w0": 4666,
+"start": 1590.805,
+"end": 1597.255,
+"text": "She knew something else as well. While this was going on, food was being shipped abroad, through the port of the same city."
+},
+{
+"i": 325,
+"ch": 11,
+"par": 110,
+"w0": 4689,
+"start": 1598.029,
+"end": 1603.029,
+"text": "So she sat down, and wrote to the Central Committee of the Communist Party, in Moscow, and told them."
+},
+{
+"i": 326,
+"ch": 11,
+"par": 111,
+"w0": 4708,
+"start": 1604.105,
+"end": 1607.959,
+"text": "In that country, a letter like that did not disappear. It came back."
+},
+{
+"i": 327,
+"ch": 11,
+"par": 112,
+"w0": 4721,
+"start": 1609.004,
+"end": 1613.374,
+"text": "One evening in February 1948, there was a knock at her door."
+},
+{
+"i": 328,
+"ch": 11,
+"par": 112,
+"w0": 4733,
+"start": 1613.898,
+"end": 1618.358,
+"text": "Two hours of searching, and then the prison. Her interrogator was charming."
+},
+{
+"i": 329,
+"ch": 11,
+"par": 112,
+"w0": 4745,
+"start": 1619.088,
+"end": 1625.198,
+"text": "He soon saw that there was no case, so for two hours at a time he sat there without a word, and read a novel."
+},
+{
+"i": 330,
+"ch": 11,
+"par": 112,
+"w0": 4770,
+"start": 1626.001,
+"end": 1628.688,
+"text": "It was about the Russian fleet that was sunk at Tsushima."
+},
+{
+"i": 331,
+"ch": 11,
+"par": 112,
+"w0": 4781,
+"start": 1629.456,
+"end": 1633.268,
+"text": "We have told that story on this channel, and it isn't a cheerful one either."
+},
+{
+"i": 332,
+"ch": 11,
+"par": 113,
+"w0": 4796,
+"start": 1633.9,
+"end": 1640.84,
+"text": "The trial took twenty-five minutes. They said that she had too much pity for German women and children, when the Germans had pitied nobody."
+},
+{
+"i": 333,
+"ch": 11,
+"par": 113,
+"w0": 4820,
+"start": 1641.579,
+"end": 1647.039,
+"text": "She answered, \"These women and children, these orphans, are not to blame that the war began.\""
+},
+{
+"i": 334,
+"ch": 11,
+"par": 114,
+"w0": 4836,
+"start": 1648.051,
+"end": 1652.029,
+"text": "Five years. She was sent to the camps, on the other side of the country."
+},
+{
+"i": 335,
+"ch": 12,
+"par": 115,
+"w0": 4851,
+"start": 1652.805,
+"end": 1655.155,
+"text": "Her letter was not the only one that left this city."
+},
+{
+"i": 336,
+"ch": 12,
+"par": 115,
+"w0": 4862,
+"start": 1655.959,
+"end": 1658.559,
+"text": "There were two more, and one of them changed everything."
+},
+{
+"i": 337,
+"ch": 12,
+"par": 116,
+"w0": 4872,
+"start": 1659.605,
+"end": 1663.825,
+"text": "In the spring of 1947, a new Party chief arrived in Kaliningrad."
+},
+{
+"i": 338,
+"ch": 12,
+"par": 116,
+"w0": 4884,
+"start": 1664.539,
+"end": 1668.219,
+"text": "Pyotr Ivanov came from Leningrad, so he knew what hunger looked like."
+},
+{
+"i": 339,
+"ch": 12,
+"par": 116,
+"w0": 4896,
+"start": 1668.679,
+"end": 1672.739,
+"text": "But he was shocked. Two years after the war, the rubble had not been cleared."
+},
+{
+"i": 340,
+"ch": 12,
+"par": 116,
+"w0": 4911,
+"start": 1673.569,
+"end": 1678.189,
+"text": "The army treated the whole region as loot, and drove its tanks over the farmers' fields."
+},
+{
+"i": 341,
+"ch": 12,
+"par": 116,
+"w0": 4927,
+"start": 1678.969,
+"end": 1686.389,
+"text": "Factories were being taken apart and shipped away. Every day, there were new reports on his desk about people swelling up, and dying."
+},
+{
+"i": 342,
+"ch": 12,
+"par": 117,
+"w0": 4950,
+"start": 1687.455,
+"end": 1690.145,
+"text": "So on May 28, he wrote six pages to Stalin."
+},
+{
+"i": 343,
+"ch": 12,
+"par": 117,
+"w0": 4960,
+"start": 1690.669,
+"end": 1696.019,
+"text": "He left nothing out. He wrote that the ministries behaved as if this was still occupied territory."
+},
+{
+"i": 344,
+"ch": 12,
+"par": 117,
+"w0": 4977,
+"start": 1696.789,
+"end": 1698.719,
+"text": "And he asked for a commission, and a plan."
+},
+{
+"i": 345,
+"ch": 12,
+"par": 118,
+"w0": 4986,
+"start": 1699.775,
+"end": 1704.036,
+"text": "You did not write to Stalin like that. He invited him to Moscow, and he listened."
+},
+{
+"i": 346,
+"ch": 12,
+"par": 118,
+"w0": 5002,
+"start": 1704.733,
+"end": 1710.84,
+"text": "Then a train full of important people arrived in Kaliningrad, led by Alexei Kosygin, a deputy prime minister."
+},
+{
+"i": 347,
+"ch": 12,
+"par": 118,
+"w0": 5020,
+"start": 1711.334,
+"end": 1714.226,
+"text": "They worked for a week. Nobody talked to Ivanov anymore."
+},
+{
+"i": 348,
+"ch": 12,
+"par": 118,
+"w0": 5030,
+"start": 1714.994,
+"end": 1717.313,
+"text": "He was alone, and he drew his own conclusions."
+},
+{
+"i": 349,
+"ch": 12,
+"par": 119,
+"w0": 5039,
+"start": 1718.318,
+"end": 1721.788,
+"text": "In the night of June 18, before the final meeting, he shot himself."
+},
+{
+"i": 350,
+"ch": 12,
+"par": 120,
+"w0": 5052,
+"start": 1722.958,
+"end": 1726.208,
+"text": "In the morning, Kosygin opened the meeting as if nothing had happened,"
+},
+{
+"i": 351,
+"ch": 12,
+"par": 120,
+"w0": 5064,
+"start": 1726.664,
+"end": 1728.705,
+"text": "and introduced the new Party chief."
+},
+{
+"i": 352,
+"ch": 12,
+"par": 121,
+"w0": 5070,
+"start": 1729.745,
+"end": 1734.115,
+"text": "But the plan was real. In July, Stalin signed nine decrees for the region."
+},
+{
+"i": 353,
+"ch": 12,
+"par": 121,
+"w0": 5084,
+"start": 1734.919,
+"end": 1740.179,
+"text": "Money, machines, fishing boats, bigger rations, and twenty thousand more families."
+},
+{
+"i": 354,
+"ch": 12,
+"par": 121,
+"w0": 5095,
+"start": 1740.989,
+"end": 1746.069,
+"text": "Things slowly got better, and part of that is because of a man whom hardly anyone remembers."
+},
+{
+"i": 355,
+"ch": 12,
+"par": 122,
+"w0": 5112,
+"start": 1746.631,
+"end": 1749.571,
+"text": "And there was a tenth decree. It was about the Germans."
+},
+{
+"i": 356,
+"ch": 12,
+"par": 122,
+"w0": 5123,
+"start": 1750.31,
+"end": 1754.39,
+"text": "The local office had already told Moscow that they were almost half of the work force."
+},
+{
+"i": 357,
+"ch": 12,
+"par": 122,
+"w0": 5139,
+"start": 1755.18,
+"end": 1758.11,
+"text": "So the tenth decree waited, until the harvest was in."
+},
+{
+"i": 358,
+"ch": 12,
+"par": 122,
+"w0": 5149,
+"start": 1758.571,
+"end": 1762.943,
+"text": "Stalin signed it on October 11, 1947. It was secret."
+},
+{
+"i": 359,
+"ch": 12,
+"par": 123,
+"w0": 5159,
+"start": 1763.958,
+"end": 1766.608,
+"text": "And the third letter? That one went to a newspaper."
+},
+{
+"i": 360,
+"ch": 12,
+"par": 123,
+"w0": 5169,
+"start": 1767.132,
+"end": 1773.202,
+"text": "In 1947, a man called Lyubimov wrote to Izvestia, about the bad condition of a grave."
+},
+{
+"i": 361,
+"ch": 12,
+"par": 123,
+"w0": 5185,
+"start": 1773.862,
+"end": 1780.382,
+"text": "The grave of Immanuel Kant. Researchers in Kaliningrad say that this letter is one reason why the tomb is still there."
+},
+{
+"i": 362,
+"ch": 12,
+"par": 124,
+"w0": 5206,
+"start": 1781.159,
+"end": 1784.367,
+"text": "So in one year, three people wrote a letter about this city."
+},
+{
+"i": 363,
+"ch": 12,
+"par": 124,
+"w0": 5218,
+"start": 1785.14,
+"end": 1791.42,
+"text": "One got five years. One died. And the one who asked for help for a dead philosopher got what he wanted."
+},
+{
+"i": 364,
+"ch": 13,
+"par": 125,
+"w0": 5239,
+"start": 1792.503,
+"end": 1794.843,
+"text": "The last way out was the only one with paperwork."
+},
+{
+"i": 365,
+"ch": 13,
+"par": 126,
+"w0": 5249,
+"start": 1795.893,
+"end": 1800.378,
+"text": "The first big transport left on October 22, 1947."
+},
+{
+"i": 366,
+"ch": 13,
+"par": 126,
+"w0": 5258,
+"start": 1800.754,
+"end": 1803.894,
+"text": "By the rules, every family could take three hundred kilos."
+},
+{
+"i": 367,
+"ch": 13,
+"par": 126,
+"w0": 5268,
+"start": 1804.634,
+"end": 1810.914,
+"text": "That was on paper. In one fishing village, a settler remembered it as sixteen kilos, in their hands."
+},
+{
+"i": 368,
+"ch": 13,
+"par": 126,
+"w0": 5286,
+"start": 1811.694,
+"end": 1815.684,
+"text": "The new people were climbing off a barge, while the old ones were climbing onto the trucks."
+},
+{
+"i": 369,
+"ch": 13,
+"par": 127,
+"w0": 5303,
+"start": 1816.72,
+"end": 1819.42,
+"text": "Many Germans had been begging for this for two years."
+},
+{
+"i": 370,
+"ch": 13,
+"par": 127,
+"w0": 5313,
+"start": 1819.894,
+"end": 1822.714,
+"text": "They wanted bread, and they wanted to find their families."
+},
+{
+"i": 371,
+"ch": 13,
+"par": 127,
+"w0": 5323,
+"start": 1823.534,
+"end": 1827.874,
+"text": "But not all of them. The Russians who watched it said the same thing again and again."
+},
+{
+"i": 372,
+"ch": 13,
+"par": 127,
+"w0": 5340,
+"start": 1828.632,
+"end": 1829.653,
+"text": "They did not want to go."
+},
+{
+"i": 373,
+"ch": 13,
+"par": 128,
+"w0": 5346,
+"start": 1830.721,
+"end": 1833.481,
+"text": "There was a boy of fourteen who was the postman on a state farm."
+},
+{
+"i": 374,
+"ch": 13,
+"par": 128,
+"w0": 5360,
+"start": 1833.945,
+"end": 1837.275,
+"text": "His mother and father were dead, and he didn't know anyone in Germany."
+},
+{
+"i": 375,
+"ch": 13,
+"par": 128,
+"w0": 5373,
+"start": 1838.085,
+"end": 1840.705,
+"text": "He asked if he could please stay. They made him go."
+},
+{
+"i": 376,
+"ch": 13,
+"par": 128,
+"w0": 5384,
+"start": 1841.505,
+"end": 1847.075,
+"text": "An old professor who worked as a translator said that his ancestors were buried here, and that they would have to carry him."
+},
+{
+"i": 377,
+"ch": 13,
+"par": 128,
+"w0": 5407,
+"start": 1847.845,
+"end": 1853.445,
+"text": "So they did. In a small town in the east, a woman walked up to her house, put her arms around the wall,"
+},
+{
+"i": 378,
+"ch": 13,
+"par": 128,
+"w0": 5430,
+"start": 1853.947,
+"end": 1854.797,
+"text": "and held on to it."
+},
+{
+"i": 379,
+"ch": 13,
+"par": 129,
+"w0": 5435,
+"start": 1855.349,
+"end": 1861.039,
+"text": "In a sewing workshop in the harbor town, the Russian women came to work one morning, and all the German women were gone."
+},
+{
+"i": 380,
+"ch": 13,
+"par": 129,
+"w0": 5458,
+"start": 1861.778,
+"end": 1865.538,
+"text": "\"In one night,\" one of them said. \"As if the wind had blown them away.\""
+},
+{
+"i": 381,
+"ch": 13,
+"par": 130,
+"w0": 5473,
+"start": 1866.564,
+"end": 1868.824,
+"text": "And there was the other thing, which nobody had ordered."
+},
+{
+"i": 382,
+"ch": 13,
+"par": 130,
+"w0": 5483,
+"start": 1869.358,
+"end": 1875.938,
+"text": "At one state farm, the Germans were very poor, so before they left, the farm bought all of them coats and shoes."
+},
+{
+"i": 383,
+"ch": 13,
+"par": 130,
+"w0": 5505,
+"start": 1876.718,
+"end": 1880.088,
+"text": "Then somebody brought two accordions to the club, and they danced."
+},
+{
+"i": 384,
+"ch": 13,
+"par": 130,
+"w0": 5516,
+"start": 1880.858,
+"end": 1884.668,
+"text": "\"We said goodbye to them like family,\" a woman from another village remembered."
+},
+{
+"i": 385,
+"ch": 13,
+"par": 130,
+"w0": 5529,
+"start": 1885.518,
+"end": 1888.898,
+"text": "This was about two years after one of the most terrible wars in history."
+},
+{
+"i": 386,
+"ch": 13,
+"par": 131,
+"w0": 5543,
+"start": 1889.664,
+"end": 1894.754,
+"text": "At the station, they spent their last rubles. They bought sausage, and cheese, and a lot of chocolate."
+},
+{
+"i": 387,
+"ch": 13,
+"par": 131,
+"w0": 5561,
+"start": 1895.468,
+"end": 1899.338,
+"text": "They didn't buy much bread. There would be enough bread for everyone in Germany, they said."
+},
+{
+"i": 388,
+"ch": 13,
+"par": 131,
+"w0": 5577,
+"start": 1900.069,
+"end": 1905.132,
+"text": "And a policeman went down the line and collected fifteen rubles from each of them, for the ride to the station."
+},
+{
+"i": 389,
+"ch": 13,
+"par": 131,
+"w0": 5598,
+"start": 1905.881,
+"end": 1909.797,
+"text": "There was no such fee. The drivers found out, and made him give it up."
+},
+{
+"i": 390,
+"ch": 13,
+"par": 132,
+"w0": 5613,
+"start": 1910.508,
+"end": 1913.338,
+"text": "One Russian woman had a German housekeeper called Lisbet."
+},
+{
+"i": 391,
+"ch": 13,
+"par": 132,
+"w0": 5622,
+"start": 1914.082,
+"end": 1917.192,
+"text": "She said goodbye to her at home, and gave her what she could spare."
+},
+{
+"i": 392,
+"ch": 13,
+"par": 132,
+"w0": 5636,
+"start": 1917.942,
+"end": 1924.682,
+"text": "Sugar, bacon, bread. The next morning, on her way to the tram, she saw her again, waiting in the street with the others."
+},
+{
+"i": 393,
+"ch": 13,
+"par": 132,
+"w0": 5659,
+"start": 1925.442,
+"end": 1929.282,
+"text": "Lisbet ran across to her, and put her arms around her, and kissed her."
+},
+{
+"i": 394,
+"ch": 13,
+"par": 132,
+"w0": 5673,
+"start": 1929.804,
+"end": 1931.165,
+"text": "She never heard from her again."
+},
+{
+"i": 395,
+"ch": 13,
+"par": 133,
+"w0": 5679,
+"start": 1932.181,
+"end": 1935.081,
+"text": "Some of the Germans left messages for the people who were moving in."
+},
+{
+"i": 396,
+"ch": 13,
+"par": 133,
+"w0": 5692,
+"start": 1935.902,
+"end": 1939.727,
+"text": "\"Air our rooms,\" they said. \"We are definitely coming back.\""
+},
+{
+"i": 397,
+"ch": 13,
+"par": 134,
+"w0": 5702,
+"start": 1940.269,
+"end": 1945.159,
+"text": "By October 1948, the interior minister could report to Stalin that it was finished."
+},
+{
+"i": 398,
+"ch": 13,
+"par": 134,
+"w0": 5716,
+"start": 1945.818,
+"end": 1948.628,
+"text": "A hundred and two thousand, one hundred and twenty-five people."
+},
+{
+"i": 399,
+"ch": 13,
+"par": 134,
+"w0": 5726,
+"start": 1949.368,
+"end": 1954.938,
+"text": "Seventeen thousand men. Fifty-one thousand women. Almost thirty-four thousand children."
+},
+{
+"i": 400,
+"ch": 13,
+"par": 134,
+"w0": 5736,
+"start": 1955.448,
+"end": 1958.308,
+"text": "More than four thousand of the children came out of orphanages."
+},
+{
+"i": 401,
+"ch": 13,
+"par": 134,
+"w0": 5747,
+"start": 1959.068,
+"end": 1962.548,
+"text": "According to his report, only forty-eight people had died on the way."
+},
+{
+"i": 402,
+"ch": 13,
+"par": 134,
+"w0": 5759,
+"start": 1963.328,
+"end": 1965.738,
+"text": "Other papers from the same archive say something else."
+},
+{
+"i": 403,
+"ch": 13,
+"par": 134,
+"w0": 5768,
+"start": 1966.548,
+"end": 1971.958,
+"text": "They say that on every train, somewhere between three and nine people died, most of them from hunger."
+},
+{
+"i": 404,
+"ch": 13,
+"par": 134,
+"w0": 5786,
+"start": 1972.449,
+"end": 1975.47,
+"text": "So for some of them, the bread had come one week too late."
+},
+{
+"i": 405,
+"ch": 13,
+"par": 135,
+"w0": 5799,
+"start": 1976.448,
+"end": 1982.618,
+"text": "The minister also mentioned two hundred and eighty-four letters, in which the Germans thanked the Soviet government for its kindness."
+},
+{
+"i": 406,
+"ch": 13,
+"par": 135,
+"w0": 5819,
+"start": 1983.405,
+"end": 1985.904,
+"text": "He did not say how many had been asked to write one."
+},
+{
+"i": 407,
+"ch": 13,
+"par": 136,
+"w0": 5831,
+"start": 1986.942,
+"end": 1991.582,
+"text": "A last group of specialists, a hundred and ninety-three people, left in May 1951."
+},
+{
+"i": 408,
+"ch": 13,
+"par": 136,
+"w0": 5845,
+"start": 1992.196,
+"end": 1992.906,
+"text": "And that was all."
+},
+{
+"i": 409,
+"ch": 13,
+"par": 137,
+"w0": 5849,
+"start": 1993.932,
+"end": 1998.882,
+"text": "Well, almost. Elsa Toma was twenty-five when she was put on a train."
+},
+{
+"i": 410,
+"ch": 13,
+"par": 137,
+"w0": 5862,
+"start": 1999.626,
+"end": 2003.296,
+"text": "She crossed the border back, on foot, and Polish guards caught her."
+},
+{
+"i": 411,
+"ch": 13,
+"par": 137,
+"w0": 5874,
+"start": 2004.086,
+"end": 2007.276,
+"text": "She went to prison, she came out, and she tried it again."
+},
+{
+"i": 412,
+"ch": 13,
+"par": 137,
+"w0": 5886,
+"start": 2007.786,
+"end": 2012.536,
+"text": "The third time, she got as far as the edge of her own region before a patrol picked her up."
+},
+{
+"i": 413,
+"ch": 13,
+"par": 137,
+"w0": 5906,
+"start": 2013.306,
+"end": 2016.901,
+"text": "She got a year in a camp, for breaking into the place where she was from."
+},
+{
+"i": 414,
+"ch": 14,
+"par": 138,
+"w0": 5922,
+"start": 2017.905,
+"end": 2021.515,
+"text": "Now the city was empty of Germans. But it was still full of Germany."
+},
+{
+"i": 415,
+"ch": 14,
+"par": 139,
+"w0": 5936,
+"start": 2022.485,
+"end": 2029.475,
+"text": "So it had to be translated. Within a few years, nearly every town, river, hill and street got a new name."
+},
+{
+"i": 416,
+"ch": 14,
+"par": 139,
+"w0": 5957,
+"start": 2029.989,
+"end": 2037.169,
+"text": "Tilsit became Sovetsk, the Soviet town. There were thousands of names to find, and you can see that the people in charge got tired."
+},
+{
+"i": 417,
+"ch": 14,
+"par": 139,
+"w0": 5981,
+"start": 2037.982,
+"end": 2042.45,
+"text": "A lot of villages are simply called something like Sunny, or Forest, or Red."
+},
+{
+"i": 418,
+"ch": 14,
+"par": 140,
+"w0": 5995,
+"start": 2043.002,
+"end": 2052.552,
+"text": "Churches became barns, gyms and cinemas. By many accounts, bricks from the old towns were shipped away, to rebuild places that German armies had destroyed."
+},
+{
+"i": 419,
+"ch": 14,
+"par": 140,
+"w0": 6020,
+"start": 2053.291,
+"end": 2060.631,
+"text": "In one village, two young men were paid to take down the church bells, and the old Russian women cried, because you don't do that to a church."
+},
+{
+"i": 420,
+"ch": 14,
+"par": 140,
+"w0": 6048,
+"start": 2061.407,
+"end": 2062.577,
+"text": "Not even to one of theirs."
+},
+{
+"i": 421,
+"ch": 14,
+"par": 141,
+"w0": 6054,
+"start": 2063.363,
+"end": 2065.943,
+"text": "In the middle of it all stood the ruins of the castle."
+},
+{
+"i": 422,
+"ch": 14,
+"par": 141,
+"w0": 6066,
+"start": 2066.707,
+"end": 2069.117,
+"text": "Some people in the city asked for it to be saved."
+},
+{
+"i": 423,
+"ch": 14,
+"par": 141,
+"w0": 6077,
+"start": 2069.917,
+"end": 2075.577,
+"text": "The local Party chief wanted it gone. In 1968, the last walls were blown up."
+},
+{
+"i": 424,
+"ch": 14,
+"par": 142,
+"w0": 6092,
+"start": 2076.573,
+"end": 2079.623,
+"text": "Next to that spot, they started to build a House of Soviets."
+},
+{
+"i": 425,
+"ch": 14,
+"par": 142,
+"w0": 6104,
+"start": 2080.117,
+"end": 2085.797,
+"text": "Twenty-one floors of concrete, with two square towers. The ground was wet, and the money ran out."
+},
+{
+"i": 426,
+"ch": 14,
+"par": 142,
+"w0": 6121,
+"start": 2086.527,
+"end": 2089.167,
+"text": "It was never finished, and nobody ever worked there."
+},
+{
+"i": 427,
+"ch": 14,
+"par": 142,
+"w0": 6130,
+"start": 2089.949,
+"end": 2094.136,
+"text": "People called it the buried robot. Others called it the revenge of the Prussians."
+},
+{
+"i": 428,
+"ch": 14,
+"par": 142,
+"w0": 6144,
+"start": 2094.942,
+"end": 2097.931,
+"text": "After about fifty years, it was torn down as well."
+},
+{
+"i": 429,
+"ch": 14,
+"par": 143,
+"w0": 6154,
+"start": 2098.714,
+"end": 2103.724,
+"text": "The cathedral should have gone the same way. For decades, the local Party tried to get rid of the ruin."
+},
+{
+"i": 430,
+"ch": 14,
+"par": 143,
+"w0": 6174,
+"start": 2104.468,
+"end": 2106.438,
+"text": "But there was a problem with the northeast corner."
+},
+{
+"i": 431,
+"ch": 14,
+"par": 143,
+"w0": 6183,
+"start": 2107.208,
+"end": 2113.698,
+"text": "There was a grave attached to it. The philosopher in the grave had been read by Karl Marx, and Lenin had written about him."
+},
+{
+"i": 432,
+"ch": 14,
+"par": 143,
+"w0": 6207,
+"start": 2114.528,
+"end": 2116.238,
+"text": "So you could not simply blow him up."
+},
+{
+"i": 433,
+"ch": 14,
+"par": 144,
+"w0": 6215,
+"start": 2116.966,
+"end": 2121.009,
+"text": "That is how the last German in the city saved the biggest thing that was left."
+},
+{
+"i": 434,
+"ch": 14,
+"par": 144,
+"w0": 6231,
+"start": 2121.738,
+"end": 2124.846,
+"text": "He didn't do anything. He just stayed where he was."
+},
+{
+"i": 435,
+"ch": 14,
+"par": 144,
+"w0": 6241,
+"start": 2125.634,
+"end": 2130.384,
+"text": "And today, the cathedral has a roof again, and a clock, and there are concerts in it."
+},
+{
+"i": 436,
+"ch": 14,
+"par": 145,
+"w0": 6258,
+"start": 2131.392,
+"end": 2137.102,
+"text": "And over all of this lay silence. The region was full of soldiers, and closed to foreigners."
+},
+{
+"i": 437,
+"ch": 14,
+"par": 145,
+"w0": 6275,
+"start": 2137.646,
+"end": 2141.506,
+"text": "Russian children who grew up there ate from plates with German words on the bottom."
+},
+{
+"i": 438,
+"ch": 14,
+"par": 145,
+"w0": 6290,
+"start": 2142.266,
+"end": 2144.926,
+"text": "But the history that they learned at school had a hole in it."
+},
+{
+"i": 439,
+"ch": 14,
+"par": 145,
+"w0": 6303,
+"start": 2145.745,
+"end": 2149.766,
+"text": "Officially, the story of Kaliningrad began in 1945."
+},
+{
+"i": 440,
+"ch": 14,
+"par": 146,
+"w0": 6311,
+"start": 2151.223,
+"end": 2156.283,
+"text": "It held for more than forty years. Then the country that was keeping the secret fell apart."
+},
+{
+"i": 441,
+"ch": 15,
+"par": 147,
+"w0": 6328,
+"start": 2156.825,
+"end": 2161.175,
+"text": "In 1991, the Soviet Union ended, and the region was opened."
+},
+{
+"i": 442,
+"ch": 15,
+"par": 147,
+"w0": 6339,
+"start": 2161.974,
+"end": 2168.114,
+"text": "Kaliningrad woke up as an island. It was still Russia, but there were other countries between it and the rest of Russia."
+},
+{
+"i": 443,
+"ch": 15,
+"par": 148,
+"w0": 6361,
+"start": 2169.15,
+"end": 2177.84,
+"text": "The buses arrived almost at once. Old people from Germany got out, with maps that did not work anymore, looking for a street, a school, a tree."
+},
+{
+"i": 444,
+"ch": 15,
+"par": 148,
+"w0": 6388,
+"start": 2178.304,
+"end": 2181.144,
+"text": "Some of them knocked on the doors of the houses that they had been born in."
+},
+{
+"i": 445,
+"ch": 15,
+"par": 148,
+"w0": 6404,
+"start": 2181.953,
+"end": 2184.229,
+"text": "And there are many stories about what happened next."
+},
+{
+"i": 446,
+"ch": 15,
+"par": 148,
+"w0": 6413,
+"start": 2185.081,
+"end": 2187.932,
+"text": "The Russian family looked at each other, and put the kettle on."
+},
+{
+"i": 447,
+"ch": 15,
+"par": 149,
+"w0": 6425,
+"start": 2188.986,
+"end": 2195.646,
+"text": "Was Germany going to ask for it back? In 1990, before it was reunited, it signed a treaty and gave up every claim."
+},
+{
+"i": 448,
+"ch": 15,
+"par": 149,
+"w0": 6448,
+"start": 2196.13,
+"end": 2199.95,
+"text": "There is a story that a Soviet general offered the city back that same year."
+},
+{
+"i": 449,
+"ch": 15,
+"par": 149,
+"w0": 6463,
+"start": 2200.71,
+"end": 2205.24,
+"text": "Gorbachev said that this never happened. And today, no government asks for it."
+},
+{
+"i": 450,
+"ch": 15,
+"par": 150,
+"w0": 6476,
+"start": 2206.246,
+"end": 2213.565,
+"text": "In Lithuania, on September 14, 1991, a group of people in their fifties and sixties met in the port of Klaipėda."
+},
+{
+"i": 451,
+"ch": 15,
+"par": 150,
+"w0": 6497,
+"start": 2214.308,
+"end": 2216.368,
+"text": "Most of them had thought that they were the only ones."
+},
+{
+"i": 452,
+"ch": 15,
+"par": 150,
+"w0": 6508,
+"start": 2216.888,
+"end": 2220.388,
+"text": "They were the wolf children. Some still had a few words of German."
+},
+{
+"i": 453,
+"ch": 15,
+"par": 150,
+"w0": 6521,
+"start": 2221.168,
+"end": 2224.018,
+"text": "Some had only a name, and they weren't sure how to spell it."
+},
+{
+"i": 454,
+"ch": 15,
+"par": 151,
+"w0": 6534,
+"start": 2225.014,
+"end": 2228.704,
+"text": "Lithuania gave them a small pension. Germany took a lot longer."
+},
+{
+"i": 455,
+"ch": 15,
+"par": 151,
+"w0": 6545,
+"start": 2229.468,
+"end": 2235.048,
+"text": "For years, officials told them that by leaving the Königsberg region, they had given up their citizenship."
+},
+{
+"i": 456,
+"ch": 15,
+"par": 151,
+"w0": 6562,
+"start": 2235.488,
+"end": 2239.076,
+"text": "It took until 2017 before they could apply for a payment."
+},
+{
+"i": 457,
+"ch": 15,
+"par": 151,
+"w0": 6573,
+"start": 2239.774,
+"end": 2244.899,
+"text": "Twenty-five hundred euros. By that time, only about fifty were still alive in Lithuania."
+},
+{
+"i": 458,
+"ch": 15,
+"par": 152,
+"w0": 6587,
+"start": 2245.921,
+"end": 2252.551,
+"text": "And the others? The doctor, Hans von Lehndorff, slipped out of the city on foot in October 1945."
+},
+{
+"i": 459,
+"ch": 15,
+"par": 152,
+"w0": 6605,
+"start": 2253.345,
+"end": 2255.315,
+"text": "His mother had been shot on the road that winter."
+},
+{
+"i": 460,
+"ch": 15,
+"par": 152,
+"w0": 6615,
+"start": 2255.825,
+"end": 2258.235,
+"text": "His diary was a number one bestseller in Germany."
+},
+{
+"i": 461,
+"ch": 15,
+"par": 153,
+"w0": 6624,
+"start": 2259.271,
+"end": 2264.743,
+"text": "Yekaterina Korkina was cleared in 1962. The court found that there had been no crime."
+},
+{
+"i": 462,
+"ch": 15,
+"par": 153,
+"w0": 6639,
+"start": 2265.486,
+"end": 2272.456,
+"text": "She stayed in Kaliningrad, and in her old age, she told her story to the historians who were collecting the memories of the first settlers."
+},
+{
+"i": 463,
+"ch": 15,
+"par": 154,
+"w0": 6664,
+"start": 2273.008,
+"end": 2276.518,
+"text": "And Michael Wieck got out in the end, with his parents, when he was about twenty."
+},
+{
+"i": 464,
+"ch": 15,
+"par": 154,
+"w0": 6680,
+"start": 2277.277,
+"end": 2282.827,
+"text": "He became a violinist, first in Berlin, and then concertmaster of a chamber orchestra in Stuttgart."
+},
+{
+"i": 465,
+"ch": 15,
+"par": 154,
+"w0": 6696,
+"start": 2283.637,
+"end": 2288.167,
+"text": "He wrote a book about his city, and in 2004, it came out in Russian."
+},
+{
+"i": 466,
+"ch": 15,
+"par": 154,
+"w0": 6711,
+"start": 2288.639,
+"end": 2292.308,
+"text": "So the people who live there now could read what had happened in their own streets."
+},
+{
+"i": 467,
+"ch": 15,
+"par": 154,
+"w0": 6727,
+"start": 2293.169,
+"end": 2295.808,
+"text": "By a boy whom both sides had wanted to lose."
+},
+{
+"i": 468,
+"ch": 16,
+"par": 155,
+"w0": 6737,
+"start": 2296.818,
+"end": 2298.468,
+"text": "So, where did everyone go?"
+},
+{
+"i": 469,
+"ch": 16,
+"par": 156,
+"w0": 6742,
+"start": 2299.518,
+"end": 2308.168,
+"text": "Most of them went west, in the winter of 1945, over the ice and over the sea, because one man had waited until it was too late to go any other way."
+},
+{
+"i": 470,
+"ch": 16,
+"par": 156,
+"w0": 6774,
+"start": 2308.662,
+"end": 2316.292,
+"text": "Tens of thousands went into the ground, some in the battle, and most of them afterwards, from hunger and disease, because nobody had planned to feed them."
+},
+{
+"i": 471,
+"ch": 16,
+"par": 156,
+"w0": 6801,
+"start": 2317.072,
+"end": 2325.362,
+"text": "A few thousand children went into other names. And about a hundred thousand people were put on trains, after the harvest, by a secret order with Stalin's name on it."
+},
+{
+"i": 472,
+"ch": 16,
+"par": 157,
+"w0": 6831,
+"start": 2326.428,
+"end": 2330.268,
+"text": "And before all of them, there were the neighbors who were taken in 1942."
+},
+{
+"i": 473,
+"ch": 16,
+"par": 157,
+"w0": 6845,
+"start": 2331.452,
+"end": 2332.842,
+"text": "They are part of this answer too."
+},
+{
+"i": 474,
+"ch": 16,
+"par": 158,
+"w0": 6852,
+"start": 2333.588,
+"end": 2336.028,
+"text": "The people who live there now did not do this."
+},
+{
+"i": 475,
+"ch": 16,
+"par": 158,
+"w0": 6862,
+"start": 2336.802,
+"end": 2339.802,
+"text": "Most of their families were sent there by the same man who emptied it."
+},
+{
+"i": 476,
+"ch": 16,
+"par": 158,
+"w0": 6876,
+"start": 2340.612,
+"end": 2343.392,
+"text": "They have been burying their own dead in that ground for eighty years."
+},
+{
+"i": 477,
+"ch": 16,
+"par": 158,
+"w0": 6889,
+"start": 2344.228,
+"end": 2349.423,
+"text": "By now, someone who was born in Kaliningrad may have a grandmother who was born in Kaliningrad."
+},
+{
+"i": 478,
+"ch": 16,
+"par": 159,
+"w0": 6906,
+"start": 2350.196,
+"end": 2353.346,
+"text": "At the end of 2026, the city is in the news again."
+},
+{
+"i": 479,
+"ch": 16,
+"par": 159,
+"w0": 6918,
+"start": 2354.05,
+"end": 2358.31,
+"text": "Moscow is sending more weapons, and NATO generals are counting its soldiers."
+},
+{
+"i": 480,
+"ch": 16,
+"par": 159,
+"w0": 6930,
+"start": 2359.1,
+"end": 2361.29,
+"text": "People are drawing lines around it on maps."
+},
+{
+"i": 481,
+"ch": 16,
+"par": 159,
+"w0": 6938,
+"start": 2362.079,
+"end": 2369.27,
+"text": "It might be a good time to remember that there was once a very careful paper about this place, with a border in it, and that it left something out."
+},
+{
+"i": 482,
+"ch": 16,
+"par": 160,
+"w0": 6968,
+"start": 2370.002,
+"end": 2372.172,
+"text": "And the bridges? Let's go and count them."
+},
+{
+"i": 483,
+"ch": 16,
+"par": 161,
+"w0": 6976,
+"start": 2372.724,
+"end": 2376.914,
+"text": "Two were destroyed by the bombs. Two more were taken down later, for a road."
+},
+{
+"i": 484,
+"ch": 16,
+"par": 161,
+"w0": 6991,
+"start": 2377.663,
+"end": 2381.983,
+"text": "If you go there today, there are five, on the same spots where Euler looked at them."
+},
+{
+"i": 485,
+"ch": 16,
+"par": 161,
+"w0": 7008,
+"start": 2382.733,
+"end": 2383.973,
+"text": "And that changes the puzzle."
+},
+{
+"i": 486,
+"ch": 16,
+"par": 161,
+"w0": 7013,
+"start": 2384.472,
+"end": 2391.384,
+"text": "For the first time, it can be solved. You can start walking, and cross every bridge once, and never use the same one twice."
+},
+{
+"i": 487,
+"ch": 16,
+"par": 162,
+"w0": 7037,
+"start": 2392.417,
+"end": 2396.907,
+"text": "There is only one condition. It's in the mathematics, and there is no way around it."
+},
+{
+"i": 488,
+"ch": 16,
+"par": 162,
+"w0": 7053,
+"start": 2397.671,
+"end": 2400.481,
+"text": "You have to begin on one island, and finish on the other one."
+},
+{
+"i": 489,
+"ch": 16,
+"par": 163,
+"w0": 7066,
+"start": 2401.477,
+"end": 2402.807,
+"text": "You can do the whole walk now."
+},
+{
+"i": 490,
+"ch": 16,
+"par": 163,
+"w0": 7073,
+"start": 2403.312,
+"end": 2404.769,
+"text": "You just can't end up where you started."
+}
+]
