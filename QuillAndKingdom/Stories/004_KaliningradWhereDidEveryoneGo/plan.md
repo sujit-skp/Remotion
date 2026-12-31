@@ -1,7 +1,7 @@
 # 004 Kaliningrad - plan and status
 
 RESUME HERE: **FILM FINISHED 31 Dec 2026, 21:36.** `media/videos/Kaliningrad Was German for 700 Years. Where Did Everyone Go.mp4`: 1080p, 40:09, whole-film QC PASS. Package.md, 3 thumbnails and 4 community cards done. News lines re-checked 31 Dec.
-Open, waiting for the user: (1) re-render Parts 3 and 4 for the grinning old man? (picture: `media/images/preview/known-fault-beard.jpg`; the code is already fixed, then join again); (2) OK to delete parts, voiceover, Flow originals; (3) upload.
+CLOSED 31 Dec 2026: the user chose to leave the grinning old man (Parts 3 and 4) as it is. Parts, voiceover and Flow originals deleted, code committed. A re-render would need a new voiceover. Open: upload (re-check the news lines at 39:10 if it is much later).
 
 ## Done
 - Thumbnails: 3 finals in `media/images/thumbnails/` (T1 AllGone is the recommended one), cutouts in `cutouts/`. Code `thumbs.tsx`.
