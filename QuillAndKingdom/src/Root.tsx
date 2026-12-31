@@ -1,3 +1,5 @@
+import { CuPost1, CuPost2, CuPost3, CuPost4 } from "./stories/cuba/community";
+import { CuTh1, CuTh2, CuTh3, CuTh4 } from "./stories/cuba/thumbs";
 import React from "react";
 import { Composition } from "remotion";
 import { Banner, HostFace, HostSheet, HostSolo, Logo, Watermark } from "./branding/Channel";
@@ -73,8 +75,11 @@ import { PersiaFilm, PersiaCheck } from "./stories/persia/film";
 import { FILM_SECONDS as PE_SECONDS } from "./stories/persia/kit";
 import { PeTh1, PeTh2, PeTh3, PeTh4 } from "./stories/persia/thumbs";
 import { PePost1, PePost2, PePost3, PePost4 } from "./stories/persia/community";
+import { CubaFilm, CubaCheck, checkTimes as cuCheckTimes } from "./stories/cuba/film";
+import { FILM_SECONDS as CU_SECONDS } from "./stories/cuba/kit";
 import { BalticFilm, BalticCheck, checkTimes as bfCheckTimes } from "./stories/baltic/film";
 import { FILM_SECONDS as BF_SECONDS } from "./stories/baltic/kit";
+import { CuCastA, CuCastB, CuFile, CuObjects, CuSetsA, CuSetsB } from "./stories/cuba/look";
 import { BfCast, BfCastB, BfCastClose, BfShips, BfSetsA, BfSetsB } from "./stories/baltic/look";
 import { FILM_SECONDS as BX_SECONDS } from "./stories/boxer/kit";
 import { UsTh1, UsTh2, UsTh3, UsTh4, UsTh5 } from "./stories/america/thumbs";
@@ -202,8 +207,13 @@ export const RemotionRoot: React.FC = () => (
     ))}
     {/* 10 Taiping — Bean-style cast sheets */}
     {/* 16 Baltic Fleet — look sheets */}
+    <Composition id="CU-Film" component={CubaFilm} durationInFrames={Math.round(CU_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="CU-Check" component={CubaCheck} defaultProps={{ n: cuCheckTimes().length }} durationInFrames={Math.round(CU_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
     <Composition id="BF-Film" component={BalticFilm} durationInFrames={Math.round(BF_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
     <Composition id="BF-Check" component={BalticCheck} defaultProps={{ n: bfCheckTimes().length }} durationInFrames={Math.round(BF_SECONDS * FPS)} fps={FPS} width={1920} height={1080} />
+    {[CuPost1, CuPost2, CuPost3, CuPost4].map((C, i) => <Composition key={`cupost${i}`} id={`CU-Post${i + 1}`} component={C} durationInFrames={30} fps={30} width={1080} height={1080} />)}
+    {[CuTh1, CuTh2, CuTh3, CuTh4].map((T, i) => <Composition key={`cuth${i}`} id={`CU-Th${i + 1}`} component={T} durationInFrames={1} fps={30} width={1920} height={1080} />)}
+    {Object.entries({ "CU-CastA": CuCastA, "CU-CastB": CuCastB, "CU-SetsA": CuSetsA, "CU-SetsB": CuSetsB, "CU-File": CuFile, "CU-Objects": CuObjects }).map(([id, C]) => <Composition key={id} id={id} component={C} durationInFrames={1} fps={30} width={1920} height={1080} />)}
     <Composition id="BF-Cast" component={BfCast} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="BF-CastB" component={BfCastB} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="BF-CastClose" component={BfCastClose} durationInFrames={1} fps={30} width={1920} height={1080} />
