@@ -21,7 +21,7 @@ const lap = (m) => console.log(`${((Date.now() - t0) / 1000).toFixed(0)}s ${m}`)
 let bad = false;
 try {
   fs.mkdirSync(path.join(work, "public"));
-  const serveUrl = await bundle({ entryPoint: path.resolve("src/index.ts"), publicDir: path.join(work, "public"), outDir: path.join(work, "bundle") });
+  const serveUrl = await bundle({ entryPoint: path.resolve(process.env.QK_ENTRY ?? "src/index.ts"), publicDir: path.join(work, "public"), outDir: path.join(work, "bundle") });
   fs.rmSync(link, { recursive: true, force: true });
   fs.symlinkSync(path.resolve("public"), link, "junction");
   lap("bundled");

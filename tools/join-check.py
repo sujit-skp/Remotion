@@ -18,8 +18,8 @@ import numpy as np
 W, H = 480, 270
 
 
-def grab(path, last):
-    """last (or first) frame as float RGB, W x H"""
+def grab(path, last, every=False):
+    """last (or first) frame as float RGB, W x H; every=True: all frames of the last half second"""
     args = ['ffmpeg', '-v', 'error']
     if path.lower().endswith('.mp4'):
         args += ['-hwaccel', 'cuda']  # ffmpeg falls back to the CPU by itself
@@ -36,7 +36,16 @@ def grab(path, last):
     n = W * H * 3
     if len(raw) < n:
         raise SystemExit(f'join-check: no frame from {path}')
-    return np.frombuffer(raw[(len(raw) // n - 1) * n:][:n], np.uint8).reshape(H, W, 3).astype(float)
+    pic = lambda k: np.frombuffer(raw[k * n:][:n], np.uint8).reshape(H, W, 3).astype(float)
+    return [pic(k) for k in range(len(raw) // n)] if every else pic(len(raw) // n - 1)
+
+
+def motion(path):
+    """how much the picture changes from frame to frame anyway just before the join (figures walking, a camera on the move)"""
+    if not path.lower().endswith('.mp4'):
+        return 0.0
+    f = grab(path, True, every=True)[-6:]
+    return float(np.median([(np.abs(x - y).max(axis=2) > 40).mean() for x, y in zip(f, f[1:])])) if len(f) > 1 else 0.0
 
 
 def verdict(a, b):
@@ -74,8 +83,13 @@ def main():
     bad = 0
     for a, b, label in joins:
         v, c, h = verdict(grab(a, True), grab(b, False))
+        note = ''
+        if v == 'JUMP':  # no jump when the picture was already changing this much on every frame (Quill 003 at 10:00)
+            m = motion(a)
+            if c <= 1.5 * m:
+                v, note = 'SMOOTH', f', normal motion here {m * 100:.1f}% a frame'
         bad += v == 'JUMP'
-        print(f'join {label}: {v} (changed {c * 100:.1f}% of the picture, colours {h * 100:.0f}% alike)')
+        print(f'join {label}: {v} (changed {c * 100:.1f}% of the picture, colours {h * 100:.0f}% alike{note})')
     if not joins:
         print('join: no neighbouring part to compare')
     sys.exit(2 if bad else 0)

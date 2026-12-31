@@ -25,7 +25,7 @@ export type Rings = number[][][];
 
 /** `t` = absolute voice time (s) when the layer appears (overrides `at`, a fraction of the shot). */
 export type Layer = { t?: number } & (
-  | { r: string | Rings; fill: string; stroke?: string; at?: number; clip?: boolean; label?: [number, number, string]; out?: number; soft?: boolean; hatch?: string; within?: string }
+  | { r: string | Rings; fill: string; stroke?: string; at?: number; clip?: boolean; label?: [number, number, string]; out?: number; soft?: boolean; hatch?: string; within?: string; evenodd?: boolean; rim?: Rings }
   | { arrow: LL[]; color?: string; at?: number; w?: number; dur?: number }
   | { route: LL[]; color?: string; at?: number; dur?: number }
   | { line: LL[]; color?: string; at?: number; dur?: number; w?: number; label?: [number, number, string] }
@@ -257,12 +257,15 @@ const MapLayer: React.FC<{ L: Layer; p: Proj; k: number; c: Ctx; mapName: string
           <path
             clipPath={L.within ? `url(#within-${mapName}-${idx})` : undefined}
             d={d}
+            fillRule={L.evenodd ? "evenodd" : undefined}
             fill={L.hatch ? `url(#hatch-${mapName}-${idx})` : L.fill}
-            stroke={L.soft ? "none" : L.stroke ?? "#fff6e0"}
+            stroke={L.soft ? "none" : L.stroke ?? (L.rim ? "rgba(255,246,224,0.22)" : "#fff6e0")}
             strokeWidth={3 / k}
             strokeLinejoin="round"
             filter={L.soft ? `url(#soft-${mapName}-${idx})` : undefined}
           />
+          {/* 003 Finland: only the largest ring gets the strong border; lakes and islands keep a faint edge */}
+          {L.rim && <path d={cachedRings(`${mapName}:${String(L.r)}:rim`, L.rim, p)} fill="none" stroke="#fff6e0" strokeWidth={3 / k} strokeLinejoin="round" />}
         </g>
         {L.label && (
           <text x={p(L.label[0], L.label[1])[0]} y={p(L.label[0], L.label[1])[1]} textAnchor="middle" fontFamily={HAND} fontSize={54 / k} fill="#fff" stroke="rgba(0,0,0,0.7)" strokeWidth={7 / k} paintOrder="stroke">

@@ -27,6 +27,7 @@ export type BeanHat =
   // ---- 1930s–40s (11 Manchukuo) ----
   | "peaked" // military peaked cap: crown hatColor, band hatBand, star hatStar
   | "fieldcap" // Japanese soft field cap with a small star
+  | "beret" // soft beret tilted to one side (hatColor), star hatStar (001 Cuba)
   | "pilotka" // Soviet side cap with a red star
   | "steel" // steel helmet (hatColor), optional star
   | "plumed" // Puyi's Manchukuo dress cap with a white plume
@@ -60,9 +61,13 @@ export type BeanHat =
   | "kolah" // Qajar tall black lambskin cap (hatColor)
   | "amameh" // cleric's flat round turban (hatColor: black for a sayyid, white otherwise)
   | "crested" // Greek / Roman bronze helmet (hatColor) with a crest (hatBand)
-  | "chador"; // woman's long black chador over the head (hatColor)
+  | "chador" // woman's long black chador over the head (hatColor)
+  // ---- Winter War (003 Finland) ----
+  | "budenovka" // Red Army cloth cap of 1939: pointed crown, folded ear flaps (hatColor), big star (hatStar)
+  | "finncap" // Finnish m/36 field cap (hatColor): soft crown, small peak, blue-white cockade
+  | "hood"; // white snow cape hood round the face (hatColor)
 
-export type BeanHair = "queue" | "long" | "bun" | "western" | "curly" | "bob" | "parted" | "none";
+export type BeanHair = "queue" | "long" | "bun" | "western" | "curly" | "bob" | "parted" | "fringe" | "none"; // fringe = bald on top, hair at the sides
 export type BeanOutfit =
   | "gown" // scholar's long gown, side-buttoned
   | "dragon" // Heavenly King's yellow dragon robe
@@ -93,7 +98,7 @@ export type BeanOutfit =
   | "dress"; // western long dress: high lace collar, button front, waist sash (trim)
 export type BeanMood = "calm" | "smug" | "angry" | "happy" | "surprised" | "worried" | "stern" | "sly";
 export type BeanProp = "spear" | "musket" | "cane" | "tracts" | "sword" | "seal" | "brush" | "scroll" | "book" | "flag" | "keg" | "hammer" | "lantern" | "shovel" | "pole" | "torch"
-  | "rifle" | "smg" | "suitcase" | "papers" | "gunto" | "pickaxe" | "hoe" | "wateringcan" | "clipboard" | "dynamite" | "newspaper" | "flagMK" | "flagJP" | "flagSU" | "binoculars" | "sack" | "shell" | "pen" | "fish" | "none";
+  | "rifle" | "smg" | "suitcase" | "papers" | "gunto" | "pickaxe" | "hoe" | "wateringcan" | "clipboard" | "dynamite" | "newspaper" | "flagMK" | "flagJP" | "flagSU" | "binoculars" | "sack" | "shell" | "pen" | "fish" | "trumpet" | "bottle" | "glass" | "none";
 
 export interface BeanProps {
   x: number;
@@ -112,7 +117,7 @@ export interface BeanProps {
   trim?: string; // second colour
   badge?: string; // a character on the chest roundel (king/qsoldier/xiang)
   /** captain = trimmed full beard + moustache with a mouth in it; captainLong = the same, long and forked */
-  beard?: "none" | "goatee" | "full" | "moustache" | "droopy" | "long" | "captain" | "captainLong";
+  beard?: "none" | "goatee" | "full" | "moustache" | "droopy" | "long" | "captain" | "captainLong" | "toothbrush";
   beardColor?: string;
   /** field glasses: worn on the chest by a strap, or held to the eyes with both hands (hides the eyes) */
   glass?: "chest" | "eyes";
@@ -123,6 +128,8 @@ export interface BeanProps {
   rightArm?: number;
   holdL?: BeanProp;
   holdR?: BeanProp;
+  /** a drawing of the story held in the right hand, instead of a kit prop */
+  holdNode?: (x: number, y: number) => React.ReactNode;
   ghost?: string; // vision figure: a glowing silhouette in this colour, no face
   look?: number; // eye shift −1…1
   /** walk-cycle phase in radians (legs swing, body bobs); undefined = standing */
@@ -329,6 +336,33 @@ const Prop: React.FC<{ kind: BeanProp; x: number; y: number; side: -1 | 1 }> = (
           {[52, 70].map((k) => <line key={k} x1={x - 42} y1={y + k} x2={x + 42} y2={y + k} stroke="#a87a34" strokeWidth={4} />)}
         </g>
       );
+    case "trumpet": // a bandsman's trumpet, bell pointing away from the body (raise the arm to ~120 to play)
+      return (
+        <g {...s} transform={`translate(${x} ${y}) scale(${side} 1) rotate(-8)`}>
+          <path d="M -52 -6 H 58 Q 78 -8 92 -30 V 30 Q 78 8 58 6 H -52 Z" fill="#f0c23a" />
+          <path d="M -34 6 Q -46 6 -46 18 Q -46 30 -34 30 H 34 Q 46 30 46 18 Q 46 6 34 6" fill="none" stroke={INK} strokeWidth={12} />
+          <path d="M -34 6 Q -46 6 -46 18 Q -46 30 -34 30 H 34 Q 46 30 46 18 Q 46 6 34 6" fill="none" stroke="#f0c23a" strokeWidth={5} />
+          {[-16, 0, 16].map((k) => <rect key={k} x={k - 5} y={-22} width={10} height={46} rx={3} fill="#ffe08a" strokeWidth={3} />)}
+          <path d="M -52 -10 L -66 -13 V 13 L -52 10 Z" fill="#ffe08a" strokeWidth={3.5} />
+        </g>
+      );
+    case "bottle": // the Molotov cocktail: brown bottle, two storm matches bound to the side
+      return (
+        <g {...s}>
+          <path d={`M ${x - 17} ${y + 34} V ${y - 24} Q ${x - 17} ${y - 40} ${x - 7} ${y - 48} V ${y - 74} H ${x + 7} V ${y - 48} Q ${x + 17} ${y - 40} ${x + 17} ${y - 24} V ${y + 34} Z`} fill="#8a4a1c" />
+          <rect x={x - 9} y={y - 84} width={18} height={12} rx={2} fill="#d8c08a" strokeWidth={3} />
+          {[0, 9].map((k) => <g key={k}><line x1={x + side * (20 + k)} y1={y + 26} x2={x + side * (20 + k)} y2={y - 34} stroke="#e8d8b0" strokeWidth={6} /><line x1={x + side * (20 + k)} y1={y - 34} x2={x + side * (20 + k)} y2={y - 46} stroke={P.crimson} strokeWidth={8} /></g>)}
+          <path d={`M ${x - 19} ${y - 6} H ${x + side * 30} M ${x - 19} ${y + 16} H ${x + side * 30}`} stroke="#3a3a40" strokeWidth={4} />
+        </g>
+      );
+    case "glass": // a small glass raised for a toast
+      return (
+        <g {...s}>
+          <path d={`M ${x - 13} ${y - 50} L ${x + 13} ${y - 50} L ${x + 8} ${y - 14} L ${x - 8} ${y - 14} Z`} fill="#f4fbff" strokeWidth={3.5} />
+          <path d={`M ${x - 11} ${y - 40} L ${x + 11} ${y - 40} L ${x + 8} ${y - 16} L ${x - 8} ${y - 16} Z`} fill="#f3d27a" stroke="none" />
+          <path d={`M ${x} ${y - 14} V ${y + 6} M ${x - 11} ${y + 7} H ${x + 11}`} strokeWidth={4} />
+        </g>
+      );
     case "pen": // a dip pen, nib down on the paper
       return (
         <g {...s}>
@@ -473,6 +507,8 @@ const HairFront: React.FC<{ hair: BeanHair; c: string; hat: BeanHat }> = ({ hair
         <line x1={-36} y1={top - 20} x2={40} y2={top - 30} stroke={P.gold} strokeWidth={5} />
       </g>
     );
+  if (hair === "fringe")
+    return <path {...s} fill={c} d={`M -79 -296 Q -91 -340 -70 -367 Q -52 -372 -54 -356 Q -62 -346 -64 -326 Q -66 -306 -79 -296 Z M 79 -296 Q 91 -340 70 -367 Q 52 -372 54 -356 Q 62 -346 64 -326 Q 66 -306 79 -296 Z`} />;
   if (hair === "western")
     return <path {...s} fill={c} d={`M -80 -318 Q -80 ${top - 8} 0 ${top - 10} Q 82 ${top - 6} 80 -318 Q 70 -356 20 -366 Q -10 -350 -60 -350 Q -76 -340 -80 -318 Z`} />;
   if (hair === "bob")
@@ -616,7 +652,47 @@ const Hat: React.FC<{ hat: BeanHat; c?: string; band?: string; star?: string }> 
           <path d={`M -80 ${top + 40} L -100 ${top - 16} Q 0 ${top - 50} 100 ${top - 16} L 80 ${top + 40} Z`} fill={c ?? "#8f8150"} />
           <path d={`M -84 ${top + 14} L 84 ${top + 14} L 80 ${top + 40} L -80 ${top + 40} Z`} fill={band ?? P.crimson} />
           <path d={`M -78 ${top + 38} Q 0 ${top + 74} 78 ${top + 38} Q 0 ${top + 48} -78 ${top + 38} Z`} fill="#141414" />
-          <path d={starPath(0, top + 26, 11)} fill={star ?? P.gold} strokeWidth={2.5} />
+          {star !== "none" && <path d={starPath(0, top + 26, 11)} fill={star ?? P.gold} strokeWidth={2.5} />}
+        </g>
+      );
+    case "budenovka": {
+      const k = c ?? "#8a8a5e";
+      return (
+        <g {...s}>
+          <path d={`M -86 ${top + 44} Q -90 ${top - 22} -34 ${top - 46} Q -10 ${top - 62} 0 ${top - 104} Q 10 ${top - 62} 34 ${top - 46} Q 90 ${top - 22} 86 ${top + 44} Q 0 ${top + 26} -86 ${top + 44} Z`} fill={k} />
+          <path d={`M 0 ${top - 92} V ${top + 24} M -44 ${top - 38} Q -34 ${top} -40 ${top + 34} M 44 ${top - 38} Q 34 ${top} 40 ${top + 34}`} fill="none" stroke={shade(k, -0.3)} strokeWidth={3.5} />
+          <path d={`M -90 ${top + 46} Q -92 ${top + 6} -58 ${top + 8} L -50 ${top + 36} Z M 90 ${top + 46} Q 92 ${top + 6} 58 ${top + 8} L 50 ${top + 36} Z`} fill={shade(k, -0.12)} strokeWidth={4} />
+          <path d={`M -60 ${top + 36} Q 0 ${top + 62} 60 ${top + 36} Q 0 ${top + 26} -60 ${top + 36} Z`} fill={shade(k, -0.25)} strokeWidth={4} />
+          <path d={starPath(0, top - 6, 22)} fill={star ?? "#d6262c"} strokeWidth={3.5} />
+        </g>
+      );
+    }
+    case "finncap": {
+      const k = c ?? "#8b919a";
+      return (
+        <g {...s}>
+          <path d={`M -84 ${top + 40} L -88 ${top - 14} Q -40 ${top - 44} 0 ${top - 34} Q 40 ${top - 44} 88 ${top - 14} L 84 ${top + 40} Q 0 ${top + 24} -84 ${top + 40} Z`} fill={k} />
+          <path d={`M -86 ${top + 12} Q 0 ${top - 6} 86 ${top + 12}`} fill="none" stroke={shade(k, -0.3)} strokeWidth={4} />
+          <path d={`M -62 ${top + 34} Q 0 ${top + 62} 62 ${top + 34} Q 0 ${top + 42} -62 ${top + 34} Z`} fill={shade(k, -0.35)} />
+          <circle cx={0} cy={top - 14} r={11} fill="#fff" strokeWidth={3} /><circle cx={0} cy={top - 14} r={5} fill="#1f5fb0" stroke="none" />
+        </g>
+      );
+    }
+    case "hood": {
+      const k = c ?? "#fbfcff";
+      return (
+        <g {...s}>
+          <path fillRule="evenodd" d={`M 0 ${top - 34} Q -106 ${top - 26} -104 ${top + 84} Q -100 ${top + 160} -62 ${top + 176} Q 0 ${top + 190} 62 ${top + 176} Q 100 ${top + 160} 104 ${top + 84} Q 106 ${top - 26} 0 ${top - 34} Z M 0 ${top + 26} Q 72 ${top + 28} 70 ${top + 92} Q 66 ${top + 146} 0 ${top + 148} Q -66 ${top + 146} -70 ${top + 92} Q -72 ${top + 28} 0 ${top + 26} Z`} fill={k} />
+          <path d={`M -84 ${top + 56} Q -84 ${top - 4} -36 ${top - 14} M 78 ${top + 150} Q 92 ${top + 120} 90 ${top + 84}`} fill="none" stroke={shade(k, -0.16)} strokeWidth={5} />
+        </g>
+      );
+    }
+    case "beret":
+      return (
+        <g {...s}>
+          <path d={`M -80 ${top + 36} Q -112 ${top - 8} -60 ${top - 34} Q 10 ${top - 60} 74 ${top - 22} Q 96 ${top + 4} 80 ${top + 34} Q 0 ${top + 18} -80 ${top + 36} Z`} fill={c ?? "#1f1d22"} />
+          <path d={`M -80 ${top + 36} Q 0 ${top + 18} 80 ${top + 34}`} fill="none" stroke={shade(c ?? "#1f1d22", 0.25)} strokeWidth={5} />
+          <path d={starPath(12, top + 2, 13)} fill={star ?? P.gold} strokeWidth={2.5} />
         </g>
       );
     case "fieldcap":
@@ -625,7 +701,7 @@ const Hat: React.FC<{ hat: BeanHat; c?: string; band?: string; star?: string }> 
           <path d={`M -84 ${top + 44} Q -88 ${top - 22} 0 ${top - 28} Q 88 ${top - 22} 84 ${top + 44} Q 0 ${top + 28} -84 ${top + 44} Z`} fill={c ?? "#a08f5a"} />
           <path d={`M 0 ${top - 26} L 0 ${top + 24}`} fill="none" stroke={shade(c ?? "#a08f5a", -0.25)} strokeWidth={3} />
           <path d={`M -64 ${top + 38} Q 0 ${top + 64} 64 ${top + 38} Q 0 ${top + 44} -64 ${top + 38} Z`} fill={shade(c ?? "#a08f5a", -0.3)} />
-          <path d={starPath(0, top + 18, 10)} fill={star ?? P.gold} strokeWidth={2.5} />
+          {star !== "none" && <path d={starPath(0, top + 18, 10)} fill={star ?? P.gold} strokeWidth={2.5} />}
         </g>
       );
     case "pilotka":
@@ -633,7 +709,7 @@ const Hat: React.FC<{ hat: BeanHat; c?: string; band?: string; star?: string }> 
         <g {...s}>
           <path d={`M -78 ${top + 34} L -66 ${top - 12} Q 0 ${top - 30} 70 ${top - 20} L 80 ${top + 34} Q 0 ${top + 20} -78 ${top + 34} Z`} fill={c ?? "#7d8448"} />
           <path d={`M -74 ${top + 12} Q 0 ${top + 2} 76 ${top + 10}`} fill="none" stroke={shade(c ?? "#7d8448", -0.3)} strokeWidth={4} />
-          <path d={starPath(-34, top + 22, 11)} fill={star ?? "#d6262c"} strokeWidth={2.5} />
+          {star !== "none" && <path d={starPath(-34, top + 22, 11)} fill={star ?? "#d6262c"} strokeWidth={2.5} />}
         </g>
       );
     case "steel":
@@ -1003,6 +1079,7 @@ const Face: React.FC<{ mood: BeanMood; look: number; beard: BeanProps["beard"]; 
       )}
       {beard === "full" || beard === "long" || beard === "captain" || beard === "captainLong" ? null : mouth}
       {(beard === "moustache" || beard === "goatee") && <path {...bs} fill={bc} d={`M -2 ${HEAD.cy + 24} Q -30 ${HEAD.cy + 18} -40 ${HEAD.cy + 40} Q -20 ${HEAD.cy + 30} -2 ${HEAD.cy + 32} Z M 2 ${HEAD.cy + 24} Q 30 ${HEAD.cy + 18} 40 ${HEAD.cy + 40} Q 20 ${HEAD.cy + 30} 2 ${HEAD.cy + 32} Z`} />}
+      {beard === "toothbrush" && <rect {...bs} fill={bc} x={-12} y={HEAD.cy + 20} width={24} height={16} rx={3} />}
       {beard === "droopy" && <path {...bs} fill={bc} d={`M -2 ${HEAD.cy + 24} Q -26 ${HEAD.cy + 22} -30 ${HEAD.cy + 66} L -22 ${HEAD.cy + 66} Q -18 ${HEAD.cy + 36} -2 ${HEAD.cy + 32} Z M 2 ${HEAD.cy + 24} Q 26 ${HEAD.cy + 22} 30 ${HEAD.cy + 66} L 22 ${HEAD.cy + 66} Q 18 ${HEAD.cy + 36} 2 ${HEAD.cy + 32} Z`} />}
     </g>
   );
@@ -1337,6 +1414,7 @@ export const Bean: React.FC<BeanProps> = ({
   rightArm = 14,
   holdL = "none",
   holdR = "none",
+  holdNode,
   ghost,
   look = 0,
   walk,
@@ -1361,6 +1439,7 @@ export const Bean: React.FC<BeanProps> = ({
     <g key={side}>
       <line x1={side * (SH.x - 6)} y1={SH.y} x2={h.x} y2={h.y} stroke={INK} strokeWidth={SW} strokeLinecap="round" />
       {hold !== "none" && <Prop kind={hold} x={h.x} y={h.y} side={side} />}
+      {side === 1 && holdNode?.(h.x, h.y)}
       <circle cx={h.x} cy={h.y} r={11} fill="#fbfaf6" stroke={INK} strokeWidth={4.5} />
     </g>
   );
