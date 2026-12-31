@@ -123,7 +123,8 @@ film says; check each against `Story Script.txt` / `research.md`.
 AI-looking image is used, in the film or the chosen thumbnail), `captions: voiceover.srt`, `language: en`,
 `category: Education`.
 
-**`## YOUTUBE · Titles`**: write 10, keep the best 5, **each paired with a thumbnail**. Lint every pair with
+**`## YOUTUBE · Titles`**: write 10, keep the best 5, **each paired with a thumbnail** (3 thumbnails, so two titles share one; made by the STRICT method in the
+repo root's `tools/THUMBNAILS.md`, user 2026-12-31). Lint every pair with
 `python -I -X utf8 tools/yt-skills/yt-package/title.py --title "…" --thumb "<thumbnail text>"` and list them in a
 `| # | Title | Thumbnail | Thumbnail text | Score |` table, ⭐ on the recommended one. Then a "Not kept" line with
 each dropped title's score and why. Every title is new and built from this film's own facts — never the "The Entire History of X in N Minutes" template,
@@ -239,3 +240,4 @@ The report that first described this video (`Downloads/forensic_video_analysis_r
 - **2026-11-24**: §4 — dated maps use period borders, not today's outlines (05 America fixes).
 - **2026-11-27**: §1/§5 — films are **40–45 min max** (user, after 06 Mongol came out at 65 min from a ~10,200-word script). Word-count gate before the voiceover.
 - **2026-12-08**: §1/§6 — titles must be unique per film (user: "we need unique title, to avoid inauthentic and repetitive content"). The "Entire History of X in N Minutes" template is dropped as title 1; 08 China leads with "The 4,000-Year Loop That Explains China".
+- **2026-12-31**: §1/§6 — thumbnails for every film are made the way 003 Finland's were (user: "strict and global rule"): YouTube research, painted Flow portraits, plain cutouts, 3 JPGs. Method: repo root `tools/THUMBNAILS.md`.

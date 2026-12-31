@@ -9,6 +9,9 @@ description: >-
 
 # yt-package
 
+**Making the thumbnail pictures:** in every Remotion project follow `C:/Users/Sujit Prasad/Documents/Remotion/tools/THUMBNAILS.md`
+(STRICT, user 2026-12-31: YouTube research, painted Flow characters, plain cutouts, exactly 3 JPGs). This skill only covers the words.
+
 The title and the thumbnail are ONE unit. Writing them separately is why most packaging fails: the
 thumbnail repeats the title, and half the click surface says the same thing twice.
 

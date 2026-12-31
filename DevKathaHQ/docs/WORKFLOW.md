@@ -1,7 +1,7 @@
 # Dev Katha HQ — Story-to-Video Workflow
 
 Hindi mythological katha videos for the YouTube channel **Dev Katha HQ** (@DevKathaHQ).
-The user makes the scene images (3D cinematic CGI stills) in **Google Flow (Nano Banana 2)** from Claude's prompts, and makes the thumbnails. Claude does everything else: the story, the prompts, the voiceover, the music, the SFX, the motion and name cards, the 4K render and the YouTube package.
+The user makes the scene images (3D cinematic CGI stills) in **Google Flow (Nano Banana 2)** from Claude's prompts, and runs the thumbnail portraits there too (`tools/THUMBNAILS.md`). Claude does everything else: the story, the prompts, the voiceover, the music, the SFX, the motion and name cards, the 4K render and the YouTube package.
 
 Reference files in this folder:
 - `DevKatha_wf.txt` (SceneForge V5.1): the rule book for **image prompts** (lock strings, Mode A/B, camera law, zero-text law, style suffix). This document **overrides** it where "Changes to SceneForge V5.1" (below) says so.
@@ -20,7 +20,7 @@ No Shorts and no burned-in subtitles for this channel.
 | 0. Put the story in `Stories/<NN Title>/` (any file name) and say "start". **Folder names in English letters** (e.g. `02 Shiv Ne Zahar Kyon Piya`): Hindi folder names break Windows tools | User | |
 | 1–7. Refine the story, micro-beats, characters, lock strings, palette, mode map, all prompts | Claude | `prompts.txt` |
 | 8–10. Voiceover, music, SFX, video build with placeholder images | Claude (while the user does A) | `voiceover.*`, `music.mp3`, composition |
-| A. Run the Flow extension on the story's prompts (images in 2K + the scene videos in 1080p); the helper server moves each download into the story's `media/` (images → `media/images/inbox/`, videos → `media/videos/scenes/`); put the thumbnail in `media/images/thumbnails/`; say "images ready" | User | |
+| A. Run the Flow extension on the story's prompts (images in 2K + the scene videos in 1080p); the helper server moves each download into the story's `media/` (images → `media/images/inbox/`, videos → `media/videos/scenes/`); leave the thumbnail portraits in Downloads; say "images ready" | User | |
 | 11–13. Check the images, place the name cards, render 4K, write the package | Claude | `media/videos/<Title>-4K.mp4`, `Package.md` |
 
 No approval stops between Claude's steps (repo rule). Claude runs steps 1–10 in one go and reports what it decided at the end. The user can still edit `prompts.txt` or `story-refined.txt` and ask for changes; only the affected parts are redone.
@@ -48,7 +48,7 @@ DevKathaHQ/Stories/02 Shiv Ne Zahar Kyon Piya/
     images/order.csv     scene ↔ original file ↔ arrival time
     images/namecards/    the name cards from Flow
     images/community-post/  post1.png, post2.png (user, 1:1)
-    images/thumbnails/   the user's thumbnail(s)
+    images/thumbnails/   the 3 final thumbnails (JPG) + cutouts/
     videos/              <Title>-4K.mp4 (+ parts/, shorts/)
     videos/scenes/       scene7.mp4 … the Veo scene clips (1080p, 8 s) for the animated scenes; older takes in replaced/
 ```
@@ -133,9 +133,9 @@ Plain text, no markdown tables, a blank line between blocks (SceneForge copy law
    - The angle changes from scene to scene (SceneForge camera law).
    - Scenes where a name is written get "keep the bottom fifth of the frame calm" added automatically.
 9. `COMMUNITY POST PROMPTS` — 2 images, **1:1**: post 1 = the story's emotional key image, post 2 = the climax or the two gods together. Same lock strings and style suffix, with "1:1 square composition" instead of "16:9 widescreen composition". No text in the image; the caption goes in `community-post/caption.txt` and in `Package.md`.
-10. `THUMBNAIL PROMPTS` — **always the last section of `prompts.txt`, never a separate file** (user, 2026-10-20). Written by Claude at package time: 4 text-free 16:9 Flow prompts, each paired with one of the 4 titles (`title.py`, thumbnail words never repeat the title), each leaving an empty side for the words; the full lock strings of the characters shown. `build_story.py` keeps this section when it regenerates `prompts.txt`. The user makes the art; Claude removes the watermark and lays it out with `src/Katha/Thumbnail.tsx` (see CLAUDE.md → Thumbnails).
+10. `THUMBNAIL PROMPTS` — **always the last section of `prompts.txt`, never a separate file** (user, 2026-10-20). Written by Claude after the YouTube research, following `../../tools/THUMBNAILS.md` (STRICT, user 2026-12-31): 3:4 portraits of the characters on a plain background, text-free, with the full lock strings, for 3 thumbnails each paired with a title (`title.py`, thumbnail words never repeat the title). `build_story.py` keeps this section on rebuilds.
 
-No thumbnail prompts (the user makes thumbnails).
+Thumbnail prompts only as item 10 says; the user runs them in Flow, Claude makes the 3 thumbnails.
 
 ### Scene animation — `Video:` prompts (user, 2026-10-19)
 
@@ -198,7 +198,7 @@ When the user says "images ready":
 One `Package.md` per story, in the publisher format (`publisher/PACKAGE-FORMAT.md`), with the content and tone of `DevKathaHQ/Package.txt`:
 
 - Header: `# PACKAGE — <Title>` and `channel: dev-katha-hq`.
-- `## YOUTUBE · Video`: `file: media/videos/<Title>-4K.mp4`, `thumbnail: media/images/thumbnails/<user's file>`, `made-for-kids: no`, `language: hi`, `category: Entertainment` (or Education), `ai-content: no` (stylized mythology is not realistic footage, so YouTube's label isn't needed).
+- `## YOUTUBE · Video`: `file: media/videos/<Title>-4K.mp4`, `thumbnail: media/images/thumbnails/<recommended one>`, `made-for-kids: no`, `language: hi`, `category: Entertainment` (or Education), `ai-content: no` (stylized mythology is not realistic footage, so YouTube's label isn't needed).
 - `## YOUTUBE · Titles`: the suggested title + the 7 alternates from the Package.txt style, `recommended: 1`. Each ≤ 100 characters.
 - `## YOUTUBE · Description`: the Package.txt body: emoji header and hook lines, jaikaras, katha summary, key quotes, names/forms line, ⚡ topic list, Release Information (title, Dev Katha HQ, date, Hindi, genre, @DevKathaHQ), comment call, Like/Share/Subscribe, hashtags, keyword list, AI disclosure. ≤ 5,000 characters, no `<` or `>`, at most 15 hashtags.
 - `## YOUTUBE · Tags`: the TAGS line (≤ 500 characters as YouTube counts them).

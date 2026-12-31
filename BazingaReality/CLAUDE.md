@@ -93,7 +93,7 @@ directs"; `gemini` skill); one Gemini task at a time, no parallel builder agents
 7. **4K render**: `node ../tools/render-parts.mjs <Comp>-PartN … --4k --force` for N = 1..6, then
    `renders/join-full.sh` (writes to `media/`; full audio rendered once, parts joined `-c:v copy`, **last 2 s fade to black** with the
    audio). Verify: ffprobe (3840×2160, 30 fps, audio, length), frames at the joins, black last frame.
-8. **YouTube package**: 4+ thumbnails (8K PNG, logo only, no 4K badge; score the user's ideas with `yt-package`
+8. **YouTube package**: 3 thumbnails (`../tools/THUMBNAILS.md`; logo only, no 4K badge; score the user's ideas with `yt-package`
    rules), `Package.md` (rules below). No community cards (user, 2026-12-29).
 9. ⏸ *PAUSED 2026-11-21 (long-form only, see top).* **3 Shorts** (when the user asks): new scripts with scored hooks, own voiceovers (0.15 s pauses), own vertical
    scenes (1080×1920, action in y 180–1250, 2–4 word captions ≤ 20 characters at y 1380, end-tag arrow), rendered
@@ -139,12 +139,7 @@ Reference build: `src/Brainwash/` + `Stories/07 HowBrainwashingActuallyWorks/` (
   part, one continuous audio track), then a whole-film stills check on the FINAL file (a frame every 3 s + both sides of each join).
 - **Voiceover**: Azure sometimes drops words (a zero-length word + digital silence) — `build-vo.py` checks every take and re-records;
   a fact found wrong in the VO is cut out at silences (seg splice) rather than re-voicing everything; keep 140–160 wpm.
-- **Long-form thumbnails** (style of the user's reference screenshots, `media/images/originals/thumbs/ref1.png`, `ref2.png`):
-  Flow photoreal images of "a professor brainwashing an ordinary man" (prompts ask: no glasses, eyes open to camera, empty left
-  40 % for the label); remove the Gemini mark (`scripts/remove-gemini-wm.py`, patch-blend; `--up` takes the patch from above);
-  cut the figures out (`rembg`, model `birefnet-general-lite`; `isnet`/`u2net` leave holes); put them on a calm story background
-  (NASA night map + experiment pins, a dark blurred lab, a dimmed real document/photo — not noisy); a red glow on the
-  controller's eye; a black label box (1–2 words) + a small fact chip top-left; logo. Code: `src/Brainwash/thumbs.tsx`. 8K PNG.
+- **Long-form thumbnails**: `../tools/THUMBNAILS.md` (STRICT, user 2026-12-31; replaces the photoreal look of Story 07).
 - **Package**: 5 titles, **each paired with a thumbnail** (lint each pair with `title.py --title … --thumb …`: no shared words,
   ≤ 3 thumbnail words); description ≤ 5,000 characters; every chip/label states only what the film says.
 - ⏸ *PAUSED 2026-11-21 (long-form only).* **Shorts** (user, 2026-10-23, after rejecting cut-based and hybrid-photo Shorts): 3, each ≤ 30 s, one straight story ending on a
@@ -291,10 +286,10 @@ The MP4 only appears when the render finishes. System ffmpeg (WinGet) has the fu
 ## Channel: Bazinga Reality
 Tagline: "Real science. Ridiculous drawings." Logos and banner are Remotion stills in `src/TrickBrain/branding.tsx` (`BR-Logo-Burst`, `BR-Logo-Brain`, `BR-Banner`, banner title inside YouTube's 1546x423 safe area); exports are in `Stories/03 How To Trick Your Brain/branding/`.
 
-**Thumbnails per video** (in the story's `media/images/thumbnails/` folder): at least 4, designed at 1920x1080, rendered with `--scale=4 --frame=15` to 8K PNG (frame 0 catches characters mid-blink; still comps are 30 frames long). Keep **only the 8K PNGs** in `media/images/thumbnails/`: no JPG or smaller copies (YouTube accepts thumbnails up to 50 MB, so the 8K PNG is uploaded directly). Rules: one big emotion, 3–4 words, high contrast, nothing important bottom-right (timestamp). **Channel branding on every thumbnail** (the user's design, 2026-10-09): the channel logo (`BR - logo transparent.png`, no background, straight on the thumbnail) top-left (no "4K" badge: dropped 2026-10-15, YouTube shows a 4K label itself). Register each thumbnail comp as `component={branded(MyThumb)}` (`src/branding/ChannelBadges.tsx`) and keep the title and the characters clear of the top-left corner.
+**Thumbnails per video**: follow `../tools/THUMBNAILS.md` (STRICT, user 2026-12-31; replaces "4+ thumbnails, 8K PNG"): YouTube research, painted Flow characters, plain cutouts, exactly 3 JPGs of 3840×2160 in the story's `media/images/thumbnails/`. Still comps are 30 frames long, render with `--frame=15`. **Channel branding on every thumbnail** (the user's design, 2026-10-09): the channel logo (`BR - logo transparent.png`, no background, straight on the thumbnail) top-left, no "4K" badge. Register each comp as `component={branded(MyThumb)}` (`src/branding/ChannelBadges.tsx`) and keep the words and the characters clear of the top-left corner.
 
 **Every story ships a full YouTube package**: make all of these as part of the pipeline once the video is rendered, without being asked. Use story 03 as the template for format and length.
-1. **Thumbnails**: as above (8K PNG only).
+1. **Thumbnails**: as above (3 JPGs).
 2. **`Package.md`** in the story folder, in the fixed headings of `publisher/PACKAGE-FORMAT.md` (`channel: bazinga-reality`, a `## YOUTUBE · Video` block naming the full render and the upload JPG thumbnail) so the publisher app can read it, with: 4 titles (under 60 characters); a description of 3500–4000 characters (hashtags first, hook, **5–7 chapter timestamps** (first at 00:00, each chapter ≥ 10 s; group sections, never one per scene — user 2026-10-15), a breakdown by section, citations, then the channel's call to action as the last line, word for word: *"Subscribe to Bazinga Reality for real science and ridiculous drawings every week."*). **No AI disclaimer in the description** and `ai-content: no` in `## YOUTUBE · Video` (user decision 2026-10-14: our videos are original cartoon/vector animation, which YouTube's synthetic-content label doesn't require, and a disclaimer pushes viewers away) — **except when the film uses Flow AI stills: then `ai-content: yes`** (user, 2026-10-21; still no disclaimer paragraph). A one-line "for education, not medical advice" note is fine where the topic needs it; tags (under 500 characters); 20 comments (5 one-line, 10 two-line, 5 three-line, casual viewer voice with emojis); 20 two-line replies. **Editing-service block right below the TIMESTAMPS** in every long-form description (user, 2026-10-26; first used in Story 07):
 ```
 ━━━━━━━━━━━━━━
