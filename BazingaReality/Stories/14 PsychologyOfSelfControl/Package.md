@@ -219,3 +219,11 @@ Which law are you trying first?
 - Every number and study on screen and in this description is in research.md with its source; softer claims are worded as the script words them ("one leading idea", "his explanation", the "stinky cheese" anecdote, "researchers later nicknamed it").
 - No free photos of Hagger, Inzlicht, Watts, Kidd, Berridge, Ward, Schultz, Hofmann, Milyavskaya, Monin, Wilson, Herman, Lally, Marlatt, Bowen, Gollwitzer or Achor were used → name tags only (channel rule: real photo first only when a free one exists).
 - Fiction: Lena, the smooth lawyer, the URGE, the friends and the kids are our story.
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/u0HUdG0Xh3k
+title: Why Your Willpower Fails at 11:42 PM
+posted: 2026-12-02
+category: Science & Technology
+watch next: How Brainwashing Actually Works: Every Dark Experiment in 37 Minutes https://youtu.be/_bG5ZxiWYF4

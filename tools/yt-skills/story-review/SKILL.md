@@ -74,8 +74,8 @@ Save in the story folder:
 
 Carry on with the project's normal pipeline (English narrator: still ask which voice). Later in the
 same job:
-- **Titles + thumbnail text** for `Package.md`: write 10, run
-  `tools/yt-skills/yt-package/title.py`, keep the best 4; the thumbnail words must not repeat the
+- **Title + thumbnail text** for `Package.md`: try several with
+  `tools/yt-skills/yt-package/title.py`, write **only the best one** + 2 thumbnails (user, 2027-01-01); the thumbnail words must not repeat the
   title (see `yt-package`). Kids' titles keep the channel's emoji + "Kids Story" style.
 - **Shorts** (Bazinga Reality, Cucu Adventures): pick moments with the `yt-shorts` rules
   (complete thought, a turn, ends on a line, a new first line scored with `hookscore.py`).

@@ -21,3 +21,21 @@
 | T3 | the wolf child looks straight at the viewer, Kaliningrad small behind her, one arrow to Lithuania | LOST HER NAME | Königsberg 1945: What Happened to the People Left Inside? | 100 |
 
 Kaliningrad must not be red on black like the others: white-gold piece, Russia one strong red, the neighbours muted.
+
+## Older title ideas (moved out of Package.md on 2027-01-01: one title per film)
+Unique to this film: it asks about the people, not about the border. Already used by others, so not copied: "Why does Russia Own Kaliningrad"
+(History Matters), "Why Russia Never Gave Kaliningrad Back" (Okeanos), "Why Didn't It Get East Prussia Back?" (The Pushpin).
+
+| # | Title | Thumbnail | Thumbnail text | Score |
+|---|---|---|---|---|
+| 1 ⭐ | Kaliningrad Was German for 700 Years. Where Did Everyone Go? | Kaliningrad-T1-AllGone | ALL GONE | 100 |
+| 2 | Why Stalin Emptied Königsberg in 1947 | Kaliningrad-T2-EveryoneOut | EVERYONE OUT | 100 |
+| 3 | Königsberg 1945: What Happened to the People Left Inside? | Kaliningrad-T3-LostHerName | LOST HER NAME | 100 |
+| 4 | 4 Ways Out of Königsberg: What Happened to Its Germans | Kaliningrad-T1-AllGone | ALL GONE | 98 |
+| 5 | The Wolf Children of Königsberg, 1945–1991 | Kaliningrad-T3-LostHerName | LOST HER NAME | 98 |
+recommended: 1
+
+Three thumbnails, so titles 4 and 5 each share one with another title.
+
+Not kept: "1945: The Treaty Line That Forgot 100,000 Germans" (98, but the Potsdam paper was a protocol, not a treaty); "Why Kaliningrad Has No
+Germans Left" (94, but some live there today); "The City Where Only Immanuel Kant Was Allowed to Stay" (80).

@@ -48,7 +48,7 @@ DevKathaHQ/Stories/02 Shiv Ne Zahar Kyon Piya/
     images/order.csv     scene ↔ original file ↔ arrival time
     images/namecards/    the name cards from Flow
     images/community-post/  post1.png, post2.png (user, 1:1)
-    images/thumbnails/   the 3 final thumbnails (JPG) + cutouts/
+    images/thumbnails/   the 2 final thumbnails (JPG) + cutouts/
     videos/              <Title>-4K.mp4 (+ parts/, shorts/)
     videos/scenes/       scene7.mp4 … the Veo scene clips (1080p, 8 s) for the animated scenes; older takes in replaced/
 ```
@@ -133,9 +133,9 @@ Plain text, no markdown tables, a blank line between blocks (SceneForge copy law
    - The angle changes from scene to scene (SceneForge camera law).
    - Scenes where a name is written get "keep the bottom fifth of the frame calm" added automatically.
 9. `COMMUNITY POST PROMPTS` — 2 images, **1:1**: post 1 = the story's emotional key image, post 2 = the climax or the two gods together. Same lock strings and style suffix, with "1:1 square composition" instead of "16:9 widescreen composition". No text in the image; the caption goes in `community-post/caption.txt` and in `Package.md`.
-10. `THUMBNAIL PROMPTS` — **always the last section of `prompts.txt`, never a separate file** (user, 2026-10-20). Written by Claude after the YouTube research, following `../../tools/THUMBNAILS.md` (STRICT, user 2026-12-31): 3:4 portraits of the characters on a plain background, text-free, with the full lock strings, for 3 thumbnails each paired with a title (`title.py`, thumbnail words never repeat the title). `build_story.py` keeps this section on rebuilds.
+10. `THUMBNAIL PROMPTS` — **always the last section of `prompts.txt`, never a separate file** (user, 2026-10-20). Written by Claude after the YouTube research, following `../../tools/THUMBNAILS.md` (STRICT, user 2026-12-31): 3:4 portraits of the characters on a plain background, text-free, with the full lock strings, for 2 thumbnails for the one title (user, 2027-01-01) (`title.py`, thumbnail words never repeat the title). `build_story.py` keeps this section on rebuilds.
 
-Thumbnail prompts only as item 10 says; the user runs them in Flow, Claude makes the 3 thumbnails.
+Thumbnail prompts only as item 10 says; the user runs them in Flow, Claude makes the 2 thumbnails.
 
 ### Scene animation — `Video:` prompts (user, 2026-10-19)
 

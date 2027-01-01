@@ -254,3 +254,11 @@ France's history looks very different depending on where you stand, so the film 
 - The Dien Bien Phu image is a modern CC0 map, captioned as a map. The "Verdun" trench photo is captioned as Flanders, which is what it shows. The chapter-0 and closing bicorne is the Fontainebleau hat, not the one sold in 2023, and both captions say so.
 - No Shorts were made for this story, so there are no `## SHORT` sections.
 - Community cards: `src/stories/france/community.tsx` (comps `FR-Post1–4`), rendered `--scale=2 --frame=15` → 2160×2160 PNG.
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/gfwiAP-sAnw
+title: Why the French Keep Overthrowing Their Rulers
+posted: 2026-11-25
+category: Education
+watch next: The Entire History of Russia: Vikings to Putin in 44 Minutes https://youtu.be/fL99uobSVkg

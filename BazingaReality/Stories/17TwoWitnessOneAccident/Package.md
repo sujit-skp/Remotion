@@ -201,3 +201,11 @@ Question: Two witnesses disagree. Who do you trust?
 ## EXTRAS · Notes
 - Fact lines trace to the script's cited sources (see `17TwoWitnessOneAccident.md` → Production notes) and plan.md → "Script + voiceover".
 - Community cards + thumbnails rendered after the join (src/Witness/thumbs.tsx, community.tsx).
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/YprzM6BU5iU
+title: Two Honest Witnesses. One Crash. Two Different Stories
+posted: 2026-12-12
+category: Science & Technology
+watch next: How Brainwashing Actually Works: Every Dark Experiment in 37 Minutes https://youtu.be/_bG5ZxiWYF4

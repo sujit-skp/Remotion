@@ -216,3 +216,11 @@ Which dream do you know best?
 - Barrett (1993): two summaries of her numbers disagree (half + a quarter, or two thirds + one third); the paper itself could not be opened,
   so the description gives no figures for it.
 - Photo credits from media/images/archival-credits.json (licences read from the Commons file pages).
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/HaLZmb6G140
+title: 7 Levels of Dreaming Most People Never Reach
+posted: 2026-12-31
+category: Science & Technology
+watch next: How Brainwashing Actually Works: Every Dark Experiment in 37 Minutes https://youtu.be/_bG5ZxiWYF4

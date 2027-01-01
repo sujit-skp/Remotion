@@ -10,7 +10,7 @@ description: >-
 # yt-package
 
 **Making the thumbnail pictures:** in every Remotion project follow `C:/Users/Sujit Prasad/Documents/Remotion/tools/THUMBNAILS.md`
-(STRICT, user 2026-12-31: YouTube research, painted Flow characters, plain cutouts, exactly 3 JPGs). This skill only covers the words.
+(STRICT, user 2026-12-31: YouTube research, painted Flow characters, plain cutouts, exactly 2 JPGs; **the package holds 1 title**, user 2027-01-01). This skill only covers the words.
 
 The title and the thumbnail are ONE unit. Writing them separately is why most packaging fails: the
 thumbnail repeats the title, and half the click surface says the same thing twice.
@@ -41,10 +41,10 @@ python -I -X utf8 title.py titles.txt            # one per line, ranked
 - **A number, a name or a date** beats every adjective available to you.
 - **Two all-caps words is the ceiling** before a title reads as spam.
 
-## Write ten, keep two
+## Try several, deliver one
 
-Generate ten titles, run them all through `title.py`, show the user the top three with their scores
-and the specific issue on each. For the winner, write the thumbnail brief: the expression, the
+One title and two thumbnails per film (user, 2027-01-01, every project). Try several titles with `title.py`, pick the best yourself and
+write only that one; no lists for the user. For it, write the thumbnail brief: the expression, the
 framing, the three words, and what the background has to do to hold contrast at feed size.
 
 ## No approval stop

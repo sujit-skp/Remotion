@@ -272,3 +272,11 @@ Which moment did the most to keep China from breaking apart for good? Tell us in
 - Short shots kept in the render: two weapon archives on screen 1.4 s and 1.9 s (10:17–10:21) and one scene 1.6 s
   (14:36).
 - The film runs 47:13 — over the channel's 40–45 min target because the script was kept exactly as written.
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/Y5tGW-kZ08Y
+title: The 4,000-Year Loop That Explains China
+posted: 2026-12-24
+category: Education
+watch next: The Entire History of Russia: Vikings to Putin in 44 Minutes https://youtu.be/fL99uobSVkg

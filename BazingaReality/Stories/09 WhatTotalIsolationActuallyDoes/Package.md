@@ -356,3 +356,11 @@ Disturb that one spot, and your brain places a copy of you somewhere else.
 - Thumbnails (rendered 2026-10-30, 7680×4320 PNG, code src/Isolation/thumbs.tsx): thumb1 = chalk-tally cave (Flow thumb-s008), label "NO CLOCK. NO SUN." (user's choice, plan.md); thumb2 = McGill box (s006), "SEEING THINGS"; thumb3 = the shadow / third man (s007), "WHO'S BEHIND?"; thumb4 = the caver (s005), "WHAT DAY?". Pair 5 reuses thumb1 unchanged. Render to media/images/thumbnails/thumbN-8K.png.
 - Shorts thumbnails (rendered, 4320×7680 PNG) from Flow s009–s011 → media/images/shorts/short1-8K.png … short3-8K.png: "WHAT DATE?", "SEEING THINGS", "WHO'S THERE?".
 - Community cards card1–card4.png (2160×2160, src/Isolation/community.tsx) rendered 2026-10-30.
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/aj33fv-pcUg
+title: He Lost 25 Days in a Cave and Never Noticed
+posted: 2026-11-07
+category: Science & Technology
+watch next: How Brainwashing Actually Works: Every Dark Experiment in 37 Minutes https://youtu.be/_bG5ZxiWYF4

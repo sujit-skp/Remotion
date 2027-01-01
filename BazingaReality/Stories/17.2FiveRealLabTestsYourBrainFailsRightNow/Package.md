@@ -207,3 +207,11 @@ Which test would fool you first?
 - Community cards: src/LabTests/community.tsx (LT-Post1–4, stills-entry.tsx), 2160×2160 PNG.
 - Film QC (2026-12-21): 3840×2160, 30 fps, 36,668/36,668 frames, 20:22, -23.5 LUFS, peak -4.3 dBTP, SFX 43.4 dB median
   under the voice, no spot under 10 dB; chapter times = voiceover times (lag 0.00 ms).
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/nj6ey--lFec
+title: Can You Pass These 5 Psychology Tests?
+posted: 2026-12-25
+category: Science & Technology
+watch next: How Brainwashing Actually Works: Every Dark Experiment in 37 Minutes https://youtu.be/_bG5ZxiWYF4

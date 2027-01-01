@@ -208,3 +208,11 @@ How long could you last without your most-used app?
 - Community cards: src/Dopamine/community.tsx (RD-Post1–4, stills-entry.tsx), 2160×2160 PNG.
 - Film QC (2026-12-21): 3840×2160, 30 fps, 49,271/49,271 frames, 27:22, -23.7 LUFS, peak -5.0 dBTP, SFX 43.0 dB median
   under the voice, no spot under 10 dB; 34 bell cues ≥ 20.0 dB under; chapter times = voiceover times (lag 0.00 ms).
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/dKI7AddoOkk
+title: Why Your Dopamine Detox Fails by Day 3
+posted: 2026-12-24
+category: Science & Technology
+watch next: How Brainwashing Actually Works: Every Dark Experiment in 37 Minutes https://youtu.be/_bG5ZxiWYF4

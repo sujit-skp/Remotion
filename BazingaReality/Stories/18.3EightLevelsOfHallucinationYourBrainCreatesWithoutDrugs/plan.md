@@ -70,3 +70,26 @@ APPROVED by the user ("yes", 2026-12-29): look, hook, script. Voiceover done, fi
 - Part 9: gate 9 passed (first overlap run died on a network drop, rerun clean; flags = moving neon), all 11 sheets + dives + join 8|9 looked at. Fixed: "PREDICTIVE PROCESSING" caption moved after the zoom, brains in the Seth pair scene 1.2, balloon board dive goes through the red ball. 4K render started (part.sh 9 <bundle> 1). NEXT: QC → join (full-audio.sh, join-full.sh) → film QC → thumbnails + Package.md → clean-up.
 - Part 9 rendered 13 min, QC 5495/5495 frames, 3840x2160, -24.2 LUFS, -7.0 dBTP, 0 black/freeze, 0 loud spots; "FAIL" only for join 8|9 (mid-zoom, 1080p join frames measured and looked at before the render). ALL 9 PARTS DONE. Package.md written; thumbnails FT183-1..3 in src/FlowThumbs, gemini2 corrected to LEVEL 2. NEXT: full-audio.sh <bundle> 9 → join-full.sh 9 → film QC → render thumbnails → clean-up.
 - 2026-12-30 12:35: FILM FINAL: media/videos/Eight Levels of Hallucination Your Brain Creates Without Drugs - FULL-4K.mp4, 19:31, QC PASS (3840x2160, 35135/35135 frames, -24.2 LUFS, -5.0 dBTP, 0 black/freeze, 0 loud spots, music+SFX 42 dB under the voice). Joins (4 frames each side view) and the whole 3 s sheet looked at, clean. Thumbnails: 2 Gemini (gemini2 corrected to LEVEL 2) + 3 Flow 8K. Package.md done (5 titles 98/100, 8 DOIs matched on Crossref). OPEN: user watches; then delete parts/, voiceover, per-part QC/gate files; commit when asked; upload.
+
+## Older title ideas (moved out of Package.md on 2027-01-01: one title per film)
+1. 8 Levels of Hallucination Your Healthy Brain Can Create
+2. Why 1 Late Sleep Switch Puts a Stranger in Your Room
+3. How a 0.5-Second Delay Made Healthy People Feel a Ghost
+4. Paid $20 a Day to Do Nothing, One Saw Marching Squirrels
+5. In 2006, Doctors Switched On a Ghost in a Woman's Brain
+recommended: 1
+
+Title + thumbnail pairs (1 and 2 = the user's Gemini designs; 3–5 = the film's own Flow stills, src/FlowThumbs FT183-1…3):
+| # | Title | Thumbnail | Thumbnail text | Score |
+|---|---|---|---|---|
+| 1 ⭐ | 8 Levels of Hallucination Your Healthy Brain Can Create | media/images/thumbnails/gemini1-10-minutes-no-drugs-4K.png | 10 MINUTES NO DRUGS — the ping-pong ball face | 98 |
+| 2 | Why 1 Late Sleep Switch Puts a Stranger in Your Room | media/images/thumbnails/gemini2-not-real-level-2-4K.png | NOT REAL LEVEL 2 — the shadow in the doorway | 98 |
+| 3 | How a 0.5-Second Delay Made Healthy People Feel a Ghost | media/images/thumbnails/flow1-whos-there-8K.png | WHO'S THERE? — the blindfold and the robot arm | 98 |
+| 4 | Paid $20 a Day to Do Nothing, One Saw Marching Squirrels | media/images/thumbnails/flow2-not-there-8K.png | NOT THERE — the squirrel parade | 98 |
+| 5 | In 2006, Doctors Switched On a Ghost in a Woman's Brain | media/images/thumbnails/flow3-it-copies-her-8K.png | IT COPIES HER — the shadow sitting behind her | 98 |
+
+Not kept: "Your Brain Hallucinates in 10 Minutes. No Drugs Needed" (80, repeats the thumbnail), "8 Levels of Hallucination Your Brain Creates
+Without Drugs" (80, same reason), "There Is Someone in Your Room. Your Brain Put Them There" (80), "They Paid Students $20 a Day to Do Nothing.
+Then Came Squirrels" (80, too long), "Everything You See Is a Controlled Hallucination" (66), "Why You See a Shadow in Your Room at 3 AM"
+(98, but the film never says 3 AM).
+A/B: upload with pair 1 and use "Test & compare" with thumbnails 2 and 3.

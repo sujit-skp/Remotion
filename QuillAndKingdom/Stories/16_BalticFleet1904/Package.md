@@ -3,33 +3,24 @@ channel: quill-and-kingdom
 
 ## YOUTUBE · Video
 file: media/videos/Tsushima 1905 - Russia's 18,000-Mile Naval Disaster.mp4
-thumbnail: media/images/thumbnails/Baltic-Th1.png
+thumbnail: media/images/thumbnails/Baltic-T1-AlreadyBeaten.jpg
 made-for-kids: no
-ai-content: no
+ai-content: yes (the painted portraits in the thumbnail are AI-generated)
 captions: voiceover.srt
 language: en
 category: Education
 
-## YOUTUBE · Titles (9 written, best 5 kept)
-Unique to this film: a logistics story told as a ship's logbook (miles, speed, coal, readiness), not a battle recap.
-Taken by others, not used: "The Russian 2nd Pacific Squadron - Voyage of the Damned" (Drachinifel), "The Dumbest Russian
-Voyage Nobody Talks About" (BlueJay), "Russo-Japanese War 1904-1905 - Battle of Tsushima" (Kings and Generals).
-
-| # | Title | Thumbnail | Thumbnail text | Score |
-|---|---|---|---|---|
-| 1 ⭐ | Tsushima 1905: Russia's 18,000-Mile Naval Disaster | media/images/thumbnails/Baltic-Th1.png | BEATEN · BEFORE THE BATTLE | 98 |
-| 2 | Second Pacific Squadron: 7 Months to Tsushima | media/images/thumbnails/Baltic-Th3.png | NO WAY HOME | 98 |
-| 3 | Russia's Baltic Fleet 1905: Beaten Before the Battle | media/images/thumbnails/Baltic-Th4.png | 21 SUNK | 98 |
-| 4 | Russo-Japanese War 1905: The Fleet That Never Stood a Chance | media/images/thumbnails/Baltic-Th2.png | WRONG TARGET | 98 |
-| 5 | The Baltic Fleet's 7-Month Voyage to Tsushima | media/images/thumbnails/Baltic-Th3.png | NO WAY HOME | 98 |
+## YOUTUBE · Titles
+1. Tsushima 1905: Russia's 18,000-Mile Naval Disaster
 recommended: 1
 
-Not kept (all 80): "Tsushima 1905: One Light in the Fog Gave Away 38 Ships" (the film itself says the light did not lose the
-battle); "Russo-Japanese War: The Fleet That Shot at Fishermen"; "Battle of Tsushima: 38 Ships In, 3 Got Through";
-"Tsushima 1905: The Fleet That Sank Under Its Own Coal" (not literally true).
+T1 (upload): media/images/thumbnails/Baltic-T1-AlreadyBeaten.jpg ("ALREADY BEATEN")
+T2 (for YouTube's thumbnail test): media/images/thumbnails/Baltic-T2-WrongTarget.jpg ("WRONG TARGET")
 
 ## YOUTUBE · Description (under the 5,000 limit, emoji counted as 2)
 #History #Russia #Documentary
+
+▶ Watch next: The Entire History of Russia: Vikings to Putin in 44 Minutes https://youtu.be/fL99uobSVkg
 
 Just before dawn on May 27, 1905, a Japanese captain in the mist between Korea and Japan saw a ship burning its lights. Behind her steamed thirty-eight Russian ships that had come roughly eighteen thousand nautical miles from the Baltic Sea. Within about a day and a half, that fleet was gone. But what doomed it had started seven months earlier.
 

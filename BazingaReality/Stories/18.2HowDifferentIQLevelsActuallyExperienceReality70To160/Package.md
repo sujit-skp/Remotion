@@ -208,3 +208,11 @@ What does your brain do in a crisis?
   Persson et al. (2021) was checked by title only, the paper itself was not opened.
 - Spare thumbnail (no title pair): media/images/thumbnails/flow4-four-worlds-8K.png — FOUR WORLDS, the four glowing doors.
 - Thumbnail 2 (IQ 70 / IQ 160) shows a stressed and a calm face: the film itself says a score does not decide who is calm. Keep it as the B test.
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/Ck-PHu7BEjE
+title: How Different IQ Levels Experience Reality (70 to 160)
+posted: 2027-01-01
+category: Science & Technology
+watch next: How Brainwashing Actually Works: Every Dark Experiment in 37 Minutes https://youtu.be/_bG5ZxiWYF4

@@ -155,3 +155,11 @@ Upload natively; the hook sits before "See more". Move the YouTube link to the f
 - Three archive photos are listed as public domain on Wikimedia Commons but are by known photographers (Lester Cole/Corbis, Ralph Morse, René Burri). Lowest certainty of all the images.
 - Image credits: media/images/archive/credits.tsv. Every line above comes from Story Script.txt.
 - No invented viewer comments or replies (rule of 2026-12-28).
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/AJgh7SaEo8M
+title: Why America Can't Leave Cuba Alone
+posted: 2026-12-29
+category: Education
+watch next: The Entire History of Russia: Vikings to Putin in 44 Minutes https://youtu.be/fL99uobSVkg

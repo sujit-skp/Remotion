@@ -3,48 +3,24 @@ channel: quill-and-kingdom
 
 ## YOUTUBE · Video
 file: media/videos/Ottoman Empire - 600 Years, 36 Sultans, One Building.mp4
-thumbnail: media/images/thumbnails/Ottoman-Th1.png
+thumbnail: media/images/thumbnails/Ottoman-T1-WhoseIsIt.jpg
 made-for-kids: no
-ai-content: no
+ai-content: yes (the painted portraits in the thumbnail are AI-generated)
 captions: voiceover.srt
 language: en
 category: Education
 
-## YOUTUBE · Titles (10 written, best 5 kept)
-Unique to this film (user rule, 2026-12-08): no "The Entire History of X in N Minutes" template — that is exactly what
-the two biggest competitors use ("The Entire History of the Ottoman Empire", This Is History, 1.93M; "The Entire History
-Of The Ottoman Empire in 43 Minutes", Ziro History). Every title comes from this film's own spine: one building (Hagia
-Sophia: church, mosque, museum, mosque), one family (36 sultans of the House of Osman) and a story that runs to 2027.
-Not linted with title.py: the user asked for this story "do not use youtube skill"; titles were checked by hand for
-length (all under 60 characters), the search keyword first, and overlap with competitors and our earlier films.
+## YOUTUBE · Titles
 1. Ottoman Empire: 600 Years, 36 Sultans, One Building
-2. The Ottoman Empire Never Really Ended
-3. Ottoman Empire: From a Frontier Camp to 2027
-4. Whose Building Is It? The Ottoman Empire's 600 Years
-5. Ottoman Empire: Church, Mosque, Museum, Mosque Again
 recommended: 1
 
-Title + thumbnail pairs (use them together):
-| # | Title | Thumbnail | Thumbnail text |
-|---|---|---|---|
-| 1 ⭐ | Ottoman Empire: 600 Years, 36 Sultans, One Building | media/images/thumbnails/Ottoman-Th1.png | WHOSE BUILDING? |
-| 2 | The Ottoman Empire Never Really Ended | media/images/thumbnails/Ottoman-Th4.png | THE LAST SULTAN · 17 NOV 1922 |
-| 3 | Ottoman Empire: From a Frontier Camp to 2027 | media/images/thumbnails/Ottoman-Th2.png | 36 SULTANS · 600 YEARS |
-| 4 | Whose Building Is It? The Ottoman Empire's 600 Years | media/images/thumbnails/Ottoman-Th1.png | WHOSE BUILDING? |
-| 5 | Ottoman Empire: Church, Mosque, Museum, Mosque Again | media/images/thumbnails/Ottoman-Th3.png | SHIPS OVER A HILL · 1453 |
-
-Why #1: "Ottoman Empire" first (what people search), two numbers (600 years, 36 sultans) for the scale, and "One
-Building" is the film's own hook and ending. #2 is the curiosity title for the 2027 chapters. #3 states the range no
-competitor covers (they stop in 1922–24). #4 and #5 lean on the Hagia Sophia spine.
-Not kept: "The Ottoman Empire, From the Steppe to 2027"; "How a Frontier Camp Became the Ottoman Empire"; "Ottoman
-Empire: The Last Sultan Left on a British Warship"; "Why the Ottoman Empire Still Shapes 2027"; "Ottoman Empire: 36
-Sultans, 1 Building, 600 Years" (same as #1, digits look cheaper).
-No overlap with our earlier titles (01–07 "The Entire History of …", 08 "The 4,000-Year Loop That Explains China",
-09 "Hong Kong: The 99-Year Countdown…", 10 "Taiping Rebellion: 1 Failed Exam…", 11 "The Last Emperor's Last Throne…",
-12 "Cixi: The 47-Year Reign…", 13 "Boxer Rebellion 1900: The Siege That Built a University").
+T1 (upload): media/images/thumbnails/Ottoman-T1-WhoseIsIt.jpg ("WHOSE IS IT?")
+T2 (for YouTube's thumbnail test): media/images/thumbnails/Ottoman-T2-NoBrothersLeft.jpg ("NO BROTHERS LEFT")
 
 ## YOUTUBE · Description (under the 5,000 limit, emoji counted as 2)
 #History #OttomanEmpire #Documentary
+
+▶ Watch next: The Entire History of Russia: Vikings to Putin in 44 Minutes https://youtu.be/fL99uobSVkg
 
 On the 24th of July 2020, thousands of people knelt on prayer rugs in the streets around one building in Istanbul. For the first time in 86 years, Hagia Sophia was a mosque again, and on the same day church bells in Greece tolled in mourning. A church in 537, a mosque in 1453, a museum in 1934, a mosque in 2020. Whose building is it?
 
@@ -247,8 +223,8 @@ Whose building is it? Tell us below, kindly.
 - Film check (2026-12-23 05:19, tools/qc-video.sh on the whole film): PASS — 3840x2160, 83,550/83,550 frames, 46:25.0,
   −16.7 LUFS, peak −5.6 dBTP, no black/frozen stretches outside the end fade, music+SFX 22.8 dB under the voice
   (media/videos/qc-film.txt/.jpg). 19 parts, each 4K QC PASS (chain.log).
-- Thumbnails: Ottoman-Th1–Th4.png drawn in code from the film's Bean scenes (src/stories/ottoman/thumbs.tsx), 4K PNG.
-  Community cards 2160×2160 (src/stories/ottoman/community.tsx).
+- Thumbnails (1 Jan 2027): 3 painted ones by tools/THUMBNAILS.md, research in thumbnail-research.md, code src/stories/painted-thumbs.tsx.
+  The old drawn ones were deleted on 1 Jan 2027. Community cards 2160×2160 (community.tsx).
 - Archive: 86 Wikimedia Commons images (public domain or CC) in the film; credits in media/images/archive/credits.tsv.
   Three fetched images are not in the film (their parts were already rendered): nicopolis_mini, mehmed_rose,
   edirne_selimiye. Inside the film there is no AI imagery.

@@ -251,3 +251,11 @@ Which moment decided Hong Kong's fate — the 1898 lease, the 1965 water deal, o
 - The 1841 shoreline on the maps is approximate (along today's Queen's Road) and labelled "approx." on screen.
 - The Hong Xiuquan engraving is an "alleged likeness" and is captioned that way.
 - Post-1997 events are short, neutral and stated "as of recording"; the 2020 law shows supporters' and critics' views side by side.
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/kkc_r6Aij9A
+title: Why Britain Gave Hong Kong Back
+posted: 2026-12-25
+category: Education
+watch next: The Entire History of Russia: Vikings to Putin in 44 Minutes https://youtu.be/fL99uobSVkg

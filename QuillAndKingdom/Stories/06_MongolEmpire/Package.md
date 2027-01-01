@@ -273,3 +273,11 @@ The film gives each side's experience side by side: the conquerors and the citie
   (film time); both told to the user; not re-rendered unless asked.
 - Community-post cards 1–4: still to be rendered (`media/images/community-post/`, 2160×2160).
 - No Shorts on this channel (VIDEO-RULES §6).
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/fr_84DOwZAQ
+title: How Herders With No Cities Built the Mongol Empire and Lost It
+posted: 2026-12-02
+category: Education
+watch next: The Entire History of Russia: Vikings to Putin in 44 Minutes https://youtu.be/fL99uobSVkg

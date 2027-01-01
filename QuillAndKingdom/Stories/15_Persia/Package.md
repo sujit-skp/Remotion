@@ -3,50 +3,24 @@ channel: quill-and-kingdom
 
 ## YOUTUBE · Video
 file: media/videos/Iran - The King It Forgot for 2,000 Years.mp4
-thumbnail: media/images/thumbnails/Persia-Th1.png
+thumbnail: media/images/thumbnails/Persia-T1-WhoWasHe.jpg
 made-for-kids: no
-ai-content: no
+ai-content: yes (the painted portraits in the thumbnail are AI-generated)
 captions: voiceover.srt
 language: en
 category: Education
 
-## YOUTUBE · Titles (10 written, best 5 kept)
-Unique to this film (user rule, 2026-12-08): no "The Entire History of X in N Minutes" template. The competitors all
-use it or a close cousin ("The ENTIRE History of The Persian Empire", Beginning to Now; "The Entire History of Iran in
-18 minutes (5,000 Years)"; "The Complete History of Iran (Ancient to Modern)"; "The Persian Empire: 7,000 years of
-History"). This film's own spine is different: a country that forgot its founder for two thousand years, a clay
-cylinder dug up in 1879, and everyone since who has tried to own Cyrus. Titles checked by hand (as 13–14): keyword
-first, under 60 characters, no overlap with competitors or our earlier films.
+## YOUTUBE · Titles
 1. Iran: The King It Forgot for 2,000 Years
-2. Who Owns Cyrus? The Story of Iran
-3. Iran: Conquered Again and Again, Never Erased
-4. The Cyrus Cylinder and the Whole Story of Iran
-5. Persia to Iran: How a Nation Outlived Its Conquerors
 recommended: 1
 
-Title + thumbnail pairs (use them together):
-| # | Title | Thumbnail | Thumbnail text |
-|---|---|---|---|
-| 1 ⭐ | Iran: The King It Forgot for 2,000 Years | media/images/thumbnails/Persia-Th1.png | FORGOTTEN · 2,000 YEARS |
-| 2 | Who Owns Cyrus? The Story of Iran | media/images/thumbnails/Persia-Th2.png | WHO OWNS CYRUS? |
-| 3 | Iran: Conquered Again and Again, Never Erased | media/images/thumbnails/Persia-Th3.png | NEVER ERASED |
-| 4 | The Cyrus Cylinder and the Whole Story of Iran | media/images/thumbnails/Persia-Th2.png | WHO OWNS CYRUS? |
-| 5 | Persia to Iran: How a Nation Outlived Its Conquerors | media/images/thumbnails/Persia-Th4.png | PERSIA (struck out) · IRAN · WHY? |
-
-Why #1: "Iran" first (what people search), a number (2,000 years) and a real paradox no competitor title has: the
-founder of the first Persian empire was forgotten by his own country until a British Museum dig brought him back. #2 is
-the film's own question and ending. #3 states the through-line (Macedonians, Arabs, Turks, Mongols, Timur, Afghans).
-#4 leans on the object. #5 catches the "Persia or Iran?" searchers.
-Not kept: "Iran: 2,500 Years, One Clay Cylinder" (too close to our Ottoman "600 Years, 36 Sultans, One Building");
-"Why Persia Became Iran" (only one chapter of the film); "Every Ruler of Iran Wanted Cyrus"; "Iran Forgot Its Greatest
-King. A Clay Barrel Brought Him Back" (over 60 characters); "The Shah Who Spoke to a Dead King" (no keyword).
-No overlap with our earlier titles (01–07 "The Entire History of …", 08 "The 4,000-Year Loop That Explains China",
-09 "Hong Kong: The 99-Year Countdown…", 10 "Taiping Rebellion: 1 Failed Exam…", 11 "The Last Emperor's Last Throne…",
-12 "Cixi: The 47-Year Reign…", 13 "Boxer Rebellion 1900: The Siege That Built a University", 14 "Ottoman Empire: 600
-Years, 36 Sultans, One Building").
+T1 (upload): media/images/thumbnails/Persia-T1-WhoWasHe.jpg ("WHO WAS HE?")
+T2 (for YouTube's thumbnail test): media/images/thumbnails/Persia-T2-NotYours.jpg ("NOT YOURS")
 
 ## YOUTUBE · Description (under the 5,000 limit, emoji counted as 2)
 #History #Iran #Documentary
+
+▶ Watch next: The Entire History of Russia: Vikings to Putin in 44 Minutes https://youtu.be/fL99uobSVkg
 
 On the 12th of October 1971, the Shah of Iran stood before a bare limestone tomb at Pasargadae and spoke to the dead king inside: "Cyrus, great king, king of kings… rest in peace, for we are awake." That week a cracked, nine-inch barrel of clay was on the emblem of the whole celebration. But for most of the last two thousand years, Iran had not remembered Cyrus the Great at all. The Shahnameh never names him, and the villagers who grazed their sheep beside his tomb called it the tomb of the mother of Solomon.
 

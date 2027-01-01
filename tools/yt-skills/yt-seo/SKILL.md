@@ -24,6 +24,9 @@ For a video aimed at the subscriber feed, say so and spend the effort on `/yt-pa
 
 ## The description
 
+**Required on every channel (user, 2027-01-01):** right under the hashtag line, above the hook: `▶ Watch next: <exact live title> https://youtu.be/<id>`,
+a public film of the same channel (previous in the series, else the closest, else the most viewed). Read the title and id from YouTube, never from memory.
+
 - **The first two lines are the only ones anyone reads.** They show above "...more" and they are
   the search snippet. Say what the video gives them, in the words they would have typed.
 - Then the link or the resource, if there is one, so it is above the fold.

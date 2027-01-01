@@ -331,3 +331,11 @@ The full story, and how pig butchering really works, is on our YouTube channel: 
 #psychology #scams #pigbutchering #crypto #cryptoscam #fraud #banking #truecrime #kansas #scamawareness #investing #moneytips #sciencefacts #didyouknow #explained #education #bazingareality
 
 <!-- Shorts: 3 vertical Shorts, 4K (media/videos/shorts/SC-ShortN-4K.mp4), Story 10 promo-reel style with the flying host; covers drawn from the Shorts' art (no Flow 9:16 images). Hooks 81 / 80 / 80 (hookscore.py); titles 100 / 100 / 100 (title.py). Instagram handle @bazingareality still UNCONFIRMED by the user. -->
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/NVDPHdFMA0M
+title: A Money Columnist Lost $50,000 in 5 Hours. Here's How
+posted: 2026-11-21
+category: Science & Technology
+watch next: How Brainwashing Actually Works: Every Dark Experiment in 37 Minutes https://youtu.be/_bG5ZxiWYF4

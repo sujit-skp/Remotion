@@ -354,3 +354,11 @@ Spotting the trick early is exactly what prebunking is about.
 - Thumbnails: 5 in media/images/thumbnails (8K PNG), each paired with a title in YOUTUBE · Titles. Swap the `thumbnail:` line (and the title) to use another pair.
 - Shorts v2 (user, 2026-10-23: viral-Shorts style): 3 × ≤30 s one-story Shorts, ElevenLabs voice Brian (Creator plan key), no captions, big characters, drawings + Flow stills + the real 1920 Little Albert photo/film. Thumbnails 8K vertical in media/images/shorts/.
 - No Pinterest pins for this story (user, 2026-10-22).
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/_bG5ZxiWYF4
+title: How Brainwashing Actually Works: Every Dark Experiment in 37 Minutes
+posted: 2026-10-24
+category: Science & Technology
+watch next: 8 Levels of Manipulation Most People Never Notice https://youtu.be/80am1ytpibU

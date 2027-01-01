@@ -6,10 +6,22 @@ first, title + thumbnail settled before the script. Why, the film order and the 
 read it before choosing a topic. (001 Cuba was already voiced at 40 min in 4K and stays so.) English. The user's old empty @HeavenWorshipSongs channel was
 renamed to this.
 
+## 🔒 DIRECTION, LOCKED (user, 2027-01-01: "lets stick to one direction … no more experiments")
+**Every new film is "What Life Was Really Like in <place> under <Hitler, Stalin, occupation, the Cold War>", Europe 1933-1991.** Evidence:
+`../GROWTH-RESEARCH-2027-01-01.md`. No other subject or title style for the next 10 films; the old topics 17-35 are in `StoriesParked/`. The list with dates and status is `Stories/STORY-LIST.md`:
+folders are numbered week.day (`1.1NaziOccupiedNorway`, 1.2 ... 1.7, 2.1 ...) and made only when a script starts, never empty. Wins over older topic lists here
+and in `docs/GROWTH-PLAN.md`. Still 40+ minutes, 1080p.
+- **Why this era:** small channels' "what life was like" films passed 2K in 22% of cases for WW2 / Soviet subjects, 3% for older history.
+- **Script:** open on one real, named person on one real day (diary, letter, testimony), then ordinary life: food, work, school, fear, love, choices.
+  Follow 2-4 real people to the end. Every quote sourced. Crimes and victims treated with respect; no glorifying.
+- **Title:** place + "What Life Was Really Like" + years. Check first that no film with that place exists this month; never the same wording as a rival.
+- **Thumbnail:** one ordinary person, one sign of the regime, one place you recognise at once, 2-3 words. Same look every film. No politicians' portraits.
+- **Package:** "Watch next" link, series playlist, end screen to the next one, category Education.
+
 - **Every video follows `docs/VIDEO-RULES.md`** (format, screen-time mix, pacing, shot types, script, description).
   Read it before planning a story; when a new reference analysis or our own analytics change a rule, update that file
   and its changelog (user, 2026-11-18: "we will follow the same and update in future").
-- **Every story ships a Bazinga-style package** (user, 2026-11-19): `Package.md` with 5 title + thumbnail pairs,
+- **Every story ships a Bazinga-style package** (user, 2026-11-19): `Package.md` with **1 title and 2 thumbnails** (user, 2027-01-01),
   the full description order (hashtags first, What you'll learn, Questions, all chapters, editing-service block,
   sources, credits, subscribe line), tags, pinned comment (no invented comments or replies, 2026-12-28), a community post (4 square
   cards + caption + poll), and a `## FACEBOOK · Post` section (title + description with hashtags, **≤ 2,200
@@ -20,7 +32,7 @@ renamed to this.
   **Titles too**: never lead with the "The Entire History of X in N Minutes" template (01–07 all did) — each film gets
   its own title from its own hook, checked against competitors and our earlier films (user, 2026-12-08: "we need unique
   title, to avoid inauthentic and repetitive content").
-- **Thumbnails: `../tools/THUMBNAILS.md`** (STRICT, all projects, user, 2026-12-31): exactly 3, made like 003 Finland's.
+- **Thumbnails: `../tools/THUMBNAILS.md`** (STRICT, all projects, user, 2026-12-31): exactly 2 (user, 2027-01-01), made like 003 Finland's.
 - **Card text must fit** (user, 2026-12-11, after Cixi Part 15 shipped a cut-off 5th list line): before marking a part
   ready, render a full-size still at the END of every card/label shot (all items shown) and check that the last line of
   every card, list and label box sits inside it. The kit list card shrinks for 5+ items; check anything longer.
@@ -77,8 +89,9 @@ Cormorant Garamond italic (taglines).
 (writing, kneeling, marching, digging, handing over, fighting…) — never just standing or waving (user, 2026-12-10).
 
 ## Upload schedule (user, 2026-11-20)
-**Long-form only, no Shorts. Two films a week**, aimed at English-speaking viewers (US, UK, Canada, Australia).
-Schedule them in YouTube Studio (times in IST; US Eastern in brackets):
-- **Wednesday 12:30 AM IST** (Tuesday 2 PM ET) and **Saturday 7:30 PM IST** (Saturday 9 AM ET, 2 PM UK).
-- US daylight saving (from 2027-03-14 to the first Sunday of November): use **11:30 PM Tue** and **6:30 PM Sat** IST.
+**Long-form only, no Shorts. One film a day** (user, 2027-01-01; was two a week), aimed at English-speaking viewers (US, UK, Canada, Australia).
+Schedule them in YouTube Studio:
+- **One fixed time: every day, 2 PM ET** (user, 2027-01-01: "keep on posting on same time"; replaces Saturday 9 AM ET). = 11 AM Pacific, 7 PM UK, 12:30 AM IST the next day. Always schedule in ET.
+- US daylight saving (from 2027-03-14 to the first Sunday of November): 2 PM ET is **11:30 PM IST the same day**.
+- Nothing goes out without passing QC: if a film isn't ready, skip the day.
 - After ~5–10 uploads, move the slots to just before the peak in Studio → Analytics → Audience → "When your viewers are on YouTube".

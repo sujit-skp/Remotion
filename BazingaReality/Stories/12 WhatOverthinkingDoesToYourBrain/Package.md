@@ -212,3 +212,11 @@ Which loop breaker are you trying first?
 - No free photos of Marcus Raichle, Daniel Wegner or Susan Nolen-Hoeksema on Wikimedia Commons → shown as drawn figures with name tags (channel rule: real photo first only when a free one exists).
 - Fiction: Noah, Dana, the text and the meeting are our story; every study and number is in `research.md`.
 - The film timestamps above come from the voiceover timings and won't move when the parts are rendered.
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/Ha8MNgj6mDo
+title: Your Boss Texts at 10:47 PM: One Night of Overthinking
+posted: 2026-11-25
+category: Science & Technology
+watch next: How Brainwashing Actually Works: Every Dark Experiment in 37 Minutes https://youtu.be/_bG5ZxiWYF4

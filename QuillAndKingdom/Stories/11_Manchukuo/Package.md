@@ -266,3 +266,11 @@ The railway, the army that ignored Tokyo, or the world that looked away? Tell us
 - Contested points are flagged in the film itself: the rail damage ("by most accounts"), the fruit-basket bombs and the
   café warning (as Puyi's memoir tells them), the 200,000+ field deaths ("some scholarly estimates"), Puyi's remorse
   ("whether through genuine remorse, survival instinct, or both").
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/HkcpKrK58ec
+title: What Happened to China's Last Emperor After He Lost China
+posted: 2026-12-28
+category: Education
+watch next: The Entire History of Russia: Vikings to Putin in 44 Minutes https://youtu.be/fL99uobSVkg

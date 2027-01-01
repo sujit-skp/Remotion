@@ -246,3 +246,11 @@ Russia's history looks very different depending on where you stand, so the film 
 - The 1939 secret-protocol map (c14_pact_map) was not used: its Commons licence still needs confirming.
 - No Shorts were made for this story, so there are no `## SHORT` sections.
 - Community cards: `src/stories/russia/community.tsx` (comps `RU-Post1–4`), rendered `--scale=2 --frame=15` → 2160×2160 PNG.
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/fL99uobSVkg
+title: The Entire History of Russia: Vikings to Putin in 44 Minutes
+posted: 2026-11-21
+category: Education
+watch next: Every Time America Tried to Take Canada https://youtu.be/sO1lwuk2QYg

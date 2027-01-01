@@ -359,3 +359,11 @@ Knowing why it hurts takes some of the sting out.
 Silence keeps the alarm ringing because there's no closure.
 20. Thanks for watching all the way through 👏
 More psychology explained simply is on the way.
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/2CYhFdlX_3U
+title: Why Being Left on "Seen" Hurts Like Physical Pain
+posted: 2026-10-17
+category: Science & Technology
+watch next: 8 Levels of Manipulation Most People Never Notice https://youtu.be/80am1ytpibU

@@ -15,6 +15,6 @@ Keep plan.md updated after every step.
 
 -----------------------------------------------------------------------------------------------------------
 Useful follow-ups:
-- "Here are my thumbnail ideas: ... score them and build the best 4."
+- "Here are my thumbnail ideas: ... score them and build the best 2."
 - "Make 3 Shorts for this story." (new scripts, voiceovers and vertical scenes, 4K, with thumbnails)
 - "At 01:23 <problem> - fix it" (fix, stills-check, re-render only the affected part, re-join).

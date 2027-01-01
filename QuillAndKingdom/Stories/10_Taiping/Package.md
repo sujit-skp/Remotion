@@ -249,3 +249,11 @@ Revolution, religious movement, or both? Tell us in the comments, and please kee
   reconstructions reach 70 million (also said in the film).
 - Contested stories are flagged in the film itself: Hong's death (poison vs illness), the cannon-and-ashes story
   ("a widely told account"), Gordon's revolver ("reportedly"), Ward's jaw wound ("by most accounts").
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/hQIeerxpnCU
+title: He Believed He Was Jesus's Brother. He Nearly Took China
+posted: 2026-12-26
+category: Education
+watch next: The Entire History of Russia: Vikings to Putin in 44 Minutes https://youtu.be/fL99uobSVkg

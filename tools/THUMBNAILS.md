@@ -11,7 +11,7 @@ Reference: `QuillAndKingdom/src/stories/finland/thumbs.tsx`, `QuillAndKingdom/St
 1. **Research YouTube first.** `yt-dlp` on public listings only: find the videos on this topic that beat their own channel's median
    (`yt-viral` skill), and LOOK at the thumbnails of the best ones (about 20). Save `thumbnail-research.md` in the story: video, views, x,
    what the picture shows, what the best share, and the words already taken. Never copy a competitor's words or picture.
-2. **Three ideas, each paired with a title** (`yt-package`, `title.py --title … --thumb …`). One idea per thumbnail, 2 to 3 heavy words
+2. **Two ideas for the film's one title** (user, 2027-01-01) (`yt-package`, `title.py --title … --thumb …`). One idea per thumbnail, 2 to 3 heavy words
    that don't repeat the title, only what the film really says.
 3. **Characters from Google Flow.** Claude writes the prompts (template below) into the story's `prompts.txt` and loads them with
    `node tools/flow-load.mjs "<story folder>"`; the user sets Flow to **3:4 portrait** and presses Start. Then wait for "images done".
@@ -22,6 +22,8 @@ Reference: `QuillAndKingdom/src/stories/finland/thumbs.tsx`, `QuillAndKingdom/St
 5. **Plain cutout, no filter on the character** (no paint, comic, ink or skin effect). From `QuillAndKingdom/`:
    `py -3.11 -X utf8 tools/comic_cutout.py <dir>/cutouts <dir>/<name>-clean.png …` (used only for its mask; it prints the crop x y), then
    `py -3.11 -X utf8 tools/plain_cutout.py <dir> <name> <cropx> <cropy>` → `cutouts/<name>-cut.png`.
+   Many at once, same result, about 4 s each (2027-01-01): `py -3.11 -X utf8 tools/flow_cutouts.py <dir>/<name>-clean.png … [--key <ship or object>-clean.png]`.
+   Fast stills for several films: `tools/painted_thumbs.mjs` + `src/stories/painted-thumbs.tsx` (Boxer, Ottoman, Persia, Baltic).
    Keep the cutouts in `media/images/thumbnails/cutouts/`, hard-linked into `public/`.
 6. **Layout in code** (`thumbs.tsx`, 1920×1080):
    - one big character, or two against each other, filling most of the height, looking at the subject; thin white edge + soft dark shadow;
@@ -31,9 +33,9 @@ Reference: `QuillAndKingdom/src/stories/finland/thumbs.tsx`, `QuillAndKingdom/St
    - 2 to 3 words in very heavy type, white, on the free side;
    - nothing on a face, nothing cropped by accident, nothing important bottom-right (YouTube's time stamp).
 7. **Check** each one full size and at 320 px and 168×94 px: idea clear in one second, words readable. If not, redo it.
-8. **Deliver exactly 3 finals**: 3840×2160 JPG (`--scale=2 --gl=angle`, then `ffmpeg -q:v 2`), each under 2 MB, named
+8. **Deliver exactly 2 finals** (user, 2027-01-01; was 3): 3840×2160 JPG (`--scale=2 --gl=angle`, then `ffmpeg -q:v 2`), each under 2 MB, named
    `<Story>-T1-<Words>.jpg`, in `media/images/thumbnails/`. Delete drafts, extra versions and PNG copies. ⭐ the recommended one in `Package.md`.
-   With 5 titles, two of them share a thumbnail.
+   One title per film: T1 is uploaded, T2 is for YouTube's thumbnail test.
 9. **`ai-content: yes`** in `Package.md`, and `node tools/flow-load.mjs --reset`.
 10. **Flow originals** stay in `Downloads/DevKathaHQ/<story>/` until the thumbnails are final; then ask the user before deleting them.
 

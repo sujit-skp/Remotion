@@ -3,47 +3,24 @@ channel: quill-and-kingdom
 
 ## YOUTUBE · Video
 file: media/videos/Boxer Rebellion 1900 - The Siege That Built a University.mp4
-thumbnail: media/images/thumbnails/Boxer-Th1-SiegeToCampus.jpg
+thumbnail: media/images/thumbnails/Boxer-T1-Bulletproof.jpg
 made-for-kids: no
-ai-content: no
+ai-content: yes (the painted portraits in the thumbnail are AI-generated)
 captions: voiceover.srt
 language: en
 category: Education
 
-## YOUTUBE · Titles (10 written, best 5 kept — each linted with title.py together with its thumbnail)
-Unique to this film (user rule, 2026-12-08): no "The Entire History of X in N Minutes" template. Every title comes from
-this film's own story: a fine of one tael per person, a 55-day siege, a forgotten second siege at Beitang, and the
-silver that came back as Tsinghua University.
+## YOUTUBE · Titles
 1. Boxer Rebellion 1900: The Siege That Built a University
-2. How a Siege in 1900 Paid for Tsinghua University
-3. Boxer Rebellion: 55 Days, 8 Armies, 1 Tael Each
-4. The Boxer Rebellion and the 450-Million-Tael Bill
-5. The Boxer Rebellion's Forgotten Siege at Beitang
 recommended: 1
 
-Title + thumbnail pairs (use them together):
-| # | Title | Thumbnail | Thumbnail text | Score |
-|---|---|---|---|---|
-| 1 ⭐ | Boxer Rebellion 1900: The Siege That Built a University | media/images/thumbnails/Boxer-Th1-SiegeToCampus.jpg (user art; drawn alt: Boxer-Th1.png) | SIEGE TO CAMPUS | 94 |
-| 2 | How a Siege in 1900 Paid for Tsinghua University | media/images/thumbnails/Boxer-Th2.png | 1 TAEL EACH | 94 |
-| 3 | Boxer Rebellion: 55 Days, 8 Armies, 1 Tael Each | media/images/thumbnails/Boxer-Th2-Bulletproof.jpg (user art; drawn alt: Boxer-Th3.png) | BULLETPROOF? | 94 |
-| 4 | The Boxer Rebellion and the 450-Million-Tael Bill | media/images/thumbnails/Boxer-Th2.png | 1 TAEL EACH | 94 |
-| 5 | The Boxer Rebellion's Forgotten Siege at Beitang | media/images/thumbnails/Boxer-Th4.png | THE OTHER SIEGE | 76 |
-
-Why #1: "Boxer Rebellion" first (what people search), 1900 anchors it, and "the siege that built a university" is the
-film's own payoff and on-screen title card. #2 drops the name for the Tsinghua angle (people searching the university's
-origin). #3 and #4 carry the numbers. #5 scores lower (no number) but is the film's most original chapter.
-Uniqueness checked 2026-12-11: competitors use "Why did so many countries get involved in the Boxer Rebellion? (Short
-Animated Documentary)", "The Boxer Rebellion l HISTORY OF CHINA", "China's Boxer Rebellion", "In Search of History:
-China's Boxer Rebellion" and the German "Boxeraufstand Herbst 1899 bis 7. September 1901"; none uses the university, the
-tael-per-person or Beitang angle. No overlap with our earlier titles (10 "Taiping Rebellion: 1 Failed Exam, 20 Million
-Dead", 11 "The Last Emperor's Second Throne…", 12 "Cixi: The 47-Year Reign Behind the Yellow Silk").
-Not kept: "Boxer Rebellion: The Siege That Built a University" (76, no number — #1 adds 1900); "Boxer Rebellion: Spirit
-Boxing, Old Betsy and a Bill" (76); "Boxer Rebellion: How a Fine Became a University" (76); "One Tael Per Person: The
-Boxer Rebellion's Bill" (76); "Boxer Rebellion: The Fire That Became a Kiln" (76).
+T1 (upload): media/images/thumbnails/Boxer-T1-Bulletproof.jpg ("BULLETPROOF?")
+T2 (for YouTube's thumbnail test): media/images/thumbnails/Boxer-T2-EveryonePays.jpg ("EVERYONE PAYS")
 
 ## YOUTUBE · Description (under the 5,000 limit, emoji counted as 2)
 #History #BoxerRebellion #Documentary
+
+▶ Watch next: China's Emperor Was Poisoned. A Day Later, Cixi Was Dead https://youtu.be/fy_DxK9pY4Q
 
 In the spring of 1911, a new school opened its gates inside an old imperial garden on the edge of Beijing. Its students were there to master physics, engineering and English before sailing for Cornell, Columbia and MIT. The money behind it came from one of the most humiliating fines in history: after the Boxer War of 1900, eight foreign armies made China promise 450 million taels of silver, about one tael for every man, woman and child in the empire.
 
@@ -231,8 +208,7 @@ Generosity, or the smartest influence deal of the century? Tell us below, kindly
   6,352 (plan.md step 1 lists every fix); voiced at 152 wpm → 42:18 of voice (film 42:22).
 - Film check (2026-12-27, tools/qc-video.sh on the whole film): PASS — 3840×2160, 30 fps, 42:22, 76,260/76,260 frames,
   −16.4 LUFS, true peak −3.7 dBTP, no black or frozen stretches.
-- Thumbnails: Boxer-Th1-SiegeToCampus.jpg and Boxer-Th2-Bulletproof.jpg are the user's own art (painted, AI-style images
-  supplied by the user) — the user decides the ai-content flag if one of them is used; Boxer-Th1–Th4.png are drawn in
-  code from the film's Bean scenes (src/stories/boxer/thumbs.tsx), 4K PNG. Community cards 2160×2160 (community.tsx).
+- Thumbnails (1 Jan 2027): 3 painted ones by tools/THUMBNAILS.md, research in thumbnail-research.md, code src/stories/painted-thumbs.tsx.
+  The old ones were deleted on 1 Jan 2027. Community cards 2160×2160 (community.tsx).
 - Archive: 45 Wikimedia Commons images (public domain or CC), every one used in the film; credits in
   media/images/archive/credits.tsv. Inside the film there is no AI imagery.

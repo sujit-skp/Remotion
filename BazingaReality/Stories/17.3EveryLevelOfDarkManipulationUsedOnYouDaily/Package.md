@@ -203,3 +203,11 @@ Which level fools you most often?
   source, so the description says "a guard's uniform" only.
 - Photo credit from media/images/archival-credits.json (licence read from the Commons file page during the build).
 - One-line safety note under the sources (Level 7–8 topics: abusive relationships), no medical/legal claims.
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/80am1ytpibU
+title: 8 Levels of Manipulation Most People Never Notice
+posted: 2026-12-26
+category: Science & Technology
+watch next: How Brainwashing Actually Works: Every Dark Experiment in 37 Minutes https://youtu.be/_bG5ZxiWYF4

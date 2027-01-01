@@ -253,3 +253,11 @@ Yuan Shikai, the eunuchs, or Cixi herself? Give us your verdict below, kindly.
   millet porridge, "I cannot die before him", the 1928 looting); the 2008 findings follow what the team reported
   (arsenic concentrated over the stomach, about 200 mg in the samples, more than 2,000× in the hair, acute arsenic
   poisoning) and the film says plainly that no document proves who gave it.
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/fy_DxK9pY4Q
+title: China's Emperor Was Poisoned. A Day Later, Cixi Was Dead
+posted: 2026-12-30
+category: Education
+watch next: The Entire History of Russia: Vikings to Putin in 44 Minutes https://youtu.be/fL99uobSVkg

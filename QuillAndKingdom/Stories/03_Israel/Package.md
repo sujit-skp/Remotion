@@ -256,3 +256,11 @@ The film gives each side's experience side by side: 1948 as Israel's War of Inde
 - No Shorts on this channel (VIDEO-RULES §6), so there are no `## SHORT` sections.
 - Community cards: `src/stories/israel/community.tsx` (comps `IL-Post1–4`), rendered `--scale=2 --frame=15` → 2160×2160 PNG; present-day map on every card follows the film's rule (Green Line; Golan hatched).
 - Kit changes made for this film (shared, earlier films unaffected): number cards don't comma-group years; the coast set has `bare` (shore without Acre's town); `tools/render-parts.mjs --no-join`.
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/kS9FQWbLzPw
+title: Israel: Why This Land Has Been Fought Over for 4,000 Years
+posted: 2026-11-28
+category: Education
+watch next: The Entire History of Russia: Vikings to Putin in 44 Minutes https://youtu.be/fL99uobSVkg

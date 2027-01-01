@@ -27,12 +27,18 @@ playlist: Bedtime Stories                    ← optional
 category: Education                          ← optional; a YouTube category name (Film & Animation for kids folders, else Education)
 
 ## YOUTUBE · Titles
-1. First title
-2. Second title                              ← a "| # | Title | Chars |" table also works
-recommended: 1                               ← or "⭐ **Recommended:** Title 1 …"
+1. The title                                 ← exactly ONE title per film (user, 2027-01-01); older packages list several and still work
+recommended: 1
+T1 (upload): media/images/thumbnails/<Story>-T1-<Words>.jpg
+T2 (for YouTube's thumbnail test): media/images/thumbnails/<Story>-T2-<Words>.jpg
 
 ## YOUTUBE · Description
 (plain text, or inside a ```text fence)
+#Hashtag #Hashtag #Hashtag
+                                             ← blank line
+▶ Watch next: <exact live title> https://youtu.be/<id>   ← REQUIRED on every channel (user, 2027-01-01): a public film of the same channel
+                                             ← blank line
+Hook paragraph, then the rest
 
 ## YOUTUBE · Tags
 tag one, tag two, tag three

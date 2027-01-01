@@ -223,3 +223,11 @@ Question: What makes you procrastinate the most?
 - It's boring 🥱
 - Fear of doing it badly 😬
 - My phone 📱
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/DxV_b0lueJE
+title: Why You Lose 60 Minutes Before a 2-Minute Task
+posted: 2026-10-10
+category: Science & Technology
+watch next: 8 Levels of Manipulation Most People Never Notice https://youtu.be/80am1ytpibU

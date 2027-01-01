@@ -10,26 +10,17 @@ captions: voiceover.srt
 language: en
 category: Education
 
-## YOUTUBE · Titles (10 written, best 5 kept)
-Unique to this film: it follows four men and one woman, not "the real reason". Already used by others, so not copied: "The Real Reason the Soviets Walked
-Out of Austria in 1955" (Cold War Dossier), "So Why Did It Leave Austria?" (Bankrolled History), "The Soviets Held Vienna for 10 Years. Then They Just Left. Why?" (Royal Road History).
-
-| # | Title | Thumbnail | Thumbnail text | Score |
-|---|---|---|---|---|
-| 1 ⭐ | 4 Austrians Flew to Moscow in 1955. The Red Army Went Home | media/images/thumbnails/Austria-T1-AndTheyLeft.jpg | AND THEY LEFT | 98 |
-| 2 | The Woman the Red Army Took Off a Bridge in 1948 | media/images/thumbnails/Austria-T2-7YearsGone.jpg | 7 YEARS GONE | 98 |
-| 3 | How Austria Got the Red Army to Go Home in 1955 | media/images/thumbnails/Austria-T3-OneWord.jpg | ONE WORD | 98 |
-| 4 | In 1955 Austria Bought Its Freedom With Oil and One Word | media/images/thumbnails/Austria-T1-AndTheyLeft.jpg | AND THEY LEFT | 98 |
-| 5 | How 4 Men With No Army Sent the Red Army Home | media/images/thumbnails/Austria-T3-OneWord.jpg | ONE WORD | 98 |
+## YOUTUBE · Titles
+1. 4 Austrians Flew to Moscow in 1955. The Red Army Went Home
 recommended: 1
 
-Three thumbnails, so titles 4 and 5 each share one with another title.
-
-Not kept: "The Red Army Never Gives Land Back. In 1955 It Did" (98, but it also gave back Porkkala and others); "How 7 Million Austrians Got Rid of the Red Army
-Without a Shot" (80, too long); "Austria Paid the Red Army to Leave in 1955" (98, reads like a bribe); "She Vanished on a Bridge in 1948. Austria Got Her Back in 1955" (80, too long).
+T1 (upload): media/images/thumbnails/Austria-T1-AndTheyLeft.jpg ("AND THEY LEFT")
+T2 (for YouTube's thumbnail test): media/images/thumbnails/Austria-T3-OneWord.jpg ("ONE WORD")
 
 ## YOUTUBE · Description (under the 5,000 limit, emoji counted as 2)
 #History #Austria #Documentary
+
+▶ Watch next: Why Didn't Stalin Just Take Finland? https://youtu.be/vCAcHlbMNDA
 
 You never get rid of the Red Army. That was the rule. But in April 1955, four Austrians sat in a plane to Moscow to ask for exactly that. One of them had forgotten his winter coat. Another had lost his son outside that city. Five months later, the last Soviet soldier was gone.
 

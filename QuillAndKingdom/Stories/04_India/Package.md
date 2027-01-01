@@ -288,3 +288,11 @@ The film gives each side's experience side by side: 1857 as the Indian Mutiny an
 - Shared-kit additions (earlier films unaffected): People.tsx hats pagri/mughal/gandhicap/topi/dastar, garments
   dhoti/sari/jama/kurta/sherwani, `glasses`; sets.tsx sets khyber/indus/ghats/paddy/mughal/gopuram/raj/delhi/metro and props
   elephant/charkha/ship/pillar; tools crop_s2.py `--gibs`, sat_flatten.py, india_outlines.py, indiamusic.py.
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/1-dzoPxH_6c
+title: Why India's Conquerors Kept Becoming Indian
+posted: 2026-12-05
+category: Education
+watch next: The Entire History of Russia: Vikings to Putin in 44 Minutes https://youtu.be/fL99uobSVkg

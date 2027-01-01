@@ -221,3 +221,11 @@ Could you sleep on the floor for a week?
   sources: the 2021 posture result is phrased for NECK pain (2024 correction); Tetley = an observational BMJ essay;
   no "pint of vapor" or "lowest 12 inches" figures in the description (no source found).
 - Description: 3,987 characters (emoji = 2; YouTube limit 5,000). Community cards: src/Bed/community.tsx (BD-Post1–4), 2160×2160 PNG.
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/kpRV7spa8lQ
+title: What Happens If You Never Sleep in a Bed Again?
+posted: 2026-12-09
+category: Science & Technology
+watch next: How Brainwashing Actually Works: Every Dark Experiment in 37 Minutes https://youtu.be/_bG5ZxiWYF4

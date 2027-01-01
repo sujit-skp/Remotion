@@ -230,3 +230,11 @@ How many hours did you sleep last night? 👇
 The full story is on our YouTube channel: What Happens to Your Brain Without Sleep. Link in bio. 🔗
 
 #psychology #neuroscience #brain #sleep #alzheimers #glymphatic #sleepscience #health #science #sciencefacts #psychologyfacts #didyouknow #explained #education #bazingareality
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/XDFxAyr9KoM
+title: A Teen Stayed Awake 11 Days. Here's What Broke
+posted: 2026-11-14
+category: Science & Technology
+watch next: How Brainwashing Actually Works: Every Dark Experiment in 37 Minutes https://youtu.be/_bG5ZxiWYF4

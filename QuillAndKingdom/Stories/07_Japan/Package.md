@@ -261,3 +261,11 @@ Japan reinvented itself four times. Which reinvention changed it the most, and c
 - Drawn instead of archival (no free photo): Perry's ships close up, the Mongol bomb scene, Xavier, the 1923 Tokyo fire,
   the 1964 Shinkansen, Heian court life.
 - Schedule (Quill upload slots): Wednesday 12:30 AM IST (Tuesday 2 PM ET) or Saturday 7:30 PM IST (Saturday 9 AM ET).
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/JzHUMj8I7p0
+title: How Japan Went From Swords to Battleships in Two Lifetimes
+posted: 2026-12-12
+category: Education
+watch next: The Entire History of Russia: Vikings to Putin in 44 Minutes https://youtu.be/fL99uobSVkg

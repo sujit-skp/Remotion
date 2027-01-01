@@ -14,7 +14,7 @@ choices or come from the repo-wide rules (root `CLAUDE.md`).
 | Rule | Value |
 |---|---|
 | Length | **40+ min, always** (user, 2026-12-29; aim for 40–45. 002 Canada at 27 min is the only exception). Check the script's word count BEFORE the voiceover: at our measured pace (001 Cuba: 6,506 words = 40:04) that is **6,700–7,200 spoken words**; a longer script gets cut first, never voiced as is. 001 Cuba was already voiced at 40 min and stays as it is. |
-| Resolution | **1920×1080 master**, 30 fps (user, 2026-12-28, for the next six films; it was 4K). In a new story's `render-part.sh`: `render-parts.mjs` without `--4k`, `qc-video.sh --size 1920x1080`. Thumbnails: 3 JPGs of 3840×2160 (`tools/THUMBNAILS.md` in the repo root). |
+| Resolution | **1920×1080 master**, 30 fps (user, 2026-12-28, for the next six films; it was 4K). In a new story's `render-part.sh`: `render-parts.mjs` without `--4k`, `qc-video.sh --size 1920x1080`. Thumbnails: 2 JPGs of 3840×2160 (`tools/THUMBNAILS.md` in the repo root). |
 | Chapters | **one every ~3 min** (reference: 16 chapters in 49:34 (measured)); the first chapter is the hook, about 1 min |
 | Title shape | **Unique per film, from the film's own hook** (user, 2026-12-08). Do NOT lead with the niche template "The Entire History of X in N Minutes" — films 01–07 all did, and the same template on every upload risks YouTube's repetitive / inauthentic-content flag. Keep the searched phrases ("history of X", "N years of X history") in the description and tags instead. |
 | N in the title | only if a title uses a runtime; then the real runtime, rounded down |
@@ -128,16 +128,16 @@ film says; check each against `Story Script.txt` / `research.md`.
 AI-looking image is used, in the film or the chosen thumbnail), `captions: voiceover.srt`, `language: en`,
 `category: Education`.
 
-**`## YOUTUBE · Titles`**: write 10, keep the best 5, **each paired with a thumbnail** (3 thumbnails, so two titles share one; made by the STRICT method in the
-repo root's `tools/THUMBNAILS.md`, user 2026-12-31). Lint every pair with
-`python -I -X utf8 tools/yt-skills/yt-package/title.py --title "…" --thumb "<thumbnail text>"` and list them in a
-`| # | Title | Thumbnail | Thumbnail text | Score |` table, ⭐ on the recommended one. Then a "Not kept" line with
-each dropped title's score and why. Every title is new and built from this film's own facts — never the "The Entire History of X in N Minutes" template,
+**`## YOUTUBE · Titles`**: **one title only, with 2 thumbnails** (user, 2027-01-01: no title list, no "Not kept" line; made by the STRICT method in the
+repo root's `tools/THUMBNAILS.md`, user 2026-12-31). Try several while working, lint them with
+`python -I -X utf8 tools/yt-skills/yt-package/title.py --title "…" --thumb "<thumbnail text>"`, then write only the winner: `1. <title>`, `recommended: 1`,
+and one line per thumbnail (T1 = upload, T2 = for YouTube's thumbnail test) with its file and words. The title is new and built from this film's own facts — never the "The Entire History of X in N Minutes" template,
 never a shape copied from our earlier films or from a competitor (search the candidates first) (§1). The
 thumbnail style repeats the country's name, so the linter's "duplicate" note is expected; say so.
 
 **`## YOUTUBE · Description`** (≤ 5,000 characters with emoji counted as 2, no `<` or `>`; measure it), in this order:
 1. **3 hashtags first** (`#History #<Country> #Documentary`).
+   Then, on its own line, the **"Watch next" link** (user, 2027-01-01, required): `▶ Watch next: <exact live title> https://youtu.be/<id>`.
 2. **The hook paragraph**: the opening lines of the story in 2–3 sentences.
 3. **What the film covers + fairness line**: one paragraph naming the span in order, then "…gives each side's
    experience side by side… casualty figures are attributed to the sources that reported them, legends are told as
@@ -250,3 +250,4 @@ The report that first described this video (`Downloads/forensic_video_analysis_r
 - **2026-12-28**: §1/§5/§6 — for the next six films: **25–30 min, 1080p, big questions first, title + thumbnail before the script**; no invented comments (user approved `GROWTH-PLAN.md`: 11 films had ~800 views). Checkpoint after six films: if none passed 1,000 views, stop and rethink.
 - **2026-12-29**: §1/§5 — films are **40+ minutes again** (user: "our rule is 40+ minutes"); 002 Canada (27:13) is the one exception. 1080p, big question first and title + thumbnail first stay.
 - **2026-12-31**: §1/§6 — thumbnails for every film are made the way 003 Finland's were (user: "strict and global rule"): YouTube research, painted Flow portraits, plain cutouts, 3 JPGs. Method: repo root `tools/THUMBNAILS.md`.
+- **2027-01-01**: §6 — **one title, one package, two thumbnails** per film, and a "Watch next" link under the hashtags (user, global rules). Direction locked: see `../CLAUDE.md`.

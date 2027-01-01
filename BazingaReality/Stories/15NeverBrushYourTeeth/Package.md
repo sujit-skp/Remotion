@@ -233,3 +233,11 @@ Be honest: do you rinse with water after brushing?
   fixed and rendered at 8K (thumb1–4-8K.png).
 - Archive credits: media/archival-credits.json (63 images, licence read from each Commons file page via the API).
 - Facts: research.md (54 claims) + Claude re-checks (AHA 2026 statement confirmed; WWI percentage not used).
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/LyaCojpNi9Y
+title: What Happens If You Never Brush Your Teeth Again?
+posted: 2026-12-05
+category: Science & Technology
+watch next: How Brainwashing Actually Works: Every Dark Experiment in 37 Minutes https://youtu.be/_bG5ZxiWYF4

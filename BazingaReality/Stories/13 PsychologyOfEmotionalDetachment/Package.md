@@ -215,3 +215,11 @@ Which law are you trying first?
 - The voiceover is the user's script word for word, cut to ~35 min (cuts.md). A few lines stay as written although the sources are softer (research.md): LeDoux's high road (the script adds the prefrontal cortex), Bowen "gave it a sharper name", the adrenaline/norepinephrine line in Law One. On-screen labels and this description follow the sources.
 - No free photos of Eisenberger, Williams, LeDoux, Butler, Gross, Bowen, Mischkowski, Kross, Bushman or Rotter on Wikimedia Commons → name-tagged drawn figures (channel rule: real photo first only when a free one exists).
 - Fiction: Kai, Jess, Marco, Rex, June, Sam and their scenes are our story.
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/jFSyMF87_Qk
+title: Why Some People Can't Be Provoked
+posted: 2026-11-28
+category: Science & Technology
+watch next: How Brainwashing Actually Works: Every Dark Experiment in 37 Minutes https://youtu.be/_bG5ZxiWYF4

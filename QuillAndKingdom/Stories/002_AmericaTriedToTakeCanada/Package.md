@@ -23,6 +23,8 @@ first of these; titles 2 and 3 are the safest if you want more distance.
 | 3 | America Wrote Canada a Letter in 1774. It Never Stopped. | Canada-T3-StillTrying | 1775, 1812, 1866 STILL TRYING | 98 |
 | 4 | 250 Years of America Trying to Take Canada | Canada-T1-UsaWantsCanadaAgain | USA WANTS CANADA AGAIN | 98 |
 | 5 | The 51st State: 250 Years of America Asking Canada | Canada-T6-UsaWantsCanadaAgain-Trump2 | USA WANTS CANADA AGAIN | 98 |
+
+Only Canada-T5-TrumpVsCarney.jpg is kept (the one in use); the other thumbnail files were deleted on 1 Jan 2027 to save space.
 recommended: 1
 
 Not kept: "America vs Canada: 250 Years of Failed Invasions" (98, but several attempts were not invasions); "How America
@@ -148,3 +150,11 @@ Which letter came closest to working? Tell us in the comments, and please keep i
 ▶ Watch the full film on YouTube: Quill & Kingdom History
 
 #History #Canada #USA #CanadianHistory #QuillAndKingdom
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/sO1lwuk2QYg
+title: Every Time America Tried to Take Canada
+posted: 2026-12-31
+category: Education
+watch next: Why America Can't Leave Cuba Alone https://youtu.be/AJgh7SaEo8M

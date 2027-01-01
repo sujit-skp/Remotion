@@ -154,3 +154,11 @@ Which door came closest to opening? Tell us in the comments, and please keep it 
 ▶ Watch the full film on YouTube: Quill & Kingdom History
 
 #History #Finland #WinterWar #FinnishHistory #QuillAndKingdom
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/vCAcHlbMNDA
+title: Why Didn't Stalin Just Take Finland?
+posted: 2027-01-01
+category: Education
+watch next: The Entire History of Russia: Vikings to Putin in 44 Minutes https://youtu.be/fL99uobSVkg

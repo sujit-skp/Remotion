@@ -4,6 +4,25 @@
 Finished stories: `src/WhenYouDie/` (02) and `src/ExtremeWealthV2/` (01, rebuilt) — the references for the current style. `src/ExtremeWealth/` is the old fast-cut version of 01 (its `lib/` is still the shared library).
 Start a new story with the prompt in `../START-PROMPT-2D.txt`.
 
+## 🔒 DIRECTION, LOCKED (user, 2027-01-01: "lets stick to one direction … no more experiments")
+**Every new film is "Your Life at Every Level of <a money, work or home situation>".** Evidence: `../GROWTH-RESEARCH-2027-01-01.md`.
+No other topic or title style for the next 10 films. Older scripts wait in `StoriesParked/` (moved 2027-01-01).
+- **Three films a week: Thursday, Friday, Saturday, 3 PM UK time** (= 10 AM New York, 8:30 PM India; user, 2027-01-01). Folder = week.day: 19.1 Thursday, 19.2 Friday,
+  19.3 Saturday, then 20.1 ... The list with dates and status is `Stories/STORY-LIST.md`. Make a story's folder (`19.1InheritingAHoardersHouse`) only when its script starts: no empty folders.
+- Wins over older topic and length rules here.
+- **Homes first:** housing topics passed 2K in 40% of small channels' films, plain jobs only 15%. Pick from `TOPIC-BANK.md` (100 topics), check each on YouTube.
+  First film: 19.1 **Inheriting a Hoarder's House**.
+- **Length 20-25 min** (never under 15: 0 of 69 such films by small channels passed 2K). Replaces "10-15 minutes".
+- **Title:** starts "Your Life at Every Level of", then an exact situation, with an age or a dollar figure where it fits. Search YouTube first; don't
+  repeat a title that exists. Mind topics (burnout, anxiety, overthinking, sleep) are out: they flop even in this format.
+- **Script = one life story in second person, not a lecture.** First sentence is already inside a scene. One "you" (age, job, town, family) all the way.
+  7-8 levels, each the next event in the same life, caused by the one before. Exact small details and prices. Sentences mostly 7-10 words.
+  No "in this video", no list of contents, no study names in the narration. Quiet ending on one image, no lesson.
+- **Truth:** the person is invented and the description says so; every price, wage, rule and law is real, current and sourced.
+- **Not a template (YouTube's rules on repetitive content):** each film has its own person, place, turning point and ending. Never copy another channel's lines.
+- **Thumbnail:** painted first-person view made in Flow (your own hands in the scene, one telling object), no words or one number. Same look every film.
+- **Package:** "Watch next" link to the previous film of the series, the series playlist, end screen to the next one.
+
 ## ⏸ PAUSED: Shorts (user, 2026-11-21)
 **Long-form films only for now.** Don't make Shorts, Short thumbnails or `## SHORT n` sections in `Package.md` for new stories. A story is delivered as: film + thumbnails + `Package.md` (**no community cards**, user 2026-12-29). The Shorts rules below are kept for when the user turns them back on. Don't restart them until the user says so.
 
@@ -93,7 +112,7 @@ directs"; `gemini` skill); one Gemini task at a time, no parallel builder agents
 7. **4K render**: `node ../tools/render-parts.mjs <Comp>-PartN … --4k --force` for N = 1..6, then
    `renders/join-full.sh` (writes to `media/`; full audio rendered once, parts joined `-c:v copy`, **last 2 s fade to black** with the
    audio). Verify: ffprobe (3840×2160, 30 fps, audio, length), frames at the joins, black last frame.
-8. **YouTube package**: 3 thumbnails (`../tools/THUMBNAILS.md`; logo only, no 4K badge; score the user's ideas with `yt-package`
+8. **YouTube package**: 1 title, 2 thumbnails (user, 2027-01-01; `../tools/THUMBNAILS.md`; logo only, no 4K badge; score the user's ideas with `yt-package`
    rules), `Package.md` (rules below). No community cards (user, 2026-12-29).
 9. ⏸ *PAUSED 2026-11-21 (long-form only, see top).* **3 Shorts** (when the user asks): new scripts with scored hooks, own voiceovers (0.15 s pauses), own vertical
    scenes (1080×1920, action in y 180–1250, 2–4 word captions ≤ 20 characters at y 1380, end-tag arrow), rendered
@@ -140,7 +159,7 @@ Reference build: `src/Brainwash/` + `Stories/07 HowBrainwashingActuallyWorks/` (
 - **Voiceover**: Azure sometimes drops words (a zero-length word + digital silence) — `build-vo.py` checks every take and re-records;
   a fact found wrong in the VO is cut out at silences (seg splice) rather than re-voicing everything; keep 140–160 wpm.
 - **Long-form thumbnails**: `../tools/THUMBNAILS.md` (STRICT, user 2026-12-31; replaces the photoreal look of Story 07).
-- **Package**: 5 titles, **each paired with a thumbnail** (lint each pair with `title.py --title … --thumb …`: no shared words,
+- **Package**: **1 title with 2 thumbnails** (user, 2027-01-01; lint both with `title.py --title … --thumb …`: no shared words,
   ≤ 3 thumbnail words); description ≤ 5,000 characters; every chip/label states only what the film says.
 - ⏸ *PAUSED 2026-11-21 (long-form only).* **Shorts** (user, 2026-10-23, after rejecting cut-based and hybrid-photo Shorts): 3, each ≤ 30 s, one straight story ending on a
   twist, scored hook (`hookscore.py`), ElevenLabs voice (Brian, `--key-var ELEVENLABS_API_KEY2`). **Each Short is ONE continuous
@@ -286,11 +305,11 @@ The MP4 only appears when the render finishes. System ffmpeg (WinGet) has the fu
 ## Channel: Bazinga Reality
 Tagline: "Real science. Ridiculous drawings." Logos and banner are Remotion stills in `src/TrickBrain/branding.tsx` (`BR-Logo-Burst`, `BR-Logo-Brain`, `BR-Banner`, banner title inside YouTube's 1546x423 safe area); exports are in `Stories/03 How To Trick Your Brain/branding/`.
 
-**Thumbnails per video**: follow `../tools/THUMBNAILS.md` (STRICT, user 2026-12-31; replaces "4+ thumbnails, 8K PNG"): YouTube research, painted Flow characters, plain cutouts, exactly 3 JPGs of 3840×2160 in the story's `media/images/thumbnails/`. Still comps are 30 frames long, render with `--frame=15`. **Channel branding on every thumbnail** (the user's design, 2026-10-09): the channel logo (`BR - logo transparent.png`, no background, straight on the thumbnail) top-left, no "4K" badge. Register each comp as `component={branded(MyThumb)}` (`src/branding/ChannelBadges.tsx`) and keep the words and the characters clear of the top-left corner.
+**Thumbnails per video**: follow `../tools/THUMBNAILS.md` (STRICT, user 2026-12-31; replaces "4+ thumbnails, 8K PNG"): YouTube research, painted Flow characters, plain cutouts, exactly 2 JPGs of 3840×2160 in the story's `media/images/thumbnails/`. Still comps are 30 frames long, render with `--frame=15`. **Channel branding on every thumbnail** (the user's design, 2026-10-09): the channel logo (`BR - logo transparent.png`, no background, straight on the thumbnail) top-left, no "4K" badge. Register each comp as `component={branded(MyThumb)}` (`src/branding/ChannelBadges.tsx`) and keep the words and the characters clear of the top-left corner.
 
 **Every story ships a full YouTube package**: make all of these as part of the pipeline once the video is rendered, without being asked. Use story 03 as the template for format and length.
-1. **Thumbnails**: as above (3 JPGs).
-2. **`Package.md`** in the story folder, in the fixed headings of `publisher/PACKAGE-FORMAT.md` (`channel: bazinga-reality`, a `## YOUTUBE · Video` block naming the full render and the upload JPG thumbnail) so the publisher app can read it, with: 4 titles (under 60 characters); a description of 3500–4000 characters (hashtags first, hook, **5–7 chapter timestamps** (first at 00:00, each chapter ≥ 10 s; group sections, never one per scene — user 2026-10-15), a breakdown by section, citations, then the channel's call to action as the last line, word for word: *"Subscribe to Bazinga Reality for real science and ridiculous drawings every week."*). **No AI disclaimer in the description** and `ai-content: no` in `## YOUTUBE · Video` (user decision 2026-10-14: our videos are original cartoon/vector animation, which YouTube's synthetic-content label doesn't require, and a disclaimer pushes viewers away) — **except when the film uses Flow AI stills: then `ai-content: yes`** (user, 2026-10-21; still no disclaimer paragraph). A one-line "for education, not medical advice" note is fine where the topic needs it; tags (under 500 characters); 20 comments (5 one-line, 10 two-line, 5 three-line, casual viewer voice with emojis); 20 two-line replies. **Editing-service block right below the TIMESTAMPS** in every long-form description (user, 2026-10-26; first used in Story 07):
+1. **Thumbnails**: as above (2 JPGs).
+2. **`Package.md`** in the story folder, in the fixed headings of `publisher/PACKAGE-FORMAT.md` (`channel: bazinga-reality`, a `## YOUTUBE · Video` block naming the full render and the upload JPG thumbnail) so the publisher app can read it, with: **1 title** (under 60 characters; user, 2027-01-01); a description of 3500–4000 characters (hashtags first, then the `▶ Watch next: <live title> https://youtu.be/<id>` line (required, user 2027-01-01), hook, **5–7 chapter timestamps** (first at 00:00, each chapter ≥ 10 s; group sections, never one per scene — user 2026-10-15), a breakdown by section, citations, then the channel's call to action as the last line, word for word: *"Subscribe to Bazinga Reality for real science and ridiculous drawings every week."*). **No AI disclaimer in the description** and `ai-content: no` in `## YOUTUBE · Video` (user decision 2026-10-14: our videos are original cartoon/vector animation, which YouTube's synthetic-content label doesn't require, and a disclaimer pushes viewers away) — **except when the film uses Flow AI stills: then `ai-content: yes`** (user, 2026-10-21; still no disclaimer paragraph). A one-line "for education, not medical advice" note is fine where the topic needs it; tags (under 500 characters); 20 comments (5 one-line, 10 two-line, 5 three-line, casual viewer voice with emojis); 20 two-line replies. **Editing-service block right below the TIMESTAMPS** in every long-form description (user, 2026-10-26; first used in Story 07):
 ```
 ━━━━━━━━━━━━━━
 🎬 WANT VIDEOS LIKE THIS FOR YOUR CHANNEL?

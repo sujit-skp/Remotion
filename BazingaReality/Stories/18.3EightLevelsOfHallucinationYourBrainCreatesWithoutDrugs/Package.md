@@ -9,32 +9,18 @@ ai-content: yes
 language: en
 category: Education
 
-## YOUTUBE · Titles (10+ written, best 5 kept — each linted with title.py together with its thumbnail)
+## YOUTUBE · Titles
 1. 8 Levels of Hallucination Your Healthy Brain Can Create
-2. Why 1 Late Sleep Switch Puts a Stranger in Your Room
-3. How a 0.5-Second Delay Made Healthy People Feel a Ghost
-4. Paid $20 a Day to Do Nothing, One Saw Marching Squirrels
-5. In 2006, Doctors Switched On a Ghost in a Woman's Brain
 recommended: 1
 
-Title + thumbnail pairs (1 and 2 = the user's Gemini designs; 3–5 = the film's own Flow stills, src/FlowThumbs FT183-1…3):
-| # | Title | Thumbnail | Thumbnail text | Score |
-|---|---|---|---|---|
-| 1 ⭐ | 8 Levels of Hallucination Your Healthy Brain Can Create | media/images/thumbnails/gemini1-10-minutes-no-drugs-4K.png | 10 MINUTES NO DRUGS — the ping-pong ball face | 98 |
-| 2 | Why 1 Late Sleep Switch Puts a Stranger in Your Room | media/images/thumbnails/gemini2-not-real-level-2-4K.png | NOT REAL LEVEL 2 — the shadow in the doorway | 98 |
-| 3 | How a 0.5-Second Delay Made Healthy People Feel a Ghost | media/images/thumbnails/flow1-whos-there-8K.png | WHO'S THERE? — the blindfold and the robot arm | 98 |
-| 4 | Paid $20 a Day to Do Nothing, One Saw Marching Squirrels | media/images/thumbnails/flow2-not-there-8K.png | NOT THERE — the squirrel parade | 98 |
-| 5 | In 2006, Doctors Switched On a Ghost in a Woman's Brain | media/images/thumbnails/flow3-it-copies-her-8K.png | IT COPIES HER — the shadow sitting behind her | 98 |
-
-Not kept: "Your Brain Hallucinates in 10 Minutes. No Drugs Needed" (80, repeats the thumbnail), "8 Levels of Hallucination Your Brain Creates
-Without Drugs" (80, same reason), "There Is Someone in Your Room. Your Brain Put Them There" (80), "They Paid Students $20 a Day to Do Nothing.
-Then Came Squirrels" (80, too long), "Everything You See Is a Controlled Hallucination" (66), "Why You See a Shadow in Your Room at 3 AM"
-(98, but the film never says 3 AM).
-A/B: upload with pair 1 and use "Test & compare" with thumbnails 2 and 3.
+T1 (upload): media/images/thumbnails/gemini1-10-minutes-no-drugs-4K.png ("10 MINUTES NO DRUGS")
+T2 (for YouTube's thumbnail test): media/images/thumbnails/gemini2-not-real-level-2-4K.png ("NOT REAL LEVEL 2")
 
 ## YOUTUBE · Description
 
 #Hallucination #Psychology #Brain
+
+▶ Watch next: 7 Levels of Dreaming Most People Never Reach https://youtu.be/HaLZmb6G140
 
 One ping-pong ball, a red lamp, some static, and about ten minutes. For many healthy, wide-awake people, that is enough for the brain to start showing things that are not there. This is a climb through eight levels of hallucination that need no drugs at all, from the shocked face in your power outlet to the idea that everyday perception is a controlled hallucination.
 

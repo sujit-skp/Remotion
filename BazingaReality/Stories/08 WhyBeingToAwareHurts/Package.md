@@ -346,3 +346,11 @@ Something easy for the gate: no faces, no voices, no feeds.
 - Thumbnails: 4 in media/images/thumbnails (8K PNG), each paired with a title in YOUTUBE · Titles (pair 5 reuses Thumb1). Swap the `thumbnail:` line (and the title) to use another pair.
 - Shorts: 3 × one-continuous-scene vertical Shorts (≤ 30 s), ElevenLabs voice Brian, no captions; thumbnails 8K vertical in media/videos/shorts/ (next to the Shorts).
 - Background music: on (procedural doc bed, ducked under the voice, silent in skits).
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/IoyjzIoIYZ0
+title: You Read Everyone's Mood in 10 Seconds. Here's the Cost
+posted: 2026-10-31
+category: Science & Technology
+watch next: How Brainwashing Actually Works: Every Dark Experiment in 37 Minutes https://youtu.be/_bG5ZxiWYF4

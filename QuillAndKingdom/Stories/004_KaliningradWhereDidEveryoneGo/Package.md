@@ -10,26 +10,17 @@ captions: voiceover.srt
 language: en
 category: Education
 
-## YOUTUBE · Titles (10 written, best 5 kept)
-Unique to this film: it asks about the people, not about the border. Already used by others, so not copied: "Why does Russia Own Kaliningrad"
-(History Matters), "Why Russia Never Gave Kaliningrad Back" (Okeanos), "Why Didn't It Get East Prussia Back?" (The Pushpin).
-
-| # | Title | Thumbnail | Thumbnail text | Score |
-|---|---|---|---|---|
-| 1 ⭐ | Kaliningrad Was German for 700 Years. Where Did Everyone Go? | Kaliningrad-T1-AllGone | ALL GONE | 100 |
-| 2 | Why Stalin Emptied Königsberg in 1947 | Kaliningrad-T2-EveryoneOut | EVERYONE OUT | 100 |
-| 3 | Königsberg 1945: What Happened to the People Left Inside? | Kaliningrad-T3-LostHerName | LOST HER NAME | 100 |
-| 4 | 4 Ways Out of Königsberg: What Happened to Its Germans | Kaliningrad-T1-AllGone | ALL GONE | 98 |
-| 5 | The Wolf Children of Königsberg, 1945–1991 | Kaliningrad-T3-LostHerName | LOST HER NAME | 98 |
+## YOUTUBE · Titles
+1. Kaliningrad Was German for 700 Years. Where Did Everyone Go?
 recommended: 1
 
-Three thumbnails, so titles 4 and 5 each share one with another title.
-
-Not kept: "1945: The Treaty Line That Forgot 100,000 Germans" (98, but the Potsdam paper was a protocol, not a treaty); "Why Kaliningrad Has No
-Germans Left" (94, but some live there today); "The City Where Only Immanuel Kant Was Allowed to Stay" (80).
+T1 (upload): media/images/thumbnails/Kaliningrad-T1-AllGone.jpg ("ALL GONE")
+T2 (for YouTube's thumbnail test): media/images/thumbnails/Kaliningrad-T3-LostHerName.jpg ("LOST HER NAME")
 
 ## YOUTUBE · Description (under the 5,000 limit, emoji counted as 2)
 #History #Kaliningrad #Documentary
+
+▶ Watch next: Why Didn't Stalin Just Take Finland? https://youtu.be/vCAcHlbMNDA
 
 How do you lose a hundred thousand people? In the summer of 1945, three men at a table near Berlin handed a German city to the Soviet Union. The paper describes the new border with care. It does not say one word about the people who still lived there.
 

@@ -308,3 +308,11 @@ The film gives each side's experience side by side: Thanksgiving and the Nationa
 - Shared-kit additions (earlier films unaffected): People.tsx hats capotain/tophat/stetson/fedora/forage/gi/feather/bonnet and
   `skin` tones; sets.tsx sets colony/cotton/factory/suburb and props bison/wagon/car/flagUS; film.tsx card bodies
   dots/bars/scroll; tools americamusic.py, america_outlines.py, crop_s2.py `--gibs`.
+
+## EXTRAS · Live on YouTube
+(what is really online, read from YouTube on 1 Jan 2027; it wins over the titles above)
+url: https://youtu.be/pdzlSPQMTwE
+title: How America Nearly Died 5 Times and Became a Superpower
+posted: 2026-12-09
+category: Education
+watch next: The Entire History of Russia: Vikings to Putin in 44 Minutes https://youtu.be/fL99uobSVkg
