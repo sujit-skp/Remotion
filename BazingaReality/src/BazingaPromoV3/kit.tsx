@@ -1,5 +1,5 @@
 // Shared toolkit for the Bazinga Reality Instagram promo reel (adapted from the Wohna promo kit,
-// GitProjects/NullMotion/WohnaPromptClaude/src/kit.tsx): word-anchored timing, kinetic type, glitch, UI pieces.
+// GitProjects/wohna/promos/02-launch/src/kit.tsx): word-anchored timing, kinetic type, glitch, UI pieces.
 import React from "react";
 import { AbsoluteFill, Easing, interpolate, random, spring, useCurrentFrame } from "remotion";
 import { loadFont as loadBaloo } from "@remotion/google-fonts/Baloo2";

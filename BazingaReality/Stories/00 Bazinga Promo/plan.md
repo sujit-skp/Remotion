@@ -1,7 +1,7 @@
 # Bazinga Reality — Instagram promo reel (plan and status)
 
 Goal: a channel promo Reel under 30 s, 9:16, built at 1080×1920 and rendered later at 4K (2160×3840), in the style of the
-Wohna promo (`GitProjects/NullMotion/WohnaPromptClaude`): word-anchored kinetic type, glitch/shake, phone-UI animation,
+Wohna promo (`GitProjects/wohna/promos/02-launch`): word-anchored kinetic type, glitch/shake, phone-UI animation,
 procedural music with a drop, dense level-matched SFX, logo end card. It ends with a CTA: follow on Instagram + subscribe on YouTube.
 User, 2026-10-29: "just prepare, do not render".
 
