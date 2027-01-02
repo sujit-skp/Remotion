@@ -1,0 +1,8 @@
+// Thumbnails of one story, fast: one bundle without public/ (linked in as a junction), one browser, GPU.   (from QuillAndKingdom/)
+//   node tools/thumb_stills.mjs <entry.tsx> <out dir> <scale> [ids…]
+import fs from "node:fs"; import os from "node:os"; import path from "node:path";
+import { bundle } from "@remotion/bundler"; import { getCompositions, openBrowser, renderStill } from "@remotion/renderer";
+const [entry, out, scale, ...ids] = process.argv.slice(2), t = Date.now(), work = fs.mkdtempSync(path.join(os.tmpdir(), "qk-thumb-")), link = path.join(work, "bundle", "public"); fs.mkdirSync(path.join(work, "public")); fs.mkdirSync(out, { recursive: true });
+try { const serveUrl = await bundle({ entryPoint: path.resolve(entry), publicDir: path.join(work, "public"), outDir: path.join(work, "bundle") }); fs.rmSync(link, { recursive: true, force: true }); fs.symlinkSync(path.resolve("public"), link, "junction");
+  const chromiumOptions = { gl: "angle" }, b = await openBrowser("chrome", { chromiumOptions }); for (const c of (await getCompositions(serveUrl, { puppeteerInstance: b, chromiumOptions })).filter((c) => !ids.length || ids.includes(c.id))) { await renderStill({ composition: c, serveUrl, output: path.join(out, `${c.id}.png`), scale: Number(scale), puppeteerInstance: b, chromiumOptions, overwrite: true }); console.log(c.id); } await b.close({ silent: true });
+} finally { try { if (fs.lstatSync(link).isSymbolicLink()) fs.unlinkSync(link); } catch {} if (!fs.existsSync(link)) fs.rmSync(work, { recursive: true, force: true }); } console.log(((Date.now() - t) / 1000).toFixed(1) + " s"); process.exit(0);

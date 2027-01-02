@@ -8,7 +8,7 @@ Commons asks (Retry-After). Only PD / CC0 / CC BY / CC BY-SA are kept. Writes cr
 import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 API = "https://commons.wikimedia.org/w/api.php"
 UA = {"User-Agent": "QuillKingdomResearch/1.0 (educational documentary research)"}
-FREE = re.compile(r"^(public domain|pd|cc0|cc[ -]by(-sa)?([ -]\d\.\d)?)", re.I)
+FREE = re.compile(r"^(public domain|pd|cc0|cc[ -]by(-sa)?([ -]\d\.\d)?|no restrictions)", re.I)  # "No restrictions" = Flickr Commons "no known copyright restrictions" (Norwegian National Archives)
 
 
 def get(url, tries=5):
@@ -60,7 +60,7 @@ def main():
                 try: data = get(url)
                 except Exception as e: print(f"!! {key}: {e}: {url}", flush=True); continue
                 with open(dest + ".part", "wb") as fh: fh.write(data)
-                os.replace(dest + ".part", dest); time.sleep(3)
+                os.replace(dest + ".part", dest); time.sleep(5)
             n += 1; cr.write("\t".join([key, t, f("LicenseShortName"), f("Artist")[:120], ii.get("descriptionurl", ""), f("DateTimeOriginal")[:60], f("ImageDescription")[:400]]) + "\n"); cr.flush()
     print(f"DONE {n} of {len(rows)}", flush=True)
 

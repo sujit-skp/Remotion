@@ -51,6 +51,15 @@ and in `docs/GROWTH-PLAN.md`. Still 40+ minutes, 1080p.
   4. **Look at one full-size still per NEW set**, not only at the contact sheet: walls and buildings reach the ground (no strip of
      sky under them), figures stand on the floor or deck, nothing hides a flag or a face, no set stays empty for seconds, lines and arrows start and
      end on something.
+  5. **STRICT, two mistakes that must never ship again** (user, 2027-01-02, after 1.1 Norway: "we should not make these mistakes in future, strict rule"):
+     - **No scan border in a photo.** Black film edge, white paper edge, ruler or museum wall: cut it off with `crop={[left, top, right, bottom]}` on `Photo`
+       (`norway/draw.tsx`). The border shows at the START of a shot, when the photo is not zoomed in yet. `python -X utf8 tools/photo_edges.py <src/stories/NAME> <Stories/FOLDER>`
+       must say 0; `--ok <key>` only for a photo you have looked at. (1.1: King Haakon 3:19, Quisling at the radio 2:43.)
+     - **Nothing under the chapter card.** It sits bottom-left for the first 4 seconds of a chapter: no tag, label or caption there in that time; use the top.
+       `LayoutGuard` marks it as COVER; the story's `film.tsx` must check 1.2 s and 3.3 s after every chapter start (`checkTimes`, copy it from Norway). (1.1: 15:01.)
+     - **The render script enforces both.** Every new film copies `tools/norway_next.sh`: its gate refuses to render a part while a check finds something. Never go around it.
+     - A fault seen while looking at QC sheets is written in `plan.md` at once and told to the user; "only small" is not a reason to keep quiet.
+- **Host in every part, one exception** (user, 2027-01-02: "no host is fine"): a part that shows only arrests, deportation or murder has no host (1.1 Norway, Part 10).
 - Remotion workspace like the others (root `npm install` only). `npx remotion studio` from this folder.
 - Channel art lives in `Quill & Kingdom History/` (logo, banner, host, watermark), drawn in `src/branding/`
   (`art.tsx` palette + quill, `HostV4.tsx` the host, `Channel.tsx` the stills). Re-render with
@@ -91,7 +100,7 @@ Cormorant Garamond italic (taglines).
 ## Upload schedule (user, 2026-11-20)
 **Long-form only, no Shorts. One film a day** (user, 2027-01-01; was two a week), aimed at English-speaking viewers (US, UK, Canada, Australia).
 Schedule them in YouTube Studio:
-- **One fixed time: every day, 2 PM ET** (user, 2027-01-01: "keep on posting on same time"; replaces Saturday 9 AM ET). = 11 AM Pacific, 7 PM UK, 12:30 AM IST the next day. Always schedule in ET.
-- US daylight saving (from 2027-03-14 to the first Sunday of November): 2 PM ET is **11:30 PM IST the same day**.
+- **One fixed time: every day, 3 PM Lisbon time** (user, 2027-01-02: "for quills we upload it at everyday 3pm lisbon time"; replaces 2 PM ET). = 3 PM UK, 10 AM New York, 8:30 PM India
+  (7:30 PM India from 2027-03-28, when Lisbon changes to summer time). Always schedule in Lisbon time.
 - Nothing goes out without passing QC: if a film isn't ready, skip the day.
 - After ~5–10 uploads, move the slots to just before the peak in Studio → Analytics → Audience → "When your viewers are on YouTube".

@@ -65,9 +65,11 @@ export type BeanHat =
   // ---- Winter War (003 Finland) ----
   | "budenovka" // Red Army cloth cap of 1939: pointed crown, folded ear flaps (hatColor), big star (hatStar)
   | "finncap" // Finnish m/36 field cap (hatColor): soft crown, small peak, blue-white cockade
+  // ---- occupied Norway (1.1) ----
+  | "nisselue" // red knitted hat (hatColor) with a ribbed edge and a tassel falling to one side
   | "hood"; // white snow cape hood round the face (hatColor)
 
-export type BeanHair = "queue" | "long" | "bun" | "western" | "curly" | "bob" | "parted" | "fringe" | "none"; // fringe = bald on top, hair at the sides
+export type BeanHair = "queue" | "long" | "bun" | "western" | "curly" | "bob" | "parted" | "fringe" | "shorn" | "none"; // shorn = cut off badly, tufts left (1.1 Norway); fringe = bald on top, hair at the sides
 export type BeanOutfit =
   | "gown" // scholar's long gown, side-buttoned
   | "dragon" // Heavenly King's yellow dragon robe
@@ -507,6 +509,7 @@ const HairFront: React.FC<{ hair: BeanHair; c: string; hat: BeanHat }> = ({ hair
         <line x1={-36} y1={top - 20} x2={40} y2={top - 30} stroke={P.gold} strokeWidth={5} />
       </g>
     );
+  if (hair === "shorn") return <g {...s} strokeWidth={4}>{[[-62, 30, -24], [-34, 10, -12], [2, 2, 4], [34, 8, 14], [60, 28, 26]].map(([x, y, r]) => <path key={x} transform={`translate(${x} ${top + y}) rotate(${r})`} d="M -13 8 L -9 -12 L -3 2 L 2 -17 L 6 2 L 12 -9 L 14 8 Z" fill={c} />)}</g>;
   if (hair === "fringe")
     return <path {...s} fill={c} d={`M -79 -296 Q -91 -340 -70 -367 Q -52 -372 -54 -356 Q -62 -346 -64 -326 Q -66 -306 -79 -296 Z M 79 -296 Q 91 -340 70 -367 Q 52 -372 54 -356 Q 62 -346 64 -326 Q 66 -306 79 -296 Z`} />;
   if (hair === "western")
@@ -678,6 +681,19 @@ const Hat: React.FC<{ hat: BeanHat; c?: string; band?: string; star?: string }> 
         </g>
       );
     }
+    case "nisselue": {
+      const k = c ?? "#d8232f";
+      return (
+        <g {...s}>
+          <path d={`M -84 ${top + 40} Q -86 ${top - 26} -34 ${top - 62} Q 12 ${top - 104} 74 ${top - 84} Q 104 ${top - 70} 110 ${top - 34} Q 84 ${top - 46} 62 ${top - 32} Q 86 ${top - 4} 84 ${top + 40} Z`} fill={k} />
+          {[-44, -8, 28].map((x) => <path key={x} d={`M ${x} ${top + 8} Q ${x + 6} ${top - 30} ${x + 30} ${top - 54}`} fill="none" stroke={shade(k, -0.22)} strokeWidth={4} />)}
+          <path d={`M -90 ${top + 46} Q 0 ${top + 18} 90 ${top + 46} L 86 ${top + 14} Q 0 ${top - 12} -86 ${top + 14} Z`} fill={shade(k, -0.14)} />
+          {[-64, -40, -14, 12, 38, 64].map((x) => <path key={x} d={`M ${x} ${top + 8 + Math.abs(x) * 0.08} V ${top + 30 + Math.abs(x) * 0.12}`} stroke={shade(k, -0.4)} strokeWidth={3} />)}
+          <path d={`M 110 ${top - 36} L 98 ${top + 6} M 110 ${top - 36} L 112 ${top + 12} M 110 ${top - 36} L 126 ${top + 4}`} stroke={k} strokeWidth={9} />
+          <circle cx={110} cy={top - 36} r={10} fill={shade(k, -0.14)} />
+        </g>
+      );
+    }
     case "hood": {
       const k = c ?? "#fbfcff";
       return (
@@ -692,7 +708,7 @@ const Hat: React.FC<{ hat: BeanHat; c?: string; band?: string; star?: string }> 
         <g {...s}>
           <path d={`M -80 ${top + 36} Q -112 ${top - 8} -60 ${top - 34} Q 10 ${top - 60} 74 ${top - 22} Q 96 ${top + 4} 80 ${top + 34} Q 0 ${top + 18} -80 ${top + 36} Z`} fill={c ?? "#1f1d22"} />
           <path d={`M -80 ${top + 36} Q 0 ${top + 18} 80 ${top + 34}`} fill="none" stroke={shade(c ?? "#1f1d22", 0.25)} strokeWidth={5} />
-          <path d={starPath(12, top + 2, 13)} fill={star ?? P.gold} strokeWidth={2.5} />
+          {star !== "none" && <path d={starPath(12, top + 2, 13)} fill={star ?? P.gold} strokeWidth={2.5} />}
         </g>
       );
     case "fieldcap":

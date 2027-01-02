@@ -107,8 +107,7 @@ only then write the script. One question per film. Never two films on the same r
 |---|---|
 | Narration speed | **our rule:** andrew-hd at 1× (no rate changes), aim 140–160 words/min. The reference runs ~168 wpm; we get its energy from short sentences, not speed. |
 | Length | **6,700–7,200 words** (40–45 min; 6,506 words gave 40:04). Count the words before voicing; trim or ask if over. |
-| First 20 seconds | The film's one question and its stakes are spoken by 0:20; the rest of the hook row follows after that. |
-| Hook (first ~60 s) | (1) **open on the place** with one plain question ("Who does this land belong to?"); (2) **2–3 short human voices** with opposite answers; (3) **one striking number card** ("captured and recaptured 44 times, by one count"); (4) the **object or turning point** that starts the story; (5) the promise of what the film covers. Hook score 80–90 on `hookscore.py`. |
+| Opening (first ~60 s) | Built like the winners (`../../tools/OPENINGS.md`, user 2027-01-01): first sentence = place, date and one person doing one small thing; a real diary line or exact number in the first half minute; the film's question at 20 to 90 s; then "it begins...". No riddle, no "you would never", no list of contents, no scores. |
 | Structure | **Chain of cause and effect**: every chapter ends with the reason the next one happens. No "In year X… then in year Y…" lists. |
 | Fairness | On contested history, give **each side's experience side by side** (e.g. 1948 = War of Independence *and* Nakba). Attribute every disputed number to who reported it ("according to…", "by one count", "likely exaggerated"). |
 | Facts | The root **STRICT quality gate** applies to every date, number and quote: sourced, or hedged, or cut. |
@@ -129,11 +128,9 @@ AI-looking image is used, in the film or the chosen thumbnail), `captions: voice
 `category: Education`.
 
 **`## YOUTUBE · Titles`**: **one title only, with 2 thumbnails** (user, 2027-01-01: no title list, no "Not kept" line; made by the STRICT method in the
-repo root's `tools/THUMBNAILS.md`, user 2026-12-31). Try several while working, lint them with
-`python -I -X utf8 tools/yt-skills/yt-package/title.py --title "…" --thumb "<thumbnail text>"`, then write only the winner: `1. <title>`, `recommended: 1`,
+repo root's `tools/THUMBNAILS.md`, user 2026-12-31). Compare with titles that really got views, then write only the winner: `1. <title>`, `recommended: 1`,
 and one line per thumbnail (T1 = upload, T2 = for YouTube's thumbnail test) with its file and words. The title is new and built from this film's own facts — never the "The Entire History of X in N Minutes" template,
-never a shape copied from our earlier films or from a competitor (search the candidates first) (§1). The
-thumbnail style repeats the country's name, so the linter's "duplicate" note is expected; say so.
+never a shape copied from our earlier films or from a competitor (search the candidates first) (§1).
 
 **`## YOUTUBE · Description`** (≤ 5,000 characters with emoji counted as 2, no `<` or `>`; measure it), in this order:
 1. **3 hashtags first** (`#History #<Country> #Documentary`).
@@ -251,3 +248,4 @@ The report that first described this video (`Downloads/forensic_video_analysis_r
 - **2026-12-29**: §1/§5 — films are **40+ minutes again** (user: "our rule is 40+ minutes"); 002 Canada (27:13) is the one exception. 1080p, big question first and title + thumbnail first stay.
 - **2026-12-31**: §1/§6 — thumbnails for every film are made the way 003 Finland's were (user: "strict and global rule"): YouTube research, painted Flow portraits, plain cutouts, 3 JPGs. Method: repo root `tools/THUMBNAILS.md`.
 - **2027-01-01**: §6 — **one title, one package, two thumbnails** per film, and a "Watch next" link under the hashtags (user, global rules). Direction locked: see `../CLAUDE.md`.
+- **2027-01-01**: §5 — hook score and the "question in 20 seconds" rule dropped; openings are copied from films that worked (`tools/OPENINGS.md`).

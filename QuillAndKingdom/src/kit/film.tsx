@@ -1095,7 +1095,7 @@ const ChapterTag: React.FC<{ n: number; title: string; sec: number }> = ({ n, ti
   const o = ramp(sec, 0.3, 0.4) * (1 - ramp(sec, 3.6, 0.5));
   if (o <= 0) return null;
   return (
-    <div style={{ position: "absolute", left: 60, bottom: 54, opacity: o, transform: `translateX(${(1 - o) * -30}px)` }}>
+    <div data-guard="chapter card" style={{ position: "absolute", left: 60, bottom: 54, opacity: o, transform: `translateX(${(1 - o) * -30}px)` }}>
       <div style={{ background: P.royalDeep, color: P.goldLight, fontFamily: TITLE, fontWeight: 700, fontSize: 26, letterSpacing: 4, padding: "6px 18px", display: "inline-block" }}>CHAPTER {n}</div>
       <div style={{ background: "rgba(255,246,224,0.96)", color: P.ink, fontFamily: TITLE, fontWeight: 900, fontSize: 44, padding: "6px 22px 10px", boxShadow: "0 4px 14px rgba(0,0,0,0.35)" }}>{title}</div>
     </div>

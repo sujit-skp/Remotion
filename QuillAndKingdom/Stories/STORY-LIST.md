@@ -1,6 +1,6 @@
 # Quill & Kingdom: story list
 
-**One film a day, 2 PM New York time** (7 PM UK, 12:30 AM India the next day; user, 1 Jan 2027). Number = week.day: 1.1 Monday ... 1.7 Sunday, then 2.1.
+**One film a day, 3 PM Lisbon time** (3 PM UK, 10 AM New York, 8:30 PM India; user, 2 Jan 2027). Number = week.day: 1.1 Monday ... 1.7 Sunday, then 2.1.
 Every title: **"What Life Was Really Like in ..."**, 40+ minutes, Europe 1933-1991. Never the same country two days running.
 **Nothing goes out without passing QC. If a film isn't ready, skip the day.** Aim for 3 finished films in reserve.
 Status: idea → script → building → ready → posted. **A story's folder is made only when its script starts** (no empty folders; user, 1 Jan 2027).
@@ -19,7 +19,7 @@ Search the title on YouTube again just before writing.
 ## The new series
 | No. | Day | What Life Was Really Like in ... | Similar films this year | Status |
 |---|---|---|---|---|
-| 1.1 | Mon 11 Jan | Nazi-Occupied Norway (1940–1945) | Norway and the Germans 249K, 164K, 74K | idea |
+| 1.1 | Mon 11 Jan | Nazi-Occupied Norway (1940–1945) | Norway and the Germans 249K, 191K, 164K | **ready** (2 Jan) |
 | 1.2 | Tue 12 Jan | Ceaușescu's Romania (1980s) | 564K, 206K, 200K | idea |
 | 1.3 | Wed 13 Jan | Berlin After the War (1945–1949) | 273K, 211K | idea |
 | 1.4 | Thu 14 Jan | Stalin's Moscow During the Great Purge (1937) | 1.3M, 63K | idea |

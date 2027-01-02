@@ -2,6 +2,7 @@
 // Wrap a story's *-Check composition in <LayoutGuard>: after each check frame is drawn it measures every label and marks, in red,
 //   SPILL — a text that sticks out of the card / label box it sits on (Boxer: "CHOSEN BY NATIONAL EXAMINATION", WHO GOT WHAT)
 //   EDGE  — a text cut by the frame, or closer than 14 px to it
+//   COVER — a text under the chapter card (1.1 Norway, 15:01: the card hid half of "PETTER MOEN, ABOUT FORTY"; user, 2027-01-02: strict rule)
 // Red on a stills sheet = fix it before the 4K render. It never runs in the film composition itself. It can't judge drawings:
 // flags, gaps under walls and hidden props still need eyes (QuillAndKingdom/CLAUDE.md → "Before every part render").
 import React from "react";
@@ -57,6 +58,8 @@ const scan = (root: HTMLElement, W: number): Mark[] => {
     }
   });
   const H = f.height / k;
+  // things that are laid over the picture by the engine: no other text may be under them
+  const cover = Array.from(root.querySelectorAll("[data-guard]")).filter((e) => seen(e, root) > 0.5).map((el) => ({ el, b: rel(el.getBoundingClientRect()) }));
   const out: Mark[] = [];
   for (const { el, b, s } of texts) {
     const w = b.r - b.l, h = b.b - b.t;
@@ -77,6 +80,7 @@ const scan = (root: HTMLElement, W: number): Mark[] => {
         && x.el.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING);
       if (card) own = card.b;
     }
+    for (const g of cover) if (!g.el.contains(el) && b.r > g.b.l && b.l < g.b.r && b.b > g.b.t && b.t < g.b.b) mark("COVER");
     if (own && (b.l < own.l - TOL || b.r > own.r + TOL || b.t < own.t - TOL || b.b > own.b + TOL)) mark("SPILL");
   }
   return out;
